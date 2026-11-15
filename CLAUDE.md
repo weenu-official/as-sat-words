@@ -1,5 +1,23 @@
 # A's SAT Words — project brief for Claude Code
 
+## 절대 규칙 (Absolute rules) — 모든 작업에 적용, 다른 규칙보다 우선
+Recorded 2026-11-15 by the owner after the US parent pilot. Where the current code breaks a rule, the gap is tracked in `AUDIT.md` until fixed.
+
+1. 사용자의 학습 진행도는 어떤 배포, 콘텐츠 업데이트, 코드 변경으로도 삭제·초기화되면 안 된다.
+2. 진행도의 단일 진실 원천은 Supabase DB다. localStorage는 오프라인 캐시로만 쓰고, 빈 로컬 상태가 서버 데이터를 덮어쓰면 안 된다.
+3. 진행도 초기화는 사용자의 명시적 이중 확인 후 '새 라운드 시작'으로만 가능하며 이전 기록은 보관한다.
+4. 단어 학습 상태는 사용자의 명시적 응답으로만 변한다. Skip, Next, 화면 이동, 시간 경과, 진행 인덱스 이동은 단어를 '완료/숙달'로 만들지 않는다.
+5. 단어 상태 전이는 하나의 상태 머신으로 정의하고(new → learning → review → mastered, 오답 시 강등) 모든 전이를 사유와 함께 이벤트 로그에 기록한다. `STATE_MACHINE.md`로 문서화한다.
+6. 유닛/레슨 완료 판정은 소속 단어의 실제 상태에서 계산한다. 진행 위치나 날짜로 추론하지 않는다.
+7. '오늘'의 판정은 사용자의 저장된 IANA 시간대 기준이다. 일일 목표 리셋이 학습 진행도에 영향을 주면 안 된다.
+8. 사용자 식별은 정식 로그인(이메일/매직링크)이다. 익명 세션에 진행도를 저장하지 않는다.
+9. DB 스키마 변경은 마이그레이션 파일로만 하고 데이터 손실이 없어야 한다.
+10. 콘텐츠(단어, 정의, 예문)는 자체 작성물만 사용한다. 외부 단어장이나 기출 문구를 복사하지 않는다.
+11. 기능 구현 후 반드시 테스트를 작성·실행하고 결과를 보고한다. 테스트 없이 '완료'라고 말하지 않는다.
+12. 불확실한 점은 추측하지 말고 가정을 명시하거나 질문한다.
+
+Working agreement for the stabilization work (Phases 0–4): finish one phase, report (changed files, test results, remaining risks, next plan) and stop until the owner says "계속". Any change to pilot users' data needs the owner's approval first. No native app (web/PWA only). Payments are out of scope.
+
 ## What this is
 A paid web app (PWA) for Digital SAT vocabulary: 350 "Basic" words, 15 minutes a day, parent report behind a PIN.
 Brand: **A's SAT** / **A's SAT Words**. Seller of record in Korea: 주식회사 위누 (Weenu Co., Ltd.), contact admin@weenu.com.
