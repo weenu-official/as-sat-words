@@ -1,0 +1,7 @@
+# generated or byte-compared files keep LF on every machine
+public/app/words.js text eol=lf
+content/words.json text eol=lf
+supabase/functions/_shared/*.js text eol=lf
+supabase/functions/_shared/*.mjs text eol=lf
+public/app/*.js text eol=lf
+public/app/report.mjs text eol=lf
