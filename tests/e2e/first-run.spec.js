@@ -5,6 +5,7 @@ const { test, expect } = require("@playwright/test");
 async function signIn(page, email) {
   await page.goto("/app/");
   await expect(page.getByRole("heading", { name: /Saturday Boost/ })).toBeVisible();
+  await page.waitForTimeout(400);                    // stay on the login screen long enough for its screen time to count
   await page.fill("#em", email);
   await page.click("#emGo");
   await page.fill("#otp", "123456");               // the 6th digit signs in by itself: no extra tap
@@ -125,6 +126,8 @@ test("parent view: report email settings are saved; a blank address falls back t
   await expect(page.locator("#rpMsg")).toHaveText("Saved.");
   let prof = (await rowsOf(page, "profiles")).find(p => p.user_id === "user-familyexamplecom");
   expect(prof).toMatchObject({ weekly_report: true, daily_summary: false, report_email: "mom@example.com", report_lang: "ko" });
+  await page.evaluate(() => render());
+  await expect(page.locator(".coach")).toHaveText(/[가-힣]/);            // the coaching line follows the parent's language
   await page.fill("#rpE", ""); await page.click("#rpSave");
   await expect(page.locator("#rpMsg")).toHaveText("Saved.");
   prof = (await rowsOf(page, "profiles")).find(p => p.user_id === "user-familyexamplecom");
@@ -133,4 +136,38 @@ test("parent view: report email settings are saved; a blank address falls back t
   await expect(page.locator("#rpMsg")).toHaveText(/Test report sent/);
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   expect(overflow).toBeLessThanOrEqual(0);
+});
+
+test("reminders: one time saved to the account, calendar subscription links, notification button", async ({ page, browserName }) => {
+  // headless browsers always report "denied": stand in for the permission API and count prompts
+  await page.addInitScript(() => { if (!window.Notification) return; let perm = "default"; window.__asked = 0;
+    Object.defineProperty(Notification, "permission", { get: () => perm });
+    Notification.requestPermission = async () => { window.__asked++; perm = "denied"; return perm; }; });
+  await signIn(page, "remind@example.com");
+  await page.evaluate(() => { PROFILE.cal_token = "3f2a1b4c-1111-4222-8333-944455556666"; });
+  await page.click('.tabbar button[data-tab="settings"]');
+  await expect(page.getByRole("heading", { name: "Reminders" })).toBeVisible();
+  await page.fill("#remTime", "07:30"); await page.locator("#remTime").dispatchEvent("change");
+  await expect.poll(async () => ((await rowsOf(page, "profiles")).find(p => p.user_id === "user-remindexamplecom") || {}).remind_time).toBe("07:30");
+  const cal = page.locator("a[data-cal]").first();
+  await expect(cal).toHaveAttribute("href", /^webcal:\/\/localhost:\d+\/cal\/3f2a1b4c-1111-4222-8333-944455556666\.ics$/);
+  await expect(page.locator("a[data-cal]").nth(1)).toHaveAttribute("href", /calendar\.google\.com\/calendar\/r\?cid=webcal/);
+  if (browserName === "chromium") {
+    await expect(page.locator("[data-push-on]")).toHaveText("Turn on notifications");
+    expect(await page.evaluate(() => window.__asked)).toBe(0);           // never asked on its own
+    await page.click("[data-push-on]");
+    expect(await page.evaluate(() => window.__asked)).toBe(1);           // asked once, from the tap
+    await expect(page.getByText("Notifications are blocked for this site")).toBeVisible();
+  }
+});
+
+test.describe("iPhone Safari tab", () => {
+  test.use({ userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile/15E148 Safari/604.1" });
+  test("shows the Add to Home Screen steps instead of a notification button", async ({ page }) => {
+    await signIn(page, "iphone@example.com");
+    await page.click('.tabbar button[data-tab="settings"]');
+    await expect(page.getByText("On iPhone and iPad, add the app to your Home Screen first")).toBeVisible();
+    await expect(page.locator("[data-push-on]")).toHaveCount(0);
+    await expect(page.getByText("Tap Add to Home Screen")).toBeVisible();
+  });
 });

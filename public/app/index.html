@@ -305,6 +305,7 @@ body.nosample .morebtn{display:none}
 .btn.big{min-height:56px;font-size:18px;margin-top:12px}
 .tip{margin-top:22px;background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--muted)}
 .loading{text-align:center;margin-top:80px}
+.milestone{margin:12px 2px 0;font-size:14px;font-weight:600;color:var(--ok)}
 .offline{margin-top:14px;padding:10px 14px;border-radius:10px;background:var(--gold-soft);font-size:14px}
 .psum{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:16px;margin-top:16px}
 .psum .two{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--rule);margin-top:14px;padding-top:12px}
@@ -317,6 +318,8 @@ body.nosample .morebtn{display:none}
 <script src="/app/units.js"></script>
 <script src="/app/core.js"></script>
 <script src="/app/metrics.js"></script>
+<script src="/app/push.js"></script>
+<script type="module">import * as R from "/app/report.mjs";window.ASReport=R;if(typeof tab!=="undefined"&&tab==="parent"&&PARENT)render();</script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 </head>
 <body>
@@ -563,7 +566,7 @@ function boot(u){   // one boot per user, even if both getSession and onAuthStat
     try{const k="as-sat-visits:"+u.id;localStorage.setItem(k,String((+localStorage.getItem(k)||0)+1))}catch(e){}
     await Promise.all([loadProgress(),loadEnt()]);lastRefresh=Date.now();
     FRESH=!ENG.history().some(e=>e.kind==="answer"||e.kind==="migrated");
-    await checkGuarantee();READY=true;render()})();
+    await checkGuarantee();READY=true;render();syncPush().catch(()=>{})})();
   return booting}
 function signedOut(){mt("setUser",null);TOKEN=null;USER=null;ENG=null;PROFILE=null;LOADED=false;booting=null;bootedFor=null;PARENT=false;S=null;tab="today";READY=true;render()}
 (async()=>{
@@ -931,16 +934,54 @@ function installGuide(){
     [IC.plus,"Tap Add to Home screen","In Samsung Internet: Add page to, then Home screen. Some browsers call it Install app."],
     [IC.app,"Tap Add","The A's SAT icon appears on your home screen."]];
   return `<ol class="guide">${steps.map((x,n)=>`<li><span class="gi">${x[0]}</span><span class="gt"><b>${n+1}. ${x[1]}</b><span>${x[2]}</span></span></li>`).join("")}</ol>`}
+/* daily reminder (Phase 3): one time, saved to the account, used by phone notifications and the calendar feed */
+const remindTime=()=>(PROFILE&&/^\d\d:\d\d$/.test(PROFILE.remind_time||"")?PROFILE.remind_time:HABIT.time)||"20:00";
+const pushKey=()=>"as-sat-push:"+(USER&&USER.id);
+function pushWanted(){try{return localStorage.getItem(pushKey())==="on"}catch(e){return false}}
+function pushEnv(){return{ua:navigator.userAgent,platform:navigator.platform,maxTouchPoints:navigator.maxTouchPoints||0,standalone:isStandalone(),
+  hasSW:"serviceWorker" in navigator,hasPush:"PushManager" in window,hasNotification:"Notification" in window}}
+// on | off | blocked | install | unsupported
+function pushStatus(){if(DEMO||!CFG.vapidPublicKey||!window.ASPush)return "unsupported";const s=ASPush.support(pushEnv());if(s!=="ok")return s;
+  if(Notification.permission==="denied")return "blocked";return pushWanted()&&Notification.permission==="granted"?"on":"off"}
+async function syncPush(){   // keeps this browser's subscription on the server; renews it if it expired or the key changed
+  if(pushStatus()!=="on")return;
+  const reg=await navigator.serviceWorker.register("/sw.js");await navigator.serviceWorker.ready;
+  let sub=await reg.pushManager.getSubscription();const key=ASPush.keyBytes(CFG.vapidPublicKey);
+  if(sub&&sub.options&&sub.options.applicationServerKey){const a=new Uint8Array(sub.options.applicationServerKey);if(a.length!==key.length||a.some((x,i)=>x!==key[i])){await sub.unsubscribe();sub=null}}
+  if(ASPush.plan({wanted:true,permission:Notification.permission,hasSub:!!sub})==="subscribe")sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:key});
+  if(!sub)return;const j=sub.toJSON();
+  await sb.from("push_subscriptions").upsert({user_id:USER.id,endpoint:j.endpoint,p256dh:j.keys.p256dh,auth:j.keys.auth,user_agent:navigator.userAgent.slice(0,300),last_seen_at:new Date().toISOString()},{onConflict:"endpoint"})}
+async function pushOn(){   // only ever called from a button tap
+  try{const perm=await Notification.requestPermission();
+    if(perm==="granted"){try{localStorage.setItem(pushKey(),"on")}catch(e){}await syncPush();
+      if(PROFILE&&!PROFILE.push_reminder){PROFILE.push_reminder=true;sb.from("profiles").update({push_reminder:true}).eq("user_id",USER.id).then(()=>{},()=>{})}}
+  }catch(e){mt("track","error_view",{where:"push_on"})}render()}
+async function pushOff(keepRender){try{localStorage.removeItem(pushKey())}catch(e){}
+  try{const reg="serviceWorker" in navigator&&await navigator.serviceWorker.getRegistration();const sub=reg&&await reg.pushManager.getSubscription();
+    if(sub){await sb.from("push_subscriptions").delete().eq("endpoint",sub.endpoint);await sub.unsubscribe()}}catch(e){}
+  if(!keepRender)render()}
+async function saveRemindTime(v){if(!/^\d\d:\d\d$/.test(v))return;HABIT.time=v;saveHabit();if(PROFILE)PROFILE.remind_time=v;
+  if(!DEMO&&USER)try{await sb.from("profiles").update({remind_time:v,updated_at:new Date().toISOString()}).eq("user_id",USER.id)}catch(e){}}
+function reminderRowsHTML(){const rt=remindTime(),st=pushStatus(),tok=PROFILE&&PROFILE.cal_token;
+  const pushLine={on:`On. A reminder at ${fmtTime(rt)} on days you haven't studied yet.`,off:`A reminder on this phone at ${fmtTime(rt)} on days you haven't studied yet.`,
+    install:"On iPhone and iPad, add the app to your Home Screen first (above). Then open it from there and turn on notifications here.",
+    blocked:"Notifications are blocked for this site. Allow them in your browser settings, then come back here."}[st];
+  const pushCtl=st==="on"?`<button class="btn ghost" data-push-off>Turn off</button>`:st==="off"?`<button class="btn" data-push-on>Turn on notifications</button>`:"";
+  const webcal=tok?"webcal://"+location.host+"/cal/"+tok+".ics":"";
+  return `<div class="hrow"><div><b>Daily reminder time</b><span>Used for phone notifications and your calendar.</span></div>
+      <div class="hctl"><input type="time" id="remTime" value="${rt}" aria-label="Reminder time"></div></div>
+    ${st==="unsupported"?"":`<div class="hrow"><div><b>Phone notification</b><span>${pushLine}</span></div>${pushCtl}</div>`}
+    ${webcal?`<div class="hrow"><div><b>Calendar</b><span>Subscribe once. When you change the time here, your calendar follows by itself (Google Calendar can take up to a day).</span></div>
+      <div class="hctl"><a class="btn ghost" data-cal href="${esc(webcal)}">iPhone / Mac</a><a class="btn ghost" data-cal href="${esc("https://calendar.google.com/calendar/r?cid="+encodeURIComponent(webcal))}" target="_blank" rel="noopener">Google Calendar</a></div></div>`:""}`}
 function habitHTML(){
-  if(HABIT.hide)return `<section class="habit"><div class="row"><h2 style="margin:0">Make it a habit</h2><button class="linkbtn" data-habit-show aria-expanded="false">Show</button></div>
-    <p class="small muted" style="margin:6px 0 0">Add to your home screen and set a daily reminder.</p></section>`;
+  if(HABIT.hide)return `<section class="habit"><div class="row"><h2 style="margin:0">Reminders</h2><button class="linkbtn" data-habit-show aria-expanded="false">Show</button></div>
+    <p class="small muted" style="margin:6px 0 0">Home screen, phone notification and calendar.</p></section>`;
   const inst=isStandalone()?`<p class="small muted" style="margin:0">Done. You opened this from your home screen.</p>`
     :installEvt?`<button class="btn ghost" data-install>Add to Home Screen</button>`
     :installGuide();
-  return `<section class="habit"><div class="row"><h2 style="margin:0">Make it a habit</h2><button class="linkbtn" data-habit-hide aria-expanded="true">Hide</button></div>
+  return `<section class="habit"><div class="row"><h2 style="margin:0">Reminders</h2><button class="linkbtn" data-habit-hide aria-expanded="true">Hide</button></div>
     <div class="hrow"><div><b>Home screen</b><span>Open A's SAT Words with one tap, like an app.</span></div>${inst}</div>
-    <div class="hrow"><div><b>Daily reminder</b><span>${HABIT.set?`Added to your calendar for ${fmtTime(HABIT.time)}. Change the time and add it again to move it.`:`A calendar alert at the time you choose, every day for ${REMIND_DAYS} days.`}</span></div>
-      <div class="hctl"><input type="time" id="remTime" value="${HABIT.time}" aria-label="Reminder time"><a class="btn ghost" data-gcal href="${esc(reminderGoogle())}" target="_blank" rel="noopener">Google Calendar</a><a class="btn ghost" data-ics href="${esc(reminderFile())}">Apple / other</a></div></div></section>`}
+    ${reminderRowsHTML()}</section>`}
 function testReadyHTML(){ // the first unit whose words are all learned but whose test is not passed yet
   const track=state.settings.track,us=unitsOf();
   for(let n=0;n<us.length;n++){if(!paid()&&n*UNIT>=FREE_WORDS)break;const st=unitState(track,n);
@@ -948,6 +989,13 @@ function testReadyHTML(){ // the first unit whose words are all learned but whos
       <p class="small" style="margin:4px 0 0">You learned all 10 words. Ten quick questions to lock them in and earn your stars.</p>
       <div class="starkey" aria-label="Stars: 8 of 10 earns one, 9 earns two, 10 earns three"><span>8/10 <b>★</b></span><span>9/10 <b>★★</b></span><span>10/10 <b>★★★</b></span></div><button class="btn wide" data-unittest="${n}" style="margin-top:12px">Take the Unit ${n+1} test</button></section>`}
   return ""}
+function todayMilestone(){if(!ENG)return "";const t=dayNum(),today=dayKey(t),st=streak(),days=logDays();
+  const u=ENG.history().filter(e=>e.kind==="unit_test"&&e.day===today&&e.data&&e.data.stars>0).pop();
+  if(u)return `Unit ${(+u.data.unit||0)+1} test passed today.`;
+  if(days.has(t)&&[3,7,14,30,50,100].includes(st))return `${st}-day streak.`;
+  const before=ASCore.createEngine({tz:tz(),units:window.AS_UNITS,events:ENG.history().filter(e=>e.day<today)}).counts(ALLW),now=ENG.counts(ALLW);
+  const a=before.review+before.mastered,b=now.review+now.mastered,m=[50,100,175,250,350].find(x=>a<x&&b>=x);
+  return m?`${m} words learned.`:""}
 function renderToday(){
   if(FRESH)mt("milestone","home_view",{},true);setTimeout(maybeSurvey,0);
   const due=dueList().length,nw=newList().length,L=tl();
@@ -973,6 +1021,7 @@ function renderToday(){
       ${remain===0?(trialDone()?"":`<button class="btn ghost wide" id="more">Learn 5 bonus words</button>`):`<button class="btn start" id="go">${done?"Continue":"Start"}</button>`}
       ${trialLine}
     </section>
+    ${(()=>{const ms=todayMilestone();return ms?`<p class="milestone"><span aria-hidden="true">✓</span> ${ms}</p>`:""})()}
     ${!paid()&&trialDone()?unlockCard("You finished the free trial","You learned all 30 trial words. Keep going with the full 350-word program; your progress carries over."):""}
     ${testReadyHTML()}
     <section class="overall" aria-label="Overall progress">
@@ -1009,7 +1058,7 @@ function renderSettings(){
   wireAccount();
 }
 function wireAccount(){
-  const so=document.getElementById("signOut");if(so)so.onclick=async()=>{await pushEvents();await mt("flush");await sb.auth.signOut()};
+  const so=document.getElementById("signOut");if(so)so.onclick=async()=>{await pushEvents();await mt("flush");await pushOff(true);await sb.auth.signOut()};
   const tzs=document.getElementById("tzSel");if(tzs)tzs.onchange=async()=>{if(!ASCore.validTz(tzs.value))return;PROFILE.timezone=tzs.value;
     if(!DEMO)try{await sb.from("profiles").update({timezone:tzs.value,updated_at:new Date().toISOString()}).eq("user_id",USER.id)}catch(e){}
     buildEngine(ENG.history());render()};
@@ -1137,7 +1186,9 @@ function wireReports(){
 }
 function renderParent(){
   const L=tl(),today=studied(L),st=streak(),wk=weekStats(),c=counts(),missed=missedTop(3);
-  const coach=wk.days>=5?`${wk.days} study days this week. Tell ${esc(nm())} you noticed.`:wk.days>=1?`${wk.days} study day${wk.days===1?"":"s"} so far this week. A short session today keeps the streak going.`:"No study yet this week. Five minutes today is enough to start.";
+  // same rule-based phrases as the weekly email, in the language the parent chose for reports
+  const coach=window.ASReport?esc(ASReport.coachLine({studyDays:wk.days},(PROFILE&&PROFILE.report_lang)||"en",state.settings.name||ASReport.T[(PROFILE&&PROFILE.report_lang)||"en"].student,dayNum()))
+    :(wk.days>=1?`${wk.days} study day${wk.days===1?"":"s"} this week.`:"No study yet this week.");
   app.innerHTML=`<div class="row" style="margin-top:22px"><h1 style="margin:0">${esc(nm())} · this week</h1><button class="btn ghost" id="exitP" style="min-height:40px;padding:6px 12px;font-size:14px">Exit</button></div>
     <section class="psum" aria-label="This week">
       <div class="row"><b>Study days</b><b>${wk.days} of 7</b></div>
@@ -1224,14 +1275,16 @@ function goTab(t){if(t!==tab){mt("tabChange",t);try{history.pushState({tab:t},""
 document.querySelectorAll(".tabbar button").forEach(b=>b.onclick=()=>{if(S&&b.dataset.tab!=="today")S=null;goTab(b.dataset.tab)});
 try{history.replaceState({tab:"today"},"")}catch(e){}
 window.addEventListener("popstate",e=>{const t=e.state&&e.state.tab;if(!t||!USER)return;mt("track","back_nav",{from:tab,to:t});tab=t;render();window.scrollTo(0,0)});
-app.addEventListener("change",e=>{if(e.target.id==="remTime"){HABIT.time=e.target.value||"20:00";HABIT.set=false;saveHabit();render()}});
+app.addEventListener("change",e=>{if(e.target.id==="remTime"){saveRemindTime(e.target.value||"20:00").then(render)}});
 app.addEventListener("click",e=>{
   if(e.target.closest("[data-install]")){if(installEvt){const ev=installEvt;installEvt=null;ev.prompt();Promise.resolve(ev.userChoice).finally(()=>{if(onToday())render()})}return}
   const ut=e.target.closest("[data-unittest]");if(ut){startBoss(state.settings.track,+ut.dataset.unittest);return}
   if(e.target.closest("[data-promo-clear]")){PROMO=null;try{localStorage.removeItem(PROMO_KEY)}catch(x){}render();return}
   if(e.target.closest("[data-habit-hide]")){HABIT.hide=true;saveHabit();render();return}
   if(e.target.closest("[data-habit-show]")){HABIT.hide=false;saveHabit();render();return}
-  if(e.target.closest("[data-ics],[data-gcal]")){HABIT.set=true;saveHabit();setTimeout(()=>{if(onToday())render()},600);return}   // the links themselves open the calendar
+  if(e.target.closest("[data-push-on]")){pushOn();return}
+  if(e.target.closest("[data-push-off]")){pushOff();return}
+  if(e.target.closest("[data-cal]")){HABIT.set=true;saveHabit();return}   // the link itself opens the calendar
   const tg=e.target.closest("[data-tab-go]");if(tg){goTab(tg.dataset.tabGo);return}
   const pu=e.target.closest("[data-parent-unlock]");if(pu){goTab("parent");return}const bu=e.target.closest("[data-buy]");if(bu){buy(bu.dataset.buy);return}const s=e.target.closest("[data-say]");if(s){e.stopPropagation();speak(s.dataset.say);return}const m=e.target.closest("[data-morebtn]");if(m){e.stopPropagation();moreExamples(+m.dataset.morebtn,m.closest(".more"))}});
 render();

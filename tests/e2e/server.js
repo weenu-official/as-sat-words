@@ -6,7 +6,7 @@ const port = +(process.argv[2] || process.env.E2E_PORT || 4173);
 const dir = path.join(__dirname, ".harness");
 fs.rmSync(dir, { recursive: true, force: true });
 execFileSync(process.execPath, [path.join(__dirname, "../browser/build-harness.js"), dir], { stdio: "inherit" });
-const types = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".json": "application/json", ".png": "image/png" };
+const types = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".mjs": "text/javascript; charset=utf-8", ".json": "application/json", ".png": "image/png" };
 http.createServer((req, res) => {
   let p = decodeURIComponent(new URL(req.url, "http://x").pathname);
   if (p.endsWith("/")) p += "index.html";

@@ -78,10 +78,12 @@ async function load(){
   if(error){if(/not authorized/i.test(error.message)){out.replaceChildren(el("p",{class:"err"},"This account is not an admin."),el("button",{id:"so"},"Sign out"));
       document.getElementById("so").onclick=async()=>{await sb.auth.signOut();signIn()};return}
     out.replaceChildren(el("p",{class:"err"},"Couldn't load: "+error.message));return}
-  render(data);
+  const ch=await sb.rpc("admin_channels",{p_days:+document.getElementById("days").value});
+  render(data,ch.error?null:ch.data);
 }
 
-function render(d){
+const SRC={email_weekly:"Weekly report email",email_daily:"Daily summary email",push_reminder:"Phone reminder",calendar:"Calendar event"};
+function render(d,ch){
   const f=d.funnel||[],top=Math.max(1,...f.map(x=>x.devices));
   const fs=d.first_study||{},se=d.sessions||{},sv=d.survey||{};
   const parts=[];
@@ -115,6 +117,11 @@ function render(d){
   if((sv.comments||[]).length){parts.push(el("h2",null,"Survey comments"));
     parts.push(table(["When","Answer","Comment"],sv.comments.map(x=>[new Date(x.at).toLocaleDateString(),x.choice?CHOICE[x.choice]:"–",x.text])))}
 
+  if(ch){parts.push(el("h2",null,"Notifications"));
+    parts.push(el("p",{class:"small muted"},"Reports on: weekly "+num(ch.reports_on&&ch.reports_on.weekly)+", daily "+num(ch.reports_on&&ch.reports_on.daily)+" · phones with notifications: "+num(ch.push_devices)));
+    parts.push(table(["Channel","Kind","Status","Count"],(ch.sent||[]).map(x=>[x.channel,x.kind,x.status,x.count])));
+    parts.push(el("h2",null,"Visits from notifications"));
+    parts.push(table(["From","Opens","Devices","Started studying within 2 h"],(ch.opened||[]).map(x=>[SRC[x.src]||x.src,x.opens,x.devices,x.studied])))}
   parts.push(el("h2",null,"By day (New York time)"));
   parts.push(table(["Day","Devices opening the app","Accounts studying"],(d.daily||[]).slice().reverse().map(x=>[x.day,x.devices,x.studying])));
   parts.push(el("p",{class:"note"},"Since "+new Date(d.since).toLocaleString()+"."));

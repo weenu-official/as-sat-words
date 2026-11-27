@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
-import { due, localParts, recipient, langOf, stats, render, coachLine, T, LANGS } from "../supabase/functions/_shared/report.mjs";
+import { due, reminderDue, localParts, recipient, langOf, stats, render, coachLine, T, LANGS } from "../supabase/functions/_shared/report.mjs";
 const require = createRequire(import.meta.url);
 const C = require("../public/app/core.js");
 const W = Array.from({ length: 30 }, (_, i) => "w" + String(i + 1).padStart(2, "0"));
@@ -72,6 +72,11 @@ test("R6 the coaching line follows the week and is written in the parent's langu
   assert.match(coachLine({ studyDays: 3 }, "ko", "민지"), /3일/);
 });
 
+test("R7b Korean phrases never put a particle right after the name (이/가, 은/는, 을/를, 와/과 depend on the name)", () => {
+  Object.values(T.ko.coach).flat().forEach(ph => assert.ok(!/\{n\}(이|가|은|는|을|를|와|과)/.test(ph), ph));
+  [T.ko.weeklySubject, T.ko.dailySubject, T.ko.weekTitle, T.ko.dailyTitle].forEach(ph => assert.ok(!/\{n\}(이|가|은|는|을|를|와|과)/.test(ph), ph));
+});
+
 test("R7 every language has every phrase", () => {
   const keys = o => Object.keys(o).sort();
   LANGS.forEach(l => { assert.deepEqual(keys(T[l]), keys(T.en), l);
@@ -109,6 +114,17 @@ test("R10 daily summary: today's numbers only", () => {
 });
 
 test("R11 local time parts follow the zone (DST-safe through Intl)", () => {
-  assert.deepEqual(localParts(at("2026-12-04T22:00:00Z"), "America/New_York"), { day: "2026-12-04", weekday: 5, hour: 17 });
-  assert.deepEqual(localParts(at("2026-07-03T21:00:00Z"), "America/New_York"), { day: "2026-07-03", weekday: 5, hour: 17 }, "summer time");
+  assert.deepEqual(localParts(at("2026-12-04T22:00:00Z"), "America/New_York"), { day: "2026-12-04", weekday: 5, hour: 17, minute: 0 });
+  assert.deepEqual(localParts(at("2026-07-03T21:00:00Z"), "America/New_York"), { day: "2026-07-03", weekday: 5, hour: 17, minute: 0 }, "summer time");
+});
+
+test("R12 push reminder: at the chosen local time, once a day, skipped when the student already studied", () => {
+  const p = { push_reminder: true, remind_time: "20:30", timezone: "America/Los_Angeles" };
+  assert.equal(reminderDue(p, at("2026-12-02T04:29:00Z"), false), null, "20:29 LA");
+  assert.deepEqual(reminderDue(p, at("2026-12-02T04:30:00Z"), false), { kind: "reminder", period: "R2026-12-01", day: "2026-12-01" });
+  assert.equal(reminderDue(p, at("2026-12-02T06:00:00Z"), false).period, "R2026-12-01", "22:00: still inside the 2-hour window");
+  assert.equal(reminderDue(p, at("2026-12-02T06:31:00Z"), false), null, "22:31: window closed");
+  assert.equal(reminderDue(p, at("2026-12-02T04:45:00Z"), true), null, "already studied today");
+  assert.equal(reminderDue({ ...p, push_reminder: false }, at("2026-12-02T04:45:00Z"), false), null, "turned off");
+  assert.equal(reminderDue({ ...p, timezone: "Asia/Seoul" }, at("2026-12-01T11:30:00Z"), false).period, "R2026-12-01", "20:30 in Seoul");
 });

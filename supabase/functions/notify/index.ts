@@ -6,7 +6,8 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
 import "../_shared/core.js";
 import "../_shared/units.js";
-import { due, recipient, langOf, stats, render } from "../_shared/report.mjs";
+import { due, reminderDue, localParts, PUSH_TEXT, recipient, langOf, stats, render } from "../_shared/report.mjs";
+import webpush from "npm:web-push@3.6.7";
 
 const C = (globalThis as any).ASCore;
 const UNITS: string[][] = (globalThis as any).AS_UNITS;
@@ -15,6 +16,8 @@ const admin = createClient(URL_, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 const anon = Deno.env.get("SUPABASE_ANON_KEY")!;
 const RESEND = Deno.env.get("RESEND_API_KEY") || "";
 const FROM = "A's SAT Words <asat@weenu.com>";
+const VPUB = Deno.env.get("VAPID_PUBLIC_KEY") || "", VPRIV = Deno.env.get("VAPID_PRIVATE_KEY") || "";
+if (VPUB && VPRIV) webpush.setVapidDetails("mailto:asat@weenu.com", VPUB, VPRIV);
 const SITE = "https://sat.weenu.com";
 const cors = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type" };
 const json = (b: unknown, s = 200) => new Response(JSON.stringify(b), { status: s, headers: { ...cors, "Content-Type": "application/json" } });
@@ -95,6 +98,38 @@ Deno.serve(async (req) => {
     for (const d of due(p, now)) {
       const r = await sendOne(p, d.kind, d.day, d.period);
       const k = r.startsWith("failed") ? "failed" : r; result[k] = (result[k] || 0) + 1;
+    }
+  }
+  // phone reminders: families with a push subscription, at their reminder time, only if not studied yet today
+  if (VPUB && VPRIV) {
+    const { data: subs } = await admin.from("push_subscriptions").select("id,user_id,endpoint,p256dh,auth");
+    const byUser = new Map<string, any[]>();
+    (subs ?? []).forEach(s => { if (!byUser.has(s.user_id)) byUser.set(s.user_id, []); byUser.get(s.user_id)!.push(s); });
+    if (byUser.size) {
+      const { data: profs } = await admin.from("profiles").select("user_id,timezone,remind_time,push_reminder").in("user_id", [...byUser.keys()]);
+      for (const p of profs ?? []) {
+        const day = localParts(now, p.timezone || "UTC").day;
+        const { count } = await admin.from("learning_events").select("id", { count: "exact", head: true })
+          .eq("user_id", p.user_id).eq("local_day", day).in("kind", ["answer", "seen", "claim_known"]);
+        const d = reminderDue(p, now, (count ?? 0) > 0);
+        if (!d) continue;
+        const { error: claim } = await admin.from("notification_log").insert({ user_id: p.user_id, channel: "push", kind: "reminder", period: d.period });
+        if (claim) continue;   // already sent today
+        let ok = 0, lastErr = "";
+        for (const s of byUser.get(p.user_id)!) {
+          try {
+            await webpush.sendNotification({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } },
+              JSON.stringify({ ...PUSH_TEXT, url: "/app/?src=push_reminder", tag: "reminder" }), { TTL: 3 * 3600 });
+            ok++; await admin.from("push_subscriptions").update({ last_ok_at: new Date().toISOString() }).eq("id", s.id);
+          } catch (e: any) {
+            lastErr = String(e?.statusCode || e?.message || e).slice(0, 200);
+            if (e?.statusCode === 404 || e?.statusCode === 410) await admin.from("push_subscriptions").delete().eq("id", s.id);   // gone for good
+          }
+        }
+        await admin.from("notification_log").update(ok ? { status: "sent", sent_at: new Date().toISOString() } : { status: "failed", error: lastErr })
+          .eq("user_id", p.user_id).eq("channel", "push").eq("kind", "reminder").eq("period", d.period);
+        result[ok ? "push_sent" : "push_failed"] = (result[ok ? "push_sent" : "push_failed"] || 0) + 1;
+      }
     }
   }
   console.log("notify run", JSON.stringify({ checked: list?.length ?? 0, ...result }));

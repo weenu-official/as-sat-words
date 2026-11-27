@@ -9,3 +9,6 @@ for (const f of ["core.js", "units.js"]) {
   copyFileSync(path.join(root, "public/app", f), path.join(root, "supabase/functions/_shared", f));
   console.log("copied", f);
 }
+// the parent phrases (coaching line) are shown in the app too, in the parent's language
+copyFileSync(path.join(root, "supabase/functions/_shared/report.mjs"), path.join(root, "public/app/report.mjs"));
+console.log("copied report.mjs to public/app");

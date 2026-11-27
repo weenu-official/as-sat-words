@@ -4,6 +4,9 @@ window.AS_CONFIG = {
   supabaseAnonKey: "sb_publishable_uSjRP0MfZAMjJq12fYo_7g_3nVjldnz", // publishable (public) key
 
   // product measurement (screens, first-run steps, survey). Turn on only after the privacy policy update is posted.
+  // web push (VAPID) public key; the private key is a Supabase secret. Empty = phone notifications hidden.
+  vapidPublicKey: "",
+
   metricsEnabled: true,
   metricsFrom: "2026-12-05T00:00:00+09:00",   // privacy policy update takes effect; nothing is recorded before this
 

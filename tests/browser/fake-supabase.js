@@ -29,6 +29,7 @@
           else if (st.op === "upsert") rows[i] = Object.assign({}, rows[i], r); });
         save(db); return { data: st.single ? list[0] : list, error: null };
       }
+      if (st.op === "delete") { db[table] = rows.filter(r => !match(r)); save(db); return { data: null, error: null }; }
       if (st.op === "update") { rows.forEach(r => { if (match(r)) Object.assign(r, st.payload); }); save(db); return { data: null, error: null }; }
     };
     const b = {
@@ -37,6 +38,7 @@
       upsert(p, o) { st.op = "upsert"; st.payload = p; st.opts = o || {}; return b; },
       insert(p) { st.op = "insert"; st.payload = p; return b; },
       update(p) { st.op = "update"; st.payload = p; return b; },
+      delete() { st.op = "delete"; return b; },
       then(res, rej) { return run().then(res, rej); },
     };
     return b;

@@ -10,10 +10,10 @@ const DAY = 864e5;
 
 /* ---------------------------------------------------------------- time in the family's zone */
 export function localParts(now, tz) {
-  const f = new Intl.DateTimeFormat("en-US", { timeZone: tz || "UTC", hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", weekday: "short" });
+  const f = new Intl.DateTimeFormat("en-US", { timeZone: tz || "UTC", hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", weekday: "short" });
   const p = {}; f.formatToParts(new Date(now)).forEach(x => { p[x.type] = x.value; });
   const wd = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(p.weekday);
-  return { day: `${p.year}-${p.month}-${p.day}`, weekday: wd, hour: +p.hour % 24 };
+  return { day: `${p.year}-${p.month}-${p.day}`, weekday: wd, hour: +p.hour % 24, minute: +p.minute };
 }
 const addDays = (day, n) => new Date(Date.parse(day + "T00:00:00Z") + n * DAY).toISOString().slice(0, 10);
 
@@ -29,6 +29,15 @@ export function due(profile, now) {
   if (profile.daily_summary && t.hour >= DAILY.hour && t.hour < Math.min(24, DAILY.hour + CATCH_UP_HOURS)) out.push({ kind: "daily", period: "D" + t.day, day: t.day });
   return out;
 }
+
+// daily study reminder (web push): at the chosen local time, within 2 hours, once a day, only if not studied yet today
+export function reminderDue(profile, now, studiedToday) {
+  if (!profile.push_reminder || studiedToday) return null;
+  const m = /^([01]\d|2[0-3]):([0-5]\d)$/.exec(profile.remind_time || "20:00"); if (!m) return null;
+  const t = localParts(now, profile.timezone || "UTC"), at = +m[1] * 60 + +m[2], cur = t.hour * 60 + t.minute;
+  return cur >= at && cur < at + 120 ? { kind: "reminder", period: "R" + t.day, day: t.day } : null;
+}
+export const PUSH_TEXT = { title: "A's SAT Words", body: "Today's words are ready. 5 minutes counts." };
 
 export const recipient = (profile, accountEmail) => {
   const e = (profile.report_email || "").trim();
@@ -118,10 +127,10 @@ export const T = {
     tag: "Your Saturday Boost, A's SAT",
     weekdays: ["일", "월", "화", "수", "목", "금", "토"],
     coach: {
-      zero: ["이번 주는 아직 학습 기록이 없어요. 내일 아침 5분으로 {n}의 다시 시작을 응원해 주세요.", "조용한 한 주였어요. 내일 5분 학습할 시간을 {n}와 함께 정해 보세요."],
-      low: ["이번 주 {d}일 공부했어요. 내일 짧게 한 번 더 하면 흐름이 이어져요.", "{n}가 이번 주에 시작했어요. 토요일에 한 번 더 해 보자고 말해 주세요."],
-      mid: ["이번 주 {d}일 공부했어요. 가장 어려웠던 단어가 뭐였는지 {n}에게 물어봐 주세요.", "좋은 한 주예요({d}일). 저녁 식사 때 새 단어 하나를 써 보자고 해 보세요."],
-      high: ["이번 주 {d}일 공부했어요. 점수보다 꾸준함을 알아봐 주셨다고 {n}에게 말해 주세요.", "{n}가 {d}일이나 공부했어요. 이런 꾸준함이 점수를 바꿔요."],
+      zero: ["이번 주는 아직 학습 기록이 없어요. 내일 아침 5분으로 {n}의 다시 시작을 응원해 주세요.", "조용한 한 주였어요. 내일 5분 학습할 시간을 함께 정해 보세요."],
+      low: ["이번 주 {d}일 공부했어요. 내일 짧게 한 번 더 하면 흐름이 이어져요.", "이번 주에 학습을 시작했어요. 토요일에 한 번 더 해 보자고 {n}에게 말해 주세요."],
+      mid: ["이번 주 {d}일 공부했어요. 가장 어려웠던 단어가 뭐였는지 {n}에게 물어봐 주세요.", "좋은 한 주예요({d}일). 저녁 식사 때 새 단어 하나를 써 보자고 {n}에게 말해 보세요."],
+      high: ["이번 주 {d}일 공부했어요. 점수보다 꾸준함을 알아봐 주셨다고 {n}에게 말해 주세요.", "이번 주 {d}일이나 공부했어요. 이런 꾸준함이 점수를 바꿔요."],
       full: ["이번 주 하루도 빠지지 않았어요. {n}의 노력을 알아봐 주세요.", "7일 연속 학습이에요. 진짜 습관이 생겼어요. 자랑스럽다고 말해 주세요."],
     },
   },
