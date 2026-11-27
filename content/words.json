@@ -31353,15 +31353,113 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "easy to recognize because it is clearly different from others",
+     "synonyms": [
+      "characteristic",
+      "unique",
+      "recognizable",
+      "unmistakable"
+     ],
+     "antonyms": [
+      "ordinary",
+      "common",
+      "generic"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman soldiers carried shields painted with distinctive symbols, so commanders could quickly tell one legion apart from another across a crowded battlefield.",
+     "form": "distinctive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Gothic cathedrals of medieval France share a distinctive style, with pointed arches and tall stained-glass windows that set them apart from earlier churches.",
+     "form": "distinctive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Each zebra has a distinctive pattern of stripes, and researchers use these one-of-a-kind markings to identify individual animals much like human fingerprints.",
+     "form": "distinctive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Chemists recognized the gas by its distinctive smell of rotten eggs, a scent that no other substance in the sample produced.",
+     "form": "distinctive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The narrator's distinctive voice, full of odd jokes and rambling sentences, makes the novel instantly recognizable even when a reader opens it to a random page.",
+     "form": "distinctive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Every child in the little harbor town could spot the old lighthouse keeper from far away, because he always wore a distinctive red coat with shiny brass buttons.",
+     "form": "distinctive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Linguists note that many regions of the United States have distinctive accents, allowing listeners to guess where a speaker grew up after hearing only a few words.",
+     "form": "distinctive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists observed that each village in the valley wove baskets with a distinctive knot, so traders could tell exactly where every basket had been made.",
+     "form": "distinctive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "City planners hope a distinctive new bridge, shaped like a curling wave, will give the waterfront a landmark that looks unlike anything else in the region.",
+     "form": "distinctive",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Wildlife officials asked hikers to report sightings of the rare bird, which is easy to pick out thanks to its distinctive bright orange crest.",
+     "form": "distinctive",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 1,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 467,
     "zipf": 4,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "distinguere (Latin)",
+     "meaning": "to separate or mark off"
+    },
+    {
+     "part": "-ive",
+     "meaning": "having the quality of"
+    }
+   ],
+   "context": {
+    "text": "Ornithologists can identify the wood thrush even when it stays hidden in dense forest, because its flute-like song is so ______ that no other North American bird produces anything quite like it.",
+    "options": [
+     "pleasant",
+     "distinctive",
+     "quiet",
+     "frequent"
+    ],
+    "answer": 1,
+    "why": "The song can identify the bird because no other bird sounds like it, so it must be unmistakably different."
    }
   },
   {
@@ -31374,15 +31472,113 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to suggest a possible explanation that can later be tested",
+     "synonyms": [
+      "theorize",
+      "speculate",
+      "propose",
+      "posit"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians hypothesize that the ancient city was abandoned because of a long drought, though they are still searching for evidence to test that idea.",
+     "form": "hypothesize",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some scholars have hypothesized that the Silk Road spread farming techniques as well as goods, an idea they examine by comparing crops grown along its routes.",
+     "form": "hypothesized",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Before running the experiment, the students hypothesized that plants given more sunlight would grow taller, and then they measured each seedling to check.",
+     "form": "hypothesized",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers once hypothesized that an unseen planet was tugging on the orbit of Uranus, and later observations confirmed that Neptune existed.",
+     "form": "hypothesized",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the mystery novel, the young detective hypothesizes that the butler hid the key, but she refuses to accuse anyone until she finds proof.",
+     "form": "hypothesizes",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Poetry scholars often hypothesize about when an undated sonnet was written, proposing a likely year based on its themes and then checking that guess against the poet's letters.",
+     "form": "hypothesize",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Economists hypothesized that lowering bus fares would increase ridership, so the city tried the idea on three routes before changing prices everywhere.",
+     "form": "hypothesized",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The psychologist hypothesized that students remember new words better after sleeping, and she designed a study comparing morning and evening learners.",
+     "form": "hypothesized",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Engineers hypothesize that tiny cracks caused the bridge cable to weaken, and they plan to run stress tests before drawing any firm conclusions.",
+     "form": "hypothesize",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Health officials studying the outbreak hypothesized that contaminated water was the source, then collected samples from local wells to see whether they were right.",
+     "form": "hypothesized",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 477,
     "zipf": 2.5,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "hypo-",
+     "meaning": "under"
+    },
+    {
+     "part": "thesis",
+     "meaning": "a placing or proposition"
+    },
+    {
+     "part": "-ize",
+     "meaning": "to make or do"
+    }
+   ],
+   "context": {
+    "text": "Unable to observe the extinct reptile's behavior directly, the paleontologists could only ______ that it hunted in groups, basing this tentative explanation on several skeletons found together; future fossil discoveries may confirm or overturn the idea.",
+    "options": [
+     "verify",
+     "dismiss",
+     "document",
+     "hypothesize"
+    ],
+    "answer": 3,
+    "why": "The scientists offer a tentative explanation that future evidence may confirm or overturn, which is what it means to propose an untested idea."
    }
   },
   {
@@ -31395,15 +31591,112 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to emphasize something or show clearly how important it is",
+     "synonyms": [
+      "emphasize",
+      "highlight",
+      "stress"
+     ],
+     "antonyms": [
+      "downplay",
+      "minimize",
+      "understate"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The devastation of the Dust Bowl underscored the need for better farming practices, prompting the government to teach soil conservation across the Great Plains.",
+     "form": "underscored",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The sinking of the Titanic underscored how dangerous it was to sail without enough lifeboats, and new safety rules soon required room for every passenger.",
+     "form": "underscored",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The rapid spread of the flu each winter underscores the importance of vaccines, which help protect both individuals and the people around them.",
+     "form": "underscores",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Repeated failures of the early rocket tests underscored a simple lesson for engineers: even tiny errors in fuel mixtures can have enormous consequences.",
+     "form": "underscored",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The author underscores the loneliness of her main character by describing his empty kitchen, his silent phone, and the single plate he washes every night.",
+     "form": "underscores",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Shakespeare returns to images of blood throughout Macbeth, which underscores how guilt continues to haunt the characters long after their crimes.",
+     "form": "underscores",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Results from one high school's student survey underscore how much teenagers value rest, since most respondents said they would choose a later start time.",
+     "form": "underscore",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The researcher underscored her main point by repeating it three times and highlighting the key chart in bright yellow during the presentation.",
+     "form": "underscored",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The long lines at the town's only clinic underscore the community's urgent need for more health care options in its rural neighborhoods.",
+     "form": "underscore",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The mayor underscored the importance of the new recycling program by personally sorting bottles and cans at the town fair on Saturday.",
+     "form": "underscored",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 663,
     "zipf": 2.97,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "under-",
+     "meaning": "beneath"
+    },
+    {
+     "part": "score",
+     "meaning": "a line or mark cut into something"
+    }
+   ],
+   "context": {
+    "text": "The museum's new exhibit places a tiny, worn pair of children's shoes at its entrance. Curators say the display is meant to ______ the human cost of the war, drawing visitors' attention to that cost before they see anything else.",
+    "options": [
+     "minimize",
+     "question",
+     "underscore",
+     "justify"
+    ],
+    "answer": 2,
+    "why": "The display is designed to draw attention to the war's human cost first, so it is meant to emphasize that cost."
    }
   },
   {
@@ -31416,15 +31709,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "relating to general ideas rather than specific, practical details",
+     "synonyms": [
+      "abstract",
+      "theoretical"
+     ],
+     "antonyms": [
+      "concrete",
+      "practical",
+      "specific"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Early plans for a railroad across the continent were largely conceptual, existing as bold ideas and rough maps long before surveyors chose an actual route through the mountains.",
+     "form": "conceptual",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Leonardo da Vinci's flying machines remained conceptual sketches, because the materials and engines needed to build them did not exist in his time.",
+     "form": "conceptual",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Einstein's famous thought experiments were purely conceptual, relying on imagined trains and light beams rather than on any laboratory equipment.",
+     "form": "conceptual",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Before building a prototype, the engineering team spent weeks on the conceptual design, debating ideas on whiteboards without touching a single tool.",
+     "form": "conceptual",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The novel explores conceptual questions about time and memory, asking readers to wrestle with ideas rather than simply follow a fast-paced plot.",
+     "form": "conceptual",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The poet's later work is highly conceptual, focusing on abstract notions like freedom and silence instead of describing concrete scenes or people.",
+     "form": "conceptual",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Students in the economics class built a conceptual model of supply and demand, using simple diagrams to explain ideas before analyzing real market data.",
+     "form": "conceptual",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists argue that a generation is partly a conceptual category, a mental label people use to sort groups rather than a fixed biological fact.",
+     "form": "conceptual",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The architects released only a conceptual drawing of the new library, explaining that the final plans would depend on the budget and community feedback.",
+     "form": "conceptual",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many math teachers argue that conceptual understanding of fractions matters more than memorizing rules, because students who grasp the idea can solve unfamiliar problems.",
+     "form": "conceptual",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1003,
     "zipf": 3.62,
     "satSignal": "Other RW text",
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "conceptus (Latin)",
+     "meaning": "something grasped by the mind, from concipere, to take in"
+    },
+    {
+     "part": "-al",
+     "meaning": "relating to"
+    }
+   ],
+   "context": {
+    "text": "Although the committee approved the proposal, its members noted that the plan was still largely ______: it laid out broad ideas about reducing traffic but included no budget, timeline, or engineering specifications.",
+    "options": [
+     "conceptual",
+     "controversial",
+     "popular",
+     "expensive"
+    ],
+    "answer": 0,
+    "why": "The plan contains only broad ideas and lacks concrete details, so it exists mainly at the level of ideas."
    }
   },
   {
@@ -31437,15 +31826,114 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the curved path an object follows as it moves through air or space",
+     "synonyms": [
+      "path",
+      "course",
+      "arc"
+     ],
+     "antonyms": []
+    },
+    {
+     "pos": "noun",
+     "def": "the overall direction in which something develops over time",
+     "synonyms": [
+      "course",
+      "direction",
+      "trend"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval engineers studied the trajectory of stones launched by catapults, learning how to aim so each heavy missile would arc over castle walls.",
+     "form": "trajectory",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The invention of the printing press changed the trajectory of European history, steering the continent toward wider literacy and the rapid spread of new ideas.",
+     "form": "trajectory",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "Physics students measured the trajectory of a tossed ball, tracing the smooth curved path it followed from the moment it left a hand until it landed.",
+     "form": "trajectory",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Mission controllers adjusted the spacecraft's trajectory with a short engine burn, steering it onto the precise path needed to reach orbit around the moon.",
+     "form": "trajectory",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the fantasy tale, the archer held her breath and watched the arrow's trajectory as it curved high above the river and struck the distant target.",
+     "form": "trajectory",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The novel follows the trajectory of a shy farm girl who, over many years, gradually grows into a confident leader of her community.",
+     "form": "trajectory",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists study how early schooling shapes the trajectory of a person's career, influencing the direction a working life takes for decades.",
+     "form": "trajectory",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists warned that the nation's debt was on an upward trajectory, rising steadily each year with no sign of changing direction.",
+     "form": "trajectory",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "Astronomers who watch for nearby asteroids calculate each one's trajectory, tracing the curved path it will follow through space to check whether it could ever come close to Earth.",
+     "form": "trajectory",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The small startup's growth trajectory impressed investors, as the company expanded steadily from one cramped office to a dozen locations over several years.",
+     "form": "trajectory",
+     "sense": 1,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 415,
     "zipf": 3.61,
     "satSignal": "Other RW text",
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "traicere (Latin)",
+     "meaning": "to throw across"
+    }
+   ],
+   "context": {
+    "text": "After years of steady decline, the town's population changed direction when a new university campus opened nearby. Since then, its growth has followed an upward ______ that planners expect to continue for at least another decade.",
+    "options": [
+     "spike",
+     "detour",
+     "trajectory",
+     "setback"
+    ],
+    "answer": 2,
+    "why": "The passage describes the direction the town's growth has taken over time and is expected to keep following."
    }
   },
   {
@@ -31458,15 +31946,122 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to persuade or lead someone into taking an action",
+     "synonyms": [
+      "persuade",
+      "convince",
+      "prompt",
+      "coax"
+     ],
+     "antonyms": [
+      "deter",
+      "discourage",
+      "dissuade"
+     ]
+    },
+    {
+     "pos": "verb",
+     "def": "to cause a condition or effect to happen",
+     "synonyms": [
+      "cause",
+      "produce",
+      "trigger"
+     ],
+     "antonyms": [
+      "prevent",
+      "suppress"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Promises of cheap, fertile land helped induce thousands of American families to load their wagons and travel west along the Oregon Trail in the 1840s.",
+     "form": "induce",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval doctors sometimes gave patients herbs meant to induce vomiting, believing that emptying the stomach would rid the body of harmful substances.",
+     "form": "induce",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "Before a surgery, an anesthesiologist gives medicine to induce a deep sleep, so the patient feels no pain while the operation takes place.",
+     "form": "induce",
+     "sense": 1,
+     "field": "Science"
+    },
+    {
+     "text": "Shining ultraviolet light on certain minerals can induce a bright glow, which is why some rocks seem to shine purple and green in a dark museum display.",
+     "form": "induce",
+     "sense": 1,
+     "field": "Science"
+    },
+    {
+     "text": "Nothing the old captain said could induce the frightened sailors to climb the mast during the storm, so he finally scrambled up the ropes himself.",
+     "form": "induce",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The poem's slow, repeating rhythm is meant to induce a dreamy calm, as if the reader were being rocked gently in a small boat.",
+     "form": "induce",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "Economists study how small rewards, such as a discount for bringing a reusable bag, can induce shoppers to change habits they have followed for years.",
+     "form": "induce",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "In the experiment, researchers induced mild stress by asking volunteers to give a surprise speech, then measured how quickly their heart rates returned to normal.",
+     "form": "induced",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "Hoping to ease traffic downtown, the city council voted to offer free weekend bus fares to induce more residents to ride public transit for the rest of the summer.",
+     "form": "induce",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "By inducing young doctors to work in rural clinics through student loan forgiveness, the state hopes to shorten the long waits patients face in farming communities.",
+     "form": "inducing",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 385,
     "zipf": 3.56,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "inducere (Latin)",
+     "meaning": "to lead in, from in- (into) + ducere (to lead)"
+    }
+   ],
+   "context": {
+    "text": "For months, the town tried posters and lectures to get residents to recycle, with little success. Only when it began paying a small refund for each returned bottle did officials finally ______ most households to sort their trash.",
+    "options": [
+     "forbid",
+     "warn",
+     "induce",
+     "order"
+    ],
+    "answer": 2,
+    "why": "The refund is what finally persuaded households to act after other efforts failed, so the blank means to lead someone into doing something."
    }
   },
   {
@@ -31479,15 +32074,107 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to suppose something is true without having proof",
+     "synonyms": [
+      "assume",
+      "suppose",
+      "surmise"
+     ],
+     "antonyms": [
+      "doubt",
+      "question"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "When the explorer failed to return after two winters, his crew presumed he had died, though no one ever found proof of what happened to him.",
+     "form": "presumed",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many ancient Greek and medieval European scholars presumed that Earth sat motionless at the center of the universe, though a few thinkers proposed other models.",
+     "form": "presumed",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Scientists once presumed that no life could survive near deep-sea volcanic vents, but explorers later discovered crowded colonies of worms and crabs living there.",
+     "form": "presumed",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A careful researcher does not presume an experiment worked just because the results look exciting; she repeats the test to confirm it first.",
+     "form": "presume",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the story, Mara presumes the quiet new neighbor is unfriendly, but she later learns he was simply shy and had no idea how to start a conversation.",
+     "form": "presumes",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Readers of a mystery novel often presume the butler is guilty, so clever authors plant false clues that encourage that easy guess before revealing the real culprit.",
+     "form": "presume",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the American legal system, a defendant is presumed innocent, which means the prosecution must prove guilt rather than the accused having to prove innocence.",
+     "form": "presumed",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Survey designers warn against questions that presume an answer, such as asking people how much they enjoy a program they may never have used.",
+     "form": "presume",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Fact-checkers remind readers not to presume a viral photo is real, since edited images can spread widely before anyone checks where they came from.",
+     "form": "presume",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Because the storm had weakened overnight, many residents presumed the danger was over, yet officials urged them to stay indoors until the flooding stopped.",
+     "form": "presumed",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 559,
     "zipf": 3.62,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "praesumere (Latin)",
+     "meaning": "to take beforehand, from prae- (before) + sumere (to take)"
+    }
+   ],
+   "context": {
+    "text": "Many visitors to the old mansion ______ that its owners were wealthy, given the grand staircase and marble floors. Records later revealed, however, that the family had been deeply in debt and could barely afford to heat the house.",
+    "options": [
+     "verified",
+     "presumed",
+     "disputed",
+     "documented"
+    ],
+    "answer": 1,
+    "why": "Visitors drew a conclusion from appearances alone, and the records later showed it was wrong, so they supposed it without proof."
    }
   },
   {
@@ -31500,15 +32187,109 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "easy to see, notice, or understand; plainly clear",
+     "synonyms": [
+      "obvious",
+      "clear",
+      "apparent",
+      "plain"
+     ],
+     "antonyms": [
+      "hidden",
+      "obscure",
+      "unclear"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "By the winter of 1777, it was evident to the soldiers at Valley Forge that they lacked enough food, blankets, and shoes to stay healthy.",
+     "form": "evident",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The skill of ancient Roman engineers is still evident in aqueducts across Europe, their stone arches clearly visible after nearly two thousand years.",
+     "form": "evident",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The power of erosion is evident in the Grand Canyon, where layers of rock carved by the Colorado River can be seen plainly from the rim.",
+     "form": "evident",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "When the chemist added the indicator drops, a change was immediately evident: the clear liquid turned bright pink, showing that the solution was basic.",
+     "form": "evident",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "From the trembling in her voice, it was evident to everyone at the dinner table that Aunt Rosa was nervous about her big announcement.",
+     "form": "evident",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The narrator's love for his hometown is evident on every page, as he describes its dusty streets and noisy markets with obvious warmth and detail.",
+     "form": "evident",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In many classrooms, the effect of a good night's sleep is evident: students who rested well tend to focus better and answer more questions correctly.",
+     "form": "evident",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Changes in language become evident when linguists compare recordings of grandparents and teenagers from the same town, whose slang can sound strikingly different.",
+     "form": "evident",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "After weeks of heavy rain, the damage was evident throughout the valley, with flooded roads, fallen trees, and muddy water filling basements.",
+     "form": "evident",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The popularity of the new public library was evident on opening day, when a line of eager visitors stretched around the block before the doors opened.",
+     "form": "evident",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 627,
     "zipf": 3.99,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "evidens (Latin)",
+     "meaning": "clear, visible, from e- (out) + videre (to see)"
+    }
+   ],
+   "context": {
+    "text": "At first, the new fertilizer seemed to make no difference. By late summer, however, its effect was ______ to anyone walking past the field, where the treated rows of corn towered over the untreated ones.",
+    "options": [
+     "evident",
+     "doubtful",
+     "temporary",
+     "negligible"
+    ],
+    "answer": 0,
+    "why": "Anyone walking past could see the treated corn towering over the rest, so the effect had become plainly visible."
    }
   },
   {
@@ -31521,15 +32302,121 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "not easily harmed, damaged, or affected by something",
+     "synonyms": [
+      "impervious",
+      "resilient",
+      "sturdy"
+     ],
+     "antonyms": [
+      "vulnerable",
+      "susceptible"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "unwilling to accept or go along with something",
+     "synonyms": [
+      "opposed",
+      "reluctant",
+      "unwilling"
+     ],
+     "antonyms": [
+      "receptive",
+      "open",
+      "willing"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Many factory owners in the early 1900s were resistant to child labor laws, arguing that the new rules would raise costs and slow production.",
+     "form": "resistant",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "Builders of medieval castles chose thick stone walls because they were resistant to fire, unlike the wooden forts that attackers could easily burn.",
+     "form": "resistant",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "When bacteria become resistant to an antibiotic, the medicine no longer kills them, so doctors must search for new drugs to treat the infection.",
+     "form": "resistant",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Scientists have bred varieties of wheat that are resistant to drought, allowing farmers to grow healthy crops even during long, dry summers.",
+     "form": "resistant",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The stubborn old king remains resistant to every suggestion from his advisers, refusing to change his plans even as his kingdom crumbles around him.",
+     "form": "resistant",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fable, the patient turtle builds a cottage of river stones so resistant to the wind that even the fiercest winter gale cannot shake it.",
+     "form": "resistant",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Psychologists note that people are often resistant to new information that challenges their beliefs, sometimes ignoring evidence rather than changing their minds.",
+     "form": "resistant",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "Some employees were resistant to the new scheduling system at first, but they accepted it once they saw that it gave them more weekends off.",
+     "form": "resistant",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "Engineers are testing new road surfaces that are resistant to cracking, hoping to reduce the potholes that appear every spring after freezing winters.",
+     "form": "resistant",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Several neighborhoods remained resistant to the plan for a new highway, arguing at public meetings that it would bring noise and split their communities.",
+     "form": "resistant",
+     "sense": 1,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1065,
     "zipf": 3.99,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "resistere (Latin)",
+     "meaning": "to stand against, from re- (against) + sistere (to stand)"
+    }
+   ],
+   "context": {
+    "text": "Early laptops often broke when dropped, so engineers began testing sturdier casings. The newest model, wrapped in a flexible rubber shell, proved remarkably ______ to damage, surviving repeated falls onto a concrete floor without a single crack.",
+    "options": [
+     "susceptible",
+     "indifferent",
+     "resistant",
+     "accustomed"
+    ],
+    "answer": 2,
+    "why": "The laptop survived repeated falls without cracking, so it was not easily harmed by damage."
    }
   },
   {
@@ -31542,15 +32429,108 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "stated clearly and directly, leaving no room for doubt",
+     "synonyms": [
+      "clear",
+      "direct",
+      "specific",
+      "unambiguous"
+     ],
+     "antonyms": [
+      "implicit",
+      "vague"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Fifteenth Amendment made it explicit that the right to vote could not be denied because of race, though many states later found unfair ways around it.",
+     "form": "explicit",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The ancient Code of Hammurabi set out explicit rules for punishing crimes, carving each law in stone so that no one could claim confusion about it.",
+     "form": "explicit",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A lab manual must give explicit instructions, listing each step and every measurement so another scientist can repeat the experiment exactly.",
+     "form": "explicit",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The warning label was explicit: never mix bleach with ammonia, because the combination releases toxic fumes that can harm the lungs.",
+     "form": "explicit",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Before leaving, the queen gave her guards explicit orders that no one was to enter the tower, repeating the command twice so there could be no mistake.",
+     "form": "explicit",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The author never makes the hero's fear explicit; instead, readers sense it through his shaking hands and the way he avoids the dark staircase.",
+     "form": "explicit",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Researchers distinguish between explicit attitudes, which people openly state in surveys, and hidden ones that show up only in quick, unplanned reactions.",
+     "form": "explicit",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Many school districts now publish explicit grading policies, spelling out exactly how homework, tests, and projects count toward each student's final grade.",
+     "form": "explicit",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "After confusion over the old rules, the park posted explicit signs stating that dogs must stay on leashes and that visitors must carry out all trash.",
+     "form": "explicit",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Under a proposed privacy rule, apps would need explicit permission from users before collecting their location, instead of burying consent inside pages of fine print.",
+     "form": "explicit",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1072,
     "zipf": 3.96,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "explicitus (Latin)",
+     "meaning": "unfolded, from ex- (out) + plicare (to fold)"
+    }
+   ],
+   "context": {
+    "text": "The club's old handbook only hinted that members should pay dues on time, and many ignored the suggestion. The revised handbook leaves no room for doubt: it states in ______ terms that anyone more than a month late will lose voting rights.",
+    "options": [
+     "formal",
+     "polite",
+     "general",
+     "explicit"
+    ],
+    "answer": 3,
+    "why": "The revised handbook is contrasted with the old one that only hinted and is said to leave no room for doubt, so its terms are clear and direct."
    }
   },
   {
@@ -31563,15 +32543,118 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to successfully deal with or get past a difficulty",
+     "synonyms": [
+      "conquer",
+      "surmount",
+      "defeat",
+      "master"
+     ],
+     "antonyms": [
+      "succumb",
+      "yield"
+     ]
+    },
+    {
+     "pos": "verb",
+     "def": "to affect someone so strongly that they cannot act normally",
+     "synonyms": [
+      "overwhelm",
+      "overpower",
+      "engulf"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "After years of failed attempts, the engineers finally found a way to overcome the steep mountain grades that had stopped every earlier railroad from crossing the range.",
+     "form": "overcome",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Frederick Douglass learned to read in secret, determined to overcome the barriers that slavery placed between enslaved people and education.",
+     "form": "overcome",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Salmon must overcome rushing currents and waterfalls as they swim upstream to the rivers where they hatched, leaping again and again until they succeed.",
+     "form": "overcome",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A rocket must burn fuel at an enormous rate to overcome the pull of Earth's gravity, accelerating for several minutes until it reaches the speed needed to stay in orbit.",
+     "form": "overcome",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "When the soldier finally saw his mother waiting at the station, he was overcome with joy and could not say a single word as he hugged her.",
+     "form": "overcome",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, a shy girl slowly learns to overcome her fear of speaking, and by the final chapter she addresses the whole town with confidence.",
+     "form": "overcome",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Therapists often help patients overcome a fear of flying by exposing them, step by step, to airports, airplane seats, and finally a short flight.",
+     "form": "overcome",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Children who move to a new country must often overcome a language barrier, struggling with unfamiliar words until conversation gradually becomes easy for them.",
+     "form": "overcome",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Small towns with weak internet service are trying to overcome that disadvantage by building their own networks so residents can work and study from home.",
+     "form": "overcome",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Overcome by the smoke drifting from nearby wildfires, several runners stopped during the race, coughing and gasping until medics helped them to the shade.",
+     "form": "Overcome",
+     "sense": 1,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 1,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 516,
     "zipf": 4.27,
     "satSignal": "WIC answer key",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ofercuman (Old English)",
+     "meaning": "to come over; to conquer"
+    }
+   ],
+   "context": {
+    "text": "Early aviators faced a basic problem: their engines were heavy, and heavier planes needed more lift. Only when designers built lighter engines that still produced strong power did they ______ this obstacle and keep their aircraft in the air for long flights.",
+    "options": [
+     "identify",
+     "overcome",
+     "measure",
+     "ignore"
+    ],
+    "answer": 1,
+    "why": "The designers solved the weight problem by building lighter engines, so they got past the obstacle rather than merely noticing, measuring, or ignoring it."
    }
   },
   {
@@ -31584,15 +32667,112 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to say what will happen in the future, using evidence or reasoning",
+     "synonyms": [
+      "forecast",
+      "foresee",
+      "anticipate"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ancient Babylonian astronomers kept careful records of the sky for centuries, which allowed them to predict lunar eclipses with impressive accuracy.",
+     "form": "predict",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Few observers in 1900 could predict how quickly the automobile would replace the horse, since early cars were noisy, expensive, and constantly breaking down.",
+     "form": "predict",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Using the known orbit of Halley's Comet, astronomers can predict its return roughly every 75 to 76 years, long before it becomes visible in the night sky.",
+     "form": "predict",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Meteorologists feed temperature, wind, and pressure readings into computer models to predict whether a storm will strengthen or fade over the next several days.",
+     "form": "predict",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The old fisherman claimed he could predict a storm simply by watching the gulls, and the village laughed until the sky darkened exactly as he said.",
+     "form": "predict",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, no one could have predicted that the quiet clerk would one day lead the rebellion, because he had never shown the slightest interest in politics.",
+     "form": "predicted",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Economists try to predict how families will respond when prices rise, estimating whether they will cut spending, choose cheaper goods, or simply buy less.",
+     "form": "predict",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Chess players who study an opponent's earlier games can often predict which openings that player will choose, giving them time to prepare a strong response.",
+     "form": "predict",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "City planners predict that the new subway line will ease traffic downtown, expecting many commuters to leave their cars at home once the trains begin running.",
+     "form": "predict",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Farmers now use satellite images to predict which fields will need water first, allowing them to plan irrigation before crops begin to show signs of stress.",
+     "form": "predict",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 1,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 578,
     "zipf": 4.08,
     "satSignal": "WIC answer key",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "praedicere (Latin)",
+     "meaning": "to foretell, say beforehand"
+    },
+    {
+     "part": "prae- (Latin)",
+     "meaning": "before"
+    },
+    {
+     "part": "dicere (Latin)",
+     "meaning": "to say"
+    }
+   ],
+   "context": {
+    "text": "Before launching the new bus route, the transit agency studied ridership on similar routes for two years. Using those patterns, its analysts were able to ______ how many passengers would board at each stop during the first month, and their estimates proved close.",
+    "options": [
+     "explain",
+     "report",
+     "count",
+     "predict"
+    ],
+    "answer": 3,
+    "why": "The analysts worked before the route opened and produced estimates from past patterns, so they were forecasting future ridership, not counting or reporting it."
    }
   },
   {
@@ -31605,15 +32785,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to stay alive or support oneself, especially with very limited food, money, or other resources",
+     "synonyms": [
+      "survive",
+      "endure",
+      "manage"
+     ],
+     "antonyms": [
+      "perish",
+      "thrive"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the long siege, the city's defenders were forced to subsist on stale bread and rainwater, rationing every crumb until help finally arrived.",
+     "form": "subsist",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many early settlers in harsh regions had to subsist by hunting, fishing, and gathering wild plants, since farming alone could not feed their families.",
+     "form": "subsist",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In Chile's Atacama Desert, some air plants subsist almost entirely on moisture from coastal fog, absorbing tiny droplets through their leaves where rain rarely falls.",
+     "form": "subsist",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Some animals near deep-sea hydrothermal vents subsist on bacteria that draw energy from chemicals rather than sunlight, surviving where photosynthesis is impossible.",
+     "form": "subsist",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "After losing his fortune, the once-wealthy merchant in the novel had to subsist on whatever odd jobs he could find, sleeping in a cold rented attic.",
+     "form": "subsist",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The stranded sailors in the tale subsisted for weeks on coconuts and shellfish, growing thinner each day as they scanned the horizon for ships.",
+     "form": "subsisted",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Economists describe households that subsist on a single small income as highly vulnerable, since one unexpected bill can push them into serious debt.",
+     "form": "subsist",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "In some rural areas, families still subsist largely on what they grow themselves, selling only small surpluses at local markets for cash.",
+     "form": "subsist",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Volunteers at the shelter worry about elderly residents who subsist on tiny pensions, choosing each month between paying for heat and buying groceries.",
+     "form": "subsist",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "During the long strike, many workers had to subsist on savings and help from neighbors, cutting every expense until a new contract was finally signed.",
+     "form": "subsist",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 582,
     "zipf": 2.55,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "subsistere (Latin)",
+     "meaning": "to stand firm, hold out"
+    },
+    {
+     "part": "sub- (Latin)",
+     "meaning": "under"
+    },
+    {
+     "part": "sistere (Latin)",
+     "meaning": "to stand, cause to stand"
+    }
+   ],
+   "context": {
+    "text": "The expedition's supply plane was delayed by blizzards for three weeks. With most of their food gone, the researchers had to ______ on a small store of oatmeal and dried fruit, carefully measuring each portion to make it last.",
+    "options": [
+     "subsist",
+     "feast",
+     "insist",
+     "reflect"
+    ],
+    "answer": 0,
+    "why": "The food was nearly gone and every portion was measured, so the researchers were barely staying alive on very little rather than feasting."
    }
   },
   {
@@ -31626,15 +32906,112 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to add notes or comments that explain a text or image",
+     "synonyms": [
+      "gloss",
+      "mark up",
+      "label"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval scholars would annotate valuable manuscripts in the margins, adding explanations and questions that later readers studied almost as closely as the original text.",
+     "form": "annotate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Before presenting the treaty to the council, the young secretary carefully annotated each clause, noting where the wording might cause future disputes.",
+     "form": "annotated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists annotate a genome by labeling which stretches of DNA contain genes and describing what each of those genes is likely to do.",
+     "form": "annotate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The astronomer annotated her photographs of the night sky, marking each newly spotted object with its position, brightness, and the date of observation.",
+     "form": "annotated",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine borrows her late father's books and finds that he annotated every page, his scribbled notes revealing thoughts he never spoke aloud.",
+     "form": "annotated",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Students were asked to annotate the poem, writing notes beside each stanza about its imagery, its tone, and the speaker's changing feelings.",
+     "form": "annotate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Linguists who record endangered languages annotate their recordings, adding translations and grammar notes so future researchers can understand every word.",
+     "form": "annotate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economic historians sometimes annotate old price lists, explaining what each item cost in terms of a typical worker's daily wages at the time.",
+     "form": "annotate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Some museums let visitors annotate digital images of paintings, adding comments that other guests can read while they explore the collection online.",
+     "form": "annotate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Radiologists often annotate X-ray images with arrows and short notes, so specialists reviewing a case can immediately see the areas of concern.",
+     "form": "annotate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 5,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 734,
     "zipf": 2.29,
     "satSignal": "WIC answer choice",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "annotare (Latin)",
+     "meaning": "to note down, make a note"
+    },
+    {
+     "part": "ad- (Latin)",
+     "meaning": "to, toward"
+    },
+    {
+     "part": "notare (Latin)",
+     "meaning": "to mark, note"
+    }
+   ],
+   "context": {
+    "text": "Before the class discussion, Ms. Rivera asked each student to ______ the short story, writing questions, definitions, and reactions in the margins so they would have specific notes to share with the group.",
+    "options": [
+     "memorize",
+     "summarize",
+     "annotate",
+     "publish"
+    ],
+    "answer": 2,
+    "why": "Students were writing questions and reactions in the margins of the story, which means adding explanatory notes to the text."
    }
   },
   {
@@ -31647,15 +33024,124 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "easy to reach, enter, or use",
+     "synonyms": [
+      "reachable",
+      "available",
+      "approachable"
+     ],
+     "antonyms": [
+      "inaccessible",
+      "unreachable"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "easy to understand, even without special knowledge",
+     "synonyms": [
+      "understandable",
+      "clear",
+      "comprehensible"
+     ],
+     "antonyms": [
+      "obscure",
+      "incomprehensible"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After the new canal opened, inland farms were linked to coastal ports, and grain that once rotted in storage became accessible to buyers in distant cities.",
+     "form": "accessible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Early printers made religious texts more accessible by printing translations in everyday languages that ordinary people could actually read, not only in Latin.",
+     "form": "accessible",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "The physicist wrote her book about black holes in plain, vivid language, making a difficult subject accessible to readers with no scientific training.",
+     "form": "accessible",
+     "sense": 1,
+     "field": "Science"
+    },
+    {
+     "text": "Because the cave's only entrance lies underwater, the fossils inside are accessible only to divers with special training and equipment.",
+     "form": "accessible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Critics praised the poet's later work as more accessible, since she replaced obscure references with simple images that any reader could picture.",
+     "form": "accessible",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "The castle in the tale was accessible only by a narrow bridge, which the guards raised every night to keep strangers and thieves away.",
+     "form": "accessible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists study whether parks are accessible to every neighborhood, measuring how far residents must travel to reach the nearest green space.",
+     "form": "accessible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists who write in plain language make their findings accessible to voters, who can then understand how proposed policies might affect them.",
+     "form": "accessible",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "The museum installed ramps, elevators, and wider doorways so that its galleries would be fully accessible to visitors who use wheelchairs.",
+     "form": "accessible",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Public libraries keep computers accessible to everyone, giving people without home internet a place to apply for jobs and finish homework.",
+     "form": "accessible",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 1,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 743,
     "zipf": 4.18,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "accessibilis (Late Latin)",
+     "meaning": "that can be approached"
+    },
+    {
+     "part": "accedere (Latin)",
+     "meaning": "to approach, come near"
+    }
+   ],
+   "context": {
+    "text": "The professor's lectures on economics drew huge crowds, even among students majoring in art and music. She avoided technical jargon and explained every idea with everyday examples, making a complicated field ______ to listeners with no background in the subject.",
+    "options": [
+     "profitable",
+     "accessible",
+     "relevant",
+     "available"
+    ],
+    "answer": 1,
+    "why": "Avoiding jargon and using everyday examples makes a hard subject easy to understand for beginners."
    }
   },
   {
@@ -31668,15 +33154,125 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to openly refuse to obey a rule, order, or authority",
+     "synonyms": [
+      "disobey",
+      "resist",
+      "flout"
+     ],
+     "antonyms": [
+      "obey",
+      "follow"
+     ]
+    },
+    {
+     "pos": "verb",
+     "def": "to go beyond what seems possible, expected, or easy to explain",
+     "synonyms": [
+      "elude",
+      "surpass",
+      "contradict"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "Rosa Parks chose to defy the bus driver's order to give up her seat, and her arrest helped spark the Montgomery bus boycott.",
+     "form": "defy",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many colonists continued to defy the new tax by smuggling goods past customs officials, refusing to pay what they considered an unjust charge.",
+     "form": "defy",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some deep-sea creatures seem to defy explanation, surviving crushing pressure and total darkness in conditions that would kill most other animals.",
+     "form": "defy",
+     "sense": 1,
+     "field": "Science"
+    },
+    {
+     "text": "Hummingbirds appear to defy gravity as they hover in place, beating their wings so rapidly that the wings look like a blur.",
+     "form": "defy",
+     "sense": 1,
+     "field": "Science"
+    },
+    {
+     "text": "In the play, the daughter dares to defy her father by marrying the man she loves, knowing he may never speak to her again.",
+     "form": "defy",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The beauty of the northern lights seemed to defy description, so the narrator simply stood in silence and watched the sky shimmer.",
+     "form": "defy",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "Teenagers sometimes defy rules simply to prove their independence, testing limits even when they quietly agree with the reasons behind them.",
+     "form": "defy",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The town's sudden economic recovery seemed to defy every forecast, since experts had expected the factory closure to cause years of decline.",
+     "form": "defy",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "Several residents chose to defy the evacuation order and stay in their homes, even as firefighters warned that the flames were moving closer.",
+     "form": "defy",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The tiny bakery continues to defy expectations, thriving for decades on a narrow street where much larger stores have opened and quickly closed.",
+     "form": "defy",
+     "sense": 1,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 841,
     "zipf": 3.42,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "desfier (Old French)",
+     "meaning": "to challenge, renounce loyalty"
+    },
+    {
+     "part": "*disfidare (Vulgar Latin)",
+     "meaning": "to renounce one's faith or trust"
+    },
+    {
+     "part": "fidus (Latin)",
+     "meaning": "faithful"
+    }
+   ],
+   "context": {
+    "text": "Although the king had banned public gatherings, crowds filled the square every evening, singing protest songs in full view of his soldiers. Their choice to ______ the order so openly showed how little the people now feared the throne.",
+    "options": [
+     "defy",
+     "question",
+     "forget",
+     "announce"
+    ],
+    "answer": 0,
+    "why": "The crowds gathered and sang in front of the soldiers despite the ban, so they openly refused to obey the order rather than merely questioning it."
    }
   },
   {
@@ -31689,15 +33285,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "dealing with problems in a practical, realistic way rather than an ideal one",
+     "synonyms": [
+      "practical",
+      "realistic",
+      "sensible"
+     ],
+     "antonyms": [
+      "idealistic",
+      "impractical"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Rather than insisting on a perfect constitution, the delegates took a pragmatic approach, accepting compromises that would allow the new government to function.",
+     "form": "pragmatic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The general made the pragmatic decision to retreat for the winter, preserving his army instead of risking it in a battle he could not win.",
+     "form": "pragmatic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Engineers designing the bridge chose a pragmatic solution, using a proven design and local materials instead of an untested structure that might fail.",
+     "form": "pragmatic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Faced with limited funding, the research team took a pragmatic path, studying a few species closely instead of attempting a survey of the entire rainforest.",
+     "form": "pragmatic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Unlike her dreamy sister, who wrote poems about faraway lands, the pragmatic heroine kept the family farm running by balancing every account.",
+     "form": "pragmatic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The narrator admires his grandfather's pragmatic outlook, recalling how the old man fixed broken tools with wire rather than wishing for new ones.",
+     "form": "pragmatic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Some economists favor pragmatic policies that respond to real conditions, arguing that rigid theories often fail when applied to messy everyday markets.",
+     "form": "pragmatic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "When negotiating, a pragmatic leader focuses on what both sides can realistically accept, rather than holding out for an ideal outcome that will never come.",
+     "form": "pragmatic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Instead of building an expensive new school, the town took a pragmatic step, turning an empty office building into classrooms within a single year.",
+     "form": "pragmatic",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many families take a pragmatic view of electric cars, buying one only when the savings on fuel clearly outweigh the higher purchase price.",
+     "form": "pragmatic",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 370,
     "zipf": 3.49,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "pragmatikos (Greek)",
+     "meaning": "fit for business, practical"
+    },
+    {
+     "part": "pragma (Greek)",
+     "meaning": "deed, thing done"
+    }
+   ],
+   "context": {
+    "text": "The committee had dreamed of a grand library with a glass dome and a rooftop garden. When the budget fell short, however, the chair proposed a more ______ plan: reuse the old post office, add shelves, and open within a year.",
+    "options": [
+     "ambitious",
+     "controversial",
+     "traditional",
+     "pragmatic"
+    ],
+    "answer": 3,
+    "why": "With too little money for the dream design, the chair offered a cheaper, realistic plan built on what was already available."
    }
   },
   {
@@ -31710,15 +33402,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "arranged in ranks or levels, from highest to lowest",
+     "synonyms": [
+      "ranked",
+      "tiered",
+      "graded"
+     ],
+     "antonyms": [
+      "egalitarian",
+      "flat"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval European society was highly hierarchical, with kings and nobles at the top, clergy and knights below them, and peasants at the bottom.",
+     "form": "hierarchical",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Roman army had a hierarchical structure, in which each soldier answered to an officer, who in turn answered to commanders of higher rank.",
+     "form": "hierarchical",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists classify living things in a hierarchical system, grouping species into genera, genera into families, and so on up to kingdoms.",
+     "form": "hierarchical",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Hens in a flock form a hierarchical pecking order, in which each bird knows which flockmates it may peck and which ones it must avoid.",
+     "form": "hierarchical",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the household is rigidly hierarchical, and the youngest maid must wait silently until every servant above her has eaten.",
+     "form": "hierarchical",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The poet mocks the hierarchical court, describing courtiers who bow low to those above them while sneering at everyone beneath them.",
+     "form": "hierarchical",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists compare hierarchical companies, where decisions flow down from top managers, with flatter organizations, where teams make many choices on their own.",
+     "form": "hierarchical",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Linguists note that some languages have hierarchical systems of politeness, requiring speakers to choose different words depending on the listener's age or rank.",
+     "form": "hierarchical",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Some young companies avoid hierarchical job titles altogether, hoping that employees will share ideas more freely when no one is officially the boss.",
+     "form": "hierarchical",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Online encyclopedias use hierarchical categories, sorting articles from broad topics such as science down to narrow subjects such as a single insect species.",
+     "form": "hierarchical",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 939,
     "zipf": 3.26,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "hierarkhia (Greek)",
+     "meaning": "rule of a high priest"
+    },
+    {
+     "part": "hieros (Greek)",
+     "meaning": "sacred"
+    },
+    {
+     "part": "arkhein (Greek)",
+     "meaning": "to rule, lead"
+    }
+   ],
+   "context": {
+    "text": "At the old shipping company, every request moved slowly upward: a clerk asked a supervisor, who asked a manager, who asked a director. New employees from smaller firms were often frustrated by this rigidly ______ system, in which few people could make decisions alone.",
+    "options": [
+     "efficient",
+     "secretive",
+     "hierarchical",
+     "competitive"
+    ],
+    "answer": 2,
+    "why": "Requests climbed a chain from clerk to director, so the company was organized in ranks with decisions held at the top."
    }
   },
   {
@@ -31731,15 +33523,129 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to combine different ideas or pieces of information into a new whole",
+     "synonyms": [
+      "combine",
+      "integrate",
+      "merge",
+      "blend"
+     ],
+     "antonyms": [
+      "separate",
+      "fragment"
+     ]
+    },
+    {
+     "pos": "verb",
+     "def": "to produce a substance by chemical or biological processes",
+     "synonyms": [
+      "produce",
+      "manufacture",
+      "make"
+     ],
+     "antonyms": [
+      "decompose",
+      "break down"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Writing about the war decades later, the historian tried to synthesize letters, diaries, and official reports into one clear account of what happened.",
+     "form": "synthesize",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1828, Friedrich Wöhler showed that urea could be synthesized in a laboratory, challenging the belief that such compounds came only from living things.",
+     "form": "synthesized",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "Using energy from sunlight, plants synthesize sugar from carbon dioxide and water inside tiny green structures in the cells of their leaves.",
+     "form": "synthesize",
+     "sense": 1,
+     "field": "Science"
+    },
+    {
+     "text": "The human body can synthesize vitamin D when skin is exposed to sunlight, which is one reason doctors ask patients how much time they spend outdoors.",
+     "form": "synthesize",
+     "sense": 1,
+     "field": "Science"
+    },
+    {
+     "text": "The novelist synthesizes myths from many cultures, blending ancient gods and modern city streets into a story that feels entirely new.",
+     "form": "synthesizes",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In her essay, the critic attempts to synthesize decades of scattered reviews, combining them into a single argument about the poet's lasting importance.",
+     "form": "synthesize",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "A strong research paper does not just list sources; it must synthesize them, connecting their findings to reveal a pattern that no single source shows alone.",
+     "form": "synthesize",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Policy advisers synthesize information from economists, scientists, and local leaders, combining these views into recommendations that officials can act on.",
+     "form": "synthesize",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "News editors covering the storm had to synthesize reports from dozens of towns, weaving them into a single clear update for anxious readers.",
+     "form": "synthesize",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Scientists are working to synthesize jet fuel from carbon dioxide captured from the air, hoping to make long-distance flights less harmful to the climate.",
+     "form": "synthesize",
+     "sense": 1,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 940,
     "zipf": 2.94,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "synthesis (Greek)",
+     "meaning": "a putting together"
+    },
+    {
+     "part": "syn- (Greek)",
+     "meaning": "together"
+    },
+    {
+     "part": "tithenai (Greek)",
+     "meaning": "to put, place"
+    }
+   ],
+   "context": {
+    "text": "For her report on city traffic, Lina gathered data from bus records, bike counts, and resident surveys. Rather than presenting each source separately, she chose to ______ them, weaving the findings together to reveal one pattern that none showed on its own.",
+    "options": [
+     "synthesize",
+     "verify",
+     "collect",
+     "discard"
+    ],
+    "answer": 0,
+    "why": "Lina wove findings from several sources together into one pattern, which means combining them into a new whole."
    }
   },
   {
@@ -31752,15 +33658,117 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to limit or restrict what someone or something can do",
+     "synonyms": [
+      "restrict",
+      "limit",
+      "restrain",
+      "hamper"
+     ],
+     "antonyms": [
+      "free",
+      "liberate",
+      "release"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Strict wartime laws constrained what newspapers could print, and editors who openly criticized the government risked having their presses shut down.",
+     "form": "constrained",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval guilds constrained competition by limiting who could open a workshop, setting prices, and controlling how many apprentices each master could train.",
+     "form": "constrained",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A plant's growth is constrained by whatever resource is in shortest supply, so adding fertilizer does little if the soil lacks water.",
+     "form": "constrained",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Engineers designing the spacecraft were constrained by weight, since every extra kilogram required more fuel to lift it into orbit.",
+     "form": "constrained",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The heroine feels constrained by her family's expectations, longing to travel and study but expected to marry and remain in her quiet village.",
+     "form": "constrained",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Writing in strict fourteen-line sonnets constrained the poet, yet she claimed the tight form forced her to choose every word with greater care.",
+     "form": "constrained",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Low wages constrain many families' choices, limiting where they can live, what food they can buy, and which schools their children attend.",
+     "form": "constrain",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists argue that a nation's growth is constrained when its roads, ports, and power plants cannot keep up with rising demand.",
+     "form": "constrained",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Tight budgets have constrained the city's plans to repair its old bridges, forcing officials to fix only the most dangerous ones first.",
+     "form": "constrained",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Drought has constrained farmers in the valley, limiting how much water they may draw from the river and forcing some to leave fields unplanted.",
+     "form": "constrained",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 428,
     "zipf": 2.82,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "constraindre (Old French)",
+     "meaning": "to restrain, compel"
+    },
+    {
+     "part": "constringere (Latin)",
+     "meaning": "to bind together tightly"
+    },
+    {
+     "part": "stringere (Latin)",
+     "meaning": "to draw tight"
+    }
+   ],
+   "context": {
+    "text": "The architect wanted wide windows on every wall of the new library. However, the narrow lot, strict height limits, and a modest budget all ______ her design, so she settled for a single tall window facing the park.",
+    "options": [
+     "inspired",
+     "praised",
+     "revealed",
+     "constrained"
+    ],
+    "answer": 3,
+    "why": "The narrow lot, height limits, and small budget forced her to give up her wider plan, so they limited her design."
    }
   },
   {

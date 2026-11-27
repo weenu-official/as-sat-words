@@ -33,8 +33,10 @@ test("W4 public/app/words.js is exactly what the build script makes from content
 test("W5 only reviewed words in published units reach the app", () => {
   const data = buildData(words, UNITS);
   assert.equal(data.length, UNITS.flat().length);
-  const draft = { ...words.find(w => w.set === "challenge") };
+  const draft = { ...words.find(w => w.set === "challenge"), status: "planned" };
   assert.equal(buildData([draft], [[draft.id]]).length, 0, "planned words never ship");
+  const reviewed = words.find(w => w.set === "challenge" && w.status === "reviewed");
+  if (reviewed) assert.equal(buildData([reviewed], UNITS).length, 0, "reviewed words in unpublished units do not ship yet");
 });
 
 // a well-formed new word, for the rule tests below
