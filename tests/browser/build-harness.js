@@ -12,4 +12,5 @@ swap(/<script src="https:\/\/cdn\.jsdelivr\.net\/npm\/@supabase[^"]*"><\/script>
 fs.writeFileSync(path.join(out, "app/index.html"), html);
 ["app/core.js", "app/units.js", "app/satq.js", "app/metrics.js"].forEach(f => fs.copyFileSync(path.join(root, f), path.join(out, f)));
 fs.copyFileSync(path.join(__dirname, "fake-supabase.js"), path.join(out, "fake-supabase.js"));
+fs.cpSync(path.join(root, "app/img"), path.join(out, "app/img"), { recursive: true });
 console.log("harness written to", out);

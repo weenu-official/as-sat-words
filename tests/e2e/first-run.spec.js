@@ -4,11 +4,10 @@ const { test, expect } = require("@playwright/test");
 
 async function signIn(page, email) {
   await page.goto("/app/");
-  await expect(page.getByRole("heading", { name: "Start with your email" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /Saturday Boost/ })).toBeVisible();
   await page.fill("#em", email);
   await page.click("#emGo");
-  await page.fill("#otp", "123456");
-  await page.click("#otpGo");
+  await page.fill("#otp", "123456");               // the 6th digit signs in by itself: no extra tap
   await expect(page.locator("#go")).toBeVisible();
 }
 // answer the current card the right way, through the real buttons
@@ -77,14 +76,14 @@ test("repeated taps on the same button are recorded as a confusion signal", asyn
 
 test("survey: shown once on the second visit without a first correct answer, and the answer is saved", async ({ page }) => {
   await signIn(page, "stuck.student@example.com");
-  await expect(page.locator(".sheet")).toHaveCount(0);                 // first visit: no survey
+  await expect(page.locator(".svsheet")).toHaveCount(0);                 // first visit: no survey
   await page.reload();
-  await expect(page.locator(".sheet")).toBeVisible();
+  await expect(page.locator(".svsheet")).toBeVisible();
   await expect(page.getByText("What was hardest?")).toBeVisible();
   await page.getByLabel("Knowing what to tap").check();
   await page.fill("#svC", "the start button");
   await page.getByRole("button", { name: "Send" }).click();
-  await expect(page.locator(".sheet")).toHaveCount(0);
+  await expect(page.locator(".svsheet")).toHaveCount(0);
   const sv = await rowsOf(page, "survey_responses");
   expect(sv).toHaveLength(1);
   expect(sv[0]).toMatchObject({ trigger: "no_first_correct", choice: 2, comment: "the start button", user_id: "user-stuckstudentexamplecom" });
@@ -93,11 +92,21 @@ test("survey: shown once on the second visit without a first correct answer, and
   await page.reload();
   await expect(page.locator("#go")).toBeVisible();
   await page.waitForTimeout(1500);
-  await expect(page.locator(".sheet")).toHaveCount(0);                 // never twice
+  await expect(page.locator(".svsheet")).toHaveCount(0);                 // never twice
 });
 
-test("the Today screen fits a 375px phone without sideways scrolling", async ({ page }) => {
-  await signIn(page, "phone.student@example.com");
-  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
-  expect(overflow).toBeLessThanOrEqual(0);
+test("every main screen fits a 375px phone without sideways scrolling, and the first word is 2 taps after the code", async ({ page }) => {
+  await signIn(page, "phone.student@example.com");   // tap 1: Send code (the code signs in by itself)
+  const over = () => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  expect(await over()).toBeLessThanOrEqual(0);
+  await page.click("#go");                            // tap 2: START
+  await expect(page.locator("#got")).toBeVisible();   // first new word card
+  await expect(page.locator("#got")).toHaveText("Next");
+  expect(await over()).toBeLessThanOrEqual(0);
+  await page.click("#quit");
+  for (const t of ["progress", "settings"]) { await page.click(`.tabbar button[data-tab="${t}"]`); expect(await over()).toBeLessThanOrEqual(0); }
+  await page.click('[data-tab-go="parent"]'); expect(await over()).toBeLessThanOrEqual(0);
+  await page.click('.tabbar button[data-tab="progress"]'); await page.click('[data-tab-go="words"]');
+  await expect(page.getByRole("heading", { name: "All words" })).toBeVisible();
+  expect(await over()).toBeLessThanOrEqual(0);
 });
