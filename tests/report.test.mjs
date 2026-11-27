@@ -92,7 +92,9 @@ test("R8 the email is in the chosen language, has the unsubscribe links and a po
   assert.equal(en.subject, `Sam's week: 5 of 7 days, ${st.minutes} min`);
   assert.equal(ko.subject, `민지의 이번 주: 7일 중 5일, ${st.minutes}분`);
   assert.match(zh.subject, /^孩子本周/);
-  [en, ko, zh].forEach(m => { assert.ok(m.html.includes("k=weekly") && m.html.includes("k=all")); assert.ok(m.text.includes("Seongdeokjeong-gil")); });
+  [en, ko, zh].forEach(m => { assert.ok(m.html.includes("k=weekly") && m.html.includes("k=all")); });
+  assert.ok(en.text.includes("Weenu Co., Ltd.") && zh.text.includes("Weenu Co., Ltd."));
+  assert.ok(ko.text.includes("주식회사 위누") && ko.html.includes("서울특별시 성동구 성덕정길 87"), "Korean email: 주식회사 위누");
   assert.ok(ko.html.includes("주간 리포트 그만 받기"));
 });
 
@@ -127,4 +129,15 @@ test("R12 push reminder: at the chosen local time, once a day, skipped when the 
   assert.equal(reminderDue(p, at("2026-12-02T04:45:00Z"), true), null, "already studied today");
   assert.equal(reminderDue({ ...p, push_reminder: false }, at("2026-12-02T04:45:00Z"), false), null, "turned off");
   assert.equal(reminderDue({ ...p, timezone: "Asia/Seoul" }, at("2026-12-01T11:30:00Z"), false).period, "R2026-12-01", "20:30 in Seoul");
+});
+
+test("R13 the student's name, English words, brand and catchphrase are marked so mail apps never translate them", () => {
+  const st = stats({ C, units: UNITS, rows: week(), tz: "America/New_York", day: "2026-12-04", kind: "weekly" });
+  const ko = render({ st, lang: "ko", name: "Evon Go", links });
+  const nt = x => `<span translate="no" class="notranslate">${x}</span>`;
+  assert.ok(ko.html.includes(nt("Evon Go") + "의 이번 주"), "name in the title");
+  assert.ok(ko.html.includes(nt("w03")), "missed words stay English");
+  assert.ok(ko.html.includes(nt("A&#39;s SAT Words") + " 열기"), "button keeps the brand");
+  assert.ok(ko.html.includes(nt("Your Saturday Boost, A&#39;s SAT")), "catchphrase stays English");
+  assert.ok(!ko.html.includes("Weenu Co., Ltd."));
 });

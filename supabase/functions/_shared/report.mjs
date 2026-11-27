@@ -105,6 +105,7 @@ export const T = {
     footer: "You get this email because reports are on in A's SAT Words (Settings › Parent view).",
     unsubWeekly: "Stop weekly reports", unsubDaily: "Stop daily summaries", unsubAll: "Stop all report emails",
     tag: "Your Saturday Boost, A's SAT",
+    company: "Weenu Co., Ltd. · 2F, 87 Seongdeokjeong-gil, Seongdong-gu, Seoul, Korea",
     weekdays: ["S", "M", "T", "W", "T", "F", "S"],
     coach: {
       zero: ["No study yet this week. Five minutes tomorrow morning is a good restart for {n}.", "A quiet week. Ask {n} to pick one time tomorrow for a 5-minute session."],
@@ -119,19 +120,20 @@ export const T = {
     studiedToday: "{m}분 학습", notToday: "아직 학습 전",
     weekTitle: "{n}의 이번 주", dailyTitle: "{n}의 오늘",
     days: "학습한 날", time: "학습 시간", progress: "익힌 단어", acc: "정답률", missed: "이번 주 자주 틀린 단어",
-    answers: "푼 문제", newWords: "새 단어", none: "아직 학습 기록이 없어요",
+    answers: "푼 문제", newWords: "새 단어", none: "아직 학습 기록이 없습니다",
     milestones: "이번 주에 이룬 것", mLearned: "단어 {n}개 익힘", mStreak: "{n}일 연속 학습", mUnit: "유닛 {n} 테스트 통과",
     open: "A's SAT Words 열기", minutes: "{m}분", of: "{b}개 중 {a}개",
-    footer: "A's SAT Words에서 리포트를 켜 두셔서 보내드리는 메일이에요 (설정 › 부모 화면).",
+    footer: "A's SAT Words에서 리포트 받기를 설정하셔서 보내 드리는 메일입니다 (설정 › 부모 화면).",
     unsubWeekly: "주간 리포트 그만 받기", unsubDaily: "일일 요약 그만 받기", unsubAll: "리포트 메일 모두 그만 받기",
     tag: "Your Saturday Boost, A's SAT",
+    company: "주식회사 위누 · 서울특별시 성동구 성덕정길 87, 2층",
     weekdays: ["일", "월", "화", "수", "목", "금", "토"],
     coach: {
-      zero: ["이번 주는 아직 학습 기록이 없어요. 내일 아침 5분으로 {n}의 다시 시작을 응원해 주세요.", "조용한 한 주였어요. 내일 5분 학습할 시간을 함께 정해 보세요."],
-      low: ["이번 주 {d}일 공부했어요. 내일 짧게 한 번 더 하면 흐름이 이어져요.", "이번 주에 학습을 시작했어요. 토요일에 한 번 더 해 보자고 {n}에게 말해 주세요."],
-      mid: ["이번 주 {d}일 공부했어요. 가장 어려웠던 단어가 뭐였는지 {n}에게 물어봐 주세요.", "좋은 한 주예요({d}일). 저녁 식사 때 새 단어 하나를 써 보자고 {n}에게 말해 보세요."],
-      high: ["이번 주 {d}일 공부했어요. 점수보다 꾸준함을 알아봐 주셨다고 {n}에게 말해 주세요.", "이번 주 {d}일이나 공부했어요. 이런 꾸준함이 점수를 바꿔요."],
-      full: ["이번 주 하루도 빠지지 않았어요. {n}의 노력을 알아봐 주세요.", "7일 연속 학습이에요. 진짜 습관이 생겼어요. 자랑스럽다고 말해 주세요."],
+      zero: ["이번 주에는 아직 학습 기록이 없습니다. 내일 5분만이라도 시작할 수 있도록 {n}에게 응원의 한마디를 건네 주세요.", "이번 주는 학습을 쉬어 갔습니다. 내일 5분 학습할 시간을 함께 정해 보시길 권합니다."],
+      low: ["이번 주 학습일은 {d}일입니다. 내일 5분만이라도 이어서 공부할 수 있도록 {n}에게 응원의 한마디를 건네 주세요.", "이번 주 {d}일 학습했습니다. 주말에 한 번 더 학습하면 흐름을 이어 갈 수 있습니다."],
+      mid: ["이번 주 학습일은 {d}일입니다. 가장 어려웠던 단어가 무엇이었는지 {n}에게 물어봐 주세요.", "이번 주 {d}일 학습했습니다. 저녁 식사 때 새로 배운 단어를 하나 써 보자고 {n}에게 제안해 보세요."],
+      high: ["이번 주 학습일은 {d}일입니다. 점수보다 꾸준히 노력한 점을 {n}에게 칭찬해 주세요.", "이번 주 {d}일 학습했습니다. 이런 꾸준함이 실제 점수를 바꿉니다."],
+      full: ["이번 주 {d}일 모두 학습했습니다. 매일 이어 온 노력을 {n}에게 꼭 칭찬해 주세요.", "{d}일 연속 학습입니다. 학습 습관이 자리를 잡았습니다. 자랑스럽다고 {n}에게 말해 주세요."],
     },
   },
   zh: {
@@ -145,6 +147,7 @@ export const T = {
     footer: "您收到此邮件，是因为在 A's SAT Words 中开启了学习报告（设置 › 家长页面）。",
     unsubWeekly: "停止接收每周报告", unsubDaily: "停止接收每日摘要", unsubAll: "停止接收所有报告邮件",
     tag: "Your Saturday Boost, A's SAT",
+    company: "Weenu Co., Ltd. · 2F, 87 Seongdeokjeong-gil, Seongdong-gu, Seoul, Korea",
     weekdays: ["日", "一", "二", "三", "四", "五", "六"],
     coach: {
       zero: ["本周还没有学习记录。明天早上花5分钟，帮{n}重新开始吧。", "这一周比较安静。和{n}一起定一个明天学习5分钟的时间吧。"],
@@ -156,6 +159,17 @@ export const T = {
   },
 };
 const fill = (s, v) => s.replace(/\{(\w)\}/g, (_, k) => (v[k] != null ? v[k] : ""));
+const KEEP = ["Your Saturday Boost", "A&#39;s SAT Words", "A&#39;s SAT"];
+const nt = h => `<span translate="no" class="notranslate">${h}</span>`;
+// escape, then mark the brand and catchphrase (and the name, when given) so mail apps never translate them
+function safe(text, name) {
+  let h = esc(text);
+  const marks = [];
+  const mark = x => { marks.push(nt(x)); return "\u0000" + (marks.length - 1) + "\u0000"; };
+  if (name) { const en = esc(name); h = h.split(en).join(mark(en)); }
+  KEEP.forEach(k => { h = h.split(k).join(mark(k)); });
+  return h.replace(/\u0000(\d+)\u0000/g, (_, i) => marks[+i]);
+}
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 export function coachLine(st, lang, name, seed = 0) {
@@ -187,24 +201,24 @@ export function render({ st, lang, name, links, seed = 0 }) {
 <body style="margin:0;background:#FBF5EA;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:${ink}">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FBF5EA"><tr><td align="center" style="padding:24px 12px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#fff;border:1px solid ${rule};border-radius:14px">
-<tr><td style="padding:22px 22px 6px"><div style="font-size:13px;font-weight:700;color:${muted}">A's SAT Words</div>
-<h1 style="margin:6px 0 0;font-size:22px;line-height:1.3">${esc(fill(weekly ? L.weekTitle : L.dailyTitle, { n }))}</h1></td></tr>
+<tr><td style="padding:22px 22px 6px"><div style="font-size:13px;font-weight:700;color:${muted}">${nt("A's SAT Words")}</div>
+<h1 style="margin:6px 0 0;font-size:22px;line-height:1.3">${safe(fill(weekly ? L.weekTitle : L.dailyTitle, { n }), n)}</h1></td></tr>
 ${weekly ? `<tr><td style="padding:14px 19px 4px"><table role="presentation" cellpadding="0" cellspacing="0"><tr>${dayCells}</tr></table></td></tr>` : ""}
 <tr><td style="padding:10px 22px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
 ${rows.map(r => `<tr><td style="padding:8px 0;border-bottom:1px solid ${rule};font-size:14px;color:${muted}">${esc(r[0])}</td><td align="right" style="padding:8px 0;border-bottom:1px solid ${rule};font-size:15px;font-weight:700">${esc(r[1])}</td></tr>`).join("")}
 </table></td></tr>
 ${st.milestones.length && weekly ? `<tr><td style="padding:6px 22px"><div style="font-size:13px;font-weight:700">${esc(L.milestones)}</div><div style="font-size:14px;margin-top:4px">${st.milestones.map(m => esc(milestoneText(m, L))).join(" · ")}</div></td></tr>` : ""}
-${st.missed.length ? `<tr><td style="padding:6px 22px"><div style="font-size:13px;font-weight:700">${esc(L.missed)}</div><div style="font-size:15px;margin-top:4px;font-family:Georgia,serif">${st.missed.map(esc).join(", ")}</div></td></tr>` : ""}
-${coach ? `<tr><td style="padding:10px 22px"><div style="border-top:1px solid ${rule};padding-top:12px;font-size:14px;line-height:1.5">${esc(coach)}</div></td></tr>` : ""}
-<tr><td style="padding:10px 22px 22px"><a href="${esc(links.app)}" style="display:inline-block;background:${ink};color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 18px;border-radius:10px">${esc(L.open)}</a></td></tr>
+${st.missed.length ? `<tr><td style="padding:6px 22px"><div style="font-size:13px;font-weight:700">${esc(L.missed)}</div><div style="font-size:15px;margin-top:4px;font-family:Georgia,serif">${nt(st.missed.map(esc).join(", "))}</div></td></tr>` : ""}
+${coach ? `<tr><td style="padding:10px 22px"><div style="border-top:1px solid ${rule};padding-top:12px;font-size:14px;line-height:1.5">${safe(coach, n)}</div></td></tr>` : ""}
+<tr><td style="padding:10px 22px 22px"><a href="${esc(links.app)}" style="display:inline-block;background:${ink};color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 18px;border-radius:10px">${safe(L.open)}</a></td></tr>
 </table>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px"><tr><td style="padding:14px 8px;font-size:12px;line-height:1.6;color:${muted}">
-${esc(L.tag)}<br>${esc(L.footer)}<br>${unsub.map(u => `<a href="${esc(u[1])}" style="color:${muted}">${esc(u[0])}</a>`).join(" · ")}<br>
-Weenu Co., Ltd. · 2F, 87 Seongdeokjeong-gil, Seongdong-gu, Seoul, Korea · asat@weenu.com
+${nt(esc(L.tag))}<br>${safe(L.footer)}<br>${unsub.map(u => `<a href="${esc(u[1])}" style="color:${muted}">${esc(u[0])}</a>`).join(" · ")}<br>
+${esc(L.company)} · asat@weenu.com
 </td></tr></table></td></tr></table></body></html>`;
   const text = [fill(weekly ? L.weekTitle : L.dailyTitle, { n }), "", ...rows.map(r => `${r[0]}: ${r[1]}`),
     ...(st.milestones.length && weekly ? ["", L.milestones + ": " + st.milestones.map(m => milestoneText(m, L)).join(", ")] : []),
     ...(st.missed.length ? ["", L.missed + ": " + st.missed.join(", ")] : []), ...(coach ? ["", coach] : []),
-    "", L.open + ": " + links.app, "", L.footer, ...unsub.map(u => `${u[0]}: ${u[1]}`), "Weenu Co., Ltd. · 2F, 87 Seongdeokjeong-gil, Seongdong-gu, Seoul, Korea"].join("\n");
+    "", L.open + ": " + links.app, "", L.footer, ...unsub.map(u => `${u[0]}: ${u[1]}`), L.company + " · asat@weenu.com"].join("\n");
   return { subject, html, text };
 }

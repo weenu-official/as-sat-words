@@ -6,8 +6,8 @@ const KEY = "sb_publishable_uSjRP0MfZAMjJq12fYo_7g_3nVjldnz";   // public key; t
 const TXT = {
   en: { title: "Report emails", ask: { weekly: "Stop the weekly report?", daily: "Stop the daily summary?", all: "Stop all report emails?" }, btn: "Unsubscribe",
         done: "Done. You won't get these emails anymore. You can turn them back on in the app: Settings › Parent view.", bad: "This link is not valid anymore.", back: "Open A's SAT Words" },
-  ko: { title: "리포트 메일", ask: { weekly: "주간 리포트를 그만 받을까요?", daily: "일일 요약을 그만 받을까요?", all: "리포트 메일을 모두 그만 받을까요?" }, btn: "수신 거부",
-        done: "처리됐어요. 이제 이 메일을 보내지 않아요. 앱의 설정 › 부모 화면에서 다시 켤 수 있어요.", bad: "더 이상 쓸 수 없는 링크예요.", back: "A's SAT Words 열기" },
+  ko: { title: "리포트 메일", ask: { weekly: "주간 리포트를 그만 받으시겠습니까?", daily: "일일 요약을 그만 받으시겠습니까?", all: "리포트 메일을 모두 그만 받으시겠습니까?" }, btn: "수신 거부",
+        done: "처리되었습니다. 앞으로 이 메일을 보내지 않습니다. 앱의 설정 › 부모 화면에서 다시 켤 수 있습니다.", bad: "더 이상 사용할 수 없는 링크입니다.", back: "A's SAT Words 열기" },
   zh: { title: "报告邮件", ask: { weekly: "停止接收每周报告？", daily: "停止接收每日摘要？", all: "停止接收所有报告邮件？" }, btn: "退订",
         done: "已完成。您将不再收到这些邮件。可在应用的 设置 › 家长页面 中重新开启。", bad: "此链接已失效。", back: "打开 A's SAT Words" },
 };
