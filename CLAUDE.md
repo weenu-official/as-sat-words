@@ -45,6 +45,8 @@ Story: built by a mom for her daughter "A" (never use the daughter's real name a
 - Do not edit the embedded word data, definitions or example sentences without being asked.
 - Keep the license notices: NAWL (CC BY-SA 4.0), WordNet 3.0 © Princeton (full notice in the app's "Sources and licenses"), and the College Board non-affiliation line in the landing footer.
 - Use "A's SAT" instead of "we/저희/我们" in marketing copy. The mom's letter stays first person.
+- Word list (owner, 2026-11-28): the three sets are merged into ONE list of 1,100 words, source = `G:\공유 드라이브\2. 프로젝트\[AsSAT]\SAT_Vocabulary_Master_List_v0.3.xlsx` (Word List sheet; Basic 350 there is identical to the app). Basic keeps the app's current definitions and sentences.
+- Phase 4 content job (owner, 2026-11-28): Claude writes, for the 750 Challenge/Extra words, an original learner definition per sense and **10 original example sentences per word** (2 each in History, Science, Literature, Social science, Current affairs), using the Basic pipeline: automated checks (word present once, 15–35 words, no near-duplicates, no 7-word overlap with outside texts), a separate grading pass, and a 5–10% human sample review. WordNet definitions and classic sentences in that workbook are reference only and must not be copied (rule 10).
 
 ## Secrets
 - `config.js` may contain only public values: Supabase URL, anon key, Paddle client-side token, price IDs.
