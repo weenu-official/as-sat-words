@@ -248,11 +248,16 @@ body.nosample .morebtn{display:none}
 .linkbtn{background:none;border:0;padding:0;color:var(--accent);font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 .promise{margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--surface);border:1px solid var(--rule)}
 .acct{margin-top:22px}
+/* one-question survey (bottom sheet) */
+.sheet-back{position:fixed;inset:0;z-index:50;background:rgba(16,21,28,.5);display:flex;align-items:flex-end;justify-content:center}
+.sheet{width:100%;max-width:560px;background:var(--bg);border-radius:18px 18px 0 0;padding:22px 20px calc(20px + env(safe-area-inset-bottom,0px));max-height:92vh;overflow:auto}
+.sheet .opt{display:flex;align-items:center;gap:12px;cursor:pointer}
 </style>
 <script src="/config.js"></script>
 <script src="/app/satq.js"></script>
 <script src="/app/units.js"></script>
 <script src="/app/core.js"></script>
+<script src="/app/metrics.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 </head>
 <body>
@@ -370,7 +375,7 @@ async function loadProgress(){
     setCache(remote);LOADED=true;syncMode="synced";
     buildEngine(remote.concat(pending.filter(e=>!have.has(e.id)),extra));
   }catch(e){   // offline or server error: cached log + outbox; nothing is written to the server from here
-    applyProfile(PROFILE||{});const c=cached(),have=new Set(c.map(x=>x.id));syncMode="local";
+    mt("track","error_view",{where:"load_progress",offline:!navigator.onLine});applyProfile(PROFILE||{});const c=cached(),have=new Set(c.map(x=>x.id));syncMode="local";
     buildEngine(c.concat(pending.filter(x=>!have.has(x.id))));
   }
   pushEvents();
@@ -437,20 +442,78 @@ async function buy(kind){
     settings:{displayMode:"overlay",theme:"light",locale:(navigator.language||"en").toLowerCase().startsWith("ko")?"ko":"en"}});
 }
 async function afterPurchase(){for(let k=0;k<12;k++){await new Promise(r=>setTimeout(r,2500));const was=ENT&&ENT.expires_at;await loadEnt();if(ENT&&ENT.expires_at&&ENT.expires_at!==was)break}render()}
+/* ---------- measurement (metrics.js): no email, no typed text; device id before sign-in, account id after ---------- */
+let TOKEN=null,FRESH=false;   // FRESH: this account had never answered a question when it signed in on this visit
+const AUTH_RETURN=/access_token=|[?&]code=/.test(location.hash+location.search);   // came back from the sign-in link
+const METRICS_ON=!!CFG.metricsEnabled&&!(CFG.metricsFrom&&Date.now()<Date.parse(CFG.metricsFrom));
+const MT=(window.ASMetrics&&METRICS_ON)?ASMetrics.create({storage:localStorage,send:DEMO?async()=>{}:ASMetrics.restSender(CFG.supabaseUrl,CFG.supabaseAnonKey,()=>TOKEN)}):null;
+const mt=(fn,...a)=>{try{if(MT)return MT[fn](...a)}catch(e){}};
+mt("open",{standalone:!!(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||!!navigator.standalone});
+setInterval(()=>mt("flush"),10000);
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"){mt("hidden");mt("flush")}else mt("visible")});
+window.addEventListener("pagehide",()=>{mt("hidden");mt("flush")});
+// what was tapped, described without its text: tag + id or first data attribute
+function tapKey(el){el=el&&el.closest&&el.closest("button,a,input,select,textarea,label,[data-tab]");if(!el)return "page";
+  const d=Array.from(el.attributes).find(a=>a.name.indexOf("data-")===0);
+  return el.tagName.toLowerCase()+(el.id?"#"+el.id:d?"["+d.name+(d.name==="data-say"?"":"="+String(d.value).slice(0,12))+"]":el.className?"."+String(el.className).split(" ")[0]:"")}
+document.addEventListener("pointerdown",e=>mt("tap",tapKey(e.target)),true);
+function screenName(){if(!READY)return "loading";if(!USER)return loginSent?"login_code":"login";
+  if(tab==="parent")return PARENT?"parent":"parent_gate";
+  if(tab==="today"&&S){if(S.pos>=S.q.length)return "session_end";const it=S.q[S.pos];return (S.mode==="boss"?"unit_test":it.t==="learn"?"new_word":"question")}
+  return tab}
+// one-question survey: once per account (returning after 3+ days, or no first correct answer by the second visit)
+const SURVEY_OPTS=["Signing in (email and code)","Knowing what to tap","Questions too hard or too easy","Not enough time","It was slow or had errors"];
+let surveyChecked=false;
+function maybeSurvey(){
+  if(surveyChecked||!MT||!USER||!ENG||!LOADED||S||DEMO)return;surveyChecked=true;
+  const seenKey="as-sat-survey:"+USER.id;let shownHere=false;try{shownHere=!!localStorage.getItem(seenKey)}catch(e){}
+  const today=ENG.todayIndex(),days=[...logDays()].filter(d=>d<today);
+  let visits=0;try{visits=+localStorage.getItem("as-sat-visits:"+USER.id)||0}catch(e){}
+  const trigger=ASMetrics.surveyDue({answered:!!(PROFILE&&PROFILE.survey_at),shownHere,today,lastStudyDay:days.length?Math.max(...days):null,
+    everCorrect:ENG.history().some(e=>e.kind==="answer"&&e.correct),visits});
+  if(trigger)setTimeout(()=>{if(!S&&tab==="today"&&USER)showSurvey(trigger)},900);
+}
+function showSurvey(trigger){
+  const uid=USER.id;try{localStorage.setItem("as-sat-survey:"+uid,"1")}catch(e){}
+  const at=new Date().toISOString();if(PROFILE)PROFILE.survey_at=at;
+  sb.from("profiles").update({survey_at:at}).eq("user_id",uid).then(()=>{},()=>{});
+  mt("track","survey_shown",{trigger});
+  const box=document.createElement("div");box.className="sheet-back";box.innerHTML=`<form class="sheet" role="dialog" aria-modal="true" aria-labelledby="svT">
+    <h2 id="svT" style="margin:0 0 4px">${trigger==="returning"?"Welcome back!":"Quick question"}</h2>
+    <p class="small muted" style="margin:0 0 14px">One tap helps us make the app easier.</p>
+    <fieldset style="border:0;margin:0;padding:0"><legend style="font-weight:700;margin-bottom:8px">What was hardest?</legend>
+    ${SURVEY_OPTS.map((t,k)=>`<label class="opt" style="margin-bottom:8px"><input type="radio" name="sv" value="${k+1}" style="width:20px;height:20px;margin:0"> ${t}</label>`).join("")}</fieldset>
+    <label for="svC" class="small muted" style="display:block;margin:6px 0 4px;font-weight:600">Anything else? (optional)</label>
+    <textarea id="svC" rows="2" maxlength="500" style="width:100%;font:16px var(--sans);padding:10px;border-radius:10px;border:1px solid var(--rule);background:var(--surface);color:var(--ink)"></textarea>
+    <div class="actions"><button type="button" class="btn ghost" id="svSkip">Skip</button><button type="submit" class="btn" style="flex:1">Send</button></div></form>`;
+  document.body.appendChild(box);
+  const close=()=>{box.remove()};
+  box.querySelector("#svSkip").onclick=()=>{mt("track","survey_skip",{trigger});close()};
+  box.querySelector("form").onsubmit=e=>{e.preventDefault();const c=box.querySelector("input[name=sv]:checked"),txt=box.querySelector("#svC").value.trim().slice(0,500);
+    if(!c&&!txt){box.querySelector("legend").style.color="var(--bad)";return}
+    const row={device_id:MT?MT.deviceId:"unknown-device",user_id:uid,trigger,choice:c?+c.value:null,comment:txt||null};
+    ASMetrics.restSender(CFG.supabaseUrl,CFG.supabaseAnonKey,()=>TOKEN,"survey_responses")([row]).catch(()=>{});
+    mt("track","survey_answer",{trigger,choice:c?+c.value:0,comment:!!txt});close()};
+}
 /* auth + boot: progress needs a signed-in account (no anonymous progress) */
 let loginSent=null;   // the email a sign-in message was sent to
 let booting=null,bootedFor=null;
 function boot(u){   // one boot per user, even if both getSession and onAuthStateChange report the session
   if(booting&&bootedFor===u.id)return booting;bootedFor=u.id;
-  booting=(async()=>{USER=u;LOADED=false;READY=false;render();
-    await Promise.all([loadProgress(),loadEnt()]);lastRefresh=Date.now();await checkGuarantee();READY=true;render()})();
+  booting=(async()=>{USER=u;LOADED=false;READY=false;mt("setUser",u.id);surveyChecked=false;render();
+    try{const k="as-sat-visits:"+u.id;localStorage.setItem(k,String((+localStorage.getItem(k)||0)+1))}catch(e){}
+    await Promise.all([loadProgress(),loadEnt()]);lastRefresh=Date.now();
+    FRESH=!ENG.history().some(e=>e.kind==="answer"||e.kind==="migrated");
+    await checkGuarantee();READY=true;render()})();
   return booting}
-function signedOut(){USER=null;ENG=null;PROFILE=null;LOADED=false;booting=null;bootedFor=null;PARENT=false;S=null;tab="today";READY=true;render()}
+function signedOut(){mt("setUser",null);TOKEN=null;USER=null;ENG=null;PROFILE=null;LOADED=false;booting=null;bootedFor=null;PARENT=false;S=null;tab="today";READY=true;render()}
 (async()=>{
   if(DEMO){await boot({id:"demo",email:"demo@example.com"});return}
   sb=window.supabase.createClient(CFG.supabaseUrl,CFG.supabaseAnonKey);DB=sb;
-  sb.auth.onAuthStateChange((ev,sess)=>{if(sess&&(!USER||USER.id!==sess.user.id))boot(sess.user);if(ev==="SIGNED_OUT")signedOut()});
-  const {data:{session}}=await sb.auth.getSession();
+  sb.auth.onAuthStateChange((ev,sess)=>{TOKEN=sess?sess.access_token:null;
+    if(ev==="SIGNED_IN"&&sess&&(loginSent||AUTH_RETURN)){mt("setUser",sess.user.id);mt("milestone","code_verified",{method:loginSent?"code":"link"})}
+    if(sess&&(!USER||USER.id!==sess.user.id))boot(sess.user);if(ev==="SIGNED_OUT")signedOut()});
+  const {data:{session}}=await sb.auth.getSession();TOKEN=session?session.access_token:null;
   if(session)await boot(session.user);else{READY=true;render()}
 })();
 
@@ -525,13 +588,15 @@ function startSession(extra=0){
   const q=[];let di=0,ni=0;
   while(di<due.length||ni<nw.length){for(let k=0;k<3&&di<due.length;k++)q.push({i:due[di++],t:"quiz"});if(ni<nw.length)q.push({i:nw[ni++],t:"learn"})}
   if(!q.length)return;
-  const c0=counts();S={mode:"daily",q,pos:0,first:0,firstOk:0,newCount:0,seen:new Set(),answered:false,before:{started:c0.learned,badges:earned()}};
+  const c0=counts();S={mode:"daily",q,pos:0,first:0,firstOk:0,newCount:0,seen:new Set(),answered:false,t0:Date.now(),before:{started:c0.learned,badges:earned()}};
+  mt("track","session_start",{mode:"daily",items:q.length,extra:extra?1:0});
   tab="today";render();
 }
 function startBoss(track,n){
   const words=unitsOf()[n];
   const q=shuffle(words.slice()).map(i=>({i,t:"quiz",boss:true}));
-  const c0=counts();S={mode:"boss",testOut:words.some(i=>!rec(i)),track,unit:n,q,pos:0,first:0,firstOk:0,seen:new Set(),answered:false,res:{},before:{started:c0.learned,badges:earned()}};
+  const c0=counts();S={mode:"boss",testOut:words.some(i=>!rec(i)),track,unit:n,q,pos:0,first:0,firstOk:0,seen:new Set(),answered:false,res:{},t0:Date.now(),before:{started:c0.learned,badges:earned()}};
+  mt("track","session_start",{mode:"unit_test",unit:n+1,items:q.length});
   unitOpen=null;tab="today";render();
 }
 function insertLater(item,gap){const at=Math.min(S.q.length,S.pos+1+gap);S.q.splice(at,0,item)}
@@ -564,6 +629,7 @@ function prepare(item){
 function grade(item,ok){
   const i=item.i,w=DATA[i].w;
   if(!S.seen.has(i)){S.seen.add(i);S.first++;if(ok)S.firstOk++}
+  if(ok&&FRESH)mt("firstCorrect");
   if(S.mode==="boss"){S.res[i]=ok;ENG.answer(w,ok,undefined,{unitTest:true});return}
   ENG.answer(w,ok,undefined,{retry:!!item.retry});
   if(!ok&&(item.tries||0)<2)insertLater({i,t:"quiz",retry:true,tries:(item.tries||0)+1},4);
@@ -575,7 +641,8 @@ function learnDone(known){
   ENG.see(w);S.newCount=(S.newCount||0)+1;insertLater({i:item.i,t:"quiz"},3);next();
 }
 function next(){S.pos++;S.answered=false;if(S.pos>=S.q.length)pushEvents();render()}
-function endSession(){S=null;pushEvents();render()}
+function endSession(){if(S&&!S.ended)mt("track","session_end",{mode:S.mode==="boss"?"unit_test":"daily",done:false,ms:Date.now()-(S.t0||Date.now()),at_item:S.pos,items:S.q.length,first:S.first,firstOk:S.firstOk});
+  S=null;pushEvents();mt("flush");render()}
 function finishBoss(){
   if(S.done)return;S.done=true;
   const n=Object.values(S.res).filter(Boolean).length,tot=S.q.length;
@@ -584,7 +651,8 @@ function finishBoss(){
   S.bossResult={n,tot,stars};
 }
 function renderSessionEnd(){
-  if(!S.ended){S.ended=true;if(S.mode==="boss")finishBoss();ENG.endSession(undefined,{first:S.first,firstOk:S.firstOk,mode:S.mode});S.fresh=earned().filter(x=>!S.before.badges.includes(x))}
+  if(!S.ended){S.ended=true;if(S.mode==="boss")finishBoss();
+    mt("track","session_end",{mode:S.mode==="boss"?"unit_test":"daily",done:true,ms:Date.now()-(S.t0||Date.now()),items:S.q.length,first:S.first,firstOk:S.firstOk});mt("flush");ENG.endSession(undefined,{first:S.first,firstOk:S.firstOk,mode:S.mode});S.fresh=earned().filter(x=>!S.before.badges.includes(x))}
   const gained=S.newCount||0;
   const fresh=S.fresh||[];const tr=TRACKS[state.settings.track];
   let head;
@@ -602,6 +670,7 @@ function renderSessionEnd(){
 }
 function renderSession(){
   if(S.pos>=S.q.length){renderSessionEnd();return}
+  if(FRESH)mt("milestone","first_card",{type:S.q[S.pos].t},true);
   const item=S.q[S.pos],o=DATA[item.i];
   const pct=Math.round(S.pos/S.q.length*100);
   const label=S.mode==="boss"?`Unit ${S.unit+1} ${S.testOut?"test out":"test"}`:"";
@@ -801,6 +870,7 @@ function testReadyHTML(){ // the first unit whose words are all learned but whos
       <div class="starkey" aria-label="Stars: 8 of 10 earns one, 9 earns two, 10 earns three"><span>8/10 <b>★</b></span><span>9/10 <b>★★</b></span><span>10/10 <b>★★★</b></span></div><button class="btn wide" data-unittest="${n}" style="margin-top:12px">Take the Unit ${n+1} test</button></section>`}
   return ""}
 function renderToday(){
+  if(FRESH)mt("milestone","home_view",{},true);setTimeout(maybeSurvey,0);
   const track=state.settings.track,tr=TRACKS[track];
   const due=dueList().length,nw=newList().length,L=tl();
   const done=L.q||0,remain=due+nw,total=done+remain,gp=total?done/total*100:100;
@@ -944,7 +1014,7 @@ function renderParent(){
   document.getElementById("exitP").onclick=()=>{PARENT=false;tab="today";render()};
   document.getElementById("nmGo").onclick=()=>{saveSettings({name:document.getElementById("nmIn").value.trim().slice(0,24)});render()};
   document.getElementById("pinReset").onclick=()=>{saveSettings({pin:""});PARENT=false;render()};
-  const so=document.getElementById("signOut");if(so)so.onclick=async()=>{await pushEvents();await sb.auth.signOut()};
+  const so=document.getElementById("signOut");if(so)so.onclick=async()=>{await pushEvents();await mt("flush");await sb.auth.signOut()};
   const tzs=document.getElementById("tzSel");if(tzs)tzs.onchange=async()=>{if(!ASCore.validTz(tzs.value))return;PROFILE.timezone=tzs.value;
     if(!DEMO)try{await sb.from("profiles").update({timezone:tzs.value,updated_at:new Date().toISOString()}).eq("user_id",USER.id)}catch(e){}
     buildEngine(ENG.history());render()};
@@ -969,20 +1039,21 @@ function renderLogin(){
     <p class="small muted" style="margin-top:22px">Studying with a parent? Use one email per student, so each report stays separate.</p>`;
   const go=async()=>{const v=document.getElementById("em").value.trim();if(!/^\S+@\S+\.\S+$/.test(v))return;
     const {error}=await sb.auth.signInWithOtp({email:v,options:{emailRedirectTo:location.origin+location.pathname}});
-    if(error){document.getElementById("emMsg").textContent="Couldn't send the link. Check the address and try again.";return}
-    loginSent=v;renderLogin();document.getElementById("em").value=v;document.getElementById("otp").focus()};
+    if(error){mt("track","error_view",{where:"send_code"});document.getElementById("emMsg").textContent="Couldn't send the link. Check the address and try again.";return}
+    mt("milestone","email_sent");loginSent=v;renderLogin();document.getElementById("em").value=v;document.getElementById("otp").focus()};
   document.getElementById("emGo").onclick=go;
   document.getElementById("em").addEventListener("keydown",e=>{if(e.key==="Enter")go()});
   const verify=async()=>{const code=document.getElementById("otp").value.replace(/\D/g,""),msg=document.getElementById("otpMsg");
     if(code.length<6){msg.textContent="Type the whole code from the email.";return}
     msg.textContent="Checking…";
     const {error}=await sb.auth.verifyOtp({email:loginSent,token:code,type:"email"});
-    if(error){msg.textContent="That code didn't work. Check it, or send a new email and use the newest code.";return}
+    if(error){mt("track","error_view",{where:"verify_code"});msg.textContent="That code didn't work. Check it, or send a new email and use the newest code.";return}
     loginSent=null};   // onAuthStateChange takes over from here
   document.getElementById("otpGo").onclick=verify;
   document.getElementById("otp").addEventListener("keydown",e=>{if(e.key==="Enter")verify()});
 }
 function render(){
+  try{mt("setScreen",screenName());if(READY&&!USER&&!loginSent)mt("milestone","login_view")}catch(e){}
   document.body.classList.toggle("sess",!!S&&tab==="today"&&!!USER);
   document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-current",b.dataset.tab===tab?"page":"false"));
   if(!READY){app.innerHTML=`<p class="muted" style="margin-top:28px">Loading…</p>`;return}
@@ -990,7 +1061,9 @@ function render(){
   if(tab==="parent"){if(S){S=null}PARENT?renderParent():renderParentGate();return}
   if(tab==="today"&&S)renderSession();else if(tab==="today")renderToday();else if(tab==="words")renderWords();else renderProgress();
 }
-document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{tab=b.dataset.tab;render();window.scrollTo(0,0)});
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{if(b.dataset.tab!==tab){mt("tabChange",b.dataset.tab);try{history.pushState({tab:b.dataset.tab},"")}catch(e){}}tab=b.dataset.tab;render();window.scrollTo(0,0)});
+try{history.replaceState({tab:"today"},"")}catch(e){}
+window.addEventListener("popstate",e=>{const t=e.state&&e.state.tab;if(!t||!USER)return;mt("track","back_nav",{from:tab,to:t});tab=t;render();window.scrollTo(0,0)});
 app.addEventListener("change",e=>{if(e.target.id==="remTime"){HABIT.time=e.target.value||"20:00";HABIT.set=false;saveHabit();render()}});
 app.addEventListener("click",e=>{
   if(e.target.closest("[data-install]")){if(installEvt){const ev=installEvt;installEvt=null;ev.prompt();Promise.resolve(ev.userChoice).finally(()=>{if(onToday())render()})}return}

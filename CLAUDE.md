@@ -27,6 +27,9 @@ Story: built by a mom for her daughter "A" (never use the daughter's real name a
 - `public/` static site, no build step. `index.html` = landing (EN / 한국어 / 中文), `app/index.html` = the app (all 350 words embedded as JSON).
 - Progress (Phase 1, 2026-11-28): append-only event log `public.learning_events`; word states are computed by `public/app/core.js` (one state machine, see `STATE_MACHINE.md`). Unit membership is frozen in `public/app/units.js`, word IDs in `content/word-ids.json` (append-only). The app also writes a computed copy into `public.progress` for rollback.
 - Tests: `npm test` (Node built-in runner, no dependencies). `BUGFIX.md` has the results.
+- E2E: `npm run e2e` (Playwright, Chromium + WebKit at 375px) runs the real app against `tests/browser/fake-supabase.js`, never production.
+- Measurement (Phase 2): `public/app/metrics.js` → `public.analytics_events` (insert-only, device id + account id, no email/typed text/IP) and `public.survey_responses`. Switch: `metricsEnabled` + `metricsFrom` in `public/config.js` (privacy policy update posted 2026-11-28, effective and measurement starts 2026-12-05 KST). Admin dashboard `/admin/` calls `admin_metrics()`; admins are listed in `public.admins` (okmihoagain@gmail.com).
+- Brand (owner, 2026-11-28): catchphrase "Your Saturday Boost, A's SAT"; app name stays "A's SAT Words". Mascot "A" art: `G:\공유 드라이브\2. 프로젝트\[AsSAT]\SAT 마스코트 A` (PNG). Colors navy #1B2556, gold #F2B630, cream #FBF5EA.
 - `public/config.js` = runtime settings. Empty `supabaseUrl` => local demo mode (purchases simulated in localStorage).
 - Supabase: email link + 6-digit code auth, tables `learning_events`, `profiles`, `parent_links`, `progress` (legacy copy), `entitlements`, `payments` (migrations in `supabase/migrations/`, RLS on).
 - Supabase Edge Functions: `paddle-webhook` (verifies Paddle signature, grants/revokes access) and `guarantee` (44-day promise).

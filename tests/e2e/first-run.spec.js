@@ -1,0 +1,103 @@
+// Phase 2 end-to-end: sign up -> first study -> come back and the progress is still there,
+// plus the measurement rows and the one-question survey. Runs against the fake backend only.
+const { test, expect } = require("@playwright/test");
+
+async function signIn(page, email) {
+  await page.goto("/app/");
+  await expect(page.getByRole("heading", { name: "Start with your email" })).toBeVisible();
+  await page.fill("#em", email);
+  await page.click("#emGo");
+  await page.fill("#otp", "123456");
+  await page.click("#otpGo");
+  await expect(page.locator("#go")).toBeVisible();
+}
+// answer the current card the right way, through the real buttons
+async function step(page) {
+  const st = await page.evaluate(() => {
+    if (!S) return { none: true };
+    if (S.pos >= S.q.length) return { end: true };
+    const it = S.q[S.pos];
+    if (it.t === "learn") return { learn: true };
+    if (S.answered) return { answered: true };
+    return { type: it.type, key: it.type === "sat" ? 0 : it.i, word: DATA[it.i].w };
+  });
+  if (st.none) return "none";
+  if (st.end) { await page.click("#home"); return "end"; }
+  if (st.learn) { await page.click("#got"); return "learn"; }
+  if (st.answered) { await page.click("#nx"); return "next"; }
+  if (st.type === "spell") { await page.fill("#sp", st.word); await page.click("#chk"); }
+  else await page.click(`.opt[data-k="${st.key}"]`);
+  return "answered";
+}
+const rowsOf = (page, table) => page.evaluate(t => (window.__fake.load()[t] || []), table);
+const flushed = page => page.evaluate(async () => { await mt("flush"); return outbox().length; });
+
+test("sign up, first study, come back: progress is kept and every first-run step is measured", async ({ page }) => {
+  await signIn(page, "new.student@example.com");
+  await page.click("#go");
+  let answered = 0;
+  for (let k = 0; k < 60 && answered < 3; k++) { const r = await step(page); if (r === "answered") answered++; if (r === "none" || r === "end") break; }
+  expect(answered).toBeGreaterThanOrEqual(3);
+  await page.click("#quit");                       // leave mid-session: answers so far must be kept
+
+  const before = await page.evaluate(() => ({ started: ENG.counts().started, history: ENG.history().filter(e => e.kind === "answer").length }));
+  expect(before.history).toBeGreaterThanOrEqual(3);
+  await expect.poll(() => flushed(page)).toBe(0);  // outbox sent to the (fake) server
+
+  await page.reload();                             // come back
+  await expect(page.locator("#go")).toBeVisible();
+  const after = await page.evaluate(() => ({ started: ENG.counts().started, history: ENG.history().filter(e => e.kind === "answer").length }));
+  expect(after).toEqual(before);
+
+  await page.evaluate(() => mt("flush"));
+  const rows = await rowsOf(page, "analytics_events");
+  const order = [];
+  rows.forEach(r => { if (!order.includes(r.name)) order.push(r.name); });
+  const funnel = ["app_open", "login_view", "email_sent", "code_verified", "home_view", "session_start", "first_card", "first_correct", "session_end"];
+  expect(order.filter(n => funnel.includes(n))).toEqual(funnel);
+  expect(JSON.stringify(rows)).not.toContain("@");                    // no email anywhere
+  const fc = rows.find(r => r.name === "first_correct");
+  expect(fc.props.taps).toBeGreaterThan(3);
+  expect(fc.props.ms).toBeGreaterThan(0);
+  expect(rows.filter(r => r.name === "first_correct").length).toBe(1);
+  expect(rows.some(r => r.name === "screen_time" && r.screen === "login" && r.props.ms > 0)).toBe(true);
+  expect(rows.filter(r => r.user_id).every(r => r.user_id === "user-newstudentexamplecom")).toBe(true);
+});
+
+test("repeated taps on the same button are recorded as a confusion signal", async ({ page }) => {
+  await page.goto("/app/");
+  await page.click("#emGo"); await page.click("#emGo"); await page.click("#emGo");   // empty email: nothing happens
+  await page.evaluate(() => mt("flush"));
+  const rows = await rowsOf(page, "analytics_events");
+  const rage = rows.filter(r => r.name === "rage_tap");
+  expect(rage.length).toBe(1);
+  expect(rage[0].props.target).toBe("button#emGo");
+  expect(rage[0].screen).toBe("login");
+});
+
+test("survey: shown once on the second visit without a first correct answer, and the answer is saved", async ({ page }) => {
+  await signIn(page, "stuck.student@example.com");
+  await expect(page.locator(".sheet")).toHaveCount(0);                 // first visit: no survey
+  await page.reload();
+  await expect(page.locator(".sheet")).toBeVisible();
+  await expect(page.getByText("What was hardest?")).toBeVisible();
+  await page.getByLabel("Knowing what to tap").check();
+  await page.fill("#svC", "the start button");
+  await page.getByRole("button", { name: "Send" }).click();
+  await expect(page.locator(".sheet")).toHaveCount(0);
+  const sv = await rowsOf(page, "survey_responses");
+  expect(sv).toHaveLength(1);
+  expect(sv[0]).toMatchObject({ trigger: "no_first_correct", choice: 2, comment: "the start button", user_id: "user-stuckstudentexamplecom" });
+  const prof = (await rowsOf(page, "profiles")).find(p => p.user_id === "user-stuckstudentexamplecom");
+  expect(prof.survey_at).toBeTruthy();
+  await page.reload();
+  await expect(page.locator("#go")).toBeVisible();
+  await page.waitForTimeout(1500);
+  await expect(page.locator(".sheet")).toHaveCount(0);                 // never twice
+});
+
+test("the Today screen fits a 375px phone without sideways scrolling", async ({ page }) => {
+  await signIn(page, "phone.student@example.com");
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  expect(overflow).toBeLessThanOrEqual(0);
+});

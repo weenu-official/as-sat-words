@@ -366,5 +366,20 @@ footer a{margin-right:14px}
   else setTimeout(run,300);
 })();
 </script>
+<!-- measurement: a random device id and page events only (no email, no IP, nothing typed). See /app/metrics.js -->
+<script src="/config.js"></script>
+<script src="/app/metrics.js"></script>
+<script>
+(function(){try{
+  var C=window.AS_CONFIG||{};if(!C.supabaseUrl||!C.metricsEnabled||(C.metricsFrom&&Date.now()<Date.parse(C.metricsFrom))||!window.ASMetrics)return;
+  var m=ASMetrics.create({storage:localStorage,queueKey:"as-sat-m:q-landing",send:ASMetrics.restSender(C.supabaseUrl,C.supabaseAnonKey)});
+  var q=new URLSearchParams(location.search),ref="";try{ref=document.referrer?new URL(document.referrer).hostname:""}catch(e){}
+  m.setScreen("landing");
+  m.track("landing_view",{lang:(navigator.language||"").slice(0,5),ref:ref,src:(q.get("utm_source")||q.get("ref")||"").slice(0,30)});
+  document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="/app"]');if(a){m.track("landing_cta",{});m.hidden();m.flush()}});
+  document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden"){m.hidden();m.flush()}else m.visible()});
+  setTimeout(function(){m.flush()},1500);
+}catch(e){}})();
+</script>
 </body>
 </html>

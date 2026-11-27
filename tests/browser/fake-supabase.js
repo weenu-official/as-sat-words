@@ -41,6 +41,17 @@
     };
     return b;
   }
+  // REST inserts the app sends directly (measurement rows, survey answers): stored in the same fake db
+  const realFetch = window.fetch.bind(window);
+  window.fetch = async (url, init) => {
+    const m = /^https:\/\/fake\.local\/rest\/v1\/(\w+)/.exec(String(url));
+    if (!m) return realFetch(url, init);
+    window.__fake.calls.push("rest " + m[1]);
+    if (window.__fake.offline) throw new TypeError("Failed to fetch");
+    const db = load(); const rows = db[m[1]] || (db[m[1]] = []);
+    const body = JSON.parse((init && init.body) || "[]"); (Array.isArray(body) ? body : [body]).forEach(r => rows.push(r));
+    save(db); return new Response(null, { status: 201 });
+  };
   const getSession = () => { try { return JSON.parse(localStorage.getItem(sessionKey)); } catch (e) { return null; } };
   window.supabase = { createClient() { return {
     from: q,

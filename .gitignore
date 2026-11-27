@@ -5,3 +5,8 @@ node_modules/
 .DS_Store
 # pilot data exports contain personal data
 backups/
+
+# end-to-end test output
+tests/e2e/.harness/
+test-results/
+playwright-report/
