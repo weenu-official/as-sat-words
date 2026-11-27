@@ -64,8 +64,8 @@ test("W6 new-word rules: the form appears once, 15-35 words, two per field, no n
 test("W7 strict mode requires roots, synonyms and a context question that does not give the answer away", () => {
   const w = good();
   assert.ok(checkWord(w, { strict: true }).some(m => /context question missing/.test(m)));
-  w.roots = [{ part: "luc-", meaning: "light" }]; w.synonyms = ["clear", "coherent"]; w.antonyms = ["confusing"];
-  w.context = { text: "Her ______ summary made the complex study easy to follow.", options: ["lucid", "murky", "tedious", "vague"], answer: 0, why: "A summary that makes things easy to follow is clear." };
+  w.roots = [{ part: "lucidus (Latin)", meaning: "bright, clear" }]; w.senses[0].synonyms = ["clear", "coherent"]; w.senses[0].antonyms = ["confusing"];
+  w.context = { text: "Her ______ summary made the complex study easy to follow.", options: ["murky", "lucid", "tedious", "brief"], answer: 1, why: "A summary that makes things easy to follow is clear." };
   assert.deepEqual(checkWord(w, { strict: true }).filter(m => !/too similar/.test(m)), []);
   w.context.text = "Her lucid ______ made it easy.";
   assert.ok(checkWord(w, { strict: true }).some(m => /gives the answer away/.test(m)));
@@ -75,4 +75,15 @@ test("W8 reference texts (WordNet, classic sentences) cannot be copied", () => {
   const w = good();
   const ref = w.examples[3].text;
   assert.ok(checkWord(w, { reference: [ref] }).some(m => /reference text/.test(m)));
+});
+
+test("W9 synonyms and antonyms belong to each sense; look-alike context options are caught", () => {
+  const w = good(); w.synonyms = ["clear"];
+  assert.ok(checkWord(w).some(m => /go inside each sense/.test(m)));
+  const two = good(); two.senses.push({ pos: "adj", def: "able to think clearly" });
+  two.senses[0].synonyms = ["clear", "plain"]; two.senses[0].antonyms = []; two.roots = [{ part: "lucidus (Latin)", meaning: "bright" }];
+  two.context = { text: "Her ______ summary made the complex study easy to follow.", options: ["murky", "lucid", "obscure", "obscured"], answer: 1, why: "It was easy to follow, so it was clear." };
+  const p = checkWord(two, { strict: true });
+  assert.ok(p.some(m => /sense 2 synonyms must be a list/.test(m)), "every sense needs its own synonyms in strict mode");
+  assert.ok(p.some(m => /look alike/.test(m)));
 });

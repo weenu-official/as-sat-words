@@ -1,6 +1,6 @@
 // Content validator (Phase 4). One rule set for every word, used by the build script, the tests and the
 // content workflow. Returns a list of problems; an empty list means the content may ship.
-//   validate(words, { strict }) : strict also requires roots, synonyms/antonyms and a context question
+//   validate(words, { strict }) : strict also requires roots, synonyms/antonyms for every sense and a context question
 //   checkWord(entry, opts)      : the same checks for one word (used while writing new content)
 
 export const FIELDS = ["History", "Science", "Literature", "Social science", "Current affairs"];
@@ -75,7 +75,18 @@ export function checkWord(w, opts = {}) {
   const strict = !!opts.strict;
   const arr = (k, min) => { const v = w[k]; if (v == null && !strict) return; if (!Array.isArray(v)) return add(`${k} must be a list`); if (strict && v.length < min) add(`${k}: needs at least ${min}`);
     v.forEach(x => { if (typeof x !== "string" || !/^[a-z][a-z -]*$/.test(x)) add(`${k}: "${x}" must be a lowercase word`); if (x === w.word) add(`${k}: lists the word itself`); }); };
-  arr("synonyms", 2); arr("antonyms", 0);
+  if (w.synonyms != null || w.antonyms != null) add("synonyms/antonyms go inside each sense (senses[i].synonyms / senses[i].antonyms)");
+  (w.senses || []).forEach((s, i) => {
+    const list = (k, min) => { const v = s[k]; if (v == null && !strict) return; if (!Array.isArray(v)) return add(`sense ${i + 1} ${k} must be a list`);
+      if (strict && v.length < min) add(`sense ${i + 1} ${k}: needs at least ${min}`);
+      v.forEach(x => { if (typeof x !== "string" || !/^[a-z][a-z -]*$/.test(x)) add(`sense ${i + 1} ${k}: "${x}" must be a lowercase word`); if (x === w.word) add(`sense ${i + 1} ${k}: lists the word itself`); }); };
+    list("synonyms", 2); list("antonyms", 0);
+  });
+  // context question options: four different words, none a near-copy of another (owner reviewers: no two look-alike distractors)
+  if (w.context && Array.isArray(w.context.options)) {
+    const o = w.context.options.map(x => String(x).toLowerCase());
+    for (let i = 0; i < o.length; i++) for (let j = i + 1; j < o.length; j++) if (o[i].slice(0, 5) === o[j].slice(0, 5)) add(`context: options "${o[i]}" and "${o[j]}" look alike`);
+  }
   if (w.roots != null || strict) {
     if (!Array.isArray(w.roots)) add("roots must be a list");
     else { if (strict && !w.roots.length) add("roots: needs at least one part");

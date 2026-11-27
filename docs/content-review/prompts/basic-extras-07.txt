@@ -1,0 +1,29 @@
+You are adding word-study content to "A's SAT Words", a Digital SAT vocabulary app for US high school students. These words already have definitions and example sentences; do NOT write new definitions or examples.
+
+WORDS (word | existing learner definition(s))
+innate | 1. (adj) present from birth rather than learned
+spontaneous | 1. (adj) happening naturally without planning or outside cause  2. (adj) done on impulse, without planning
+divergence | 1. (noun) a difference or separation that develops between things
+deviation | 1. (noun) a departure from what is normal, expected, or planned
+variance | 1. (noun) a difference or disagreement  2. (noun) at variance: in conflict or disagreement
+susceptible | 1. (adj) easily affected or harmed by something
+logical | 1. (adj) based on clear, sound reasoning  2. (adj) expected or sensible given the situation
+demonstrative | 1. (adj) openly showing feelings, especially affection  2. (adj) serving to show or prove something
+validate | 1. (verb) to show or confirm that something is true or correct  2. (verb) to officially approve or make legally valid
+simulate | 1. (verb) to create a model or imitation of a real process  2. (verb) to pretend to have a feeling or condition
+
+RULES
+- Everything must be ORIGINAL writing. Do not copy from dictionaries, books or websites.
+- "roots": 1-3 entries tracing the word's REAL origin, e.g. {"part":"traicere (Latin)","meaning":"to throw across"} or {"part":"bene- (Latin)","meaning":"well"}. Name the actual Latin/Greek/Old English source word. Do NOT invent neat prefix + stem + suffix splits that teach a false word-building rule. If the word is an English compound, give the honest breakdown (e.g. "under-" + "score").
+- Synonyms and antonyms belong to EACH existing definition, in the same order: every definition gets "synonyms" (2-4 single lowercase words that fit THAT sense) and "antonyms" (0-3 single lowercase words that are TRUE opposites of that sense; use [] if none fit). A word that only follows or tests the idea is not an antonym (e.g. "verify" is not the opposite of "hypothesize").
+- "context": one Digital SAT "Words in Context" style question:
+  - "text": a 25-60 word passage with exactly one blank written as ______ (six underscores). The passage must NOT contain the target word. Facts must be accurate (or use clearly fictional people and places; never an unnamed "study" presented as real).
+  - One option is the target word (or the exact form that fits the blank).
+  - "options": 4 single words. ALL FOUR must fit the blank grammatically (same part of speech and the same sentence pattern, e.g. all take "someone to do something"), so grammar alone never gives the answer away. The 3 wrong options must look tempting on a quick read but be clearly wrong once the whole passage is understood. Never use two wrong options that mean almost the same thing (e.g. "vague" and "ambiguous"), and avoid options that are plain opposites of the clue. Do not make the passage restate the answer word-for-word right after the blank.
+  - "answer": the 0-based index of the correct option. Spread the answers across positions 0, 1, 2 and 3 within each batch.
+  - "why": one sentence explaining the clue that points to the answer.
+
+OUTPUT
+Reply with ONLY valid JSON: no explanation, no markdown code fences. A list with one object per word:
+[{"id":"word","senses":[{"synonyms":["...","..."],"antonyms":["..."]}],"roots":[{"part":"...","meaning":"..."}],"context":{"text":"... ______ ...","options":["a","b","c","d"],"answer":1,"why":"..."}}]
+"senses" has one object per existing definition, in the same order (2 objects for a word with 2 definitions).

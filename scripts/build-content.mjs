@@ -11,13 +11,11 @@ export function buildData(words, units) {
   const published = new Set(units.flat());
   return words.filter(w => w.status === "reviewed" && published.has(w.id)).sort((a, b) => a.order - b.order).map(w => {
     const o = { w: w.word, r: w.meta && w.meta.appRank != null ? w.meta.appRank : w.order,
-      s: w.senses.map(s => ({ p: ABBR[s.pos] || s.pos, d: s.def })),
+      s: w.senses.map(s => Object.assign({ p: ABBR[s.pos] || s.pos, d: s.def }, s.synonyms && s.synonyms.length ? { sy: s.synonyms } : {}, s.antonyms && s.antonyms.length ? { an: s.antonyms } : {})),
       x: w.examples.map(x => ({ e: x.text, c: x.form, s: x.sense, src: "own", f: x.field })) };
-    // word-study fields, when written (Phase 4): unit, difficulty, roots, synonyms, antonyms, context question
+    // word-study fields, when written (Phase 4): unit, difficulty, roots, context question (synonyms/antonyms sit in each sense)
     o.u = w.unit; o.lv = w.difficulty;
     if (w.roots && w.roots.length) o.ro = w.roots;
-    if (w.synonyms && w.synonyms.length) o.sy = w.synonyms;
-    if (w.antonyms && w.antonyms.length) o.an = w.antonyms;
     if (w.context) o.cx = w.context;
     return o;
   });

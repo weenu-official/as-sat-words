@@ -31,6 +31,7 @@ Story: built by a mom for her daughter "A" (never use the daughter's real name a
 - Measurement (Phase 2): `public/app/metrics.js` → `public.analytics_events` (insert-only, device id + account id, no email/typed text/IP) and `public.survey_responses`. Switch: `metricsEnabled` + `metricsFrom` in `public/config.js` (privacy policy update posted 2026-11-28, effective and measurement starts 2026-12-05 KST). Admin dashboard `/admin/` calls `admin_metrics()`; admins are listed in `public.admins` (okmihoagain@gmail.com, asat@weenu.com).
 - Product family (owner, 2026-11-28): one app per subject, not one app with a subject menu. "A's SAT Words" (this app, /app/) now; later "A's SAT Reading", "A's SAT Grammar", "A's SAT Math", each its own simple PWA under sat.weenu.com/<subject>/ with the same 3 tabs. Shared: one Supabase project, one account (same origin, so one sign-in), one brand. Each learning/payment/measurement record must say which app it belongs to (add this in Phase 4 schema work; Words-only data needs no change today). Parent weekly email combines all apps into one report.
 - UI principle (owner, 2026-11-28): used every day, so it must stay simple and never look childish. Mascot only on sign-in and "goal done"; one flat primary button per screen; no highlighter marks or playful decorations.
+- Level names shown to users (owner, 2026-11-28): **Essential 350 · Challenge 300 · Advanced 450** (never "Basic" in user-facing text; internal set ids stay basic/challenge/extra). Program = Essential + Challenge; advanced course = Advanced 450.
 - Brand (owner, 2026-11-28): catchphrase "Your Saturday Boost, A's SAT"; app name stays "A's SAT Words". Mascot "A" art: `G:\공유 드라이브\2. 프로젝트\[AsSAT]\SAT 마스코트 A` (PNG). Colors navy #1B2556, gold #F2B630, cream #FBF5EA.
 - `public/config.js` = runtime settings. Empty `supabaseUrl` => local demo mode (purchases simulated in localStorage).
 - Supabase: email link + 6-digit code auth, tables `learning_events`, `profiles`, `parent_links`, `progress` (legacy copy), `entitlements`, `payments` (migrations in `supabase/migrations/`, RLS on).
@@ -47,11 +48,13 @@ Story: built by a mom for her daughter "A" (never use the daughter's real name a
 - Refund policy shown to users: within 7 days if units beyond the trial were not used.
 - **Owner decisions 2026-11-28 (apply when the Challenge 300 content ships; until then the rules above stay live):**
   - 3-month program = **650 words** (Basic 350 + Challenge 300, units 1–65), still 10 new words a day: 65 study days, about 81 days with rest days, inside the 90-day access.
-  - Promise becomes option (b): **650 words within 90 days** (replaces the 44-day / 350-word promise for new buyers; exact study-day threshold to confirm with the owner, proposed 65 of the first 90 days).
-  - **Extra 450 = advanced course** (units 66–110), opened together with the review pass (extension).
+  - **Access = 1 year** (was 90 days) with an in-app **90-day study plan** for commitment (day N of 90, expected finish date, streak, Friday parent report).
+  - **No conditional promise** any more (the 44-day promise and the later "650 in 90 days" idea are both dropped; remove the guarantee logic, texts and terms when switching).
+  - **Advanced course (replaces the review pass)**: opens Extra 450 (units 66–110) for good, and if less than 3 months of access remain, extends access to 3 months from the purchase date. Price **$29 / 39,000원** (owner changed from $39 the same day).
+  - **Bundle** program + advanced course sold from the start: **$59 / 79,000원**.
+  - Content production (owner 2026-11-28): path B — the owner generates drafts in Claude chat with the prompts, saves them to `G:\공유 드라이브\2. 프로젝트\[AsSAT]\content-drafts\`, cross-reviews with two other AIs; Claude runs the checks, fixes and merges. Prompts for owner-run generation live in `docs/content-review/prompts/`.
   - Paddle vendor account approved 2026-11-28. Order (owner): finish the 650-word switch first, THEN ask the owner again before the Paddle live cutover (branch `go-live`). Never cut over without that second confirmation.
   - No real buyers yet (pilot used test cards only), so no grandfathering is needed.
-  - Owner leaning (2026-11-28, pending final answer): replace the conditional promise with longer access (proposed 1 year) + an in-app 90-day plan; Extra 450 opens permanently with the extension, which also adds access time.
 
 ## Content rules
 - Word content lives in `content/words.json` (Phase 4, one entry per word: id, app, set, order, unit, pos, senses, examples, difficulty, roots, synonyms, antonyms, context, status). Run `node scripts/build-content.mjs` to validate it and regenerate `public/app/words.js` (never edit words.js by hand). Rules are in `content/validate.mjs`. Do not edit definitions or example sentences without being asked.

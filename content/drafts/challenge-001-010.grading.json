@@ -1,0 +1,2148 @@
+{
+  "summary": "Write, independently grade and fix original learner content for a batch of SAT words",
+  "agentCount": 6,
+  "logs": [],
+  "result": [
+    {
+      "final": [
+        {
+          "id": "distinctive",
+          "senses": [
+            {
+              "pos": "adj",
+              "def": "easy to recognize because it is clearly different from others"
+            }
+          ],
+          "examples": [
+            {
+              "text": "Roman soldiers carried shields painted with distinctive symbols, so commanders could quickly tell one legion apart from another across a crowded battlefield.",
+              "form": "distinctive",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "The Gothic cathedrals of medieval France share a distinctive style, with pointed arches and tall stained-glass windows that set them apart from earlier churches.",
+              "form": "distinctive",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "Each zebra has a distinctive pattern of stripes, and researchers use these one-of-a-kind markings to identify individual animals much like human fingerprints.",
+              "form": "distinctive",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "Chemists recognized the gas by its distinctive smell of rotten eggs, a scent that no other substance in the sample produced.",
+              "form": "distinctive",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "The narrator's distinctive voice, full of odd jokes and rambling sentences, makes the novel instantly recognizable even when a reader opens it to a random page.",
+              "form": "distinctive",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "Every child in the little harbor town could spot the old lighthouse keeper from far away, because he always wore a distinctive red coat with shiny brass buttons.",
+              "form": "distinctive",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "Linguists note that many regions of the United States have distinctive accents, allowing listeners to guess where a speaker grew up after hearing only a few words.",
+              "form": "distinctive",
+              "sense": 0,
+              "field": "Social science"
+            },
+            {
+              "text": "Anthropologists observed that each village in the valley wove baskets with a distinctive knot, so traders could tell exactly where every basket had been made.",
+              "form": "distinctive",
+              "sense": 0,
+              "field": "Social science"
+            },
+            {
+              "text": "City planners hope a distinctive new bridge, shaped like a curling wave, will give the waterfront a landmark that looks unlike anything else in the region.",
+              "form": "distinctive",
+              "sense": 0,
+              "field": "Current affairs"
+            },
+            {
+              "text": "Wildlife officials asked hikers to report sightings of the rare bird, which is easy to pick out thanks to its distinctive bright orange crest.",
+              "form": "distinctive",
+              "sense": 0,
+              "field": "Current affairs"
+            }
+          ],
+          "roots": [
+            {
+              "part": "dis-",
+              "meaning": "apart"
+            },
+            {
+              "part": "stinguere",
+              "meaning": "to prick or mark"
+            },
+            {
+              "part": "-ive",
+              "meaning": "having the quality of"
+            }
+          ],
+          "synonyms": [
+            "characteristic",
+            "unique",
+            "recognizable",
+            "unmistakable"
+          ],
+          "antonyms": [
+            "ordinary",
+            "common",
+            "generic"
+          ],
+          "context": {
+            "text": "Ornithologists can identify the wood thrush even when it stays hidden in dense forest, because its flute-like song is so ______ that no other North American bird produces anything quite like it.",
+            "options": [
+              "distinctive",
+              "ordinary",
+              "temporary",
+              "ambiguous"
+            ],
+            "answer": 0,
+            "why": "The song can identify the bird because no other bird sounds like it, so it must be unmistakably different."
+          }
+        },
+        {
+          "id": "hypothesize",
+          "senses": [
+            {
+              "pos": "verb",
+              "def": "to suggest a possible explanation that can later be tested"
+            }
+          ],
+          "examples": [
+            {
+              "text": "Historians hypothesize that the ancient city was abandoned because of a long drought, though they are still searching for evidence to test that idea.",
+              "form": "hypothesize",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "Some scholars have hypothesized that the Silk Road spread farming techniques as well as goods, an idea they examine by comparing crops grown along its routes.",
+              "form": "hypothesized",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "Before running the experiment, the students hypothesized that plants given more sunlight would grow taller, and then they measured each seedling to check.",
+              "form": "hypothesized",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "Astronomers once hypothesized that an unseen planet was tugging on the orbit of Uranus, and later observations confirmed that Neptune existed.",
+              "form": "hypothesized",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "In the mystery novel, the young detective hypothesizes that the butler hid the key, but she refuses to accuse anyone until she finds proof.",
+              "form": "hypothesizes",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "Poetry scholars often hypothesize about when an undated sonnet was written, proposing a likely year based on its themes and then checking that guess against the poet's letters.",
+              "form": "hypothesize",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "Economists hypothesized that lowering bus fares would increase ridership, so the city tried the idea on three routes before changing prices everywhere.",
+              "form": "hypothesized",
+              "sense": 0,
+              "field": "Social science"
+            },
+            {
+              "text": "The psychologist hypothesized that students remember new words better after sleeping, and she designed a study comparing morning and evening learners.",
+              "form": "hypothesized",
+              "sense": 0,
+              "field": "Social science"
+            },
+            {
+              "text": "Engineers hypothesize that tiny cracks caused the bridge cable to weaken, and they plan to run stress tests before drawing any firm conclusions.",
+              "form": "hypothesize",
+              "sense": 0,
+              "field": "Current affairs"
+            },
+            {
+              "text": "Health officials studying the outbreak hypothesized that contaminated water was the source, then collected samples from local wells to see whether they were right.",
+              "form": "hypothesized",
+              "sense": 0,
+              "field": "Current affairs"
+            }
+          ],
+          "roots": [
+            {
+              "part": "hypo-",
+              "meaning": "under"
+            },
+            {
+              "part": "thesis",
+              "meaning": "a placing or proposition"
+            },
+            {
+              "part": "-ize",
+              "meaning": "to make or do"
+            }
+          ],
+          "synonyms": [
+            "theorize",
+            "speculate",
+            "propose",
+            "posit"
+          ],
+          "antonyms": [],
+          "context": {
+            "text": "Unable to observe the extinct reptile's behavior directly, the paleontologists could only ______ that it hunted in groups, basing this tentative explanation on several skeletons found together; future fossil discoveries may confirm or overturn the idea.",
+            "options": [
+              "verify",
+              "hypothesize",
+              "dismiss",
+              "document"
+            ],
+            "answer": 1,
+            "why": "The scientists offer a tentative explanation that future evidence may confirm or overturn, which is what it means to propose an untested idea."
+          }
+        },
+        {
+          "id": "underscore",
+          "senses": [
+            {
+              "pos": "verb",
+              "def": "to emphasize something or show clearly how important it is"
+            }
+          ],
+          "examples": [
+            {
+              "text": "The devastation of the Dust Bowl underscored the need for better farming practices, prompting the government to teach soil conservation across the Great Plains.",
+              "form": "underscored",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "The sinking of the Titanic underscored how dangerous it was to sail without enough lifeboats, and new safety rules soon required room for every passenger.",
+              "form": "underscored",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "The rapid spread of the flu each winter underscores the importance of vaccines, which help protect both individuals and the people around them.",
+              "form": "underscores",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "Repeated failures of the early rocket tests underscored a simple lesson for engineers: even tiny errors in fuel mixtures can have enormous consequences.",
+              "form": "underscored",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "The author underscores the loneliness of her main character by describing his empty kitchen, his silent phone, and the single plate he washes every night.",
+              "form": "underscores",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "Shakespeare returns to images of blood throughout Macbeth, which underscores how guilt continues to haunt the characters long after their crimes.",
+              "form": "underscores",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "Results from one high school's student survey underscore how much teenagers value rest, since most respondents said they would choose a later start time.",
+              "form": "underscore",
+              "sense": 0,
+              "field": "Social science"
+            },
+            {
+              "text": "The researcher underscored her main point by repeating it three times and highlighting the key chart in bright yellow during the presentation.",
+              "form": "underscored",
+              "sense": 0,
+              "field": "Social science"
+            },
+            {
+              "text": "The long lines at the town's only clinic underscore the community's urgent need for more health care options in its rural neighborhoods.",
+              "form": "underscore",
+              "sense": 0,
+              "field": "Current affairs"
+            },
+            {
+              "text": "The mayor underscored the importance of the new recycling program by personally sorting bottles and cans at the town fair on Saturday.",
+              "form": "underscored",
+              "sense": 0,
+              "field": "Current affairs"
+            }
+          ],
+          "roots": [
+            {
+              "part": "under-",
+              "meaning": "beneath"
+            },
+            {
+              "part": "score",
+              "meaning": "a line or mark cut into something"
+            }
+          ],
+          "synonyms": [
+            "emphasize",
+            "highlight",
+            "stress"
+          ],
+          "antonyms": [
+            "downplay",
+            "minimize",
+            "obscure"
+          ],
+          "context": {
+            "text": "The museum's new exhibit places a tiny, worn pair of children's shoes at its entrance. Curators say the display is meant to ______ the human cost of the war, drawing visitors' attention to that cost before they see anything else.",
+            "options": [
+              "obscure",
+              "underscore",
+              "postpone",
+              "fabricate"
+            ],
+            "answer": 1,
+            "why": "The display is designed to draw attention to the war's human cost first, so it is meant to emphasize that cost."
+          }
+        },
+        {
+          "id": "conceptual",
+          "senses": [
+            {
+              "pos": "adj",
+              "def": "having to do with ideas or theories rather than real objects"
+            }
+          ],
+          "examples": [
+            {
+              "text": "Early plans for a railroad across the continent were largely conceptual, existing as bold ideas and rough maps long before surveyors chose an actual route through the mountains.",
+              "form": "conceptual",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "Leonardo da Vinci's flying machines remained conceptual sketches, because the materials and engines needed to build them did not exist in his time.",
+              "form": "conceptual",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "Einstein's famous thought experiments were purely conceptual, relying on imagined trains and light beams rather than on any laboratory equipment.",
+              "form": "conceptual",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "Before building a prototype, the engineering team spent weeks on the conceptual design, debating ideas on whiteboards without touching a single tool.",
+              "form": "conceptual",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "The novel explores conceptual questions about time and memory, asking readers to wrestle with ideas rather than simply follow a fast-paced plot.",
+              "form": "conceptual",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "The poet's later work is highly conceptual, focusing on abstract notions like freedom and silence instead of describing concrete scenes or people.",
+              "form": "conceptual",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "Students in the economics class built a conceptual model of supply and demand, using simple diagrams to explain ideas before analyzing real market data.",
+              "form": "conceptual",
+              "sense": 0,
+              "field": "Social science"
+            },
+            {
+              "text": "Sociologists argue that a generation is partly a conceptual category, a mental label people use to sort groups rather than a fixed biological fact.",
+              "form": "conceptual",
+              "sense": 0,
+              "field": "Social science"
+            },
+            {
+              "text": "The architects released only a conceptual drawing of the new library, explaining that the final plans would depend on the budget and community feedback.",
+              "form": "conceptual",
+              "sense": 0,
+              "field": "Current affairs"
+            },
+            {
+              "text": "Many math teachers argue that conceptual understanding of fractions matters more than memorizing rules, because students who grasp the idea can solve unfamiliar problems.",
+              "form": "conceptual",
+              "sense": 0,
+              "field": "Current affairs"
+            }
+          ],
+          "roots": [
+            {
+              "part": "con-",
+              "meaning": "together"
+            },
+            {
+              "part": "capere",
+              "meaning": "to take or grasp"
+            },
+            {
+              "part": "-ual",
+              "meaning": "relating to"
+            }
+          ],
+          "synonyms": [
+            "abstract",
+            "theoretical",
+            "notional"
+          ],
+          "antonyms": [
+            "concrete",
+            "practical",
+            "tangible"
+          ],
+          "context": {
+            "text": "Although the committee approved the proposal, its members noted that the plan was still largely ______: it laid out broad ideas about reducing traffic but included no budget, timeline, or engineering specifications.",
+            "options": [
+              "practical",
+              "conceptual",
+              "detailed",
+              "finished"
+            ],
+            "answer": 1,
+            "why": "The plan contains only broad ideas and lacks concrete details, so it exists mainly at the level of ideas."
+          }
+        },
+        {
+          "id": "trajectory",
+          "senses": [
+            {
+              "pos": "noun",
+              "def": "the curved path an object follows as it moves through air or space"
+            },
+            {
+              "pos": "noun",
+              "def": "the overall direction in which something develops over time"
+            }
+          ],
+          "examples": [
+            {
+              "text": "Medieval engineers studied the trajectory of stones launched by catapults, learning how to aim so each heavy missile would arc over castle walls.",
+              "form": "trajectory",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "The invention of the printing press changed the trajectory of European history, steering the continent toward wider literacy and the rapid spread of new ideas.",
+              "form": "trajectory",
+              "sense": 1,
+              "field": "History"
+            },
+            {
+              "text": "Physics students measured the trajectory of a tossed ball, tracing the smooth curved path it followed from the moment it left a hand until it landed.",
+              "form": "trajectory",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "Mission controllers adjusted the spacecraft's trajectory with a short engine burn, steering it onto the precise path needed to reach orbit around the moon.",
+              "form": "trajectory",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "In the fantasy tale, the archer held her breath and watched the arrow's trajectory as it curved high above the river and struck the distant target.",
+              "form": "trajectory",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "The novel follows the trajectory of a shy farm girl who, over many years, gradually grows into a confident leader of her community.",
+              "form": "trajectory",
+              "sense": 1,
+              "field": "Literature"
+            },
+            {
+              "text": "Sociologists study how early schooling shapes the trajectory of a person's career, influencing the direction a working life takes for decades.",
+              "form": "trajectory",
+              "sense": 1,
+              "field": "Social science"
+            },
+            {
+              "text": "Economists warned that the nation's debt was on an upward trajectory, rising steadily each year with no sign of changing direction.",
+              "form": "trajectory",
+              "sense": 1,
+              "field": "Social science"
+            },
+            {
+              "text": "Astronomers who watch for nearby asteroids calculate each one's trajectory, tracing the curved path it will follow through space to check whether it could ever come close to Earth.",
+              "form": "trajectory",
+              "sense": 0,
+              "field": "Current affairs"
+            },
+            {
+              "text": "The small startup's growth trajectory impressed investors, as the company expanded steadily from one cramped office to a dozen locations over several years.",
+              "form": "trajectory",
+              "sense": 1,
+              "field": "Current affairs"
+            }
+          ],
+          "roots": [
+            {
+              "part": "trans-",
+              "meaning": "across"
+            },
+            {
+              "part": "jacere",
+              "meaning": "to throw"
+            },
+            {
+              "part": "-ory",
+              "meaning": "relating to"
+            }
+          ],
+          "synonyms": [
+            "path",
+            "course",
+            "arc"
+          ],
+          "antonyms": [],
+          "context": {
+            "text": "After years of steady decline, the town's population changed direction when a new university campus opened nearby. Since then, its growth has followed an upward ______ that planners expect to continue for at least another decade.",
+            "options": [
+              "trajectory",
+              "anomaly",
+              "hierarchy",
+              "paradox"
+            ],
+            "answer": 0,
+            "why": "The passage describes the direction the town's growth has taken over time and is expected to keep following."
+          }
+        }
+      ],
+      "grade": {
+        "words": [
+          {
+            "id": "distinctive",
+            "defScore": 5,
+            "defNote": "Accurate, clear, not circular.",
+            "examples": [
+              {
+                "i": 0,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "Broadly supported (Vegetius and the Notitia Dignitatum describe unit shield emblems). Saying the designs were for commanders to tell legions apart is a slight simplification."
+              },
+              {
+                "i": 1,
+                "sense": 5,
+                "clue": 4,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 2,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 3,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "'Recognized the gas' without naming it (hydrogen sulfide) reads vague. Fine otherwise."
+              },
+              {
+                "i": 4,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 5,
+                "sense": 5,
+                "clue": 4,
+                "natural": 3,
+                "fact": "PASS",
+                "note": "The meta label 'In the fictional town of' is awkward and unlike published prose. Just tell the story."
+              },
+              {
+                "i": 6,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 7,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "Generic made-up scenario, but harmless because no real place is named."
+              },
+              {
+                "i": 8,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 9,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              }
+            ],
+            "contextOk": true,
+            "contextNote": "One clear answer. The distractors are plausible parts of speech. The phrase 'no other bird produces anything quite like it' points hard at the answer but does not give it away outright.",
+            "studyOk": true,
+            "studyNote": "Roots are honest: distinguere comes from dis- plus stinguere. 'Unique' and 'characteristic' are slightly off-nuance synonyms but acceptable."
+          },
+          {
+            "id": "hypothesize",
+            "defScore": 5,
+            "defNote": "Accurate and clear. It rightly includes the idea of being testable.",
+            "examples": [
+              {
+                "i": 0,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 1,
+                "sense": 5,
+                "clue": 4,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "It is already well established that farming knowledge spread along the Silk Road, so calling it a mere hypothesis understates the scholarship a little."
+              },
+              {
+                "i": 2,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 3,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "'Confirmed that Neptune existed' is slightly anachronistic, since the planet had no name when it was predicted. Better: 'confirmed the planet, later named Neptune.'"
+              },
+              {
+                "i": 4,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 5,
+                "sense": 5,
+                "clue": 4,
+                "natural": 2,
+                "fact": "PASS",
+                "note": "'Critics hypothesize that the fictional poet' is confusing. It is unclear whether this is a poet inside a novel or real critics discussing an invented person. It reads unnaturally and should be rewritten."
+              },
+              {
+                "i": 6,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 7,
+                "sense": 5,
+                "clue": 4,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "'Comparing morning and evening learners' is a vague description of how a sleep study is designed."
+              },
+              {
+                "i": 8,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 9,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              }
+            ],
+            "contextOk": true,
+            "contextNote": "'Verify' is a good trap and 'document' is ruled out because the behavior cannot be observed. The words 'tentative explanation' make it very easy, but there is one clear answer.",
+            "studyOk": false,
+            "studyNote": "Roots and synonyms are fine. The antonyms 'prove' and 'verify' are not true opposites. They are later steps that follow a hypothesis. Drop them or label them as contrasting terms."
+          },
+          {
+            "id": "underscore",
+            "defScore": 5,
+            "defNote": "Accurate and clear.",
+            "examples": [
+              {
+                "i": 0,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 1,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 2,
+                "sense": 5,
+                "clue": 4,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 3,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "'Early rocket tests' is vague and generic."
+              },
+              {
+                "i": 4,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 5,
+                "sense": 5,
+                "clue": 4,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "The 'which' has an unclear antecedent: it refers to the whole clause. Rephrase as 'This recurring imagery underscores...'."
+              },
+              {
+                "i": 6,
+                "sense": 5,
+                "clue": 4,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "Uses one school's survey to make a claim about 'teenagers' in general, a weak inference. Narrow it to 'its students'."
+              },
+              {
+                "i": 7,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "Combining repetition with literal yellow highlighting feels a bit contrived."
+              },
+              {
+                "i": 8,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 9,
+                "sense": 5,
+                "clue": 4,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              }
+            ],
+            "contextOk": true,
+            "contextNote": "One clear answer. 'Obscure' is the opposite trap. The words 'drawing visitors' attention' nearly define the answer, but that is acceptable.",
+            "studyOk": true,
+            "studyNote": "Roots are fine (score comes from Old Norse skor, 'notch'). Synonyms and antonyms are appropriate."
+          },
+          {
+            "id": "conceptual",
+            "defScore": 4,
+            "defNote": "'Rather than real objects' is too narrow. Several examples set the word against practical details or implementation, not physical objects. Suggest 'rather than practical details or real things.'",
+            "examples": [
+              {
+                "i": 0,
+                "sense": 4,
+                "clue": 3,
+                "natural": 3,
+                "fact": "PASS",
+                "note": "'Held a conceptual vision' is redundant and awkward. The contrast with practical details helps only a little."
+              },
+              {
+                "i": 1,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 2,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 3,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 4,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 5,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "Generic. 'Highly conceptual' poetry is slightly unusual phrasing."
+              },
+              {
+                "i": 6,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 7,
+                "sense": 4,
+                "clue": 4,
+                "natural": 3,
+                "fact": "PASS",
+                "note": "Contrasting the word with a 'fixed physical boundary' is odd, because generations have no physical boundary. 'Fixed biological fact' would be clearer."
+              },
+              {
+                "i": 8,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 9,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              }
+            ],
+            "contextOk": true,
+            "contextNote": "One clear answer. 'Practical', 'detailed' and 'finished' are all excluded by the colon clause.",
+            "studyOk": true,
+            "studyNote": "Roots are honest: concipere comes from con- plus capere. Synonyms and antonyms are fine."
+          },
+          {
+            "id": "trajectory",
+            "defScore": 4,
+            "defNote": "Sense 1 is fine for projectiles. Sense 0 ('curved path... through air or space') does not fit the hurricane example. Sense 2 is good.",
+            "examples": [
+              {
+                "i": 0,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "'Each heavy missile' is slightly clunky. Fine otherwise."
+              },
+              {
+                "i": 1,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 2,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 3,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 4,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 5,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 6,
+                "sense": 5,
+                "clue": 4,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "The final clause restates the definition instead of reading naturally."
+              },
+              {
+                "i": 7,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 8,
+                "sense": 3,
+                "clue": 4,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "A hurricane's track is not a curved path through air or space in the projectile sense, so the sense 0 label does not fit well. Forecasters usually say 'track' or 'path'. Replace this with a true projectile or orbit example."
+              },
+              {
+                "i": 9,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              }
+            ],
+            "contextOk": true,
+            "contextNote": "One clear answer. The distractors are clearly wrong in meaning, perhaps too easy, but valid.",
+            "studyOk": true,
+            "studyNote": "Roots are honest: traicere comes from trans- plus jacere. Synonyms fit. An empty antonym list is appropriate."
+          }
+        ]
+      },
+      "fixed": [
+        "distinctive example 5 (sense 5, clue 4, natural 3, fact PASS): The meta label 'In the fictional town of' is awkward and unlike published prose. Just tell the story.",
+        "hypothesize example 5 (sense 5, clue 4, natural 2, fact PASS): 'Critics hypothesize that the fictional poet' is confusing. It is unclear whether this is a poet inside a novel or real critics discussing an invented person. It reads unnaturally and should be rewritten.",
+        "hypothesize roots/synonyms/antonyms: Roots and synonyms are fine. The antonyms 'prove' and 'verify' are not true opposites. They are later steps that follow a hypothesis. Drop them or label them as contrasting terms.",
+        "conceptual example 0 (sense 4, clue 3, natural 3, fact PASS): 'Held a conceptual vision' is redundant and awkward. The contrast with practical details helps only a little.",
+        "conceptual example 7 (sense 4, clue 4, natural 3, fact PASS): Contrasting the word with a 'fixed physical boundary' is odd, because generations have no physical boundary. 'Fixed biological fact' would be clearer.",
+        "trajectory example 8 (sense 3, clue 4, natural 4, fact PASS): A hurricane's track is not a curved path through air or space in the projectile sense, so the sense 0 label does not fit well. Forecasters usually say 'track' or 'path'. Replace this with a true projectile or orbit example."
+      ],
+      "fixCheck": "OK distinctive\nOK hypothesize\nOK underscore\nOK conceptual\nOK trajectory\nall words pass"
+    },
+    {
+      "final": [
+        {
+          "id": "induce",
+          "senses": [
+            {
+              "pos": "verb",
+              "def": "to persuade or lead someone into taking an action"
+            },
+            {
+              "pos": "verb",
+              "def": "to cause a condition or effect to happen"
+            }
+          ],
+          "examples": [
+            {
+              "text": "Promises of cheap, fertile land helped induce thousands of families to leave farms in the Midwest and travel west along the Oregon Trail in the 1840s.",
+              "form": "induce",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "Medieval doctors believed that bloodletting could induce healing, but the practice usually weakened patients rather than curing the illnesses it was meant to treat.",
+              "form": "induce",
+              "sense": 1,
+              "field": "History"
+            },
+            {
+              "text": "Doctors sometimes use medication to induce deep sleep in patients recovering from serious injuries, giving their bodies extra time to rest and repair.",
+              "form": "induce",
+              "sense": 1,
+              "field": "Science"
+            },
+            {
+              "text": "Shining ultraviolet light on certain minerals can induce a bright glow, which is why some rocks seem to shine purple and green in a dark museum display.",
+              "form": "induce",
+              "sense": 1,
+              "field": "Science"
+            },
+            {
+              "text": "Nothing the old captain said could induce the frightened sailors to climb the mast during the storm, so he finally scrambled up the ropes himself.",
+              "form": "induce",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "The poem's slow, repeating rhythm is meant to induce a dreamy calm, as if the reader were being rocked gently in a small boat.",
+              "form": "induce",
+              "sense": 1,
+              "field": "Literature"
+            },
+            {
+              "text": "Economists study how small rewards, such as a discount for bringing a reusable bag, can induce shoppers to change habits they have followed for years.",
+              "form": "induce",
+              "sense": 0,
+              "field": "Social science"
+            },
+            {
+              "text": "In the experiment, researchers induced mild stress by asking volunteers to give a surprise speech, then measured how quickly their heart rates returned to normal.",
+              "form": "induced",
+              "sense": 1,
+              "field": "Social science"
+            },
+            {
+              "text": "Hoping to ease traffic downtown, the city council voted to offer free weekend bus fares to induce more residents to ride public transit for the rest of the summer.",
+              "form": "induce",
+              "sense": 0,
+              "field": "Current affairs"
+            },
+            {
+              "text": "By inducing young doctors to work in rural clinics through student loan forgiveness, the state hopes to shorten the long waits patients face in farming communities.",
+              "form": "inducing",
+              "sense": 0,
+              "field": "Current affairs"
+            }
+          ],
+          "roots": [
+            {
+              "part": "in-",
+              "meaning": "into"
+            },
+            {
+              "part": "duc",
+              "meaning": "to lead (from Latin ducere)"
+            }
+          ],
+          "synonyms": [
+            "persuade",
+            "convince",
+            "prompt",
+            "coax"
+          ],
+          "antonyms": [
+            "deter",
+            "discourage",
+            "dissuade"
+          ],
+          "context": {
+            "text": "For months, the town tried posters and lectures to get residents to recycle, with little success. Only when it began paying a small refund for each returned bottle did officials finally ______ most households to sort their trash.",
+            "options": [
+              "induce",
+              "forbid",
+              "exempt",
+              "accuse"
+            ],
+            "answer": 0,
+            "why": "The refund is what finally persuaded households to act after other efforts failed, so the blank means to lead someone into doing something."
+          }
+        },
+        {
+          "id": "presume",
+          "senses": [
+            {
+              "pos": "verb",
+              "def": "to suppose something is true without having proof"
+            }
+          ],
+          "examples": [
+            {
+              "text": "When the explorer failed to return after two winters, his crew presumed he had died, though no one ever found proof of what happened to him.",
+              "form": "presumed",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "Many early astronomers presumed that Earth sat motionless at the center of the universe, an idea that most scholars accepted for centuries before later evidence challenged it.",
+              "form": "presumed",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "Scientists once presumed that no life could survive near deep-sea volcanic vents, but explorers later discovered crowded colonies of worms and crabs living there.",
+              "form": "presumed",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "A careful researcher does not presume an experiment worked just because the results look exciting; she repeats the test to confirm it first.",
+              "form": "presume",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "In the story, Mara presumes the quiet new neighbor is unfriendly, but she later learns he was simply shy and had no idea how to start a conversation.",
+              "form": "presumes",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "Readers of a mystery novel often presume the butler is guilty, so clever authors plant false clues to keep that easy assumption from coming true.",
+              "form": "presume",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "In the American legal system, a defendant is presumed innocent, which means the prosecution must prove guilt rather than the accused having to prove innocence.",
+              "form": "presumed",
+              "sense": 0,
+              "field": "Social science"
+            },
+            {
+              "text": "Survey designers warn against questions that presume an answer, such as asking people how much they enjoy a program they may never have used.",
+              "form": "presume",
+              "sense": 0,
+              "field": "Social science"
+            },
+            {
+              "text": "Fact-checkers remind readers not to presume a viral photo is real, since edited images can spread widely before anyone checks where they came from.",
+              "form": "presume",
+              "sense": 0,
+              "field": "Current affairs"
+            },
+            {
+              "text": "Because the storm had weakened overnight, many residents presumed the danger was over, yet officials urged them to stay indoors until the flooding stopped.",
+              "form": "presumed",
+              "sense": 0,
+              "field": "Current affairs"
+            }
+          ],
+          "roots": [
+            {
+              "part": "pre-",
+              "meaning": "before"
+            },
+            {
+              "part": "sum",
+              "meaning": "to take (from Latin sumere)"
+            }
+          ],
+          "synonyms": [
+            "assume",
+            "suppose",
+            "surmise"
+          ],
+          "antonyms": [
+            "doubt",
+            "verify"
+          ],
+          "context": {
+            "text": "Many visitors to the old mansion ______ that its owners were wealthy, given the grand staircase and marble floors. Records later revealed, however, that the family had been deeply in debt and could barely afford to heat the house.",
+            "options": [
+              "presumed",
+              "verified",
+              "disputed",
+              "documented"
+            ],
+            "answer": 0,
+            "why": "Visitors drew a conclusion from appearances alone, and the records later showed it was wrong, so they supposed it without proof."
+          }
+        },
+        {
+          "id": "evident",
+          "senses": [
+            {
+              "pos": "adj",
+              "def": "easy to see, notice, or understand; plainly clear"
+            }
+          ],
+          "examples": [
+            {
+              "text": "By the winter of 1777, it was evident to the soldiers at Valley Forge that they lacked enough food, blankets, and shoes to stay healthy.",
+              "form": "evident",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "The skill of ancient Roman engineers is still evident in aqueducts across Europe, their stone arches clearly visible after nearly two thousand years.",
+              "form": "evident",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "The power of erosion is evident in the Grand Canyon, where layers of rock carved by the Colorado River can be seen plainly from the rim.",
+              "form": "evident",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "When the chemist added the indicator drops, a change was immediately evident: the clear liquid turned bright pink, showing that the solution was basic.",
+              "form": "evident",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "From the trembling in her voice, it was evident to everyone at the dinner table that Aunt Rosa was nervous about her big announcement.",
+              "form": "evident",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "The narrator's love for his hometown is evident on every page, as he describes its dusty streets and noisy markets with obvious warmth and detail.",
+              "form": "evident",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "In the classroom study, the benefit of extra sleep was evident: rested students answered more questions correctly and seemed far less distracted.",
+              "form": "evident",
+              "sense": 0,
+              "field": "Social science"
+            },
+            {
+              "text": "Changes in language become evident when linguists compare recordings of grandparents and teenagers from the same town, whose slang can sound strikingly different.",
+              "form": "evident",
+              "sense": 0,
+              "field": "Social science"
+            },
+            {
+              "text": "After weeks of heavy rain, the damage was evident throughout the valley, with flooded roads, fallen trees, and muddy water filling basements.",
+              "form": "evident",
+              "sense": 0,
+              "field": "Current affairs"
+            },
+            {
+              "text": "The popularity of the new public library was evident on opening day, when a line of eager visitors stretched around the block before the doors opened.",
+              "form": "evident",
+              "sense": 0,
+              "field": "Current affairs"
+            }
+          ],
+          "roots": [
+            {
+              "part": "e- (ex-)",
+              "meaning": "out, fully"
+            },
+            {
+              "part": "vid",
+              "meaning": "to see (from Latin videre)"
+            },
+            {
+              "part": "-ent",
+              "meaning": "being in a state of"
+            }
+          ],
+          "synonyms": [
+            "obvious",
+            "clear",
+            "apparent",
+            "plain"
+          ],
+          "antonyms": [
+            "hidden",
+            "obscure",
+            "unclear"
+          ],
+          "context": {
+            "text": "At first, the new fertilizer seemed to make no difference. By late summer, however, its effect was ______: the treated rows of corn stood nearly twice as tall as the untreated rows beside them.",
+            "options": [
+              "evident",
+              "doubtful",
+              "trivial",
+              "concealed"
+            ],
+            "answer": 0,
+            "why": "The colon introduces a striking, easy-to-see difference in height, so the effect had become plainly clear."
+          }
+        },
+        {
+          "id": "resistant",
+          "senses": [
+            {
+              "pos": "adj",
+              "def": "not easily harmed, damaged, or affected by something"
+            },
+            {
+              "pos": "adj",
+              "def": "unwilling to accept or go along with something"
+            }
+          ],
+          "examples": [
+            {
+              "text": "Many factory owners in the early 1900s were resistant to child labor laws, arguing that the new rules would raise costs and slow production.",
+              "form": "resistant",
+              "sense": 1,
+              "field": "History"
+            },
+            {
+              "text": "Builders of medieval castles chose thick stone walls because they were resistant to fire, unlike the wooden forts that attackers could easily burn.",
+              "form": "resistant",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "When bacteria become resistant to an antibiotic, the medicine no longer kills them, so doctors must search for new drugs to treat the infection.",
+              "form": "resistant",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "Scientists have bred varieties of wheat that are resistant to drought, allowing farmers to grow healthy crops even during long, dry summers.",
+              "form": "resistant",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "The stubborn old king remains resistant to every suggestion from his advisers, refusing to change his plans even as his kingdom crumbles around him.",
+              "form": "resistant",
+              "sense": 1,
+              "field": "Literature"
+            },
+            {
+              "text": "In the fable, the patient turtle builds a cottage of river stones so resistant to the wind that even the fiercest winter gale cannot shake it.",
+              "form": "resistant",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "Psychologists note that people are often resistant to new information that challenges their beliefs, sometimes ignoring evidence rather than changing their minds.",
+              "form": "resistant",
+              "sense": 1,
+              "field": "Social science"
+            },
+            {
+              "text": "Some employees were resistant to the new scheduling system at first, but they accepted it once they saw that it gave them more weekends off.",
+              "form": "resistant",
+              "sense": 1,
+              "field": "Social science"
+            },
+            {
+              "text": "Engineers are testing new road surfaces that are resistant to cracking, hoping to reduce the potholes that appear every spring after freezing winters.",
+              "form": "resistant",
+              "sense": 0,
+              "field": "Current affairs"
+            },
+            {
+              "text": "Several neighborhoods remained resistant to the plan for a new highway, arguing at public meetings that it would bring noise and split their communities.",
+              "form": "resistant",
+              "sense": 1,
+              "field": "Current affairs"
+            }
+          ],
+          "roots": [
+            {
+              "part": "re-",
+              "meaning": "back, against"
+            },
+            {
+              "part": "sist",
+              "meaning": "to stand (from Latin sistere)"
+            },
+            {
+              "part": "-ant",
+              "meaning": "being in a state of"
+            }
+          ],
+          "synonyms": [
+            "immune",
+            "impervious",
+            "durable"
+          ],
+          "antonyms": [
+            "vulnerable",
+            "susceptible"
+          ],
+          "context": {
+            "text": "Early laptops often broke when dropped, so engineers began testing sturdier casings. The newest model, wrapped in a flexible rubber shell, proved remarkably ______ to damage, surviving repeated falls onto a concrete floor without a single crack.",
+            "options": [
+              "resistant",
+              "susceptible",
+              "indifferent",
+              "vulnerable"
+            ],
+            "answer": 0,
+            "why": "The laptop survived repeated falls without cracking, so it was not easily harmed by damage."
+          }
+        },
+        {
+          "id": "explicit",
+          "senses": [
+            {
+              "pos": "adj",
+              "def": "stated clearly and directly, leaving no room for doubt"
+            }
+          ],
+          "examples": [
+            {
+              "text": "The Fifteenth Amendment made it explicit that the right to vote could not be denied because of race, though many states later found unfair ways around it.",
+              "form": "explicit",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "The ancient Code of Hammurabi set out explicit rules for punishing crimes, carving each law in stone so that no one could claim confusion about it.",
+              "form": "explicit",
+              "sense": 0,
+              "field": "History"
+            },
+            {
+              "text": "A lab manual must give explicit instructions, listing each step and every measurement so another scientist can repeat the experiment exactly.",
+              "form": "explicit",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "The warning label was explicit: never mix bleach with ammonia, because the combination releases toxic fumes that can harm the lungs.",
+              "form": "explicit",
+              "sense": 0,
+              "field": "Science"
+            },
+            {
+              "text": "Before leaving, the queen gave her guards explicit orders that no one was to enter the tower, repeating the command twice so there could be no mistake.",
+              "form": "explicit",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "The author never makes the hero's fear explicit; instead, readers sense it through his shaking hands and the way he avoids the dark staircase.",
+              "form": "explicit",
+              "sense": 0,
+              "field": "Literature"
+            },
+            {
+              "text": "Researchers distinguish between explicit attitudes, which people openly state in surveys, and hidden ones that show up only in quick, unplanned reactions.",
+              "form": "explicit",
+              "sense": 0,
+              "field": "Social science"
+            },
+            {
+              "text": "Many school districts now publish explicit grading policies, spelling out exactly how homework, tests, and projects count toward each student's final grade.",
+              "form": "explicit",
+              "sense": 0,
+              "field": "Social science"
+            },
+            {
+              "text": "After confusion over the old rules, the park posted explicit signs stating that dogs must stay on leashes and that visitors must carry out all trash.",
+              "form": "explicit",
+              "sense": 0,
+              "field": "Current affairs"
+            },
+            {
+              "text": "Under a proposed privacy rule, apps would need explicit permission from users before collecting their location, instead of burying consent inside pages of fine print.",
+              "form": "explicit",
+              "sense": 0,
+              "field": "Current affairs"
+            }
+          ],
+          "roots": [
+            {
+              "part": "ex-",
+              "meaning": "out"
+            },
+            {
+              "part": "plic",
+              "meaning": "to fold (from Latin plicare)"
+            }
+          ],
+          "synonyms": [
+            "clear",
+            "direct",
+            "specific",
+            "unambiguous"
+          ],
+          "antonyms": [
+            "implicit",
+            "vague",
+            "implied"
+          ],
+          "context": {
+            "text": "The club's old handbook only hinted that members should pay dues on time, and many ignored the suggestion. The revised handbook leaves no room for doubt: it states in ______ terms that anyone more than a month late will lose voting rights.",
+            "options": [
+              "explicit",
+              "vague",
+              "ambiguous",
+              "tentative"
+            ],
+            "answer": 0,
+            "why": "The revised handbook is contrasted with the old one that only hinted and is said to leave no room for doubt, so its terms are clear and direct."
+          }
+        }
+      ],
+      "grade": {
+        "words": [
+          {
+            "id": "induce",
+            "defScore": 5,
+            "defNote": "Both senses are accurate, clear and not circular.",
+            "examples": [
+              {
+                "i": 0,
+                "sense": 5,
+                "clue": 4,
+                "natural": 4,
+                "fact": "FAIL",
+                "note": "Most Oregon Trail emigrants were farm families from the Midwest (Missouri, Illinois, Iowa, Ohio), not people leaving crowded eastern cities. Replace with something like 'leave farms in the Midwest'."
+              },
+              {
+                "i": 1,
+                "sense": 4,
+                "clue": 4,
+                "natural": 4,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 2,
+                "sense": 5,
+                "clue": 4,
+                "natural": 4,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 3,
+                "sense": 5,
+                "clue": 4,
+                "natural": 4,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 4,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 5,
+                "sense": 5,
+                "clue": 4,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 6,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 7,
+                "sense": 5,
+                "clue": 4,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 8,
+                "sense": 3,
+                "clue": 3,
+                "natural": 2,
+                "fact": "PASS",
+                "note": "'induce riders with free bus fares' is unidiomatic. 'Induce' in sense 0 takes 'someone to do something'. Rewrite: 'voted to offer free weekend bus fares to induce more residents to ride'."
+              },
+              {
+                "i": 9,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": ""
+              }
+            ],
+            "contextOk": true,
+            "contextNote": "There is one clear answer. The distractors are the same part of speech and are clearly wrong in meaning, and the passage needs inference rather than handing over the answer.",
+            "studyOk": true,
+            "studyNote": "in- + ducere is the honest etymology. Synonyms fit sense 0 and the antonyms are true opposites."
+          },
+          {
+            "id": "presume",
+            "defScore": 5,
+            "defNote": "Accurate and clear.",
+            "examples": [
+              {
+                "i": 0,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 1,
+                "sense": 5,
+                "clue": 4,
+                "natural": 4,
+                "fact": "FAIL",
+                "note": "Geocentrism was not unchallenged: Aristarchus proposed a heliocentric model in antiquity, and Copernicus's challenge was theoretical before telescope observations supported it. Change to 'an idea that most scholars accepted for centuries'."
+              },
+              {
+                "i": 2,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "Broadly accurate (vent communities were found in 1977 and surprised scientists). 'Once presumed that no life could survive' slightly overstates it. Consider 'did not expect to find much life'."
+              },
+              {
+                "i": 3,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 4,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 5,
+                "sense": 5,
+                "clue": 4,
+                "natural": 4,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 6,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 7,
+                "sense": 4,
+                "clue": 4,
+                "natural": 4,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 8,
+                "sense": 5,
+                "clue": 4,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 9,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              }
+            ],
+            "contextOk": true,
+            "contextNote": "'Presumed' is clearly best. 'Verified' and 'documented' clash with the later 'however', and 'disputed' clashes with the evidence the visitors relied on.",
+            "studyOk": true,
+            "studyNote": "prae- + sumere is accurate. Synonyms fit. 'Verify' is a contrast term rather than a strict opposite, but it works for teaching. 'Doubt' is fine."
+          },
+          {
+            "id": "evident",
+            "defScore": 5,
+            "defNote": "Accurate and clear.",
+            "examples": [
+              {
+                "i": 0,
+                "sense": 5,
+                "clue": 4,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 1,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 2,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": "The river carved the canyon, not the rock layers, which formed by deposition. Rephrase: 'where the Colorado River has cut through layers of rock that can be seen plainly from the rim'."
+              },
+              {
+                "i": 3,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 4,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 5,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 6,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 7,
+                "sense": 5,
+                "clue": 4,
+                "natural": 4,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 8,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 9,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              }
+            ],
+            "contextOk": true,
+            "contextNote": "One clear answer, which the colon-introduced evidence supports. The distractors are plausible adjectives but wrong.",
+            "studyOk": true,
+            "studyNote": "e-/ex- + videre is accurate. Synonyms and antonyms fit."
+          },
+          {
+            "id": "resistant",
+            "defScore": 5,
+            "defNote": "Both senses are accurate and clear.",
+            "examples": [
+              {
+                "i": 0,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 1,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 2,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 3,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 4,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 5,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 6,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 7,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 8,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 9,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              }
+            ],
+            "contextOk": true,
+            "contextNote": "Clear single answer. Two distractors are antonyms (susceptible, vulnerable), which the survival evidence rules out.",
+            "studyOk": true,
+            "studyNote": "re- + sistere is accurate. 'Immune' and 'impervious' are stronger than 'resistant', and 'durable' does not take 'to X' the same way, but they are acceptable near-synonyms. The antonyms are true opposites."
+          },
+          {
+            "id": "explicit",
+            "defScore": 5,
+            "defNote": "Accurate and clear.",
+            "examples": [
+              {
+                "i": 0,
+                "sense": 5,
+                "clue": 4,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 1,
+                "sense": 5,
+                "clue": 5,
+                "natural": 4,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 2,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 3,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 4,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 5,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 6,
+                "sense": 5,
+                "clue": 4,
+                "natural": 4,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 7,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 8,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              },
+              {
+                "i": 9,
+                "sense": 5,
+                "clue": 5,
+                "natural": 5,
+                "fact": "PASS",
+                "note": ""
+              }
+            ],
+            "contextOk": true,
+            "contextNote": "One clear answer. 'Leaves no room for doubt' nearly restates the definition, which makes the item easy but not broken. All three distractors are opposites, so they are weak.",
+            "studyOk": true,
+            "studyNote": "ex- + plicare is accurate (the Latin explicitus means 'unfolded'). Synonyms fit, and 'implicit' and 'implied' are true opposites."
+          }
+        ]
+      },
+      "fixed": [
+        "induce example 0 (sense 5, clue 4, natural 4, fact FAIL): Most Oregon Trail emigrants were farm families from the Midwest (Missouri, Illinois, Iowa, Ohio), not people leaving crowded eastern cities. Replace with something like 'leave farms in the Midwest'.",
+        "induce example 8 (sense 3, clue 3, natural 2, fact PASS): 'induce riders with free bus fares' is unidiomatic. 'Induce' in sense 0 takes 'someone to do something'. Rewrite: 'voted to offer free weekend bus fares to induce more residents to ride'.",
+        "presume example 1 (sense 5, clue 4, natural 4, fact FAIL): Geocentrism was not unchallenged: Aristarchus proposed a heliocentric model in antiquity, and Copernicus's challenge was theoretical before telescope observations supported it. Change to 'an idea that most scholars accepted for centuries'."
+      ],
+      "fixCheck": "OK induce\nOK presume\nOK evident\nOK resistant\nOK explicit\nall words pass"
+    }
+  ],
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Write"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 2,
+      "title": "Grade"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 3,
+      "title": "Fix"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "write distinctive, hypothesize, underscore, conceptual, trajectory",
+      "phaseIndex": 1,
+      "phaseTitle": "Write",
+      "agentId": "a03eba35697b78990",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795816779669,
+      "queuedAt": 1795816779575,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "OK distinctive OK hypothesize OK underscore OK conceptual O…",
+      "promptPreview": "You write original vocabulary content for these words (id, part of speech from the word list, difficulty 1-5):\n[{\"id\":\"distinctive\",\"pos\":[\"adj\"],\"difficulty\":1},{\"id\":\"hypothesize\",\"pos\":[\"verb\"],\"difficulty\":4},{\"id\":\"underscore\",\"pos\":[\"verb\"],\"difficulty\":4},{\"id\":\"conceptual\",\"pos\":[\"adj\"],\"difficulty\":2},{\"id\":\"trajectory\",\"pos\":[\"noun\"],\"difficulty\":2}]\n\nContent rules (A's SAT Words, a Digi…",
+      "promptFramed": true,
+      "lastProgressAt": 1795816904691,
+      "tokens": 71831,
+      "toolCalls": 3,
+      "durationMs": 125015,
+      "resultPreview": "{\"words\":[{\"id\":\"distinctive\",\"senses\":[{\"pos\":\"adj\",\"def\":\"easy to recognize because it is clearly different from others\"}],\"examples\":[{\"text\":\"Roman soldiers carried shields painted with distinctive symbols, so commanders could quickly tell one legion apart from another across a crowded battlefield.\",\"form\":\"distinctive\",\"sense\":0,\"field\":\"History\"},{\"text\":\"The Gothic cathedrals of medieval Fr…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "write induce, presume, evident, resistant, explicit",
+      "phaseIndex": 1,
+      "phaseTitle": "Write",
+      "agentId": "a22b9be7ca026dada",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795816779672,
+      "queuedAt": 1795816779576,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "OK induce OK presume OK evident OK resistant OK explicit al…",
+      "promptPreview": "You write original vocabulary content for these words (id, part of speech from the word list, difficulty 1-5):\n[{\"id\":\"induce\",\"pos\":[\"verb\"],\"difficulty\":2},{\"id\":\"presume\",\"pos\":[\"verb\"],\"difficulty\":2},{\"id\":\"evident\",\"pos\":[\"adj\"],\"difficulty\":2},{\"id\":\"resistant\",\"pos\":[\"adj\"],\"difficulty\":2},{\"id\":\"explicit\",\"pos\":[\"adj\"],\"difficulty\":2}]\n\nContent rules (A's SAT Words, a Digital SAT vocabula…",
+      "promptFramed": true,
+      "lastProgressAt": 1795816921662,
+      "tokens": 72985,
+      "toolCalls": 4,
+      "durationMs": 139698,
+      "resultPreview": "{\"words\":[{\"id\":\"induce\",\"senses\":[{\"pos\":\"verb\",\"def\":\"to persuade or lead someone into taking an action\"},{\"pos\":\"verb\",\"def\":\"to cause a condition or effect to happen\"}],\"examples\":[{\"text\":\"Promises of cheap land helped induce thousands of families to leave crowded eastern cities and travel west along the Oregon Trail in the 1840s.\",\"form\":\"induce\",\"sense\":0,\"field\":\"History\"},{\"text\":\"Medieva…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "grade distinctive, hypothesize, underscore, conceptual, trajectory",
+      "phaseIndex": 2,
+      "phaseTitle": "Grade",
+      "agentId": "a68fbff14203071e8",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795816907094,
+      "queuedAt": 1795816907062,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are an independent reviewer (you did not write this). Grade original SAT vocabulary content strictly, as a demanding high school English teacher and fact-checker would.\n\nFor each word:\n- defScore 1-5: is the learner definition accurate for how the word is used, clear to a 10th grader, and not circular?\n- for every example i (0-based): sense 1-5 (uses the word correctly in that sense), clue 1-5…",
+      "promptFramed": true,
+      "lastProgressAt": 1795816961333,
+      "tokens": 62742,
+      "toolCalls": 1,
+      "durationMs": 54239,
+      "resultPreview": "{\"words\":[{\"id\":\"distinctive\",\"defScore\":5,\"defNote\":\"Accurate, clear, not circular.\",\"examples\":[{\"i\":0,\"sense\":5,\"clue\":5,\"natural\":4,\"fact\":\"PASS\",\"note\":\"Broadly supported (Vegetius and the Notitia Dignitatum describe unit shield emblems). Saying the designs were for commanders to tell legions apart is a slight simplification.\"},{\"i\":1,\"sense\":5,\"clue\":4,\"natural\":5,\"fact\":\"PASS\",\"note\":\"\"},{\"…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "grade induce, presume, evident, resistant, explicit",
+      "phaseIndex": 2,
+      "phaseTitle": "Grade",
+      "agentId": "a8fe71c0d95f888b3",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795816923585,
+      "queuedAt": 1795816923580,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are an independent reviewer (you did not write this). Grade original SAT vocabulary content strictly, as a demanding high school English teacher and fact-checker would.\n\nFor each word:\n- defScore 1-5: is the learner definition accurate for how the word is used, clear to a 10th grader, and not circular?\n- for every example i (0-based): sense 1-5 (uses the word correctly in that sense), clue 1-5…",
+      "promptFramed": true,
+      "lastProgressAt": 1795816967062,
+      "tokens": 62737,
+      "toolCalls": 1,
+      "durationMs": 43477,
+      "resultPreview": "{\"words\":[{\"id\":\"induce\",\"defScore\":5,\"defNote\":\"Both senses are accurate, clear and not circular.\",\"examples\":[{\"i\":0,\"sense\":5,\"clue\":4,\"natural\":4,\"fact\":\"FAIL\",\"note\":\"Most Oregon Trail emigrants were farm families from the Midwest (Missouri, Illinois, Iowa, Ohio), not people leaving crowded eastern cities. Replace with something like 'leave farms in the Midwest'.\"},{\"i\":1,\"sense\":4,\"clue\":4,\"…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 5,
+      "label": "fix distinctive, hypothesize, underscore, conceptual, trajectory",
+      "phaseIndex": 3,
+      "phaseTitle": "Fix",
+      "agentId": "a324dd6c592bb9195",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795816963198,
+      "queuedAt": 1795816963193,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "OK distinctive OK hypothesize OK underscore OK conceptual O…",
+      "promptPreview": "An independent reviewer flagged these problems in drafted SAT vocabulary content. Rewrite ONLY the flagged items (keep everything else exactly as it is), following the same rules.\n\nContent rules (A's SAT Words, a Digital SAT vocabulary app for US high school students; parents pay, so quality matters):\n- Everything must be ORIGINAL writing. Do not look up or reproduce dictionary definitions or publ…",
+      "promptFramed": true,
+      "lastProgressAt": 1795817050408,
+      "tokens": 74078,
+      "toolCalls": 4,
+      "durationMs": 87210,
+      "resultPreview": "{\"words\":[{\"id\":\"distinctive\",\"senses\":[{\"pos\":\"adj\",\"def\":\"easy to recognize because it is clearly different from others\"}],\"examples\":[{\"text\":\"Roman soldiers carried shields painted with distinctive symbols, so commanders could quickly tell one legion apart from another across a crowded battlefield.\",\"form\":\"distinctive\",\"sense\":0,\"field\":\"History\"},{\"text\":\"The Gothic cathedrals of medieval Fr…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 6,
+      "label": "fix induce, presume, evident, resistant, explicit",
+      "phaseIndex": 3,
+      "phaseTitle": "Fix",
+      "agentId": "af32b6e059fe3f400",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795816970304,
+      "queuedAt": 1795816970301,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "OK induce OK presume OK evident OK resistant OK explicit al…",
+      "promptPreview": "An independent reviewer flagged these problems in drafted SAT vocabulary content. Rewrite ONLY the flagged items (keep everything else exactly as it is), following the same rules.\n\nContent rules (A's SAT Words, a Digital SAT vocabulary app for US high school students; parents pay, so quality matters):\n- Everything must be ORIGINAL writing. Do not look up or reproduce dictionary definitions or publ…",
+      "promptFramed": true,
+      "lastProgressAt": 1795817057339,
+      "tokens": 73463,
+      "toolCalls": 4,
+      "durationMs": 87034,
+      "resultPreview": "{\"words\":[{\"id\":\"induce\",\"senses\":[{\"pos\":\"verb\",\"def\":\"to persuade or lead someone into taking an action\"},{\"pos\":\"verb\",\"def\":\"to cause a condition or effect to happen\"}],\"examples\":[{\"text\":\"Promises of cheap, fertile land helped induce thousands of families to leave farms in the Midwest and travel west along the Oregon Trail in the 1840s.\",\"form\":\"induce\",\"sense\":0,\"field\":\"History\"},{\"text\":\"…"
+    }
+  ],
+  "totalTokens": 417836,
+  "totalToolCalls": 17
+}

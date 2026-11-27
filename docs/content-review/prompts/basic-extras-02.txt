@@ -1,0 +1,29 @@
+You are adding word-study content to "A's SAT Words", a Digital SAT vocabulary app for US high school students. These words already have definitions and example sentences; do NOT write new definitions or examples.
+
+WORDS (word | existing learner definition(s))
+generalization | 1. (noun) a broad statement or conclusion based on a limited number of examples
+intrigue | 1. (verb) to make someone very curious or interested  2. (noun) secret planning or scheming, often to gain power
+surpass | 1. (verb) to be greater, better, or more than; to exceed
+distraction | 1. (noun) something that draws attention away from what one should be focusing on  2. (noun) (literary) a state of extreme mental agitation or confusion
+circulate | 1. (verb) to move continuously through a system or space  2. (verb) to pass from person to person; to spread
+disengage | 1. (verb) to withdraw from involvement or emotional connection  2. (verb) to release or detach one thing from another
+cultivate | 1. (verb) to prepare land and grow crops or plants  2. (verb) to develop or improve a quality, skill, or relationship through effort
+unintelligible | 1. (adj) impossible to understand
+conclusive | 1. (adj) proving something beyond reasonable doubt; decisive
+conceive | 1. (verb) to form an idea or plan in the mind; to imagine
+
+RULES
+- Everything must be ORIGINAL writing. Do not copy from dictionaries, books or websites.
+- "roots": 1-3 entries tracing the word's REAL origin, e.g. {"part":"traicere (Latin)","meaning":"to throw across"} or {"part":"bene- (Latin)","meaning":"well"}. Name the actual Latin/Greek/Old English source word. Do NOT invent neat prefix + stem + suffix splits that teach a false word-building rule. If the word is an English compound, give the honest breakdown (e.g. "under-" + "score").
+- Synonyms and antonyms belong to EACH existing definition, in the same order: every definition gets "synonyms" (2-4 single lowercase words that fit THAT sense) and "antonyms" (0-3 single lowercase words that are TRUE opposites of that sense; use [] if none fit). A word that only follows or tests the idea is not an antonym (e.g. "verify" is not the opposite of "hypothesize").
+- "context": one Digital SAT "Words in Context" style question:
+  - "text": a 25-60 word passage with exactly one blank written as ______ (six underscores). The passage must NOT contain the target word. Facts must be accurate (or use clearly fictional people and places; never an unnamed "study" presented as real).
+  - One option is the target word (or the exact form that fits the blank).
+  - "options": 4 single words. ALL FOUR must fit the blank grammatically (same part of speech and the same sentence pattern, e.g. all take "someone to do something"), so grammar alone never gives the answer away. The 3 wrong options must look tempting on a quick read but be clearly wrong once the whole passage is understood. Never use two wrong options that mean almost the same thing (e.g. "vague" and "ambiguous"), and avoid options that are plain opposites of the clue. Do not make the passage restate the answer word-for-word right after the blank.
+  - "answer": the 0-based index of the correct option. Spread the answers across positions 0, 1, 2 and 3 within each batch.
+  - "why": one sentence explaining the clue that points to the answer.
+
+OUTPUT
+Reply with ONLY valid JSON: no explanation, no markdown code fences. A list with one object per word:
+[{"id":"word","senses":[{"synonyms":["...","..."],"antonyms":["..."]}],"roots":[{"part":"...","meaning":"..."}],"context":{"text":"... ______ ...","options":["a","b","c","d"],"answer":1,"why":"..."}}]
+"senses" has one object per existing definition, in the same order (2 objects for a word with 2 definitions).
