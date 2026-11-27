@@ -1,0 +1,11005 @@
+{
+"source": "SAT_Vocabulary_Master_List_v0.3.xlsx (Word List sheet), metadata only; definitions and sentences there are reference only (rule 10)",
+"words": [
+{
+"word": "unimportant",
+"set": "basic",
+"rankInSet": 1,
+"overallRank": 1,
+"zipf": 3.23,
+"pos": "adj",
+"satSignal": "WIC answer key",
+"nawl": false
+},
+{
+"word": "comparable",
+"set": "basic",
+"rankInSet": 2,
+"overallRank": 2,
+"zipf": 4.08,
+"pos": "adj",
+"satSignal": "WIC answer key",
+"nawl": true
+},
+{
+"word": "recognizable",
+"set": "basic",
+"rankInSet": 3,
+"overallRank": 3,
+"zipf": 3.45,
+"pos": "adj",
+"satSignal": "WIC answer key",
+"nawl": false
+},
+{
+"word": "infallible",
+"set": "basic",
+"rankInSet": 4,
+"overallRank": 4,
+"zipf": 3.02,
+"pos": "adj",
+"satSignal": "WIC answer choice",
+"nawl": false
+},
+{
+"word": "inspect",
+"set": "basic",
+"rankInSet": 5,
+"overallRank": 5,
+"zipf": 3.63,
+"pos": "verb",
+"satSignal": "WIC answer key",
+"nawl": false
+},
+{
+"word": "elevate",
+"set": "basic",
+"rankInSet": 6,
+"overallRank": 6,
+"zipf": 3.38,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": true
+},
+{
+"word": "reciprocate",
+"set": "basic",
+"rankInSet": 7,
+"overallRank": 7,
+"zipf": 2.78,
+"pos": "verb",
+"satSignal": "WIC answer choice",
+"nawl": false
+},
+{
+"word": "tedious",
+"set": "basic",
+"rankInSet": 8,
+"overallRank": 8,
+"zipf": 3.5,
+"pos": "adj",
+"satSignal": "WIC answer choice",
+"nawl": false
+},
+{
+"word": "lucrative",
+"set": "basic",
+"rankInSet": 9,
+"overallRank": 9,
+"zipf": 3.56,
+"pos": "adj",
+"satSignal": "WIC answer choice",
+"nawl": false
+},
+{
+"word": "atypical",
+"set": "basic",
+"rankInSet": 10,
+"overallRank": 10,
+"zipf": 3.12,
+"pos": "adj",
+"satSignal": "WIC answer key",
+"nawl": false
+},
+{
+"word": "generalization",
+"set": "basic",
+"rankInSet": 11,
+"overallRank": 11,
+"zipf": 3.21,
+"pos": "noun",
+"satSignal": "Other RW text",
+"nawl": true
+},
+{
+"word": "intrigue",
+"set": "basic",
+"rankInSet": 12,
+"overallRank": 12,
+"zipf": 3.36,
+"pos": "noun",
+"satSignal": "WIC answer choice",
+"nawl": false
+},
+{
+"word": "surpass",
+"set": "basic",
+"rankInSet": 13,
+"overallRank": 13,
+"zipf": 3.37,
+"pos": "verb",
+"satSignal": "WIC answer choice",
+"nawl": false
+},
+{
+"word": "distraction",
+"set": "basic",
+"rankInSet": 14,
+"overallRank": 14,
+"zipf": 3.78,
+"pos": "noun",
+"satSignal": "WIC answer choice",
+"nawl": false
+},
+{
+"word": "circulate",
+"set": "basic",
+"rankInSet": 15,
+"overallRank": 15,
+"zipf": 3.17,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "disengage",
+"set": "basic",
+"rankInSet": 16,
+"overallRank": 16,
+"zipf": 2.9,
+"pos": "verb",
+"satSignal": "WIC answer choice",
+"nawl": false
+},
+{
+"word": "cultivate",
+"set": "basic",
+"rankInSet": 17,
+"overallRank": 17,
+"zipf": 3.42,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "unintelligible",
+"set": "basic",
+"rankInSet": 18,
+"overallRank": 18,
+"zipf": 2.82,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "conclusive",
+"set": "basic",
+"rankInSet": 19,
+"overallRank": 19,
+"zipf": 3.3,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "conceive",
+"set": "basic",
+"rankInSet": 20,
+"overallRank": 20,
+"zipf": 3.4,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "elaborate",
+"set": "basic",
+"rankInSet": 21,
+"overallRank": 21,
+"zipf": 4.06,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": true
+},
+{
+"word": "inaccessible",
+"set": "basic",
+"rankInSet": 22,
+"overallRank": 22,
+"zipf": 3.3,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "vigorous",
+"set": "basic",
+"rankInSet": 23,
+"overallRank": 23,
+"zipf": 3.46,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "communicative",
+"set": "basic",
+"rankInSet": 24,
+"overallRank": 24,
+"zipf": 2.94,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "depict",
+"set": "basic",
+"rankInSet": 25,
+"overallRank": 25,
+"zipf": 3.41,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": true
+},
+{
+"word": "speculate",
+"set": "basic",
+"rankInSet": 26,
+"overallRank": 26,
+"zipf": 3.48,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "accumulate",
+"set": "basic",
+"rankInSet": 27,
+"overallRank": 27,
+"zipf": 3.48,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "consequential",
+"set": "basic",
+"rankInSet": 28,
+"overallRank": 28,
+"zipf": 3.03,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "assert",
+"set": "basic",
+"rankInSet": 29,
+"overallRank": 29,
+"zipf": 3.62,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": true
+},
+{
+"word": "abstraction",
+"set": "basic",
+"rankInSet": 30,
+"overallRank": 30,
+"zipf": 3.3,
+"pos": "noun",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "exemplify",
+"set": "basic",
+"rankInSet": 31,
+"overallRank": 31,
+"zipf": 2.73,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "inference",
+"set": "basic",
+"rankInSet": 32,
+"overallRank": 32,
+"zipf": 3.25,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "articulate",
+"set": "basic",
+"rankInSet": 33,
+"overallRank": 33,
+"zipf": 3.54,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "confine",
+"set": "basic",
+"rankInSet": 34,
+"overallRank": 34,
+"zipf": 2.92,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "contaminate",
+"set": "basic",
+"rankInSet": 35,
+"overallRank": 35,
+"zipf": 2.83,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "indifference",
+"set": "basic",
+"rankInSet": 36,
+"overallRank": 36,
+"zipf": 3.34,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "simplify",
+"set": "basic",
+"rankInSet": 37,
+"overallRank": 37,
+"zipf": 3.46,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "turbulent",
+"set": "basic",
+"rankInSet": 38,
+"overallRank": 38,
+"zipf": 3.47,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "influential",
+"set": "basic",
+"rankInSet": 39,
+"overallRank": 39,
+"zipf": 4.09,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": true
+},
+{
+"word": "deceive",
+"set": "basic",
+"rankInSet": 40,
+"overallRank": 40,
+"zipf": 3.38,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "complication",
+"set": "basic",
+"rankInSet": 41,
+"overallRank": 41,
+"zipf": 3.31,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "mitigate",
+"set": "basic",
+"rankInSet": 42,
+"overallRank": 42,
+"zipf": 3.54,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "migrate",
+"set": "basic",
+"rankInSet": 43,
+"overallRank": 43,
+"zipf": 3.43,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": true
+},
+{
+"word": "classify",
+"set": "basic",
+"rankInSet": 44,
+"overallRank": 44,
+"zipf": 3.39,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "intriguing",
+"set": "basic",
+"rankInSet": 45,
+"overallRank": 45,
+"zipf": 3.69,
+"pos": "verb",
+"satSignal": "WIC answer choice",
+"nawl": false
+},
+{
+"word": "antiquity",
+"set": "basic",
+"rankInSet": 46,
+"overallRank": 46,
+"zipf": 3.43,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "contentious",
+"set": "basic",
+"rankInSet": 47,
+"overallRank": 47,
+"zipf": 3.31,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "contradictory",
+"set": "basic",
+"rankInSet": 48,
+"overallRank": 48,
+"zipf": 3.48,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "obtain",
+"set": "basic",
+"rankInSet": 49,
+"overallRank": 49,
+"zipf": 4.4,
+"pos": "verb",
+"satSignal": "WIC answer choice",
+"nawl": true
+},
+{
+"word": "contradiction",
+"set": "basic",
+"rankInSet": 50,
+"overallRank": 50,
+"zipf": 3.45,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "grammatical",
+"set": "basic",
+"rankInSet": 51,
+"overallRank": 51,
+"zipf": 3.35,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "estimation",
+"set": "basic",
+"rankInSet": 52,
+"overallRank": 52,
+"zipf": 3.46,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "revolutionize",
+"set": "basic",
+"rankInSet": 53,
+"overallRank": 53,
+"zipf": 2.85,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "dispense",
+"set": "basic",
+"rankInSet": 54,
+"overallRank": 54,
+"zipf": 3.11,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "plausible",
+"set": "basic",
+"rankInSet": 55,
+"overallRank": 55,
+"zipf": 3.64,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "utterance",
+"set": "basic",
+"rankInSet": 56,
+"overallRank": 56,
+"zipf": 2.72,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "profound",
+"set": "basic",
+"rankInSet": 57,
+"overallRank": 57,
+"zipf": 3.94,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": true
+},
+{
+"word": "prominent",
+"set": "basic",
+"rankInSet": 58,
+"overallRank": 58,
+"zipf": 4.33,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": true
+},
+{
+"word": "persevere",
+"set": "basic",
+"rankInSet": 59,
+"overallRank": 59,
+"zipf": 2.96,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "generalize",
+"set": "basic",
+"rankInSet": 60,
+"overallRank": 60,
+"zipf": 2.91,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "innate",
+"set": "basic",
+"rankInSet": 61,
+"overallRank": 61,
+"zipf": 3.48,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "spontaneous",
+"set": "basic",
+"rankInSet": 62,
+"overallRank": 62,
+"zipf": 3.71,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "divergence",
+"set": "basic",
+"rankInSet": 63,
+"overallRank": 63,
+"zipf": 3.17,
+"pos": "noun",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "deviation",
+"set": "basic",
+"rankInSet": 64,
+"overallRank": 64,
+"zipf": 3.4,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "variance",
+"set": "basic",
+"rankInSet": 65,
+"overallRank": 65,
+"zipf": 3.45,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "susceptible",
+"set": "basic",
+"rankInSet": 66,
+"overallRank": 66,
+"zipf": 3.67,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "logical",
+"set": "basic",
+"rankInSet": 67,
+"overallRank": 67,
+"zipf": 4.14,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": true
+},
+{
+"word": "demonstrative",
+"set": "basic",
+"rankInSet": 68,
+"overallRank": 68,
+"zipf": 2.63,
+"pos": "noun",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "validate",
+"set": "basic",
+"rankInSet": 69,
+"overallRank": 69,
+"zipf": 3.4,
+"pos": "verb",
+"satSignal": "WIC answer choice",
+"nawl": false
+},
+{
+"word": "simulate",
+"set": "basic",
+"rankInSet": 70,
+"overallRank": 70,
+"zipf": 3.44,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "prevalent",
+"set": "basic",
+"rankInSet": 71,
+"overallRank": 71,
+"zipf": 3.78,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "comprehension",
+"set": "basic",
+"rankInSet": 72,
+"overallRank": 72,
+"zipf": 3.57,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "accelerate",
+"set": "basic",
+"rankInSet": 73,
+"overallRank": 73,
+"zipf": 3.66,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "coherent",
+"set": "basic",
+"rankInSet": 74,
+"overallRank": 74,
+"zipf": 3.63,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "resentment",
+"set": "basic",
+"rankInSet": 75,
+"overallRank": 75,
+"zipf": 3.61,
+"pos": "noun",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "rationality",
+"set": "basic",
+"rankInSet": 76,
+"overallRank": 76,
+"zipf": 3.1,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "contradict",
+"set": "basic",
+"rankInSet": 77,
+"overallRank": 77,
+"zipf": 3.35,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "illustrate",
+"set": "basic",
+"rankInSet": 78,
+"overallRank": 78,
+"zipf": 3.71,
+"pos": "verb",
+"satSignal": "WIC answer choice",
+"nawl": false
+},
+{
+"word": "essence",
+"set": "basic",
+"rankInSet": 79,
+"overallRank": 79,
+"zipf": 4.03,
+"pos": "noun",
+"satSignal": "Other RW text",
+"nawl": true
+},
+{
+"word": "undermine",
+"set": "basic",
+"rankInSet": 80,
+"overallRank": 80,
+"zipf": 3.65,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "similarity",
+"set": "basic",
+"rankInSet": 81,
+"overallRank": 81,
+"zipf": 3.58,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "definite",
+"set": "basic",
+"rankInSet": 82,
+"overallRank": 82,
+"zipf": 3.78,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "disturbance",
+"set": "basic",
+"rankInSet": 83,
+"overallRank": 83,
+"zipf": 3.61,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "volition",
+"set": "basic",
+"rankInSet": 84,
+"overallRank": 84,
+"zipf": 2.83,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "compensate",
+"set": "basic",
+"rankInSet": 85,
+"overallRank": 85,
+"zipf": 3.78,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "accumulation",
+"set": "basic",
+"rankInSet": 86,
+"overallRank": 86,
+"zipf": 3.59,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "substitution",
+"set": "basic",
+"rankInSet": 87,
+"overallRank": 87,
+"zipf": 3.41,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "tolerate",
+"set": "basic",
+"rankInSet": 88,
+"overallRank": 88,
+"zipf": 3.84,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "proponent",
+"set": "basic",
+"rankInSet": 89,
+"overallRank": 89,
+"zipf": 3.15,
+"pos": "noun",
+"satSignal": "WIC answer key",
+"nawl": false
+},
+{
+"word": "approximate",
+"set": "basic",
+"rankInSet": 90,
+"overallRank": 90,
+"zipf": 3.64,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "trivial",
+"set": "basic",
+"rankInSet": 91,
+"overallRank": 91,
+"zipf": 3.66,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "dependence",
+"set": "basic",
+"rankInSet": 92,
+"overallRank": 92,
+"zipf": 3.66,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "implicit",
+"set": "basic",
+"rankInSet": 93,
+"overallRank": 93,
+"zipf": 3.45,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "mediate",
+"set": "basic",
+"rankInSet": 94,
+"overallRank": 94,
+"zipf": 3.13,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "initiation",
+"set": "basic",
+"rankInSet": 95,
+"overallRank": 95,
+"zipf": 3.52,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "buttress",
+"set": "basic",
+"rankInSet": 96,
+"overallRank": 96,
+"zipf": 2.67,
+"pos": "noun",
+"satSignal": "WIC answer key",
+"nawl": false
+},
+{
+"word": "devotion",
+"set": "basic",
+"rankInSet": 97,
+"overallRank": 97,
+"zipf": 3.73,
+"pos": "noun",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "thrive",
+"set": "basic",
+"rankInSet": 98,
+"overallRank": 98,
+"zipf": 3.73,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "dictate",
+"set": "basic",
+"rankInSet": 99,
+"overallRank": 99,
+"zipf": 3.58,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "affirm",
+"set": "basic",
+"rankInSet": 100,
+"overallRank": 100,
+"zipf": 3.2,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "comparative",
+"set": "basic",
+"rankInSet": 101,
+"overallRank": 101,
+"zipf": 3.77,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "approximation",
+"set": "basic",
+"rankInSet": 102,
+"overallRank": 102,
+"zipf": 3.32,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "converge",
+"set": "basic",
+"rankInSet": 103,
+"overallRank": 103,
+"zipf": 3.23,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "conceptualize",
+"set": "basic",
+"rankInSet": 104,
+"overallRank": 104,
+"zipf": 2.59,
+"pos": "verb",
+"satSignal": "WIC answer choice",
+"nawl": false
+},
+{
+"word": "confound",
+"set": "basic",
+"rankInSet": 105,
+"overallRank": 105,
+"zipf": 2.65,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "ponder",
+"set": "basic",
+"rankInSet": 106,
+"overallRank": 106,
+"zipf": 3.35,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "denote",
+"set": "basic",
+"rankInSet": 107,
+"overallRank": 107,
+"zipf": 3.29,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "arbitrary",
+"set": "basic",
+"rankInSet": 108,
+"overallRank": 108,
+"zipf": 3.85,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "conception",
+"set": "basic",
+"rankInSet": 109,
+"overallRank": 109,
+"zipf": 3.75,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "competent",
+"set": "basic",
+"rankInSet": 110,
+"overallRank": 110,
+"zipf": 3.92,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "incoherent",
+"set": "basic",
+"rankInSet": 111,
+"overallRank": 111,
+"zipf": 3.09,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indulgent",
+"set": "basic",
+"rankInSet": 112,
+"overallRank": 112,
+"zipf": 3.09,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "irritable",
+"set": "basic",
+"rankInSet": 113,
+"overallRank": 113,
+"zipf": 3.09,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "tolerable",
+"set": "basic",
+"rankInSet": 114,
+"overallRank": 114,
+"zipf": 3.11,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "resolute",
+"set": "basic",
+"rankInSet": 115,
+"overallRank": 115,
+"zipf": 3.12,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unspeakable",
+"set": "basic",
+"rankInSet": 116,
+"overallRank": 116,
+"zipf": 3.12,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "momentary",
+"set": "basic",
+"rankInSet": 117,
+"overallRank": 117,
+"zipf": 3.08,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "irritate",
+"set": "basic",
+"rankInSet": 118,
+"overallRank": 118,
+"zipf": 3.08,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inseparable",
+"set": "basic",
+"rankInSet": 119,
+"overallRank": 119,
+"zipf": 3.13,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "destitute",
+"set": "basic",
+"rankInSet": 120,
+"overallRank": 120,
+"zipf": 3.07,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "instantaneous",
+"set": "basic",
+"rankInSet": 121,
+"overallRank": 121,
+"zipf": 3.14,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "sympathize",
+"set": "basic",
+"rankInSet": 122,
+"overallRank": 122,
+"zipf": 3.06,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "mischievous",
+"set": "basic",
+"rankInSet": 123,
+"overallRank": 123,
+"zipf": 3.15,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unsatisfactory",
+"set": "basic",
+"rankInSet": 124,
+"overallRank": 124,
+"zipf": 3.05,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "proportionate",
+"set": "basic",
+"rankInSet": 125,
+"overallRank": 125,
+"zipf": 3.04,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "instinctive",
+"set": "basic",
+"rankInSet": 126,
+"overallRank": 126,
+"zipf": 3.04,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "apprehensive",
+"set": "basic",
+"rankInSet": 127,
+"overallRank": 127,
+"zipf": 3.03,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "innumerable",
+"set": "basic",
+"rankInSet": 128,
+"overallRank": 128,
+"zipf": 3.03,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "incomprehensible",
+"set": "basic",
+"rankInSet": 129,
+"overallRank": 129,
+"zipf": 3.17,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "incessant",
+"set": "basic",
+"rankInSet": 130,
+"overallRank": 130,
+"zipf": 3.03,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "desolate",
+"set": "basic",
+"rankInSet": 131,
+"overallRank": 131,
+"zipf": 3.17,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "intolerable",
+"set": "basic",
+"rankInSet": 132,
+"overallRank": 132,
+"zipf": 3.17,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "precede",
+"set": "basic",
+"rankInSet": 133,
+"overallRank": 133,
+"zipf": 2.86,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "consequent",
+"set": "basic",
+"rankInSet": 134,
+"overallRank": 134,
+"zipf": 3.02,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "grievous",
+"set": "basic",
+"rankInSet": 135,
+"overallRank": 135,
+"zipf": 3.18,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "empirical",
+"set": "basic",
+"rankInSet": 136,
+"overallRank": 136,
+"zipf": 3.62,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "agreeable",
+"set": "basic",
+"rankInSet": 137,
+"overallRank": 137,
+"zipf": 3.19,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "complacent",
+"set": "basic",
+"rankInSet": 138,
+"overallRank": 138,
+"zipf": 3.19,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "exaggerate",
+"set": "basic",
+"rankInSet": 139,
+"overallRank": 139,
+"zipf": 3.19,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "strenuous",
+"set": "basic",
+"rankInSet": 140,
+"overallRank": 140,
+"zipf": 3.12,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "humiliate",
+"set": "basic",
+"rankInSet": 141,
+"overallRank": 141,
+"zipf": 3.08,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "objectionable",
+"set": "basic",
+"rankInSet": 142,
+"overallRank": 142,
+"zipf": 3.07,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impenetrable",
+"set": "basic",
+"rankInSet": 143,
+"overallRank": 143,
+"zipf": 3.07,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inconceivable",
+"set": "basic",
+"rankInSet": 144,
+"overallRank": 144,
+"zipf": 3.07,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "superfluous",
+"set": "basic",
+"rankInSet": 145,
+"overallRank": 145,
+"zipf": 3.0,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "absorption",
+"set": "basic",
+"rankInSet": 146,
+"overallRank": 146,
+"zipf": 3.66,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "observant",
+"set": "basic",
+"rankInSet": 147,
+"overallRank": 147,
+"zipf": 3.05,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "resultant",
+"set": "basic",
+"rankInSet": 148,
+"overallRank": 148,
+"zipf": 3.13,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "eloquent",
+"set": "basic",
+"rankInSet": 149,
+"overallRank": 149,
+"zipf": 3.21,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "suggestive",
+"set": "basic",
+"rankInSet": 150,
+"overallRank": 150,
+"zipf": 3.21,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "objection",
+"set": "basic",
+"rankInSet": 151,
+"overallRank": 151,
+"zipf": 3.77,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "competence",
+"set": "basic",
+"rankInSet": 152,
+"overallRank": 152,
+"zipf": 3.58,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "scripture",
+"set": "basic",
+"rankInSet": 153,
+"overallRank": 153,
+"zipf": 3.77,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "occurrence",
+"set": "basic",
+"rankInSet": 154,
+"overallRank": 154,
+"zipf": 3.77,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "frivolous",
+"set": "basic",
+"rankInSet": 155,
+"overallRank": 155,
+"zipf": 3.22,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "repulsive",
+"set": "basic",
+"rankInSet": 156,
+"overallRank": 156,
+"zipf": 3.18,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "theorize",
+"set": "basic",
+"rankInSet": 157,
+"overallRank": 157,
+"zipf": 2.54,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "virtuous",
+"set": "basic",
+"rankInSet": 158,
+"overallRank": 158,
+"zipf": 3.23,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "diligent",
+"set": "basic",
+"rankInSet": 159,
+"overallRank": 159,
+"zipf": 3.23,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "systematic",
+"set": "basic",
+"rankInSet": 160,
+"overallRank": 160,
+"zipf": 3.87,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "corollary",
+"set": "basic",
+"rankInSet": 161,
+"overallRank": 161,
+"zipf": 2.74,
+"pos": "noun",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "courteous",
+"set": "basic",
+"rankInSet": 162,
+"overallRank": 162,
+"zipf": 3.2,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indiscriminate",
+"set": "basic",
+"rankInSet": 163,
+"overallRank": 163,
+"zipf": 3.0,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "superstitious",
+"set": "basic",
+"rankInSet": 164,
+"overallRank": 164,
+"zipf": 3.14,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "conscientious",
+"set": "basic",
+"rankInSet": 165,
+"overallRank": 165,
+"zipf": 3.24,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "hospitable",
+"set": "basic",
+"rankInSet": 166,
+"overallRank": 166,
+"zipf": 2.96,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "infectious",
+"set": "basic",
+"rankInSet": 167,
+"overallRank": 167,
+"zipf": 3.81,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "philosophical",
+"set": "basic",
+"rankInSet": 168,
+"overallRank": 168,
+"zipf": 3.95,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "monotonous",
+"set": "basic",
+"rankInSet": 169,
+"overallRank": 169,
+"zipf": 2.95,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "perilous",
+"set": "basic",
+"rankInSet": 170,
+"overallRank": 170,
+"zipf": 3.18,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "aristocratic",
+"set": "basic",
+"rankInSet": 171,
+"overallRank": 171,
+"zipf": 3.23,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "meditate",
+"set": "basic",
+"rankInSet": 172,
+"overallRank": 172,
+"zipf": 3.26,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unmistakable",
+"set": "basic",
+"rankInSet": 173,
+"overallRank": 173,
+"zipf": 3.08,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "harmonious",
+"set": "basic",
+"rankInSet": 174,
+"overallRank": 174,
+"zipf": 3.15,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "venerable",
+"set": "basic",
+"rankInSet": 175,
+"overallRank": 175,
+"zipf": 3.27,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "manipulate",
+"set": "basic",
+"rankInSet": 176,
+"overallRank": 176,
+"zipf": 3.69,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "expectant",
+"set": "basic",
+"rankInSet": 177,
+"overallRank": 177,
+"zipf": 2.95,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "prodigious",
+"set": "basic",
+"rankInSet": 178,
+"overallRank": 178,
+"zipf": 2.92,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "numerical",
+"set": "basic",
+"rankInSet": 179,
+"overallRank": 179,
+"zipf": 3.65,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "improbable",
+"set": "basic",
+"rankInSet": 180,
+"overallRank": 180,
+"zipf": 3.29,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "emphatic",
+"set": "basic",
+"rankInSet": 181,
+"overallRank": 181,
+"zipf": 3.09,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inexplicable",
+"set": "basic",
+"rankInSet": 182,
+"overallRank": 182,
+"zipf": 3.13,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "tumultuous",
+"set": "basic",
+"rankInSet": 183,
+"overallRank": 183,
+"zipf": 3.06,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "attentive",
+"set": "basic",
+"rankInSet": 184,
+"overallRank": 184,
+"zipf": 3.3,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "considerate",
+"set": "basic",
+"rankInSet": 185,
+"overallRank": 185,
+"zipf": 3.3,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "illuminate",
+"set": "basic",
+"rankInSet": 186,
+"overallRank": 186,
+"zipf": 3.3,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "reassure",
+"set": "basic",
+"rankInSet": 187,
+"overallRank": 187,
+"zipf": 3.3,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inquisitive",
+"set": "basic",
+"rankInSet": 188,
+"overallRank": 188,
+"zipf": 2.98,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "tyrannical",
+"set": "basic",
+"rankInSet": 189,
+"overallRank": 189,
+"zipf": 2.97,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inanimate",
+"set": "basic",
+"rankInSet": 190,
+"overallRank": 190,
+"zipf": 3.01,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "palpable",
+"set": "basic",
+"rankInSet": 191,
+"overallRank": 191,
+"zipf": 3.19,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "dissolve",
+"set": "basic",
+"rankInSet": 192,
+"overallRank": 192,
+"zipf": 3.49,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "uneventful",
+"set": "basic",
+"rankInSet": 193,
+"overallRank": 193,
+"zipf": 2.91,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "habitable",
+"set": "basic",
+"rankInSet": 194,
+"overallRank": 194,
+"zipf": 3.13,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unscrupulous",
+"set": "basic",
+"rankInSet": 195,
+"overallRank": 195,
+"zipf": 3.07,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "circumstantial",
+"set": "basic",
+"rankInSet": 196,
+"overallRank": 196,
+"zipf": 3.14,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "treacherous",
+"set": "basic",
+"rankInSet": 197,
+"overallRank": 197,
+"zipf": 3.32,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "annihilate",
+"set": "basic",
+"rankInSet": 198,
+"overallRank": 198,
+"zipf": 2.88,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "submissive",
+"set": "basic",
+"rankInSet": 199,
+"overallRank": 199,
+"zipf": 3.25,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "sensible",
+"set": "basic",
+"rankInSet": 200,
+"overallRank": 200,
+"zipf": 3.98,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "corroborate",
+"set": "basic",
+"rankInSet": 201,
+"overallRank": 201,
+"zipf": 2.92,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "vindictive",
+"set": "basic",
+"rankInSet": 202,
+"overallRank": 202,
+"zipf": 2.98,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "reconstruct",
+"set": "basic",
+"rankInSet": 203,
+"overallRank": 203,
+"zipf": 3.22,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "preclude",
+"set": "basic",
+"rankInSet": 204,
+"overallRank": 204,
+"zipf": 3.03,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "advisable",
+"set": "basic",
+"rankInSet": 205,
+"overallRank": 205,
+"zipf": 3.26,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "deficient",
+"set": "basic",
+"rankInSet": 206,
+"overallRank": 206,
+"zipf": 3.33,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "friction",
+"set": "basic",
+"rankInSet": 207,
+"overallRank": 207,
+"zipf": 3.71,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "luminous",
+"set": "basic",
+"rankInSet": 208,
+"overallRank": 208,
+"zipf": 3.24,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "differentiate",
+"set": "basic",
+"rankInSet": 209,
+"overallRank": 209,
+"zipf": 3.62,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "indignant",
+"set": "basic",
+"rankInSet": 210,
+"overallRank": 210,
+"zipf": 2.86,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "benevolent",
+"set": "basic",
+"rankInSet": 211,
+"overallRank": 211,
+"zipf": 3.34,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indispensable",
+"set": "basic",
+"rankInSet": 212,
+"overallRank": 212,
+"zipf": 3.34,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "involuntary",
+"set": "basic",
+"rankInSet": 213,
+"overallRank": 213,
+"zipf": 3.34,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "figurative",
+"set": "basic",
+"rankInSet": 214,
+"overallRank": 214,
+"zipf": 3.12,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "preposterous",
+"set": "basic",
+"rankInSet": 215,
+"overallRank": 215,
+"zipf": 3.13,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "reiterate",
+"set": "basic",
+"rankInSet": 216,
+"overallRank": 216,
+"zipf": 3.13,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "audacious",
+"set": "basic",
+"rankInSet": 217,
+"overallRank": 217,
+"zipf": 2.95,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "scandalous",
+"set": "basic",
+"rankInSet": 218,
+"overallRank": 218,
+"zipf": 3.28,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "prevalence",
+"set": "basic",
+"rankInSet": 219,
+"overallRank": 219,
+"zipf": 3.66,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "concede",
+"set": "basic",
+"rankInSet": 220,
+"overallRank": 220,
+"zipf": 3.48,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "advantageous",
+"set": "basic",
+"rankInSet": 221,
+"overallRank": 221,
+"zipf": 3.33,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "metaphysical",
+"set": "basic",
+"rankInSet": 222,
+"overallRank": 222,
+"zipf": 3.22,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "illustrious",
+"set": "basic",
+"rankInSet": 223,
+"overallRank": 223,
+"zipf": 3.31,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "uncontrollable",
+"set": "basic",
+"rankInSet": 224,
+"overallRank": 224,
+"zipf": 3.16,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ingenious",
+"set": "basic",
+"rankInSet": 225,
+"overallRank": 225,
+"zipf": 3.35,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unavoidable",
+"set": "basic",
+"rankInSet": 226,
+"overallRank": 226,
+"zipf": 3.35,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "conspicuous",
+"set": "basic",
+"rankInSet": 227,
+"overallRank": 227,
+"zipf": 3.35,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "affectionate",
+"set": "basic",
+"rankInSet": 228,
+"overallRank": 228,
+"zipf": 3.35,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "languish",
+"set": "basic",
+"rankInSet": 229,
+"overallRank": 229,
+"zipf": 2.55,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "intervene",
+"set": "basic",
+"rankInSet": 230,
+"overallRank": 230,
+"zipf": 3.65,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "withstand",
+"set": "basic",
+"rankInSet": 231,
+"overallRank": 231,
+"zipf": 3.65,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "subjective",
+"set": "basic",
+"rankInSet": 232,
+"overallRank": 232,
+"zipf": 3.79,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "alienate",
+"set": "basic",
+"rankInSet": 233,
+"overallRank": 233,
+"zipf": 3.03,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "connotation",
+"set": "basic",
+"rankInSet": 234,
+"overallRank": 234,
+"zipf": 2.94,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "impulsive",
+"set": "basic",
+"rankInSet": 235,
+"overallRank": 235,
+"zipf": 3.27,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "poignant",
+"set": "basic",
+"rankInSet": 236,
+"overallRank": 236,
+"zipf": 3.27,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "prophetic",
+"set": "basic",
+"rankInSet": 237,
+"overallRank": 237,
+"zipf": 3.19,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "meditative",
+"set": "basic",
+"rankInSet": 238,
+"overallRank": 238,
+"zipf": 2.86,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indescribable",
+"set": "basic",
+"rankInSet": 239,
+"overallRank": 239,
+"zipf": 2.9,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "rebellious",
+"set": "basic",
+"rankInSet": 240,
+"overallRank": 240,
+"zipf": 3.36,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "practicable",
+"set": "basic",
+"rankInSet": 241,
+"overallRank": 241,
+"zipf": 2.84,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "justification",
+"set": "basic",
+"rankInSet": 242,
+"overallRank": 242,
+"zipf": 3.83,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "observable",
+"set": "basic",
+"rankInSet": 243,
+"overallRank": 243,
+"zipf": 3.11,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "momentous",
+"set": "basic",
+"rankInSet": 244,
+"overallRank": 244,
+"zipf": 3.11,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "delirious",
+"set": "basic",
+"rankInSet": 245,
+"overallRank": 245,
+"zipf": 2.95,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "temperate",
+"set": "basic",
+"rankInSet": 246,
+"overallRank": 246,
+"zipf": 3.33,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "malignant",
+"set": "basic",
+"rankInSet": 247,
+"overallRank": 247,
+"zipf": 3.33,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "stagnant",
+"set": "basic",
+"rankInSet": 248,
+"overallRank": 248,
+"zipf": 3.31,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "proverbial",
+"set": "basic",
+"rankInSet": 249,
+"overallRank": 249,
+"zipf": 3.13,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "pronounce",
+"set": "basic",
+"rankInSet": 250,
+"overallRank": 250,
+"zipf": 3.66,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "triumphant",
+"set": "basic",
+"rankInSet": 251,
+"overallRank": 251,
+"zipf": 3.37,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "originate",
+"set": "basic",
+"rankInSet": 252,
+"overallRank": 252,
+"zipf": 3.37,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "tenacious",
+"set": "basic",
+"rankInSet": 253,
+"overallRank": 253,
+"zipf": 3.04,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "designation",
+"set": "basic",
+"rankInSet": 254,
+"overallRank": 254,
+"zipf": 3.76,
+"pos": "noun",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "intensify",
+"set": "basic",
+"rankInSet": 255,
+"overallRank": 255,
+"zipf": 3.16,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "conceivable",
+"set": "basic",
+"rankInSet": 256,
+"overallRank": 256,
+"zipf": 3.17,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unsuitable",
+"set": "basic",
+"rankInSet": 257,
+"overallRank": 257,
+"zipf": 3.27,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impartial",
+"set": "basic",
+"rankInSet": 258,
+"overallRank": 258,
+"zipf": 3.38,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "argumentative",
+"set": "basic",
+"rankInSet": 259,
+"overallRank": 259,
+"zipf": 2.89,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "explanatory",
+"set": "basic",
+"rankInSet": 260,
+"overallRank": 260,
+"zipf": 3.31,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "philanthropic",
+"set": "basic",
+"rankInSet": 261,
+"overallRank": 261,
+"zipf": 3.21,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ferocious",
+"set": "basic",
+"rankInSet": 262,
+"overallRank": 262,
+"zipf": 3.21,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "frustrate",
+"set": "basic",
+"rankInSet": 263,
+"overallRank": 263,
+"zipf": 2.99,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "incredulous",
+"set": "basic",
+"rankInSet": 264,
+"overallRank": 264,
+"zipf": 2.81,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "whimsical",
+"set": "basic",
+"rankInSet": 265,
+"overallRank": 265,
+"zipf": 3.1,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "erroneous",
+"set": "basic",
+"rankInSet": 266,
+"overallRank": 266,
+"zipf": 3.22,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "consummate",
+"set": "basic",
+"rankInSet": 267,
+"overallRank": 267,
+"zipf": 3.04,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "obscure",
+"set": "basic",
+"rankInSet": 268,
+"overallRank": 268,
+"zipf": 3.85,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "allowable",
+"set": "basic",
+"rankInSet": 269,
+"overallRank": 269,
+"zipf": 2.97,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "precarious",
+"set": "basic",
+"rankInSet": 270,
+"overallRank": 270,
+"zipf": 3.27,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "imaginable",
+"set": "basic",
+"rankInSet": 271,
+"overallRank": 271,
+"zipf": 3.27,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "proposition",
+"set": "basic",
+"rankInSet": 272,
+"overallRank": 272,
+"zipf": 3.85,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "correspondence",
+"set": "basic",
+"rankInSet": 273,
+"overallRank": 273,
+"zipf": 3.85,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "extravagant",
+"set": "basic",
+"rankInSet": 274,
+"overallRank": 274,
+"zipf": 3.4,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "aggravate",
+"set": "basic",
+"rankInSet": 275,
+"overallRank": 275,
+"zipf": 2.8,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "conceal",
+"set": "basic",
+"rankInSet": 276,
+"overallRank": 276,
+"zipf": 3.52,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "sumptuous",
+"set": "basic",
+"rankInSet": 277,
+"overallRank": 277,
+"zipf": 3.02,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "exorbitant",
+"set": "basic",
+"rankInSet": 278,
+"overallRank": 278,
+"zipf": 3.01,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inflexible",
+"set": "basic",
+"rankInSet": 279,
+"overallRank": 279,
+"zipf": 2.89,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ludicrous",
+"set": "basic",
+"rankInSet": 280,
+"overallRank": 280,
+"zipf": 3.34,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indefinite",
+"set": "basic",
+"rankInSet": 281,
+"overallRank": 281,
+"zipf": 3.41,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "spacious",
+"set": "basic",
+"rankInSet": 282,
+"overallRank": 282,
+"zipf": 3.41,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "capricious",
+"set": "basic",
+"rankInSet": 283,
+"overallRank": 283,
+"zipf": 2.79,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "obliterate",
+"set": "basic",
+"rankInSet": 284,
+"overallRank": 284,
+"zipf": 2.79,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "industrious",
+"set": "basic",
+"rankInSet": 285,
+"overallRank": 285,
+"zipf": 2.79,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "persuasive",
+"set": "basic",
+"rankInSet": 286,
+"overallRank": 286,
+"zipf": 3.41,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "contemplate",
+"set": "basic",
+"rankInSet": 287,
+"overallRank": 287,
+"zipf": 3.41,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "morality",
+"set": "basic",
+"rankInSet": 288,
+"overallRank": 288,
+"zipf": 3.86,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "dispose",
+"set": "basic",
+"rankInSet": 289,
+"overallRank": 289,
+"zipf": 3.53,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "persist",
+"set": "basic",
+"rankInSet": 290,
+"overallRank": 290,
+"zipf": 3.53,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "retaliate",
+"set": "basic",
+"rankInSet": 291,
+"overallRank": 291,
+"zipf": 3.1,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "wondrous",
+"set": "basic",
+"rankInSet": 292,
+"overallRank": 292,
+"zipf": 3.12,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "nonsensical",
+"set": "basic",
+"rankInSet": 293,
+"overallRank": 293,
+"zipf": 2.98,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "justifiable",
+"set": "basic",
+"rankInSet": 294,
+"overallRank": 294,
+"zipf": 3.14,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "disperse",
+"set": "basic",
+"rankInSet": 295,
+"overallRank": 295,
+"zipf": 3.3,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "complimentary",
+"set": "basic",
+"rankInSet": 296,
+"overallRank": 296,
+"zipf": 3.35,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "negligent",
+"set": "basic",
+"rankInSet": 297,
+"overallRank": 297,
+"zipf": 3.33,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "pernicious",
+"set": "basic",
+"rankInSet": 298,
+"overallRank": 298,
+"zipf": 2.87,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "insatiable",
+"set": "basic",
+"rankInSet": 299,
+"overallRank": 299,
+"zipf": 3.04,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "diversify",
+"set": "basic",
+"rankInSet": 300,
+"overallRank": 300,
+"zipf": 3.16,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "insurmountable",
+"set": "basic",
+"rankInSet": 301,
+"overallRank": 301,
+"zipf": 3.03,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "methodical",
+"set": "basic",
+"rankInSet": 302,
+"overallRank": 302,
+"zipf": 3.02,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "liberate",
+"set": "basic",
+"rankInSet": 303,
+"overallRank": 303,
+"zipf": 3.24,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "likewise",
+"set": "basic",
+"rankInSet": 304,
+"overallRank": 304,
+"zipf": 4.04,
+"pos": "adv",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "exemplary",
+"set": "basic",
+"rankInSet": 305,
+"overallRank": 305,
+"zipf": 3.38,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "flagrant",
+"set": "basic",
+"rankInSet": 306,
+"overallRank": 306,
+"zipf": 3.01,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inexcusable",
+"set": "basic",
+"rankInSet": 307,
+"overallRank": 307,
+"zipf": 2.95,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "laborious",
+"set": "basic",
+"rankInSet": 308,
+"overallRank": 308,
+"zipf": 2.8,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "expressive",
+"set": "basic",
+"rankInSet": 309,
+"overallRank": 309,
+"zipf": 3.43,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "intelligible",
+"set": "basic",
+"rankInSet": 310,
+"overallRank": 310,
+"zipf": 2.77,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unfathomable",
+"set": "basic",
+"rankInSet": 311,
+"overallRank": 311,
+"zipf": 2.91,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "miraculous",
+"set": "basic",
+"rankInSet": 312,
+"overallRank": 312,
+"zipf": 3.43,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unattainable",
+"set": "basic",
+"rankInSet": 313,
+"overallRank": 313,
+"zipf": 2.88,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unprofitable",
+"set": "basic",
+"rankInSet": 314,
+"overallRank": 314,
+"zipf": 2.91,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "irrelevant",
+"set": "basic",
+"rankInSet": 315,
+"overallRank": 315,
+"zipf": 3.98,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "distinguishable",
+"set": "basic",
+"rankInSet": 316,
+"overallRank": 316,
+"zipf": 2.87,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "attainable",
+"set": "basic",
+"rankInSet": 317,
+"overallRank": 317,
+"zipf": 3.1,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "pleasurable",
+"set": "basic",
+"rankInSet": 318,
+"overallRank": 318,
+"zipf": 3.09,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "periodical",
+"set": "basic",
+"rankInSet": 319,
+"overallRank": 319,
+"zipf": 3.14,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "persecute",
+"set": "basic",
+"rankInSet": 320,
+"overallRank": 320,
+"zipf": 2.79,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indifferent",
+"set": "basic",
+"rankInSet": 321,
+"overallRank": 321,
+"zipf": 3.44,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indestructible",
+"set": "basic",
+"rankInSet": 322,
+"overallRank": 322,
+"zipf": 3.06,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "projection",
+"set": "basic",
+"rankInSet": 323,
+"overallRank": 323,
+"zipf": 3.79,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "differentiation",
+"set": "basic",
+"rankInSet": 324,
+"overallRank": 324,
+"zipf": 3.49,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "assimilate",
+"set": "basic",
+"rankInSet": 325,
+"overallRank": 325,
+"zipf": 3.05,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fracture",
+"set": "basic",
+"rankInSet": 326,
+"overallRank": 326,
+"zipf": 3.7,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "vigilant",
+"set": "basic",
+"rankInSet": 327,
+"overallRank": 327,
+"zipf": 3.34,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "boisterous",
+"set": "basic",
+"rankInSet": 328,
+"overallRank": 328,
+"zipf": 2.86,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "predominant",
+"set": "basic",
+"rankInSet": 329,
+"overallRank": 329,
+"zipf": 3.28,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "appreciative",
+"set": "basic",
+"rankInSet": 330,
+"overallRank": 330,
+"zipf": 3.24,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fantastical",
+"set": "basic",
+"rankInSet": 331,
+"overallRank": 331,
+"zipf": 2.96,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "insidious",
+"set": "basic",
+"rankInSet": 332,
+"overallRank": 332,
+"zipf": 3.24,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "facilitate",
+"set": "basic",
+"rankInSet": 333,
+"overallRank": 333,
+"zipf": 3.99,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "oppressive",
+"set": "basic",
+"rankInSet": 334,
+"overallRank": 334,
+"zipf": 3.45,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "preparatory",
+"set": "basic",
+"rankInSet": 335,
+"overallRank": 335,
+"zipf": 3.44,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "populous",
+"set": "basic",
+"rankInSet": 336,
+"overallRank": 336,
+"zipf": 3.41,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "enviable",
+"set": "basic",
+"rankInSet": 337,
+"overallRank": 337,
+"zipf": 2.87,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "conform",
+"set": "basic",
+"rankInSet": 338,
+"overallRank": 338,
+"zipf": 3.53,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "conditional",
+"set": "basic",
+"rankInSet": 339,
+"overallRank": 339,
+"zipf": 3.59,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "infrequent",
+"set": "basic",
+"rankInSet": 340,
+"overallRank": 340,
+"zipf": 2.99,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "apologetic",
+"set": "basic",
+"rankInSet": 341,
+"overallRank": 341,
+"zipf": 2.99,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "liable",
+"set": "basic",
+"rankInSet": 342,
+"overallRank": 342,
+"zipf": 3.89,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "instability",
+"set": "basic",
+"rankInSet": 343,
+"overallRank": 343,
+"zipf": 3.71,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "insolent",
+"set": "basic",
+"rankInSet": 344,
+"overallRank": 344,
+"zipf": 2.74,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "authoritative",
+"set": "basic",
+"rankInSet": 345,
+"overallRank": 345,
+"zipf": 3.4,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "instructive",
+"set": "basic",
+"rankInSet": 346,
+"overallRank": 346,
+"zipf": 2.98,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "oblivious",
+"set": "basic",
+"rankInSet": 347,
+"overallRank": 347,
+"zipf": 3.31,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "prudential",
+"set": "basic",
+"rankInSet": 348,
+"overallRank": 348,
+"zipf": 3.08,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "symbolic",
+"set": "basic",
+"rankInSet": 349,
+"overallRank": 349,
+"zipf": 3.86,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "reinstate",
+"set": "basic",
+"rankInSet": 350,
+"overallRank": 350,
+"zipf": 3.09,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "distinctive",
+"set": "challenge",
+"rankInSet": 1,
+"overallRank": 467,
+"zipf": 4.0,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "hypothesize",
+"set": "challenge",
+"rankInSet": 2,
+"overallRank": 477,
+"zipf": 2.5,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "underscore",
+"set": "challenge",
+"rankInSet": 3,
+"overallRank": 663,
+"zipf": 2.97,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "conceptual",
+"set": "challenge",
+"rankInSet": 4,
+"overallRank": 1003,
+"zipf": 3.62,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": true
+},
+{
+"word": "trajectory",
+"set": "challenge",
+"rankInSet": 5,
+"overallRank": 415,
+"zipf": 3.61,
+"pos": "noun",
+"satSignal": "Other RW text",
+"nawl": true
+},
+{
+"word": "induce",
+"set": "challenge",
+"rankInSet": 6,
+"overallRank": 385,
+"zipf": 3.56,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "presume",
+"set": "challenge",
+"rankInSet": 7,
+"overallRank": 559,
+"zipf": 3.62,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "evident",
+"set": "challenge",
+"rankInSet": 8,
+"overallRank": 627,
+"zipf": 3.99,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "resistant",
+"set": "challenge",
+"rankInSet": 9,
+"overallRank": 1065,
+"zipf": 3.99,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "explicit",
+"set": "challenge",
+"rankInSet": 10,
+"overallRank": 1072,
+"zipf": 3.96,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "overcome",
+"set": "challenge",
+"rankInSet": 11,
+"overallRank": 516,
+"zipf": 4.27,
+"pos": "verb",
+"satSignal": "WIC answer key",
+"nawl": false
+},
+{
+"word": "predict",
+"set": "challenge",
+"rankInSet": 12,
+"overallRank": 578,
+"zipf": 4.08,
+"pos": "verb",
+"satSignal": "WIC answer key",
+"nawl": false
+},
+{
+"word": "subsist",
+"set": "challenge",
+"rankInSet": 13,
+"overallRank": 582,
+"zipf": 2.55,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "annotate",
+"set": "challenge",
+"rankInSet": 14,
+"overallRank": 734,
+"zipf": 2.29,
+"pos": "verb",
+"satSignal": "WIC answer choice",
+"nawl": false
+},
+{
+"word": "accessible",
+"set": "challenge",
+"rankInSet": 15,
+"overallRank": 743,
+"zipf": 4.18,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "defy",
+"set": "challenge",
+"rankInSet": 16,
+"overallRank": 841,
+"zipf": 3.42,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "pragmatic",
+"set": "challenge",
+"rankInSet": 17,
+"overallRank": 370,
+"zipf": 3.49,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "hierarchical",
+"set": "challenge",
+"rankInSet": 18,
+"overallRank": 939,
+"zipf": 3.26,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "synthesize",
+"set": "challenge",
+"rankInSet": 19,
+"overallRank": 940,
+"zipf": 2.94,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "constrain",
+"set": "challenge",
+"rankInSet": 20,
+"overallRank": 428,
+"zipf": 2.82,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "validity",
+"set": "challenge",
+"rankInSet": 21,
+"overallRank": 441,
+"zipf": 3.7,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "preliminary",
+"set": "challenge",
+"rankInSet": 22,
+"overallRank": 943,
+"zipf": 4.16,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "rhetoric",
+"set": "challenge",
+"rankInSet": 23,
+"overallRank": 1006,
+"zipf": 3.95,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "precipitate",
+"set": "challenge",
+"rankInSet": 24,
+"overallRank": 1046,
+"zipf": 2.78,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "revelation",
+"set": "challenge",
+"rankInSet": 25,
+"overallRank": 431,
+"zipf": 3.96,
+"pos": "noun",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "beneficiary",
+"set": "challenge",
+"rankInSet": 26,
+"overallRank": 741,
+"zipf": 3.37,
+"pos": "noun",
+"satSignal": "WIC answer choice",
+"nawl": false
+},
+{
+"word": "nourishment",
+"set": "challenge",
+"rankInSet": 27,
+"overallRank": 815,
+"zipf": 3.03,
+"pos": "noun",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "caution",
+"set": "challenge",
+"rankInSet": 28,
+"overallRank": 1018,
+"zipf": 3.97,
+"pos": "verb",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "passive",
+"set": "challenge",
+"rankInSet": 29,
+"overallRank": 1039,
+"zipf": 4.03,
+"pos": "adj",
+"satSignal": "Other RW text",
+"nawl": false
+},
+{
+"word": "conducive",
+"set": "challenge",
+"rankInSet": 30,
+"overallRank": 356,
+"zipf": 3.24,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "obstinate",
+"set": "challenge",
+"rankInSet": 31,
+"overallRank": 363,
+"zipf": 2.73,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "perpetuate",
+"set": "challenge",
+"rankInSet": 32,
+"overallRank": 369,
+"zipf": 3.19,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "clandestine",
+"set": "challenge",
+"rankInSet": 33,
+"overallRank": 376,
+"zipf": 3.21,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "reconcile",
+"set": "challenge",
+"rankInSet": 34,
+"overallRank": 392,
+"zipf": 3.5,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fervent",
+"set": "challenge",
+"rankInSet": 35,
+"overallRank": 424,
+"zipf": 3.04,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "satirical",
+"set": "challenge",
+"rankInSet": 36,
+"overallRank": 435,
+"zipf": 3.36,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "augment",
+"set": "challenge",
+"rankInSet": 37,
+"overallRank": 451,
+"zipf": 3.19,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "metaphorical",
+"set": "challenge",
+"rankInSet": 38,
+"overallRank": 454,
+"zipf": 3.1,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "propagate",
+"set": "challenge",
+"rankInSet": 39,
+"overallRank": 455,
+"zipf": 3.09,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "judicious",
+"set": "challenge",
+"rankInSet": 40,
+"overallRank": 456,
+"zipf": 2.68,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "zealous",
+"set": "challenge",
+"rankInSet": 41,
+"overallRank": 469,
+"zipf": 2.99,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "anomalous",
+"set": "challenge",
+"rankInSet": 42,
+"overallRank": 480,
+"zipf": 2.94,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fragmentary",
+"set": "challenge",
+"rankInSet": 43,
+"overallRank": 519,
+"zipf": 2.83,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "defiant",
+"set": "challenge",
+"rankInSet": 44,
+"overallRank": 528,
+"zipf": 3.21,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "heterogeneous",
+"set": "challenge",
+"rankInSet": 45,
+"overallRank": 538,
+"zipf": 3.08,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ardent",
+"set": "challenge",
+"rankInSet": 46,
+"overallRank": 540,
+"zipf": 3.28,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "paradoxical",
+"set": "challenge",
+"rankInSet": 47,
+"overallRank": 560,
+"zipf": 2.88,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "analogous",
+"set": "challenge",
+"rankInSet": 48,
+"overallRank": 565,
+"zipf": 3.36,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "superficial",
+"set": "challenge",
+"rankInSet": 49,
+"overallRank": 570,
+"zipf": 3.56,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "contemptuous",
+"set": "challenge",
+"rankInSet": 50,
+"overallRank": 571,
+"zipf": 2.64,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "latent",
+"set": "challenge",
+"rankInSet": 51,
+"overallRank": 584,
+"zipf": 3.27,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "refute",
+"set": "challenge",
+"rankInSet": 52,
+"overallRank": 589,
+"zipf": 3.14,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "extraneous",
+"set": "challenge",
+"rankInSet": 53,
+"overallRank": 590,
+"zipf": 2.79,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "intermittent",
+"set": "challenge",
+"rankInSet": 54,
+"overallRank": 608,
+"zipf": 3.39,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "speculative",
+"set": "challenge",
+"rankInSet": 55,
+"overallRank": 632,
+"zipf": 3.51,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "laudable",
+"set": "challenge",
+"rankInSet": 56,
+"overallRank": 659,
+"zipf": 2.68,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impetuous",
+"set": "challenge",
+"rankInSet": 57,
+"overallRank": 673,
+"zipf": 2.6,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "homogeneous",
+"set": "challenge",
+"rankInSet": 58,
+"overallRank": 680,
+"zipf": 3.22,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "copious",
+"set": "challenge",
+"rankInSet": 59,
+"overallRank": 703,
+"zipf": 3.1,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "instigate",
+"set": "challenge",
+"rankInSet": 60,
+"overallRank": 710,
+"zipf": 2.76,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "discriminate",
+"set": "challenge",
+"rankInSet": 61,
+"overallRank": 716,
+"zipf": 3.51,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "allegorical",
+"set": "challenge",
+"rankInSet": 62,
+"overallRank": 733,
+"zipf": 2.86,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "transitory",
+"set": "challenge",
+"rankInSet": 63,
+"overallRank": 738,
+"zipf": 2.68,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "prudent",
+"set": "challenge",
+"rankInSet": 64,
+"overallRank": 745,
+"zipf": 3.41,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "disseminate",
+"set": "challenge",
+"rankInSet": 65,
+"overallRank": 750,
+"zipf": 3.03,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "apathetic",
+"set": "challenge",
+"rankInSet": 66,
+"overallRank": 762,
+"zipf": 2.84,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "tentative",
+"set": "challenge",
+"rankInSet": 67,
+"overallRank": 795,
+"zipf": 3.45,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "enigmatic",
+"set": "challenge",
+"rankInSet": 68,
+"overallRank": 845,
+"zipf": 3.11,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ambiguous",
+"set": "challenge",
+"rankInSet": 69,
+"overallRank": 853,
+"zipf": 3.57,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "intrinsic",
+"set": "challenge",
+"rankInSet": 70,
+"overallRank": 897,
+"zipf": 3.47,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "elucidate",
+"set": "challenge",
+"rankInSet": 71,
+"overallRank": 902,
+"zipf": 2.7,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "incite",
+"set": "challenge",
+"rankInSet": 72,
+"overallRank": 913,
+"zipf": 3.12,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "spurious",
+"set": "challenge",
+"rankInSet": 73,
+"overallRank": 920,
+"zipf": 2.96,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unanimous",
+"set": "challenge",
+"rankInSet": 74,
+"overallRank": 921,
+"zipf": 3.68,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fallacious",
+"set": "challenge",
+"rankInSet": 75,
+"overallRank": 925,
+"zipf": 2.64,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "allude",
+"set": "challenge",
+"rankInSet": 76,
+"overallRank": 931,
+"zipf": 2.7,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "pertinent",
+"set": "challenge",
+"rankInSet": 77,
+"overallRank": 941,
+"zipf": 3.36,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "didactic",
+"set": "challenge",
+"rankInSet": 78,
+"overallRank": 945,
+"zipf": 2.74,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "contemporaneous",
+"set": "challenge",
+"rankInSet": 79,
+"overallRank": 946,
+"zipf": 2.84,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "relinquish",
+"set": "challenge",
+"rankInSet": 80,
+"overallRank": 951,
+"zipf": 3.12,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "steadfast",
+"set": "challenge",
+"rankInSet": 81,
+"overallRank": 958,
+"zipf": 3.14,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "tangible",
+"set": "challenge",
+"rankInSet": 82,
+"overallRank": 964,
+"zipf": 3.66,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "renounce",
+"set": "challenge",
+"rankInSet": 83,
+"overallRank": 992,
+"zipf": 3.19,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "astute",
+"set": "challenge",
+"rankInSet": 84,
+"overallRank": 994,
+"zipf": 3.1,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "rigorous",
+"set": "challenge",
+"rankInSet": 85,
+"overallRank": 997,
+"zipf": 3.68,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "exhaustive",
+"set": "challenge",
+"rankInSet": 86,
+"overallRank": 1008,
+"zipf": 3.3,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "dubious",
+"set": "challenge",
+"rankInSet": 87,
+"overallRank": 1023,
+"zipf": 3.49,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "dormant",
+"set": "challenge",
+"rankInSet": 88,
+"overallRank": 1032,
+"zipf": 3.41,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "adaptable",
+"set": "challenge",
+"rankInSet": 89,
+"overallRank": 1040,
+"zipf": 3.12,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "esoteric",
+"set": "challenge",
+"rankInSet": 90,
+"overallRank": 1055,
+"zipf": 3.17,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inadvertent",
+"set": "challenge",
+"rankInSet": 91,
+"overallRank": 1057,
+"zipf": 2.79,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "compliant",
+"set": "challenge",
+"rankInSet": 92,
+"overallRank": 1081,
+"zipf": 3.42,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ubiquitous",
+"set": "challenge",
+"rankInSet": 93,
+"overallRank": 1083,
+"zipf": 3.42,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ratify",
+"set": "challenge",
+"rankInSet": 94,
+"overallRank": 1093,
+"zipf": 2.94,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "coercive",
+"set": "challenge",
+"rankInSet": 95,
+"overallRank": 1094,
+"zipf": 2.98,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ascertain",
+"set": "challenge",
+"rankInSet": 96,
+"overallRank": 1097,
+"zipf": 3.29,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "deliberation",
+"set": "challenge",
+"rankInSet": 97,
+"overallRank": 413,
+"zipf": 3.06,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "hindrance",
+"set": "challenge",
+"rankInSet": 98,
+"overallRank": 448,
+"zipf": 3.01,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "presumption",
+"set": "challenge",
+"rankInSet": 99,
+"overallRank": 483,
+"zipf": 3.22,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impediment",
+"set": "challenge",
+"rankInSet": 100,
+"overallRank": 597,
+"zipf": 3.05,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "conjecture",
+"set": "challenge",
+"rankInSet": 101,
+"overallRank": 636,
+"zipf": 3.35,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "eloquence",
+"set": "challenge",
+"rankInSet": 102,
+"overallRank": 678,
+"zipf": 2.83,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "intangible",
+"set": "challenge",
+"rankInSet": 103,
+"overallRank": 751,
+"zipf": 3.22,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "derision",
+"set": "challenge",
+"rankInSet": 104,
+"overallRank": 788,
+"zipf": 2.8,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "stagnation",
+"set": "challenge",
+"rankInSet": 105,
+"overallRank": 874,
+"zipf": 3.19,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "scarcity",
+"set": "challenge",
+"rankInSet": 106,
+"overallRank": 903,
+"zipf": 3.37,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "manifestation",
+"set": "challenge",
+"rankInSet": 107,
+"overallRank": 905,
+"zipf": 3.43,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "aberration",
+"set": "challenge",
+"rankInSet": 108,
+"overallRank": 971,
+"zipf": 2.98,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "censure",
+"set": "challenge",
+"rankInSet": 109,
+"overallRank": 978,
+"zipf": 2.94,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "assimilation",
+"set": "challenge",
+"rankInSet": 110,
+"overallRank": 1026,
+"zipf": 3.19,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "lament",
+"set": "challenge",
+"rankInSet": 111,
+"overallRank": 1048,
+"zipf": 3.25,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "allegory",
+"set": "challenge",
+"rankInSet": 112,
+"overallRank": 1086,
+"zipf": 3.07,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "convergence",
+"set": "challenge",
+"rankInSet": 113,
+"overallRank": 436,
+"zipf": 3.46,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "stereotype",
+"set": "challenge",
+"rankInSet": 114,
+"overallRank": 491,
+"zipf": 3.43,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "discernible",
+"set": "challenge",
+"rankInSet": 115,
+"overallRank": 351,
+"zipf": 2.97,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "reprehensible",
+"set": "challenge",
+"rankInSet": 116,
+"overallRank": 352,
+"zipf": 2.97,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "sedentary",
+"set": "challenge",
+"rankInSet": 117,
+"overallRank": 353,
+"zipf": 3.14,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inconsiderate",
+"set": "challenge",
+"rankInSet": 118,
+"overallRank": 357,
+"zipf": 3.04,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "irresistible",
+"set": "challenge",
+"rankInSet": 119,
+"overallRank": 360,
+"zipf": 3.47,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "immeasurable",
+"set": "challenge",
+"rankInSet": 120,
+"overallRank": 361,
+"zipf": 2.85,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "antagonistic",
+"set": "challenge",
+"rankInSet": 121,
+"overallRank": 367,
+"zipf": 3.02,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "necessitate",
+"set": "challenge",
+"rankInSet": 122,
+"overallRank": 371,
+"zipf": 2.84,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "incompatible",
+"set": "challenge",
+"rankInSet": 123,
+"overallRank": 374,
+"zipf": 3.48,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "disproportionate",
+"set": "challenge",
+"rankInSet": 124,
+"overallRank": 375,
+"zipf": 3.34,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "amenable",
+"set": "challenge",
+"rankInSet": 125,
+"overallRank": 377,
+"zipf": 2.89,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "stipulate",
+"set": "challenge",
+"rankInSet": 126,
+"overallRank": 383,
+"zipf": 2.77,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "auspicious",
+"set": "challenge",
+"rankInSet": 127,
+"overallRank": 386,
+"zipf": 3.09,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "circumvent",
+"set": "challenge",
+"rankInSet": 128,
+"overallRank": 389,
+"zipf": 3.15,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fictitious",
+"set": "challenge",
+"rankInSet": 129,
+"overallRank": 390,
+"zipf": 3.25,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inventive",
+"set": "challenge",
+"rankInSet": 130,
+"overallRank": 393,
+"zipf": 3.26,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "gratuitous",
+"set": "challenge",
+"rankInSet": 131,
+"overallRank": 394,
+"zipf": 2.94,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "presumptuous",
+"set": "challenge",
+"rankInSet": 132,
+"overallRank": 395,
+"zipf": 2.86,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "undeniable",
+"set": "challenge",
+"rankInSet": 133,
+"overallRank": 396,
+"zipf": 3.34,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "immaterial",
+"set": "challenge",
+"rankInSet": 134,
+"overallRank": 397,
+"zipf": 2.89,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "conjure",
+"set": "challenge",
+"rankInSet": 135,
+"overallRank": 403,
+"zipf": 3.1,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indisputable",
+"set": "challenge",
+"rankInSet": 136,
+"overallRank": 412,
+"zipf": 2.85,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "procure",
+"set": "challenge",
+"rankInSet": 137,
+"overallRank": 427,
+"zipf": 3.16,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "amicable",
+"set": "challenge",
+"rankInSet": 138,
+"overallRank": 433,
+"zipf": 2.97,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "hereditary",
+"set": "challenge",
+"rankInSet": 139,
+"overallRank": 434,
+"zipf": 3.49,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "implicate",
+"set": "challenge",
+"rankInSet": 140,
+"overallRank": 438,
+"zipf": 2.84,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "eradicate",
+"set": "challenge",
+"rankInSet": 141,
+"overallRank": 439,
+"zipf": 3.29,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "imaginative",
+"set": "challenge",
+"rankInSet": 142,
+"overallRank": 444,
+"zipf": 3.45,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "commendable",
+"set": "challenge",
+"rankInSet": 143,
+"overallRank": 457,
+"zipf": 3.07,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "palatable",
+"set": "challenge",
+"rankInSet": 144,
+"overallRank": 462,
+"zipf": 3.06,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "parochial",
+"set": "challenge",
+"rankInSet": 145,
+"overallRank": 463,
+"zipf": 3.05,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "subservient",
+"set": "challenge",
+"rankInSet": 146,
+"overallRank": 464,
+"zipf": 2.83,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "transcendent",
+"set": "challenge",
+"rankInSet": 147,
+"overallRank": 465,
+"zipf": 2.95,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "deteriorate",
+"set": "challenge",
+"rankInSet": 148,
+"overallRank": 466,
+"zipf": 3.15,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "invincible",
+"set": "challenge",
+"rankInSet": 149,
+"overallRank": 474,
+"zipf": 3.44,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "contiguous",
+"set": "challenge",
+"rankInSet": 150,
+"overallRank": 478,
+"zipf": 3.17,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "hypocritical",
+"set": "challenge",
+"rankInSet": 151,
+"overallRank": 481,
+"zipf": 3.31,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "signify",
+"set": "challenge",
+"rankInSet": 152,
+"overallRank": 487,
+"zipf": 3.22,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "intimidate",
+"set": "challenge",
+"rankInSet": 153,
+"overallRank": 488,
+"zipf": 3.31,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impassable",
+"set": "challenge",
+"rankInSet": 154,
+"overallRank": 489,
+"zipf": 2.74,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "improvise",
+"set": "challenge",
+"rankInSet": 155,
+"overallRank": 490,
+"zipf": 3.02,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "untenable",
+"set": "challenge",
+"rankInSet": 156,
+"overallRank": 496,
+"zipf": 3.01,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "confiscate",
+"set": "challenge",
+"rankInSet": 157,
+"overallRank": 502,
+"zipf": 2.93,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "equitable",
+"set": "challenge",
+"rankInSet": 158,
+"overallRank": 507,
+"zipf": 3.36,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "meritorious",
+"set": "challenge",
+"rankInSet": 159,
+"overallRank": 510,
+"zipf": 2.98,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unaccountable",
+"set": "challenge",
+"rankInSet": 160,
+"overallRank": 513,
+"zipf": 2.66,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "repugnant",
+"set": "challenge",
+"rankInSet": 161,
+"overallRank": 514,
+"zipf": 2.91,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "imperious",
+"set": "challenge",
+"rankInSet": 162,
+"overallRank": 515,
+"zipf": 2.66,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "stupendous",
+"set": "challenge",
+"rankInSet": 163,
+"overallRank": 517,
+"zipf": 2.78,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "abhorrent",
+"set": "challenge",
+"rankInSet": 164,
+"overallRank": 522,
+"zipf": 2.97,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "pompous",
+"set": "challenge",
+"rankInSet": 165,
+"overallRank": 524,
+"zipf": 3.06,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "patronize",
+"set": "challenge",
+"rankInSet": 166,
+"overallRank": 525,
+"zipf": 2.72,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "recurrent",
+"set": "challenge",
+"rankInSet": 167,
+"overallRank": 527,
+"zipf": 3.24,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "intolerant",
+"set": "challenge",
+"rankInSet": 168,
+"overallRank": 535,
+"zipf": 3.25,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "sentient",
+"set": "challenge",
+"rankInSet": 169,
+"overallRank": 537,
+"zipf": 3.12,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "refine",
+"set": "challenge",
+"rankInSet": 170,
+"overallRank": 548,
+"zipf": 3.28,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "immutable",
+"set": "challenge",
+"rankInSet": 171,
+"overallRank": 549,
+"zipf": 2.85,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "insufferable",
+"set": "challenge",
+"rankInSet": 172,
+"overallRank": 550,
+"zipf": 2.79,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "symbolize",
+"set": "challenge",
+"rankInSet": 173,
+"overallRank": 554,
+"zipf": 3.04,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ostentatious",
+"set": "challenge",
+"rankInSet": 174,
+"overallRank": 558,
+"zipf": 2.68,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "callous",
+"set": "challenge",
+"rankInSet": 175,
+"overallRank": 561,
+"zipf": 3.07,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ravenous",
+"set": "challenge",
+"rankInSet": 176,
+"overallRank": 563,
+"zipf": 2.76,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "voluminous",
+"set": "challenge",
+"rankInSet": 177,
+"overallRank": 564,
+"zipf": 2.84,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "irrevocable",
+"set": "challenge",
+"rankInSet": 178,
+"overallRank": 566,
+"zipf": 2.76,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "scrutinize",
+"set": "challenge",
+"rankInSet": 179,
+"overallRank": 567,
+"zipf": 2.76,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fortify",
+"set": "challenge",
+"rankInSet": 180,
+"overallRank": 575,
+"zipf": 2.9,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "intrusive",
+"set": "challenge",
+"rankInSet": 181,
+"overallRank": 577,
+"zipf": 3.33,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "immaculate",
+"set": "challenge",
+"rankInSet": 182,
+"overallRank": 579,
+"zipf": 3.37,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "precocious",
+"set": "challenge",
+"rankInSet": 183,
+"overallRank": 583,
+"zipf": 2.86,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indelible",
+"set": "challenge",
+"rankInSet": 184,
+"overallRank": 587,
+"zipf": 2.82,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "exuberant",
+"set": "challenge",
+"rankInSet": 185,
+"overallRank": 594,
+"zipf": 2.97,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "interrogate",
+"set": "challenge",
+"rankInSet": 186,
+"overallRank": 598,
+"zipf": 2.9,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "evasive",
+"set": "challenge",
+"rankInSet": 187,
+"overallRank": 599,
+"zipf": 3.04,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "omnipotent",
+"set": "challenge",
+"rankInSet": 188,
+"overallRank": 600,
+"zipf": 2.85,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "culminate",
+"set": "challenge",
+"rankInSet": 189,
+"overallRank": 601,
+"zipf": 2.74,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "culpable",
+"set": "challenge",
+"rankInSet": 190,
+"overallRank": 609,
+"zipf": 2.89,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "vehement",
+"set": "challenge",
+"rankInSet": 191,
+"overallRank": 614,
+"zipf": 2.62,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impervious",
+"set": "challenge",
+"rankInSet": 192,
+"overallRank": 617,
+"zipf": 2.88,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "intractable",
+"set": "challenge",
+"rankInSet": 193,
+"overallRank": 618,
+"zipf": 2.88,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "disqualify",
+"set": "challenge",
+"rankInSet": 194,
+"overallRank": 624,
+"zipf": 2.94,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "resonant",
+"set": "challenge",
+"rankInSet": 195,
+"overallRank": 629,
+"zipf": 3.13,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "incongruous",
+"set": "challenge",
+"rankInSet": 196,
+"overallRank": 631,
+"zipf": 2.69,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "regenerate",
+"set": "challenge",
+"rankInSet": 197,
+"overallRank": 633,
+"zipf": 3.15,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "expedite",
+"set": "challenge",
+"rankInSet": 198,
+"overallRank": 634,
+"zipf": 3.05,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "repent",
+"set": "challenge",
+"rankInSet": 199,
+"overallRank": 638,
+"zipf": 3.35,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "rudimentary",
+"set": "challenge",
+"rankInSet": 200,
+"overallRank": 640,
+"zipf": 3.17,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "malevolent",
+"set": "challenge",
+"rankInSet": 201,
+"overallRank": 643,
+"zipf": 2.92,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "arduous",
+"set": "challenge",
+"rankInSet": 202,
+"overallRank": 644,
+"zipf": 3.18,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "illustrative",
+"set": "challenge",
+"rankInSet": 203,
+"overallRank": 647,
+"zipf": 3.02,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "irreverent",
+"set": "challenge",
+"rankInSet": 204,
+"overallRank": 649,
+"zipf": 2.82,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "conciliatory",
+"set": "challenge",
+"rankInSet": 205,
+"overallRank": 650,
+"zipf": 2.76,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "deceptive",
+"set": "challenge",
+"rankInSet": 206,
+"overallRank": 651,
+"zipf": 3.34,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inhospitable",
+"set": "challenge",
+"rankInSet": 207,
+"overallRank": 652,
+"zipf": 2.76,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fastidious",
+"set": "challenge",
+"rankInSet": 208,
+"overallRank": 653,
+"zipf": 2.64,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "amiable",
+"set": "challenge",
+"rankInSet": 209,
+"overallRank": 654,
+"zipf": 2.84,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "despondent",
+"set": "challenge",
+"rankInSet": 210,
+"overallRank": 657,
+"zipf": 2.68,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "proficient",
+"set": "challenge",
+"rankInSet": 211,
+"overallRank": 658,
+"zipf": 3.29,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "petulant",
+"set": "challenge",
+"rankInSet": 212,
+"overallRank": 670,
+"zipf": 2.73,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indomitable",
+"set": "challenge",
+"rankInSet": 213,
+"overallRank": 691,
+"zipf": 2.77,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "resent",
+"set": "challenge",
+"rankInSet": 214,
+"overallRank": 694,
+"zipf": 3.38,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "derogatory",
+"set": "challenge",
+"rankInSet": 215,
+"overallRank": 695,
+"zipf": 3.24,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "vivacious",
+"set": "challenge",
+"rankInSet": 216,
+"overallRank": 698,
+"zipf": 2.68,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indeterminate",
+"set": "challenge",
+"rankInSet": 217,
+"overallRank": 699,
+"zipf": 2.88,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "irrespective",
+"set": "challenge",
+"rankInSet": 218,
+"overallRank": 705,
+"zipf": 3.41,
+"pos": "adv",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "lenient",
+"set": "challenge",
+"rankInSet": 219,
+"overallRank": 709,
+"zipf": 3.13,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "gravitate",
+"set": "challenge",
+"rankInSet": 220,
+"overallRank": 715,
+"zipf": 2.87,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "expansive",
+"set": "challenge",
+"rankInSet": 221,
+"overallRank": 718,
+"zipf": 3.38,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "docile",
+"set": "challenge",
+"rankInSet": 222,
+"overallRank": 721,
+"zipf": 2.93,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ominous",
+"set": "challenge",
+"rankInSet": 223,
+"overallRank": 724,
+"zipf": 3.4,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "predominate",
+"set": "challenge",
+"rankInSet": 224,
+"overallRank": 728,
+"zipf": 2.59,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "injurious",
+"set": "challenge",
+"rankInSet": 225,
+"overallRank": 729,
+"zipf": 2.58,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "interminable",
+"set": "challenge",
+"rankInSet": 226,
+"overallRank": 731,
+"zipf": 2.58,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "innocuous",
+"set": "challenge",
+"rankInSet": 227,
+"overallRank": 735,
+"zipf": 3.06,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indistinguishable",
+"set": "challenge",
+"rankInSet": 228,
+"overallRank": 740,
+"zipf": 3.16,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "politic",
+"set": "challenge",
+"rankInSet": 229,
+"overallRank": 744,
+"zipf": 2.79,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "pretentious",
+"set": "challenge",
+"rankInSet": 230,
+"overallRank": 748,
+"zipf": 3.17,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "irreparable",
+"set": "challenge",
+"rankInSet": 231,
+"overallRank": 749,
+"zipf": 2.91,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fanatical",
+"set": "challenge",
+"rankInSet": 232,
+"overallRank": 753,
+"zipf": 3.02,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "scrupulous",
+"set": "challenge",
+"rankInSet": 233,
+"overallRank": 755,
+"zipf": 2.57,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "perceptible",
+"set": "challenge",
+"rankInSet": 234,
+"overallRank": 757,
+"zipf": 2.57,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "materialistic",
+"set": "challenge",
+"rankInSet": 235,
+"overallRank": 774,
+"zipf": 2.99,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "attributable",
+"set": "challenge",
+"rankInSet": 236,
+"overallRank": 776,
+"zipf": 3.31,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "reputable",
+"set": "challenge",
+"rankInSet": 237,
+"overallRank": 782,
+"zipf": 3.41,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "futile",
+"set": "challenge",
+"rankInSet": 238,
+"overallRank": 852,
+"zipf": 3.39,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "formulate",
+"set": "challenge",
+"rankInSet": 239,
+"overallRank": 794,
+"zipf": 3.23,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "rectify",
+"set": "challenge",
+"rankInSet": 240,
+"overallRank": 820,
+"zipf": 3.17,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inconclusive",
+"set": "challenge",
+"rankInSet": 241,
+"overallRank": 850,
+"zipf": 3.13,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fabricate",
+"set": "challenge",
+"rankInSet": 242,
+"overallRank": 868,
+"zipf": 2.89,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "extant",
+"set": "challenge",
+"rankInSet": 243,
+"overallRank": 823,
+"zipf": 3.25,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "magnanimous",
+"set": "challenge",
+"rankInSet": 244,
+"overallRank": 801,
+"zipf": 2.61,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "nonchalant",
+"set": "challenge",
+"rankInSet": 245,
+"overallRank": 942,
+"zipf": 2.74,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "colloquial",
+"set": "challenge",
+"rankInSet": 246,
+"overallRank": 944,
+"zipf": 2.93,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indefatigable",
+"set": "challenge",
+"rankInSet": 247,
+"overallRank": 923,
+"zipf": 2.55,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "implacable",
+"set": "challenge",
+"rankInSet": 248,
+"overallRank": 915,
+"zipf": 2.61,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inexorable",
+"set": "challenge",
+"rankInSet": 249,
+"overallRank": 813,
+"zipf": 2.57,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impertinent",
+"set": "challenge",
+"rankInSet": 250,
+"overallRank": 809,
+"zipf": 2.55,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "posthumous",
+"set": "challenge",
+"rankInSet": 251,
+"overallRank": 908,
+"zipf": 2.97,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "discretionary",
+"set": "challenge",
+"rankInSet": 252,
+"overallRank": 933,
+"zipf": 3.26,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "preeminent",
+"set": "challenge",
+"rankInSet": 253,
+"overallRank": 930,
+"zipf": 2.79,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unobtrusive",
+"set": "challenge",
+"rankInSet": 254,
+"overallRank": 968,
+"zipf": 2.65,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "obligatory",
+"set": "challenge",
+"rankInSet": 255,
+"overallRank": 901,
+"zipf": 3.39,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "predatory",
+"set": "challenge",
+"rankInSet": 256,
+"overallRank": 900,
+"zipf": 3.39,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "veritable",
+"set": "challenge",
+"rankInSet": 257,
+"overallRank": 875,
+"zipf": 3.01,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "virulent",
+"set": "challenge",
+"rankInSet": 258,
+"overallRank": 877,
+"zipf": 2.88,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "lethargic",
+"set": "challenge",
+"rankInSet": 259,
+"overallRank": 861,
+"zipf": 2.78,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "illusory",
+"set": "challenge",
+"rankInSet": 260,
+"overallRank": 840,
+"zipf": 2.79,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "buoyant",
+"set": "challenge",
+"rankInSet": 261,
+"overallRank": 838,
+"zipf": 2.98,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "analytic",
+"set": "challenge",
+"rankInSet": 262,
+"overallRank": 867,
+"zipf": 3.31,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "comprehensible",
+"set": "challenge",
+"rankInSet": 263,
+"overallRank": 869,
+"zipf": 2.71,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "congenial",
+"set": "challenge",
+"rankInSet": 264,
+"overallRank": 810,
+"zipf": 2.57,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "odious",
+"set": "challenge",
+"rankInSet": 265,
+"overallRank": 790,
+"zipf": 2.77,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "synonymous",
+"set": "challenge",
+"rankInSet": 266,
+"overallRank": 793,
+"zipf": 3.5,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "egotistical",
+"set": "challenge",
+"rankInSet": 267,
+"overallRank": 843,
+"zipf": 2.75,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "illogical",
+"set": "challenge",
+"rankInSet": 268,
+"overallRank": 846,
+"zipf": 3.09,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "neutralize",
+"set": "challenge",
+"rankInSet": 269,
+"overallRank": 847,
+"zipf": 3.12,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "melodramatic",
+"set": "challenge",
+"rankInSet": 270,
+"overallRank": 819,
+"zipf": 2.94,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "studious",
+"set": "challenge",
+"rankInSet": 271,
+"overallRank": 831,
+"zipf": 2.54,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "contemptible",
+"set": "challenge",
+"rankInSet": 272,
+"overallRank": 812,
+"zipf": 2.55,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inordinate",
+"set": "challenge",
+"rankInSet": 273,
+"overallRank": 929,
+"zipf": 2.66,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "procrastinate",
+"set": "challenge",
+"rankInSet": 274,
+"overallRank": 936,
+"zipf": 2.71,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "commemorate",
+"set": "challenge",
+"rankInSet": 275,
+"overallRank": 935,
+"zipf": 3.49,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "valiant",
+"set": "challenge",
+"rankInSet": 276,
+"overallRank": 937,
+"zipf": 3.31,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "tranquil",
+"set": "challenge",
+"rankInSet": 277,
+"overallRank": 955,
+"zipf": 3.14,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "habitual",
+"set": "challenge",
+"rankInSet": 278,
+"overallRank": 957,
+"zipf": 3.14,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "appreciable",
+"set": "challenge",
+"rankInSet": 279,
+"overallRank": 959,
+"zipf": 2.78,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "pacify",
+"set": "challenge",
+"rankInSet": 280,
+"overallRank": 962,
+"zipf": 2.73,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "provident",
+"set": "challenge",
+"rankInSet": 281,
+"overallRank": 969,
+"zipf": 2.65,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impressionable",
+"set": "challenge",
+"rankInSet": 282,
+"overallRank": 926,
+"zipf": 2.85,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "cautionary",
+"set": "challenge",
+"rankInSet": 283,
+"overallRank": 924,
+"zipf": 2.95,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "discordant",
+"set": "challenge",
+"rankInSet": 284,
+"overallRank": 904,
+"zipf": 2.6,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "immemorial",
+"set": "challenge",
+"rankInSet": 285,
+"overallRank": 881,
+"zipf": 2.59,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "harmonize",
+"set": "challenge",
+"rankInSet": 286,
+"overallRank": 909,
+"zipf": 2.67,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "magnify",
+"set": "challenge",
+"rankInSet": 287,
+"overallRank": 791,
+"zipf": 2.77,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impregnable",
+"set": "challenge",
+"rankInSet": 288,
+"overallRank": 799,
+"zipf": 2.64,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inexhaustible",
+"set": "challenge",
+"rankInSet": 289,
+"overallRank": 835,
+"zipf": 2.57,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "resplendent",
+"set": "challenge",
+"rankInSet": 290,
+"overallRank": 849,
+"zipf": 2.67,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "genial",
+"set": "challenge",
+"rankInSet": 291,
+"overallRank": 880,
+"zipf": 2.72,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "precautionary",
+"set": "challenge",
+"rankInSet": 292,
+"overallRank": 891,
+"zipf": 2.99,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "radiant",
+"set": "challenge",
+"rankInSet": 293,
+"overallRank": 910,
+"zipf": 3.49,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "solidify",
+"set": "challenge",
+"rankInSet": 294,
+"overallRank": 896,
+"zipf": 2.99,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "supervise",
+"set": "challenge",
+"rankInSet": 295,
+"overallRank": 879,
+"zipf": 3.32,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "insulate",
+"set": "challenge",
+"rankInSet": 296,
+"overallRank": 856,
+"zipf": 2.83,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "outlive",
+"set": "challenge",
+"rankInSet": 297,
+"overallRank": 888,
+"zipf": 2.72,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unthinkable",
+"set": "challenge",
+"rankInSet": 298,
+"overallRank": 947,
+"zipf": 3.27,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "disapprove",
+"set": "challenge",
+"rankInSet": 299,
+"overallRank": 950,
+"zipf": 3.12,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "overwhelm",
+"set": "challenge",
+"rankInSet": 300,
+"overallRank": 967,
+"zipf": 3.15,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "avoidable",
+"set": "extra",
+"rankInSet": 1,
+"overallRank": 792,
+"zipf": 2.97,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "existent",
+"set": "extra",
+"rankInSet": 2,
+"overallRank": 806,
+"zipf": 3.51,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inclement",
+"set": "extra",
+"rankInSet": 3,
+"overallRank": 825,
+"zipf": 2.8,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "descriptive",
+"set": "extra",
+"rankInSet": 4,
+"overallRank": 827,
+"zipf": 3.54,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "desirous",
+"set": "extra",
+"rankInSet": 5,
+"overallRank": 832,
+"zipf": 2.54,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "obtainable",
+"set": "extra",
+"rankInSet": 6,
+"overallRank": 848,
+"zipf": 3.07,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "measurable",
+"set": "extra",
+"rankInSet": 7,
+"overallRank": 878,
+"zipf": 3.32,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "pollute",
+"set": "extra",
+"rankInSet": 8,
+"overallRank": 889,
+"zipf": 2.86,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unresponsive",
+"set": "extra",
+"rankInSet": 9,
+"overallRank": 892,
+"zipf": 2.99,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "luscious",
+"set": "extra",
+"rankInSet": 10,
+"overallRank": 893,
+"zipf": 2.99,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "despise",
+"set": "extra",
+"rankInSet": 11,
+"overallRank": 932,
+"zipf": 3.5,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "invulnerable",
+"set": "extra",
+"rankInSet": 12,
+"overallRank": 938,
+"zipf": 2.68,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "tiresome",
+"set": "extra",
+"rankInSet": 13,
+"overallRank": 949,
+"zipf": 3.08,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "farthest",
+"set": "extra",
+"rankInSet": 14,
+"overallRank": 956,
+"zipf": 3.06,
+"pos": "adv",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "boundless",
+"set": "extra",
+"rankInSet": 15,
+"overallRank": 972,
+"zipf": 3.04,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "extinguish",
+"set": "extra",
+"rankInSet": 16,
+"overallRank": 975,
+"zipf": 3.04,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "delectable",
+"set": "extra",
+"rankInSet": 17,
+"overallRank": 977,
+"zipf": 2.7,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unsympathetic",
+"set": "extra",
+"rankInSet": 18,
+"overallRank": 980,
+"zipf": 2.67,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indistinct",
+"set": "extra",
+"rankInSet": 19,
+"overallRank": 981,
+"zipf": 3.02,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "apprehend",
+"set": "extra",
+"rankInSet": 20,
+"overallRank": 983,
+"zipf": 3.02,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "irrepressible",
+"set": "extra",
+"rankInSet": 21,
+"overallRank": 984,
+"zipf": 2.56,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "congratulatory",
+"set": "extra",
+"rankInSet": 22,
+"overallRank": 985,
+"zipf": 2.73,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "noxious",
+"set": "extra",
+"rankInSet": 23,
+"overallRank": 986,
+"zipf": 2.91,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "voracious",
+"set": "extra",
+"rankInSet": 24,
+"overallRank": 988,
+"zipf": 2.77,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ineligible",
+"set": "extra",
+"rankInSet": 25,
+"overallRank": 989,
+"zipf": 3.29,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inadmissible",
+"set": "extra",
+"rankInSet": 26,
+"overallRank": 990,
+"zipf": 2.77,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "perverse",
+"set": "extra",
+"rankInSet": 27,
+"overallRank": 991,
+"zipf": 3.19,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "counteract",
+"set": "extra",
+"rankInSet": 28,
+"overallRank": 993,
+"zipf": 3.19,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fluent",
+"set": "extra",
+"rankInSet": 29,
+"overallRank": 996,
+"zipf": 3.52,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "punishable",
+"set": "extra",
+"rankInSet": 30,
+"overallRank": 1009,
+"zipf": 3.3,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "introspective",
+"set": "extra",
+"rankInSet": 31,
+"overallRank": 1010,
+"zipf": 2.9,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indebted",
+"set": "extra",
+"rankInSet": 32,
+"overallRank": 1013,
+"zipf": 3.21,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "incisive",
+"set": "extra",
+"rankInSet": 33,
+"overallRank": 1017,
+"zipf": 2.76,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "enlighten",
+"set": "extra",
+"rankInSet": 34,
+"overallRank": 1022,
+"zipf": 3.22,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fanciful",
+"set": "extra",
+"rankInSet": 35,
+"overallRank": 1025,
+"zipf": 2.97,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inoffensive",
+"set": "extra",
+"rankInSet": 36,
+"overallRank": 1029,
+"zipf": 2.56,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "receptive",
+"set": "extra",
+"rankInSet": 37,
+"overallRank": 1030,
+"zipf": 3.32,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ruinous",
+"set": "extra",
+"rankInSet": 38,
+"overallRank": 1033,
+"zipf": 2.69,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "captivate",
+"set": "extra",
+"rankInSet": 39,
+"overallRank": 1037,
+"zipf": 2.52,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "egregious",
+"set": "extra",
+"rankInSet": 40,
+"overallRank": 1038,
+"zipf": 3.1,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "communicable",
+"set": "extra",
+"rankInSet": 41,
+"overallRank": 1041,
+"zipf": 2.8,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "chronological",
+"set": "extra",
+"rankInSet": 42,
+"overallRank": 1043,
+"zipf": 3.4,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "innovate",
+"set": "extra",
+"rankInSet": 43,
+"overallRank": 1045,
+"zipf": 3.13,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "pristine",
+"set": "extra",
+"rankInSet": 44,
+"overallRank": 1049,
+"zipf": 3.33,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "admissible",
+"set": "extra",
+"rankInSet": 45,
+"overallRank": 1050,
+"zipf": 2.87,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "vindicate",
+"set": "extra",
+"rankInSet": 46,
+"overallRank": 1051,
+"zipf": 2.54,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "errant",
+"set": "extra",
+"rankInSet": 47,
+"overallRank": 1052,
+"zipf": 2.91,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "pungent",
+"set": "extra",
+"rankInSet": 48,
+"overallRank": 1053,
+"zipf": 2.91,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unquestionable",
+"set": "extra",
+"rankInSet": 49,
+"overallRank": 1056,
+"zipf": 2.62,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "strikingly",
+"set": "extra",
+"rankInSet": 50,
+"overallRank": 1058,
+"zipf": 3.12,
+"pos": "adv",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "modulate",
+"set": "extra",
+"rankInSet": 51,
+"overallRank": 1059,
+"zipf": 2.74,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "assertive",
+"set": "extra",
+"rankInSet": 52,
+"overallRank": 1061,
+"zipf": 3.19,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "restrain",
+"set": "extra",
+"rankInSet": 53,
+"overallRank": 1063,
+"zipf": 3.27,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "proclaim",
+"set": "extra",
+"rankInSet": 54,
+"overallRank": 1064,
+"zipf": 3.27,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fruitless",
+"set": "extra",
+"rankInSet": 55,
+"overallRank": 1066,
+"zipf": 3.04,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "creditable",
+"set": "extra",
+"rankInSet": 56,
+"overallRank": 1067,
+"zipf": 2.52,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "actionable",
+"set": "extra",
+"rankInSet": 57,
+"overallRank": 1068,
+"zipf": 3.0,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "nefarious",
+"set": "extra",
+"rankInSet": 58,
+"overallRank": 1069,
+"zipf": 3.0,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impure",
+"set": "extra",
+"rankInSet": 59,
+"overallRank": 1073,
+"zipf": 2.95,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "withhold",
+"set": "extra",
+"rankInSet": 60,
+"overallRank": 1080,
+"zipf": 3.28,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "perceptive",
+"set": "extra",
+"rankInSet": 61,
+"overallRank": 1082,
+"zipf": 2.99,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "consolidate",
+"set": "extra",
+"rankInSet": 62,
+"overallRank": 1088,
+"zipf": 3.47,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "narrate",
+"set": "extra",
+"rankInSet": 63,
+"overallRank": 1089,
+"zipf": 2.79,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "disinterested",
+"set": "extra",
+"rankInSet": 64,
+"overallRank": 1096,
+"zipf": 2.91,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "devious",
+"set": "extra",
+"rankInSet": 65,
+"overallRank": 1098,
+"zipf": 3.03,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "poetical",
+"set": "extra",
+"rankInSet": 66,
+"overallRank": 1099,
+"zipf": 2.57,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "plaintive",
+"set": "extra",
+"rankInSet": 67,
+"overallRank": 1100,
+"zipf": 2.46,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "tremendous",
+"set": "extra",
+"rankInSet": 68,
+"overallRank": 354,
+"zipf": 4.07,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "resemble",
+"set": "extra",
+"rankInSet": 69,
+"overallRank": 366,
+"zipf": 3.73,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "unstable",
+"set": "extra",
+"rankInSet": 70,
+"overallRank": 372,
+"zipf": 3.87,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "maternal",
+"set": "extra",
+"rankInSet": 71,
+"overallRank": 470,
+"zipf": 3.77,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "execute",
+"set": "extra",
+"rankInSet": 72,
+"overallRank": 508,
+"zipf": 3.95,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "invade",
+"set": "extra",
+"rankInSet": 73,
+"overallRank": 526,
+"zipf": 3.61,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "reproduce",
+"set": "extra",
+"rankInSet": 74,
+"overallRank": 552,
+"zipf": 3.63,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "problematic",
+"set": "extra",
+"rankInSet": 75,
+"overallRank": 568,
+"zipf": 3.87,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "adjacent",
+"set": "extra",
+"rankInSet": 76,
+"overallRank": 576,
+"zipf": 4.12,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "retrieve",
+"set": "extra",
+"rankInSet": 77,
+"overallRank": 603,
+"zipf": 3.69,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "parental",
+"set": "extra",
+"rankInSet": 78,
+"overallRank": 626,
+"zipf": 3.78,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "conscious",
+"set": "extra",
+"rankInSet": 79,
+"overallRank": 639,
+"zipf": 4.18,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "finite",
+"set": "extra",
+"rankInSet": 80,
+"overallRank": 711,
+"zipf": 3.75,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "transmit",
+"set": "extra",
+"rankInSet": 81,
+"overallRank": 727,
+"zipf": 3.67,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "legitimate",
+"set": "extra",
+"rankInSet": 82,
+"overallRank": 742,
+"zipf": 4.22,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "artificial",
+"set": "extra",
+"rankInSet": 83,
+"overallRank": 796,
+"zipf": 4.24,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "straightforward",
+"set": "extra",
+"rankInSet": 84,
+"overallRank": 811,
+"zipf": 3.83,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "interfere",
+"set": "extra",
+"rankInSet": 85,
+"overallRank": 817,
+"zipf": 3.88,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "reinforce",
+"set": "extra",
+"rankInSet": 86,
+"overallRank": 824,
+"zipf": 3.68,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "identical",
+"set": "extra",
+"rankInSet": 87,
+"overallRank": 830,
+"zipf": 4.21,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "positively",
+"set": "extra",
+"rankInSet": 88,
+"overallRank": 836,
+"zipf": 3.89,
+"pos": "adv",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "productive",
+"set": "extra",
+"rankInSet": 89,
+"overallRank": 890,
+"zipf": 4.22,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "individually",
+"set": "extra",
+"rankInSet": 90,
+"overallRank": 965,
+"zipf": 3.9,
+"pos": "adv",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "apprehension",
+"set": "extra",
+"rankInSet": 91,
+"overallRank": 398,
+"zipf": 3.09,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "semblance",
+"set": "extra",
+"rankInSet": 92,
+"overallRank": 399,
+"zipf": 3.1,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "acknowledgment",
+"set": "extra",
+"rankInSet": 93,
+"overallRank": 400,
+"zipf": 3.11,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "exclamation",
+"set": "extra",
+"rankInSet": 94,
+"overallRank": 401,
+"zipf": 3.09,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "affliction",
+"set": "extra",
+"rankInSet": 95,
+"overallRank": 402,
+"zipf": 3.11,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "prudence",
+"set": "extra",
+"rankInSet": 96,
+"overallRank": 405,
+"zipf": 3.08,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indignation",
+"set": "extra",
+"rankInSet": 97,
+"overallRank": 406,
+"zipf": 3.08,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "commotion",
+"set": "extra",
+"rankInSet": 98,
+"overallRank": 409,
+"zipf": 3.13,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "observance",
+"set": "extra",
+"rankInSet": 99,
+"overallRank": 410,
+"zipf": 3.13,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "displeasure",
+"set": "extra",
+"rankInSet": 100,
+"overallRank": 414,
+"zipf": 3.14,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "contemplation",
+"set": "extra",
+"rankInSet": 101,
+"overallRank": 416,
+"zipf": 3.15,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "formality",
+"set": "extra",
+"rankInSet": 102,
+"overallRank": 417,
+"zipf": 3.15,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fortitude",
+"set": "extra",
+"rankInSet": 103,
+"overallRank": 418,
+"zipf": 3.15,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "grievance",
+"set": "extra",
+"rankInSet": 104,
+"overallRank": 419,
+"zipf": 3.15,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "contentment",
+"set": "extra",
+"rankInSet": 105,
+"overallRank": 420,
+"zipf": 3.05,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "propensity",
+"set": "extra",
+"rankInSet": 106,
+"overallRank": 425,
+"zipf": 3.16,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impossibility",
+"set": "extra",
+"rankInSet": 107,
+"overallRank": 426,
+"zipf": 3.04,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "civility",
+"set": "extra",
+"rankInSet": 108,
+"overallRank": 429,
+"zipf": 3.03,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "regularity",
+"set": "extra",
+"rankInSet": 109,
+"overallRank": 430,
+"zipf": 3.03,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "desolation",
+"set": "extra",
+"rankInSet": 110,
+"overallRank": 432,
+"zipf": 3.03,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "composure",
+"set": "extra",
+"rankInSet": 111,
+"overallRank": 437,
+"zipf": 3.18,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "caricature",
+"set": "extra",
+"rankInSet": 112,
+"overallRank": 443,
+"zipf": 3.19,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indulgence",
+"set": "extra",
+"rankInSet": 113,
+"overallRank": 445,
+"zipf": 3.19,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "agitation",
+"set": "extra",
+"rankInSet": 114,
+"overallRank": 446,
+"zipf": 3.19,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "adoration",
+"set": "extra",
+"rankInSet": 115,
+"overallRank": 447,
+"zipf": 3.11,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "provocation",
+"set": "extra",
+"rankInSet": 116,
+"overallRank": 449,
+"zipf": 3.19,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "repentance",
+"set": "extra",
+"rankInSet": 117,
+"overallRank": 450,
+"zipf": 3.19,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "refinement",
+"set": "extra",
+"rankInSet": 118,
+"overallRank": 458,
+"zipf": 3.2,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "obscurity",
+"set": "extra",
+"rankInSet": 119,
+"overallRank": 459,
+"zipf": 3.2,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "sensibility",
+"set": "extra",
+"rankInSet": 120,
+"overallRank": 460,
+"zipf": 3.2,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "radiance",
+"set": "extra",
+"rankInSet": 121,
+"overallRank": 468,
+"zipf": 3.04,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "absurdity",
+"set": "extra",
+"rankInSet": 122,
+"overallRank": 471,
+"zipf": 3.21,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "eminence",
+"set": "extra",
+"rankInSet": 123,
+"overallRank": 472,
+"zipf": 3.21,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "superstition",
+"set": "extra",
+"rankInSet": 124,
+"overallRank": 473,
+"zipf": 3.21,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "reverence",
+"set": "extra",
+"rankInSet": 125,
+"overallRank": 484,
+"zipf": 3.22,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impatience",
+"set": "extra",
+"rankInSet": 126,
+"overallRank": 485,
+"zipf": 2.98,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "calamity",
+"set": "extra",
+"rankInSet": 127,
+"overallRank": 486,
+"zipf": 3.22,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ingenuity",
+"set": "extra",
+"rankInSet": 128,
+"overallRank": 498,
+"zipf": 3.23,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inferiority",
+"set": "extra",
+"rankInSet": 129,
+"overallRank": 499,
+"zipf": 2.97,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inexperience",
+"set": "extra",
+"rankInSet": 130,
+"overallRank": 500,
+"zipf": 2.97,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "deference",
+"set": "extra",
+"rankInSet": 131,
+"overallRank": 504,
+"zipf": 2.96,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "aversion",
+"set": "extra",
+"rankInSet": 132,
+"overallRank": 509,
+"zipf": 3.25,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "discontent",
+"set": "extra",
+"rankInSet": 133,
+"overallRank": 511,
+"zipf": 3.37,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "expedient",
+"set": "extra",
+"rankInSet": 134,
+"overallRank": 512,
+"zipf": 2.83,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "allusion",
+"set": "extra",
+"rankInSet": 135,
+"overallRank": 518,
+"zipf": 2.94,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "deliverance",
+"set": "extra",
+"rankInSet": 136,
+"overallRank": 523,
+"zipf": 3.07,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "gratification",
+"set": "extra",
+"rankInSet": 137,
+"overallRank": 529,
+"zipf": 3.27,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "uniformity",
+"set": "extra",
+"rankInSet": 138,
+"overallRank": 532,
+"zipf": 3.03,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "cessation",
+"set": "extra",
+"rankInSet": 139,
+"overallRank": 533,
+"zipf": 3.25,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "animosity",
+"set": "extra",
+"rankInSet": 140,
+"overallRank": 534,
+"zipf": 3.17,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "accompaniment",
+"set": "extra",
+"rankInSet": 141,
+"overallRank": 536,
+"zipf": 3.22,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "concealment",
+"set": "extra",
+"rankInSet": 142,
+"overallRank": 545,
+"zipf": 2.92,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "seclusion",
+"set": "extra",
+"rankInSet": 143,
+"overallRank": 546,
+"zipf": 2.92,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "recollection",
+"set": "extra",
+"rankInSet": 144,
+"overallRank": 547,
+"zipf": 3.28,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "complexion",
+"set": "extra",
+"rankInSet": 145,
+"overallRank": 555,
+"zipf": 3.29,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "countenance",
+"set": "extra",
+"rankInSet": 146,
+"overallRank": 556,
+"zipf": 2.91,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "dexterity",
+"set": "extra",
+"rankInSet": 147,
+"overallRank": 562,
+"zipf": 3.07,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "exertion",
+"set": "extra",
+"rankInSet": 148,
+"overallRank": 572,
+"zipf": 2.9,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "aspiration",
+"set": "extra",
+"rankInSet": 149,
+"overallRank": 573,
+"zipf": 3.3,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "infatuation",
+"set": "extra",
+"rankInSet": 150,
+"overallRank": 574,
+"zipf": 2.9,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "vocation",
+"set": "extra",
+"rankInSet": 151,
+"overallRank": 585,
+"zipf": 3.2,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "exaggeration",
+"set": "extra",
+"rankInSet": 152,
+"overallRank": 592,
+"zipf": 3.3,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "oblivion",
+"set": "extra",
+"rankInSet": 153,
+"overallRank": 593,
+"zipf": 3.32,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "diminutive",
+"set": "extra",
+"rankInSet": 154,
+"overallRank": 595,
+"zipf": 3.09,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "attainment",
+"set": "extra",
+"rankInSet": 155,
+"overallRank": 596,
+"zipf": 3.15,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "alteration",
+"set": "extra",
+"rankInSet": 156,
+"overallRank": 605,
+"zipf": 3.33,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "persuasion",
+"set": "extra",
+"rankInSet": 157,
+"overallRank": 607,
+"zipf": 3.33,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "intermission",
+"set": "extra",
+"rankInSet": 158,
+"overallRank": 612,
+"zipf": 3.01,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "audacity",
+"set": "extra",
+"rankInSet": 159,
+"overallRank": 613,
+"zipf": 3.27,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "conformity",
+"set": "extra",
+"rankInSet": 160,
+"overallRank": 616,
+"zipf": 3.2,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "omission",
+"set": "extra",
+"rankInSet": 161,
+"overallRank": 619,
+"zipf": 3.3,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "perseverance",
+"set": "extra",
+"rankInSet": 162,
+"overallRank": 620,
+"zipf": 3.34,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "sincerity",
+"set": "extra",
+"rankInSet": 163,
+"overallRank": 621,
+"zipf": 3.34,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "serenity",
+"set": "extra",
+"rankInSet": 164,
+"overallRank": 622,
+"zipf": 3.3,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "vigilance",
+"set": "extra",
+"rankInSet": 165,
+"overallRank": 635,
+"zipf": 3.16,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "posterity",
+"set": "extra",
+"rankInSet": 166,
+"overallRank": 641,
+"zipf": 2.97,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "felicity",
+"set": "extra",
+"rankInSet": 167,
+"overallRank": 655,
+"zipf": 3.36,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "individuality",
+"set": "extra",
+"rankInSet": 168,
+"overallRank": 660,
+"zipf": 3.2,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "recurrence",
+"set": "extra",
+"rankInSet": 169,
+"overallRank": 662,
+"zipf": 3.2,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "predicament",
+"set": "extra",
+"rankInSet": 170,
+"overallRank": 664,
+"zipf": 3.28,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "atonement",
+"set": "extra",
+"rankInSet": 171,
+"overallRank": 666,
+"zipf": 3.09,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "susceptibility",
+"set": "extra",
+"rankInSet": 172,
+"overallRank": 667,
+"zipf": 3.1,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "rigidity",
+"set": "extra",
+"rankInSet": 173,
+"overallRank": 668,
+"zipf": 2.99,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inclination",
+"set": "extra",
+"rankInSet": 174,
+"overallRank": 675,
+"zipf": 3.37,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "delusion",
+"set": "extra",
+"rankInSet": 175,
+"overallRank": 676,
+"zipf": 3.37,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "enchantment",
+"set": "extra",
+"rankInSet": 176,
+"overallRank": 677,
+"zipf": 2.98,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impartiality",
+"set": "extra",
+"rankInSet": 177,
+"overallRank": 681,
+"zipf": 2.91,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "singularity",
+"set": "extra",
+"rankInSet": 178,
+"overallRank": 682,
+"zipf": 3.16,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "solicitation",
+"set": "extra",
+"rankInSet": 179,
+"overallRank": 684,
+"zipf": 3.17,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "insurrection",
+"set": "extra",
+"rankInSet": 180,
+"overallRank": 685,
+"zipf": 3.17,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "dissatisfaction",
+"set": "extra",
+"rankInSet": 181,
+"overallRank": 686,
+"zipf": 3.32,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "temperament",
+"set": "extra",
+"rankInSet": 182,
+"overallRank": 687,
+"zipf": 3.36,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "abstinence",
+"set": "extra",
+"rankInSet": 183,
+"overallRank": 688,
+"zipf": 3.18,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impunity",
+"set": "extra",
+"rankInSet": 184,
+"overallRank": 690,
+"zipf": 3.18,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "respectability",
+"set": "extra",
+"rankInSet": 185,
+"overallRank": 693,
+"zipf": 2.82,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "sanguine",
+"set": "extra",
+"rankInSet": 186,
+"overallRank": 696,
+"zipf": 2.74,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "aptitude",
+"set": "extra",
+"rankInSet": 187,
+"overallRank": 700,
+"zipf": 3.2,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "commendation",
+"set": "extra",
+"rankInSet": 188,
+"overallRank": 701,
+"zipf": 3.0,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "extravagance",
+"set": "extra",
+"rankInSet": 189,
+"overallRank": 706,
+"zipf": 2.81,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "mediocrity",
+"set": "extra",
+"rankInSet": 190,
+"overallRank": 707,
+"zipf": 3.12,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "consternation",
+"set": "extra",
+"rankInSet": 191,
+"overallRank": 708,
+"zipf": 2.81,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "sanctity",
+"set": "extra",
+"rankInSet": 192,
+"overallRank": 720,
+"zipf": 3.04,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "contagion",
+"set": "extra",
+"rankInSet": 193,
+"overallRank": 722,
+"zipf": 3.03,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "juncture",
+"set": "extra",
+"rankInSet": 194,
+"overallRank": 723,
+"zipf": 3.03,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "familiarity",
+"set": "extra",
+"rankInSet": 195,
+"overallRank": 725,
+"zipf": 3.4,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "precaution",
+"set": "extra",
+"rankInSet": 196,
+"overallRank": 726,
+"zipf": 3.4,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "immovable",
+"set": "extra",
+"rankInSet": 197,
+"overallRank": 732,
+"zipf": 2.78,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "enlargement",
+"set": "extra",
+"rankInSet": 198,
+"overallRank": 739,
+"zipf": 3.2,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "vitality",
+"set": "extra",
+"rankInSet": 199,
+"overallRank": 746,
+"zipf": 3.41,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "narration",
+"set": "extra",
+"rankInSet": 200,
+"overallRank": 752,
+"zipf": 3.32,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "mismanagement",
+"set": "extra",
+"rankInSet": 201,
+"overallRank": 754,
+"zipf": 3.09,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "annihilation",
+"set": "extra",
+"rankInSet": 202,
+"overallRank": 758,
+"zipf": 3.22,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "desertion",
+"set": "extra",
+"rankInSet": 203,
+"overallRank": 760,
+"zipf": 2.85,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "temperance",
+"set": "extra",
+"rankInSet": 204,
+"overallRank": 763,
+"zipf": 3.15,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "stimulant",
+"set": "extra",
+"rankInSet": 205,
+"overallRank": 765,
+"zipf": 3.06,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "irritation",
+"set": "extra",
+"rankInSet": 206,
+"overallRank": 766,
+"zipf": 3.42,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "benevolence",
+"set": "extra",
+"rankInSet": 207,
+"overallRank": 767,
+"zipf": 2.78,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "reluctance",
+"set": "extra",
+"rankInSet": 208,
+"overallRank": 768,
+"zipf": 3.42,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "elegance",
+"set": "extra",
+"rankInSet": 209,
+"overallRank": 769,
+"zipf": 3.42,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "solitude",
+"set": "extra",
+"rankInSet": 210,
+"overallRank": 770,
+"zipf": 3.42,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "servitude",
+"set": "extra",
+"rankInSet": 211,
+"overallRank": 773,
+"zipf": 3.03,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fluctuation",
+"set": "extra",
+"rankInSet": 212,
+"overallRank": 775,
+"zipf": 2.89,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "conveyance",
+"set": "extra",
+"rankInSet": 213,
+"overallRank": 778,
+"zipf": 2.79,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "emancipation",
+"set": "extra",
+"rankInSet": 214,
+"overallRank": 779,
+"zipf": 3.28,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "futility",
+"set": "extra",
+"rankInSet": 215,
+"overallRank": 780,
+"zipf": 2.96,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "retribution",
+"set": "extra",
+"rankInSet": 216,
+"overallRank": 784,
+"zipf": 3.38,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "visitation",
+"set": "extra",
+"rankInSet": 217,
+"overallRank": 785,
+"zipf": 3.34,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "originality",
+"set": "extra",
+"rankInSet": 218,
+"overallRank": 786,
+"zipf": 3.34,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "illumination",
+"set": "extra",
+"rankInSet": 219,
+"overallRank": 797,
+"zipf": 3.35,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "imperfection",
+"set": "extra",
+"rankInSet": 220,
+"overallRank": 798,
+"zipf": 2.81,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "compulsion",
+"set": "extra",
+"rankInSet": 221,
+"overallRank": 802,
+"zipf": 3.1,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "precedence",
+"set": "extra",
+"rankInSet": 222,
+"overallRank": 803,
+"zipf": 3.33,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "tenacity",
+"set": "extra",
+"rankInSet": 223,
+"overallRank": 804,
+"zipf": 3.11,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "altercation",
+"set": "extra",
+"rankInSet": 224,
+"overallRank": 805,
+"zipf": 3.12,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "alienation",
+"set": "extra",
+"rankInSet": 225,
+"overallRank": 814,
+"zipf": 3.16,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fatality",
+"set": "extra",
+"rankInSet": 226,
+"overallRank": 816,
+"zipf": 3.16,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "assent",
+"set": "extra",
+"rankInSet": 227,
+"overallRank": 818,
+"zipf": 3.03,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "devise",
+"set": "extra",
+"rankInSet": 228,
+"overallRank": 822,
+"zipf": 3.19,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "magnificence",
+"set": "extra",
+"rankInSet": 229,
+"overallRank": 826,
+"zipf": 2.79,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "detriment",
+"set": "extra",
+"rankInSet": 230,
+"overallRank": 829,
+"zipf": 3.26,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indecision",
+"set": "extra",
+"rankInSet": 231,
+"overallRank": 834,
+"zipf": 2.77,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "confinement",
+"set": "extra",
+"rankInSet": 232,
+"overallRank": 837,
+"zipf": 3.46,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "subsistence",
+"set": "extra",
+"rankInSet": 233,
+"overallRank": 844,
+"zipf": 3.11,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "immortality",
+"set": "extra",
+"rankInSet": 234,
+"overallRank": 855,
+"zipf": 3.41,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "emulation",
+"set": "extra",
+"rankInSet": 235,
+"overallRank": 857,
+"zipf": 3.04,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "imitation",
+"set": "extra",
+"rankInSet": 236,
+"overallRank": 862,
+"zipf": 3.47,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "moderation",
+"set": "extra",
+"rankInSet": 237,
+"overallRank": 863,
+"zipf": 3.47,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "continuance",
+"set": "extra",
+"rankInSet": 238,
+"overallRank": 864,
+"zipf": 2.73,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "nobility",
+"set": "extra",
+"rankInSet": 239,
+"overallRank": 865,
+"zipf": 3.47,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "congratulation",
+"set": "extra",
+"rankInSet": 240,
+"overallRank": 866,
+"zipf": 2.73,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "abandonment",
+"set": "extra",
+"rankInSet": 241,
+"overallRank": 870,
+"zipf": 3.4,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "veneration",
+"set": "extra",
+"rankInSet": 242,
+"overallRank": 871,
+"zipf": 2.87,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "imposition",
+"set": "extra",
+"rankInSet": 243,
+"overallRank": 872,
+"zipf": 3.19,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "treatise",
+"set": "extra",
+"rankInSet": 244,
+"overallRank": 873,
+"zipf": 3.38,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "intrusion",
+"set": "extra",
+"rankInSet": 245,
+"overallRank": 876,
+"zipf": 3.42,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "disposition",
+"set": "extra",
+"rankInSet": 246,
+"overallRank": 882,
+"zipf": 3.48,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "commencement",
+"set": "extra",
+"rankInSet": 247,
+"overallRank": 883,
+"zipf": 3.48,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "repetition",
+"set": "extra",
+"rankInSet": 248,
+"overallRank": 884,
+"zipf": 3.48,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "defiance",
+"set": "extra",
+"rankInSet": 249,
+"overallRank": 885,
+"zipf": 3.48,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fascination",
+"set": "extra",
+"rankInSet": 250,
+"overallRank": 886,
+"zipf": 3.48,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "injunction",
+"set": "extra",
+"rankInSet": 251,
+"overallRank": 887,
+"zipf": 3.48,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "vindication",
+"set": "extra",
+"rankInSet": 252,
+"overallRank": 894,
+"zipf": 2.93,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "dissipation",
+"set": "extra",
+"rankInSet": 253,
+"overallRank": 898,
+"zipf": 2.81,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "misconception",
+"set": "extra",
+"rankInSet": 254,
+"overallRank": 906,
+"zipf": 3.22,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "stipulation",
+"set": "extra",
+"rankInSet": 255,
+"overallRank": 907,
+"zipf": 2.92,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "exhaustion",
+"set": "extra",
+"rankInSet": 256,
+"overallRank": 911,
+"zipf": 3.49,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "condescension",
+"set": "extra",
+"rankInSet": 257,
+"overallRank": 912,
+"zipf": 2.71,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "testimonial",
+"set": "extra",
+"rankInSet": 258,
+"overallRank": 916,
+"zipf": 3.07,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "accession",
+"set": "extra",
+"rankInSet": 259,
+"overallRank": 917,
+"zipf": 3.4,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impotence",
+"set": "extra",
+"rankInSet": 260,
+"overallRank": 918,
+"zipf": 2.96,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "bereavement",
+"set": "extra",
+"rankInSet": 261,
+"overallRank": 919,
+"zipf": 2.96,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "eccentricity",
+"set": "extra",
+"rankInSet": 262,
+"overallRank": 922,
+"zipf": 2.84,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "discernment",
+"set": "extra",
+"rankInSet": 263,
+"overallRank": 928,
+"zipf": 2.79,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "incitement",
+"set": "extra",
+"rankInSet": 264,
+"overallRank": 934,
+"zipf": 2.86,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "admittance",
+"set": "extra",
+"rankInSet": 265,
+"overallRank": 954,
+"zipf": 2.8,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "dispensation",
+"set": "extra",
+"rankInSet": 266,
+"overallRank": 961,
+"zipf": 2.85,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "diversion",
+"set": "extra",
+"rankInSet": 267,
+"overallRank": 966,
+"zipf": 3.51,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "misrepresentation",
+"set": "extra",
+"rankInSet": 268,
+"overallRank": 970,
+"zipf": 2.98,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "rapture",
+"set": "extra",
+"rankInSet": 269,
+"overallRank": 979,
+"zipf": 3.17,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "negation",
+"set": "extra",
+"rankInSet": 270,
+"overallRank": 982,
+"zipf": 2.84,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "incapacity",
+"set": "extra",
+"rankInSet": 271,
+"overallRank": 987,
+"zipf": 2.79,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "prerogative",
+"set": "extra",
+"rankInSet": 272,
+"overallRank": 995,
+"zipf": 3.08,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "condemnation",
+"set": "extra",
+"rankInSet": 273,
+"overallRank": 999,
+"zipf": 3.52,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "fidelity",
+"set": "extra",
+"rankInSet": 274,
+"overallRank": 1000,
+"zipf": 3.52,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "cynicism",
+"set": "extra",
+"rankInSet": 275,
+"overallRank": 1001,
+"zipf": 3.13,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inaction",
+"set": "extra",
+"rankInSet": 276,
+"overallRank": 1002,
+"zipf": 3.13,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "depravity",
+"set": "extra",
+"rankInSet": 277,
+"overallRank": 1011,
+"zipf": 2.86,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "importation",
+"set": "extra",
+"rankInSet": 278,
+"overallRank": 1012,
+"zipf": 3.05,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "banishment",
+"set": "extra",
+"rankInSet": 279,
+"overallRank": 1015,
+"zipf": 2.76,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "allure",
+"set": "extra",
+"rankInSet": 280,
+"overallRank": 1016,
+"zipf": 3.15,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "multiplicity",
+"set": "extra",
+"rankInSet": 281,
+"overallRank": 1019,
+"zipf": 2.8,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "assortment",
+"set": "extra",
+"rankInSet": 282,
+"overallRank": 1020,
+"zipf": 3.26,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "veracity",
+"set": "extra",
+"rankInSet": 283,
+"overallRank": 1021,
+"zipf": 2.94,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "adversity",
+"set": "extra",
+"rankInSet": 284,
+"overallRank": 1024,
+"zipf": 3.38,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "penance",
+"set": "extra",
+"rankInSet": 285,
+"overallRank": 1028,
+"zipf": 3.13,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "superlative",
+"set": "extra",
+"rankInSet": 286,
+"overallRank": 1035,
+"zipf": 2.79,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "diligence",
+"set": "extra",
+"rankInSet": 287,
+"overallRank": 1036,
+"zipf": 3.51,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "punctuality",
+"set": "extra",
+"rankInSet": 288,
+"overallRank": 1044,
+"zipf": 2.73,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "consolation",
+"set": "extra",
+"rankInSet": 289,
+"overallRank": 1054,
+"zipf": 3.54,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "emigration",
+"set": "extra",
+"rankInSet": 290,
+"overallRank": 1074,
+"zipf": 3.25,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "insolence",
+"set": "extra",
+"rankInSet": 291,
+"overallRank": 1077,
+"zipf": 2.65,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "transgression",
+"set": "extra",
+"rankInSet": 292,
+"overallRank": 1084,
+"zipf": 2.89,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "immorality",
+"set": "extra",
+"rankInSet": 293,
+"overallRank": 1085,
+"zipf": 2.85,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inquisition",
+"set": "extra",
+"rankInSet": 294,
+"overallRank": 1087,
+"zipf": 3.35,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inactivity",
+"set": "extra",
+"rankInSet": 295,
+"overallRank": 1091,
+"zipf": 3.05,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "remuneration",
+"set": "extra",
+"rankInSet": 296,
+"overallRank": 1092,
+"zipf": 3.26,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "forfeiture",
+"set": "extra",
+"rankInSet": 297,
+"overallRank": 1095,
+"zipf": 3.04,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "elevation",
+"set": "extra",
+"rankInSet": 298,
+"overallRank": 364,
+"zipf": 3.9,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "sensation",
+"set": "extra",
+"rankInSet": 299,
+"overallRank": 365,
+"zipf": 3.9,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "displacement",
+"set": "extra",
+"rankInSet": 300,
+"overallRank": 368,
+"zipf": 3.63,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "modification",
+"set": "extra",
+"rankInSet": 301,
+"overallRank": 378,
+"zipf": 3.77,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "continuity",
+"set": "extra",
+"rankInSet": 302,
+"overallRank": 379,
+"zipf": 3.77,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "rejection",
+"set": "extra",
+"rankInSet": 303,
+"overallRank": 380,
+"zipf": 3.9,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "infinity",
+"set": "extra",
+"rankInSet": 304,
+"overallRank": 381,
+"zipf": 3.82,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "necessity",
+"set": "extra",
+"rankInSet": 305,
+"overallRank": 382,
+"zipf": 3.91,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "precipitation",
+"set": "extra",
+"rankInSet": 306,
+"overallRank": 384,
+"zipf": 3.64,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "derivative",
+"set": "extra",
+"rankInSet": 307,
+"overallRank": 391,
+"zipf": 3.65,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "inequality",
+"set": "extra",
+"rankInSet": 308,
+"overallRank": 422,
+"zipf": 3.92,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "domination",
+"set": "extra",
+"rankInSet": 309,
+"overallRank": 440,
+"zipf": 3.7,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "dissertation",
+"set": "extra",
+"rankInSet": 310,
+"overallRank": 442,
+"zipf": 3.7,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "illusion",
+"set": "extra",
+"rankInSet": 311,
+"overallRank": 476,
+"zipf": 3.94,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "fertility",
+"set": "extra",
+"rankInSet": 312,
+"overallRank": 531,
+"zipf": 3.78,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "emergence",
+"set": "extra",
+"rankInSet": 313,
+"overallRank": 580,
+"zipf": 3.74,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "complement",
+"set": "extra",
+"rankInSet": 314,
+"overallRank": 581,
+"zipf": 3.77,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "induction",
+"set": "extra",
+"rankInSet": 315,
+"overallRank": 586,
+"zipf": 3.71,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "correction",
+"set": "extra",
+"rankInSet": 316,
+"overallRank": 591,
+"zipf": 3.95,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "epidemic",
+"set": "extra",
+"rankInSet": 317,
+"overallRank": 602,
+"zipf": 3.8,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "deficiency",
+"set": "extra",
+"rankInSet": 318,
+"overallRank": 610,
+"zipf": 3.64,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "mortality",
+"set": "extra",
+"rankInSet": 319,
+"overallRank": 628,
+"zipf": 3.9,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "disadvantage",
+"set": "extra",
+"rankInSet": 320,
+"overallRank": 661,
+"zipf": 3.71,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "composite",
+"set": "extra",
+"rankInSet": 321,
+"overallRank": 692,
+"zipf": 3.94,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "civilization",
+"set": "extra",
+"rankInSet": 322,
+"overallRank": 714,
+"zipf": 4.01,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "consultation",
+"set": "extra",
+"rankInSet": 323,
+"overallRank": 717,
+"zipf": 4.02,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "singular",
+"set": "extra",
+"rankInSet": 324,
+"overallRank": 747,
+"zipf": 3.74,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "circulation",
+"set": "extra",
+"rankInSet": 325,
+"overallRank": 771,
+"zipf": 3.96,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "prediction",
+"set": "extra",
+"rankInSet": 326,
+"overallRank": 772,
+"zipf": 3.96,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "magnitude",
+"set": "extra",
+"rankInSet": 327,
+"overallRank": 807,
+"zipf": 4.0,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "temporal",
+"set": "extra",
+"rankInSet": 328,
+"overallRank": 839,
+"zipf": 3.63,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "emission",
+"set": "extra",
+"rankInSet": 329,
+"overallRank": 842,
+"zipf": 3.7,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "nominal",
+"set": "extra",
+"rankInSet": 330,
+"overallRank": 851,
+"zipf": 3.6,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "equilibrium",
+"set": "extra",
+"rankInSet": 331,
+"overallRank": 858,
+"zipf": 3.6,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "velocity",
+"set": "extra",
+"rankInSet": 332,
+"overallRank": 895,
+"zipf": 3.92,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "prejudice",
+"set": "extra",
+"rankInSet": 333,
+"overallRank": 899,
+"zipf": 3.79,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "incumbent",
+"set": "extra",
+"rankInSet": 334,
+"overallRank": 914,
+"zipf": 3.77,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "leisure",
+"set": "extra",
+"rankInSet": 335,
+"overallRank": 927,
+"zipf": 3.92,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "detection",
+"set": "extra",
+"rankInSet": 336,
+"overallRank": 948,
+"zipf": 4.06,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "directive",
+"set": "extra",
+"rankInSet": 337,
+"overallRank": 952,
+"zipf": 3.71,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "reproduction",
+"set": "extra",
+"rankInSet": 338,
+"overallRank": 963,
+"zipf": 3.79,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "altitude",
+"set": "extra",
+"rankInSet": 339,
+"overallRank": 973,
+"zipf": 3.92,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "interval",
+"set": "extra",
+"rankInSet": 340,
+"overallRank": 1014,
+"zipf": 3.77,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "compassionate",
+"set": "extra",
+"rankInSet": 341,
+"overallRank": 541,
+"zipf": 3.55,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impatient",
+"set": "extra",
+"rankInSet": 342,
+"overallRank": 542,
+"zipf": 3.55,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "luxurious",
+"set": "extra",
+"rankInSet": 343,
+"overallRank": 543,
+"zipf": 3.55,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "intricate",
+"set": "extra",
+"rankInSet": 344,
+"overallRank": 544,
+"zipf": 3.55,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "satisfactory",
+"set": "extra",
+"rankInSet": 345,
+"overallRank": 588,
+"zipf": 3.57,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "commence",
+"set": "extra",
+"rankInSet": 346,
+"overallRank": 645,
+"zipf": 3.59,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "congratulate",
+"set": "extra",
+"rankInSet": 347,
+"overallRank": 646,
+"zipf": 3.59,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "prosperous",
+"set": "extra",
+"rankInSet": 348,
+"overallRank": 672,
+"zipf": 3.6,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "sarcastic",
+"set": "extra",
+"rankInSet": 349,
+"overallRank": 674,
+"zipf": 3.6,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "exquisite",
+"set": "extra",
+"rankInSet": 350,
+"overallRank": 702,
+"zipf": 3.61,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "reflective",
+"set": "extra",
+"rankInSet": 351,
+"overallRank": 704,
+"zipf": 3.58,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "defective",
+"set": "extra",
+"rankInSet": 352,
+"overallRank": 713,
+"zipf": 3.57,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "stationary",
+"set": "extra",
+"rankInSet": 353,
+"overallRank": 756,
+"zipf": 3.63,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "formidable",
+"set": "extra",
+"rankInSet": 354,
+"overallRank": 808,
+"zipf": 3.65,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "economical",
+"set": "extra",
+"rankInSet": 355,
+"overallRank": 828,
+"zipf": 3.59,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "terminate",
+"set": "extra",
+"rankInSet": 356,
+"overallRank": 833,
+"zipf": 3.65,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "intuitive",
+"set": "extra",
+"rankInSet": 357,
+"overallRank": 854,
+"zipf": 3.57,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "malicious",
+"set": "extra",
+"rankInSet": 358,
+"overallRank": 859,
+"zipf": 3.67,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "imminent",
+"set": "extra",
+"rankInSet": 359,
+"overallRank": 860,
+"zipf": 3.67,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "premature",
+"set": "extra",
+"rankInSet": 360,
+"overallRank": 953,
+"zipf": 3.7,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "tolerant",
+"set": "extra",
+"rankInSet": 361,
+"overallRank": 1004,
+"zipf": 3.58,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "respectable",
+"set": "extra",
+"rankInSet": 362,
+"overallRank": 1005,
+"zipf": 3.71,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "mystical",
+"set": "extra",
+"rankInSet": 363,
+"overallRank": 1042,
+"zipf": 3.55,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "affirmative",
+"set": "extra",
+"rankInSet": 364,
+"overallRank": 1027,
+"zipf": 3.57,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "infect",
+"set": "extra",
+"rankInSet": 365,
+"overallRank": 1007,
+"zipf": 3.36,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "frantic",
+"set": "extra",
+"rankInSet": 366,
+"overallRank": 604,
+"zipf": 3.33,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unwelcome",
+"set": "extra",
+"rankInSet": 367,
+"overallRank": 960,
+"zipf": 3.14,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unworthy",
+"set": "extra",
+"rankInSet": 368,
+"overallRank": 998,
+"zipf": 3.2,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "amazement",
+"set": "extra",
+"rankInSet": 369,
+"overallRank": 461,
+"zipf": 3.0,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "annoyance",
+"set": "extra",
+"rankInSet": 370,
+"overallRank": 606,
+"zipf": 3.33,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "astonishment",
+"set": "extra",
+"rankInSet": 371,
+"overallRank": 623,
+"zipf": 2.86,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ferocity",
+"set": "extra",
+"rankInSet": 372,
+"overallRank": 689,
+"zipf": 2.9,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "nuisance",
+"set": "extra",
+"rankInSet": 373,
+"overallRank": 976,
+"zipf": 3.5,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "devastation",
+"set": "extra",
+"rankInSet": 374,
+"overallRank": 1060,
+"zipf": 3.34,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "separation",
+"set": "extra",
+"rankInSet": 375,
+"overallRank": 1047,
+"zipf": 4.13,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "intensity",
+"set": "extra",
+"rankInSet": 376,
+"overallRank": 1070,
+"zipf": 4.14,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "duration",
+"set": "extra",
+"rankInSet": 377,
+"overallRank": 1071,
+"zipf": 4.14,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "progression",
+"set": "extra",
+"rankInSet": 378,
+"overallRank": 1090,
+"zipf": 3.9,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "victorious",
+"set": "extra",
+"rankInSet": 379,
+"overallRank": 615,
+"zipf": 3.57,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "gracious",
+"set": "extra",
+"rankInSet": 380,
+"overallRank": 642,
+"zipf": 3.59,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "majestic",
+"set": "extra",
+"rankInSet": 381,
+"overallRank": 683,
+"zipf": 3.57,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "incapable",
+"set": "extra",
+"rankInSet": 382,
+"overallRank": 1031,
+"zipf": 3.72,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "disastrous",
+"set": "extra",
+"rankInSet": 383,
+"overallRank": 1034,
+"zipf": 3.68,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "humiliation",
+"set": "extra",
+"rankInSet": 384,
+"overallRank": 1075,
+"zipf": 3.55,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "hesitation",
+"set": "extra",
+"rankInSet": 385,
+"overallRank": 1076,
+"zipf": 3.55,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "desperation",
+"set": "extra",
+"rankInSet": 386,
+"overallRank": 1078,
+"zipf": 3.55,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "acquaintance",
+"set": "extra",
+"rankInSet": 387,
+"overallRank": 1079,
+"zipf": 3.55,
+"pos": "noun",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "tempt",
+"set": "extra",
+"rankInSet": 388,
+"overallRank": 656,
+"zipf": 3.22,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "longitudinal",
+"set": "extra",
+"rankInSet": 389,
+"overallRank": 800,
+"zipf": 3.37,
+"pos": "adj",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "socialize",
+"set": "extra",
+"rankInSet": 390,
+"overallRank": 974,
+"zipf": 3.16,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "scatter",
+"set": "extra",
+"rankInSet": 391,
+"overallRank": 530,
+"zipf": 3.39,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "degrade",
+"set": "extra",
+"rankInSet": 392,
+"overallRank": 821,
+"zipf": 3.28,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "contour",
+"set": "extra",
+"rankInSet": 393,
+"overallRank": 1062,
+"zipf": 3.37,
+"pos": "noun",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "serpentine",
+"set": "extra",
+"rankInSet": 394,
+"overallRank": 355,
+"zipf": 3.06,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "impotent",
+"set": "extra",
+"rankInSet": 395,
+"overallRank": 358,
+"zipf": 3.04,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "disagreeable",
+"set": "extra",
+"rankInSet": 396,
+"overallRank": 359,
+"zipf": 2.73,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inconvenient",
+"set": "extra",
+"rankInSet": 397,
+"overallRank": 362,
+"zipf": 3.47,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "hysterical",
+"set": "extra",
+"rankInSet": 398,
+"overallRank": 373,
+"zipf": 3.48,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "forcible",
+"set": "extra",
+"rankInSet": 399,
+"overallRank": 387,
+"zipf": 2.82,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "insistent",
+"set": "extra",
+"rankInSet": 400,
+"overallRank": 388,
+"zipf": 3.05,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "dreary",
+"set": "extra",
+"rankInSet": 401,
+"overallRank": 404,
+"zipf": 3.08,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unfavorable",
+"set": "extra",
+"rankInSet": 402,
+"overallRank": 407,
+"zipf": 3.21,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "miscellaneous",
+"set": "extra",
+"rankInSet": 403,
+"overallRank": 408,
+"zipf": 3.42,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "animate",
+"set": "extra",
+"rankInSet": 404,
+"overallRank": 411,
+"zipf": 3.14,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "authorize",
+"set": "extra",
+"rankInSet": 405,
+"overallRank": 423,
+"zipf": 3.38,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "deprive",
+"set": "extra",
+"rankInSet": 406,
+"overallRank": 452,
+"zipf": 3.19,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unproductive",
+"set": "extra",
+"rankInSet": 407,
+"overallRank": 453,
+"zipf": 3.1,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "preferable",
+"set": "extra",
+"rankInSet": 408,
+"overallRank": 475,
+"zipf": 3.44,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "envious",
+"set": "extra",
+"rankInSet": 409,
+"overallRank": 479,
+"zipf": 3.22,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "bearable",
+"set": "extra",
+"rankInSet": 410,
+"overallRank": 482,
+"zipf": 2.89,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "clerical",
+"set": "extra",
+"rankInSet": 411,
+"overallRank": 492,
+"zipf": 3.35,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "obnoxious",
+"set": "extra",
+"rankInSet": 412,
+"overallRank": 493,
+"zipf": 3.38,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "customary",
+"set": "extra",
+"rankInSet": 413,
+"overallRank": 494,
+"zipf": 3.53,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "insignificant",
+"set": "extra",
+"rankInSet": 414,
+"overallRank": 495,
+"zipf": 3.53,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "simultaneous",
+"set": "extra",
+"rankInSet": 415,
+"overallRank": 497,
+"zipf": 3.53,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "evaporate",
+"set": "extra",
+"rankInSet": 416,
+"overallRank": 501,
+"zipf": 3.01,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inaudible",
+"set": "extra",
+"rankInSet": 417,
+"overallRank": 503,
+"zipf": 2.79,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "supplementary",
+"set": "extra",
+"rankInSet": 418,
+"overallRank": 505,
+"zipf": 3.36,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "indecent",
+"set": "extra",
+"rankInSet": 419,
+"overallRank": 506,
+"zipf": 3.21,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "designate",
+"set": "extra",
+"rankInSet": 420,
+"overallRank": 520,
+"zipf": 3.37,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "ecstatic",
+"set": "extra",
+"rankInSet": 421,
+"overallRank": 521,
+"zipf": 3.37,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "venomous",
+"set": "extra",
+"rankInSet": 422,
+"overallRank": 539,
+"zipf": 3.08,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "invaluable",
+"set": "extra",
+"rankInSet": 423,
+"overallRank": 551,
+"zipf": 3.54,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unimaginable",
+"set": "extra",
+"rankInSet": 424,
+"overallRank": 553,
+"zipf": 3.15,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "imitate",
+"set": "extra",
+"rankInSet": 425,
+"overallRank": 557,
+"zipf": 3.29,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "purify",
+"set": "extra",
+"rankInSet": 426,
+"overallRank": 569,
+"zipf": 3.06,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "mountainous",
+"set": "extra",
+"rankInSet": 427,
+"overallRank": 648,
+"zipf": 3.38,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "changeable",
+"set": "extra",
+"rankInSet": 428,
+"overallRank": 625,
+"zipf": 2.75,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "emigrate",
+"set": "extra",
+"rankInSet": 429,
+"overallRank": 611,
+"zipf": 2.89,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "recite",
+"set": "extra",
+"rankInSet": 430,
+"overallRank": 665,
+"zipf": 3.28,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "introductory",
+"set": "extra",
+"rankInSet": 431,
+"overallRank": 679,
+"zipf": 3.51,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "excitable",
+"set": "extra",
+"rankInSet": 432,
+"overallRank": 697,
+"zipf": 2.74,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "infantile",
+"set": "extra",
+"rankInSet": 433,
+"overallRank": 719,
+"zipf": 2.82,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "elongate",
+"set": "extra",
+"rankInSet": 434,
+"overallRank": 730,
+"zipf": 2.78,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "mythological",
+"set": "extra",
+"rankInSet": 435,
+"overallRank": 736,
+"zipf": 3.06,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "renovate",
+"set": "extra",
+"rankInSet": 436,
+"overallRank": 737,
+"zipf": 3.05,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "legislate",
+"set": "extra",
+"rankInSet": 437,
+"overallRank": 759,
+"zipf": 3.01,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "officiate",
+"set": "extra",
+"rankInSet": 438,
+"overallRank": 761,
+"zipf": 2.64,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "permissible",
+"set": "extra",
+"rankInSet": 439,
+"overallRank": 764,
+"zipf": 3.2,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unbearable",
+"set": "extra",
+"rankInSet": 440,
+"overallRank": 777,
+"zipf": 3.47,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "sensuous",
+"set": "extra",
+"rankInSet": 441,
+"overallRank": 781,
+"zipf": 2.79,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "familiarize",
+"set": "extra",
+"rankInSet": 442,
+"overallRank": 783,
+"zipf": 2.79,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "inflate",
+"set": "extra",
+"rankInSet": 443,
+"overallRank": 787,
+"zipf": 3.01,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "unmanageable",
+"set": "extra",
+"rankInSet": 444,
+"overallRank": 789,
+"zipf": 2.68,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "symmetrical",
+"set": "extra",
+"rankInSet": 445,
+"overallRank": 421,
+"zipf": 3.28,
+"pos": "adj",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "diagnose",
+"set": "extra",
+"rankInSet": 446,
+"overallRank": 637,
+"zipf": 3.41,
+"pos": "verb",
+"satSignal": null,
+"nawl": true
+},
+{
+"word": "glorify",
+"set": "extra",
+"rankInSet": 447,
+"overallRank": 630,
+"zipf": 3.05,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "vacate",
+"set": "extra",
+"rankInSet": 448,
+"overallRank": 712,
+"zipf": 3.14,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "prosecute",
+"set": "extra",
+"rankInSet": 449,
+"overallRank": 671,
+"zipf": 3.54,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+},
+{
+"word": "certify",
+"set": "extra",
+"rankInSet": 450,
+"overallRank": 669,
+"zipf": 3.08,
+"pos": "verb",
+"satSignal": null,
+"nawl": false
+}
+]
+}

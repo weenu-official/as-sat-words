@@ -45,13 +45,20 @@ Story: built by a mom for her daughter "A" (never use the daughter's real name a
 - 44-day promise: after day 44 from `program_start`, if not all 350 words started AND study days (days with answers or new words) in that window >= 35 (raised from 30 on 2026-10-03) => +30 days, once. Decided server-side only.
 - Entitlements are written ONLY by the two edge functions (service role). Clients can read their own row, never write it.
 - Refund policy shown to users: within 7 days if units beyond the trial were not used.
+- **Owner decisions 2026-11-28 (apply when the Challenge 300 content ships; until then the rules above stay live):**
+  - 3-month program = **650 words** (Basic 350 + Challenge 300, units 1–65), still 10 new words a day: 65 study days, about 81 days with rest days, inside the 90-day access.
+  - Promise becomes option (b): **650 words within 90 days** (replaces the 44-day / 350-word promise for new buyers; exact study-day threshold to confirm with the owner, proposed 65 of the first 90 days).
+  - **Extra 450 = advanced course** (units 66–110), opened together with the review pass (extension).
+  - Paddle vendor account approved 2026-11-28. Order (owner): finish the 650-word switch first, THEN ask the owner again before the Paddle live cutover (branch `go-live`). Never cut over without that second confirmation.
+  - No real buyers yet (pilot used test cards only), so no grandfathering is needed.
+  - Owner leaning (2026-11-28, pending final answer): replace the conditional promise with longer access (proposed 1 year) + an in-app 90-day plan; Extra 450 opens permanently with the extension, which also adds access time.
 
 ## Content rules
-- Do not edit the embedded word data, definitions or example sentences without being asked.
+- Word content lives in `content/words.json` (Phase 4, one entry per word: id, app, set, order, unit, pos, senses, examples, difficulty, roots, synonyms, antonyms, context, status). Run `node scripts/build-content.mjs` to validate it and regenerate `public/app/words.js` (never edit words.js by hand). Rules are in `content/validate.mjs`. Do not edit definitions or example sentences without being asked.
 - Keep the license notices: NAWL (CC BY-SA 4.0), WordNet 3.0 © Princeton (full notice in the app's "Sources and licenses"), and the College Board non-affiliation line in the landing footer.
 - Use "A's SAT" instead of "we/저희/我们" in marketing copy. The mom's letter stays first person.
-- Word list (owner, 2026-11-28): the three sets are merged into ONE list of 1,100 words, source = `G:\공유 드라이브\2. 프로젝트\[AsSAT]\SAT_Vocabulary_Master_List_v0.3.xlsx` (Word List sheet; Basic 350 there is identical to the app). Basic keeps the app's current definitions and sentences.
-- Phase 4 content job (owner, 2026-11-28): Claude writes, for the 750 Challenge/Extra words, an original learner definition per sense and **10 original example sentences per word** (2 each in History, Science, Literature, Social science, Current affairs), using the Basic pipeline: automated checks (word present once, 15–35 words, no near-duplicates, no 7-word overlap with outside texts), a separate grading pass, and a 5–10% human sample review. WordNet definitions and classic sentences in that workbook are reference only and must not be copied (rule 10).
+- Word list (owner, 2026-11-28, then narrowed the same day): one ordered list; the program teaches the first 650 (Basic then Challenge), Extra 450 follows as the advanced course. Originally "one list of 1,100 words", source = `G:\공유 드라이브\2. 프로젝트\[AsSAT]\SAT_Vocabulary_Master_List_v0.3.xlsx` (Word List sheet; Basic 350 there is identical to the app). Basic keeps the app's current definitions and sentences.
+- Phase 4 content job (owner, 2026-11-28): first the 300 Challenge words (program), the 450 Extra words before the advanced course opens. Claude writes, for each word, an original learner definition per sense and **10 original example sentences per word** (2 each in History, Science, Literature, Social science, Current affairs), using the Basic pipeline: automated checks (word present once, 15–35 words, no near-duplicates, no 7-word overlap with outside texts), a separate grading pass, and a 5–10% human sample review. WordNet definitions and classic sentences in that workbook are reference only and must not be copied (rule 10).
 
 ## Secrets
 - `config.js` may contain only public values: Supabase URL, anon key, Paddle client-side token, price IDs.
