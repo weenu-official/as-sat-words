@@ -506,7 +506,8 @@ const AUTH_RETURN=/access_token=|[?&]code=/.test(location.hash+location.search);
 const METRICS_ON=!!CFG.metricsEnabled&&!(CFG.metricsFrom&&Date.now()<Date.parse(CFG.metricsFrom));
 const MT=(window.ASMetrics&&METRICS_ON)?ASMetrics.create({storage:localStorage,send:DEMO?async()=>{}:ASMetrics.restSender(CFG.supabaseUrl,CFG.supabaseAnonKey,()=>TOKEN)}):null;
 const mt=(fn,...a)=>{try{if(MT)return MT[fn](...a)}catch(e){}};
-mt("open",{standalone:!!(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||!!navigator.standalone});
+const SRC=(()=>{try{return (new URLSearchParams(location.search).get("src")||"").replace(/[^a-z0-9_]/gi,"").slice(0,30)}catch(e){return ""}})();
+mt("open",{src:SRC,standalone:!!(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||!!navigator.standalone});
 setInterval(()=>mt("flush"),10000);
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"){mt("hidden");mt("flush")}else mt("visible")});
 window.addEventListener("pagehide",()=>{mt("hidden");mt("flush")});
@@ -1100,11 +1101,40 @@ function accountHTML(){
     ${g?`<p class="small muted" style="margin:10px 0 0"><b>${PROMISE_DAYS}-day promise:</b> ${gtxt}</p>`:""}
     <div class="actions" style="flex-wrap:wrap">${actions}</div>
     ${PROMO&&!DEMO?`<p class="small" style="margin:10px 0 0">Promo code <b>${esc(PROMO)}</b> will be applied at checkout. <button class="linkbtn" data-promo-clear>Remove</button></p>`:""}
-    <p class="small muted" style="margin:12px 0 0"><b>Refunds:</b> within 7 days of purchase if units beyond the free trial (Unit 4 and up) haven't been used. Email <a href="mailto:admin@weenu.com?subject=A's%20SAT%20Words%20refund">admin@weenu.com</a> from your account email. <a href="/legal/refund.html" target="_blank" rel="noopener">Refund policy</a></p>
+    <p class="small muted" style="margin:12px 0 0"><b>Refunds:</b> within 7 days of purchase if units beyond the free trial (Unit 4 and up) haven't been used. Email <a href="mailto:asat@weenu.com?subject=A's%20SAT%20Words%20refund">asat@weenu.com</a> from your account email. <a href="/legal/refund.html" target="_blank" rel="noopener">Refund policy</a></p>
     ${DEMO?`<p class="small muted" style="margin-top:8px">Demo mode: purchases are simulated on this device.</p>`:""}</section>`}
 function tzOptions(cur){const list=["America/New_York","America/Chicago","America/Denver","America/Los_Angeles","America/Anchorage","Pacific/Honolulu","Asia/Seoul","Asia/Tokyo","Asia/Shanghai","Europe/London","UTC"];
   if(!list.includes(cur))list.unshift(cur);if(!list.includes(DEVICE_TZ))list.unshift(DEVICE_TZ);
   return list.map(z=>`<option value="${esc(z)}" ${z===cur?"selected":""}>${esc(z.replace(/_/g," "))}${z===DEVICE_TZ?" (this device)":""}</option>`).join("")}
+/* report emails (Phase 3): weekly on Fridays 5 pm, daily summary 8 pm, in the family's time zone, in the parent's language */
+const REPORT_LANGS=[["en","English"],["ko","한국어"],["zh","中文"]];
+function reportsHTML(){const P=PROFILE||{},acct=(USER&&USER.email)||"";
+  return `<h2>Report emails</h2>
+    <label class="opt" style="margin-bottom:8px"><input type="checkbox" id="rpW" ${P.weekly_report?"checked":""} style="width:20px;height:20px;margin:0"> <span><b>Weekly report</b><br><span class="small muted">Fridays at 5 pm (${esc(tz().replace(/_/g," "))})</span></span></label>
+    <label class="opt"><input type="checkbox" id="rpD" ${P.daily_summary?"checked":""} style="width:20px;height:20px;margin:0"> <span><b>Daily summary</b><br><span class="small muted">Every day at 8 pm</span></span></label>
+    <label class="flabel" for="rpE">Send reports to</label>
+    <input id="rpE" class="field" type="email" autocomplete="email" value="${esc(P.report_email||"")}" placeholder="${esc(acct)}">
+    <p class="small muted" style="margin:6px 0 0">Leave blank to use ${esc(acct)}.</p>
+    <label class="flabel" for="rpL">Report language</label>
+    <select id="rpL" class="search" style="margin-top:0">${REPORT_LANGS.map(l=>`<option value="${l[0]}" ${(P.report_lang||"en")===l[0]?"selected":""}>${l[1]}</option>`).join("")}</select>
+    <div class="actions" style="flex-wrap:wrap"><button class="btn" id="rpSave">Save</button><button class="btn ghost" id="rpTest">Send me a test report</button></div>
+    <p class="small muted" id="rpMsg" aria-live="polite" style="margin-top:8px"></p>`}
+function wireReports(){
+  const msg=document.getElementById("rpMsg"),sv=document.getElementById("rpSave");if(!sv)return;
+  const read=()=>{const e=document.getElementById("rpE").value.trim();
+    return{weekly_report:document.getElementById("rpW").checked,daily_summary:document.getElementById("rpD").checked,report_email:e||null,report_lang:document.getElementById("rpL").value}};
+  const save=async()=>{const row=read();
+    if(row.report_email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(row.report_email)){msg.textContent="Check the email address.";return false}
+    Object.assign(PROFILE,row);if(DEMO){msg.textContent="Saved.";return true}
+    const {error}=await sb.from("profiles").update(Object.assign({},row,{updated_at:new Date().toISOString()})).eq("user_id",USER.id);
+    msg.textContent=error?"Couldn't save. Please try again.":"Saved.";return !error};
+  sv.onclick=save;
+  document.getElementById("rpTest").onclick=async()=>{if(!(await save()))return;if(DEMO){msg.textContent="Demo mode: no email is sent.";return}
+    msg.textContent="Sending…";
+    try{const {data,error}=await sb.functions.invoke("notify",{body:{test:"weekly"}});
+      msg.textContent=error||(data&&data.error)?"Couldn't send the test email. Please try again later.":"Test report sent. Check the inbox in a minute."}
+    catch(e){msg.textContent="Couldn't send the test email. Please try again later."}};
+}
 function renderParent(){
   const L=tl(),today=studied(L),st=streak(),wk=weekStats(),c=counts(),missed=missedTop(3);
   const coach=wk.days>=5?`${wk.days} study days this week. Tell ${esc(nm())} you noticed.`:wk.days>=1?`${wk.days} study day${wk.days===1?"":"s"} so far this week. A short session today keeps the streak going.`:"No study yet this week. Five minutes today is enough to start.";
@@ -1123,6 +1153,7 @@ function renderParent(){
     <h2 style="margin-bottom:4px">Units</h2><p class="small muted" style="margin:0">Gold is the current unit. Stars show unit tests passed.</p>
     ${unitMapHTML().replace('class="units"','class="units ro"')}
     ${progressHTML(true)}
+    ${reportsHTML()}
     <h2>Student</h2>
     <div class="spell" style="max-width:420px"><input id="nmIn" value="${esc(state.settings.name)}" placeholder="Student's first name" aria-label="Student's first name"><button class="btn ghost" id="nmGo">Save</button></div>
     <div class="actions" style="flex-wrap:wrap"><button class="btn ghost" id="pinReset">Change PIN</button></div>
@@ -1130,6 +1161,7 @@ function renderParent(){
     <p class="small muted" style="margin:0">Round ${ENG.round()}. A new round sets every word back to "new". Nothing is deleted: earlier rounds stay in your history.</p>
     <div class="actions" style="flex-wrap:wrap"><button class="btn ghost" id="roundGo">Start a new round…</button></div>`;
   document.getElementById("exitP").onclick=()=>{PARENT=false;goTab("settings")};
+  wireReports();
   document.getElementById("nmGo").onclick=()=>{saveSettings({name:document.getElementById("nmIn").value.trim().slice(0,24)});render()};
   document.getElementById("pinReset").onclick=()=>{saveSettings({pin:""});PARENT=false;render()};
   document.getElementById("roundGo").onclick=()=>{   // two separate confirmations; earlier rounds stay in the history

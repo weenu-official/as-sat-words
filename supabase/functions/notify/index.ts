@@ -1,0 +1,102 @@
+// Report emails (Phase 3). Called every hour by pg_cron (see migration 20261201000000_notifications.sql):
+// finds families whose Friday 5 pm (weekly) or 8 pm (daily) has come in their own time zone, builds the report
+// from their learning events and sends it in the parent's language through Resend.
+// A signed-in user can also ask for a test email of their own report: POST {"test":"weekly"|"daily"}.
+// Deploy: supabase functions deploy notify --no-verify-jwt   Secrets: RESEND_API_KEY
+import { createClient } from "npm:@supabase/supabase-js@2";
+import "../_shared/core.js";
+import "../_shared/units.js";
+import { due, recipient, langOf, stats, render } from "../_shared/report.mjs";
+
+const C = (globalThis as any).ASCore;
+const UNITS: string[][] = (globalThis as any).AS_UNITS;
+const URL_ = Deno.env.get("SUPABASE_URL")!;
+const admin = createClient(URL_, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
+const anon = Deno.env.get("SUPABASE_ANON_KEY")!;
+const RESEND = Deno.env.get("RESEND_API_KEY") || "";
+const FROM = "A's SAT Words <asat@weenu.com>";
+const SITE = "https://sat.weenu.com";
+const cors = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type" };
+const json = (b: unknown, s = 200) => new Response(JSON.stringify(b), { status: s, headers: { ...cors, "Content-Type": "application/json" } });
+
+async function events(uid: string) {
+  const out: any[] = [];
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await admin.from("learning_events").select("id,kind,word,correct,retry,unit_test,at,local_day,round,data")
+      .eq("user_id", uid).order("at").range(from, from + 999);
+    if (error) throw error;
+    out.push(...(data ?? []));
+    if (!data || data.length < 1000) return out;
+  }
+}
+
+// claim the slot first (unique key = dedupe), then send; a failed send frees the slot so the next hour can retry
+async function sendOne(p: any, kind: string, day: string, period: string, logKind = kind) {
+  const { error: claim } = await admin.from("notification_log").insert({ user_id: p.user_id, channel: "email", kind: logKind, period });
+  if (claim) return claim.code === "23505" ? "duplicate" : "log-error";
+  try {
+    const { data: u } = await admin.auth.admin.getUserById(p.user_id);
+    const to = recipient(p, u?.user?.email || "");
+    if (!to) throw new Error("no address");
+    const lang = langOf(p), reportKind = kind === "daily" ? "daily" : "weekly";
+    const st = stats({ C, units: UNITS, rows: await events(p.user_id), tz: p.timezone || "UTC", day, kind: reportKind });
+    const unsub = (k: string) => `${SITE}/unsubscribe?t=${p.unsub_token}&k=${k}`;
+    const mail = render({ st, lang, name: p.student_name || "", seed: Number(day.replace(/\D/g, "")) % 7,
+      links: { app: `${SITE}/app/?src=email_${reportKind}`, unsub: { weekly: unsub("weekly"), daily: unsub("daily"), all: unsub("all") } } });
+    if (!RESEND) throw new Error("RESEND_API_KEY is not set");
+    const r = await fetch("https://api.resend.com/emails", {
+      method: "POST", headers: { Authorization: `Bearer ${RESEND}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ from: FROM, to: [to], subject: mail.subject, html: mail.html, text: mail.text,
+        headers: { "List-Unsubscribe": `<${unsub(reportKind)}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } }),
+    });
+    const body = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(`resend ${r.status}: ${JSON.stringify(body).slice(0, 200)}`);
+    await admin.from("notification_log").update({ status: "sent", provider_id: body.id ?? null, sent_at: new Date().toISOString() })
+      .eq("user_id", p.user_id).eq("channel", "email").eq("kind", logKind).eq("period", period);
+    return "sent";
+  } catch (e) {
+    const msg = String((e as Error).message || e).slice(0, 300);
+    if (logKind === "test") await admin.from("notification_log").update({ status: "failed", error: msg })
+      .eq("user_id", p.user_id).eq("channel", "email").eq("kind", logKind).eq("period", period);
+    else await admin.from("notification_log").delete()   // free the slot: retried next hour inside the window
+      .eq("user_id", p.user_id).eq("channel", "email").eq("kind", logKind).eq("period", period);
+    console.error("notify", p.user_id, kind, msg);
+    return "failed: " + msg;
+  }
+}
+
+Deno.serve(async (req) => {
+  if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
+  const body = await req.json().catch(() => ({}));
+
+  // test email for the signed-in user (from the parent view)
+  if (body.test === "weekly" || body.test === "daily") {
+    const userClient = createClient(URL_, anon, { global: { headers: { Authorization: req.headers.get("Authorization") ?? "" } } });
+    const { data: { user } } = await userClient.auth.getUser();
+    if (!user) return json({ error: "not signed in" }, 401);
+    const since = new Date(Date.now() - 864e5).toISOString();
+    const { count } = await admin.from("notification_log").select("id", { count: "exact", head: true })
+      .eq("user_id", user.id).eq("kind", "test").gte("created_at", since);
+    if ((count ?? 0) >= 5) return json({ error: "Too many test emails today. Try again tomorrow." }, 429);
+    const { data: p } = await admin.from("profiles").select("*").eq("user_id", user.id).maybeSingle();
+    if (!p) return json({ error: "no profile" }, 400);
+    const day = C.localDay(Date.now(), p.timezone || "UTC");
+    const r = await sendOne(p, body.test, day, "T" + new Date().toISOString().slice(0, 16), "test");
+    return r === "sent" ? json({ ok: true }) : json({ error: r }, 500);
+  }
+
+  // scheduled run: everyone with a report turned on
+  const now = Date.now(), result: Record<string, number> = {};
+  const { data: list, error } = await admin.from("profiles")
+    .select("user_id,timezone,student_name,report_email,report_lang,weekly_report,daily_summary,unsub_token")
+    .or("weekly_report.eq.true,daily_summary.eq.true");
+  if (error) return json({ error: error.message }, 500);
+  for (const p of list ?? []) {
+    for (const d of due(p, now)) {
+      const r = await sendOne(p, d.kind, d.day, d.period);
+      const k = r.startsWith("failed") ? "failed" : r; result[k] = (result[k] || 0) + 1;
+    }
+  }
+  console.log("notify run", JSON.stringify({ checked: list?.length ?? 0, ...result }));
+  return json({ ok: true });   // anyone can call this URL; the work it does is the same as the hourly run, so it reveals nothing
+});

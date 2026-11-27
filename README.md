@@ -48,9 +48,9 @@ supabase/
 
 ## 출시 전 체크리스트
 - [ ] 이용약관·개인정보처리방침·환불정책 (법률 검토) → `public/legal/` 교체
-- [x] 랜딩 푸터 사업자 정보: 주식회사 위누 (통신판매업 제2016-서울성동-00123호), 문의 admin@weenu.com 반영 완료
+- [x] 랜딩 푸터 사업자 정보: 주식회사 위누 (통신판매업 제2016-서울성동-00123호), 문의 asat@weenu.com 반영 완료
 - [x] 랜딩 페이지 3개 언어(영어·한국어·중국어 간체) 지원, 시리즈 안내(Basic 350 · Challenge 300 · Extra 450) 섹션
-- [ ] Challenge·Extra "출시 알림" 버튼은 현재 admin@weenu.com 메일 링크: 대기자 명단 폼(예: Supabase 테이블)으로 교체 권장
+- [ ] Challenge·Extra "출시 알림" 버튼은 현재 asat@weenu.com 메일 링크: 대기자 명단 폼(예: Supabase 테이블)으로 교체 권장
 - [ ] 사이트 운영 주체 변경 시 통신판매업 신고 사항(인터넷 도메인 등) 변경신고 여부 성동구청에 확인
 - [ ] 원어민 강사 예문 표본 검토 (5~10%)
 - [ ] 라이선스 고지 유지: NAWL(CC BY-SA 4.0), WordNet 3.0 저작권 문구 (앱 Progress > Sources and licenses)

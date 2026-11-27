@@ -20,7 +20,7 @@ Working agreement for the stabilization work (Phases 0–4): finish one phase, r
 
 ## What this is
 A paid web app (PWA) for Digital SAT vocabulary: 350 "Basic" words, 15 minutes a day, parent report behind a PIN.
-Brand: **A's SAT** / **A's SAT Words**. Seller of record in Korea: 주식회사 위누 (Weenu Co., Ltd.), contact admin@weenu.com.
+Brand: **A's SAT** / **A's SAT Words**. Seller of record in Korea: 주식회사 위누 (Weenu Co., Ltd.), contact **asat@weenu.com** (owner 2026-11-28: one address for everything A's SAT: contact, admin, report sender, sign-in emails).
 Story: built by a mom for her daughter "A" (never use the daughter's real name anywhere).
 
 ## Stack
@@ -28,7 +28,7 @@ Story: built by a mom for her daughter "A" (never use the daughter's real name a
 - Progress (Phase 1, 2026-11-28): append-only event log `public.learning_events`; word states are computed by `public/app/core.js` (one state machine, see `STATE_MACHINE.md`). Unit membership is frozen in `public/app/units.js`, word IDs in `content/word-ids.json` (append-only). The app also writes a computed copy into `public.progress` for rollback.
 - Tests: `npm test` (Node built-in runner, no dependencies). `BUGFIX.md` has the results.
 - E2E: `npm run e2e` (Playwright, Chromium + WebKit at 375px) runs the real app against `tests/browser/fake-supabase.js`, never production.
-- Measurement (Phase 2): `public/app/metrics.js` → `public.analytics_events` (insert-only, device id + account id, no email/typed text/IP) and `public.survey_responses`. Switch: `metricsEnabled` + `metricsFrom` in `public/config.js` (privacy policy update posted 2026-11-28, effective and measurement starts 2026-12-05 KST). Admin dashboard `/admin/` calls `admin_metrics()`; admins are listed in `public.admins` (okmihoagain@gmail.com).
+- Measurement (Phase 2): `public/app/metrics.js` → `public.analytics_events` (insert-only, device id + account id, no email/typed text/IP) and `public.survey_responses`. Switch: `metricsEnabled` + `metricsFrom` in `public/config.js` (privacy policy update posted 2026-11-28, effective and measurement starts 2026-12-05 KST). Admin dashboard `/admin/` calls `admin_metrics()`; admins are listed in `public.admins` (okmihoagain@gmail.com, asat@weenu.com).
 - Product family (owner, 2026-11-28): one app per subject, not one app with a subject menu. "A's SAT Words" (this app, /app/) now; later "A's SAT Reading", "A's SAT Grammar", "A's SAT Math", each its own simple PWA under sat.weenu.com/<subject>/ with the same 3 tabs. Shared: one Supabase project, one account (same origin, so one sign-in), one brand. Each learning/payment/measurement record must say which app it belongs to (add this in Phase 4 schema work; Words-only data needs no change today). Parent weekly email combines all apps into one report.
 - UI principle (owner, 2026-11-28): used every day, so it must stay simple and never look childish. Mascot only on sign-in and "goal done"; one flat primary button per screen; no highlighter marks or playful decorations.
 - Brand (owner, 2026-11-28): catchphrase "Your Saturday Boost, A's SAT"; app name stays "A's SAT Words". Mascot "A" art: `G:\공유 드라이브\2. 프로젝트\[AsSAT]\SAT 마스코트 A` (PNG). Colors navy #1B2556, gold #F2B630, cream #FBF5EA.

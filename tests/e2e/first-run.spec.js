@@ -110,3 +110,27 @@ test("every main screen fits a 375px phone without sideways scrolling, and the f
   await expect(page.getByRole("heading", { name: "All words" })).toBeVisible();
   expect(await over()).toBeLessThanOrEqual(0);
 });
+
+test("parent view: report email settings are saved; a blank address falls back to the account email", async ({ page }) => {
+  await signIn(page, "family@example.com");
+  await page.click('.tabbar button[data-tab="settings"]');
+  await page.click('[data-tab-go="parent"]');
+  await page.fill("#pin", "2468"); await page.click("#pinGo");
+  await expect(page.getByRole("heading", { name: "Report emails" })).toBeVisible();
+  await expect(page.getByText("Leave blank to use family@example.com.")).toBeVisible();
+  await page.fill("#rpE", "not-an-email"); await page.click("#rpSave");
+  await expect(page.locator("#rpMsg")).toHaveText("Check the email address.");
+  await page.check("#rpW"); await page.fill("#rpE", "mom@example.com"); await page.selectOption("#rpL", "ko");
+  await page.click("#rpSave");
+  await expect(page.locator("#rpMsg")).toHaveText("Saved.");
+  let prof = (await rowsOf(page, "profiles")).find(p => p.user_id === "user-familyexamplecom");
+  expect(prof).toMatchObject({ weekly_report: true, daily_summary: false, report_email: "mom@example.com", report_lang: "ko" });
+  await page.fill("#rpE", ""); await page.click("#rpSave");
+  await expect(page.locator("#rpMsg")).toHaveText("Saved.");
+  prof = (await rowsOf(page, "profiles")).find(p => p.user_id === "user-familyexamplecom");
+  expect(prof.report_email).toBeNull();
+  await page.click("#rpTest");
+  await expect(page.locator("#rpMsg")).toHaveText(/Test report sent/);
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  expect(overflow).toBeLessThanOrEqual(0);
+});
