@@ -25,8 +25,10 @@ Story: built by a mom for her daughter "A" (never use the daughter's real name a
 
 ## Stack
 - `public/` static site, no build step. `index.html` = landing (EN / 한국어 / 中文), `app/index.html` = the app (all 350 words embedded as JSON).
+- Progress (Phase 1, 2026-11-28): append-only event log `public.learning_events`; word states are computed by `public/app/core.js` (one state machine, see `STATE_MACHINE.md`). Unit membership is frozen in `public/app/units.js`, word IDs in `content/word-ids.json` (append-only). The app also writes a computed copy into `public.progress` for rollback.
+- Tests: `npm test` (Node built-in runner, no dependencies). `BUGFIX.md` has the results.
 - `public/config.js` = runtime settings. Empty `supabaseUrl` => local demo mode (purchases simulated in localStorage).
-- Supabase: magic-link auth, tables `progress`, `entitlements`, `payments` (see `supabase/schema.sql`, RLS on).
+- Supabase: email link + 6-digit code auth, tables `learning_events`, `profiles`, `parent_links`, `progress` (legacy copy), `entitlements`, `payments` (migrations in `supabase/migrations/`, RLS on).
 - Supabase Edge Functions: `paddle-webhook` (verifies Paddle signature, grants/revokes access) and `guarantee` (44-day promise).
 - Paddle Billing (merchant of record): Paddle.js v2 overlay checkout, `customData.user_id` links the purchase to the Supabase user.
 
