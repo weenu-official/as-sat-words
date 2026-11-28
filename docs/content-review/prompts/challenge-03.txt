@@ -1,7 +1,7 @@
 You are writing original vocabulary study content for "A's SAT Words", a Digital SAT vocabulary app for US high school students. Parents pay for it, so quality matters.
 
 WORDS (word | part of speech)
-obstinate | verb
+obstinate | adj
 perpetuate | verb
 clandestine | adj
 reconcile | verb

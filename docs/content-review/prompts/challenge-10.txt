@@ -3,7 +3,7 @@ You are writing original vocabulary study content for "A's SAT Words", a Digital
 WORDS (word | part of speech)
 conjecture | noun
 eloquence | noun
-intangible | noun
+intangible | adj
 derision | noun
 stagnation | noun
 scarcity | noun
