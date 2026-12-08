@@ -14724,7 +14724,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "happening immediately, without delay"
+     "def": "happening immediately, without delay",
+     "synonyms": [
+      "immediate",
+      "instant"
+     ],
+     "antonyms": [
+      "delayed",
+      "protracted"
+     ]
     }
    ],
    "examples": [
@@ -14797,6 +14805,27 @@
     "zipf": 3.14,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "instans (Latin)",
+     "meaning": "standing near, pressing"
+    },
+    {
+     "part": "instare (Latin)",
+     "meaning": "to stand near"
+    }
+   ],
+   "context": {
+    "text": "When the switch was flipped, the stadium lights came on with an ______ response, reaching full brightness at the very moment the technician's finger left the button.",
+    "options": [
+     "instantaneous",
+     "intermittent",
+     "uneven",
+     "invisible"
+    ],
+    "answer": 0,
+    "why": "No gap between the click and the light means the response was immediate."
    }
   },
   {
@@ -14812,11 +14841,25 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to feel or show understanding for someone's feelings"
+     "def": "to feel or show understanding for someone's feelings",
+     "synonyms": [
+      "empathize",
+      "commiserate"
+     ],
+     "antonyms": []
     },
     {
      "pos": "verb",
-     "def": "to agree with or support an idea or cause"
+     "def": "to agree with or support an idea or cause",
+     "synonyms": [
+      "support",
+      "favor",
+      "endorse"
+     ],
+     "antonyms": [
+      "oppose",
+      "resist"
+     ]
     }
    ],
    "examples": [
@@ -14889,6 +14932,27 @@
     "zipf": 3.06,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "syn- (Greek)",
+     "meaning": "together"
+    },
+    {
+     "part": "pathos (Greek)",
+     "meaning": "feeling, suffering"
+    }
+   ],
+   "context": {
+    "text": "Although I have never lost a job myself, I can ______ with friends who have, because I remember how frightening the uncertainty was for my father when his company closed.",
+    "options": [
+     "compete",
+     "negotiate",
+     "sympathize",
+     "correspond"
+    ],
+    "answer": 2,
+    "why": "Remembering a parent's worry lets her share her friends' feelings."
    }
   },
   {
@@ -14904,11 +14968,29 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "playfully causing minor trouble"
+     "def": "playfully causing minor trouble",
+     "synonyms": [
+      "impish",
+      "naughty",
+      "roguish"
+     ],
+     "antonyms": [
+      "obedient",
+      "compliant"
+     ]
     },
     {
      "pos": "adj",
-     "def": "causing harm or damage, often on purpose"
+     "def": "causing harm or damage, often on purpose",
+     "synonyms": [
+      "malicious",
+      "destructive",
+      "spiteful"
+     ],
+     "antonyms": [
+      "harmless",
+      "benign"
+     ]
     }
    ],
    "examples": [
@@ -14981,6 +15063,27 @@
     "zipf": 3.15,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "meschief (Old French)",
+     "meaning": "misfortune, trouble"
+    },
+    {
+     "part": "-ous (Latin)",
+     "meaning": "full of"
+    }
+   ],
+   "context": {
+    "text": "The ______ twins hid their teacher's chalk, swapped the labels on the lunch boxes and giggled behind their hands whenever anyone noticed.",
+    "options": [
+     "restless",
+     "mischievous",
+     "clumsy",
+     "forgetful"
+    ],
+    "answer": 1,
+    "why": "Harmless pranks and giggling show playful troublemaking."
    }
   },
   {
@@ -14996,7 +15099,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "not good enough; not acceptable"
+     "def": "not good enough; not acceptable",
+     "synonyms": [
+      "inadequate",
+      "unacceptable"
+     ],
+     "antonyms": [
+      "satisfactory",
+      "acceptable"
+     ]
     }
    ],
    "examples": [
@@ -15069,6 +15180,31 @@
     "zipf": 3.05,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "satis (Latin)",
+     "meaning": "enough"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to do, to make"
+    }
+   ],
+   "context": {
+    "text": "The inspector checked the repair against the building code and marked it ______ because the pipe still leaked at two of its joints.",
+    "options": [
+     "expensive",
+     "temporary",
+     "unauthorized",
+     "unsatisfactory"
+    ],
+    "answer": 3,
+    "why": "A pipe that still leaks means the repair was not good enough."
    }
   },
   {
@@ -15084,7 +15220,14 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "corresponding in size or amount to something else"
+     "def": "corresponding in size or amount to something else",
+     "synonyms": [
+      "proportional",
+      "commensurate"
+     ],
+     "antonyms": [
+      "disproportionate"
+     ]
     }
    ],
    "examples": [
@@ -15157,6 +15300,27 @@
     "zipf": 3.04,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "proportio (Latin)",
+     "meaning": "relation, proportion"
+    },
+    {
+     "part": "portio (Latin)",
+     "meaning": "share, part"
+    }
+   ],
+   "context": {
+    "text": "Judges are expected to make sure that punishments are ______ to the crimes: a minor offense should not bring the same sentence as a serious one.",
+    "options": [
+     "identical",
+     "relevant",
+     "sensitive",
+     "proportionate"
+    ],
+    "answer": 3,
+    "why": "Sentences should match the size of the offense."
    }
   },
   {
@@ -15172,7 +15336,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "done without thinking, based on natural impulse"
+     "def": "done without thinking, based on natural impulse",
+     "synonyms": [
+      "intuitive",
+      "automatic",
+      "spontaneous"
+     ],
+     "antonyms": [
+      "deliberate",
+      "calculated"
+     ]
     }
    ],
    "examples": [
@@ -15245,6 +15418,23 @@
     "zipf": 3.04,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "instinctus (Latin)",
+     "meaning": "impulse, instigation"
+    }
+   ],
+   "context": {
+    "text": "When the ball flew toward his face, his ______ response was to duck, and it happened before he could decide anything.",
+    "options": [
+     "cautious",
+     "dramatic",
+     "instinctive",
+     "emotional"
+    ],
+    "answer": 2,
+    "why": "A response made before deciding anything comes from natural impulse."
    }
   },
   {
@@ -15260,7 +15450,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "anxious or fearful that something bad will happen"
+     "def": "anxious or fearful that something bad will happen",
+     "synonyms": [
+      "anxious",
+      "uneasy",
+      "fearful"
+     ],
+     "antonyms": [
+      "confident",
+      "unconcerned"
+     ]
     }
    ],
    "examples": [
@@ -15333,6 +15532,27 @@
     "zipf": 3.03,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ad- (Latin)",
+     "meaning": "to"
+    },
+    {
+     "part": "prehendere (Latin)",
+     "meaning": "to seize, to grasp"
+    }
+   ],
+   "context": {
+    "text": "On the night before her first public speech, Dana felt ______ about forgetting her lines and spent hours repeating the opening paragraph in front of the mirror.",
+    "options": [
+     "eager",
+     "skeptical",
+     "nostalgic",
+     "apprehensive"
+    ],
+    "answer": 3,
+    "why": "Worry about forgetting lines shows fear that something bad may happen."
    }
   },
   {
@@ -15348,7 +15568,14 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "too many to be counted"
+     "def": "too many to be counted",
+     "synonyms": [
+      "countless",
+      "uncountable"
+     ],
+     "antonyms": [
+      "few"
+     ]
     }
    ],
    "examples": [
@@ -15421,6 +15648,27 @@
     "zipf": 3.03,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "numerus (Latin)",
+     "meaning": "number"
+    }
+   ],
+   "context": {
+    "text": "The grains of sand along the world's beaches are so ______ that scientists can offer only rough estimates of their total.",
+    "options": [
+     "distant",
+     "innumerable",
+     "fragile",
+     "visible"
+    ],
+    "answer": 1,
+    "why": "Stars that cannot be listed one by one are too many to count."
    }
   },
   {
@@ -15436,7 +15684,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "impossible to understand"
+     "def": "impossible to understand",
+     "synonyms": [
+      "unintelligible",
+      "unfathomable"
+     ],
+     "antonyms": [
+      "understandable",
+      "intelligible"
+     ]
     }
    ],
    "examples": [
@@ -15509,6 +15765,27 @@
     "zipf": 3.17,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "comprehendere (Latin)",
+     "meaning": "to grasp, to seize"
+    }
+   ],
+   "context": {
+    "text": "The instructions for the new device were so ______ that even the engineers who had built it stared at the diagrams in bewilderment.",
+    "options": [
+     "repetitive",
+     "controversial",
+     "incomprehensible",
+     "confidential"
+    ],
+    "answer": 2,
+    "why": "If even the builders cannot work out the steps, the instructions cannot be understood."
    }
   },
   {
@@ -15524,7 +15801,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "continuing without pause or interruption"
+     "def": "continuing without pause or interruption",
+     "synonyms": [
+      "unceasing",
+      "constant"
+     ],
+     "antonyms": [
+      "intermittent",
+      "sporadic"
+     ]
     }
    ],
    "examples": [
@@ -15597,6 +15882,27 @@
     "zipf": 3.03,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "cessare (Latin)",
+     "meaning": "to stop, to cease"
+    }
+   ],
+   "context": {
+    "text": "Residents near the airport complained about the ______ noise of planes rattling their windows from dawn until well past midnight.",
+    "options": [
+     "incessant",
+     "distant",
+     "seasonal",
+     "unusual"
+    ],
+    "answer": 0,
+    "why": "Noise that never stops for even an hour is continuous."
    }
   },
   {

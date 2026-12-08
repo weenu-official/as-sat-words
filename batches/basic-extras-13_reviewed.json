@@ -1,0 +1,382 @@
+[
+ {
+  "id": "instantaneous",
+  "senses": [
+   {
+    "synonyms": [
+     "immediate",
+     "instant"
+    ],
+    "antonyms": [
+     "delayed",
+     "protracted"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "instans (Latin)",
+    "meaning": "standing near, pressing"
+   },
+   {
+    "part": "instare (Latin)",
+    "meaning": "to stand near"
+   }
+  ],
+  "context": {
+   "text": "When the switch was flipped, the stadium lights came on with an ______ response, reaching full brightness at the very moment the technician's finger left the button.",
+   "options": [
+    "instantaneous",
+    "intermittent",
+    "uneven",
+    "invisible"
+   ],
+   "answer": 0,
+   "why": "No gap between the click and the light means the response was immediate."
+  }
+ },
+ {
+  "id": "sympathize",
+  "senses": [
+   {
+    "synonyms": [
+     "empathize",
+     "commiserate"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "support",
+     "favor",
+     "endorse"
+    ],
+    "antonyms": [
+     "oppose",
+     "resist"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "syn- (Greek)",
+    "meaning": "together"
+   },
+   {
+    "part": "pathos (Greek)",
+    "meaning": "feeling, suffering"
+   }
+  ],
+  "context": {
+   "text": "Although I have never lost a job myself, I can ______ with friends who have, because I remember how frightening the uncertainty was for my father when his company closed.",
+   "options": [
+    "compete",
+    "negotiate",
+    "sympathize",
+    "correspond"
+   ],
+   "answer": 2,
+   "why": "Remembering a parent's worry lets her share her friends' feelings."
+  }
+ },
+ {
+  "id": "mischievous",
+  "senses": [
+   {
+    "synonyms": [
+     "impish",
+     "naughty",
+     "roguish"
+    ],
+    "antonyms": [
+     "obedient",
+     "compliant"
+    ]
+   },
+   {
+    "synonyms": [
+     "malicious",
+     "destructive",
+     "spiteful"
+    ],
+    "antonyms": [
+     "harmless",
+     "benign"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "meschief (Old French)",
+    "meaning": "misfortune, trouble"
+   },
+   {
+    "part": "-ous (Latin)",
+    "meaning": "full of"
+   }
+  ],
+  "context": {
+   "text": "The ______ twins hid their teacher's chalk, swapped the labels on the lunch boxes and giggled behind their hands whenever anyone noticed.",
+   "options": [
+    "restless",
+    "mischievous",
+    "clumsy",
+    "forgetful"
+   ],
+   "answer": 1,
+   "why": "Harmless pranks and giggling show playful troublemaking."
+  }
+ },
+ {
+  "id": "unsatisfactory",
+  "senses": [
+   {
+    "synonyms": [
+     "inadequate",
+     "unacceptable"
+    ],
+    "antonyms": [
+     "satisfactory",
+     "acceptable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "un- (Old English)",
+    "meaning": "not"
+   },
+   {
+    "part": "satis (Latin)",
+    "meaning": "enough"
+   },
+   {
+    "part": "facere (Latin)",
+    "meaning": "to do, to make"
+   }
+  ],
+  "context": {
+   "text": "The inspector checked the repair against the building code and marked it ______ because the pipe still leaked at two of its joints.",
+   "options": [
+    "expensive",
+    "temporary",
+    "unauthorized",
+    "unsatisfactory"
+   ],
+   "answer": 3,
+   "why": "A pipe that still leaks means the repair was not good enough."
+  }
+ },
+ {
+  "id": "proportionate",
+  "senses": [
+   {
+    "synonyms": [
+     "proportional",
+     "commensurate"
+    ],
+    "antonyms": [
+     "disproportionate"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "proportio (Latin)",
+    "meaning": "relation, proportion"
+   },
+   {
+    "part": "portio (Latin)",
+    "meaning": "share, part"
+   }
+  ],
+  "context": {
+   "text": "Judges are expected to make sure that punishments are ______ to the crimes: a minor offense should not bring the same sentence as a serious one.",
+   "options": [
+    "identical",
+    "relevant",
+    "sensitive",
+    "proportionate"
+   ],
+   "answer": 3,
+   "why": "Sentences should match the size of the offense."
+  }
+ },
+ {
+  "id": "instinctive",
+  "senses": [
+   {
+    "synonyms": [
+     "intuitive",
+     "automatic",
+     "spontaneous"
+    ],
+    "antonyms": [
+     "deliberate",
+     "calculated"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "instinctus (Latin)",
+    "meaning": "impulse, instigation"
+   }
+  ],
+  "context": {
+   "text": "When the ball flew toward his face, his ______ response was to duck, and it happened before he could decide anything.",
+   "options": [
+    "cautious",
+    "dramatic",
+    "instinctive",
+    "emotional"
+   ],
+   "answer": 2,
+   "why": "A response made before deciding anything comes from natural impulse."
+  }
+ },
+ {
+  "id": "apprehensive",
+  "senses": [
+   {
+    "synonyms": [
+     "anxious",
+     "uneasy",
+     "fearful"
+    ],
+    "antonyms": [
+     "confident",
+     "unconcerned"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "ad- (Latin)",
+    "meaning": "to"
+   },
+   {
+    "part": "prehendere (Latin)",
+    "meaning": "to seize, to grasp"
+   }
+  ],
+  "context": {
+   "text": "On the night before her first public speech, Dana felt ______ about forgetting her lines and spent hours repeating the opening paragraph in front of the mirror.",
+   "options": [
+    "eager",
+    "skeptical",
+    "nostalgic",
+    "apprehensive"
+   ],
+   "answer": 3,
+   "why": "Worry about forgetting lines shows fear that something bad may happen."
+  }
+ },
+ {
+  "id": "innumerable",
+  "senses": [
+   {
+    "synonyms": [
+     "countless",
+     "uncountable"
+    ],
+    "antonyms": [
+     "few"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "numerus (Latin)",
+    "meaning": "number"
+   }
+  ],
+  "context": {
+   "text": "The grains of sand along the world's beaches are so ______ that scientists can offer only rough estimates of their total.",
+   "options": [
+    "distant",
+    "innumerable",
+    "fragile",
+    "visible"
+   ],
+   "answer": 1,
+   "why": "Stars that cannot be listed one by one are too many to count."
+  }
+ },
+ {
+  "id": "incomprehensible",
+  "senses": [
+   {
+    "synonyms": [
+     "unintelligible",
+     "unfathomable"
+    ],
+    "antonyms": [
+     "understandable",
+     "intelligible"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "comprehendere (Latin)",
+    "meaning": "to grasp, to seize"
+   }
+  ],
+  "context": {
+   "text": "The instructions for the new device were so ______ that even the engineers who had built it stared at the diagrams in bewilderment.",
+   "options": [
+    "repetitive",
+    "controversial",
+    "incomprehensible",
+    "confidential"
+   ],
+   "answer": 2,
+   "why": "If even the builders cannot work out the steps, the instructions cannot be understood."
+  }
+ },
+ {
+  "id": "incessant",
+  "senses": [
+   {
+    "synonyms": [
+     "unceasing",
+     "constant"
+    ],
+    "antonyms": [
+     "intermittent",
+     "sporadic"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "cessare (Latin)",
+    "meaning": "to stop, to cease"
+   }
+  ],
+  "context": {
+   "text": "Residents near the airport complained about the ______ noise of planes rattling their windows from dawn until well past midnight.",
+   "options": [
+    "incessant",
+    "distant",
+    "seasonal",
+    "unusual"
+   ],
+   "answer": 0,
+   "why": "Noise that never stops for even an hour is continuous."
+  }
+ }
+]
