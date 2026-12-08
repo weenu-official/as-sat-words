@@ -11062,7 +11062,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "of little importance or value"
+     "def": "of little importance or value",
+     "synonyms": [
+      "minor",
+      "petty",
+      "insignificant"
+     ],
+     "antonyms": [
+      "important",
+      "significant",
+      "crucial"
+     ]
     }
    ],
    "examples": [
@@ -11135,6 +11145,27 @@
     "zipf": 3.66,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "trivialis (Latin)",
+     "meaning": "commonplace, ordinary"
+    },
+    {
+     "part": "trivium (Latin)",
+     "meaning": "crossroads, public place"
+    }
+   ],
+   "context": {
+    "text": "Though the committee spent an hour arguing over the font on the invitation, the choice was ______ compared with the budget problems threatening the entire event.",
+    "options": [
+     "technical",
+     "costly",
+     "trivial",
+     "controversial"
+    ],
+    "answer": 2,
+    "why": "Compared with serious budget problems, the font choice matters very little."
    }
   },
   {
@@ -11150,7 +11181,15 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "the state of relying on someone or something"
+     "def": "the state of relying on someone or something",
+     "synonyms": [
+      "reliance",
+      "dependency"
+     ],
+     "antonyms": [
+      "independence",
+      "autonomy"
+     ]
     }
    ],
    "examples": [
@@ -11223,6 +11262,27 @@
     "zipf": 3.66,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "de- (Latin)",
+     "meaning": "down"
+    },
+    {
+     "part": "pendere (Latin)",
+     "meaning": "to hang"
+    }
+   ],
+   "context": {
+    "text": "Economists warned that the island's heavy ______ on a single crop left its economy vulnerable whenever the harvest failed or world prices dropped.",
+    "options": [
+     "dependence",
+     "pressure",
+     "burden",
+     "demand"
+    ],
+    "answer": 0,
+    "why": "Vulnerability to one crop's failure shows the economy relied on it."
    }
   },
   {
@@ -11238,11 +11298,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "suggested but not directly stated"
+     "def": "suggested but not directly stated",
+     "synonyms": [
+      "implied",
+      "tacit",
+      "unspoken"
+     ],
+     "antonyms": [
+      "explicit",
+      "stated",
+      "expressed"
+     ]
     },
     {
      "pos": "adj",
-     "def": "complete and unquestioning"
+     "def": "complete and unquestioning",
+     "synonyms": [
+      "unreserved",
+      "unconditional",
+      "absolute"
+     ],
+     "antonyms": [
+      "conditional",
+      "qualified"
+     ]
     }
    ],
    "examples": [
@@ -11315,6 +11394,27 @@
     "zipf": 3.45,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "implicare (Latin)",
+     "meaning": "to enfold, to involve"
+    },
+    {
+     "part": "plicare (Latin)",
+     "meaning": "to fold"
+    }
+   ],
+   "context": {
+    "text": "Although the manager never criticized anyone aloud, the way she reassigned the project made her disappointment ______, and the team understood the message immediately.",
+    "options": [
+     "unexpected",
+     "justified",
+     "excessive",
+     "implicit"
+    ],
+    "answer": 3,
+    "why": "The message was understood without being stated, so it was implied."
    }
   },
   {
@@ -11330,11 +11430,23 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to help opposing sides reach an agreement"
+     "def": "to help opposing sides reach an agreement",
+     "synonyms": [
+      "intercede",
+      "conciliate",
+      "reconcile"
+     ],
+     "antonyms": []
     },
     {
      "pos": "verb",
-     "def": "to connect or bring about an effect indirectly"
+     "def": "to connect or bring about an effect indirectly",
+     "synonyms": [
+      "transmit",
+      "convey",
+      "channel"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -11407,6 +11519,27 @@
     "zipf": 3.13,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "mediare (Latin)",
+     "meaning": "to be in the middle"
+    },
+    {
+     "part": "medius (Latin)",
+     "meaning": "middle"
+    }
+   ],
+   "context": {
+    "text": "When the two neighbors could no longer speak without shouting, the town council asked a retired judge to ______ the dispute, hoping both sides could agree on where the boundary should run.",
+    "options": [
+     "investigate",
+     "mediate",
+     "publicize",
+     "postpone"
+    ],
+    "answer": 1,
+    "why": "A neutral judge helping both sides reach agreement is mediating."
    }
   },
   {
@@ -11422,11 +11555,30 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "the beginning of a process or action"
+     "def": "the beginning of a process or action",
+     "synonyms": [
+      "start",
+      "launch",
+      "commencement"
+     ],
+     "antonyms": [
+      "conclusion",
+      "completion",
+      "termination"
+     ]
     },
     {
      "pos": "noun",
-     "def": "formal admission into a group, often with a ceremony"
+     "def": "formal admission into a group, often with a ceremony",
+     "synonyms": [
+      "induction",
+      "admission",
+      "enrollment"
+     ],
+     "antonyms": [
+      "expulsion",
+      "exclusion"
+     ]
     }
    ],
    "examples": [
@@ -11499,6 +11651,27 @@
     "zipf": 3.52,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "initium (Latin)",
+     "meaning": "beginning"
+    },
+    {
+     "part": "initiare (Latin)",
+     "meaning": "to begin, to admit"
+    }
+   ],
+   "context": {
+    "text": "Before her ______ into the society, Mara had to memorize a long pledge and keep the date secret from her friends.",
+    "options": [
+     "initiation",
+     "election",
+     "promotion",
+     "retirement"
+    ],
+    "answer": 0,
+    "why": "Memorizing a pledge before joining marks formal admission to a group."
    }
   },
   {
@@ -11515,11 +11688,27 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to support or strengthen an argument or position"
+     "def": "to support or strengthen an argument or position",
+     "synonyms": [
+      "bolster",
+      "reinforce",
+      "substantiate"
+     ],
+     "antonyms": [
+      "undermine",
+      "weaken",
+      "erode"
+     ]
     },
     {
      "pos": "noun",
-     "def": "a structure built against a wall to support it"
+     "def": "a structure built against a wall to support it",
+     "synonyms": [
+      "support",
+      "brace",
+      "abutment"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -11592,6 +11781,23 @@
     "zipf": 2.67,
     "satSignal": "WIC answer key",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "bouter (Old French)",
+     "meaning": "to push, to thrust"
+    }
+   ],
+   "context": {
+    "text": "To ______ her claim that the lake was shrinking, the researcher presented twenty years of satellite measurements showing a steady drop in water level.",
+    "options": [
+     "qualify",
+     "introduce",
+     "buttress",
+     "revise"
+    ],
+    "answer": 2,
+    "why": "Presenting measurements gives evidence that strengthens her claim."
    }
   },
   {
@@ -11607,7 +11813,16 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "strong love, loyalty, or commitment"
+     "def": "strong love, loyalty, or commitment",
+     "synonyms": [
+      "dedication",
+      "loyalty",
+      "commitment"
+     ],
+     "antonyms": [
+      "indifference",
+      "disloyalty"
+     ]
     }
    ],
    "examples": [
@@ -11680,6 +11895,27 @@
     "zipf": 3.73,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "devotio (Latin)",
+     "meaning": "consecration, loyalty"
+    },
+    {
+     "part": "devovere (Latin)",
+     "meaning": "to vow, to dedicate"
+    }
+   ],
+   "context": {
+    "text": "Neighbors were moved by the old gardener's ______ to the community park; for forty years he planted, watered and weeded it every morning without pay.",
+    "options": [
+     "obligation",
+     "introduction",
+     "access",
+     "devotion"
+    ],
+    "answer": 3,
+    "why": "Decades of unpaid daily work show deep loyalty and commitment."
    }
   },
   {
@@ -11695,7 +11931,16 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to grow strongly and healthily; to succeed"
+     "def": "to grow strongly and healthily; to succeed",
+     "synonyms": [
+      "flourish",
+      "prosper",
+      "boom"
+     ],
+     "antonyms": [
+      "wither",
+      "decline"
+     ]
     }
    ],
    "examples": [
@@ -11768,6 +12013,23 @@
     "zipf": 3.73,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "thrifask (Old Norse)",
+     "meaning": "to thrive; literally, to get hold of oneself"
+    }
+   ],
+   "context": {
+    "text": "Although few experts expected the small bookstore to survive, it continued to ______ for decades, expanding twice and eventually opening a second branch.",
+    "options": [
+     "relocate",
+     "thrive",
+     "downsize",
+     "experiment"
+    ],
+    "answer": 1,
+    "why": "Expanding and opening a branch shows the store grew and succeeded."
    }
   },
   {
@@ -11783,11 +12045,23 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to give orders with authority"
+     "def": "to give orders with authority",
+     "synonyms": [
+      "command",
+      "order",
+      "decree"
+     ],
+     "antonyms": []
     },
     {
      "pos": "verb",
-     "def": "to control or determine something"
+     "def": "to control or determine something",
+     "synonyms": [
+      "determine",
+      "govern",
+      "control"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -11860,6 +12134,27 @@
     "zipf": 3.58,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "dictare (Latin)",
+     "meaning": "to say often, to prescribe"
+    },
+    {
+     "part": "dicere (Latin)",
+     "meaning": "to say"
+    }
+   ],
+   "context": {
+    "text": "In coastal towns, the tides often ______ when fishing boats can leave the harbor, since the boats cannot cross the shallow channel at low water.",
+    "options": [
+     "reflect",
+     "complicate",
+     "dictate",
+     "accelerate"
+    ],
+    "answer": 2,
+    "why": "Tide level controls the timing of departures because the channel is too shallow at low water."
    }
   },
   {
@@ -11875,11 +12170,29 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to state firmly and publicly that something is true"
+     "def": "to state firmly and publicly that something is true",
+     "synonyms": [
+      "declare",
+      "assert",
+      "maintain"
+     ],
+     "antonyms": [
+      "deny",
+      "disavow"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to support or confirm"
+     "def": "to support or confirm",
+     "synonyms": [
+      "confirm",
+      "corroborate",
+      "uphold"
+     ],
+     "antonyms": [
+      "reject",
+      "negate"
+     ]
     }
    ],
    "examples": [
@@ -11952,6 +12265,27 @@
     "zipf": 3.2,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "ad- (Latin)",
+     "meaning": "to"
+    },
+    {
+     "part": "firmare (Latin)",
+     "meaning": "to make firm"
+    }
+   ],
+   "context": {
+    "text": "At the hearing, the mayor rose to ______ that the new bridge project would continue despite rumors of budget cuts.",
+    "options": [
+     "affirm",
+     "concede",
+     "predict",
+     "lament"
+    ],
+    "answer": 0,
+    "why": "Standing to state firmly that the project continues is affirming."
    }
   },
   {
