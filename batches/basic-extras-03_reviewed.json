@@ -1,0 +1,427 @@
+[
+ {
+  "id": "elaborate",
+  "senses": [
+   {
+    "synonyms": [
+     "intricate",
+     "complex",
+     "detailed"
+    ],
+    "antonyms": [
+     "simple",
+     "plain",
+     "basic"
+    ]
+   },
+   {
+    "synonyms": [
+     "expand",
+     "develop",
+     "amplify"
+    ],
+    "antonyms": [
+     "summarize",
+     "condense"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "elaborare (Latin)",
+    "meaning": "to work out with care"
+   },
+   {
+    "part": "laborare (Latin)",
+    "meaning": "to work, to toil"
+   }
+  ],
+  "context": {
+   "text": "The wedding invitations were so ______ that each one required six full hours of careful hand painting, gold edging, and a custom envelope lined with silk.",
+   "options": [
+    "elaborate",
+    "personalized",
+    "expensive",
+    "delicate"
+   ],
+   "answer": 0,
+   "why": "Hours of painting, gold edging, and a silk-lined envelope show a complex, carefully planned design."
+  }
+ },
+ {
+  "id": "inaccessible",
+  "senses": [
+   {
+    "synonyms": [
+     "unreachable",
+     "impassable",
+     "unapproachable"
+    ],
+    "antonyms": [
+     "accessible",
+     "reachable",
+     "approachable"
+    ]
+   },
+   {
+    "synonyms": [
+     "incomprehensible",
+     "obscure",
+     "unobtainable"
+    ],
+    "antonyms": [
+     "clear",
+     "understandable",
+     "obtainable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "accedere (Latin)",
+    "meaning": "to approach, to come to"
+   }
+  ],
+  "context": {
+   "text": "After the heavy overnight snowstorm, the small mountain village remained ______ for three days, because every road was buried and no rescue vehicle could get through.",
+   "options": [
+    "deserted",
+    "peaceful",
+    "unfamiliar",
+    "inaccessible"
+   ],
+   "answer": 3,
+   "why": "Buried roads and blocked vehicles mean the village could not be reached."
+  }
+ },
+ {
+  "id": "vigorous",
+  "senses": [
+   {
+    "synonyms": [
+     "energetic",
+     "dynamic",
+     "forceful"
+    ],
+    "antonyms": [
+     "feeble",
+     "lethargic",
+     "inactive"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "vigor (Latin)",
+    "meaning": "liveliness, force"
+   },
+   {
+    "part": "vigere (Latin)",
+    "meaning": "to be strong, to thrive"
+   }
+  ],
+  "context": {
+   "text": "Every morning, Mr. Haddad took a ______ walk up the steep hill near his home, striding quickly and never stopping to rest, and he reached the top with his heart pounding and his face flushed.",
+   "options": [
+    "leisurely",
+    "vigorous",
+    "shaded",
+    "solitary"
+   ],
+   "answer": 1,
+   "why": "Striding quickly up a steep hill without resting shows strong, energetic effort."
+  }
+ },
+ {
+  "id": "communicative",
+  "senses": [
+   {
+    "synonyms": [
+     "forthcoming",
+     "open",
+     "conversational"
+    ],
+    "antonyms": [
+     "uncommunicative",
+     "reticent",
+     "secretive"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "communicare (Latin)",
+    "meaning": "to share, to make common"
+   },
+   {
+    "part": "communis (Latin)",
+    "meaning": "common, shared"
+   }
+  ],
+  "context": {
+   "text": "Although the new student was shy at first, she became ______ after a few weeks, readily answering questions and telling her classmates about her family and hobbies.",
+   "options": [
+    "confident",
+    "cooperative",
+    "communicative",
+    "observant"
+   ],
+   "answer": 2,
+   "why": "Readily answering questions and sharing about her family shows she became willing to talk."
+  }
+ },
+ {
+  "id": "depict",
+  "senses": [
+   {
+    "synonyms": [
+     "portray",
+     "illustrate",
+     "represent"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "depingere (Latin)",
+    "meaning": "to paint, to portray"
+   },
+   {
+    "part": "pingere (Latin)",
+    "meaning": "to paint"
+   }
+  ],
+  "context": {
+   "text": "Medieval stained-glass windows often ______ scenes from the Bible in colored glass, allowing worshippers to see the stories in vivid pictures while they sat quietly inside the church.",
+   "options": [
+    "depict",
+    "erase",
+    "measure",
+    "praise"
+   ],
+   "answer": 0,
+   "why": "Showing Bible scenes in colored glass lets people who cannot read follow the stories."
+  }
+ },
+ {
+  "id": "speculate",
+  "senses": [
+   {
+    "synonyms": [
+     "guess",
+     "conjecture",
+     "surmise"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "gamble",
+     "wager",
+     "venture"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "speculari (Latin)",
+    "meaning": "to spy out, to observe"
+   },
+   {
+    "part": "specula (Latin)",
+    "meaning": "watchtower, lookout"
+   }
+  ],
+  "context": {
+   "text": "Without any official report from the investigators, the neighbors could only ______ about why the old brick factory had suddenly closed, though none of their theories had been confirmed by anyone familiar with its finances.",
+   "options": [
+    "argue",
+    "investigate",
+    "recall",
+    "speculate"
+   ],
+   "answer": 3,
+   "why": "With no official report, offering one rumor after another is guessing without firm evidence."
+  }
+ },
+ {
+  "id": "accumulate",
+  "senses": [
+   {
+    "synonyms": [
+     "gather",
+     "amass",
+     "aggregate"
+    ],
+    "antonyms": [
+     "disperse",
+     "dwindle",
+     "deplete"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "accumulare (Latin)",
+    "meaning": "to heap up"
+   },
+   {
+    "part": "cumulus (Latin)",
+    "meaning": "heap, pile"
+   }
+  ],
+  "context": {
+   "text": "Over many years, thin layers of sediment slowly ______ at the bottom of the lake, eventually forming a thick bed of mud that scientists can study.",
+   "options": [
+    "harden",
+    "accumulate",
+    "erode",
+    "vanish"
+   ],
+   "answer": 1,
+   "why": "Thin layers building up over many years end in a thick bed of mud."
+  }
+ },
+ {
+  "id": "consequential",
+  "senses": [
+   {
+    "synonyms": [
+     "significant",
+     "momentous",
+     "weighty"
+    ],
+    "antonyms": [
+     "trivial",
+     "insignificant",
+     "negligible"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "consequi (Latin)",
+    "meaning": "to follow, to result"
+   },
+   {
+    "part": "sequi (Latin)",
+    "meaning": "to follow"
+   }
+  ],
+  "context": {
+   "text": "Though the vote on the town budget seemed routine and drew only a handful of residents, it proved highly ______, because it set the school funding that determined staffing and programs for the next ten years.",
+   "options": [
+    "procedural",
+    "ceremonial",
+    "consequential",
+    "temporary"
+   ],
+   "answer": 2,
+   "why": "Changing the budget and shaping decisions for years shows the vote had large effects."
+  }
+ },
+ {
+  "id": "assert",
+  "senses": [
+   {
+    "synonyms": [
+     "declare",
+     "maintain",
+     "avow"
+    ],
+    "antonyms": [
+     "deny",
+     "disavow",
+     "repudiate"
+    ]
+   },
+   {
+    "synonyms": [
+     "claim",
+     "exercise",
+     "press"
+    ],
+    "antonyms": [
+     "yield",
+     "submit",
+     "defer"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "asserere (Latin)",
+    "meaning": "to claim, to declare"
+   },
+   {
+    "part": "serere (Latin)",
+    "meaning": "to join, to link"
+   }
+  ],
+  "context": {
+   "text": "When the committee kept interrupting her during the long meeting, Dana calmly decided to ______ that her research was correct and offered the data to prove it to everyone in the room.",
+   "options": [
+    "assert",
+    "regret",
+    "pretend",
+    "forget"
+   ],
+   "answer": 0,
+   "why": "Offering data to prove her research shows she stated confidently that it was true."
+  }
+ },
+ {
+  "id": "abstraction",
+  "senses": [
+   {
+    "synonyms": [
+     "concept",
+     "notion",
+     "idea"
+    ],
+    "antonyms": [
+     "concreteness",
+     "particularity"
+    ]
+   },
+   {
+    "synonyms": [
+     "absorption",
+     "daydream",
+     "reverie"
+    ],
+    "antonyms": [
+     "attentiveness",
+     "awareness"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "abstrahere (Latin)",
+    "meaning": "to draw away, to pull off"
+   },
+   {
+    "part": "trahere (Latin)",
+    "meaning": "to pull, to draw"
+   }
+  ],
+  "context": {
+   "text": "Philosophers often discuss justice as an ______ in their books, while a judge deals with real people and a specific case in a courtroom every single day.",
+   "options": [
+    "observation",
+    "object",
+    "exception",
+    "abstraction"
+   ],
+   "answer": 3,
+   "why": "Justice in books is a general idea, unlike a specific case with real people."
+  }
+ }
+]

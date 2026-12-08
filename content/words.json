@@ -2452,11 +2452,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "detailed, complex, and carefully planned"
+     "def": "detailed, complex, and carefully planned",
+     "synonyms": [
+      "intricate",
+      "complex",
+      "detailed"
+     ],
+     "antonyms": [
+      "simple",
+      "plain",
+      "basic"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to explain in more detail; to develop further"
+     "def": "to explain in more detail; to develop further",
+     "synonyms": [
+      "expand",
+      "develop",
+      "amplify"
+     ],
+     "antonyms": [
+      "summarize",
+      "condense"
+     ]
     }
    ],
    "examples": [
@@ -2529,6 +2548,27 @@
     "zipf": 4.06,
     "satSignal": "Other RW text",
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "elaborare (Latin)",
+     "meaning": "to work out with care"
+    },
+    {
+     "part": "laborare (Latin)",
+     "meaning": "to work, to toil"
+    }
+   ],
+   "context": {
+    "text": "The wedding invitations were so ______ that each one required six full hours of careful hand painting, gold edging, and a custom envelope lined with silk.",
+    "options": [
+     "elaborate",
+     "personalized",
+     "expensive",
+     "delicate"
+    ],
+    "answer": 0,
+    "why": "Hours of painting, gold edging, and a silk-lined envelope show a complex, carefully planned design."
    }
   },
   {
@@ -2544,11 +2584,31 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "impossible or very difficult to reach or enter"
+     "def": "impossible or very difficult to reach or enter",
+     "synonyms": [
+      "unreachable",
+      "impassable",
+      "unapproachable"
+     ],
+     "antonyms": [
+      "accessible",
+      "reachable",
+      "approachable"
+     ]
     },
     {
      "pos": "adj",
-     "def": "difficult to understand or obtain"
+     "def": "difficult to understand or obtain",
+     "synonyms": [
+      "incomprehensible",
+      "obscure",
+      "unobtainable"
+     ],
+     "antonyms": [
+      "clear",
+      "understandable",
+      "obtainable"
+     ]
     }
    ],
    "examples": [
@@ -2621,6 +2681,27 @@
     "zipf": 3.3,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "accedere (Latin)",
+     "meaning": "to approach, to come to"
+    }
+   ],
+   "context": {
+    "text": "After the heavy overnight snowstorm, the small mountain village remained ______ for three days, because every road was buried and no rescue vehicle could get through.",
+    "options": [
+     "deserted",
+     "peaceful",
+     "unfamiliar",
+     "inaccessible"
+    ],
+    "answer": 3,
+    "why": "Buried roads and blocked vehicles mean the village could not be reached."
    }
   },
   {
@@ -2636,7 +2717,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "strong, energetic, and forceful"
+     "def": "strong, energetic, and forceful",
+     "synonyms": [
+      "energetic",
+      "dynamic",
+      "forceful"
+     ],
+     "antonyms": [
+      "feeble",
+      "lethargic",
+      "inactive"
+     ]
     }
    ],
    "examples": [
@@ -2709,6 +2800,27 @@
     "zipf": 3.46,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "vigor (Latin)",
+     "meaning": "liveliness, force"
+    },
+    {
+     "part": "vigere (Latin)",
+     "meaning": "to be strong, to thrive"
+    }
+   ],
+   "context": {
+    "text": "Every morning, Mr. Haddad took a ______ walk up the steep hill near his home, striding quickly and never stopping to rest, and he reached the top with his heart pounding and his face flushed.",
+    "options": [
+     "leisurely",
+     "vigorous",
+     "shaded",
+     "solitary"
+    ],
+    "answer": 1,
+    "why": "Striding quickly up a steep hill without resting shows strong, energetic effort."
    }
   },
   {
@@ -2724,7 +2836,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "willing or able to share information and talk openly"
+     "def": "willing or able to share information and talk openly",
+     "synonyms": [
+      "forthcoming",
+      "open",
+      "conversational"
+     ],
+     "antonyms": [
+      "uncommunicative",
+      "reticent",
+      "secretive"
+     ]
     }
    ],
    "examples": [
@@ -2797,6 +2919,27 @@
     "zipf": 2.94,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "communicare (Latin)",
+     "meaning": "to share, to make common"
+    },
+    {
+     "part": "communis (Latin)",
+     "meaning": "common, shared"
+    }
+   ],
+   "context": {
+    "text": "Although the new student was shy at first, she became ______ after a few weeks, readily answering questions and telling her classmates about her family and hobbies.",
+    "options": [
+     "confident",
+     "cooperative",
+     "communicative",
+     "observant"
+    ],
+    "answer": 2,
+    "why": "Readily answering questions and sharing about her family shows she became willing to talk."
    }
   },
   {
@@ -2812,7 +2955,13 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to represent or show in a picture, story, or description"
+     "def": "to represent or show in a picture, story, or description",
+     "synonyms": [
+      "portray",
+      "illustrate",
+      "represent"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -2885,6 +3034,27 @@
     "zipf": 3.41,
     "satSignal": "Other RW text",
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "depingere (Latin)",
+     "meaning": "to paint, to portray"
+    },
+    {
+     "part": "pingere (Latin)",
+     "meaning": "to paint"
+    }
+   ],
+   "context": {
+    "text": "Medieval stained-glass windows often ______ scenes from the Bible in colored glass, allowing worshippers to see the stories in vivid pictures while they sat quietly inside the church.",
+    "options": [
+     "depict",
+     "erase",
+     "measure",
+     "praise"
+    ],
+    "answer": 0,
+    "why": "Showing Bible scenes in colored glass lets people who cannot read follow the stories."
    }
   },
   {
@@ -2900,11 +3070,23 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to form a theory or guess without firm evidence"
+     "def": "to form a theory or guess without firm evidence",
+     "synonyms": [
+      "guess",
+      "conjecture",
+      "surmise"
+     ],
+     "antonyms": []
     },
     {
      "pos": "verb",
-     "def": "to invest in something risky in the hope of making a large profit"
+     "def": "to invest in something risky in the hope of making a large profit",
+     "synonyms": [
+      "gamble",
+      "wager",
+      "venture"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -2977,6 +3159,27 @@
     "zipf": 3.48,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "speculari (Latin)",
+     "meaning": "to spy out, to observe"
+    },
+    {
+     "part": "specula (Latin)",
+     "meaning": "watchtower, lookout"
+    }
+   ],
+   "context": {
+    "text": "Without any official report from the investigators, the neighbors could only ______ about why the old brick factory had suddenly closed, though none of their theories had been confirmed by anyone familiar with its finances.",
+    "options": [
+     "argue",
+     "investigate",
+     "recall",
+     "speculate"
+    ],
+    "answer": 3,
+    "why": "With no official report, offering one rumor after another is guessing without firm evidence."
    }
   },
   {
@@ -2992,7 +3195,17 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to gradually gather or increase in amount over time"
+     "def": "to gradually gather or increase in amount over time",
+     "synonyms": [
+      "gather",
+      "amass",
+      "aggregate"
+     ],
+     "antonyms": [
+      "disperse",
+      "dwindle",
+      "deplete"
+     ]
     }
    ],
    "examples": [
@@ -3065,6 +3278,27 @@
     "zipf": 3.48,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "accumulare (Latin)",
+     "meaning": "to heap up"
+    },
+    {
+     "part": "cumulus (Latin)",
+     "meaning": "heap, pile"
+    }
+   ],
+   "context": {
+    "text": "Over many years, thin layers of sediment slowly ______ at the bottom of the lake, eventually forming a thick bed of mud that scientists can study.",
+    "options": [
+     "harden",
+     "accumulate",
+     "erode",
+     "vanish"
+    ],
+    "answer": 1,
+    "why": "Thin layers building up over many years end in a thick bed of mud."
    }
   },
   {
@@ -3080,7 +3314,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "important because it has significant results or effects"
+     "def": "important because it has significant results or effects",
+     "synonyms": [
+      "significant",
+      "momentous",
+      "weighty"
+     ],
+     "antonyms": [
+      "trivial",
+      "insignificant",
+      "negligible"
+     ]
     }
    ],
    "examples": [
@@ -3153,6 +3397,27 @@
     "zipf": 3.03,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "consequi (Latin)",
+     "meaning": "to follow, to result"
+    },
+    {
+     "part": "sequi (Latin)",
+     "meaning": "to follow"
+    }
+   ],
+   "context": {
+    "text": "Though the vote on the town budget seemed routine and drew only a handful of residents, it proved highly ______, because it set the school funding that determined staffing and programs for the next ten years.",
+    "options": [
+     "procedural",
+     "ceremonial",
+     "consequential",
+     "temporary"
+    ],
+    "answer": 2,
+    "why": "Changing the budget and shaping decisions for years shows the vote had large effects."
    }
   },
   {
@@ -3168,11 +3433,31 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to state firmly and confidently that something is true"
+     "def": "to state firmly and confidently that something is true",
+     "synonyms": [
+      "declare",
+      "maintain",
+      "avow"
+     ],
+     "antonyms": [
+      "deny",
+      "disavow",
+      "repudiate"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to act forcefully to establish one's rights, authority, or identity"
+     "def": "to act forcefully to establish one's rights, authority, or identity",
+     "synonyms": [
+      "claim",
+      "exercise",
+      "press"
+     ],
+     "antonyms": [
+      "yield",
+      "submit",
+      "defer"
+     ]
     }
    ],
    "examples": [
@@ -3245,6 +3530,27 @@
     "zipf": 3.62,
     "satSignal": "Other RW text",
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "asserere (Latin)",
+     "meaning": "to claim, to declare"
+    },
+    {
+     "part": "serere (Latin)",
+     "meaning": "to join, to link"
+    }
+   ],
+   "context": {
+    "text": "When the committee kept interrupting her during the long meeting, Dana calmly decided to ______ that her research was correct and offered the data to prove it to everyone in the room.",
+    "options": [
+     "assert",
+     "regret",
+     "pretend",
+     "forget"
+    ],
+    "answer": 0,
+    "why": "Offering data to prove her research shows she stated confidently that it was true."
    }
   },
   {
@@ -3260,11 +3566,29 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "a general idea or concept rather than a specific, concrete thing"
+     "def": "a general idea or concept rather than a specific, concrete thing",
+     "synonyms": [
+      "concept",
+      "notion",
+      "idea"
+     ],
+     "antonyms": [
+      "concreteness",
+      "particularity"
+     ]
     },
     {
      "pos": "noun",
-     "def": "a state of being lost in thought and unaware of one's surroundings"
+     "def": "a state of being lost in thought and unaware of one's surroundings",
+     "synonyms": [
+      "absorption",
+      "daydream",
+      "reverie"
+     ],
+     "antonyms": [
+      "attentiveness",
+      "awareness"
+     ]
     }
    ],
    "examples": [
@@ -3337,6 +3661,27 @@
     "zipf": 3.3,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "abstrahere (Latin)",
+     "meaning": "to draw away, to pull off"
+    },
+    {
+     "part": "trahere (Latin)",
+     "meaning": "to pull, to draw"
+    }
+   ],
+   "context": {
+    "text": "Philosophers often discuss justice as an ______ in their books, while a judge deals with real people and a specific case in a courtroom every single day.",
+    "options": [
+     "observation",
+     "object",
+     "exception",
+     "abstraction"
+    ],
+    "answer": 3,
+    "why": "Justice in books is a general idea, unlike a specific case with real people."
    }
   },
   {
