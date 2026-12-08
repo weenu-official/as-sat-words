@@ -1,0 +1,1015 @@
+[
+  {
+    "id": "steadfast",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "firm and loyal, refusing to change or give up",
+        "synonyms": [
+          "loyal",
+          "unwavering",
+          "resolute"
+        ],
+        "antonyms": [
+          "wavering",
+          "fickle"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Susan B. Anthony remained steadfast in her campaign for women's right to vote, giving speeches across the country for decades even though she did not live to see it won.",
+        "form": "steadfast",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During World War II, the people of Malta remained steadfast under months of heavy bombing, and in 1942 the island was awarded Britain's George Cross for its courage.",
+        "form": "steadfast",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Male emperor penguins are steadfast parents, balancing a single egg on their feet through the Antarctic winter for roughly two months while the females feed at sea.",
+        "form": "steadfast",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Marie Curie remained steadfast during the four years she and her husband spent processing tons of ore, until they finally isolated a tiny amount of pure radium salt.",
+        "form": "steadfast",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the Odyssey, Penelope remains steadfast, refusing to marry any of the suitors who crowd her home while her husband is away.",
+        "form": "steadfast",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the novel, the steadfast old servant refuses to leave the ruined mansion, insisting that someone must keep the lamps lit until the family returns.",
+        "form": "steadfast",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Psychologists note that steadfast support from even one caring adult can help children cope with a difficult childhood and recover from setbacks.",
+        "form": "steadfast",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists describe steadfast friends as people who stay loyal through moves and career changes, keeping in touch even when meeting in person becomes hard.",
+        "form": "steadfast",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The rescue team remained steadfast through the storm, continuing its search despite freezing rain and repeated warnings that conditions were becoming dangerous.",
+        "form": "steadfast",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Voters admired the senator's steadfast support for rural hospitals, which never changed even as the political winds shifted around him.",
+        "form": "steadfast",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "stede (Old English)",
+        "meaning": "place, standing"
+      },
+      {
+        "part": "fæst (Old English)",
+        "meaning": "fixed, firm"
+      }
+    ],
+    "context": {
+      "text": "Everyone else in the group had given in and agreed to the new plan. Only Marta remained ______, refusing to sign until her safety concerns were fully answered.",
+      "options": [
+        "steadfast",
+        "hesitant",
+        "silent",
+        "curious"
+      ],
+      "answer": 0,
+      "why": "Marta refuses to give in while everyone else does, so the missing word means firm and unwilling to change her position."
+    }
+  },
+  {
+    "id": "tangible",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "able to be touched or felt as a physical thing",
+        "synonyms": [
+          "touchable",
+          "physical",
+          "palpable"
+        ],
+        "antonyms": [
+          "abstract",
+          "immaterial"
+        ]
+      },
+      {
+        "pos": "adj",
+        "def": "clear and real enough to be noticed or measured",
+        "synonyms": [
+          "concrete",
+          "real",
+          "measurable"
+        ],
+        "antonyms": [
+          "vague",
+          "imaginary"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "When Roman soldiers left Britain, they left behind tangible traces of their stay, from straight roads to the stone remains of forts along Hadrian's Wall.",
+        "form": "tangible",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Soon after its completion in 1869, the transcontinental railroad brought tangible economic gains, cutting cross-country travel from months to about a week and boosting trade.",
+        "form": "tangible",
+        "sense": 1,
+        "field": "History"
+      },
+      {
+        "text": "Gravity is invisible, but its effects are tangible: an ordinary ball thrown into the air follows a curved path before falling back to the ground.",
+        "form": "tangible",
+        "sense": 1,
+        "field": "Science"
+      },
+      {
+        "text": "Fossils give scientists tangible evidence of ancient life, since a preserved bone or footprint can be held, measured, and studied in a laboratory.",
+        "form": "tangible",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the ghost is never tangible; whenever the hero reaches for her, his hand passes through her sleeve as if through fog.",
+        "form": "tangible",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "After months of training under the master weaver, the apprentice achieved tangible progress, doubling her daily output while eliminating uneven stitches.",
+        "form": "tangible",
+        "sense": 1,
+        "field": "Literature"
+      },
+      {
+        "text": "Economists separate tangible goods, such as cars and bread, from services, such as haircuts and lessons, which cannot be held or stored.",
+        "form": "tangible",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers who study volunteering note that people tend to stay longer when they see tangible results from their effort, such as a finished playground.",
+        "form": "tangible",
+        "sense": 1,
+        "field": "Social science"
+      },
+      {
+        "text": "The city promised tangible improvements to bus service, such as more frequent trips and shorter waits, rather than another round of studies.",
+        "form": "tangible",
+        "sense": 1,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Sales figures show that many readers still prefer tangible books they can hold and keep on a shelf over electronic versions on a screen.",
+        "form": "tangible",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "tangere (Latin)",
+        "meaning": "to touch"
+      }
+    ],
+    "context": {
+      "text": "The charity's report was full of talk about hope and dreams, but its donors wanted ______ results, such as the number of wells built and the number of families who now had clean water.",
+      "options": [
+        "emotional",
+        "tangible",
+        "temporary",
+        "hidden"
+      ],
+      "answer": 1,
+      "why": "The donors want results that can be counted, such as wells and families served, so the missing word means real and measurable."
+    }
+  },
+  {
+    "id": "renounce",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to formally give up a claim, belief, or title",
+        "synonyms": [
+          "abandon",
+          "reject",
+          "disavow"
+        ],
+        "antonyms": [
+          "embrace",
+          "adopt",
+          "uphold"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In 1947, Japan adopted a new constitution in which the Japanese people renounced war forever as a sovereign right of the nation.",
+        "form": "renounced",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In 1814, Napoleon was forced to renounce his throne and was sent to live on the Mediterranean island of Elba.",
+        "form": "renounce",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In 1633, Galileo was forced to renounce publicly his claim that the Earth moves around the Sun, though he is said to have kept his belief.",
+        "form": "renounce",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Medical ethicists argue that researchers should renounce financial ties to the drug companies whose medicines they test, so that money cannot bias the results.",
+        "form": "renounce",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the play, the young prince decides to renounce the belief that birth alone entitles him to rule, choosing a life of service over inherited privilege.",
+        "form": "renounce",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the novel, the repentant thief renounces his old life, burns his tools, and takes a quiet job as a gardener at the convent.",
+        "form": "renounces",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In some monastic traditions, a person who takes vows must renounce personal property and marriage, although practices differ across religious orders.",
+        "form": "renounce",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Political scientists note that when a movement renounces violence, it may win new supporters and earn a place at the negotiating table.",
+        "form": "renounces",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Facing mounting criticism from party leaders, the cabinet minister formally renounced his claim to the party chairmanship and withdrew from the race.",
+        "form": "renounced",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Some countries require immigrants to renounce their former citizenship before they can become citizens, while other countries allow people to hold two.",
+        "form": "renounce",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "re- (Latin)",
+        "meaning": "back, against"
+      },
+      {
+        "part": "nuntiare (Latin)",
+        "meaning": "to announce, report"
+      }
+    ],
+    "context": {
+      "text": "For years the senator had opposed the bill. At a press conference, he told supporters that he would ______ his earlier opposition and vote for it, since new evidence had convinced him that he was wrong.",
+      "options": [
+        "defend",
+        "repeat",
+        "renounce",
+        "strengthen"
+      ],
+      "answer": 2,
+      "why": "He says he was wrong and will now vote for the bill, so he is formally giving up his earlier position."
+    }
+  },
+  {
+    "id": "astute",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "quick to understand a situation and use that insight well",
+        "synonyms": [
+          "shrewd",
+          "perceptive",
+          "sharp"
+        ],
+        "antonyms": [
+          "naive",
+          "gullible"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Cleopatra proved an astute politician, learning the Egyptian language and winning the support of powerful Romans to protect her kingdom.",
+        "form": "astute",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The astute Prussian diplomat Otto von Bismarck built alliances before each war so that his rivals could not unite against him.",
+        "form": "astute",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "An astute observer, Alexander Fleming noticed in 1928 that mold had killed the bacteria around it in one of his dishes, a clue that helped launch the later development of penicillin.",
+        "form": "astute",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "An astute field biologist soon noticed that vervet monkeys gave one alarm call for snakes and a different call for eagles.",
+        "form": "astute",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the astute young lawyer notices that the witness's story changes whenever someone mentions the stolen ring.",
+        "form": "astute",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "The fox in the fable is astute: instead of arguing with the stronger lion, he flatters it until it grows careless.",
+        "form": "astute",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Astute negotiators learn what the other side truly wants before making an offer, since a small concession on a cheap item can win a large one elsewhere.",
+        "form": "astute",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Astute teachers can tell which students quietly need help, and they check in with those students without drawing attention in front of classmates.",
+        "form": "astute",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Political commentators praised the ambassador's astute timing, noting that she proposed the trade agreement just as neighboring countries faced supply shortages.",
+        "form": "astute",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "An astute campaigner studies local interests before choosing where to speak, recognizing that a carefully planned visit can attract valuable community attention.",
+        "form": "astute",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "astus (Latin)",
+        "meaning": "cleverness, craft"
+      }
+    ],
+    "context": {
+      "text": "The shopkeeper noticed that customers bought umbrellas on the first cloudy morning of each week, so he began placing them near the door at that time. His ______ observation made the shop more money.",
+      "options": [
+        "casual",
+        "lucky",
+        "stubborn",
+        "astute"
+      ],
+      "answer": 3,
+      "why": "He saw a pattern and used it to earn more, so the missing word means quick to understand and act on a situation."
+    }
+  },
+  {
+    "id": "rigorous",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "very strict and careful, leaving no room for mistakes",
+        "synonyms": [
+          "strict",
+          "thorough",
+          "demanding"
+        ],
+        "antonyms": [
+          "careless",
+          "lax"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman legionaries underwent rigorous training, including long marches carrying heavy packs and daily practice with weapons, so that they could fight well in any weather.",
+        "form": "rigorous",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Spartan boys faced a rigorous upbringing, leaving home at about age seven for years of military training that taught them to endure hunger and cold.",
+        "form": "rigorous",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Rigorous experiments use control groups when appropriate, helping scientists tell whether a treatment caused an effect or whether something else did.",
+        "form": "Rigorous",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Mathematicians demand rigorous proofs, in which every step follows logically from earlier ones and nothing is accepted just because it looks true.",
+        "form": "rigorous",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the headmaster is rigorous, inspecting every student's uniform each morning and punishing even a missing button.",
+        "form": "rigorous",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "The young swordsman's rigorous winter training in the epic leaves him exhausted but unbeatable by the time the spring tournament begins.",
+        "form": "rigorous",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Rigorous surveys often use random sampling, careful question design, and checks for nonresponse so that their results better represent the population.",
+        "form": "Rigorous",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators debate whether rigorous standards, such as demanding final exams, push students to learn more or simply cause them extra stress.",
+        "form": "rigorous",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Airlines follow rigorous safety checks, with mechanics signing off on every item on a written list before a plane may fly.",
+        "form": "rigorous",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The university announced a rigorous review of its admissions process, with outside experts checking each step for errors or unfair treatment.",
+        "form": "rigorous",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "rigor (Latin)",
+        "meaning": "stiffness, firmness"
+      }
+    ],
+    "context": {
+      "text": "To earn a place on the national team, athletes must complete a ______ training program every year, with daily workouts, strict diets, and no exceptions for anyone.",
+      "options": [
+        "rigorous",
+        "entertaining",
+        "lengthy",
+        "expensive"
+      ],
+      "answer": 0,
+      "why": "Daily workouts, strict diets, and no exceptions describe a program that is very demanding and exact."
+    }
+  },
+  {
+    "id": "exhaustive",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "covering every possible part, leaving nothing out",
+        "synonyms": [
+          "complete",
+          "thorough",
+          "comprehensive"
+        ],
+        "antonyms": [
+          "partial",
+          "incomplete"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Although it omitted some areas, the Domesday Book, ordered in 1085, was an exhaustive survey of landholding and resources in the counties it covered.",
+        "form": "exhaustive",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Investigators wrote an exhaustive report on the 1986 Challenger disaster, examining every stage of the shuttle's design, testing, and launch decision.",
+        "form": "exhaustive",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "A systematic review aims to make an exhaustive search of published research, using defined methods to identify all studies that meet its criteria.",
+        "form": "exhaustive",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "The ecologists' exhaustive survey of the tide pool recorded every visible creature, from tiny snails to the largest crabs.",
+        "form": "exhaustive",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the detective's exhaustive search of the mansion covers every closet, drawer, and floorboard before he finds the missing letter.",
+        "form": "exhaustive",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "The epic's exhaustive catalog of the army's ships, from the largest to the smallest, goes on for page after page.",
+        "form": "exhaustive",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "The census is meant to be exhaustive, trying to count every person living in the country rather than only a sample.",
+        "form": "exhaustive",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Linguists compiling an exhaustive dictionary of a language record not only common words but also slang, old terms, and local expressions.",
+        "form": "exhaustive",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The newspaper's exhaustive investigation reviewed years of public records before reporting that the contract had been given to a friend of the mayor.",
+        "form": "exhaustive",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "After the coastal flooding, engineers conducted an exhaustive assessment of every bridge, seawall, and drainage tunnel in the region before reopening roads.",
+        "form": "exhaustive",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "ex- (Latin)",
+        "meaning": "out"
+      },
+      {
+        "part": "haurire (Latin)",
+        "meaning": "to draw, drain"
+      }
+    ],
+    "context": {
+      "text": "The inspector did not simply glance at the building. Over three days he examined every room, pipe, and wire, and his report was ______, cataloging every crack and leak from basement to attic.",
+      "options": [
+        "technical",
+        "exhaustive",
+        "brief",
+        "optimistic"
+      ],
+      "answer": 1,
+      "why": "He checked every part and left nothing out, so the missing word means covering all possible parts."
+    }
+  },
+  {
+    "id": "dubious",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "feeling unsure or doubtful about something",
+        "synonyms": [
+          "doubtful",
+          "skeptical",
+          "uncertain"
+        ],
+        "antonyms": [
+          "certain",
+          "confident"
+        ]
+      },
+      {
+        "pos": "adj",
+        "def": "likely to be false or of poor quality",
+        "synonyms": [
+          "questionable",
+          "suspect",
+          "shady"
+        ],
+        "antonyms": [
+          "trustworthy",
+          "reliable"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Many senators were dubious about buying Alaska in 1867, calling it Seward's Folly, although the purchase later proved to be a bargain.",
+        "form": "dubious",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Many remedies sold in the 1800s as cure-alls, such as bottled tonics promising to heal every disease, were dubious, and some contained harmful ingredients.",
+        "form": "dubious",
+        "sense": 1,
+        "field": "History"
+      },
+      {
+        "text": "Scientists were dubious about the 1989 reports of cold fusion, since other laboratories could not repeat the results.",
+        "form": "dubious",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Physicists dismissed the dubious claim that a device could produce unlimited energy from nothing, since such a machine would break the law of conservation of energy.",
+        "form": "dubious",
+        "sense": 1,
+        "field": "Science"
+      },
+      {
+        "text": "The prince gave the beggar a dubious look, unsure whether the man's sad story about a lost fortune could possibly be true.",
+        "form": "dubious",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the peddler's dubious bargains, such as a magic ring made of plain brass, leave the villagers poorer than before.",
+        "form": "dubious",
+        "sense": 1,
+        "field": "Literature"
+      },
+      {
+        "text": "Psychologists warn that memories of stressful events can be dubious, since people often fill gaps in a story without realizing they are doing it.",
+        "form": "dubious",
+        "sense": 1,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists note that people stay dubious about a stranger's promises until they have watched that person keep his word more than once.",
+        "form": "dubious",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Consumer groups warn about dubious online offers, such as luxury watches sold for a few dollars, which often never arrive.",
+        "form": "dubious",
+        "sense": 1,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Residents were dubious about the mayor's promise to fix every pothole by spring, since similar promises had failed in earlier years.",
+        "form": "dubious",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "dubius (Latin)",
+        "meaning": "wavering, doubtful"
+      }
+    ],
+    "context": {
+      "text": "The ad promised that the juice would make users years younger in a week, and its only support was a testimonial from an unnamed customer. Doctors called the claim ______ and told shoppers to be careful.",
+      "options": [
+        "ambitious",
+        "familiar",
+        "dubious",
+        "urgent"
+      ],
+      "answer": 2,
+      "why": "The claim has almost no evidence behind it, so doctors see it as questionable and likely to be false."
+    }
+  },
+  {
+    "id": "dormant",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "temporarily inactive but able to become active again",
+        "synonyms": [
+          "inactive",
+          "sleeping",
+          "idle"
+        ],
+        "antonyms": [
+          "active",
+          "awake"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Mount Vesuvius had been dormant for centuries when it erupted in 79 CE and buried the Roman towns of Pompeii and Herculaneum.",
+        "form": "dormant",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The ancient Olympic Games lay dormant for about fifteen hundred years after they ended in the late fourth century, until they were revived in Athens in 1896.",
+        "form": "dormant",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Many seeds remain dormant through the winter and sprout only when warmth and moisture return to the soil.",
+        "form": "dormant",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Some desert frogs stay dormant underground for months, emerging only when heavy rains fill the temporary pools where they breed.",
+        "form": "dormant",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the fairy tale, the castle lies dormant for a hundred years, its clocks stopped and its halls silent, until a prince arrives.",
+        "form": "dormant",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the poem, the small town lies dormant under winter snow, its fields and fountains waiting quietly for spring.",
+        "form": "dormant",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that old rivalries between neighboring groups can lie dormant for years, then flare up again when jobs become scarce.",
+        "form": "dormant",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "A childhood hobby, such as drawing or chess, may become dormant during the busy years of adulthood and then return when free time appears.",
+        "form": "dormant",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The factory had been dormant since the 1990s, but the city hopes that a new owner will reopen it and bring back jobs.",
+        "form": "dormant",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Many people keep dormant online accounts they have not used for years, and some companies close such accounts to protect users' privacy.",
+        "form": "dormant",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "dormire (Latin)",
+        "meaning": "to sleep"
+      }
+    ],
+    "context": {
+      "text": "For forty years the old mill had been silent, its wheel still and its windows dark. This spring, investors plan to wake the ______ building and turn it into a market.",
+      "options": [
+        "fragile",
+        "famous",
+        "hidden",
+        "dormant"
+      ],
+      "answer": 3,
+      "why": "The mill has been silent and still but can be brought back to life, so the missing word means temporarily inactive."
+    }
+  },
+  {
+    "id": "adaptable",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "able to change easily to fit new conditions",
+        "synonyms": [
+          "flexible",
+          "versatile",
+          "adjustable"
+        ],
+        "antonyms": [
+          "rigid",
+          "inflexible"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman engineers were adaptable, building their roads and aqueducts from local stone, brick, or concrete, depending on what each region had to offer.",
+        "form": "adaptable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Early American settlers had to be adaptable, since crops that thrived in England often failed in the soil and climate of the colonies.",
+        "form": "adaptable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Crows and raccoons are adaptable animals, making homes in forests and cities alike and eating almost anything they can find.",
+        "form": "adaptable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "The brain is remarkably adaptable; after a stroke, therapy can help surviving neural networks reorganize and support functions affected by the damaged area.",
+        "form": "adaptable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the adaptable heroine learns the customs of each new town so quickly that strangers soon treat her like a local.",
+        "form": "adaptable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the poem, the river is adaptable, curling around rocks and spilling over every ledge instead of stopping at the first obstacle.",
+        "form": "adaptable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Economists say that adaptable workers, who can learn new skills as industries change, are less likely to stay unemployed for long.",
+        "form": "adaptable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Children who grow up moving between countries often become adaptable, since they practice making new friends and learning new routines.",
+        "form": "adaptable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Restaurants that proved adaptable during the pandemic, quickly switching to takeout and delivery, were more likely to stay open.",
+        "form": "adaptable",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Urban planners urged coastal cities to build adaptable public parks that serve as recreation spaces in dry weather and flood basins during heavy storms.",
+        "form": "adaptable",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "ad- (Latin)",
+        "meaning": "to"
+      },
+      {
+        "part": "aptus (Latin)",
+        "meaning": "fitted, suitable"
+      }
+    ],
+    "context": {
+      "text": "The farmer grew corn when rain was plentiful and switched to a crop that needs less water when the weather turned dry. His neighbors admired how ______ he was.",
+      "options": [
+        "generous",
+        "wealthy",
+        "adaptable",
+        "cautious"
+      ],
+      "answer": 2,
+      "why": "He changed his crops to suit the weather, so the missing word means able to adjust easily to new conditions."
+    }
+  },
+  {
+    "id": "esoteric",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "understood by only a small group with special knowledge",
+        "synonyms": [
+          "obscure",
+          "specialized",
+          "arcane"
+        ],
+        "antonyms": [
+          "mainstream",
+          "familiar"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Medieval alchemists wrote in esoteric symbols and riddles so that only fellow members of their craft could understand their recipes.",
+        "form": "esoteric",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "According to tradition, the Pythagoreans of ancient Greece kept esoteric teachings secret, sharing them only with members who had passed years of silent study.",
+        "form": "esoteric",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Early papers on quantum mechanics were so esoteric that even many physicists needed years of study before they could follow the mathematics.",
+        "form": "esoteric",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Some research topics sound esoteric, such as the mating songs of a single cricket species, yet they can reveal how animals use sound to find partners.",
+        "form": "esoteric",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the exiled scholar guards an esoteric cipher that only three surviving members of his secret order know how to decode.",
+        "form": "esoteric",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "The poem is so esoteric that critics still argue about what its private symbols are supposed to mean.",
+        "form": "esoteric",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Every profession develops esoteric vocabulary; doctors, lawyers, and sailors each use terms that outsiders find baffling.",
+        "form": "esoteric",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists note that tiny hobby communities, such as collectors of rare typewriters, often develop esoteric rules and jokes that newcomers do not understand.",
+        "form": "esoteric",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Before the 2008 crisis, banks sold esoteric financial products that confused many investors, since few customers fully understood how those products worked.",
+        "form": "esoteric",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The museum's new exhibit tries to make esoteric topics, such as black hole physics, fun for ordinary visitors by using models and games.",
+        "form": "esoteric",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "esoterikos (Greek)",
+        "meaning": "inner, belonging to an inner circle (from eso, within)"
+      }
+    ],
+    "context": {
+      "text": "The lecture was packed with technical terms that only specialists in medieval manuscripts understood, and most of the audience left the hall confused by such ______ material.",
+      "options": [
+        "historic",
+        "esoteric",
+        "offensive",
+        "outdated"
+      ],
+      "answer": 1,
+      "why": "Only a few specialists could follow the terms, so the missing word means understood by a small group with special knowledge."
+    }
+  }
+]
