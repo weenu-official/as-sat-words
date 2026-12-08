@@ -1,0 +1,410 @@
+[
+ {
+  "id": "emphatic",
+  "senses": [
+   {
+    "synonyms": [
+     "forceful",
+     "insistent",
+     "assertive"
+    ],
+    "antonyms": [
+     "muted",
+     "mild",
+     "subdued"
+    ]
+   },
+   {
+    "synonyms": [
+     "definite",
+     "unequivocal",
+     "explicit"
+    ],
+    "antonyms": [
+     "vague",
+     "equivocal",
+     "indefinite"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "emphatikos (Greek)",
+    "meaning": "expressive, forcible"
+   }
+  ],
+  "context": {
+   "text": "The mayor's ______ denial left no room for doubt: she said, loudly and without hesitation, that she would never sign the contract.",
+   "options": [
+    "gradual",
+    "diplomatic",
+    "sympathetic",
+    "emphatic"
+   ],
+   "answer": 3,
+   "why": "A loud, unhesitating denial is expressed with force and clarity."
+  }
+ },
+ {
+  "id": "inexplicable",
+  "senses": [
+   {
+    "synonyms": [
+     "unaccountable",
+     "baffling",
+     "mysterious"
+    ],
+    "antonyms": [
+     "explicable",
+     "understandable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "explicare (Latin)",
+    "meaning": "to unfold, to explain"
+   }
+  ],
+  "context": {
+   "text": "Investigators found no sign of forced entry, and the ______ disappearance of the cargo from the locked hold remained a puzzle even after months of study.",
+   "options": [
+    "inexplicable",
+    "temporary",
+    "negligent",
+    "routine"
+   ],
+   "answer": 0,
+   "why": "A puzzle that months of study cannot solve is beyond explanation."
+  }
+ },
+ {
+  "id": "tumultuous",
+  "senses": [
+   {
+    "synonyms": [
+     "chaotic",
+     "uproarious",
+     "riotous"
+    ],
+    "antonyms": [
+     "calm",
+     "orderly",
+     "quiet"
+    ]
+   },
+   {
+    "synonyms": [
+     "turbulent",
+     "stormy",
+     "volatile"
+    ],
+    "antonyms": [
+     "stable",
+     "consistent"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "tumultus (Latin)",
+    "meaning": "uproar, commotion"
+   }
+  ],
+  "context": {
+   "text": "The 1960s were a ______ decade in many countries, with wars, protest movements, and rapid shifts in laws and customs.",
+   "options": [
+    "prosperous",
+    "isolated",
+    "tumultuous",
+    "forgotten"
+   ],
+   "answer": 2,
+   "why": "Wars, protests and rapid change mark a decade of great upheaval."
+  }
+ },
+ {
+  "id": "attentive",
+  "senses": [
+   {
+    "synonyms": [
+     "alert",
+     "focused",
+     "heedful"
+    ],
+    "antonyms": [
+     "inattentive",
+     "distracted",
+     "absentminded"
+    ]
+   },
+   {
+    "synonyms": [
+     "solicitous",
+     "considerate",
+     "mindful"
+    ],
+    "antonyms": [
+     "neglectful",
+     "thoughtless",
+     "inconsiderate"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "ad- (Latin)",
+    "meaning": "toward"
+   },
+   {
+    "part": "tendere (Latin)",
+    "meaning": "to stretch"
+   }
+  ],
+  "context": {
+   "text": "The ______ waiter noticed that the elderly couple was shivering near the window and quietly moved them to a warmer table.",
+   "options": [
+    "attentive",
+    "hurried",
+    "talkative",
+    "formal"
+   ],
+   "answer": 0,
+   "why": "Noticing and meeting the couple's need shows consideration for others."
+  }
+ },
+ {
+  "id": "considerate",
+  "senses": [
+   {
+    "synonyms": [
+     "thoughtful",
+     "caring",
+     "kind"
+    ],
+    "antonyms": [
+     "selfish",
+     "thoughtless",
+     "callous"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "considerare (Latin)",
+    "meaning": "to examine, to look at closely"
+   }
+  ],
+  "context": {
+   "text": "It was ______ of him to turn the music down late at night so that his sleeping neighbors would not be disturbed.",
+   "options": [
+    "unusual",
+    "considerate",
+    "profitable",
+    "instinctive"
+   ],
+   "answer": 1,
+   "why": "Protecting neighbors' sleep shows thought for their needs."
+  }
+ },
+ {
+  "id": "illuminate",
+  "senses": [
+   {
+    "synonyms": [
+     "clarify",
+     "explain",
+     "elucidate"
+    ],
+    "antonyms": [
+     "obscure",
+     "cloud",
+     "complicate"
+    ]
+   },
+   {
+    "synonyms": [
+     "brighten",
+     "light",
+     "irradiate"
+    ],
+    "antonyms": [
+     "darken",
+     "dim"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "illuminare (Latin)",
+    "meaning": "to light up"
+   },
+   {
+    "part": "lumen (Latin)",
+    "meaning": "light"
+   }
+  ],
+  "context": {
+   "text": "The documentary's interviews with former workers did much to ______ the causes of the factory strike, which many viewers had never understood before.",
+   "options": [
+    "postpone",
+    "dispute",
+    "illuminate",
+    "repeat"
+   ],
+   "answer": 2,
+   "why": "The interviews made the strike's causes clearer to viewers."
+  }
+ },
+ {
+  "id": "reassure",
+  "senses": [
+   {
+    "synonyms": [
+     "comfort",
+     "calm",
+     "soothe"
+    ],
+    "antonyms": [
+     "alarm",
+     "frighten",
+     "unsettle"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "re- (Latin)",
+    "meaning": "again"
+   },
+   {
+    "part": "assecurare (Latin)",
+    "meaning": "to make safe"
+   }
+  ],
+  "context": {
+   "text": "The doctor tried to ______ the frightened child by explaining that the shot would be quick and that her mother would stay in the room.",
+   "options": [
+    "dismiss",
+    "distract",
+    "instruct",
+    "reassure"
+   ],
+   "answer": 3,
+   "why": "Explaining that the shot is quick and her mother stays removes the child's fear."
+  }
+ },
+ {
+  "id": "inquisitive",
+  "senses": [
+   {
+    "synonyms": [
+     "curious",
+     "probing",
+     "questioning"
+    ],
+    "antonyms": [
+     "incurious",
+     "uninterested",
+     "indifferent"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "in, into"
+   },
+   {
+    "part": "quaerere (Latin)",
+    "meaning": "to seek, to ask"
+   }
+  ],
+  "context": {
+   "text": "The ______ toddler opened every drawer in the kitchen and asked \"why?\" about everything she found, from spoons to the refrigerator light.",
+   "options": [
+    "impulsive",
+    "inquisitive",
+    "generous",
+    "cautious"
+   ],
+   "answer": 1,
+   "why": "Opening drawers and asking why shows eagerness to learn."
+  }
+ },
+ {
+  "id": "tyrannical",
+  "senses": [
+   {
+    "synonyms": [
+     "oppressive",
+     "despotic",
+     "autocratic"
+    ],
+    "antonyms": [
+     "benevolent",
+     "just",
+     "humane"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "tyrannos (Greek)",
+    "meaning": "absolute ruler, lord"
+   }
+  ],
+  "context": {
+   "text": "The ______ king taxed the villagers until they could not feed their children, and he had anyone who complained thrown into prison.",
+   "options": [
+    "tyrannical",
+    "extravagant",
+    "reclusive",
+    "weary"
+   ],
+   "answer": 0,
+   "why": "Crushing taxes and jailing critics is cruel, unjust use of power."
+  }
+ },
+ {
+  "id": "inanimate",
+  "senses": [
+   {
+    "synonyms": [
+     "lifeless",
+     "nonliving",
+     "insentient"
+    ],
+    "antonyms": [
+     "alive",
+     "living"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "animare (Latin)",
+    "meaning": "to give life to"
+   }
+  ],
+  "context": {
+   "text": "Unlike the pets in the shelter, the toys on the shelf were ______ objects, and no amount of petting would make them respond.",
+   "options": [
+    "fragile",
+    "colorful",
+    "inanimate",
+    "synthetic"
+   ],
+   "answer": 2,
+   "why": "Toys that cannot respond to petting are not alive."
+  }
+ }
+]

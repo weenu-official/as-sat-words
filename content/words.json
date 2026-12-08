@@ -21634,11 +21634,31 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "expressed with force and clarity"
+     "def": "expressed with force and clarity",
+     "synonyms": [
+      "forceful",
+      "insistent",
+      "assertive"
+     ],
+     "antonyms": [
+      "muted",
+      "mild",
+      "subdued"
+     ]
     },
     {
      "pos": "adj",
-     "def": "clear and definite"
+     "def": "clear and definite",
+     "synonyms": [
+      "definite",
+      "unequivocal",
+      "explicit"
+     ],
+     "antonyms": [
+      "vague",
+      "equivocal",
+      "indefinite"
+     ]
     }
    ],
    "examples": [
@@ -21711,6 +21731,23 @@
     "zipf": 3.09,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "emphatikos (Greek)",
+     "meaning": "expressive, forcible"
+    }
+   ],
+   "context": {
+    "text": "The mayor's ______ denial left no room for doubt: she said, loudly and without hesitation, that she would never sign the contract.",
+    "options": [
+     "gradual",
+     "diplomatic",
+     "sympathetic",
+     "emphatic"
+    ],
+    "answer": 3,
+    "why": "A loud, unhesitating denial is expressed with force and clarity."
    }
   },
   {
@@ -21726,7 +21763,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "impossible to explain or account for"
+     "def": "impossible to explain or account for",
+     "synonyms": [
+      "unaccountable",
+      "baffling",
+      "mysterious"
+     ],
+     "antonyms": [
+      "explicable",
+      "understandable"
+     ]
     }
    ],
    "examples": [
@@ -21799,6 +21845,27 @@
     "zipf": 3.13,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "explicare (Latin)",
+     "meaning": "to unfold, to explain"
+    }
+   ],
+   "context": {
+    "text": "Investigators found no sign of forced entry, and the ______ disappearance of the cargo from the locked hold remained a puzzle even after months of study.",
+    "options": [
+     "inexplicable",
+     "temporary",
+     "negligent",
+     "routine"
+    ],
+    "answer": 0,
+    "why": "A puzzle that months of study cannot solve is beyond explanation."
    }
   },
   {
@@ -21814,11 +21881,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "loud, confused, and disorderly"
+     "def": "loud, confused, and disorderly",
+     "synonyms": [
+      "chaotic",
+      "uproarious",
+      "riotous"
+     ],
+     "antonyms": [
+      "calm",
+      "orderly",
+      "quiet"
+     ]
     },
     {
      "pos": "adj",
-     "def": "marked by great change or conflict"
+     "def": "marked by great change or conflict",
+     "synonyms": [
+      "turbulent",
+      "stormy",
+      "volatile"
+     ],
+     "antonyms": [
+      "stable",
+      "consistent"
+     ]
     }
    ],
    "examples": [
@@ -21891,6 +21977,23 @@
     "zipf": 3.06,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "tumultus (Latin)",
+     "meaning": "uproar, commotion"
+    }
+   ],
+   "context": {
+    "text": "The 1960s were a ______ decade in many countries, with wars, protest movements, and rapid shifts in laws and customs.",
+    "options": [
+     "prosperous",
+     "isolated",
+     "tumultuous",
+     "forgotten"
+    ],
+    "answer": 2,
+    "why": "Wars, protests and rapid change mark a decade of great upheaval."
    }
   },
   {
@@ -21906,11 +22009,31 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "paying close attention"
+     "def": "paying close attention",
+     "synonyms": [
+      "alert",
+      "focused",
+      "heedful"
+     ],
+     "antonyms": [
+      "inattentive",
+      "distracted",
+      "absentminded"
+     ]
     },
     {
      "pos": "adj",
-     "def": "considerate of others' needs"
+     "def": "considerate of others' needs",
+     "synonyms": [
+      "solicitous",
+      "considerate",
+      "mindful"
+     ],
+     "antonyms": [
+      "neglectful",
+      "thoughtless",
+      "inconsiderate"
+     ]
     }
    ],
    "examples": [
@@ -21983,6 +22106,27 @@
     "zipf": 3.3,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ad- (Latin)",
+     "meaning": "toward"
+    },
+    {
+     "part": "tendere (Latin)",
+     "meaning": "to stretch"
+    }
+   ],
+   "context": {
+    "text": "The ______ waiter noticed that the elderly couple was shivering near the window and quietly moved them to a warmer table.",
+    "options": [
+     "attentive",
+     "hurried",
+     "talkative",
+     "formal"
+    ],
+    "answer": 0,
+    "why": "Noticing and meeting the couple's need shows consideration for others."
    }
   },
   {
@@ -21998,7 +22142,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "thoughtful of others' feelings and needs"
+     "def": "thoughtful of others' feelings and needs",
+     "synonyms": [
+      "thoughtful",
+      "caring",
+      "kind"
+     ],
+     "antonyms": [
+      "selfish",
+      "thoughtless",
+      "callous"
+     ]
     }
    ],
    "examples": [
@@ -22071,6 +22225,23 @@
     "zipf": 3.3,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "considerare (Latin)",
+     "meaning": "to examine, to look at closely"
+    }
+   ],
+   "context": {
+    "text": "It was ______ of him to turn the music down late at night so that his sleeping neighbors would not be disturbed.",
+    "options": [
+     "unusual",
+     "considerate",
+     "profitable",
+     "instinctive"
+    ],
+    "answer": 1,
+    "why": "Protecting neighbors' sleep shows thought for their needs."
    }
   },
   {
@@ -22086,11 +22257,30 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to make something clear or easier to understand"
+     "def": "to make something clear or easier to understand",
+     "synonyms": [
+      "clarify",
+      "explain",
+      "elucidate"
+     ],
+     "antonyms": [
+      "obscure",
+      "cloud",
+      "complicate"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to light up"
+     "def": "to light up",
+     "synonyms": [
+      "brighten",
+      "light",
+      "irradiate"
+     ],
+     "antonyms": [
+      "darken",
+      "dim"
+     ]
     }
    ],
    "examples": [
@@ -22163,6 +22353,27 @@
     "zipf": 3.3,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "illuminare (Latin)",
+     "meaning": "to light up"
+    },
+    {
+     "part": "lumen (Latin)",
+     "meaning": "light"
+    }
+   ],
+   "context": {
+    "text": "The documentary's interviews with former workers did much to ______ the causes of the factory strike, which many viewers had never understood before.",
+    "options": [
+     "postpone",
+     "dispute",
+     "illuminate",
+     "repeat"
+    ],
+    "answer": 2,
+    "why": "The interviews made the strike's causes clearer to viewers."
    }
   },
   {
@@ -22178,7 +22389,17 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to say or do something to remove someone's fears or doubts"
+     "def": "to say or do something to remove someone's fears or doubts",
+     "synonyms": [
+      "comfort",
+      "calm",
+      "soothe"
+     ],
+     "antonyms": [
+      "alarm",
+      "frighten",
+      "unsettle"
+     ]
     }
    ],
    "examples": [
@@ -22251,6 +22472,27 @@
     "zipf": 3.3,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "re- (Latin)",
+     "meaning": "again"
+    },
+    {
+     "part": "assecurare (Latin)",
+     "meaning": "to make safe"
+    }
+   ],
+   "context": {
+    "text": "The doctor tried to ______ the frightened child by explaining that the shot would be quick and that her mother would stay in the room.",
+    "options": [
+     "dismiss",
+     "distract",
+     "instruct",
+     "reassure"
+    ],
+    "answer": 3,
+    "why": "Explaining that the shot is quick and her mother stays removes the child's fear."
    }
   },
   {
@@ -22266,7 +22508,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "curious and eager to learn"
+     "def": "curious and eager to learn",
+     "synonyms": [
+      "curious",
+      "probing",
+      "questioning"
+     ],
+     "antonyms": [
+      "incurious",
+      "uninterested",
+      "indifferent"
+     ]
     }
    ],
    "examples": [
@@ -22339,6 +22591,27 @@
     "zipf": 2.98,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "in, into"
+    },
+    {
+     "part": "quaerere (Latin)",
+     "meaning": "to seek, to ask"
+    }
+   ],
+   "context": {
+    "text": "The ______ toddler opened every drawer in the kitchen and asked \"why?\" about everything she found, from spoons to the refrigerator light.",
+    "options": [
+     "impulsive",
+     "inquisitive",
+     "generous",
+     "cautious"
+    ],
+    "answer": 1,
+    "why": "Opening drawers and asking why shows eagerness to learn."
    }
   },
   {
@@ -22354,7 +22627,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "using power cruelly and unjustly"
+     "def": "using power cruelly and unjustly",
+     "synonyms": [
+      "oppressive",
+      "despotic",
+      "autocratic"
+     ],
+     "antonyms": [
+      "benevolent",
+      "just",
+      "humane"
+     ]
     }
    ],
    "examples": [
@@ -22427,6 +22710,23 @@
     "zipf": 2.97,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "tyrannos (Greek)",
+     "meaning": "absolute ruler, lord"
+    }
+   ],
+   "context": {
+    "text": "The ______ king taxed the villagers until they could not feed their children, and he had anyone who complained thrown into prison.",
+    "options": [
+     "tyrannical",
+     "extravagant",
+     "reclusive",
+     "weary"
+    ],
+    "answer": 0,
+    "why": "Crushing taxes and jailing critics is cruel, unjust use of power."
    }
   },
   {
@@ -22442,7 +22742,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "not alive; lifeless"
+     "def": "not alive; lifeless",
+     "synonyms": [
+      "lifeless",
+      "nonliving",
+      "insentient"
+     ],
+     "antonyms": [
+      "alive",
+      "living"
+     ]
     }
    ],
    "examples": [
@@ -22515,6 +22824,27 @@
     "zipf": 3.01,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "animare (Latin)",
+     "meaning": "to give life to"
+    }
+   ],
+   "context": {
+    "text": "Unlike the pets in the shelter, the toys on the shelf were ______ objects, and no amount of petting would make them respond.",
+    "options": [
+     "fragile",
+     "colorful",
+     "inanimate",
+     "synthetic"
+    ],
+    "answer": 2,
+    "why": "Toys that cannot respond to petting are not alive."
    }
   },
   {
