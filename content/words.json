@@ -20443,7 +20443,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "belonging to or typical of the nobility or upper class"
+     "def": "belonging to or typical of the nobility or upper class",
+     "synonyms": [
+      "noble",
+      "patrician",
+      "highborn"
+     ],
+     "antonyms": [
+      "common",
+      "plebeian",
+      "lowborn"
+     ]
     }
    ],
    "examples": [
@@ -20516,6 +20526,27 @@
     "zipf": 3.23,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "aristos (Greek)",
+     "meaning": "best"
+    },
+    {
+     "part": "kratos (Greek)",
+     "meaning": "power, rule"
+    }
+   ],
+   "context": {
+    "text": "The family's ______ manners, including the formal bows and the insistence on using titles, struck the neighbors as belonging to an earlier century.",
+    "options": [
+     "aristocratic",
+     "provincial",
+     "athletic",
+     "thrifty"
+    ],
+    "answer": 0,
+    "why": "Formal bows and titles reflect the habits of the nobility."
    }
   },
   {
@@ -20531,11 +20562,23 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to think deeply and quietly"
+     "def": "to think deeply and quietly",
+     "synonyms": [
+      "ponder",
+      "reflect",
+      "muse"
+     ],
+     "antonyms": []
     },
     {
      "pos": "verb",
-     "def": "to focus the mind as a spiritual or calming practice"
+     "def": "to focus the mind as a spiritual or calming practice",
+     "synonyms": [
+      "concentrate",
+      "contemplate",
+      "pray"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -20608,6 +20651,23 @@
     "zipf": 3.26,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "meditari (Latin)",
+     "meaning": "to think over, to reflect"
+    }
+   ],
+   "context": {
+    "text": "Each morning the nurse sits in silence for ten minutes to ______, breathing slowly and letting her thoughts settle before her shift begins.",
+    "options": [
+     "rehearse",
+     "recover",
+     "meditate",
+     "stretch"
+    ],
+    "answer": 2,
+    "why": "Sitting quietly and settling her thoughts is a calming mental practice."
    }
   },
   {
@@ -20623,7 +20683,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "so clear that it cannot be confused with anything else"
+     "def": "so clear that it cannot be confused with anything else",
+     "synonyms": [
+      "obvious",
+      "unambiguous",
+      "distinctive"
+     ],
+     "antonyms": [
+      "ambiguous",
+      "unclear"
+     ]
     }
    ],
    "examples": [
@@ -20696,6 +20765,27 @@
     "zipf": 3.08,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "mistaka (Old Norse)",
+     "meaning": "to take wrongly"
+    }
+   ],
+   "context": {
+    "text": "Even in the crowded market, the vendor's deep, booming voice was ______, and customers could find his stall without looking for the sign.",
+    "options": [
+     "rhythmic",
+     "unmistakable",
+     "accented",
+     "hoarse"
+    ],
+    "answer": 1,
+    "why": "Customers finding him by voice alone shows it could not be confused with others."
    }
   },
   {
@@ -20711,11 +20801,29 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "forming a pleasing or peaceful whole"
+     "def": "forming a pleasing or peaceful whole",
+     "synonyms": [
+      "consonant",
+      "pleasing",
+      "cohesive"
+     ],
+     "antonyms": [
+      "discordant",
+      "jarring"
+     ]
     },
     {
      "pos": "adj",
-     "def": "free from disagreement"
+     "def": "free from disagreement",
+     "synonyms": [
+      "peaceful",
+      "amicable",
+      "agreeable"
+     ],
+     "antonyms": [
+      "quarrelsome",
+      "contentious"
+     ]
     }
    ],
    "examples": [
@@ -20788,6 +20896,27 @@
     "zipf": 3.15,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "harmonia (Greek)",
+     "meaning": "a fitting together, agreement"
+    },
+    {
+     "part": "harmos (Greek)",
+     "meaning": "joint"
+    }
+   ],
+   "context": {
+    "text": "After years of constant arguments, the two departments finally reached a ______ working relationship, and meetings no longer ended in shouting.",
+    "options": [
+     "costly",
+     "formal",
+     "competitive",
+     "harmonious"
+    ],
+    "answer": 3,
+    "why": "Meetings without shouting show the relationship is free from disagreement."
    }
   },
   {
@@ -20803,7 +20932,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "respected because of age, wisdom, or long service"
+     "def": "respected because of age, wisdom, or long service",
+     "synonyms": [
+      "revered",
+      "esteemed",
+      "honorable"
+     ],
+     "antonyms": [
+      "disreputable",
+      "disrespected"
+     ]
     }
    ],
    "examples": [
@@ -20876,6 +21014,23 @@
     "zipf": 3.27,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "venerari (Latin)",
+     "meaning": "to revere, to worship"
+    }
+   ],
+   "context": {
+    "text": "The ______ professor, whose decades of teaching had earned generations of students' admiration, was greeted with a standing ovation at his final lecture.",
+    "options": [
+     "venerable",
+     "reckless",
+     "inexperienced",
+     "gullible"
+    ],
+    "answer": 0,
+    "why": "Fifty years of service and an ovation show deep respect."
    }
   },
   {
@@ -20891,11 +21046,23 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to control or influence someone cleverly or unfairly"
+     "def": "to control or influence someone cleverly or unfairly",
+     "synonyms": [
+      "exploit",
+      "maneuver",
+      "steer"
+     ],
+     "antonyms": []
     },
     {
      "pos": "verb",
-     "def": "to handle or move something skillfully"
+     "def": "to handle or move something skillfully",
+     "synonyms": [
+      "handle",
+      "operate",
+      "adjust"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -20968,6 +21135,27 @@
     "zipf": 3.69,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "manipulus (Latin)",
+     "meaning": "a handful"
+    },
+    {
+     "part": "manus (Latin)",
+     "meaning": "hand"
+    }
+   ],
+   "context": {
+    "text": "The scammer tried to ______ elderly customers into handing over their savings by pretending to be a trusted bank employee.",
+    "options": [
+     "educate",
+     "intimidate",
+     "manipulate",
+     "reward"
+    ],
+    "answer": 2,
+    "why": "Tricking people through a false identity is controlling them unfairly."
    }
   },
   {
@@ -20983,7 +21171,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "eagerly waiting for something to happen"
+     "def": "eagerly waiting for something to happen",
+     "synonyms": [
+      "eager",
+      "hopeful",
+      "watchful"
+     ],
+     "antonyms": [
+      "apathetic",
+      "indifferent"
+     ]
     }
    ],
    "examples": [
@@ -21056,6 +21253,27 @@
     "zipf": 2.95,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ex- (Latin)",
+     "meaning": "out"
+    },
+    {
+     "part": "spectare (Latin)",
+     "meaning": "to look at, to watch"
+    }
+   ],
+   "context": {
+    "text": "The children gathered at the window with ______ faces, watching the street for the first sign of the ice cream truck.",
+    "options": [
+     "weary",
+     "puzzled",
+     "startled",
+     "expectant"
+    ],
+    "answer": 3,
+    "why": "Watching the street for the truck shows eager waiting."
    }
   },
   {
@@ -21071,7 +21289,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "remarkably great in size, amount, or degree"
+     "def": "remarkably great in size, amount, or degree",
+     "synonyms": [
+      "enormous",
+      "immense",
+      "extraordinary"
+     ],
+     "antonyms": [
+      "tiny",
+      "minuscule",
+      "meager"
+     ]
     }
    ],
    "examples": [
@@ -21144,6 +21372,23 @@
     "zipf": 2.92,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "prodigium (Latin)",
+     "meaning": "omen, portent, marvel"
+    }
+   ],
+   "context": {
+    "text": "The young pianist's ______ talent amazed the judges, who agreed that they had never heard such skill in a competitor so young.",
+    "options": [
+     "unorthodox",
+     "prodigious",
+     "hidden",
+     "uneven"
+    ],
+    "answer": 1,
+    "why": "Judges amazed by unmatched skill shows talent of remarkable degree."
    }
   },
   {
@@ -21159,7 +21404,14 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "expressed in or relating to numbers"
+     "def": "expressed in or relating to numbers",
+     "synonyms": [
+      "quantitative",
+      "numeric"
+     ],
+     "antonyms": [
+      "qualitative"
+     ]
     }
    ],
    "examples": [
@@ -21232,6 +21484,23 @@
     "zipf": 3.65,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "numerus (Latin)",
+     "meaning": "number"
+    }
+   ],
+   "context": {
+    "text": "The report included a ______ summary of test scores, listing each school's average as a figure rather than describing its performance in words.",
+    "options": [
+     "brief",
+     "confidential",
+     "numerical",
+     "honest"
+    ],
+    "answer": 2,
+    "why": "Listing averages as figures means the summary is expressed in numbers."
    }
   },
   {
@@ -21247,7 +21516,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "not likely to be true or to happen"
+     "def": "not likely to be true or to happen",
+     "synonyms": [
+      "unlikely",
+      "implausible",
+      "unconvincing"
+     ],
+     "antonyms": [
+      "probable",
+      "plausible"
+     ]
     }
    ],
    "examples": [
@@ -21320,6 +21598,27 @@
     "zipf": 3.29,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "probare (Latin)",
+     "meaning": "to test, to prove"
+    }
+   ],
+   "context": {
+    "text": "Most scientists considered it ______ that a single storm had uprooted every tree across a vast forest, including areas far outside the storm's recorded path.",
+    "options": [
+     "improbable",
+     "shocking",
+     "welcome",
+     "intentional"
+    ],
+    "answer": 0,
+    "why": "Trees spread over hundreds of miles make one storm unlikely to be responsible."
    }
   },
   {
