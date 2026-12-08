@@ -37422,15 +37422,113 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "present but hidden, inactive, or not yet developed",
+     "synonyms": [
+      "dormant",
+      "hidden",
+      "potential",
+      "untapped"
+     ],
+     "antonyms": [
+      "active",
+      "manifest",
+      "apparent"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The stock market crash of 1929 exposed latent weaknesses in the American economy, such as risky borrowing to buy stocks, that the booming 1920s had hidden.",
+     "form": "latent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Titanic had latent design flaws, such as watertight compartments that were open at the top, which became deadly only after the ship struck an iceberg in 1912.",
+     "form": "latent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The virus that causes chickenpox can stay latent in nerve cells for decades and later reactivate as shingles, a painful rash most common in older adults.",
+     "form": "latent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Water absorbs a large amount of latent heat when it evaporates, energy that stays hidden because the water's temperature does not rise during the change.",
+     "form": "latent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The quiet clerk in the novel has a latent gift for leadership that no one notices until a fire forces him to guide a panicked crowd to safety.",
+     "form": "latent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, a latent resentment between the two sisters, buried for years beneath polite smiles, finally erupts at their father's funeral.",
+     "form": "latent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Teachers sometimes discover latent abilities in shy students, such as a talent for drawing or debate, that appear only when the right opportunity comes along.",
+     "form": "latent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists use the term latent demand for wishes customers already have but cannot act on, such as a desire to travel that appears once cheap flights exist.",
+     "form": "latent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Engineers inspecting old bridges look for latent flaws, such as tiny cracks inside steel beams, that cannot be seen from the surface but may weaken the structure.",
+     "form": "latent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Cybersecurity teams hunt for latent threats, such as harmful code that sits quietly inside a company's network for months before it is activated.",
+     "form": "latent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 584,
     "zipf": 3.27,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "latens (Latin)",
+     "meaning": "lying hidden"
+    },
+    {
+     "part": "latere (Latin)",
+     "meaning": "to lie hidden, be concealed"
+    }
+   ],
+   "context": {
+    "text": "Marcus had never shown much interest in cooking, but when his grandmother taught him her bread recipe, he mastered it in a week and began inventing recipes of his own. His family realized he had a ______ talent that had simply been waiting for the right chance to appear.",
+    "options": [
+     "practical",
+     "latent",
+     "modest",
+     "temporary"
+    ],
+    "answer": 1,
+    "why": "His skill was already there but unseen until his grandmother gave him the chance, so it was hidden and undeveloped."
    }
   },
   {
@@ -37443,15 +37541,108 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to show with evidence or reasoning that a statement or idea is wrong",
+     "synonyms": [
+      "disprove",
+      "rebut",
+      "debunk",
+      "discredit"
+     ],
+     "antonyms": [
+      "prove",
+      "confirm"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1791, Benjamin Banneker sent Thomas Jefferson his almanac as evidence to refute Jefferson's published doubts about the intellectual abilities of Black people.",
+     "form": "refute",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Journalist Ida B. Wells gathered newspaper reports and court records to refute the false claim that lynchings were a response to real crimes.",
+     "form": "refute",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Louis Pasteur's swan-neck flask experiments helped refute the old idea that living microbes arise on their own from nonliving broth.",
+     "form": "refute",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A carefully controlled experiment can refute a hypothesis if its results contradict the prediction, which is why scientists value tests that could prove them wrong.",
+     "form": "refute",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the courtroom scene, the young lawyer calmly produces a train ticket that refutes the witness's claim of seeing the defendant in town that night.",
+     "form": "refutes",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the young astronomer refutes her rival's boast of discovering a new comet by producing charts that recorded it months earlier.",
+     "form": "refutes",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Linguists refute the common belief that some languages are primitive, showing that every human language has complex grammar and can express abstract ideas.",
+     "form": "refute",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists refute the popular idea that people are either \"left-brained\" or \"right-brained\" thinkers, since nearly all everyday tasks draw on both halves of the brain.",
+     "form": "refute",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "When a rumor spread that the city's tap water was unsafe, officials released lab results within hours to refute it and calm worried residents.",
+     "form": "refute",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Fact-checkers often refute viral claims by tracing a photo back to its original source, revealing that it was taken years earlier in another country.",
+     "form": "refute",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 589,
     "zipf": 3.14,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "refutare (Latin)",
+     "meaning": "to drive back, rebut, disprove"
+    }
+   ],
+   "context": {
+    "text": "A rival scientist claimed the new fossil was a fake, glued together from the bones of two different animals. In response, the research team released detailed scans showing that the bones had grown together naturally, hoping the images would ______ the accusation once and for all.",
+    "options": [
+     "publicize",
+     "soften",
+     "repeat",
+     "refute"
+    ],
+    "answer": 3,
+    "why": "The team released scans showing the bones were naturally joined, evidence meant to prove the fake claim wrong."
    }
   },
   {
@@ -37464,15 +37655,113 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "not belonging to or needed for the main matter; irrelevant or unwanted",
+     "synonyms": [
+      "irrelevant",
+      "unnecessary",
+      "superfluous",
+      "inessential"
+     ],
+     "antonyms": [
+      "relevant",
+      "essential",
+      "pertinent"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Lincoln's Gettysburg Address is admired for leaving out extraneous detail, honoring the fallen soldiers and the nation's purpose in fewer than three hundred words.",
+     "form": "extraneous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Because telegraph companies charged by the word, nineteenth-century senders stripped their messages of extraneous words, often dropping greetings and small words entirely.",
+     "form": "extraneous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Good experiments control extraneous variables, such as room temperature or time of day, so that the only thing changing is the factor being tested.",
+     "form": "extraneous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers build observatories on remote mountaintops to escape extraneous light from cities, which would otherwise drown out faint stars and galaxies.",
+     "form": "extraneous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the story, the nervous witness fills his testimony with extraneous chatter about the weather and his breakfast, frustrating the impatient judge.",
+     "form": "extraneous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The novel's narrator admits that her diary is full of extraneous gossip, but buried among the trivial complaints is the clue that solves her aunt's disappearance.",
+     "form": "extraneous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Survey designers cut extraneous questions, since every unnecessary item makes respondents more likely to quit before reaching the end.",
+     "form": "extraneous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Students often lose points on word problems by getting distracted by extraneous numbers that the question includes but never actually needs.",
+     "form": "extraneous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Editors cut extraneous background paragraphs from the breaking news article so that readers could reach the essential facts right away.",
+     "form": "extraneous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many websites now hide extraneous menus and pop-ups on phone screens, keeping only the buttons that users need most.",
+     "form": "extraneous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 590,
     "zipf": 2.79,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "extraneus (Latin)",
+     "meaning": "external, foreign"
+    },
+    {
+     "part": "extra (Latin)",
+     "meaning": "outside"
+    }
+   ],
+   "context": {
+    "text": "Ms. Patel's rule for lab reports was strict: every sentence had to help explain the results. When Dev added three paragraphs about his summer vacation and his favorite cereal, she crossed them out as ______ material.",
+    "options": [
+     "extraneous",
+     "inaccurate",
+     "technical",
+     "borrowed"
+    ],
+    "answer": 0,
+    "why": "The vacation and cereal paragraphs did nothing to explain the results, so they were irrelevant to the report."
    }
   },
   {
@@ -37485,15 +37774,113 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "starting and stopping at irregular times; not continuous",
+     "synonyms": [
+      "sporadic",
+      "occasional",
+      "irregular",
+      "fitful"
+     ],
+     "antonyms": [
+      "continuous",
+      "constant",
+      "steady"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the Siege of Leningrad, residents endured intermittent artillery attacks, with quiet stretches suddenly shattered by bombardments they could never predict.",
+     "form": "intermittent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The first transatlantic telegraph cable of 1858 gave only intermittent service, working in brief, unreliable bursts before failing completely after a few weeks.",
+     "form": "intermittent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some geysers are intermittent in an unpredictable way, erupting after quiet spells that can last minutes or days as underground water slowly heats and builds pressure.",
+     "form": "intermittent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Some desert streams are intermittent, flowing only after heavy rains and leaving dry, cracked beds for most of the year.",
+     "form": "intermittent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Through the thin wall, the narrator hears intermittent coughing from the next room, a sound that stops for hours and then returns without warning.",
+     "form": "intermittent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The castle's intermittent bell, ringing at strange hours with no one in the tower, convinces the frightened servants in the novel that a ghost is near.",
+     "form": "intermittent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Freelance workers often face intermittent income, earning plenty during busy stretches and then going weeks without a single paid assignment.",
+     "form": "intermittent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists describe intermittent rewards, like a game that pays out only now and then, as especially powerful at keeping people trying again.",
+     "form": "intermittent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Forecasters predicted intermittent showers for the weekend, with brief periods of rain separated by long stretches of sunshine.",
+     "form": "intermittent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Rural residents complain that their internet service is intermittent, dropping out several times a day just as they join video calls for work or school.",
+     "form": "intermittent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 608,
     "zipf": 3.39,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "intermittere (Latin)",
+     "meaning": "to leave off, interrupt"
+    },
+    {
+     "part": "inter- + mittere (Latin)",
+     "meaning": "between + to send, let go"
+    }
+   ],
+   "context": {
+    "text": "The old radio in the cabin worked only now and then. A song would play clearly for a minute, fade into static, and then return without warning. Frustrated by the ______ signal, the campers finally gave up and told stories around the fire instead.",
+    "options": [
+     "distant",
+     "faint",
+     "intermittent",
+     "foreign"
+    ],
+    "answer": 2,
+    "why": "The signal kept cutting out and coming back without warning, so it started and stopped irregularly."
    }
   },
   {
@@ -37506,15 +37893,126 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "based on guesses or theories rather than firm evidence",
+     "synonyms": [
+      "conjectural",
+      "hypothetical",
+      "theoretical",
+      "unproven"
+     ],
+     "antonyms": [
+      "proven",
+      "factual",
+      "established"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "involving risky buying in the hope of a quick, large profit",
+     "synonyms": [
+      "risky",
+      "chancy",
+      "venturesome"
+     ],
+     "antonyms": [
+      "safe",
+      "secure"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Because few written records survive from the period, accounts of King Arthur's life are largely speculative, mixing possible history with centuries of legend.",
+     "form": "speculative",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In the 1920s, speculative buying pushed Florida land prices so high that some lots changed hands several times in a few weeks before the market collapsed.",
+     "form": "speculative",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "Ideas about life on distant planets remain speculative, since scientists have not yet found direct evidence of living things beyond Earth.",
+     "form": "speculative",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Before radioactive dating, estimates of Earth's age were largely speculative, because scientists had no reliable natural clock for measuring such vast spans of time.",
+     "form": "speculative",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the villagers trade speculative theories about the stranger's past, guessing that he is a prince, a thief, or a runaway soldier.",
+     "form": "speculative",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The foolish uncle in the comedy sinks his savings into a speculative gold-mining venture, gambling that the untested mine will make him rich within a year.",
+     "form": "speculative",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "Explanations for why a fashion trend suddenly spreads are often speculative, because many hidden factors may influence what people choose to wear.",
+     "form": "speculative",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Housing bubbles can form when speculative buyers purchase homes only to resell them quickly, pushing prices beyond what ordinary families can afford.",
+     "form": "speculative",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "Reporters were careful to call early theories about the bridge collapse speculative, since investigators had not yet examined the damaged supports.",
+     "form": "speculative",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Financial advisers warn that speculative investments can bring large gains but can also wipe out a family's savings almost overnight.",
+     "form": "speculative",
+     "sense": 1,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 632,
     "zipf": 3.51,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "speculativus (Late Latin)",
+     "meaning": "contemplative, theoretical"
+    },
+    {
+     "part": "speculari (Latin)",
+     "meaning": "to watch, observe"
+    }
+   ],
+   "context": {
+    "text": "The museum label claimed that the ancient bowl had belonged to a queen. But the curator admitted there was no inscription, no record of where it was found, and no other evidence linking it to royalty. The label's claim was purely ______.",
+    "options": [
+     "historical",
+     "official",
+     "decorative",
+     "speculative"
+    ],
+    "answer": 3,
+    "why": "With no inscription, record, or other evidence, the claim rested only on guesswork."
    }
   },
   {
@@ -37527,15 +38025,113 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "deserving praise or admiration",
+     "synonyms": [
+      "praiseworthy",
+      "admirable",
+      "commendable",
+      "creditable"
+     ],
+     "antonyms": [
+      "blameworthy",
+      "shameful",
+      "reprehensible"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Clara Barton's laudable work caring for wounded Civil War soldiers was only the beginning; in 1881 she went on to found the American Red Cross.",
+     "form": "laudable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many historians praise the Marshall Plan as a laudable effort, crediting American aid with helping war-torn Western Europe rebuild after World War II.",
+     "form": "laudable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Sharing raw data with other researchers is a laudable practice, because it lets others check the results and catch mistakes the original team missed.",
+     "form": "laudable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Edward Jenner's laudable work on an early smallpox vaccine in 1796 helped lay the foundation for the global campaign that eradicated the disease by 1980.",
+     "form": "laudable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The heroine's laudable honesty costs her the prize, since she admits to the judges that her rival actually crossed the finish line first.",
+     "form": "laudable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the doctor's laudable decision to treat poor villagers for free earns him the quiet admiration of the entire town.",
+     "form": "laudable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Volunteering is laudable, but people with long work hours or caregiving duties may simply have far less free time to give.",
+     "form": "laudable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Even a laudable goal, such as reducing school absences, can backfire if harsh penalties push struggling students away instead of helping them return.",
+     "form": "laudable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Town leaders called the students' recycling program laudable, since volunteers gave up their lunch breaks to sort cafeteria waste and teach classmates what to recycle.",
+     "form": "laudable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "A company's promise to plant a tree for every product sold may sound laudable, but critics ask whether anyone checks that the trees survive.",
+     "form": "laudable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 659,
     "zipf": 2.68,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "laudabilis (Latin)",
+     "meaning": "praiseworthy"
+    },
+    {
+     "part": "laudare (Latin)",
+     "meaning": "to praise"
+    }
+   ],
+   "context": {
+    "text": "Although the student council's bake sale raised only forty dollars, the principal praised the students for giving up their weekend to help families hurt by the flood. Their effort, she said, was ______ even if the total was small.",
+    "options": [
+     "profitable",
+     "laudable",
+     "ordinary",
+     "rushed"
+    ],
+    "answer": 1,
+    "why": "The principal praised the students' generous effort despite the small total, so the effort deserved praise."
    }
   },
   {
@@ -37548,15 +38144,113 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "acting quickly and emotionally without careful thought",
+     "synonyms": [
+      "rash",
+      "impulsive",
+      "hasty",
+      "reckless"
+     ],
+     "antonyms": [
+      "cautious",
+      "deliberate",
+      "prudent"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "George Custer's impetuous decision to attack at the Little Bighorn in 1876, splitting his regiment before fully scouting the huge encampment, ended in disaster.",
+     "form": "impetuous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Alexander the Great could be impetuous in battle, sometimes charging ahead of his troops so recklessly that he suffered serious wounds.",
+     "form": "impetuous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "An impetuous researcher may announce a discovery before repeating the experiment, only to retract it when other labs cannot reproduce the result.",
+     "form": "impetuous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Scientists link some impetuous choices in adolescence to brain regions for weighing risks that are still maturing, though emotions and peer pressure also play a role.",
+     "form": "impetuous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In Pride and Prejudice, impetuous Lydia Bennet runs off with a charming officer without a thought for her family's reputation.",
+     "form": "impetuous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The impetuous prince in the tale insults a powerful wizard at a feast and spends the rest of the story trying to undo the curse.",
+     "form": "impetuous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In a tense crowd, normally cautious people may be swept into impetuous actions, shouting or shoving before they consider the consequences.",
+     "form": "impetuous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Mediators urge angry parties to wait a day before replying, since impetuous messages sent in the heat of an argument are hard to take back.",
+     "form": "impetuous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "After an impetuous post insulting a referee, the young athlete apologized publicly and admitted he should have cooled down before typing.",
+     "form": "impetuous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Driving instructors warn that impetuous lane changes, made without checking mirrors, are a frequent cause of collisions on busy highways.",
+     "form": "impetuous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 673,
     "zipf": 2.6,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "impetuosus (Late Latin)",
+     "meaning": "rushing, violent"
+    },
+    {
+     "part": "impetus (Latin)",
+     "meaning": "attack, forward rush"
+    }
+   ],
+   "context": {
+    "text": "Without reading the full email, Jordan fired back an angry reply accusing his teammate of sabotaging their project. Ten minutes later he read the rest of her message and realized she had been offering to help. He winced at how ______ he had been.",
+    "options": [
+     "impetuous",
+     "dishonest",
+     "jealous",
+     "lazy"
+    ],
+    "answer": 0,
+    "why": "Jordan reacted in anger before reading the whole message, which is acting quickly without careful thought."
    }
   },
   {
@@ -37569,15 +38263,117 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "made up of parts or members that are all the same or very similar",
+     "synonyms": [
+      "uniform",
+      "alike",
+      "consistent",
+      "unvaried"
+     ],
+     "antonyms": [
+      "heterogeneous",
+      "diverse",
+      "varied"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Some early Puritan settlements in New England were relatively homogeneous, with residents sharing a common religion, language, and many customs.",
+     "form": "homogeneous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In many isolated medieval villages, diets were fairly homogeneous, with families eating the same bread, porridge, and local vegetables nearly every day.",
+     "form": "homogeneous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A well-stirred solution of salt in water is homogeneous, with every drop containing the same amount of dissolved salt.",
+     "form": "homogeneous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Farmers who plant a genetically homogeneous crop across huge fields risk widespread losses if a single disease can infect nearly all the plants.",
+     "form": "homogeneous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The novel's suburb is eerily homogeneous, with identical houses, identical lawns, and neighbors who all dress, speak, and think alike.",
+     "form": "homogeneous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the restless young playwright complains that the theater's season is too homogeneous, offering five nearly identical comedies and not a single tragedy.",
+     "form": "homogeneous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Groups that are too homogeneous, with members who share the same background and views, may overlook problems that an outsider would quickly notice.",
+     "form": "homogeneous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A town with a homogeneous job market, where nearly everyone works for one factory, can suffer severe hardship if that employer suddenly closes.",
+     "form": "homogeneous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Shoppers increasingly complain that new phones look homogeneous, with nearly identical glass rectangles that are hard to tell apart without a logo.",
+     "form": "homogeneous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Travelers often complain that airport food courts feel homogeneous, offering the same few chain restaurants whether they are in Denver or Dallas.",
+     "form": "homogeneous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 680,
     "zipf": 3.22,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "homogenēs (Greek)",
+     "meaning": "of the same kind"
+    },
+    {
+     "part": "homos (Greek)",
+     "meaning": "same"
+    },
+    {
+     "part": "genos (Greek)",
+     "meaning": "kind, type"
+    }
+   ],
+   "context": {
+    "text": "To test a new fertilizer fairly, the scientist needed plants that were alike in every way. She grew all of them from seeds of a single parent plant, in identical pots and soil, under the same lights. This ______ group made any difference in growth easy to trace to the fertilizer.",
+    "options": [
+     "healthy",
+     "young",
+     "homogeneous",
+     "natural"
+    ],
+    "answer": 2,
+    "why": "Same parent, pots, soil, and light make the plants all alike, so the group is uniform."
    }
   },
   {
@@ -37590,15 +38386,113 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "large in amount or number; plentiful",
+     "synonyms": [
+      "abundant",
+      "plentiful",
+      "ample",
+      "profuse"
+     ],
+     "antonyms": [
+      "scarce",
+      "meager",
+      "sparse"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Lewis and Clark kept copious journals during their expedition, describing many plants, animals, and landmarks that were unknown to Americans back east.",
+     "form": "copious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ancient Egyptian farmers depended on the Nile's annual floods, which often spread copious amounts of fertile silt across the fields along the river.",
+     "form": "copious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Tropical rainforests receive copious rainfall, often more than eighty inches a year, which supports dense and fast-growing plant life.",
+     "form": "copious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Some plants release copious amounts of pollen in spring, filling the air with yellow dust that coats cars and triggers allergies.",
+     "form": "copious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The student in the novel takes copious notes during every lecture, filling three notebooks in a week while her friends doodle in the margins.",
+     "form": "copious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "At the wedding feast in the story, copious platters of roasted meat, fruit, and pastries crowd the long tables until they nearly sag.",
+     "form": "copious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "People who study online behavior have copious data to work with, since every click, search, and post can leave a record.",
+     "form": "copious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Communities hit by disasters often receive copious donations of clothing, sometimes far more than local shelters can store or distribute.",
+     "form": "copious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "After weeks of copious snowfall, ski resorts celebrated record crowds while highway crews struggled to keep mountain roads open.",
+     "form": "copious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The city's new budget report includes copious charts and tables, but many residents say it is far too long to read.",
+     "form": "copious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 703,
     "zipf": 3.1,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "copiosus (Latin)",
+     "meaning": "plentiful, well supplied"
+    },
+    {
+     "part": "copia (Latin)",
+     "meaning": "abundance, plenty"
+    }
+   ],
+   "context": {
+    "text": "Before the history exam, Lina filled forty pages with detailed notes, color-coded timelines, and summaries of every chapter. Her classmates, who had written only a page or two each, begged to borrow her ______ notes.",
+    "options": [
+     "neat",
+     "colorful",
+     "secret",
+     "copious"
+    ],
+    "answer": 3,
+    "why": "Forty pages compared with the classmates' one or two shows that her notes were very large in amount."
    }
   },
   {
@@ -37611,15 +38505,108 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to cause something, usually trouble, to begin",
+     "synonyms": [
+      "provoke",
+      "incite",
+      "spark",
+      "foment"
+     ],
+     "antonyms": [
+      "prevent",
+      "quell"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Samuel Adams helped instigate protests against British taxes in Boston, urging colonists to resist policies they considered unjust.",
+     "form": "instigate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1831, Nat Turner instigated a rebellion of enslaved people in Virginia, and afterward Southern states passed even harsher laws restricting enslaved and free Black people.",
+     "form": "instigated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Among chimpanzees, a single aggressive male can instigate a tense standoff, provoking rivals until the whole group erupts into screaming.",
+     "form": "instigate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Some ant species instigate raids on neighboring colonies, sending scouts that recruit hundreds of workers to attack and carry off the other colony's young.",
+     "form": "instigate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the play, the jealous servant instigates a duel between two old friends by whispering lies to each about the other.",
+     "form": "instigates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, a bitter factory worker instigates a sudden walkout, urging angry coworkers to shut down the machines before management can respond.",
+     "form": "instigates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Rumors of a shortage can instigate panic buying, as worried shoppers rush to stores and empty the shelves themselves.",
+     "form": "instigate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Bullies sometimes instigate fights between other students, stirring up conflict while carefully avoiding any blame themselves.",
+     "form": "instigate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Police said the man had used social media to instigate the riot, posting messages that urged followers to break store windows.",
+     "form": "instigate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The council member's false accusation instigated a heated confrontation, prompting angry residents to interrupt the meeting and demand an apology.",
+     "form": "instigated",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 710,
     "zipf": 2.76,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "instigare (Latin)",
+     "meaning": "to urge on, goad, incite"
+    }
+   ],
+   "context": {
+    "text": "Investigators found that the brawl in the stands had not started on its own. A single fan had shoved a rival supporter and then shouted insults until others joined in. Officials banned him for the season for choosing to ______ the fight.",
+    "options": [
+     "instigate",
+     "witness",
+     "report",
+     "survive"
+    ],
+    "answer": 0,
+    "why": "The fan shoved and insulted others until the fight began, so he caused the trouble to start."
    }
   },
   {
