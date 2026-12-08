@@ -1,0 +1,385 @@
+[
+ {
+  "id": "incoherent",
+  "senses": [
+   {
+    "synonyms": [
+     "disjointed",
+     "muddled",
+     "illogical"
+    ],
+    "antonyms": [
+     "coherent",
+     "clear",
+     "logical"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "cohaerere (Latin)",
+    "meaning": "to stick together"
+   }
+  ],
+  "context": {
+   "text": "After hours without sleep, the witness gave an answer so ______ that the judge asked her to start again, since no one in the courtroom could tell what she meant.",
+   "options": [
+    "evasive",
+    "inaccurate",
+    "emotional",
+    "incoherent"
+   ],
+   "answer": 3,
+   "why": "Broken sentences and jumping ideas make an answer hard to follow."
+  }
+ },
+ {
+  "id": "indulgent",
+  "senses": [
+   {
+    "synonyms": [
+     "lenient",
+     "permissive"
+    ],
+    "antonyms": [
+     "strict",
+     "stern"
+    ]
+   },
+   {
+    "synonyms": [
+     "hedonistic",
+     "extravagant",
+     "intemperate"
+    ],
+    "antonyms": [
+     "ascetic",
+     "austere",
+     "abstemious"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "indulgere (Latin)",
+    "meaning": "to be kind, to yield"
+   }
+  ],
+  "context": {
+   "text": "Critics said the grandparents were too ______ with the children, letting them eat dessert before dinner and stay up as late as they liked.",
+   "options": [
+    "indulgent",
+    "overprotective",
+    "demanding",
+    "inconsistent"
+   ],
+   "answer": 0,
+   "why": "Letting children have whatever they want shows an overly yielding attitude."
+  }
+ },
+ {
+  "id": "irritable",
+  "senses": [
+   {
+    "synonyms": [
+     "cranky",
+     "testy"
+    ],
+    "antonyms": [
+     "easygoing",
+     "placid"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "irritare (Latin)",
+    "meaning": "to excite, to provoke"
+   }
+  ],
+  "context": {
+   "text": "After a week of little sleep, the usually cheerful nurse became ______, and her coworkers noticed that she was unusually difficult to work with.",
+   "options": [
+    "distracted",
+    "withdrawn",
+    "irritable",
+    "forgetful"
+   ],
+   "answer": 2,
+   "why": "Snapping over small mistakes shows she was easily annoyed."
+  }
+ },
+ {
+  "id": "tolerable",
+  "senses": [
+   {
+    "synonyms": [
+     "bearable",
+     "endurable"
+    ],
+    "antonyms": [
+     "unbearable",
+     "intolerable"
+    ]
+   },
+   {
+    "synonyms": [
+     "adequate",
+     "passable",
+     "acceptable"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "tolerare (Latin)",
+    "meaning": "to bear, to endure"
+   }
+  ],
+  "context": {
+   "text": "The heat in the packed train was barely ______, but passengers stayed calm because the ride lasted only twenty minutes.",
+   "options": [
+    "stifling",
+    "tolerable",
+    "noticeable",
+    "dangerous"
+   ],
+   "answer": 1,
+   "why": "Passengers could just put up with the heat for a short ride."
+  }
+ },
+ {
+  "id": "resolute",
+  "senses": [
+   {
+    "synonyms": [
+     "determined",
+     "steadfast",
+     "unwavering"
+    ],
+    "antonyms": [
+     "wavering",
+     "indecisive"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "resolutus (Latin)",
+    "meaning": "loosened, determined"
+   },
+   {
+    "part": "solvere (Latin)",
+    "meaning": "to loosen"
+   }
+  ],
+  "context": {
+   "text": "Despite repeated failures and the doubts of her friends, the young inventor remained ______ and returned to her workshop each morning to try again.",
+   "options": [
+    "resolute",
+    "cautious",
+    "resentful",
+    "secretive"
+   ],
+   "answer": 0,
+   "why": "Continuing despite failure and doubt shows firm determination."
+  }
+ },
+ {
+  "id": "unspeakable",
+  "senses": [
+   {
+    "synonyms": [
+     "unutterable",
+     "indescribable",
+     "inexpressible"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "un- (Old English)",
+    "meaning": "not"
+   },
+   {
+    "part": "sprecan (Old English)",
+    "meaning": "to speak"
+   }
+  ],
+  "context": {
+   "text": "Survivors of the earthquake struggled to find words for the scenes they had witnessed, which were so ______ that many fell silent when asked about them.",
+   "options": [
+    "unexpected",
+    "confusing",
+    "unspeakable",
+    "sudden"
+   ],
+   "answer": 2,
+   "why": "Being unable to talk about scenes for years shows they were too shocking to describe."
+  }
+ },
+ {
+  "id": "momentary",
+  "senses": [
+   {
+    "synonyms": [
+     "brief",
+     "fleeting",
+     "transient"
+    ],
+    "antonyms": [
+     "lasting",
+     "permanent"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "momentum (Latin)",
+    "meaning": "brief period, instant"
+   },
+   {
+    "part": "-ary (Latin)",
+    "meaning": "relating to"
+   }
+  ],
+  "context": {
+   "text": "A ______ lapse in concentration was enough for the pilot to miss the signal, though he regained his focus almost at once.",
+   "options": [
+    "deliberate",
+    "repeated",
+    "gradual",
+    "momentary"
+   ],
+   "answer": 3,
+   "why": "Regaining focus almost at once shows the lapse was very short."
+  }
+ },
+ {
+  "id": "irritate",
+  "senses": [
+   {
+    "synonyms": [
+     "annoy",
+     "vex",
+     "exasperate"
+    ],
+    "antonyms": [
+     "soothe",
+     "placate"
+    ]
+   },
+   {
+    "synonyms": [
+     "inflame",
+     "chafe"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "irritare (Latin)",
+    "meaning": "to excite, to provoke"
+   }
+  ],
+  "context": {
+   "text": "Wearing wool next to bare skin can ______ sensitive skin, leaving red, itchy patches by the end of the day.",
+   "options": [
+    "stain",
+    "irritate",
+    "darken",
+    "shrink"
+   ],
+   "answer": 1,
+   "why": "Red, itchy patches show the skin has become sore or inflamed."
+  }
+ },
+ {
+  "id": "inseparable",
+  "senses": [
+   {
+    "synonyms": [
+     "indivisible",
+     "inextricable"
+    ],
+    "antonyms": [
+     "separable",
+     "divisible"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "separare (Latin)",
+    "meaning": "to separate"
+   }
+  ],
+  "context": {
+   "text": "The two brothers were ______ as children, always choosing to do everything together, from walking to school to sharing a bedroom until they left for college.",
+   "options": [
+    "identical",
+    "competitive",
+    "inseparable",
+    "reserved"
+   ],
+   "answer": 2,
+   "why": "Always being together shows they could not be pulled apart."
+  }
+ },
+ {
+  "id": "destitute",
+  "senses": [
+   {
+    "synonyms": [
+     "impoverished",
+     "penniless"
+    ],
+    "antonyms": [
+     "wealthy",
+     "affluent"
+    ]
+   },
+   {
+    "synonyms": [
+     "devoid",
+     "bereft"
+    ],
+    "antonyms": [
+     "replete"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "destitutus (Latin)",
+    "meaning": "abandoned, forsaken"
+   },
+   {
+    "part": "statuere (Latin)",
+    "meaning": "to set, to place"
+   }
+  ],
+  "context": {
+   "text": "After the flood destroyed their home, farm and stored supplies, the family was left ______ and survived only on what neighbors could spare.",
+   "options": [
+    "destitute",
+    "isolated",
+    "indebted",
+    "resentful"
+   ],
+   "answer": 0,
+   "why": "Depending on others for food and shelter shows extreme poverty."
+  }
+ }
+]
