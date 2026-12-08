@@ -1,0 +1,374 @@
+[
+ {
+  "id": "objection",
+  "senses": [
+   {
+    "synonyms": [
+     "protest",
+     "complaint",
+     "dissent"
+    ],
+    "antonyms": [
+     "approval",
+     "endorsement",
+     "consent"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "obicere (Latin)",
+    "meaning": "to throw against, to oppose"
+   },
+   {
+    "part": "jacere (Latin)",
+    "meaning": "to throw"
+   }
+  ],
+  "context": {
+   "text": "When the council proposed closing the library, several residents raised a formal ______ at the meeting and asked that the vote be delayed.",
+   "options": [
+    "objection",
+    "invitation",
+    "donation",
+    "budget"
+   ],
+   "answer": 0,
+   "why": "Asking to delay a vote shows residents were voicing disagreement."
+  }
+ },
+ {
+  "id": "competence",
+  "senses": [
+   {
+    "synonyms": [
+     "skill",
+     "proficiency",
+     "capability"
+    ],
+    "antonyms": [
+     "incompetence",
+     "inability",
+     "ineptitude"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "competere (Latin)",
+    "meaning": "to be suitable, to be fit"
+   },
+   {
+    "part": "petere (Latin)",
+    "meaning": "to seek, to aim at"
+   }
+  ],
+  "context": {
+   "text": "Employers say that a graduate's ______ with spreadsheets matters more than a high grade, because it shows she can do the work from her first day.",
+   "options": [
+    "enthusiasm",
+    "competence",
+    "tolerance",
+    "curiosity"
+   ],
+   "answer": 1,
+   "why": "Showing she can do the work from day one points to real ability."
+  }
+ },
+ {
+  "id": "scripture",
+  "senses": [
+   {
+    "synonyms": [
+     "canon",
+     "gospel"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "scriptura (Latin)",
+    "meaning": "a writing"
+   },
+   {
+    "part": "scribere (Latin)",
+    "meaning": "to write"
+   }
+  ],
+  "context": {
+   "text": "The monks spent decades copying the ______ of their faith by hand onto scrolls, believing that its teachings should guide how every member of the community lived.",
+   "options": [
+    "calendar",
+    "ledger",
+    "chronicle",
+    "scripture"
+   ],
+   "answer": 3,
+   "why": "Texts believed to come from God are a faith's sacred writings."
+  }
+ },
+ {
+  "id": "occurrence",
+  "senses": [
+   {
+    "synonyms": [
+     "event",
+     "incident",
+     "happening"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "presence",
+     "existence",
+     "appearance"
+    ],
+    "antonyms": [
+     "absence"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "occurrere (Latin)",
+    "meaning": "to happen, to meet"
+   },
+   {
+    "part": "currere (Latin)",
+    "meaning": "to run"
+   }
+  ],
+  "context": {
+   "text": "Scientists were alarmed by the frequent ______ of the disease in the valley, where more cases appeared each month.",
+   "options": [
+    "occurrence",
+    "cure",
+    "shortage",
+    "rumor"
+   ],
+   "answer": 0,
+   "why": "More cases each month means the disease keeps turning up."
+  }
+ },
+ {
+  "id": "frivolous",
+  "senses": [
+   {
+    "synonyms": [
+     "trivial",
+     "silly",
+     "flimsy"
+    ],
+    "antonyms": [
+     "serious",
+     "weighty"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "frivolus (Latin)",
+    "meaning": "silly, worthless"
+   }
+  ],
+  "context": {
+   "text": "The judge dismissed the lawsuit as ______, noting that it was filed over a disagreement too minor to justify the court's time.",
+   "options": [
+    "unprecedented",
+    "overdue",
+    "frivolous",
+    "complex"
+   ],
+   "answer": 2,
+   "why": "A dispute too minor to deserve court time is not serious."
+  }
+ },
+ {
+  "id": "repulsive",
+  "senses": [
+   {
+    "synonyms": [
+     "revolting",
+     "disgusting",
+     "repellent"
+    ],
+    "antonyms": [
+     "attractive",
+     "appealing",
+     "delightful"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "repellere (Latin)",
+    "meaning": "to drive back"
+   },
+   {
+    "part": "pellere (Latin)",
+    "meaning": "to drive"
+   }
+  ],
+  "context": {
+   "text": "The smell from the spoiled fish was so ______ that the entire crew left the kitchen and refused to return until it had been cleaned.",
+   "options": [
+    "faint",
+    "repulsive",
+    "familiar",
+    "sudden"
+   ],
+   "answer": 1,
+   "why": "A crew fleeing the kitchen shows the smell caused strong disgust."
+  }
+ },
+ {
+  "id": "theorize",
+  "senses": [
+   {
+    "synonyms": [
+     "speculate",
+     "hypothesize",
+     "conjecture"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "theoria (Greek)",
+    "meaning": "contemplation, speculation"
+   },
+   {
+    "part": "-izein (Greek)",
+    "meaning": "to act, to make"
+   }
+  ],
+  "context": {
+   "text": "Without access to the old records, historians can only ______ about why the village was abandoned, since no one saw it happen.",
+   "options": [
+    "calculate",
+    "confirm",
+    "theorize",
+    "announce"
+   ],
+   "answer": 2,
+   "why": "Without records, they can only offer explanations without firm proof."
+  }
+ },
+ {
+  "id": "virtuous",
+  "senses": [
+   {
+    "synonyms": [
+     "righteous",
+     "upright",
+     "moral"
+    ],
+    "antonyms": [
+     "immoral",
+     "wicked",
+     "corrupt"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "virtus (Latin)",
+    "meaning": "moral strength, excellence"
+   },
+   {
+    "part": "vir (Latin)",
+    "meaning": "man"
+   }
+  ],
+  "context": {
+   "text": "Villagers praised the ______ baker, who returned extra change to customers and never cheated anyone, even when no one would have noticed.",
+   "options": [
+    "wealthy",
+    "clever",
+    "famous",
+    "virtuous"
+   ],
+   "answer": 3,
+   "why": "Honesty even when unobserved shows high moral standards."
+  }
+ },
+ {
+  "id": "diligent",
+  "senses": [
+   {
+    "synonyms": [
+     "hardworking",
+     "industrious",
+     "conscientious"
+    ],
+    "antonyms": [
+     "lazy",
+     "careless",
+     "negligent"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "diligere (Latin)",
+    "meaning": "to value, to esteem"
+   },
+   {
+    "part": "legere (Latin)",
+    "meaning": "to choose, to gather"
+   }
+  ],
+  "context": {
+   "text": "A ______ student, she reviewed her notes for an hour every evening, even in weeks when no exams were scheduled.",
+   "options": [
+    "diligent",
+    "brilliant",
+    "nervous",
+    "popular"
+   ],
+   "answer": 0,
+   "why": "Steady review without an exam deadline shows careful, regular effort."
+  }
+ },
+ {
+  "id": "systematic",
+  "senses": [
+   {
+    "synonyms": [
+     "methodical",
+     "orderly",
+     "structured"
+    ],
+    "antonyms": [
+     "haphazard",
+     "chaotic",
+     "disorganized"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "systema (Greek)",
+    "meaning": "organized whole"
+   },
+   {
+    "part": "synistanai (Greek)",
+    "meaning": "to bring together, to organize"
+   }
+  ],
+  "context": {
+   "text": "Rather than searching at random, the detectives conducted a ______ search of the building, checking each room in turn from top to bottom.",
+   "options": [
+    "hasty",
+    "public",
+    "systematic",
+    "silent"
+   ],
+   "answer": 2,
+   "why": "Checking each room in turn follows a fixed method."
+  }
+ }
+]

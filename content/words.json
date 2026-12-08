@@ -18041,7 +18041,17 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "a statement of disagreement or disapproval"
+     "def": "a statement of disagreement or disapproval",
+     "synonyms": [
+      "protest",
+      "complaint",
+      "dissent"
+     ],
+     "antonyms": [
+      "approval",
+      "endorsement",
+      "consent"
+     ]
     }
    ],
    "examples": [
@@ -18114,6 +18124,27 @@
     "zipf": 3.77,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "obicere (Latin)",
+     "meaning": "to throw against, to oppose"
+    },
+    {
+     "part": "jacere (Latin)",
+     "meaning": "to throw"
+    }
+   ],
+   "context": {
+    "text": "When the council proposed closing the library, several residents raised a formal ______ at the meeting and asked that the vote be delayed.",
+    "options": [
+     "objection",
+     "invitation",
+     "donation",
+     "budget"
+    ],
+    "answer": 0,
+    "why": "Asking to delay a vote shows residents were voicing disagreement."
    }
   },
   {
@@ -18129,7 +18160,17 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "the ability to do something successfully or well"
+     "def": "the ability to do something successfully or well",
+     "synonyms": [
+      "skill",
+      "proficiency",
+      "capability"
+     ],
+     "antonyms": [
+      "incompetence",
+      "inability",
+      "ineptitude"
+     ]
     }
    ],
    "examples": [
@@ -18202,6 +18243,27 @@
     "zipf": 3.58,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "competere (Latin)",
+     "meaning": "to be suitable, to be fit"
+    },
+    {
+     "part": "petere (Latin)",
+     "meaning": "to seek, to aim at"
+    }
+   ],
+   "context": {
+    "text": "Employers say that a graduate's ______ with spreadsheets matters more than a high grade, because it shows she can do the work from her first day.",
+    "options": [
+     "enthusiasm",
+     "competence",
+     "tolerance",
+     "curiosity"
+    ],
+    "answer": 1,
+    "why": "Showing she can do the work from day one points to real ability."
    }
   },
   {
@@ -18217,7 +18279,12 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "sacred writings of a religion"
+     "def": "sacred writings of a religion",
+     "synonyms": [
+      "canon",
+      "gospel"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -18290,6 +18357,27 @@
     "zipf": 3.77,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "scriptura (Latin)",
+     "meaning": "a writing"
+    },
+    {
+     "part": "scribere (Latin)",
+     "meaning": "to write"
+    }
+   ],
+   "context": {
+    "text": "The monks spent decades copying the ______ of their faith by hand onto scrolls, believing that its teachings should guide how every member of the community lived.",
+    "options": [
+     "calendar",
+     "ledger",
+     "chronicle",
+     "scripture"
+    ],
+    "answer": 3,
+    "why": "Texts believed to come from God are a faith's sacred writings."
    }
   },
   {
@@ -18305,11 +18393,25 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "an event or incident"
+     "def": "an event or incident",
+     "synonyms": [
+      "event",
+      "incident",
+      "happening"
+     ],
+     "antonyms": []
     },
     {
      "pos": "noun",
-     "def": "the fact of something happening or existing"
+     "def": "the fact of something happening or existing",
+     "synonyms": [
+      "presence",
+      "existence",
+      "appearance"
+     ],
+     "antonyms": [
+      "absence"
+     ]
     }
    ],
    "examples": [
@@ -18382,6 +18484,27 @@
     "zipf": 3.77,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "occurrere (Latin)",
+     "meaning": "to happen, to meet"
+    },
+    {
+     "part": "currere (Latin)",
+     "meaning": "to run"
+    }
+   ],
+   "context": {
+    "text": "Scientists were alarmed by the frequent ______ of the disease in the valley, where more cases appeared each month.",
+    "options": [
+     "occurrence",
+     "cure",
+     "shortage",
+     "rumor"
+    ],
+    "answer": 0,
+    "why": "More cases each month means the disease keeps turning up."
    }
   },
   {
@@ -18397,7 +18520,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "not serious; silly or trivial"
+     "def": "not serious; silly or trivial",
+     "synonyms": [
+      "trivial",
+      "silly",
+      "flimsy"
+     ],
+     "antonyms": [
+      "serious",
+      "weighty"
+     ]
     }
    ],
    "examples": [
@@ -18470,6 +18602,23 @@
     "zipf": 3.22,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "frivolus (Latin)",
+     "meaning": "silly, worthless"
+    }
+   ],
+   "context": {
+    "text": "The judge dismissed the lawsuit as ______, noting that it was filed over a disagreement too minor to justify the court's time.",
+    "options": [
+     "unprecedented",
+     "overdue",
+     "frivolous",
+     "complex"
+    ],
+    "answer": 2,
+    "why": "A dispute too minor to deserve court time is not serious."
    }
   },
   {
@@ -18485,7 +18634,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "causing strong dislike or disgust"
+     "def": "causing strong dislike or disgust",
+     "synonyms": [
+      "revolting",
+      "disgusting",
+      "repellent"
+     ],
+     "antonyms": [
+      "attractive",
+      "appealing",
+      "delightful"
+     ]
     }
    ],
    "examples": [
@@ -18558,6 +18717,27 @@
     "zipf": 3.18,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "repellere (Latin)",
+     "meaning": "to drive back"
+    },
+    {
+     "part": "pellere (Latin)",
+     "meaning": "to drive"
+    }
+   ],
+   "context": {
+    "text": "The smell from the spoiled fish was so ______ that the entire crew left the kitchen and refused to return until it had been cleaned.",
+    "options": [
+     "faint",
+     "repulsive",
+     "familiar",
+     "sudden"
+    ],
+    "answer": 1,
+    "why": "A crew fleeing the kitchen shows the smell caused strong disgust."
    }
   },
   {
@@ -18573,7 +18753,13 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to form a theory or explanation, often without firm proof"
+     "def": "to form a theory or explanation, often without firm proof",
+     "synonyms": [
+      "speculate",
+      "hypothesize",
+      "conjecture"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -18646,6 +18832,27 @@
     "zipf": 2.54,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "theoria (Greek)",
+     "meaning": "contemplation, speculation"
+    },
+    {
+     "part": "-izein (Greek)",
+     "meaning": "to act, to make"
+    }
+   ],
+   "context": {
+    "text": "Without access to the old records, historians can only ______ about why the village was abandoned, since no one saw it happen.",
+    "options": [
+     "calculate",
+     "confirm",
+     "theorize",
+     "announce"
+    ],
+    "answer": 2,
+    "why": "Without records, they can only offer explanations without firm proof."
    }
   },
   {
@@ -18661,7 +18868,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "having high moral standards"
+     "def": "having high moral standards",
+     "synonyms": [
+      "righteous",
+      "upright",
+      "moral"
+     ],
+     "antonyms": [
+      "immoral",
+      "wicked",
+      "corrupt"
+     ]
     }
    ],
    "examples": [
@@ -18734,6 +18951,27 @@
     "zipf": 3.23,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "virtus (Latin)",
+     "meaning": "moral strength, excellence"
+    },
+    {
+     "part": "vir (Latin)",
+     "meaning": "man"
+    }
+   ],
+   "context": {
+    "text": "Villagers praised the ______ baker, who returned extra change to customers and never cheated anyone, even when no one would have noticed.",
+    "options": [
+     "wealthy",
+     "clever",
+     "famous",
+     "virtuous"
+    ],
+    "answer": 3,
+    "why": "Honesty even when unobserved shows high moral standards."
    }
   },
   {
@@ -18749,7 +18987,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "showing steady, careful effort in work or duties"
+     "def": "showing steady, careful effort in work or duties",
+     "synonyms": [
+      "hardworking",
+      "industrious",
+      "conscientious"
+     ],
+     "antonyms": [
+      "lazy",
+      "careless",
+      "negligent"
+     ]
     }
    ],
    "examples": [
@@ -18822,6 +19070,27 @@
     "zipf": 3.23,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "diligere (Latin)",
+     "meaning": "to value, to esteem"
+    },
+    {
+     "part": "legere (Latin)",
+     "meaning": "to choose, to gather"
+    }
+   ],
+   "context": {
+    "text": "A ______ student, she reviewed her notes for an hour every evening, even in weeks when no exams were scheduled.",
+    "options": [
+     "diligent",
+     "brilliant",
+     "nervous",
+     "popular"
+    ],
+    "answer": 0,
+    "why": "Steady review without an exam deadline shows careful, regular effort."
    }
   },
   {
@@ -18837,7 +19106,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "done according to a fixed plan or method; thorough"
+     "def": "done according to a fixed plan or method; thorough",
+     "synonyms": [
+      "methodical",
+      "orderly",
+      "structured"
+     ],
+     "antonyms": [
+      "haphazard",
+      "chaotic",
+      "disorganized"
+     ]
     }
    ],
    "examples": [
@@ -18910,6 +19189,27 @@
     "zipf": 3.87,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "systema (Greek)",
+     "meaning": "organized whole"
+    },
+    {
+     "part": "synistanai (Greek)",
+     "meaning": "to bring together, to organize"
+    }
+   ],
+   "context": {
+    "text": "Rather than searching at random, the detectives conducted a ______ search of the building, checking each room in turn from top to bottom.",
+    "options": [
+     "hasty",
+     "public",
+     "systematic",
+     "silent"
+    ],
+    "answer": 2,
+    "why": "Checking each room in turn follows a fixed method."
    }
   },
   {
