@@ -24111,7 +24111,17 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to confirm or support a statement or theory with evidence"
+     "def": "to confirm or support a statement or theory with evidence",
+     "synonyms": [
+      "confirm",
+      "verify",
+      "substantiate"
+     ],
+     "antonyms": [
+      "contradict",
+      "refute",
+      "disprove"
+     ]
     }
    ],
    "examples": [
@@ -24184,6 +24194,31 @@
     "zipf": 2.92,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "corroborare (Latin)",
+     "meaning": "to strengthen, to confirm"
+    },
+    {
+     "part": "con- (Latin)",
+     "meaning": "together, thoroughly"
+    },
+    {
+     "part": "robur (Latin)",
+     "meaning": "oak, strength"
+    }
+   ],
+   "context": {
+    "text": "Security footage of the man leaving at midnight helped ______ the witness's account, since the film showed the same details she had described.",
+    "options": [
+     "corroborate",
+     "complicate",
+     "publicize",
+     "overshadow"
+    ],
+    "answer": 0,
+    "why": "Footage matching her details supports her story with evidence."
    }
   },
   {
@@ -24199,7 +24234,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "wanting revenge; spiteful"
+     "def": "wanting revenge; spiteful",
+     "synonyms": [
+      "vengeful",
+      "spiteful",
+      "malicious"
+     ],
+     "antonyms": [
+      "forgiving",
+      "merciful"
+     ]
     }
    ],
    "examples": [
@@ -24272,6 +24316,23 @@
     "zipf": 2.98,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "vindicta (Latin)",
+     "meaning": "revenge, punishment"
+    }
+   ],
+   "context": {
+    "text": "After losing the election, the mayor became ______ and spent years trying to ruin the careers of everyone who had opposed him.",
+    "options": [
+     "reclusive",
+     "ambitious",
+     "vindictive",
+     "erratic"
+    ],
+    "answer": 2,
+    "why": "Trying to ruin opponents for years shows a wish for revenge."
    }
   },
   {
@@ -24287,11 +24348,27 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to piece together past events from evidence"
+     "def": "to piece together past events from evidence",
+     "synonyms": [
+      "recreate",
+      "reassemble",
+      "retrace"
+     ],
+     "antonyms": []
     },
     {
      "pos": "verb",
-     "def": "to build again after damage"
+     "def": "to build again after damage",
+     "synonyms": [
+      "rebuild",
+      "restore",
+      "remake"
+     ],
+     "antonyms": [
+      "demolish",
+      "destroy",
+      "raze"
+     ]
     }
    ],
    "examples": [
@@ -24364,6 +24441,27 @@
     "zipf": 3.22,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "re- (Latin)",
+     "meaning": "again"
+    },
+    {
+     "part": "construere (Latin)",
+     "meaning": "to build, to pile together"
+    }
+   ],
+   "context": {
+    "text": "Using fingerprints, phone records, and a few torn receipts, detectives worked for weeks to ______ the events of the night the safe was emptied.",
+    "options": [
+     "invent",
+     "conceal",
+     "publicize",
+     "reconstruct"
+    ],
+    "answer": 3,
+    "why": "Piecing together a past night from small clues is rebuilding events from evidence."
    }
   },
   {
@@ -24379,7 +24477,16 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to prevent something from happening; to make impossible"
+     "def": "to prevent something from happening; to make impossible",
+     "synonyms": [
+      "prevent",
+      "forestall",
+      "bar"
+     ],
+     "antonyms": [
+      "allow",
+      "permit"
+     ]
     }
    ],
    "examples": [
@@ -24452,6 +24559,31 @@
     "zipf": 3.03,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "praecludere (Latin)",
+     "meaning": "to shut off, to hinder"
+    },
+    {
+     "part": "prae- (Latin)",
+     "meaning": "before"
+    },
+    {
+     "part": "claudere (Latin)",
+     "meaning": "to shut, to close"
+    }
+   ],
+   "context": {
+    "text": "A strict rule against late applications can ______ a student from being considered, no matter how good the reason for missing the deadline.",
+    "options": [
+     "discourage",
+     "preclude",
+     "exempt",
+     "delay"
+    ],
+    "answer": 1,
+    "why": "A rule that shuts out all late applicants makes consideration impossible."
    }
   },
   {
@@ -24467,7 +24599,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "wise and sensible to do; recommended"
+     "def": "wise and sensible to do; recommended",
+     "synonyms": [
+      "wise",
+      "prudent",
+      "judicious"
+     ],
+     "antonyms": [
+      "unwise",
+      "foolish",
+      "imprudent"
+     ]
     }
    ],
    "examples": [
@@ -24540,6 +24682,31 @@
     "zipf": 3.26,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "aviser (Old French)",
+     "meaning": "to advise, to consider"
+    },
+    {
+     "part": "ad- (Latin)",
+     "meaning": "toward"
+    },
+    {
+     "part": "videre (Latin)",
+     "meaning": "to see"
+    }
+   ],
+   "context": {
+    "text": "Because the trail was icy, the guide thought it ______ to turn back before reaching the summit.",
+    "options": [
+     "advisable",
+     "premature",
+     "excessive",
+     "customary"
+    ],
+    "answer": 0,
+    "why": "Turning back on ice is the wise, recommended choice."
    }
   },
   {
@@ -24555,7 +24722,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "lacking something necessary; inadequate"
+     "def": "lacking something necessary; inadequate",
+     "synonyms": [
+      "lacking",
+      "inadequate",
+      "insufficient"
+     ],
+     "antonyms": [
+      "adequate",
+      "sufficient"
+     ]
     }
    ],
    "examples": [
@@ -24628,6 +24804,31 @@
     "zipf": 3.33,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "deficere (Latin)",
+     "meaning": "to fail, to be wanting"
+    },
+    {
+     "part": "de- (Latin)",
+     "meaning": "away, down"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to make, to do"
+    }
+   ],
+   "context": {
+    "text": "A diet that is ______ in iron can leave a person tired and pale, which is why doctors often recommend eating beans and leafy greens.",
+    "options": [
+     "excessive",
+     "variable",
+     "deficient",
+     "consistent"
+    ],
+    "answer": 2,
+    "why": "Doctors recommending iron-rich foods shows the diet is missing something necessary."
    }
   },
   {
@@ -24643,11 +24844,26 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "conflict or disagreement between people"
+     "def": "conflict or disagreement between people",
+     "synonyms": [
+      "conflict",
+      "discord",
+      "tension"
+     ],
+     "antonyms": [
+      "harmony",
+      "agreement",
+      "accord"
+     ]
     },
     {
      "pos": "noun",
-     "def": "the force that resists motion between surfaces that touch"
+     "def": "the force that resists motion between surfaces that touch",
+     "synonyms": [
+      "resistance",
+      "drag"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -24720,6 +24936,23 @@
     "zipf": 3.71,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "fricare (Latin)",
+     "meaning": "to rub"
+    }
+   ],
+   "context": {
+    "text": "Sprinkling sand on the icy road increased the ______ between tires and pavement, so cars could stop more quickly.",
+    "options": [
+     "distance",
+     "visibility",
+     "momentum",
+     "friction"
+    ],
+    "answer": 3,
+    "why": "Sand makes surfaces grip, which resists motion and shortens stopping."
    }
   },
   {
@@ -24735,11 +24968,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "giving off light; bright"
+     "def": "giving off light; bright",
+     "synonyms": [
+      "glowing",
+      "radiant",
+      "shining"
+     ],
+     "antonyms": [
+      "dark",
+      "dim",
+      "dull"
+     ]
     },
     {
      "pos": "adj",
-     "def": "very clear and inspiring"
+     "def": "very clear and inspiring",
+     "synonyms": [
+      "brilliant",
+      "enlightening",
+      "illuminating"
+     ],
+     "antonyms": [
+      "obscure",
+      "muddled"
+     ]
     }
    ],
    "examples": [
@@ -24812,6 +25064,27 @@
     "zipf": 3.24,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "luminosus (Latin)",
+     "meaning": "full of light"
+    },
+    {
+     "part": "lumen (Latin)",
+     "meaning": "light"
+    }
+   ],
+   "context": {
+    "text": "The jellyfish drifted through the dark water like a ______ lantern, its soft blue shimmer visible from the boat deck far above.",
+    "options": [
+     "fragile",
+     "luminous",
+     "ornate",
+     "tangled"
+    ],
+    "answer": 1,
+    "why": "A glow visible from far above shows it gives off light."
    }
   },
   {
@@ -24827,11 +25100,31 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to recognize or show the difference between things"
+     "def": "to recognize or show the difference between things",
+     "synonyms": [
+      "distinguish",
+      "discern",
+      "separate"
+     ],
+     "antonyms": [
+      "confuse",
+      "conflate",
+      "equate"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to make something different or distinct"
+     "def": "to make something different or distinct",
+     "synonyms": [
+      "diversify",
+      "individualize",
+      "customize"
+     ],
+     "antonyms": [
+      "standardize",
+      "equalize",
+      "homogenize"
+     ]
     }
    ],
    "examples": [
@@ -24904,6 +25197,31 @@
     "zipf": 3.62,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "differre (Latin)",
+     "meaning": "to carry apart, to differ"
+    },
+    {
+     "part": "dis- (Latin)",
+     "meaning": "apart"
+    },
+    {
+     "part": "ferre (Latin)",
+     "meaning": "to carry, to bear"
+    }
+   ],
+   "context": {
+    "text": "Even experts sometimes struggle to ______ the venomous coral snake from the harmless milk snake, because their colored bands look so alike.",
+    "options": [
+     "protect",
+     "release",
+     "differentiate",
+     "remove"
+    ],
+    "answer": 2,
+    "why": "Look-alike snakes are hard to tell apart."
    }
   },
   {
@@ -24919,7 +25237,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "angry because something seems unfair"
+     "def": "angry because something seems unfair",
+     "synonyms": [
+      "outraged",
+      "resentful",
+      "incensed"
+     ],
+     "antonyms": [
+      "content",
+      "unbothered"
+     ]
     }
    ],
    "examples": [
@@ -24992,6 +25319,31 @@
     "zipf": 2.86,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "indignari (Latin)",
+     "meaning": "to be angry at, to deem unworthy"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "dignus (Latin)",
+     "meaning": "worthy"
+    }
+   ],
+   "context": {
+    "text": "When the waiter gave a smaller table to a later arrival, the family grew ______ and demanded to know why they had been treated differently.",
+    "options": [
+     "indignant",
+     "confused",
+     "apologetic",
+     "skeptical"
+    ],
+    "answer": 0,
+    "why": "Demanding an explanation for unequal treatment shows anger at unfairness."
    }
   },
   {

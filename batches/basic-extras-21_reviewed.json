@@ -1,0 +1,432 @@
+[
+ {
+  "id": "corroborate",
+  "senses": [
+   {
+    "synonyms": [
+     "confirm",
+     "verify",
+     "substantiate"
+    ],
+    "antonyms": [
+     "contradict",
+     "refute",
+     "disprove"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "corroborare (Latin)",
+    "meaning": "to strengthen, to confirm"
+   },
+   {
+    "part": "con- (Latin)",
+    "meaning": "together, thoroughly"
+   },
+   {
+    "part": "robur (Latin)",
+    "meaning": "oak, strength"
+   }
+  ],
+  "context": {
+   "text": "Security footage of the man leaving at midnight helped ______ the witness's account, since the film showed the same details she had described.",
+   "options": [
+    "corroborate",
+    "complicate",
+    "publicize",
+    "overshadow"
+   ],
+   "answer": 0,
+   "why": "Footage matching her details supports her story with evidence."
+  }
+ },
+ {
+  "id": "vindictive",
+  "senses": [
+   {
+    "synonyms": [
+     "vengeful",
+     "spiteful",
+     "malicious"
+    ],
+    "antonyms": [
+     "forgiving",
+     "merciful"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "vindicta (Latin)",
+    "meaning": "revenge, punishment"
+   }
+  ],
+  "context": {
+   "text": "After losing the election, the mayor became ______ and spent years trying to ruin the careers of everyone who had opposed him.",
+   "options": [
+    "reclusive",
+    "ambitious",
+    "vindictive",
+    "erratic"
+   ],
+   "answer": 2,
+   "why": "Trying to ruin opponents for years shows a wish for revenge."
+  }
+ },
+ {
+  "id": "reconstruct",
+  "senses": [
+   {
+    "synonyms": [
+     "recreate",
+     "reassemble",
+     "retrace"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "rebuild",
+     "restore",
+     "remake"
+    ],
+    "antonyms": [
+     "demolish",
+     "destroy",
+     "raze"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "re- (Latin)",
+    "meaning": "again"
+   },
+   {
+    "part": "construere (Latin)",
+    "meaning": "to build, to pile together"
+   }
+  ],
+  "context": {
+   "text": "Using fingerprints, phone records, and a few torn receipts, detectives worked for weeks to ______ the events of the night the safe was emptied.",
+   "options": [
+    "invent",
+    "conceal",
+    "publicize",
+    "reconstruct"
+   ],
+   "answer": 3,
+   "why": "Piecing together a past night from small clues is rebuilding events from evidence."
+  }
+ },
+ {
+  "id": "preclude",
+  "senses": [
+   {
+    "synonyms": [
+     "prevent",
+     "forestall",
+     "bar"
+    ],
+    "antonyms": [
+     "allow",
+     "permit"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "praecludere (Latin)",
+    "meaning": "to shut off, to hinder"
+   },
+   {
+    "part": "prae- (Latin)",
+    "meaning": "before"
+   },
+   {
+    "part": "claudere (Latin)",
+    "meaning": "to shut, to close"
+   }
+  ],
+  "context": {
+   "text": "A strict rule against late applications can ______ a student from being considered, no matter how good the reason for missing the deadline.",
+   "options": [
+    "discourage",
+    "preclude",
+    "exempt",
+    "delay"
+   ],
+   "answer": 1,
+   "why": "A rule that shuts out all late applicants makes consideration impossible."
+  }
+ },
+ {
+  "id": "advisable",
+  "senses": [
+   {
+    "synonyms": [
+     "wise",
+     "prudent",
+     "judicious"
+    ],
+    "antonyms": [
+     "unwise",
+     "foolish",
+     "imprudent"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "aviser (Old French)",
+    "meaning": "to advise, to consider"
+   },
+   {
+    "part": "ad- (Latin)",
+    "meaning": "toward"
+   },
+   {
+    "part": "videre (Latin)",
+    "meaning": "to see"
+   }
+  ],
+  "context": {
+   "text": "Because the trail was icy, the guide thought it ______ to turn back before reaching the summit.",
+   "options": [
+    "advisable",
+    "premature",
+    "excessive",
+    "customary"
+   ],
+   "answer": 0,
+   "why": "Turning back on ice is the wise, recommended choice."
+  }
+ },
+ {
+  "id": "deficient",
+  "senses": [
+   {
+    "synonyms": [
+     "lacking",
+     "inadequate",
+     "insufficient"
+    ],
+    "antonyms": [
+     "adequate",
+     "sufficient"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "deficere (Latin)",
+    "meaning": "to fail, to be wanting"
+   },
+   {
+    "part": "de- (Latin)",
+    "meaning": "away, down"
+   },
+   {
+    "part": "facere (Latin)",
+    "meaning": "to make, to do"
+   }
+  ],
+  "context": {
+   "text": "A diet that is ______ in iron can leave a person tired and pale, which is why doctors often recommend eating beans and leafy greens.",
+   "options": [
+    "excessive",
+    "variable",
+    "deficient",
+    "consistent"
+   ],
+   "answer": 2,
+   "why": "Doctors recommending iron-rich foods shows the diet is missing something necessary."
+  }
+ },
+ {
+  "id": "friction",
+  "senses": [
+   {
+    "synonyms": [
+     "conflict",
+     "discord",
+     "tension"
+    ],
+    "antonyms": [
+     "harmony",
+     "agreement",
+     "accord"
+    ]
+   },
+   {
+    "synonyms": [
+     "resistance",
+     "drag"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "fricare (Latin)",
+    "meaning": "to rub"
+   }
+  ],
+  "context": {
+   "text": "Sprinkling sand on the icy road increased the ______ between tires and pavement, so cars could stop more quickly.",
+   "options": [
+    "distance",
+    "visibility",
+    "momentum",
+    "friction"
+   ],
+   "answer": 3,
+   "why": "Sand makes surfaces grip, which resists motion and shortens stopping."
+  }
+ },
+ {
+  "id": "luminous",
+  "senses": [
+   {
+    "synonyms": [
+     "glowing",
+     "radiant",
+     "shining"
+    ],
+    "antonyms": [
+     "dark",
+     "dim",
+     "dull"
+    ]
+   },
+   {
+    "synonyms": [
+     "brilliant",
+     "enlightening",
+     "illuminating"
+    ],
+    "antonyms": [
+     "obscure",
+     "muddled"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "luminosus (Latin)",
+    "meaning": "full of light"
+   },
+   {
+    "part": "lumen (Latin)",
+    "meaning": "light"
+   }
+  ],
+  "context": {
+   "text": "The jellyfish drifted through the dark water like a ______ lantern, its soft blue shimmer visible from the boat deck far above.",
+   "options": [
+    "fragile",
+    "luminous",
+    "ornate",
+    "tangled"
+   ],
+   "answer": 1,
+   "why": "A glow visible from far above shows it gives off light."
+  }
+ },
+ {
+  "id": "differentiate",
+  "senses": [
+   {
+    "synonyms": [
+     "distinguish",
+     "discern",
+     "separate"
+    ],
+    "antonyms": [
+     "confuse",
+     "conflate",
+     "equate"
+    ]
+   },
+   {
+    "synonyms": [
+     "diversify",
+     "individualize",
+     "customize"
+    ],
+    "antonyms": [
+     "standardize",
+     "equalize",
+     "homogenize"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "differre (Latin)",
+    "meaning": "to carry apart, to differ"
+   },
+   {
+    "part": "dis- (Latin)",
+    "meaning": "apart"
+   },
+   {
+    "part": "ferre (Latin)",
+    "meaning": "to carry, to bear"
+   }
+  ],
+  "context": {
+   "text": "Even experts sometimes struggle to ______ the venomous coral snake from the harmless milk snake, because their colored bands look so alike.",
+   "options": [
+    "protect",
+    "release",
+    "differentiate",
+    "remove"
+   ],
+   "answer": 2,
+   "why": "Look-alike snakes are hard to tell apart."
+  }
+ },
+ {
+  "id": "indignant",
+  "senses": [
+   {
+    "synonyms": [
+     "outraged",
+     "resentful",
+     "incensed"
+    ],
+    "antonyms": [
+     "content",
+     "unbothered"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "indignari (Latin)",
+    "meaning": "to be angry at, to deem unworthy"
+   },
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "dignus (Latin)",
+    "meaning": "worthy"
+   }
+  ],
+  "context": {
+   "text": "When the waiter gave a smaller table to a later arrival, the family grew ______ and demanded to know why they had been treated differently.",
+   "options": [
+    "indignant",
+    "confused",
+    "apologetic",
+    "skeptical"
+   ],
+   "answer": 0,
+   "why": "Demanding an explanation for unequal treatment shows anger at unfairness."
+  }
+ }
+]
