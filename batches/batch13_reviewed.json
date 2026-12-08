@@ -1,1036 +1,1036 @@
 [
-  {
-    "id": "gratuitous",
-    "senses": [
-      {
-        "pos": "adj",
-        "def": "done or given without good reason and not needed",
-        "synonyms": [
-          "unnecessary",
-          "needless",
-          "unwarranted"
-        ],
-        "antonyms": [
-          "justified",
-          "warranted"
-        ]
-      }
+ {
+  "id": "gratuitous",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "done or given without good reason and not needed",
+    "synonyms": [
+     "unnecessary",
+     "needless",
+     "unwarranted"
     ],
-    "examples": [
-      {
-        "text": "Some historians have called the destruction of Dresden in February 1945 gratuitous, arguing that the war was nearly won and the city had little military value.",
-        "form": "gratuitous",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "Roman writers such as Tacitus criticized the emperor Nero for gratuitous cruelty, including punishments that served no purpose except to spread fear.",
-        "form": "gratuitous",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "Medical guidelines warn against gratuitous testing, since extra scans that a patient does not need can cost money and expose the body to radiation.",
-        "form": "gratuitous",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "Engineers try to avoid gratuitous complexity, since every extra part in a machine is another piece that can break.",
-        "form": "gratuitous",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "The critic complained that the novel's gratuitous detours into the narrator's travel diary slowed the plot without adding anything to the story.",
-        "form": "gratuitous",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "In the play, the villain's gratuitous insults to a servant show his cruelty but do nothing to advance his secret plan.",
-        "form": "gratuitous",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "Some researchers argue that gratuitous violence in films adds little to a story while making viewers less sensitive to real harm.",
-        "form": "gratuitous",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "Sociologists note that gratuitous rudeness, such as mocking a stranger for no reason, can quickly damage trust in a community.",
-        "form": "gratuitous",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "The airline faced criticism for gratuitous fees, such as charging passengers extra to print a boarding pass at the airport.",
-        "form": "gratuitous",
-        "sense": 0,
-        "field": "Current affairs"
-      },
-      {
-        "text": "Reviewers said the app's gratuitous pop-up ads made it nearly impossible to read the news without tapping the screen dozens of times.",
-        "form": "gratuitous",
-        "sense": 0,
-        "field": "Current affairs"
-      }
-    ],
-    "roots": [
-      {
-        "part": "gratus (Latin)",
-        "meaning": "pleasing, free"
-      },
-      {
-        "part": "gratuitus (Latin)",
-        "meaning": "freely given, without cause"
-      }
-    ],
-    "context": {
-      "text": "The editor cut the long description of the wallpaper because it was ______; it added nothing to the story and only made the chapter longer than it needed to be.",
-      "options": [
-        "vivid",
-        "gratuitous",
-        "familiar",
-        "honest"
-      ],
-      "answer": 1,
-      "why": "The passage added nothing and was not needed, so the missing word means done without good reason."
-    }
-  },
-  {
-    "id": "presumptuous",
-    "senses": [
-      {
-        "pos": "adj",
-        "def": "too bold in acting as if one has a right to do something",
-        "synonyms": [
-          "arrogant",
-          "forward",
-          "overbold"
-        ],
-        "antonyms": [
-          "humble",
-          "modest"
-        ]
-      }
-    ],
-    "examples": [
-      {
-        "text": "Many European monarchs considered Napoleon's decision to crown himself emperor in 1804 presumptuous, since he claimed a rank traditionally held by old royal families.",
-        "form": "presumptuous",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "British officials found it presumptuous when colonial assemblies in the 1760s claimed the right to decide their own taxes.",
-        "form": "presumptuous",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "A beginner in a laboratory might seem presumptuous if she rearranges a senior scientist's equipment without asking, even when she means well.",
-        "form": "presumptuous",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "A researcher would be presumptuous to reject the established model of planetary motion without examining the observations and mathematics that support it.",
-        "form": "presumptuous",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "In the novel, the presumptuous young clerk calls the duke by his first name at their very first meeting.",
-        "form": "presumptuous",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "In the fable, the presumptuous frog puffs himself up to match the size of the ox, and he finally bursts.",
-        "form": "presumptuous",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "Sociologists note that it can seem presumptuous when a newcomer to a small town gives advice on how the locals should run things.",
-        "form": "presumptuous",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "Etiquette scholars observe that it is presumptuous to invite yourself to a family celebration where no one has asked for your company.",
-        "form": "presumptuous",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "Many viewers thought it presumptuous for the new host to rename a long-running show on his very first day.",
-        "form": "presumptuous",
-        "sense": 0,
-        "field": "Current affairs"
-      },
-      {
-        "text": "Customers called it presumptuous when the store emailed them a bill for a service that they had never ordered.",
-        "form": "presumptuous",
-        "sense": 0,
-        "field": "Current affairs"
-      }
-    ],
-    "roots": [
-      {
-        "part": "prae- (Latin)",
-        "meaning": "before"
-      },
-      {
-        "part": "sumere (Latin)",
-        "meaning": "to take"
-      }
-    ],
-    "context": {
-      "text": "The new intern seemed ______ when, on her second day, she told the director how the whole company should be run and which projects should be dropped.",
-      "options": [
-        "nervous",
-        "generous",
-        "curious",
-        "presumptuous"
-      ],
-      "answer": 3,
-      "why": "A new intern lecturing the director shows too much boldness, so the missing word means overly bold."
-    }
-  },
-  {
-    "id": "undeniable",
-    "senses": [
-      {
-        "pos": "adj",
-        "def": "so obvious in its effect or quality that it cannot be denied",
-        "synonyms": [
-          "evident",
-          "obvious",
-          "unmistakable"
-        ],
-        "antonyms": [
-          "questionable",
-          "hidden"
-        ]
-      }
-    ],
-    "examples": [
-      {
-        "text": "The Industrial Revolution had an undeniable effect on daily life, as factory whistles and clocks increasingly set workers' schedules in place of the rhythms of farm life.",
-        "form": "undeniable",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "The impact of Rosa Parks's refusal to give up her bus seat in 1955 on the civil rights movement was undeniable.",
-        "form": "undeniable",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "The effect of vaccines on diseases such as smallpox is undeniable, since the disease was declared eradicated worldwide in 1980.",
-        "form": "undeniable",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "The pull of gravity is undeniable: drop any object near the Earth's surface and it falls to the ground.",
-        "form": "undeniable",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "In the novel, the heroine's talent for storytelling is undeniable, and even the harsh critic cannot hide his amazement.",
-        "form": "undeniable",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "In the poem, the sadness of autumn is undeniable, felt in every falling leaf and every short gray day.",
-        "form": "undeniable",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "Sociologists note that the influence of family on a child's habits is undeniable, even when the child later rejects those habits.",
-        "form": "undeniable",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "Economists say the effect of cheap phones on small businesses is undeniable, since farmers can now check market prices without traveling.",
-        "form": "undeniable",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "The singer's popularity among teenagers is undeniable, with her concerts selling out within minutes in every city on the tour.",
-        "form": "undeniable",
-        "sense": 0,
-        "field": "Current affairs"
-      },
-      {
-        "text": "The mayor admitted that the city's traffic problem was undeniable after commuters spent an average of an hour on the road each morning.",
-        "form": "undeniable",
-        "sense": 0,
-        "field": "Current affairs"
-      }
-    ],
-    "roots": [
-      {
-        "part": "un- (Old English)",
-        "meaning": "not"
-      },
-      {
-        "part": "denegare (Latin)",
-        "meaning": "to say no, refuse"
-      }
-    ],
-    "context": {
-      "text": "Even critics who disliked her style had to admit that the young pianist's skill was ______, since the entire audience stood and applauded for several minutes.",
-      "options": [
-        "undeniable",
-        "temporary",
-        "accidental",
-        "secret"
-      ],
-      "answer": 0,
-      "why": "Even critics had to admit it, so the missing word means impossible to deny."
-    }
-  },
-  {
-    "id": "immaterial",
-    "senses": [
-      {
-        "pos": "adj",
-        "def": "having no importance or relevance to the matter at hand",
-        "synonyms": [
-          "irrelevant",
-          "unimportant",
-          "beside the point"
-        ],
-        "antonyms": [
-          "relevant",
-          "significant"
-        ]
-      }
-    ],
-    "examples": [
-      {
-        "text": "The Nuremberg tribunals held that a defendant's official position was immaterial to guilt, so even high-ranking leaders were held responsible for their crimes.",
-        "form": "immaterial",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "After rebel barons occupied London in 1215, King John's objections to their demands became largely immaterial, and he agreed to seal Magna Carta at Runnymede.",
-        "form": "immaterial",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "In a fair experiment comparing plant growth, the brand of the plastic pots is immaterial as long as every pot holds the same soil and water.",
-        "form": "immaterial",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "For a falling object in a vacuum, weight is immaterial, because a feather and a hammer drop at the same rate.",
-        "form": "immaterial",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "In the novel, the detective treats the suspect's expensive coat as immaterial and focuses instead on the muddy boots by the door.",
-        "form": "immaterial",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "In the story, the old king insists that his son's age is immaterial; the boy must still pass all three tests.",
-        "form": "immaterial",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "Sociologists note that in many job interviews a candidate's hobbies are immaterial to the hiring decision, though some employers still ask about them.",
-        "form": "immaterial",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "Legal scholars say that a witness's accent is immaterial to whether the testimony is true, though listeners sometimes judge it unfairly.",
-        "form": "immaterial",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "The judge ruled that the company's good intentions were immaterial because the product still harmed its customers.",
-        "form": "immaterial",
-        "sense": 0,
-        "field": "Current affairs"
-      },
-      {
-        "text": "Voters told reporters that the candidate's haircut was immaterial and that they cared only about her plan for the schools.",
-        "form": "immaterial",
-        "sense": 0,
-        "field": "Current affairs"
-      }
-    ],
-    "roots": [
-      {
-        "part": "in- (Latin)",
-        "meaning": "not"
-      },
-      {
-        "part": "materia (Latin)",
-        "meaning": "matter, substance"
-      }
-    ],
-    "context": {
-      "text": "Which color of pen you use to sign the form is ______; the bank only cares that your signature matches the one it already has on file.",
-      "options": [
-        "dangerous",
-        "familiar",
-        "immaterial",
-        "suspicious"
-      ],
-      "answer": 2,
-      "why": "The pen does not matter to the bank, so the missing word means having no relevance."
-    }
-  },
-  {
-    "id": "conjure",
-    "senses": [
-      {
-        "pos": "verb",
-        "def": "to make a picture or feeling appear in the mind",
-        "synonyms": [
-          "evoke",
-          "summon",
-          "call up"
-        ],
-        "antonyms": [
-          "dispel",
-          "erase"
-        ]
-      },
-      {
-        "pos": "verb",
-        "def": "to make something appear as if by magic",
-        "synonyms": [
-          "produce",
-          "summon"
-        ],
-        "antonyms": [
-          "banish",
-          "remove"
-        ]
-      }
-    ],
-    "examples": [
-      {
-        "text": "The smell of smoke could conjure memories of the Great Fire of London for survivors who had lived through it in 1666.",
-        "form": "conjure",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "Nineteenth-century stage magicians conjured doves and flowers from empty hats, thrilling crowds in London and Paris.",
-        "form": "conjured",
-        "sense": 1,
-        "field": "History"
-      },
-      {
-        "text": "A sudden whiff of chlorine can conjure the memory of a childhood swimming pool, because smell is closely linked to memory in the brain.",
-        "form": "conjure",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "When sodium touches water, the reaction can seem to conjure flames from nowhere, because the heat produced may ignite the hydrogen gas that forms.",
-        "form": "conjure",
-        "sense": 1,
-        "field": "Science"
-      },
-      {
-        "text": "In the tale, the old wizard conjures a bridge of ice across the river with a single wave of his staff.",
-        "form": "conjures",
-        "sense": 1,
-        "field": "Literature"
-      },
-      {
-        "text": "In the poem, the sound of church bells conjures the quiet village of the speaker's childhood.",
-        "form": "conjures",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "Sociologists note that the word immigrant can conjure very different pictures in different people's minds, depending on their own experiences.",
-        "form": "conjure",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "Advertisers know that a simple word such as home can conjure feelings of comfort and safety in an audience.",
-        "form": "conjure",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "The chef conjured a three-course meal from leftover rice and a few vegetables in under twenty minutes.",
-        "form": "conjured",
-        "sense": 1,
-        "field": "Current affairs"
-      },
-      {
-        "text": "The new museum exhibit conjures the sights and sounds of a busy city street in the 1920s.",
-        "form": "conjures",
-        "sense": 0,
-        "field": "Current affairs"
-      }
-    ],
-    "roots": [
-      {
-        "part": "con- (Latin)",
-        "meaning": "together"
-      },
-      {
-        "part": "iurare (Latin)",
-        "meaning": "to swear"
-      }
-    ],
-    "context": {
-      "text": "The first notes of the old song ______ a picture of her grandmother's kitchen, with the smell of fresh bread and the sound of a radio playing softly.",
-      "options": [
-        "record",
-        "conjure",
-        "steal",
-        "cancel"
-      ],
-      "answer": 1,
-      "why": "The notes bring a picture to mind, so the missing word means to make an image appear in the mind."
-    }
-  },
-  {
-    "id": "indisputable",
-    "senses": [
-      {
-        "pos": "adj",
-        "def": "so clearly supported by evidence that it cannot be challenged",
-        "synonyms": [
-          "certain",
-          "unquestionable",
-          "proven"
-        ],
-        "antonyms": [
-          "doubtful",
-          "debatable"
-        ]
-      }
-    ],
-    "examples": [
-      {
-        "text": "Howard Carter's discovery of Tutankhamun's tomb in 1922 offered indisputable evidence that at least one royal burial had survived largely intact.",
-        "form": "indisputable",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "After the fall of Constantinople in 1453, Ottoman control of the city was indisputable, and the Byzantine Empire came to an end.",
-        "form": "indisputable",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "The fact that water boils at a lower temperature on high mountains is indisputable, since climbers and scientists have measured it many times.",
-        "form": "indisputable",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "Fossil finds provide indisputable evidence that dinosaurs once lived on every continent, including the cold and distant continent of Antarctica.",
-        "form": "indisputable",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "In the mystery, the detective produces an indisputable clue, a signed letter, that proves the butler was in the garden at midnight.",
-        "form": "indisputable",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "In the novel, the captain presents indisputable evidence that the ship has drifted far beyond its mapped course, and the crew falls silent.",
-        "form": "indisputable",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "Demographers note that the aging of the population in many countries is an indisputable fact, shown by decades of census figures.",
-        "form": "indisputable",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "Historians of law say that written records are often treated as indisputable proof of a sale or a marriage in court.",
-        "form": "indisputable",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "The store's security footage, checked against its timestamp and a second recording, provided indisputable proof of who had entered after closing time.",
-        "form": "indisputable",
-        "sense": 0,
-        "field": "Current affairs"
-      },
-      {
-        "text": "Her gold medal at the world championships made her victory in the event indisputable, even though fans kept debating who was the country's best swimmer.",
-        "form": "indisputable",
-        "sense": 0,
-        "field": "Current affairs"
-      }
-    ],
-    "roots": [
-      {
-        "part": "in- (Latin)",
-        "meaning": "not"
-      },
-      {
-        "part": "disputare (Latin)",
-        "meaning": "to examine, argue"
-      }
-    ],
-    "context": {
-      "text": "The signed receipt was ______ proof that Maria had already paid, and the shop owner finally stopped arguing with her and quietly apologized to her for his mistake.",
-      "options": [
-        "partial",
-        "forgotten",
-        "indisputable",
-        "private"
-      ],
-      "answer": 2,
-      "why": "The receipt ended the argument, so the missing word means proven too clearly to be argued against."
-    }
-  },
-  {
-    "id": "procure",
-    "senses": [
-      {
-        "pos": "verb",
-        "def": "to get something, usually with effort or care",
-        "synonyms": [
-          "obtain",
-          "acquire",
-          "secure"
-        ],
-        "antonyms": [
-          "relinquish",
-          "forgo"
-        ]
-      }
-    ],
-    "examples": [
-      {
-        "text": "In the 1500s, Spanish officials sent expeditions to procure gold and silver from the Americas, and their ships carried the metals back to Europe.",
-        "form": "procure",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "During World War II, the United States government worked to procure rubber from new sources after Japan cut off supplies from Southeast Asia in 1942.",
-        "form": "procure",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "Hummingbirds procure the energy they need by visiting hundreds of flowers each day to drink sweet nectar.",
-        "form": "procure",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "To procure rare samples of deep-sea creatures, scientists lower small robots to the ocean floor.",
-        "form": "procure",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "In the epic, the hero journeys to the underworld to procure a magic herb that can heal the king.",
-        "form": "procure",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "In the story, the poor girl uses her last coin to procure a loaf of bread for her sick brother.",
-        "form": "procure",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "Sociologists note that families in some regions procure clean water only by walking long distances each day.",
-        "form": "procure",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "Economists observe that small firms often find it harder to procure loans than large companies do.",
-        "form": "procure",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "The city hospital worked to procure more masks and gloves when infections rose sharply last winter.",
-        "form": "procure",
-        "sense": 0,
-        "field": "Current affairs"
-      },
-      {
-        "text": "Fans scrambled to procure tickets for the concert, and the ticket website crashed within a few minutes of opening.",
-        "form": "procure",
-        "sense": 0,
-        "field": "Current affairs"
-      }
-    ],
-    "roots": [
-      {
-        "part": "pro- (Latin)",
-        "meaning": "on behalf of"
-      },
-      {
-        "part": "curare (Latin)",
-        "meaning": "to take care of"
-      }
-    ],
-    "context": {
-      "text": "The museum hopes to ______ a rare painting for its new gallery, and it has already begun raising a great deal of money to pay for the purchase.",
-      "options": [
-        "photograph",
-        "procure",
-        "sweep",
-        "praise"
-      ],
-      "answer": 1,
-      "why": "The museum is raising money to get the painting, so the missing word means to obtain with effort."
-    }
-  },
-  {
-    "id": "amicable",
-    "senses": [
-      {
-        "pos": "adj",
-        "def": "friendly and peaceful, especially when people disagree",
-        "synonyms": [
-          "friendly",
-          "cordial",
-          "peaceable"
-        ],
-        "antonyms": [
-          "hostile",
-          "bitter"
-        ]
-      }
-    ],
-    "examples": [
-      {
-        "text": "After the Treaty of Ghent ended the War of 1812, relations between Britain and the United States grew more amicable, and later border questions were settled by talks.",
-        "form": "amicable",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "Czechoslovakia split into two countries in 1993 in an amicable way, a peaceful process that became known as the Velvet Divorce.",
-        "form": "amicable",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "Biologists describe the relationship between some cleaner fish and their larger clients as amicable, since the clients wait calmly while the cleaners eat parasites from their skin.",
-        "form": "amicable",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "Dogs raised together from puppyhood often form an amicable bond, resting near each other when they feel safe.",
-        "form": "amicable",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "In the novel, the two sisters settle their quarrel over their mother's ring in an amicable talk and then share a pot of tea.",
-        "form": "amicable",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "In the fable, the amicable bear shares his honey with every animal that passes his cave.",
-        "form": "amicable",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "Sociologists note that couples who divorce in an amicable way often find it easier to raise their children together.",
-        "form": "amicable",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "Negotiators say that agreements reached in an amicable atmosphere are more likely to last than those forced through under pressure.",
-        "form": "amicable",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "The two companies reached an amicable settlement and announced that the lawsuit would be dropped.",
-        "form": "amicable",
-        "sense": 0,
-        "field": "Current affairs"
-      },
-      {
-        "text": "The mayor and the union leader held an amicable meeting and agreed to keep talking next week.",
-        "form": "amicable",
-        "sense": 0,
-        "field": "Current affairs"
-      }
-    ],
-    "roots": [
-      {
-        "part": "amicus (Latin)",
-        "meaning": "friend"
-      },
-      {
-        "part": "-abilis (Latin)",
-        "meaning": "able to be, tending to"
-      }
-    ],
-    "context": {
-      "text": "Although the two coaches disagreed about the practice schedule for the whole season, their conversation stayed ______, and they shook hands at the end of the long meeting.",
-      "options": [
-        "rushed",
-        "secret",
-        "expensive",
-        "amicable"
-      ],
-      "answer": 3,
-      "why": "They disagreed but stayed friendly, so the missing word means friendly and peaceful."
-    }
-  },
-  {
-    "id": "hereditary",
-    "senses": [
-      {
-        "pos": "adj",
-        "def": "passed from parents to children through genes",
-        "synonyms": [
-          "inherited",
-          "genetic",
-          "familial"
-        ],
-        "antonyms": [
-          "acquired",
-          "learned"
-        ]
-      },
-      {
-        "pos": "adj",
-        "def": "passed down within a family as a right, such as a title",
-        "synonyms": [
-          "inherited",
-          "family-held"
-        ],
-        "antonyms": [
-          "elected",
-          "earned"
-        ]
-      }
-    ],
-    "examples": [
-      {
-        "text": "Under the system of hereditary monarchy in medieval Europe, a king's eldest son usually inherited the throne.",
-        "form": "hereditary",
-        "sense": 1,
-        "field": "History"
-      },
-      {
-        "text": "In ancient Egypt, the role of pharaoh was hereditary, usually passing from a ruler to his son or another close relative.",
-        "form": "hereditary",
-        "sense": 1,
-        "field": "History"
-      },
-      {
-        "text": "Hemophilia is a hereditary condition, passed from parents to children through genes on the X chromosome.",
-        "form": "hereditary",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "Gregor Mendel's pea-plant experiments in the 1860s showed that hereditary traits, such as flower color, are passed down in predictable patterns.",
-        "form": "hereditary",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "In the novel, the family's hereditary title, Baron of Ashmoor, passes to a distant cousin after the old lord dies.",
-        "form": "hereditary",
-        "sense": 1,
-        "field": "Literature"
-      },
-      {
-        "text": "In the fairy tale, the family's hereditary title passes to the eldest daughter, who must accept the crown on her sixteenth birthday.",
-        "form": "hereditary",
-        "sense": 1,
-        "field": "Literature"
-      },
-      {
-        "text": "Psychologists who study twins try to separate hereditary influences from the effects of upbringing when they look at traits such as height or shyness.",
-        "form": "hereditary",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "Anthropologists note that in some societies the position of chief is hereditary and passes through the mother's family.",
-        "form": "hereditary",
-        "sense": 1,
-        "field": "Social science"
-      },
-      {
-        "text": "Doctors now offer genetic tests that can show whether a person carries a hereditary risk for certain diseases.",
-        "form": "hereditary",
-        "sense": 0,
-        "field": "Current affairs"
-      },
-      {
-        "text": "Many small family businesses in the region have hereditary ownership, with shops passing from parent to child for generations.",
-        "form": "hereditary",
-        "sense": 1,
-        "field": "Current affairs"
-      }
-    ],
-    "roots": [
-      {
-        "part": "heres (Latin)",
-        "meaning": "heir"
-      },
-      {
-        "part": "-ary (Latin)",
-        "meaning": "relating to"
-      }
-    ],
-    "context": {
-      "text": "Brown eyes and thick curly hair are ______ features in her family, appearing in her mother, in her grandmother, and now in her brand-new baby daughter.",
-      "options": [
-        "hereditary",
-        "accidental",
-        "popular",
-        "careful"
-      ],
-      "answer": 0,
-      "why": "The features pass from parents to children, so the missing word means passed down through genes."
-    }
-  },
-  {
-    "id": "implicate",
-    "senses": [
-      {
-        "pos": "verb",
-        "def": "to show that someone is involved in wrongdoing",
-        "synonyms": [
-          "incriminate",
-          "involve",
-          "entangle"
-        ],
-        "antonyms": [
-          "exonerate",
-          "absolve"
-        ]
-      }
-    ],
-    "examples": [
-      {
-        "text": "In 1894, a handwritten note seemed to implicate Captain Alfred Dreyfus in spying for Germany, but he was later cleared of the charge.",
-        "form": "implicate",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "In the Watergate scandal of the 1970s, secret tape recordings implicated President Richard Nixon in efforts to block the investigation, and he resigned in 1974.",
-        "form": "implicated",
-        "sense": 0,
-        "field": "History"
-      },
-      {
-        "text": "Investigators implicated a single contaminated water pump in the 1854 cholera outbreak in London after John Snow mapped the cases around it.",
-        "form": "implicated",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "Studies of heart disease have implicated smoking and high blood pressure as major risk factors.",
-        "form": "implicated",
-        "sense": 0,
-        "field": "Science"
-      },
-      {
-        "text": "In the mystery, the missing glove implicates the gardener, though the reader suspects that someone else is behind the crime.",
-        "form": "implicates",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "In the novel, the forged letter implicates the innocent clerk, who is dragged before the judge.",
-        "form": "implicates",
-        "sense": 0,
-        "field": "Literature"
-      },
-      {
-        "text": "Criminologists note that a single witness's statement can implicate many people, which is why courts look for other evidence as well.",
-        "form": "implicate",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "Sociologists note that corruption cases often implicate whole networks of officials, businesses, and friends rather than a single person.",
-        "form": "implicate",
-        "sense": 0,
-        "field": "Social science"
-      },
-      {
-        "text": "Bank records implicated two company officials in the scheme, and prosecutors announced charges on Monday.",
-        "form": "implicated",
-        "sense": 0,
-        "field": "Current affairs"
-      },
-      {
-        "text": "A leaked email implicated the mayor's assistant in the cover-up, and she resigned within a day.",
-        "form": "implicated",
-        "sense": 0,
-        "field": "Current affairs"
-      }
-    ],
-    "roots": [
-      {
-        "part": "in- (Latin)",
-        "meaning": "in, into"
-      },
-      {
-        "part": "plicare (Latin)",
-        "meaning": "to fold, twist"
-      }
-    ],
-    "context": {
-      "text": "The security video did not ______ the young man in the theft, so the police released him that night and began searching for other possible suspects.",
-      "options": [
-        "protect",
-        "describe",
-        "implicate",
-        "interview"
-      ],
-      "answer": 2,
-      "why": "The video did not show his involvement, so the missing word means to show someone is involved in wrongdoing."
-    }
+    "antonyms": [
+     "justified",
+     "warranted"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Some historians have called the destruction of Dresden in February 1945 gratuitous, arguing that the war was nearly won and the city had little military value.",
+    "form": "gratuitous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Roman writers such as Tacitus criticized the emperor Nero for gratuitous cruelty, including punishments that served no purpose except to spread fear.",
+    "form": "gratuitous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Medical guidelines warn against gratuitous testing, since extra scans that a patient does not need can cost money and expose the body to radiation.",
+    "form": "gratuitous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Engineers try to avoid gratuitous complexity, since every extra part in a machine is another piece that can break.",
+    "form": "gratuitous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "The critic complained that the novel's gratuitous sword fights, added to nearly every chapter, did nothing to develop the characters or move the plot forward.",
+    "form": "gratuitous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the play, the villain's gratuitous insults to a servant show his cruelty but do nothing to advance his secret plan.",
+    "form": "gratuitous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Some researchers argue that gratuitous violence in films adds little to a story while making viewers less sensitive to real harm.",
+    "form": "gratuitous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Sociologists note that gratuitous rudeness, such as mocking a stranger for no reason, can quickly damage trust in a community.",
+    "form": "gratuitous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The airline faced criticism for gratuitous fees, such as charging passengers extra to print a boarding pass at the airport.",
+    "form": "gratuitous",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Consumer groups criticized the update for gratuitous animations that slowed older phones down without improving the app in any useful way.",
+    "form": "gratuitous",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "gratus (Latin)",
+    "meaning": "pleasing, free"
+   },
+   {
+    "part": "gratuitus (Latin)",
+    "meaning": "freely given, without cause"
+   }
+  ],
+  "context": {
+   "text": "The editor cut the long description of the wallpaper because it was ______; it added nothing to the story and only made the chapter longer than it needed to be.",
+   "options": [
+    "vivid",
+    "gratuitous",
+    "familiar",
+    "poetic"
+   ],
+   "answer": 1,
+   "why": "The passage added nothing and was not needed, so the missing word means done without good reason."
   }
+ },
+ {
+  "id": "presumptuous",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "too bold in acting as if one has a right to do something",
+    "synonyms": [
+     "arrogant",
+     "forward",
+     "overbold"
+    ],
+    "antonyms": [
+     "humble",
+     "modest"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Many European monarchs considered Napoleon's decision to crown himself emperor in 1804 presumptuous, since he claimed a rank traditionally held by old royal families.",
+    "form": "presumptuous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "British officials found it presumptuous when the Virginia House of Burgesses claimed in 1765 that only its own members had the right to tax Virginians.",
+    "form": "presumptuous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A beginner in a laboratory might seem presumptuous if she rearranges a senior scientist's equipment without asking, even when she means well.",
+    "form": "presumptuous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A researcher would be presumptuous to reject the established model of planetary motion without examining the observations and mathematics that support it.",
+    "form": "presumptuous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the presumptuous young clerk calls the duke by his first name at their very first meeting.",
+    "form": "presumptuous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, the presumptuous suitor books the village church for the wedding before the heiress has even agreed to meet him.",
+    "form": "presumptuous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that it can seem presumptuous when a newcomer to a small town gives advice on how the locals should run things.",
+    "form": "presumptuous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Etiquette scholars observe that it is presumptuous to invite yourself to a family celebration where no one has asked for your company.",
+    "form": "presumptuous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Many viewers thought it presumptuous for the new host to rename a long-running show on his very first day.",
+    "form": "presumptuous",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Critics called the developer presumptuous for announcing a new stadium plan before city officials had even voted on the proposal.",
+    "form": "presumptuous",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "prae- (Latin)",
+    "meaning": "before"
+   },
+   {
+    "part": "sumere (Latin)",
+    "meaning": "to take"
+   }
+  ],
+  "context": {
+   "text": "The new intern seemed ______ when, on her second day, she told the director how the whole company should be run and which projects should be dropped.",
+   "options": [
+    "nervous",
+    "generous",
+    "curious",
+    "presumptuous"
+   ],
+   "answer": 3,
+   "why": "A new intern lecturing the director shows too much boldness, so the missing word means overly bold."
+  }
+ },
+ {
+  "id": "undeniable",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "so obvious in its effect or quality that it cannot be denied",
+    "synonyms": [
+     "evident",
+     "obvious",
+     "unmistakable"
+    ],
+    "antonyms": [
+     "questionable",
+     "dubious"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The Industrial Revolution had an undeniable effect on daily life, as factory whistles and clocks increasingly set workers' schedules in place of the rhythms of farm life.",
+    "form": "undeniable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The impact of Rosa Parks's refusal to give up her bus seat in 1955 on the civil rights movement was undeniable.",
+    "form": "undeniable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The effect of vaccines on diseases such as smallpox is undeniable, since the disease was declared eradicated worldwide in 1980.",
+    "form": "undeniable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "The link between chlorofluorocarbons and the Antarctic ozone hole became undeniable once satellite and ground measurements confirmed the loss of ozone each spring.",
+    "form": "undeniable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the heroine's talent for storytelling is undeniable, and even the harsh critic cannot hide his amazement.",
+    "form": "undeniable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the poem, the sadness of autumn is undeniable, felt in every falling leaf and every short gray day.",
+    "form": "undeniable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that the influence of family on a child's habits is undeniable, even when the child later rejects those habits.",
+    "form": "undeniable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Economists say the effect of cheap phones on small businesses is undeniable, since farmers can now check market prices without traveling.",
+    "form": "undeniable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The effect of remote work on downtown offices is undeniable, with many city centers reporting emptier buildings and quieter streets than before 2020.",
+    "form": "undeniable",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The mayor admitted that the city's traffic problem was undeniable after commuters spent an average of an hour on the road each morning.",
+    "form": "undeniable",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "un- (Old English)",
+    "meaning": "not"
+   },
+   {
+    "part": "denegare (Latin)",
+    "meaning": "to say no, refuse"
+   }
+  ],
+  "context": {
+   "text": "Even critics who disliked her style had to admit that the young pianist's skill was ______, since the entire audience stood and applauded for several minutes.",
+   "options": [
+    "undeniable",
+    "temporary",
+    "accidental",
+    "unusual"
+   ],
+   "answer": 0,
+   "why": "Even critics had to admit it, so the missing word means impossible to deny."
+  }
+ },
+ {
+  "id": "immaterial",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "having no importance or relevance to the matter at hand",
+    "synonyms": [
+     "irrelevant",
+     "unimportant",
+     "beside the point"
+    ],
+    "antonyms": [
+     "relevant",
+     "significant"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The Nuremberg tribunals held that a defendant's official position was immaterial to guilt, so even high-ranking leaders were held responsible for their crimes.",
+    "form": "immaterial",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "At the Salem witch trials of 1692, a neighbor's good reputation often proved immaterial to the judges, who accepted so-called spectral evidence instead.",
+    "form": "immaterial",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In a fair experiment comparing plant growth, the brand of the plastic pots is immaterial as long as every pot holds the same soil and water.",
+    "form": "immaterial",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "For a falling object in a vacuum, mass is immaterial to its acceleration, because a feather and a hammer drop at the same rate.",
+    "form": "immaterial",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the detective treats the suspect's expensive coat as immaterial and focuses instead on the muddy boots by the door.",
+    "form": "immaterial",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the old king insists that his son's age is immaterial; the boy must still pass all three tests.",
+    "form": "immaterial",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that in many job interviews a candidate's hobbies are immaterial to the hiring decision, though some employers still ask about them.",
+    "form": "immaterial",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Legal scholars say that a witness's accent is immaterial to whether the testimony is true, though listeners sometimes judge it unfairly.",
+    "form": "immaterial",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The judge ruled that the company's good intentions were immaterial because the product still harmed its customers.",
+    "form": "immaterial",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Voters told reporters that the candidate's haircut was immaterial and that they cared only about her plan for the schools.",
+    "form": "immaterial",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "materia (Latin)",
+    "meaning": "matter, substance"
+   }
+  ],
+  "context": {
+   "text": "Which color of pen you use to sign the form is ______; the bank only cares that your signature matches the one it already has on file.",
+   "options": [
+    "urgent",
+    "familiar",
+    "immaterial",
+    "suspicious"
+   ],
+   "answer": 2,
+   "why": "The pen does not matter to the bank, so the missing word means having no relevance."
+  }
+ },
+ {
+  "id": "conjure",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "to make a picture or feeling appear in the mind",
+    "synonyms": [
+     "evoke",
+     "summon",
+     "call up"
+    ],
+    "antonyms": [
+     "dispel",
+     "erase"
+    ]
+   },
+   {
+    "pos": "verb",
+    "def": "to make something appear as if by magic",
+    "synonyms": [
+     "produce",
+     "summon"
+    ],
+    "antonyms": [
+     "banish",
+     "remove"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Visitors to the ruins of Pompeii say the preserved streets and painted walls conjure a vivid picture of everyday life before the eruption of 79 CE.",
+    "form": "conjure",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Nineteenth-century stage magicians conjured doves and flowers from empty hats, thrilling crowds in London and Paris.",
+    "form": "conjured",
+    "sense": 1,
+    "field": "History"
+   },
+   {
+    "text": "A sudden whiff of chlorine can conjure the memory of a childhood swimming pool, because smell is closely linked to memory in the brain.",
+    "form": "conjure",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "When sodium touches water, the reaction can seem to conjure flames from nowhere, because the heat produced may ignite the hydrogen gas that forms.",
+    "form": "conjure",
+    "sense": 1,
+    "field": "Science"
+   },
+   {
+    "text": "In the tale, the old wizard conjures a bridge of ice across the river with a single wave of his staff.",
+    "form": "conjures",
+    "sense": 1,
+    "field": "Literature"
+   },
+   {
+    "text": "In the poem, the sound of church bells conjures the quiet village of the speaker's childhood.",
+    "form": "conjures",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that the word immigrant can conjure very different pictures in different people's minds, depending on their own experiences.",
+    "form": "conjure",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Advertisers know that a simple word such as home can conjure feelings of comfort and safety in an audience.",
+    "form": "conjure",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The festival's lighting designers conjured a glowing forest from projectors and fog, drawing thousands of visitors to the city square on opening night.",
+    "form": "conjured",
+    "sense": 1,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The new museum exhibit conjures the sights and sounds of a busy city street in the 1920s.",
+    "form": "conjures",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "con- (Latin)",
+    "meaning": "together"
+   },
+   {
+    "part": "iurare (Latin)",
+    "meaning": "to swear"
+   }
+  ],
+  "context": {
+   "text": "The first notes of the old song ______ a picture of her grandmother's kitchen, with the smell of fresh bread and the sound of a radio playing softly.",
+   "options": [
+    "record",
+    "conjure",
+    "steal",
+    "cancel"
+   ],
+   "answer": 1,
+   "why": "The notes bring a picture to mind, so the missing word means to make an image appear in the mind."
+  }
+ },
+ {
+  "id": "indisputable",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "so clearly supported by evidence that it cannot be challenged",
+    "synonyms": [
+     "certain",
+     "unquestionable",
+     "proven"
+    ],
+    "antonyms": [
+     "doubtful",
+     "debatable"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Howard Carter's discovery of Tutankhamun's tomb in 1922 offered indisputable evidence that at least one royal burial had survived largely intact.",
+    "form": "indisputable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "After the fall of Constantinople in 1453, Ottoman control of the city was indisputable, and the Byzantine Empire came to an end.",
+    "form": "indisputable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The fact that water boils at a lower temperature on high mountains is indisputable, since climbers and scientists have measured it many times.",
+    "form": "indisputable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Fossil finds provide indisputable evidence that dinosaurs once lived on every continent, including the cold and distant continent of Antarctica.",
+    "form": "indisputable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the mystery, the detective produces an indisputable clue, a signed letter, that proves the butler was in the garden at midnight.",
+    "form": "indisputable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, the captain presents indisputable evidence that the ship has drifted far beyond its mapped course, and the crew falls silent.",
+    "form": "indisputable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Demographers note that the aging of the population in many countries is an indisputable fact, shown by decades of census figures.",
+    "form": "indisputable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Historians of law say that written records are often treated as indisputable proof of a sale or a marriage in court.",
+    "form": "indisputable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The final vote count, confirmed by independent auditors in every county, made the election result indisputable even though a few critics kept complaining.",
+    "form": "indisputable",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Her gold medal at the world championships made her victory in the event indisputable, even though fans kept debating who was the country's best swimmer.",
+    "form": "indisputable",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "disputare (Latin)",
+    "meaning": "to examine, argue"
+   }
+  ],
+  "context": {
+   "text": "The signed receipt was ______ proof that Maria had already paid, and the shop owner finally stopped arguing with her and quietly apologized to her for his mistake.",
+   "options": [
+    "partial",
+    "expired",
+    "indisputable",
+    "private"
+   ],
+   "answer": 2,
+   "why": "The receipt ended the argument, so the missing word means proven too clearly to be argued against."
+  }
+ },
+ {
+  "id": "procure",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "to get something, usually with effort or care",
+    "synonyms": [
+     "obtain",
+     "acquire",
+     "secure"
+    ],
+    "antonyms": [
+     "relinquish",
+     "forgo"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "In the 1500s, Spanish officials sent expeditions to procure gold and silver from the Americas, and their ships carried the metals back to Europe.",
+    "form": "procure",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "During World War II, the United States government worked to procure rubber from new sources after Japan cut off supplies from Southeast Asia in 1942.",
+    "form": "procure",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Before migration, ruby-throated hummingbirds work hard to procure extra food, visiting hundreds of flowers each day to build up fat for the long flight.",
+    "form": "procure",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "To procure rare samples of deep-sea creatures, scientists lower small robots to the ocean floor.",
+    "form": "procure",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the epic, the hero journeys to the underworld to procure a magic herb that can heal the king.",
+    "form": "procure",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the poor girl crosses the besieged city to procure medicine for her sick brother, even though the shops are nearly empty.",
+    "form": "procure",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that families in some regions procure clean water only by walking long distances each day.",
+    "form": "procure",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Economists observe that small firms often find it harder to procure loans than large companies do.",
+    "form": "procure",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The city hospital worked to procure more masks and gloves when infections rose sharply last winter.",
+    "form": "procure",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Fans scrambled to procure tickets for the concert, and the ticket website crashed within a few minutes of opening.",
+    "form": "procure",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "pro- (Latin)",
+    "meaning": "on behalf of"
+   },
+   {
+    "part": "curare (Latin)",
+    "meaning": "to take care of"
+   }
+  ],
+  "context": {
+   "text": "The museum hopes to ______ a rare painting for its new gallery, and it has already begun raising a great deal of money to pay for the purchase.",
+   "options": [
+    "photograph",
+    "procure",
+    "appraise",
+    "restore"
+   ],
+   "answer": 1,
+   "why": "The museum is raising money to get the painting, so the missing word means to obtain with effort."
+  }
+ },
+ {
+  "id": "amicable",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "friendly and peaceful, especially when people disagree",
+    "synonyms": [
+     "friendly",
+     "cordial",
+     "peaceable"
+    ],
+    "antonyms": [
+     "hostile",
+     "bitter"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "After the Treaty of Ghent ended the War of 1812, relations between Britain and the United States grew more amicable, and later border questions were settled by talks.",
+    "form": "amicable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Czechoslovakia split into two countries in 1993 in an amicable way, a peaceful process that became known as the Velvet Divorce.",
+    "form": "amicable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Researchers observe that chimpanzees often groom one another in amicable sessions soon after a fight, which helps calm tensions in the group.",
+    "form": "amicable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Dogs raised together from puppyhood often form an amicable bond, resting near each other when they feel safe.",
+    "form": "amicable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the two sisters settle their quarrel over their mother's ring in an amicable talk and then share a pot of tea.",
+    "form": "amicable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the fable, the fox and the badger reach an amicable truce after arguing all autumn over the forest's berry bushes.",
+    "form": "amicable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that couples who divorce in an amicable way often find it easier to raise their children together.",
+    "form": "amicable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Negotiators say that agreements reached in an amicable atmosphere are more likely to last than those forced through under pressure.",
+    "form": "amicable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The two companies reached an amicable settlement and announced that the lawsuit would be dropped.",
+    "form": "amicable",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The mayor and the union leader held an amicable meeting and agreed to keep talking next week.",
+    "form": "amicable",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "amicus (Latin)",
+    "meaning": "friend"
+   },
+   {
+    "part": "-abilis (Latin)",
+    "meaning": "able to be, tending to"
+   }
+  ],
+  "context": {
+   "text": "Although the two coaches disagreed about the practice schedule for the whole season, their conversation stayed ______, and they shook hands at the end of the long meeting.",
+   "options": [
+    "rushed",
+    "formal",
+    "expensive",
+    "amicable"
+   ],
+   "answer": 3,
+   "why": "They disagreed but stayed friendly, so the missing word means friendly and peaceful."
+  }
+ },
+ {
+  "id": "hereditary",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "passed from parents to children through genes",
+    "synonyms": [
+     "inherited",
+     "genetic",
+     "familial"
+    ],
+    "antonyms": [
+     "acquired",
+     "learned"
+    ]
+   },
+   {
+    "pos": "adj",
+    "def": "passed down within a family as a right, such as a title",
+    "synonyms": [
+     "inherited",
+     "family-held"
+    ],
+    "antonyms": [
+     "elected",
+     "earned"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Under the system of hereditary monarchy in medieval Europe, a king's eldest son usually inherited the throne.",
+    "form": "hereditary",
+    "sense": 1,
+    "field": "History"
+   },
+   {
+    "text": "In ancient Egypt, the role of pharaoh was hereditary, usually passing from a ruler to his son or another close relative.",
+    "form": "hereditary",
+    "sense": 1,
+    "field": "History"
+   },
+   {
+    "text": "Hemophilia is a hereditary condition, passed from parents to children through genes on the X chromosome.",
+    "form": "hereditary",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Gregor Mendel's pea-plant experiments in the 1860s showed that hereditary traits, such as flower color, are passed down in predictable patterns.",
+    "form": "hereditary",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the family's hereditary title, Baron of Ashmoor, passes to a distant cousin after the old lord dies.",
+    "form": "hereditary",
+    "sense": 1,
+    "field": "Literature"
+   },
+   {
+    "text": "In the fantasy tale, a hereditary gift for speaking to animals appears in every generation of the family, from the grandmother to her youngest grandson.",
+    "form": "hereditary",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Psychologists who study twins try to separate hereditary influences from the effects of upbringing when they look at traits such as height or shyness.",
+    "form": "hereditary",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Anthropologists note that in some societies the position of chief is hereditary and passes through the mother's family.",
+    "form": "hereditary",
+    "sense": 1,
+    "field": "Social science"
+   },
+   {
+    "text": "Doctors now offer genetic tests that can show whether a person carries a hereditary risk for certain diseases.",
+    "form": "hereditary",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "In the United Kingdom, hereditary peers once held automatic seats in the House of Lords, until a law passed in 1999 removed most of them.",
+    "form": "hereditary",
+    "sense": 1,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "heres (Latin)",
+    "meaning": "heir"
+   },
+   {
+    "part": "-ary (Latin)",
+    "meaning": "relating to"
+   }
+  ],
+  "context": {
+   "text": "Brown eyes and thick curly hair are ______ features in her family, appearing in her mother, in her grandmother, and now in her brand-new baby daughter.",
+   "options": [
+    "hereditary",
+    "accidental",
+    "fashionable",
+    "temporary"
+   ],
+   "answer": 0,
+   "why": "The features pass from parents to children, so the missing word means passed down through genes."
+  }
+ },
+ {
+  "id": "implicate",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "to show that someone is involved in wrongdoing",
+    "synonyms": [
+     "incriminate",
+     "involve",
+     "entangle"
+    ],
+    "antonyms": [
+     "exonerate",
+     "absolve"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "In 1894, a handwritten note seemed to implicate Captain Alfred Dreyfus in spying for Germany, but he was later cleared of the charge.",
+    "form": "implicate",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In the Watergate scandal of the 1970s, secret tape recordings implicated President Richard Nixon in efforts to block the investigation, and he resigned in 1974.",
+    "form": "implicated",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Investigators implicated a single contaminated water pump in the 1854 cholera outbreak in London after John Snow mapped the cases around it.",
+    "form": "implicated",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Studies of heart disease have implicated smoking and high blood pressure as major risk factors.",
+    "form": "implicated",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the mystery, the missing glove implicates the gardener, though the reader suspects that someone else is behind the crime.",
+    "form": "implicates",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, the forged letter implicates the innocent clerk, who is dragged before the judge.",
+    "form": "implicates",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Criminologists note that a single witness's statement can implicate many people, which is why courts look for other evidence as well.",
+    "form": "implicate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Sociologists note that corruption cases often implicate whole networks of officials, businesses, and friends rather than a single person.",
+    "form": "implicate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Bank records implicated two company officials in the scheme, and prosecutors announced charges on Monday.",
+    "form": "implicated",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "A leaked email implicated the mayor's assistant in the cover-up, and she resigned within a day.",
+    "form": "implicated",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "in, into"
+   },
+   {
+    "part": "plicare (Latin)",
+    "meaning": "to fold, twist"
+   }
+  ],
+  "context": {
+   "text": "The security video did not ______ the young man in the theft, so the police released him that night and began searching for other possible suspects.",
+   "options": [
+    "protect",
+    "describe",
+    "implicate",
+    "excuse"
+   ],
+   "answer": 2,
+   "why": "The video did not show his involvement, so the missing word means to show someone is involved in wrongdoing."
+  }
+ }
 ]

@@ -46957,7 +46957,7 @@
      "field": "Science"
     },
     {
-     "text": "The critic complained that the novel's gratuitous detours into the narrator's travel diary slowed the plot without adding anything to the story.",
+     "text": "The critic complained that the novel's gratuitous sword fights, added to nearly every chapter, did nothing to develop the characters or move the plot forward.",
      "form": "gratuitous",
      "sense": 0,
      "field": "Literature"
@@ -46987,7 +46987,7 @@
      "field": "Current affairs"
     },
     {
-     "text": "Reviewers said the app's gratuitous pop-up ads made it nearly impossible to read the news without tapping the screen dozens of times.",
+     "text": "Consumer groups criticized the update for gratuitous animations that slowed older phones down without improving the app in any useful way.",
      "form": "gratuitous",
      "sense": 0,
      "field": "Current affairs"
@@ -47017,7 +47017,7 @@
      "vivid",
      "gratuitous",
      "familiar",
-     "honest"
+     "poetic"
     ],
     "answer": 1,
     "why": "The passage added nothing and was not needed, so the missing word means done without good reason."
@@ -47056,7 +47056,7 @@
      "field": "History"
     },
     {
-     "text": "British officials found it presumptuous when colonial assemblies in the 1760s claimed the right to decide their own taxes.",
+     "text": "British officials found it presumptuous when the Virginia House of Burgesses claimed in 1765 that only its own members had the right to tax Virginians.",
      "form": "presumptuous",
      "sense": 0,
      "field": "History"
@@ -47080,7 +47080,7 @@
      "field": "Literature"
     },
     {
-     "text": "In the fable, the presumptuous frog puffs himself up to match the size of the ox, and he finally bursts.",
+     "text": "In the novel, the presumptuous suitor books the village church for the wedding before the heiress has even agreed to meet him.",
      "form": "presumptuous",
      "sense": 0,
      "field": "Literature"
@@ -47104,7 +47104,7 @@
      "field": "Current affairs"
     },
     {
-     "text": "Customers called it presumptuous when the store emailed them a bill for a service that they had never ordered.",
+     "text": "Critics called the developer presumptuous for announcing a new stadium plan before city officials had even voted on the proposal.",
      "form": "presumptuous",
      "sense": 0,
      "field": "Current affairs"
@@ -47161,7 +47161,7 @@
      ],
      "antonyms": [
       "questionable",
-      "hidden"
+      "dubious"
      ]
     }
    ],
@@ -47185,7 +47185,7 @@
      "field": "Science"
     },
     {
-     "text": "The pull of gravity is undeniable: drop any object near the Earth's surface and it falls to the ground.",
+     "text": "The link between chlorofluorocarbons and the Antarctic ozone hole became undeniable once satellite and ground measurements confirmed the loss of ozone each spring.",
      "form": "undeniable",
      "sense": 0,
      "field": "Science"
@@ -47215,7 +47215,7 @@
      "field": "Social science"
     },
     {
-     "text": "The singer's popularity among teenagers is undeniable, with her concerts selling out within minutes in every city on the tour.",
+     "text": "The effect of remote work on downtown offices is undeniable, with many city centers reporting emptier buildings and quieter streets than before 2020.",
      "form": "undeniable",
      "sense": 0,
      "field": "Current affairs"
@@ -47251,7 +47251,7 @@
      "undeniable",
      "temporary",
      "accidental",
-     "secret"
+     "unusual"
     ],
     "answer": 0,
     "why": "Even critics had to admit it, so the missing word means impossible to deny."
@@ -47290,7 +47290,7 @@
      "field": "History"
     },
     {
-     "text": "After rebel barons occupied London in 1215, King John's objections to their demands became largely immaterial, and he agreed to seal Magna Carta at Runnymede.",
+     "text": "At the Salem witch trials of 1692, a neighbor's good reputation often proved immaterial to the judges, who accepted so-called spectral evidence instead.",
      "form": "immaterial",
      "sense": 0,
      "field": "History"
@@ -47302,7 +47302,7 @@
      "field": "Science"
     },
     {
-     "text": "For a falling object in a vacuum, weight is immaterial, because a feather and a hammer drop at the same rate.",
+     "text": "For a falling object in a vacuum, mass is immaterial to its acceleration, because a feather and a hammer drop at the same rate.",
      "form": "immaterial",
      "sense": 0,
      "field": "Science"
@@ -47365,7 +47365,7 @@
    "context": {
     "text": "Which color of pen you use to sign the form is ______; the bank only cares that your signature matches the one it already has on file.",
     "options": [
-     "dangerous",
+     "urgent",
      "familiar",
      "immaterial",
      "suspicious"
@@ -47413,7 +47413,7 @@
    ],
    "examples": [
     {
-     "text": "The smell of smoke could conjure memories of the Great Fire of London for survivors who had lived through it in 1666.",
+     "text": "Visitors to the ruins of Pompeii say the preserved streets and painted walls conjure a vivid picture of everyday life before the eruption of 79 CE.",
      "form": "conjure",
      "sense": 0,
      "field": "History"
@@ -47461,7 +47461,7 @@
      "field": "Social science"
     },
     {
-     "text": "The chef conjured a three-course meal from leftover rice and a few vegetables in under twenty minutes.",
+     "text": "The festival's lighting designers conjured a glowing forest from projectors and fog, drawing thousands of visitors to the city square on opening night.",
      "form": "conjured",
      "sense": 1,
      "field": "Current affairs"
@@ -47578,7 +47578,7 @@
      "field": "Social science"
     },
     {
-     "text": "The store's security footage, checked against its timestamp and a second recording, provided indisputable proof of who had entered after closing time.",
+     "text": "The final vote count, confirmed by independent auditors in every county, made the election result indisputable even though a few critics kept complaining.",
      "form": "indisputable",
      "sense": 0,
      "field": "Current affairs"
@@ -47612,7 +47612,7 @@
     "text": "The signed receipt was ______ proof that Maria had already paid, and the shop owner finally stopped arguing with her and quietly apologized to her for his mistake.",
     "options": [
      "partial",
-     "forgotten",
+     "expired",
      "indisputable",
      "private"
     ],
@@ -47659,7 +47659,7 @@
      "field": "History"
     },
     {
-     "text": "Hummingbirds procure the energy they need by visiting hundreds of flowers each day to drink sweet nectar.",
+     "text": "Before migration, ruby-throated hummingbirds work hard to procure extra food, visiting hundreds of flowers each day to build up fat for the long flight.",
      "form": "procure",
      "sense": 0,
      "field": "Science"
@@ -47677,7 +47677,7 @@
      "field": "Literature"
     },
     {
-     "text": "In the story, the poor girl uses her last coin to procure a loaf of bread for her sick brother.",
+     "text": "In the story, the poor girl crosses the besieged city to procure medicine for her sick brother, even though the shops are nearly empty.",
      "form": "procure",
      "sense": 0,
      "field": "Literature"
@@ -47730,8 +47730,8 @@
     "options": [
      "photograph",
      "procure",
-     "sweep",
-     "praise"
+     "appraise",
+     "restore"
     ],
     "answer": 1,
     "why": "The museum is raising money to get the painting, so the missing word means to obtain with effort."
@@ -47776,7 +47776,7 @@
      "field": "History"
     },
     {
-     "text": "Biologists describe the relationship between some cleaner fish and their larger clients as amicable, since the clients wait calmly while the cleaners eat parasites from their skin.",
+     "text": "Researchers observe that chimpanzees often groom one another in amicable sessions soon after a fight, which helps calm tensions in the group.",
      "form": "amicable",
      "sense": 0,
      "field": "Science"
@@ -47794,7 +47794,7 @@
      "field": "Literature"
     },
     {
-     "text": "In the fable, the amicable bear shares his honey with every animal that passes his cave.",
+     "text": "In the fable, the fox and the badger reach an amicable truce after arguing all autumn over the forest's berry bushes.",
      "form": "amicable",
      "sense": 0,
      "field": "Literature"
@@ -47846,7 +47846,7 @@
     "text": "Although the two coaches disagreed about the practice schedule for the whole season, their conversation stayed ______, and they shook hands at the end of the long meeting.",
     "options": [
      "rushed",
-     "secret",
+     "formal",
      "expensive",
      "amicable"
     ],
@@ -47923,9 +47923,9 @@
      "field": "Literature"
     },
     {
-     "text": "In the fairy tale, the family's hereditary title passes to the eldest daughter, who must accept the crown on her sixteenth birthday.",
+     "text": "In the fantasy tale, a hereditary gift for speaking to animals appears in every generation of the family, from the grandmother to her youngest grandson.",
      "form": "hereditary",
-     "sense": 1,
+     "sense": 0,
      "field": "Literature"
     },
     {
@@ -47947,7 +47947,7 @@
      "field": "Current affairs"
     },
     {
-     "text": "Many small family businesses in the region have hereditary ownership, with shops passing from parent to child for generations.",
+     "text": "In the United Kingdom, hereditary peers once held automatic seats in the House of Lords, until a law passed in 1999 removed most of them.",
      "form": "hereditary",
      "sense": 1,
      "field": "Current affairs"
@@ -47976,8 +47976,8 @@
     "options": [
      "hereditary",
      "accidental",
-     "popular",
-     "careful"
+     "fashionable",
+     "temporary"
     ],
     "answer": 0,
     "why": "The features pass from parents to children, so the missing word means passed down through genes."
@@ -48094,7 +48094,7 @@
      "protect",
      "describe",
      "implicate",
-     "interview"
+     "excuse"
     ],
     "answer": 2,
     "why": "The video did not show his involvement, so the missing word means to show someone is involved in wrongdoing."
