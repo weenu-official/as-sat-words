@@ -1,0 +1,1026 @@
+[
+ {
+  "id": "inconclusive",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "not leading to a firm decision or clear result",
+    "synonyms": [
+     "unresolved",
+     "unsettled",
+     "ambiguous"
+    ],
+    "antonyms": [
+     "decisive",
+     "definitive",
+     "clear-cut"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Evidence about the fate of the Roanoke colony remains inconclusive, since the single carved word CROATOAN has never shown where the settlers went or why they left.",
+    "form": "inconclusive",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Investigations into the 1898 sinking of the battleship Maine reached conflicting conclusions, and the cause of the explosion remains inconclusive despite later studies of the wreck.",
+    "form": "inconclusive",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Early results from the small drug trial were inconclusive, because too few patients took part for scientists to tell whether the medicine worked better than a harmless pill.",
+    "form": "inconclusive",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Fossil fragments found in the cave were inconclusive, since the bones were too damaged for experts to tell whether they belonged to an early human relative or to another primate.",
+    "form": "inconclusive",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the detective's search for the missing heir yields only inconclusive clues, leaving readers unsure whether the young man fled or was kidnapped.",
+    "form": "inconclusive",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the village council's debate over the strange lights in the marsh ends in an inconclusive vote, leaving townspeople divided about what they saw.",
+    "form": "inconclusive",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Research on whether violent video games influence aggression has produced mixed, often inconclusive findings, partly because studies measure different behaviors and use different methods.",
+    "form": "inconclusive",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "An opinion poll with a very small sample may be inconclusive, because a handful of answers cannot show what the whole population really thinks.",
+    "form": "inconclusive",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "After two days of talks, diplomats described the negotiations as inconclusive, noting that neither side had agreed to the other's main demands.",
+    "form": "inconclusive",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Regional election officials called the first machine recount inconclusive and announced a manual audit of paper ballots in three disputed districts.",
+    "form": "inconclusive",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "claudere (Latin)",
+    "meaning": "to shut, close"
+   }
+  ],
+  "context": {
+   "text": "The security camera footage was so blurry and the witnesses disagreed so often that the evidence remained ______, and the police could not decide who had taken the painting.",
+   "options": [
+    "compelling",
+    "inconclusive",
+    "fabricated",
+    "decorative"
+   ],
+   "answer": 1,
+   "why": "The evidence could not settle who took the painting, so the missing word means not leading to a clear result."
+  }
+ },
+ {
+  "id": "fabricate",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "invent false information in order to deceive someone",
+    "synonyms": [
+     "falsify",
+     "concoct",
+     "forge"
+    ],
+    "antonyms": [
+     "verify",
+     "confirm",
+     "authenticate"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "In 1939, Nazi agents staged an attack on a German radio station at Gleiwitz and fabricated evidence that Polish forces were responsible, helping Hitler justify the invasion of Poland.",
+    "form": "fabricated",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The Donation of Constantine was fabricated in the early Middle Ages to make it appear that Emperor Constantine had granted the pope authority over territories in the Western Roman Empire.",
+    "form": "fabricated",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A researcher who fabricates data to make a drug look effective not only ruins his own career but may also endanger patients who rely on the false results.",
+    "form": "fabricates",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Peer reviewers may question results when images or data contain suspicious repetitions, although further investigation is needed to establish whether evidence was fabricated.",
+    "form": "fabricated",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the ambitious merchant fabricates a tale of pirate attacks along the southern coast so that rivals will abandon the profitable spice route.",
+    "form": "fabricates",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the boy fabricates an excuse about a flat bicycle tire, but his grandmother notices the dry dust on his shoes and guesses the truth.",
+    "form": "fabricates",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "A person may fabricate a rumor about a neighbor to damage her reputation, and the story can spread quickly because people repeat surprising claims before checking them.",
+    "form": "fabricate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A student who fabricates sources for a research paper invents books or articles that do not exist, misleading readers about the evidence behind the argument.",
+    "form": "fabricates",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Fact-checkers exposed a viral post that fabricated a quote from a famous scientist, and thousands of people had shared it before anyone checked the original speech.",
+    "form": "fabricated",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Investigators accused the company of fabricating safety reports, claiming that managers wrote false test results to hide defects from government regulators.",
+    "form": "fabricating",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "fabrica (Latin)",
+    "meaning": "workshop, craft"
+   },
+   {
+    "part": "-ate",
+    "meaning": "to make"
+   }
+  ],
+  "context": {
+   "text": "The witness admitted that he had ______ the entire story about the stolen watch, and he had hoped the lie would protect his younger brother from blame.",
+   "options": [
+    "fabricated",
+    "embellished",
+    "misplaced",
+    "repeated"
+   ],
+   "answer": 0,
+   "why": "He invented a false story to protect his brother, so the missing word means invented falsely."
+  }
+ },
+ {
+  "id": "extant",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "still existing, especially after a long time",
+    "synonyms": [
+     "surviving",
+     "remaining",
+     "enduring"
+    ],
+    "antonyms": [
+     "extinct",
+     "destroyed",
+     "nonexistent"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Dozens of copies or substantial fragments of the Gutenberg Bible remain extant today, and libraries around the world guard each surviving example as a priceless treasure.",
+    "form": "extant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Many plays of the ancient Greek poet Sophocles are lost, and only seven complete tragedies remain extant for modern readers to study.",
+    "form": "extant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The coelacanth was known from fossils and thought to have disappeared millions of years ago, but a living specimen caught in 1938 proved that the fish was still extant.",
+    "form": "extant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Scientists compare extant bird species with fossil remains to investigate how the anatomy and movement of ancient birds may have differed from those of living species.",
+    "form": "extant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, scholars race to decode the only extant manuscript of a banished poet, whose verses supposedly conceal the location of a sunken treasury.",
+    "form": "extant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the old widow keeps the last extant letter from her sailor husband in a locked box and reads it each winter.",
+    "form": "extant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Anthropologists studying extant hunter-gatherer communities examine how different groups organize food sharing and social life without assuming that any one group represents ancient societies.",
+    "form": "extant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Linguists studying extant dialects in isolated mountain valleys can trace how grammar evolves over centuries with little influence from standard national languages.",
+    "form": "extant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Museums create digital scans of extant paintings to document their present condition and preserve detailed records if the original works later deteriorate.",
+    "form": "extant",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Conservation programs seek to protect extant snow leopard populations across Central Asia, where habitat loss and conflict with humans threaten their long-term survival.",
+    "form": "extant",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "ex- (Latin)",
+    "meaning": "out"
+   },
+   {
+    "part": "stare (Latin)",
+    "meaning": "to stand"
+   }
+  ],
+  "context": {
+   "text": "Only three copies of the ancient scroll remain ______, and the museum keeps each one in a sealed glass case to protect it from light and moisture.",
+   "options": [
+    "counterfeit",
+    "illegible",
+    "extant",
+    "fragile"
+   ],
+   "answer": 2,
+   "why": "Only three copies still exist, so the missing word means still existing."
+  }
+ },
+ {
+  "id": "magnanimous",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "generous, forgiving, and noble in spirit, especially toward a rival",
+    "synonyms": [
+     "large-hearted",
+     "forgiving",
+     "gracious"
+    ],
+    "antonyms": [
+     "petty",
+     "vindictive",
+     "spiteful"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "After the surrender at Appomattox in 1865, Ulysses S. Grant was magnanimous, allowing Confederate soldiers who owned horses to take them home for spring planting.",
+    "form": "magnanimous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Julius Caesar was sometimes praised for pardoning former enemies, a policy that could look magnanimous while also helping him consolidate political support.",
+    "form": "magnanimous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A magnanimous scientist publicly credits a rival whose experiments helped confirm a discovery, even when doing so reduces the recognition that the scientist receives.",
+    "form": "magnanimous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A magnanimous senior scientist may recommend a former rival for a major research grant, choosing the progress of the field over personal competition.",
+    "form": "magnanimous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the magnanimous king forgives the knight who betrayed him and gives him back his lands, surprising a court that expected harsh punishment.",
+    "form": "magnanimous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the magnanimous baker gives free bread to the rival shop owner whose oven has broken and says nothing about their old quarrel.",
+    "form": "magnanimous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "A magnanimous winner may earn respect by congratulating a rival and acknowledging the rival's effort instead of using victory to humiliate an opponent.",
+    "form": "magnanimous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A magnanimous neighbor may forgive a serious insult and offer help later, choosing reconciliation over prolonging a feud.",
+    "form": "magnanimous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "After the closely fought election, the losing candidate gave a magnanimous speech, congratulating the winner and urging supporters to accept the result peacefully.",
+    "form": "magnanimous",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Following months of bitter trade negotiations, the larger nation made a magnanimous concession by lifting agricultural tariffs without demanding immediate reductions in return.",
+    "form": "magnanimous",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "magnus (Latin)",
+    "meaning": "great"
+   },
+   {
+    "part": "animus (Latin)",
+    "meaning": "mind, spirit"
+   }
+  ],
+  "context": {
+   "text": "Although the rival team had mocked them all season, the winning coach was ______ in victory and warmly praised the other players for their skill and effort.",
+   "options": [
+    "hesitant",
+    "triumphant",
+    "condescending",
+    "magnanimous"
+   ],
+   "answer": 3,
+   "why": "He praised those who had mocked him, so the missing word means generous toward a rival."
+  }
+ },
+ {
+  "id": "nonchalant",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "appearing calm, casual, and unconcerned in a situation that might cause worry",
+    "synonyms": [
+     "unconcerned",
+     "casual",
+     "unruffled"
+    ],
+    "antonyms": [
+     "anxious",
+     "concerned",
+     "agitated"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "According to a famous tradition, Francis Drake appeared nonchalant when told the Spanish Armada had been sighted in 1588, supposedly finishing his game of bowls first.",
+    "form": "nonchalant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A Victorian explorer might adopt a nonchalant tone in letters home, describing a near-fatal storm as a minor inconvenience so that his family would not worry.",
+    "form": "nonchalant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The nonchalant chemist spoke calmly while explaining the unexpected reaction, even as the other students stepped back from the laboratory bench.",
+    "form": "nonchalant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Some prey animals appear nonchalant when a predator is far away, continuing to graze while keeping watch with quick glances.",
+    "form": "nonchalant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the nonchalant spy strolls through the border checkpoint, whistling a tune, while his hands shake inside his coat pockets.",
+    "form": "nonchalant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the heiress greets the sudden loss of her family fortune with a nonchalant smile, calmly ordering tea while her lawyers panic.",
+    "form": "nonchalant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Some teenagers act nonchalant about exams because they do not want classmates to see how much the results matter to them.",
+    "form": "nonchalant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "An employee may seem nonchalant about a missed deadline even when the delay has serious consequences for the rest of the team.",
+    "form": "nonchalant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Central bank officials adopted a nonchalant tone toward this quarter's currency fluctuations, signaling to global markets that no emergency rate hike was planned.",
+    "form": "nonchalant",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "After receiving unexpected criticism, the actor gave a nonchalant shrug and continued the interview, refusing to show how deeply the comments had affected him.",
+    "form": "nonchalant",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "non- (French)",
+    "meaning": "not"
+   },
+   {
+    "part": "chaloir (Old French)",
+    "meaning": "to care, be concerned"
+   }
+  ],
+  "context": {
+   "text": "Everyone else in the room was panicking about the broken window, but Marcus remained ______, leaning against the wall and sipping his juice as if nothing had happened.",
+   "options": [
+    "hysterical",
+    "remorseful",
+    "nonchalant",
+    "petrified"
+   ],
+   "answer": 2,
+   "why": "He stayed calm and unbothered, so the missing word means calm and unconcerned."
+  }
+ },
+ {
+  "id": "colloquial",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "informal, like everyday speech rather than formal writing",
+    "synonyms": [
+     "informal",
+     "conversational",
+     "casual"
+    ],
+    "antonyms": [
+     "formal",
+     "stilted",
+     "elevated"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "During the sixteenth century, English playwrights blended courtly verse with colloquial expressions from London streets, allowing ordinary people in the theater pit to follow every joke and insult.",
+    "form": "colloquial",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "When Martin Luther translated the Bible into German, he drew on colloquial speech heard in markets and homes, so that people who did not know Latin could understand scripture.",
+    "form": "colloquial",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Scientific papers avoid colloquial expressions such as a ton of data, preferring precise terms that researchers around the world can interpret in the same way.",
+    "form": "colloquial",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "To make quantum mechanics approachable, a physics professor may begin with colloquial analogies such as tossing coins, then introduce formal notation and precise laboratory terminology.",
+    "form": "colloquial",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the narrator's colloquial voice, full of slang and jokes, makes the reader feel like a friend listening to a story on a porch.",
+    "form": "colloquial",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, the detective's colloquial banter with local shopkeepers yields vital clues that stiff, formal police interrogations repeatedly fail to uncover.",
+    "form": "colloquial",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "New slang often spreads through everyday conversation before dictionaries record it, which shows that colloquial speech can change faster than formal written language.",
+    "form": "colloquial",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Sociolinguists study how speakers shift from a colloquial style with family members to a more standard register during formal interviews with unfamiliar employers.",
+    "form": "colloquial",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Many companies now use a colloquial tone in text messages and online posts, hoping that casual wording will make customers feel more comfortable.",
+    "form": "colloquial",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "A reporter used a colloquial phrase during the live broadcast, and viewers laughed, but the editor later asked the team to use more formal language on air.",
+    "form": "colloquial",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "col- (Latin)",
+    "meaning": "together"
+   },
+   {
+    "part": "loqui (Latin)",
+    "meaning": "to speak"
+   }
+  ],
+  "context": {
+   "text": "The teacher told the class that slang like no big deal was acceptable in a text to a friend, but a ______ expression would sound out of place in a formal essay.",
+   "options": [
+    "arcane",
+    "colloquial",
+    "concise",
+    "rhetorical"
+   ],
+   "answer": 1,
+   "why": "Slang is fine in casual messages but not in formal essays, so the missing word means informal."
+  }
+ },
+ {
+  "id": "indefatigable",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "persistently energetic and determined, seeming never to tire",
+    "synonyms": [
+     "tireless",
+     "untiring",
+     "unflagging"
+    ],
+    "antonyms": [
+     "weary",
+     "exhausted",
+     "listless"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Florence Nightingale was indefatigable during the Crimean War, walking through crowded hospital wards at night to check on wounded soldiers and improve hygiene.",
+    "form": "indefatigable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "After the Endurance was crushed by Antarctic ice, Ernest Shackleton remained indefatigable, organizing his stranded crew's survival and leading a small party across South Georgia to seek rescue.",
+    "form": "indefatigable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Marie Curie was indefatigable in her research, working with Pierre Curie to process large quantities of pitchblende over several years while isolating radioactive substances.",
+    "form": "indefatigable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Honeybees are indefatigable workers in spring, flying out repeatedly to gather nectar and pollen until the sun sets and cooler air slows them down.",
+    "form": "indefatigable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the indefatigable heroine rows across the stormy bay a third time to carry medicine to the island, refusing every offer of rest.",
+    "form": "indefatigable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Throughout the epic poem, the indefatigable traveler endures shipwrecks and deserts without complaint, pressing toward home while his exhausted companions beg to turn back.",
+    "form": "indefatigable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "A few indefatigable volunteers can sustain a community project through repeated setbacks, especially when their continued effort encourages other residents to participate.",
+    "form": "indefatigable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Organizational psychologists note that indefatigable team leaders can unintentionally cause burnout when subordinates feel pressured to match their round-the-clock work habits.",
+    "form": "indefatigable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Relief workers were indefatigable after the earthquake, sorting supplies and carrying water through the night while aftershocks continued to shake the area.",
+    "form": "indefatigable",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The indefatigable reporter followed the story for months, visiting dozens of towns and checking each claim until her investigation finally appeared in print.",
+    "form": "indefatigable",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "de- (Latin)",
+    "meaning": "completely"
+   },
+   {
+    "part": "fatigare (Latin)",
+    "meaning": "to tire"
+   }
+  ],
+  "context": {
+   "text": "Even after fourteen hours of work in the summer sun, the ______ gardener kept planting new rows of tomatoes and then cheerfully offered to help the neighbors.",
+   "options": [
+    "methodical",
+    "fastidious",
+    "indefatigable",
+    "complacent"
+   ],
+   "answer": 2,
+   "why": "He kept working without tiring, so the missing word means never getting tired."
+  }
+ },
+ {
+  "id": "implacable",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "impossible to appease, soften, or change; unyielding in hostility or opposition",
+    "synonyms": [
+     "unappeasable",
+     "unforgiving",
+     "unyielding"
+    ],
+    "antonyms": [
+     "forgiving",
+     "gentle",
+     "merciful"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The Roman senator Cato the Elder was implacable toward Carthage, famously ending his speeches by demanding that the rival city be destroyed.",
+    "form": "implacable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "During the French Revolution, some radical leaders were implacable toward their former allies, refusing every plea for mercy even from old friends.",
+    "form": "implacable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Immune cells treat harmful bacteria as implacable enemies, attacking them whenever they appear until the invaders are destroyed or driven out of the body.",
+    "form": "implacable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Wildlife biologists studying two neighboring wolf packs may observe implacable hostility at the shared border, where each meeting ends in a chase and neither pack ever backs down.",
+    "form": "implacable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the implacable stepmother ignores every apology from the girl and keeps her locked in the cold kitchen.",
+    "form": "implacable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the implacable sea captain refuses to forgive the sailor who lost his compass and orders him to scrub the deck for the entire voyage.",
+    "form": "implacable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Long family feuds can make relatives implacable, since each side remembers old insults and believes that forgiving would mean losing face.",
+    "form": "implacable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The negotiators struggled to end the dispute because one faction remained implacable, rejecting every proposed compromise as a betrayal of its principles.",
+    "form": "implacable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Critics described the senator as an implacable opponent of the new tax, saying that no argument or amendment could change her vote.",
+    "form": "implacable",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Even after the company offered a refund and a replacement, the implacable customer refused to withdraw the complaint, insisting that the damage could never be forgiven.",
+    "form": "implacable",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "placare (Latin)",
+    "meaning": "to calm, soothe"
+   }
+  ],
+  "context": {
+   "text": "Despite the neighbor's many apologies and gifts of fresh bread, the angry man remained ______ and refused to speak to him even when they met at the market every week.",
+   "options": [
+    "indifferent",
+    "implacable",
+    "hesitant",
+    "envious"
+   ],
+   "answer": 1,
+   "why": "He would not be calmed by apologies, so the missing word means impossible to calm or satisfy."
+  }
+ },
+ {
+  "id": "inexorable",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "continuing steadily and seemingly impossible to stop or turn aside",
+    "synonyms": [
+     "unstoppable",
+     "unyielding",
+     "unrelenting"
+    ],
+    "antonyms": [
+     "avoidable",
+     "changeable",
+     "yielding"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The inexorable advance of Mongol armies across parts of Asia in the thirteenth century brought many cities under their control, although local responses and outcomes varied.",
+    "form": "inexorable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "By the late nineteenth century, the inexorable expansion of transcontinental railroads connected distant frontier towns, permanently transforming regional economies across North America.",
+    "form": "inexorable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The inexorable pull of gravity draws a falling object toward Earth, and no ordinary effort can cancel that attraction.",
+    "form": "inexorable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Geologists describe the inexorable movement of tectonic plates, which carry continents a few centimeters each year and eventually raise mountains.",
+    "form": "inexorable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the protagonist watches the inexorable advance of the prairie wildfire, realizing that shifting winds will soon carry the flames across the river.",
+    "form": "inexorable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the inexorable ticking of the old clock reminds the dying miser that every hour brings him closer to the end, no matter how much gold he counts.",
+    "form": "inexorable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "The spread of a widely adopted technology can seem inexorable, as businesses and households gradually reorganize their routines around the new tool.",
+    "form": "inexorable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "In regions with persistently low birth rates, the aging of the population can seem inexorable, gradually increasing demand for elder care while reducing school enrollment.",
+    "form": "inexorable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Even with stronger coastal defenses, the inexorable rise in sea level threatens low-lying communities, requiring long-term planning for flooding and shoreline changes.",
+    "form": "inexorable",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The inexorable shift toward online shopping challenged some small retailers, which struggled to compete with large platforms offering wider selections and convenient delivery.",
+    "form": "inexorable",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "exorare (Latin)",
+    "meaning": "to move by prayer"
+   }
+  ],
+  "context": {
+   "text": "Despite the villagers' desperate efforts to build walls, the ______ rise of the river swallowed the fields and then the houses, and no one could slow it.",
+   "options": [
+    "inexorable",
+    "gradual",
+    "turbulent",
+    "erratic"
+   ],
+   "answer": 0,
+   "why": "Nothing could stop the rising water, so the missing word means impossible to stop."
+  }
+ },
+ {
+  "id": "impertinent",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "rude or disrespectfully bold, especially toward someone older or in authority",
+    "synonyms": [
+     "insolent",
+     "disrespectful",
+     "cheeky"
+    ],
+    "antonyms": [
+     "respectful",
+     "polite",
+     "deferential"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "In the court of Louis XIV, an impertinent remark to the king could end a courtier's career, so nobles chose their words with great care.",
+    "form": "impertinent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Some Athenians regarded Socrates' impertinent questioning of respected citizens as disrespectful, although his method was meant to expose contradictions in their arguments.",
+    "form": "impertinent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The researcher's impertinent interruption, delivered with a mocking laugh while the professor was speaking, embarrassed the audience and disrupted the conference.",
+    "form": "impertinent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "The impertinent assistant interrupted the supervisor's presentation with a sarcastic remark, embarrassing the team even though he had found a genuine error in the data.",
+    "form": "impertinent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the impertinent maid answers the duchess with a smirk, and the guests gasp because servants were expected to speak only when spoken to.",
+    "form": "impertinent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In Jane Austen's novel, Lady Catherine is outraged by Elizabeth Bennet's impertinent refusal to obey her demands, expecting deference from someone of lower social rank.",
+    "form": "impertinent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In some communities, children are taught that questioning an elder's decisions in a mocking tone is impertinent, while respectful disagreement is still acceptable.",
+    "form": "impertinent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Employees may see a joke at the manager's expense as impertinent, even when the manager laughs at the time, because the rules of respect are rarely stated aloud.",
+    "form": "impertinent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The reporter's impertinent question mocked the official's appearance rather than addressing the policy dispute, prompting disapproval from the audience.",
+    "form": "impertinent",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The waiter made an impertinent remark about the customer's eating habits, so the restaurant manager apologized for the disrespectful treatment.",
+    "form": "impertinent",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "pertinere (Latin)",
+    "meaning": "to relate, belong"
+   }
+  ],
+  "context": {
+   "text": "When the headmaster calmly asked why he was late for the third time, the boy was ______, rolling his eyes and loudly telling the older man to mind his own business.",
+   "options": [
+    "evasive",
+    "apologetic",
+    "uncertain",
+    "impertinent"
+   ],
+   "answer": 3,
+   "why": "He was rude to an older authority figure, so the missing word means disrespectful."
+  }
+ }
+]
