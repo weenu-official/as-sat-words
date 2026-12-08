@@ -1,0 +1,393 @@
+[
+ {
+  "id": "exemplify",
+  "senses": [
+   {
+    "synonyms": [
+     "typify",
+     "epitomize",
+     "embody"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "illustrate",
+     "demonstrate"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "exemplum (Latin)",
+    "meaning": "example, model"
+   },
+   {
+    "part": "facere (Latin)",
+    "meaning": "to make"
+   }
+  ],
+  "context": {
+   "text": "Each quilt on display was chosen to ______ a different regional style, so that every piece stood as a clear and standard case of its own tradition for visitors who studied all ten of them.",
+   "options": [
+    "exemplify",
+    "imitate",
+    "revise",
+    "criticize"
+   ],
+   "answer": 0,
+   "why": "Each quilt serves as a typical sample of a style, which is what the verb means."
+  }
+ },
+ {
+  "id": "inference",
+  "senses": [
+   {
+    "synonyms": [
+     "deduction",
+     "conclusion"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "inferre (Latin)",
+    "meaning": "to bring in, to conclude"
+   }
+  ],
+  "context": {
+   "text": "From the muddy boots by the door and the wet umbrella, Lena made the ______ that her brother had walked home in the rain, although he had not said a word about the weather.",
+   "options": [
+    "confession",
+    "prediction",
+    "complaint",
+    "inference"
+   ],
+   "answer": 3,
+   "why": "She reached a conclusion from evidence rather than being told directly."
+  }
+ },
+ {
+  "id": "articulate",
+  "senses": [
+   {
+    "synonyms": [
+     "express",
+     "voice",
+     "state"
+    ],
+    "antonyms": [
+     "mumble"
+    ]
+   },
+   {
+    "synonyms": [
+     "eloquent",
+     "lucid",
+     "expressive"
+    ],
+    "antonyms": [
+     "inarticulate",
+     "incoherent"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "articulare (Latin)",
+    "meaning": "to divide into joints, to utter distinctly"
+   }
+  ],
+  "context": {
+   "text": "The new spokesperson was so ______ that reporters praised her answers as lucid and well organized, and even complicated policy questions sounded simple when she explained them.",
+   "options": [
+    "hesitant",
+    "articulate",
+    "vague",
+    "impatient"
+   ],
+   "answer": 1,
+   "why": "Clear, well organized answers show she expresses ideas effectively."
+  }
+ },
+ {
+  "id": "confine",
+  "senses": [
+   {
+    "synonyms": [
+     "restrict",
+     "limit",
+     "circumscribe"
+    ],
+    "antonyms": [
+     "expand",
+     "broaden"
+    ]
+   },
+   {
+    "synonyms": [
+     "imprison",
+     "cage",
+     "detain"
+    ],
+    "antonyms": [
+     "release",
+     "free",
+     "liberate"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "confiner (Old French)",
+    "meaning": "to restrict within boundaries"
+   },
+   {
+    "part": "finis (Latin)",
+    "meaning": "end, boundary"
+   }
+  ],
+  "context": {
+   "text": "Because of the heavy flooding, the zookeepers had to ______ the animals inside the highest barn for two nights, and none of them were allowed to wander down toward the rising water.",
+   "options": [
+    "evacuate",
+    "count",
+    "confine",
+    "honor"
+   ],
+   "answer": 2,
+   "why": "Animals not allowed to wander away were kept shut in one place."
+  }
+ },
+ {
+  "id": "contaminate",
+  "senses": [
+   {
+    "synonyms": [
+     "pollute",
+     "taint",
+     "foul"
+    ],
+    "antonyms": [
+     "purify",
+     "cleanse",
+     "disinfect"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "contaminare (Latin)",
+    "meaning": "to defile, to pollute"
+   },
+   {
+    "part": "tangere (Latin)",
+    "meaning": "to touch"
+   }
+  ],
+  "context": {
+   "text": "Health inspectors warned that even a small leak of a toxic industrial chemical could ______ the water in the town's reservoir, making it unsafe to drink until the whole system had been cleaned.",
+   "options": [
+    "contaminate",
+    "dilute",
+    "neutralize",
+    "filter"
+   ],
+   "answer": 0,
+   "why": "A spilled chemical making water unsafe means making it impure."
+  }
+ },
+ {
+  "id": "indifference",
+  "senses": [
+   {
+    "synonyms": [
+     "apathy",
+     "unconcern",
+     "disinterest"
+    ],
+    "antonyms": [
+     "concern",
+     "interest",
+     "involvement"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "indifferentia (Latin)",
+    "meaning": "lack of difference, no preference"
+   }
+  ],
+  "context": {
+   "text": "When the council announced the closing of the library, most residents responded with such ______ that they shrugged, skipped the hearing, and wrote no letters, even though the building had served the town for fifty years.",
+   "options": [
+    "gratitude",
+    "confusion",
+    "relief",
+    "indifference"
+   ],
+   "answer": 3,
+   "why": "Few attended and nobody protested, showing a lack of concern."
+  }
+ },
+ {
+  "id": "simplify",
+  "senses": [
+   {
+    "synonyms": [
+     "streamline",
+     "clarify",
+     "distill"
+    ],
+    "antonyms": [
+     "complicate"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "simplex (Latin)",
+    "meaning": "single, plain"
+   },
+   {
+    "part": "-ify (Latin)",
+    "meaning": "to make, to cause to become"
+   }
+  ],
+  "context": {
+   "text": "The software designers worked for months to ______ the checkout process, removing extra screens and unnecessary questions so that customers could finish buying in a few clicks.",
+   "options": [
+    "automate",
+    "simplify",
+    "standardize",
+    "customize"
+   ],
+   "answer": 1,
+   "why": "Removing extra screens and questions makes the process easier."
+  }
+ },
+ {
+  "id": "turbulent",
+  "senses": [
+   {
+    "synonyms": [
+     "chaotic",
+     "disorderly",
+     "tumultuous"
+    ],
+    "antonyms": [
+     "orderly",
+     "peaceful",
+     "stable"
+    ]
+   },
+   {
+    "synonyms": [
+     "rough",
+     "choppy",
+     "agitated"
+    ],
+    "antonyms": [
+     "smooth",
+     "calm",
+     "steady"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "turbulentus (Latin)",
+    "meaning": "full of commotion"
+   },
+   {
+    "part": "turba (Latin)",
+    "meaning": "crowd, disturbance"
+   }
+  ],
+  "context": {
+   "text": "The pilot warned the passengers to fasten their seat belts because the plane was about to pass through ______ air over the mountains, where sudden gusts could jolt the cabin.",
+   "options": [
+    "thin",
+    "dense",
+    "turbulent",
+    "frigid"
+   ],
+   "answer": 2,
+   "why": "Sudden gusts that jolt the cabin describe air moving violently and unevenly."
+  }
+ },
+ {
+  "id": "influential",
+  "senses": [
+   {
+    "synonyms": [
+     "powerful",
+     "impactful",
+     "prominent"
+    ],
+    "antonyms": [
+     "powerless",
+     "ineffective",
+     "inconsequential"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "influere (Latin)",
+    "meaning": "to flow in"
+   },
+   {
+    "part": "fluere (Latin)",
+    "meaning": "to flow"
+   }
+  ],
+  "context": {
+   "text": "Her first novel was so ______ that for the next twenty years, many younger writers named her book as a model for their own work and borrowed techniques from it.",
+   "options": [
+    "influential",
+    "experimental",
+    "profitable",
+    "lengthy"
+   ],
+   "answer": 0,
+   "why": "Many writers copying her style shows a strong effect on others."
+  }
+ },
+ {
+  "id": "deceive",
+  "senses": [
+   {
+    "synonyms": [
+     "mislead",
+     "trick",
+     "dupe"
+    ],
+    "antonyms": [
+     "disabuse",
+     "undeceive"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "decipere (Latin)",
+    "meaning": "to ensnare, to cheat"
+   }
+  ],
+  "context": {
+   "text": "The con artist tried to ______ elderly customers by pretending to be a bank employee, but a careful clerk noticed the false badge and called the police before anyone lost money.",
+   "options": [
+    "intimidate",
+    "assist",
+    "deceive",
+    "recruit"
+   ],
+   "answer": 2,
+   "why": "Pretending to be a bank employee is making people believe something untrue."
+  }
+ }
+]

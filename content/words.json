@@ -3697,11 +3697,22 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to be a typical example of something"
+     "def": "to be a typical example of something",
+     "synonyms": [
+      "typify",
+      "epitomize",
+      "embody"
+     ],
+     "antonyms": []
     },
     {
      "pos": "verb",
-     "def": "to show or explain by giving an example"
+     "def": "to show or explain by giving an example",
+     "synonyms": [
+      "illustrate",
+      "demonstrate"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -3774,6 +3785,27 @@
     "zipf": 2.73,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "exemplum (Latin)",
+     "meaning": "example, model"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to make"
+    }
+   ],
+   "context": {
+    "text": "Each quilt on display was chosen to ______ a different regional style, so that every piece stood as a clear and standard case of its own tradition for visitors who studied all ten of them.",
+    "options": [
+     "exemplify",
+     "imitate",
+     "revise",
+     "criticize"
+    ],
+    "answer": 0,
+    "why": "Each quilt serves as a typical sample of a style, which is what the verb means."
    }
   },
   {
@@ -3789,7 +3821,12 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "a conclusion reached by reasoning from evidence rather than from direct statement"
+     "def": "a conclusion reached by reasoning from evidence rather than from direct statement",
+     "synonyms": [
+      "deduction",
+      "conclusion"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -3862,6 +3899,23 @@
     "zipf": 3.25,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "inferre (Latin)",
+     "meaning": "to bring in, to conclude"
+    }
+   ],
+   "context": {
+    "text": "From the muddy boots by the door and the wet umbrella, Lena made the ______ that her brother had walked home in the rain, although he had not said a word about the weather.",
+    "options": [
+     "confession",
+     "prediction",
+     "complaint",
+     "inference"
+    ],
+    "answer": 3,
+    "why": "She reached a conclusion from evidence rather than being told directly."
    }
   },
   {
@@ -3878,11 +3932,28 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to express an idea clearly in words"
+     "def": "to express an idea clearly in words",
+     "synonyms": [
+      "express",
+      "voice",
+      "state"
+     ],
+     "antonyms": [
+      "mumble"
+     ]
     },
     {
      "pos": "adj",
-     "def": "able to express ideas clearly and effectively"
+     "def": "able to express ideas clearly and effectively",
+     "synonyms": [
+      "eloquent",
+      "lucid",
+      "expressive"
+     ],
+     "antonyms": [
+      "inarticulate",
+      "incoherent"
+     ]
     }
    ],
    "examples": [
@@ -3955,6 +4026,23 @@
     "zipf": 3.54,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "articulare (Latin)",
+     "meaning": "to divide into joints, to utter distinctly"
+    }
+   ],
+   "context": {
+    "text": "The new spokesperson was so ______ that reporters praised her answers as lucid and well organized, and even complicated policy questions sounded simple when she explained them.",
+    "options": [
+     "hesitant",
+     "articulate",
+     "vague",
+     "impatient"
+    ],
+    "answer": 1,
+    "why": "Clear, well organized answers show she expresses ideas effectively."
    }
   },
   {
@@ -3970,11 +4058,30 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to keep within limits; to restrict"
+     "def": "to keep within limits; to restrict",
+     "synonyms": [
+      "restrict",
+      "limit",
+      "circumscribe"
+     ],
+     "antonyms": [
+      "expand",
+      "broaden"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to keep someone or something shut in a place"
+     "def": "to keep someone or something shut in a place",
+     "synonyms": [
+      "imprison",
+      "cage",
+      "detain"
+     ],
+     "antonyms": [
+      "release",
+      "free",
+      "liberate"
+     ]
     }
    ],
    "examples": [
@@ -4047,6 +4154,27 @@
     "zipf": 2.92,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "confiner (Old French)",
+     "meaning": "to restrict within boundaries"
+    },
+    {
+     "part": "finis (Latin)",
+     "meaning": "end, boundary"
+    }
+   ],
+   "context": {
+    "text": "Because of the heavy flooding, the zookeepers had to ______ the animals inside the highest barn for two nights, and none of them were allowed to wander down toward the rising water.",
+    "options": [
+     "evacuate",
+     "count",
+     "confine",
+     "honor"
+    ],
+    "answer": 2,
+    "why": "Animals not allowed to wander away were kept shut in one place."
    }
   },
   {
@@ -4062,7 +4190,17 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to make something impure or unsafe by adding a harmful substance"
+     "def": "to make something impure or unsafe by adding a harmful substance",
+     "synonyms": [
+      "pollute",
+      "taint",
+      "foul"
+     ],
+     "antonyms": [
+      "purify",
+      "cleanse",
+      "disinfect"
+     ]
     }
    ],
    "examples": [
@@ -4135,6 +4273,27 @@
     "zipf": 2.83,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "contaminare (Latin)",
+     "meaning": "to defile, to pollute"
+    },
+    {
+     "part": "tangere (Latin)",
+     "meaning": "to touch"
+    }
+   ],
+   "context": {
+    "text": "Health inspectors warned that even a small leak of a toxic industrial chemical could ______ the water in the town's reservoir, making it unsafe to drink until the whole system had been cleaned.",
+    "options": [
+     "contaminate",
+     "dilute",
+     "neutralize",
+     "filter"
+    ],
+    "answer": 0,
+    "why": "A spilled chemical making water unsafe means making it impure."
    }
   },
   {
@@ -4150,7 +4309,17 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "lack of interest, concern, or feeling"
+     "def": "lack of interest, concern, or feeling",
+     "synonyms": [
+      "apathy",
+      "unconcern",
+      "disinterest"
+     ],
+     "antonyms": [
+      "concern",
+      "interest",
+      "involvement"
+     ]
     }
    ],
    "examples": [
@@ -4223,6 +4392,23 @@
     "zipf": 3.34,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "indifferentia (Latin)",
+     "meaning": "lack of difference, no preference"
+    }
+   ],
+   "context": {
+    "text": "When the council announced the closing of the library, most residents responded with such ______ that they shrugged, skipped the hearing, and wrote no letters, even though the building had served the town for fifty years.",
+    "options": [
+     "gratitude",
+     "confusion",
+     "relief",
+     "indifference"
+    ],
+    "answer": 3,
+    "why": "Few attended and nobody protested, showing a lack of concern."
    }
   },
   {
@@ -4238,7 +4424,15 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to make something easier to understand or do"
+     "def": "to make something easier to understand or do",
+     "synonyms": [
+      "streamline",
+      "clarify",
+      "distill"
+     ],
+     "antonyms": [
+      "complicate"
+     ]
     }
    ],
    "examples": [
@@ -4311,6 +4505,27 @@
     "zipf": 3.46,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "simplex (Latin)",
+     "meaning": "single, plain"
+    },
+    {
+     "part": "-ify (Latin)",
+     "meaning": "to make, to cause to become"
+    }
+   ],
+   "context": {
+    "text": "The software designers worked for months to ______ the checkout process, removing extra screens and unnecessary questions so that customers could finish buying in a few clicks.",
+    "options": [
+     "automate",
+     "simplify",
+     "standardize",
+     "customize"
+    ],
+    "answer": 1,
+    "why": "Removing extra screens and questions makes the process easier."
    }
   },
   {
@@ -4326,11 +4541,31 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "full of disorder, conflict, or confusion"
+     "def": "full of disorder, conflict, or confusion",
+     "synonyms": [
+      "chaotic",
+      "disorderly",
+      "tumultuous"
+     ],
+     "antonyms": [
+      "orderly",
+      "peaceful",
+      "stable"
+     ]
     },
     {
      "pos": "adj",
-     "def": "(of air or water) moving violently and unevenly"
+     "def": "(of air or water) moving violently and unevenly",
+     "synonyms": [
+      "rough",
+      "choppy",
+      "agitated"
+     ],
+     "antonyms": [
+      "smooth",
+      "calm",
+      "steady"
+     ]
     }
    ],
    "examples": [
@@ -4403,6 +4638,27 @@
     "zipf": 3.47,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "turbulentus (Latin)",
+     "meaning": "full of commotion"
+    },
+    {
+     "part": "turba (Latin)",
+     "meaning": "crowd, disturbance"
+    }
+   ],
+   "context": {
+    "text": "The pilot warned the passengers to fasten their seat belts because the plane was about to pass through ______ air over the mountains, where sudden gusts could jolt the cabin.",
+    "options": [
+     "thin",
+     "dense",
+     "turbulent",
+     "frigid"
+    ],
+    "answer": 2,
+    "why": "Sudden gusts that jolt the cabin describe air moving violently and unevenly."
    }
   },
   {
@@ -4418,7 +4674,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "having a strong effect on people, events, or ideas"
+     "def": "having a strong effect on people, events, or ideas",
+     "synonyms": [
+      "powerful",
+      "impactful",
+      "prominent"
+     ],
+     "antonyms": [
+      "powerless",
+      "ineffective",
+      "inconsequential"
+     ]
     }
    ],
    "examples": [
@@ -4491,6 +4757,27 @@
     "zipf": 4.09,
     "satSignal": "Other RW text",
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "influere (Latin)",
+     "meaning": "to flow in"
+    },
+    {
+     "part": "fluere (Latin)",
+     "meaning": "to flow"
+    }
+   ],
+   "context": {
+    "text": "Her first novel was so ______ that for the next twenty years, many younger writers named her book as a model for their own work and borrowed techniques from it.",
+    "options": [
+     "influential",
+     "experimental",
+     "profitable",
+     "lengthy"
+    ],
+    "answer": 0,
+    "why": "Many writers copying her style shows a strong effect on others."
    }
   },
   {
@@ -4506,7 +4793,16 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to make someone believe something that is not true"
+     "def": "to make someone believe something that is not true",
+     "synonyms": [
+      "mislead",
+      "trick",
+      "dupe"
+     ],
+     "antonyms": [
+      "disabuse",
+      "undeceive"
+     ]
     }
    ],
    "examples": [
@@ -4579,6 +4875,23 @@
     "zipf": 3.38,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "decipere (Latin)",
+     "meaning": "to ensnare, to cheat"
+    }
+   ],
+   "context": {
+    "text": "The con artist tried to ______ elderly customers by pretending to be a bank employee, but a careful clerk noticed the false badge and called the police before anyone lost money.",
+    "options": [
+     "intimidate",
+     "assist",
+     "deceive",
+     "recruit"
+    ],
+    "answer": 2,
+    "why": "Pretending to be a bank employee is making people believe something untrue."
    }
   },
   {
