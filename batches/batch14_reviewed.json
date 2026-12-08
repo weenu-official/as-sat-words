@@ -1,0 +1,1024 @@
+[
+ {
+  "id": "eradicate",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "to destroy completely so that nothing remains",
+    "synonyms": [
+     "eliminate",
+     "wipe out",
+     "stamp out"
+    ],
+    "antonyms": [
+     "introduce",
+     "preserve"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The Thirteenth Amendment, ratified in December 1865, was meant to eradicate slavery throughout the United States.",
+    "form": "eradicate",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Rome defeated Carthage in 146 BCE, and ancient writers say the Romans wished to eradicate their old rival completely.",
+    "form": "eradicate",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The World Health Organization declared smallpox eradicated in 1980, after a global campaign that combined vaccination with careful tracking of outbreaks.",
+    "form": "eradicated",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Conservationists have eradicated rats from South Georgia island so that nesting seabirds can recover from the damage the rats caused.",
+    "form": "eradicated",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the epic, the hero swears to eradicate the monster's whole brood so that no child will ever fear the forest again.",
+    "form": "eradicate",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, the new governor tries to eradicate the village's old customs, but the people keep their songs alive in secret.",
+    "form": "eradicate",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that no law can eradicate prejudice overnight, since attitudes change slowly across generations.",
+    "form": "eradicate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Economists say that governments rarely eradicate poverty with a single policy; successful efforts usually combine jobs, schooling, and health care.",
+    "form": "eradicate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "City officials launched a campaign to eradicate bedbugs from the public housing complex, sending inspectors to every apartment.",
+    "form": "eradicate",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The city council vowed to eradicate illegal dumping in the park by installing cameras and raising fines for offenders.",
+    "form": "eradicate",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "e- (Latin)",
+    "meaning": "out"
+   },
+   {
+    "part": "radix (Latin)",
+    "meaning": "root"
+   }
+  ],
+  "context": {
+   "text": "Gardeners struggled to ______ the weed, which kept growing back from small roots left in the soil, until they finally dug out every last piece of it.",
+   "options": [
+    "prune",
+    "water",
+    "measure",
+    "eradicate"
+   ],
+   "answer": 3,
+   "why": "They dug out every last piece to remove it completely, so the missing word means to destroy completely."
+  }
+ },
+ {
+  "id": "imaginative",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "showing vivid, original ideas that go beyond ordinary thinking",
+    "synonyms": [
+     "creative",
+     "inventive",
+     "fanciful"
+    ],
+    "antonyms": [
+     "literal",
+     "dull"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The painter Hieronymus Bosch, working around 1500, filled his paintings with imaginative scenes of strange creatures and fantastic landscapes that still puzzle viewers.",
+    "form": "imaginative",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Georges Méliès made imaginative short films in the early 1900s, including A Trip to the Moon in 1902, which showed a rocket landing in the Moon's eye.",
+    "form": "imaginative",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Albert Einstein used imaginative thought experiments, such as picturing himself riding beside a beam of light, to develop his ideas about relativity.",
+    "form": "imaginative",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Scientists say that imaginative thinking helps researchers picture things too small or too far away to see, such as atoms or distant galaxies.",
+    "form": "imaginative",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the story, the imaginative girl invents a secret country with its own maps, rivers, and a king who rules only on Tuesdays.",
+    "form": "imaginative",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the poem, the speaker's imaginative leaps turn a rainy window into a river of silver ribbons.",
+    "form": "imaginative",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Educators note that imaginative play, such as pretending to run a shop, helps young children practice language and cooperation.",
+    "form": "imaginative",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Anthropologists note that imaginative stories told around fires have helped many communities pass on shared beliefs and values across generations.",
+    "form": "imaginative",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Critics praised the museum's imaginative new exhibit, which lets visitors walk through a giant model of the human heart.",
+    "form": "imaginative",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The students wrote an imaginative short film about a robot who learns to paint, and it won a regional award.",
+    "form": "imaginative",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "imago (Latin)",
+    "meaning": "image, picture"
+   },
+   {
+    "part": "-ive (Latin)",
+    "meaning": "tending to"
+   }
+  ],
+  "context": {
+   "text": "The ______ author filled her book with floating cities and singing mountains, so readers never knew what new wonder would appear on the very next page.",
+   "options": [
+    "imaginative",
+    "descriptive",
+    "modest",
+    "punctual"
+   ],
+   "answer": 0,
+   "why": "Floating cities and singing mountains show vivid original ideas, so the missing word means full of creative ideas."
+  }
+ },
+ {
+  "id": "commendable",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "deserving praise and approval",
+    "synonyms": [
+     "praiseworthy",
+     "admirable",
+     "laudable"
+    ],
+    "antonyms": [
+     "blameworthy",
+     "shameful"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Florence Nightingale's efforts to improve hospital hygiene during the Crimean War in the 1850s were commendable, and they helped make sanitation a priority in patient care.",
+    "form": "commendable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The decision of many ordinary Danes to help nearly all of the country's Jews escape to Sweden in 1943 is widely regarded as commendable.",
+    "form": "commendable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Many scientists consider the international ban on commercial whaling commendable, since it allowed humpback whale populations to begin recovering.",
+    "form": "commendable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Doctors regard the habit of washing hands before treating patients as commendable, since it greatly reduces the spread of infection.",
+    "form": "commendable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the young soldier's commendable honesty shows when he admits that the broken window was his fault.",
+    "form": "commendable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the tale, the miller's commendable patience wins the respect of the whole village, even after the flood destroys his crop.",
+    "form": "commendable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that giving time to help neighbors is widely viewed as commendable across many cultures.",
+    "form": "commendable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Ethicists note that admitting a mistake in public is often seen as commendable, even though it can be uncomfortable.",
+    "form": "commendable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The mayor called the volunteers' effort to clean the riverbank commendable and thanked each of them by name.",
+    "form": "commendable",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Parents called the school's decision to offer free breakfast to every child commendable, since it helped students from busy or low-income families start the day with a meal.",
+    "form": "commendable",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "com- (Latin)",
+    "meaning": "thoroughly"
+   },
+   {
+    "part": "mandare (Latin)",
+    "meaning": "to entrust, to order"
+   }
+  ],
+  "context": {
+   "text": "Her decision to give the lost wallet back to its owner, with all the money still inside, was ______, and the whole class applauded her honesty.",
+   "options": [
+    "careless",
+    "ordinary",
+    "commendable",
+    "impulsive"
+   ],
+   "answer": 2,
+   "why": "Returning the wallet earned the class's applause, so the missing word means deserving praise."
+  }
+ },
+ {
+  "id": "palatable",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "pleasant enough to eat or drink",
+    "synonyms": [
+     "tasty",
+     "appetizing",
+     "agreeable"
+    ],
+    "antonyms": [
+     "unappetizing",
+     "unpleasant"
+    ]
+   },
+   {
+    "pos": "adj",
+    "def": "acceptable enough that people will agree to it",
+    "synonyms": [
+     "acceptable",
+     "agreeable"
+    ],
+    "antonyms": [
+     "objectionable",
+     "unwelcome"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "British sailors in the 1700s drank grog, rum mixed with water, which made the harsh liquor more palatable.",
+    "form": "palatable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In the 1800s, supporters of public schools argued that tax-funded education would be palatable to wealthy citizens because an educated population could benefit the whole society.",
+    "form": "palatable",
+    "sense": 1,
+    "field": "History"
+   },
+   {
+    "text": "Cooking can make some foods more palatable by softening tough fibers and changing their flavors through chemical reactions that occur during heating.",
+    "form": "palatable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Bitter chemicals in some plants may keep animals from eating them, which makes the leaves less palatable to grazers.",
+    "form": "palatable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the story, the cook adds honey to the medicine, hoping to make it palatable for the sick child.",
+    "form": "palatable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, the senator softens his harsh plan with kind words to make it palatable to the angry crowd.",
+    "form": "palatable",
+    "sense": 1,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that unpopular policies are more palatable to the public when leaders explain their reasons clearly.",
+    "form": "palatable",
+    "sense": 1,
+    "field": "Social science"
+   },
+   {
+    "text": "Anthropologists note that foods considered palatable in one culture, such as raw fish, may seem unappealing in another.",
+    "form": "palatable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The restaurant added milder dishes to its menu so that customers who dislike very spicy food would find more of its offerings palatable.",
+    "form": "palatable",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The council made the tax increase more palatable by promising that every dollar would go to the local schools.",
+    "form": "palatable",
+    "sense": 1,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "palatum (Latin)",
+    "meaning": "roof of the mouth"
+   },
+   {
+    "part": "-abilis (Latin)",
+    "meaning": "able to be"
+   }
+  ],
+  "context": {
+   "text": "The soup was so salty that even the hungry hikers found it barely ______, and they added extra water to every single bowl before they ate.",
+   "options": [
+    "nutritious",
+    "palatable",
+    "aromatic",
+    "hurried"
+   ],
+   "answer": 1,
+   "why": "The soup was nearly too salty to eat, so the missing word means pleasant enough to eat."
+  }
+ },
+ {
+  "id": "parochial",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "concerned only with local matters and unaware of the wider world",
+    "synonyms": [
+     "provincial",
+     "insular",
+     "narrow-minded"
+    ],
+    "antonyms": [
+     "cosmopolitan",
+     "broad-minded"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Before the 1800s, many European villagers held a parochial outlook, since most never traveled beyond the next town or heard news from abroad.",
+    "form": "parochial",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In the 1930s, some Americans argued that Europe's troubles were not their concern, a view that critics called parochial.",
+    "form": "parochial",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Scientists risk a parochial approach when they study local plants but ignore findings from other regions that could change how they interpret their results.",
+    "form": "parochial",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Climate scientists point out that a parochial view of weather, thinking only of one's own town, misses how air and ocean currents link the whole planet.",
+    "form": "parochial",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the parochial villagers distrust any stranger who speaks differently, and they gossip about a newcomer's strange hat.",
+    "form": "parochial",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the squire's parochial outlook leads him to believe that his tiny village is the center of the entire kingdom.",
+    "form": "parochial",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that parochial attitudes can grow in isolated communities where people rarely meet outsiders.",
+    "form": "parochial",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Management experts warn that a parochial organization may reject useful ideas from outside its own field, even when those ideas could improve its work.",
+    "form": "parochial",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Critics called the council's decision to reject the regional bus plan parochial, since it protected one neighborhood while hurting the whole county.",
+    "form": "parochial",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The newspaper's parochial editorial policy ignored international events, even when those events had direct consequences for the country's economy.",
+    "form": "parochial",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "para- (Greek)",
+    "meaning": "beside, near"
+   },
+   {
+    "part": "oikos (Greek)",
+    "meaning": "house, dwelling"
+   }
+  ],
+  "context": {
+   "text": "Because the small town's newspaper covered only gossip about local families, its readers developed a ______ view and knew almost nothing about the world beyond the hills.",
+   "options": [
+    "traditional",
+    "scientific",
+    "careless",
+    "parochial"
+   ],
+   "answer": 3,
+   "why": "Readers knew only local gossip, so the missing word means concerned only with local matters."
+  }
+ },
+ {
+  "id": "subservient",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "too willing to obey others and put their wishes first",
+    "synonyms": [
+     "submissive",
+     "servile",
+     "deferential"
+    ],
+    "antonyms": [
+     "domineering",
+     "independent"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "During the late Roman Republic, ambitious clients often acted subservient to wealthy patrons, greeting them each morning and flattering them in public to win support.",
+    "form": "subservient",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Victorian society often expected women to be subservient to their husbands, and married women had few legal rights until reforms such as the 1882 Married Women's Property Act.",
+    "form": "subservient",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In Stanley Milgram's obedience experiments of the 1960s, many participants acted subservient to an authority figure and kept giving what they thought were electric shocks.",
+    "form": "subservient",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Biologists note that in many primate groups, low-ranking members show subservient behavior, such as looking away or moving aside, when a dominant animal approaches.",
+    "form": "subservient",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the subservient butler agrees with every opinion of his master, even when he knows the master is wrong.",
+    "form": "subservient",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the fable, the lion's servants are so subservient that they never dare to disagree, even when he plans something foolish.",
+    "form": "subservient",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that workplaces where employees are too subservient to the boss may hide problems, since no one dares to speak up.",
+    "form": "subservient",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Political scientists note that citizens raised under harsh rulers may remain subservient to officials long after reforms begin to change the system.",
+    "form": "subservient",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Critics said the minister was subservient to the company's wishes, passing a law that its lobbyists had written.",
+    "form": "subservient",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Commentators called the new coach subservient to the team's star players, saying he let them choose the lineup and ignored his own staff.",
+    "form": "subservient",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "sub- (Latin)",
+    "meaning": "under"
+   },
+   {
+    "part": "servire (Latin)",
+    "meaning": "to serve"
+   }
+  ],
+  "context": {
+   "text": "At the meeting, the manager was ______ toward the visiting owner, bowing slightly, laughing at every joke, and promising to do whatever he asked of the staff.",
+   "options": [
+    "subservient",
+    "conscientious",
+    "cordial",
+    "talkative"
+   ],
+   "answer": 0,
+   "why": "He bowed and promised to do whatever he was asked, so the missing word means too willing to obey."
+  }
+ },
+ {
+  "id": "transcendent",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "going far beyond ordinary human limits or experience",
+    "synonyms": [
+     "sublime",
+     "exalted",
+     "surpassing"
+    ],
+    "antonyms": [
+     "ordinary",
+     "mundane"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Many who heard Martin Luther King Jr. speak at the 1963 March on Washington described the moment as transcendent.",
+    "form": "transcendent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Medieval builders of Gothic cathedrals aimed to create a transcendent space, with soaring arches and colored windows that lifted the mind toward heaven.",
+    "form": "transcendent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Some astronauts returning from the Moon have described seeing the whole Earth as a small blue ball as a transcendent experience that changed how they thought about humanity.",
+    "form": "transcendent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Astronomers often describe the vast night sky seen from a dark desert as a transcendent experience, since it reveals a universe far larger than daily life suggests.",
+    "form": "transcendent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the poem, the speaker finds a transcendent stillness in the snow-covered forest, where the noise of the world fades away.",
+    "form": "transcendent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, the heroine's transcendent love for her sister lifts her above every petty quarrel and fear.",
+    "form": "transcendent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that many religions describe transcendent experiences, moments when people feel connected to something far larger than themselves.",
+    "form": "transcendent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Researchers who study group singing say that many people describe singing in a large crowd as transcendent, a moment of feeling part of something larger.",
+    "form": "transcendent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Fans described the singer's final concert as transcendent, saying the shared songs made the evening feel larger than an ordinary night out.",
+    "form": "transcendent",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Observers called the peaceful end of the long civil war a transcendent moment, saying it lifted the country above decades of bitterness.",
+    "form": "transcendent",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "trans- (Latin)",
+    "meaning": "across, beyond"
+   },
+   {
+    "part": "scandere (Latin)",
+    "meaning": "to climb"
+   }
+  ],
+  "context": {
+   "text": "Standing at the summit as the sun rose over the clouds, the climbers felt a ______ moment of peace that seemed to lift them far above their daily worries.",
+   "options": [
+    "fleeting",
+    "tiring",
+    "transcendent",
+    "solemn"
+   ],
+   "answer": 2,
+   "why": "The moment lifted them above ordinary life, so the missing word means going far beyond ordinary experience."
+  }
+ },
+ {
+  "id": "deteriorate",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "to become worse over time",
+    "synonyms": [
+     "decline",
+     "worsen",
+     "decay"
+    ],
+    "antonyms": [
+     "improve",
+     "recover"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "In the 400s, as the western Roman Empire weakened, many of its roads and aqueducts deteriorated for lack of repair.",
+    "form": "deteriorated",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Relations between the Soviet Union and China deteriorated in the 1960s, leading to border clashes in 1969.",
+    "form": "deteriorated",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Without refrigeration, milk can deteriorate quickly in warm weather, as bacteria multiply and produce acids that give it a sour taste.",
+    "form": "deteriorate",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Plastics left in strong sunlight deteriorate over time, becoming brittle and cracking, because ultraviolet light breaks down their chemical bonds.",
+    "form": "deteriorate",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the story, the old mansion deteriorates year by year, its roof sagging and its garden swallowed by weeds.",
+    "form": "deteriorates",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, the king's health deteriorates after the winter, and the court begins to whisper about who will rule next.",
+    "form": "deteriorates",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Neighborhoods may deteriorate when businesses close, public services decline, and owners lack the money to repair their buildings.",
+    "form": "deteriorate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Psychologists say that friendships may deteriorate when people stop making time to talk to each other.",
+    "form": "deteriorate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Weather forecasters warned that conditions on the mountain would deteriorate by evening, urging hikers to turn back.",
+    "form": "deteriorate",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The mayor said the city's bridges had deteriorated after decades without major repairs, and she asked for more funding.",
+    "form": "deteriorated",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "deterior (Latin)",
+    "meaning": "worse"
+   },
+   {
+    "part": "-ate (Latin)",
+    "meaning": "to make, to become"
+   }
+  ],
+  "context": {
+   "text": "After weeks of neglect, the old boat began to ______ quickly, with rust spreading along its sides and the wooden deck slowly starting to rot away.",
+   "options": [
+    "capsize",
+    "deteriorate",
+    "shrink",
+    "drift"
+   ],
+   "answer": 1,
+   "why": "Rust and rot show it getting worse, so the missing word means to become worse over time."
+  }
+ },
+ {
+  "id": "invincible",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "too strong or powerful to be defeated",
+    "synonyms": [
+     "unbeatable",
+     "unconquerable",
+     "unstoppable"
+    ],
+    "antonyms": [
+     "vulnerable",
+     "defeatable"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "In 1588, many Spaniards hoped their great Armada was invincible, yet English ships and storms scattered it and many vessels were lost.",
+    "form": "invincible",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "French planners hoped the Maginot Line forts would make their border invincible, but German forces went around them through the Ardennes in 1940.",
+    "form": "invincible",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Popular articles sometimes call tardigrades invincible because they survive freezing, heat, and even outer space, though extreme conditions can still kill them.",
+    "form": "invincible",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "No metal is invincible; even the strongest steel will eventually crack under repeated stress, a process called fatigue.",
+    "form": "invincible",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the myth, Achilles seems invincible in battle, yet one arrow to his heel is said to have killed him.",
+    "form": "invincible",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, the giant believes himself invincible until a clever child tricks him into falling asleep.",
+    "form": "invincible",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Psychologists note that teenagers often feel invincible, taking risks because they believe that harm will happen only to others.",
+    "form": "invincible",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Sociologists note that empires often seem invincible at their height, which can make their leaders ignore early signs of trouble.",
+    "form": "invincible",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The home team, unbeaten for two seasons, began to look invincible, but a surprise loss in the final ended its streak.",
+    "form": "invincible",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Analysts said the company seemed invincible until a single product failure sent its stock price down sharply.",
+    "form": "invincible",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "vincere (Latin)",
+    "meaning": "to conquer"
+   }
+  ],
+  "context": {
+   "text": "The old boxer, after a hundred wins, boasted that he was ______ and could not be beaten by anyone, until a young challenger knocked him down in the second round.",
+   "options": [
+    "notorious",
+    "beautiful",
+    "retired",
+    "invincible"
+   ],
+   "answer": 3,
+   "why": "He boasted that no one could beat him, so the missing word means too strong to be defeated."
+  }
+ },
+ {
+  "id": "contiguous",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "sharing a border or touching along an edge",
+    "synonyms": [
+     "adjoining",
+     "abutting",
+     "bordering"
+    ],
+    "antonyms": [
+     "separate",
+     "detached"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The Louisiana Purchase of 1803 more than doubled the size of the United States, adding a vast territory contiguous to land the country already held.",
+    "form": "contiguous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The Mongol Empire became the largest contiguous land empire in history, stretching from Korea to Eastern Europe.",
+    "form": "contiguous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Neighboring tectonic plates are contiguous along their boundaries, where grinding, colliding, or separating motion causes many earthquakes.",
+    "form": "contiguous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A contiguous patch of forest gives animals more room to roam than several small patches separated by farms.",
+    "form": "contiguous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the two kingdoms are contiguous, and a single river forms the whole border between them.",
+    "form": "contiguous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the fairy tale, the witch's garden is contiguous with the forest, so deer wander in whenever the gate is open.",
+    "form": "contiguous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that contiguous neighborhoods can undergo similar changes when a new road, factory, or public facility affects both areas.",
+    "form": "contiguous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Political scientists note that countries with contiguous borders often trade more with each other, since goods can cross by road or rail.",
+    "form": "contiguous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Lawmakers argued during redistricting hearings that voting districts should be contiguous, so that each district forms one connected area on the map.",
+    "form": "contiguous",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The city's two new districts are contiguous, so voters on either side of the street may share the same school zone.",
+    "form": "contiguous",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "con- (Latin)",
+    "meaning": "together"
+   },
+   {
+    "part": "tangere (Latin)",
+    "meaning": "to touch"
+   }
+  ],
+  "context": {
+   "text": "The two farms were ______, sharing a long fence along one side, so the families could talk across it every morning while they fed their animals.",
+   "options": [
+    "contiguous",
+    "identical",
+    "secluded",
+    "sprawling"
+   ],
+   "answer": 0,
+   "why": "They shared a fence along one side, so the missing word means touching along a border."
+  }
+ }
+]
