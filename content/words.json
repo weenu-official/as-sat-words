@@ -64700,15 +64700,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "making wise preparations for future needs, often by saving ahead",
+     "synonyms": [
+      "farsighted",
+      "prudent",
+      "forehanded"
+     ],
+     "antonyms": [
+      "wasteful",
+      "reckless",
+      "shortsighted"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Benjamin Franklin urged readers in Poor Richard's Almanack to be provident, saving small sums regularly so that old age would not bring poverty.",
+     "form": "provident",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some medieval monasteries stored grain and salted fish for winter, a provident practice that helped communities endure periods when fresh food was scarce.",
+     "form": "provident",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Gray squirrels bury acorns in autumn, a provident behavior that gives them food during winter when fresh nuts are hard to find, although they forget some caches.",
+     "form": "provident",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Honeybees convert nectar into honey and store it in wax cells, a provident strategy that feeds the colony when flowering plants are unavailable.",
+     "form": "provident",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the provident widow sews coins into her coat lining each year, so when the flood destroys her village she can still pay for a journey.",
+     "form": "provident",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fable, the provident ant gathers food throughout the summer, while the grasshopper wastes the warm months and has little to eat when winter arrives.",
+     "form": "provident",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Provident homeowners in coastal towns stock shutters, flashlights, and drinking water well before hurricane season, rather than waiting for emergency warnings.",
+     "form": "provident",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A household that saves part of its income in prosperous years is provident, because that reserve can help cover expenses after a job loss or a sudden price increase.",
+     "form": "provident",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A city council that builds a reserve during years of strong tax revenue is provident, giving the government more flexibility if the economy later slows.",
+     "form": "provident",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Financial advisers often encourage young workers to be provident by joining a retirement plan early, since small deposits made for decades can grow considerably.",
+     "form": "provident",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 969,
     "zipf": 2.65,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "providens (Latin)",
+     "meaning": "foreseeing"
+    },
+    {
+     "part": "videre (Latin)",
+     "meaning": "to see"
+    }
+   ],
+   "context": {
+    "text": "During the long dry spell, the ______ farmer who had stored extra grain in the barn fed his family comfortably, while neighbors who spent their whole harvest were forced to borrow.",
+    "options": [
+     "generous",
+     "stubborn",
+     "provident",
+     "lucky"
+    ],
+    "answer": 2,
+    "why": "Storing extra grain before the dry spell shows wise preparation for future needs."
    }
   },
   {
@@ -64721,15 +64818,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "easily influenced by others, especially because of youth or inexperience",
+     "synonyms": [
+      "suggestible",
+      "susceptible",
+      "pliable"
+     ],
+     "antonyms": [
+      "skeptical",
+      "resistant"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During World War I, recruitment posters appealed to impressionable young men by presenting military service as glorious, patriotic, and socially admired.",
+     "form": "impressionable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In the 1930s, Nazi Germany used the Hitler Youth to mold impressionable teenagers, teaching them slogans, obedience, and loyalty to the state.",
+     "form": "impressionable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Konrad Lorenz showed that newly hatched greylag geese are impressionable during a brief sensitive period, following a moving object as though it were their mother.",
+     "form": "impressionable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Young children are impressionable, adopting the language and habits of nearby adults before they have enough experience to evaluate those examples independently.",
+     "form": "impressionable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the impressionable young clerk adopts every opinion of the charming stranger, until his sister notices that he has stopped speaking for himself.",
+     "form": "impressionable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the impressionable cabin boy hears sailors' tales of buried treasure and soon believes that every island on the map hides gold.",
+     "form": "impressionable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Because impressionable children may not recognize persuasive techniques, some countries restrict certain forms of advertising directed at young audiences.",
+     "form": "impressionable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "An impressionable student may adopt a teacher's dismissive attitude toward a subject, even when the student's earlier experiences with it were positive.",
+     "form": "impressionable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Lawmakers debating age limits for social media sometimes argue that impressionable teenagers can be drawn into harmful online groups before they develop the judgment to question what they see.",
+     "form": "impressionable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Media literacy lessons in many schools aim to protect impressionable viewers, who may accept an edited video or invented headline as fact without asking who created it.",
+     "form": "impressionable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 926,
     "zipf": 2.85,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "imprimere (Latin)",
+     "meaning": "to press into"
+    },
+    {
+     "part": "-able",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "The recruiter targeted ______ teenagers, who were more likely than experienced adults to believe his glowing promises about easy money without checking whether any of them were true.",
+    "options": [
+     "impressionable",
+     "ambitious",
+     "talented",
+     "restless"
+    ],
+    "answer": 0,
+    "why": "Believing glowing promises without checking shows they are easily influenced."
    }
   },
   {
@@ -64742,15 +64935,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "serving as a warning to prevent harm or mistakes",
+     "synonyms": [
+      "admonitory",
+      "warning",
+      "advisory"
+     ],
+     "antonyms": [
+      "encouraging",
+      "reassuring"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Titanic disaster became a cautionary example of too few lifeboats and weak emergency communication, prompting international efforts to strengthen passenger-ship safety rules.",
+     "form": "cautionary",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Dust Bowl of the 1930s serves as a cautionary episode in American history, showing how drought and damaging farming practices can turn exposed soil into drifting dust.",
+     "form": "cautionary",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The thalidomide tragedy remains a cautionary example of inadequate drug testing, because the medicine's effects on fetal development were not properly established before widespread use.",
+     "form": "cautionary",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The overuse of antibiotics is a cautionary lesson in medicine, because unnecessary exposure can favor resistant bacteria, making some infections harder to treat.",
+     "form": "cautionary",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In Mary Shelley's Frankenstein, Victor's disastrous experiment becomes a cautionary story about ambition that ignores responsibility for what it creates.",
+     "form": "cautionary",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fable, the boy who repeatedly cries wolf offers a cautionary lesson about dishonesty, because villagers eventually stop believing his warnings.",
+     "form": "cautionary",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "A cautionary public health message may describe the consequences of ignoring persistent symptoms, encouraging people to seek medical advice rather than dismissing warning signs.",
+     "form": "cautionary",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A teacher used a failed expedition as a cautionary example, showing how poor preparation can turn a manageable journey into a dangerous one.",
+     "form": "cautionary",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Hospitals whose records have been locked by ransomware offer cautionary examples of weak cybersecurity, showing why software updates and offline backups matter.",
+     "form": "cautionary",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Safety groups play cautionary videos in driver education classes, showing the consequences of texting behind the wheel so that teenagers will keep their eyes on the road.",
+     "form": "cautionary",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 924,
     "zipf": 2.95,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "cavere (Latin)",
+     "meaning": "to beware, take care"
+    },
+    {
+     "part": "-ary",
+     "meaning": "relating to"
+    }
+   ],
+   "context": {
+    "text": "The grandfather told a ______ story about a hiker who ignored the storm warnings and had to be rescued, hoping his grandchildren would remember it before their own mountain trip.",
+    "options": [
+     "thrilling",
+     "sentimental",
+     "heroic",
+     "cautionary"
+    ],
+    "answer": 3,
+    "why": "The story is meant to warn the grandchildren away from the hiker's mistake."
    }
   },
   {
@@ -64763,15 +65052,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "clashing or not fitting together, especially in sound, ideas, or opinions",
+     "synonyms": [
+      "clashing",
+      "jarring",
+      "incongruous"
+     ],
+     "antonyms": [
+      "harmonious",
+      "agreeing",
+      "compatible"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Before the Civil War, discordant voices in Congress clashed over slavery's expansion, while compromises repeatedly postponed rather than resolved the underlying dispute.",
+     "form": "discordant",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "At the Paris Peace Conference in 1919, discordant demands emerged as France sought security against future German aggression while other delegations debated territorial changes and self-determination.",
+     "form": "discordant",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Two musical tones can sound discordant when their frequencies form intervals that listeners hear as tense or unstable rather than smooth.",
+     "form": "discordant",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Discordant measurements from two calibrated instruments may signal a procedural error, prompting scientists to repeat the test before drawing conclusions.",
+     "form": "discordant",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the discordant notes of an out-of-tune piano drift through the quiet mansion, reminding the grieving family that their once-happy home has changed.",
+     "form": "discordant",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the village council's discordant proposals divide its members, as each faction insists on a different plan for rebuilding the bridge.",
+     "form": "discordant",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "A project team with discordant priorities may struggle to make decisions when some members value speed while others insist on extensive quality checks.",
+     "form": "discordant",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A community may experience discordant expectations when longtime residents favor preserving older buildings while newer residents call for denser housing.",
+     "form": "discordant",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Discordant reports about a storm's path can confuse residents when forecasts from different sources give sharply different estimates.",
+     "form": "Discordant",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Discordant statements from ministers at an international climate conference showed how divided countries remain over timelines for reducing coal use.",
+     "form": "discordant",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 904,
     "zipf": 2.6,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "discordare (Latin)",
+     "meaning": "to disagree, be at odds"
+    },
+    {
+     "part": "cor, cordis (Latin)",
+     "meaning": "heart"
+    }
+   ],
+   "context": {
+    "text": "The conductor apologized for the ______ performance, in which the soprano and the orchestra seemed to follow entirely different keys and tempos, leaving the audience wincing in their seats.",
+    "options": [
+     "exhausting",
+     "discordant",
+     "lengthy",
+     "amateur"
+    ],
+    "answer": 1,
+    "why": "A singer and orchestra following different tunes produce clashing sounds."
    }
   },
   {
@@ -64784,15 +65170,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "so old that its origin is beyond memory or record",
+     "synonyms": [
+      "ancient",
+      "primeval",
+      "ancestral"
+     ],
+     "antonyms": [
+      "recent",
+      "new"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Since time immemorial, communities along the Nile have depended on its seasonal floods, planning planting and harvest around the rise and fall of the river.",
+     "form": "immemorial",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some Indigenous communities describe their relationship with particular lands as extending back to time immemorial, far beyond the reach of written historical records.",
+     "form": "immemorial",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Archaeologists note that using fire is an immemorial human skill, so ancient that scientists can estimate its beginnings only from scattered traces such as old hearths and charred bones.",
+     "form": "immemorial",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Ancient navigators followed star patterns whose names had been handed down by immemorial tradition, long before the oldest surviving star charts were drawn.",
+     "form": "immemorial",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, an immemorial oak stands at the village crossroads, so old that even the oldest residents say their grandparents could not remember when it was planted.",
+     "form": "immemorial",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the ferryman performs an immemorial ritual at midnight, dropping a silver coin into the river as his ancestors did before anyone could write down the custom.",
+     "form": "immemorial",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Anthropologists observe that rituals such as sharing bread at weddings can seem immemorial to participants, even though some traditions are only a few generations old.",
+     "form": "immemorial",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Legal historians note that English common law once treated a custom as immemorial if it predated 1189, the year Richard I became king.",
+     "form": "immemorial",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Archaeologists urged planners to reroute a proposed highway around an immemorial stone circle whose builders vanished millennia before local written records began.",
+     "form": "immemorial",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Fishing families in the harbor town say their right to use the bay is immemorial, and they asked the council to protect it from a planned commercial dock.",
+     "form": "immemorial",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 881,
     "zipf": 2.59,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "memor (Latin)",
+     "meaning": "mindful, remembering"
+    }
+   ],
+   "context": {
+    "text": "The villagers kept the ______ custom of lighting lanterns on the river each autumn, a ceremony so old that nobody, not even the eldest resident, could say who had begun it.",
+    "options": [
+     "solemn",
+     "elaborate",
+     "immemorial",
+     "cheerful"
+    ],
+    "answer": 2,
+    "why": "A ceremony so old that nobody knows who began it is beyond memory."
    }
   },
   {
@@ -64805,15 +65287,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "make different parts, ideas, or actions fit together or work in agreement",
+     "synonyms": [
+      "blend",
+      "coordinate",
+      "reconcile"
+     ],
+     "antonyms": [
+      "clash",
+      "disrupt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "At the Constitutional Convention of 1787, delegates struggled to harmonize large and small states' demands, eventually adopting a compromise that created a two-house Congress.",
+     "form": "harmonize",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During the Meiji era, Japanese leaders sought to harmonize selected Western technologies and institutions with existing traditions while transforming the country's political and economic systems.",
+     "form": "harmonize",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In a choir or orchestra, notes harmonize when their pitches form intervals that listeners generally hear as smooth and stable rather than harsh.",
+     "form": "harmonize",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "During exercise, the nervous and endocrine systems harmonize their responses, helping adjust heart rate, blood flow, and energy use to the body's changing demands.",
+     "form": "harmonize",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the author weaves three separate subplots together, allowing the characters' unrelated journeys to harmonize in a single dramatic final chapter.",
+     "form": "harmonize",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old tailor harmonizes the clashing colors of the cloth with a thin silver ribbon, and the dress finally looks elegant.",
+     "form": "harmonizes",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "A project team can harmonize different working styles by agreeing on clear roles, shared goals, and procedures for resolving disagreements before deadlines arrive.",
+     "form": "harmonize",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Immigrant families may harmonize traditions from two cultures by adapting holiday celebrations to include familiar customs and local practices.",
+     "form": "harmonize",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "European regulators have worked to harmonize digital privacy rules across member nations, so that companies follow one common standard instead of dozens of different ones.",
+     "form": "harmonize",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "International aviation authorities work to harmonize safety standards, helping ensure that aircraft operations and maintenance follow compatible rules across national borders.",
+     "form": "harmonize",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 909,
     "zipf": 2.67,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "harmonia (Greek)",
+     "meaning": "joint, agreement"
+    },
+    {
+     "part": "-ize",
+     "meaning": "to make or become"
+    }
+   ],
+   "context": {
+    "text": "The choir director adjusted the timing and pitch until the separate vocal parts could ______ smoothly, and at the concert the audience said the sound seemed to come from one large instrument.",
+    "options": [
+     "harmonize",
+     "compete",
+     "fluctuate",
+     "resonate"
+    ],
+    "answer": 0,
+    "why": "Voices that sound like one voice with two layers blend together."
    }
   },
   {
@@ -64826,15 +65404,112 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "make an image or object appear larger, or make something seem greater or more serious",
+     "synonyms": [
+      "enlarge",
+      "amplify",
+      "exaggerate"
+     ],
+     "antonyms": [
+      "shrink",
+      "diminish",
+      "downplay"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1665, Robert Hooke used a microscope to magnify a thin slice of cork, and he described the tiny box-like compartments he saw as cells.",
+     "form": "magnify",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1898, sensational newspaper coverage of the USS Maine explosion helped magnify public anger toward Spain, although the causes of the Spanish-American War were more complex.",
+     "form": "magnify",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A convex lens can magnify a nearby object by bending light rays so that the eye perceives a larger image than it would without the lens.",
+     "form": "magnify",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Field biologists carry a hand lens to magnify tiny insect features, such as wing veins and antennae, that help them tell similar species apart.",
+     "form": "magnify",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the play, the ruler's paranoia magnifies every whispered rumor at court, until he begins to suspect even his most loyal advisers of treason.",
+     "form": "magnifies",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the boy's fear magnified every creak of the old house, so a harmless branch against the window sounded like footsteps at the door.",
+     "form": "magnified",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Lack of sleep can magnify everyday stress, so that minor setbacks at work or school trigger intense frustration.",
+     "form": "magnify",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A rumor can magnify a minor incident into an apparent crisis when repeated retellings attract attention and make the event seem more widespread than it is.",
+     "form": "magnify",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "During an election campaign, repeated coverage of a candidate's brief verbal mistake can magnify its importance in the public discussion.",
+     "form": "magnify",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Global supply chain disruptions can magnify the cost of raw materials, forcing manufacturers to raise prices on everyday household goods.",
+     "form": "magnify",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 791,
     "zipf": 2.77,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "magnus (Latin)",
+     "meaning": "great, large"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to make"
+    }
+   ],
+   "context": {
+    "text": "A single raindrop on the window acted like a lens, seeming to ______ the garden outside, so that the tiny flowers looked as large as the leaves of the bushes nearby.",
+    "options": [
+     "reflect",
+     "distort",
+     "blur",
+     "magnify"
+    ],
+    "answer": 3,
+    "why": "Tiny flowers looking as large as leaves shows the drop made the garden appear larger."
    }
   },
   {
@@ -64847,15 +65522,116 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "so strongly defended that it cannot be captured or overcome",
+     "synonyms": [
+      "unconquerable",
+      "unassailable",
+      "invincible"
+     ],
+     "antonyms": [
+      "vulnerable",
+      "defenseless",
+      "assailable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Constantinople's massive double walls were long considered impregnable, but Ottoman cannons finally breached them in 1453, and the city fell.",
+     "form": "impregnable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "French leaders built the Maginot Line in the 1930s, hoping that its underground forts would be impregnable, yet German forces simply went around it in 1940.",
+     "form": "impregnable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The body's immune defenses are powerful, but they are not impregnable; some pathogens can evade them and cause infection.",
+     "form": "impregnable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A healthy cell membrane is selectively permeable rather than impregnable, allowing essential nutrients to pass inside while blocking many harmful substances.",
+     "form": "impregnable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the cliffside fortress seems impregnable, until a shepherd reveals a hidden path that lets the enemy enter unnoticed.",
+     "form": "impregnable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Throughout the novel, the protagonist maintains an impregnable facade of cold indifference, refusing to let anyone see how deeply her family's betrayal has wounded her.",
+     "form": "impregnable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "A company's market position may seem impregnable for years, yet a major scandal can expose weaknesses that competitors quickly exploit.",
+     "form": "impregnable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists note that a tightly knit group can seem impregnable to outsiders, yet pressure from rivals or hardship may expose divisions within it.",
+     "form": "impregnable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Even a carefully designed computer network is not impregnable; a single overlooked weakness may allow an attacker to bypass its defenses.",
+     "form": "impregnable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The flood barrier had seemed impregnable, but water eventually overtopped it during a record storm, reminding residents that evacuation plans were still essential.",
+     "form": "impregnable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 799,
     "zipf": 2.64,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "prenable (Old French)",
+     "meaning": "able to be taken"
+    },
+    {
+     "part": "prehendere (Latin)",
+     "meaning": "to seize, grasp"
+    }
+   ],
+   "context": {
+    "text": "The castle's builders were confident it was ______: it stood on a steep cliff, was surrounded by a deep moat, and had walls so thick that cannon fire barely scratched them.",
+    "options": [
+     "isolated",
+     "impregnable",
+     "elaborate",
+     "ramshackle"
+    ],
+    "answer": 1,
+    "why": "A cliff, a moat, and thick walls make a castle too strong to capture."
    }
   },
   {
@@ -64868,15 +65644,116 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "so abundant that it seems impossible to use up",
+     "synonyms": [
+      "limitless",
+      "boundless",
+      "unfailing"
+     ],
+     "antonyms": [
+      "limited",
+      "finite",
+      "exhaustible"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In the nineteenth century, many Americans treated the Great Plains' buffalo herds as inexhaustible, but intensive hunting caused their numbers to collapse.",
+     "form": "inexhaustible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Spanish officials treated Potosí's silver deposits as an inexhaustible source of wealth, but ore quality, labor costs, and mining conditions eventually limited production.",
+     "form": "inexhaustible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Sun's energy may seem inexhaustible, but in about five billion years it will use up much of the hydrogen in its core and begin expanding into a red giant.",
+     "form": "inexhaustible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Geothermal heat from Earth's interior is virtually inexhaustible on a human timescale, providing a steady energy source that does not diminish noticeably with use.",
+     "form": "inexhaustible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the old storyteller seems to have an inexhaustible supply of tales, and each night she begins a new one before the children can ask.",
+     "form": "inexhaustible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the baker's inexhaustible patience amazes the village, for he answers every child's question kindly, even on the busiest morning of the year.",
+     "form": "inexhaustible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Parents of toddlers often marvel at their children's inexhaustible curiosity, which leads them to ask why about nearly everything, from rain clouds to bedtime.",
+     "form": "inexhaustible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "In basic economics, human wants are often treated as inexhaustible, while resources such as time, money, and materials remain limited.",
+     "form": "inexhaustible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Groundwater may seem inexhaustible to a growing city, but an aquifer can be depleted when pumping exceeds the rate at which water naturally replenishes it.",
+     "form": "inexhaustible",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "A dedicated volunteer coordinator at the food bank seems to have inexhaustible energy, organizing deliveries, greeting donors, and training new helpers during the holiday rush.",
+     "form": "inexhaustible",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 835,
     "zipf": 2.57,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "exhaurire (Latin)",
+     "meaning": "to draw out, drain"
+    },
+    {
+     "part": "-ible",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "Although the miners had dug for forty years, the old man insisted the coal beneath the hills was ______, until the day a tunnel reached solid rock and the last seam ran out.",
+    "options": [
+     "inexhaustible",
+     "profitable",
+     "unexplored",
+     "dangerous"
+    ],
+    "answer": 0,
+    "why": "He believed it could never be used up, but the last seam ran out."
    }
   },
   {
@@ -64889,15 +65766,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "splendid or dazzling in appearance, with brilliant light or rich color",
+     "synonyms": [
+      "dazzling",
+      "radiant",
+      "magnificent"
+     ],
+     "antonyms": [
+      "drab",
+      "dull",
+      "shabby"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "At his coronation in 1804, Napoleon wore resplendent robes embroidered with gold, while the elaborate ceremony presented him as the founder of a new imperial order.",
+     "form": "resplendent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Completed in the seventeenth century, the Taj Mahal looks resplendent at dawn, when changing light gives its white marble soft pink and golden tones.",
+     "form": "resplendent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A male peacock displays resplendent tail feathers whose vivid blues and greens arise largely from microscopic structures that produce structural coloration.",
+     "form": "resplendent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "After a heavy rain, a resplendent rainbow may appear when raindrops refract, internally reflect, and disperse sunlight into bands of color.",
+     "form": "resplendent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the resplendent ballroom glitters with candles and mirrors, and the shy heroine hesitates at the door before stepping into the light.",
+     "form": "resplendent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the sultan's resplendent palace is covered in jewels and gold, yet the poor weaver notices that the garden outside has no flowers.",
+     "form": "resplendent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "At a royal ceremony, the ruler's resplendent embroidered robe contrasted with the simpler clothing worn by most guests.",
+     "form": "resplendent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists note that resplendent civic parades, with gilded banners and vibrant uniforms, can strengthen a community's pride by turning shared history into a public spectacle.",
+     "form": "resplendent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Visitors to the newly restored opera house praised its resplendent lobby, where fresh gold paint, polished marble, and crystal lamps made the room glow.",
+     "form": "resplendent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The harbor looked resplendent as fireworks spread red, gold, and green reflections across the water during the town's New Year's celebration.",
+     "form": "resplendent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 849,
     "zipf": 2.67,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "resplendere (Latin)",
+     "meaning": "to shine brightly"
+    },
+    {
+     "part": "splendere (Latin)",
+     "meaning": "to shine"
+    }
+   ],
+   "context": {
+    "text": "On the night of the festival, the village square looked ______, with hundreds of lanterns glowing gold and red against the dark sky and reflecting on the wet cobblestones.",
+    "options": [
+     "crowded",
+     "spacious",
+     "resplendent",
+     "rustic"
+    ],
+    "answer": 2,
+    "why": "Hundreds of gold and red lanterns reflecting in the dark make the square shine brilliantly."
    }
   },
   {
