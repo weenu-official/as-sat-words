@@ -1,0 +1,402 @@
+[
+ {
+  "id": "corollary",
+  "senses": [
+   {
+    "synonyms": [
+     "consequence",
+     "outcome",
+     "repercussion"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "corollarium (Latin)",
+    "meaning": "a small gift"
+   },
+   {
+    "part": "corolla (Latin)",
+    "meaning": "small garland"
+   }
+  ],
+  "context": {
+   "text": "As a ______ of the new tax on sugary drinks, sales of bottled water rose steadily, since many shoppers switched to the untaxed alternative.",
+   "options": [
+    "corollary",
+    "critic",
+    "prediction",
+    "substitute"
+   ],
+   "answer": 0,
+   "why": "Rising water sales followed naturally from the tax."
+  }
+ },
+ {
+  "id": "courteous",
+  "senses": [
+   {
+    "synonyms": [
+     "polite",
+     "respectful",
+     "gracious"
+    ],
+    "antonyms": [
+     "rude",
+     "discourteous",
+     "impolite"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "corteis (Old French)",
+    "meaning": "having court manners"
+   },
+   {
+    "part": "cohors (Latin)",
+    "meaning": "enclosed yard, court"
+   }
+  ],
+  "context": {
+   "text": "Even when customers shouted at him, the clerk stayed ______, thanking each one for waiting and apologizing for the delay.",
+   "options": [
+    "nervous",
+    "courteous",
+    "defensive",
+    "hurried"
+   ],
+   "answer": 1,
+   "why": "Thanking angry customers shows polite, respectful behavior."
+  }
+ },
+ {
+  "id": "indiscriminate",
+  "senses": [
+   {
+    "synonyms": [
+     "haphazard",
+     "unselective",
+     "random"
+    ],
+    "antonyms": [
+     "selective",
+     "discerning",
+     "discriminating"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "discriminare (Latin)",
+    "meaning": "to separate, to distinguish"
+   }
+  ],
+  "context": {
+   "text": "The storm's damage was ______ across the neighborhood, tearing roofs from some homes, flooding others, and splintering trees with no regard for which properties were hit.",
+   "options": [
+    "deliberate",
+    "predictable",
+    "justified",
+    "indiscriminate"
+   ],
+   "answer": 3,
+   "why": "Destruction with no pattern or choice is done without careful selection."
+  }
+ },
+ {
+  "id": "superstitious",
+  "senses": [
+   {
+    "synonyms": [
+     "credulous",
+     "fanciful",
+     "unscientific"
+    ],
+    "antonyms": [
+     "rational",
+     "skeptical"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "superstitio (Latin)",
+    "meaning": "excessive religious dread, belief in omens"
+   }
+  ],
+  "context": {
+   "text": "Because he was ______, the pitcher wore the same unwashed socks for every game, convinced that changing them would end his winning streak.",
+   "options": [
+    "careless",
+    "stubborn",
+    "superstitious",
+    "frugal"
+   ],
+   "answer": 2,
+   "why": "Believing socks control his luck is belief in luck without scientific basis."
+  }
+ },
+ {
+  "id": "conscientious",
+  "senses": [
+   {
+    "synonyms": [
+     "diligent",
+     "thorough",
+     "meticulous"
+    ],
+    "antonyms": [
+     "careless",
+     "negligent",
+     "sloppy"
+    ]
+   },
+   {
+    "synonyms": [
+     "principled",
+     "scrupulous",
+     "upright"
+    ],
+    "antonyms": [
+     "unprincipled",
+     "unscrupulous"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "conscientia (Latin)",
+    "meaning": "inner knowledge, conscience"
+   },
+   {
+    "part": "scire (Latin)",
+    "meaning": "to know"
+   }
+  ],
+  "context": {
+   "text": "Although no inspector was watching, the ______ contractor refused to use cheaper materials that would have weakened the bridge.",
+   "options": [
+    "ambitious",
+    "conscientious",
+    "impatient",
+    "talkative"
+   ],
+   "answer": 1,
+   "why": "Refusing to cut corners unobserved shows a sense of right and wrong."
+  }
+ },
+ {
+  "id": "hospitable",
+  "senses": [
+   {
+    "synonyms": [
+     "welcoming",
+     "friendly",
+     "cordial"
+    ],
+    "antonyms": [
+     "unwelcoming",
+     "unfriendly"
+    ]
+   },
+   {
+    "synonyms": [
+     "favorable",
+     "conducive",
+     "supportive"
+    ],
+    "antonyms": [
+     "hostile",
+     "barren",
+     "harsh"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "hospitalis (Latin)",
+    "meaning": "relating to a guest"
+   },
+   {
+    "part": "hospes (Latin)",
+    "meaning": "host, guest"
+   }
+  ],
+  "context": {
+   "text": "The thin, salty soil of the coastal flats is far from ______ to farming, and most crops wither within weeks of being planted.",
+   "options": [
+    "hospitable",
+    "attentive",
+    "irrelevant",
+    "visible"
+   ],
+   "answer": 0,
+   "why": "Crops withering shows the soil does not favor growth."
+  }
+ },
+ {
+  "id": "infectious",
+  "senses": [
+   {
+    "synonyms": [
+     "contagious",
+     "communicable",
+     "transmissible"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "catching",
+     "spreading"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "inficere (Latin)",
+    "meaning": "to stain, to taint"
+   },
+   {
+    "part": "facere (Latin)",
+    "meaning": "to make, to do"
+   }
+  ],
+  "context": {
+   "text": "Her ______ laughter filled the room until even the bored guests at the back were giggling along with her.",
+   "options": [
+    "forced",
+    "nervous",
+    "awkward",
+    "infectious"
+   ],
+   "answer": 3,
+   "why": "Laughter that spreads to others is quick to pass on."
+  }
+ },
+ {
+  "id": "philosophical",
+  "senses": [
+   {
+    "synonyms": [
+     "theoretical",
+     "abstract",
+     "contemplative"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "calm",
+     "stoic",
+     "composed"
+    ],
+    "antonyms": [
+     "agitated",
+     "distraught",
+     "panicky"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "philosophos (Greek)",
+    "meaning": "lover of wisdom"
+   },
+   {
+    "part": "sophia (Greek)",
+    "meaning": "wisdom"
+   }
+  ],
+  "context": {
+   "text": "Told that his flight had been canceled for the third time, he was surprisingly ______, shrugging and settling in with a book instead of complaining.",
+   "options": [
+    "resentful",
+    "puzzled",
+    "philosophical",
+    "grateful"
+   ],
+   "answer": 2,
+   "why": "Shrugging off a third cancellation shows calm acceptance."
+  }
+ },
+ {
+  "id": "monotonous",
+  "senses": [
+   {
+    "synonyms": [
+     "tedious",
+     "repetitive",
+     "humdrum"
+    ],
+    "antonyms": [
+     "varied",
+     "diverse",
+     "lively"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "monotonos (Greek)",
+    "meaning": "of one tone"
+   },
+   {
+    "part": "tonos (Greek)",
+    "meaning": "tone, stretching"
+   }
+  ],
+  "context": {
+   "text": "Working on the assembly line meant performing the same three motions all day, a ______ routine that left many workers longing for a change.",
+   "options": [
+    "monotonous",
+    "dangerous",
+    "demanding",
+    "prestigious"
+   ],
+   "answer": 0,
+   "why": "Same motions all day with no variety is dull and repetitive."
+  }
+ },
+ {
+  "id": "perilous",
+  "senses": [
+   {
+    "synonyms": [
+     "dangerous",
+     "hazardous",
+     "risky"
+    ],
+    "antonyms": [
+     "safe",
+     "secure",
+     "harmless"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "periculum (Latin)",
+    "meaning": "danger, risk, trial"
+   }
+  ],
+  "context": {
+   "text": "The mountain pass was so narrow and icy that crossing it in winter was a ______ journey, and several travelers had been lost there.",
+   "options": [
+    "remote",
+    "scenic",
+    "perilous",
+    "expensive"
+   ],
+   "answer": 2,
+   "why": "Travelers being lost there shows the crossing was full of danger."
+  }
+ }
+]

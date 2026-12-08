@@ -19225,7 +19225,13 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "a natural consequence or result of something else"
+     "def": "a natural consequence or result of something else",
+     "synonyms": [
+      "consequence",
+      "outcome",
+      "repercussion"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -19298,6 +19304,27 @@
     "zipf": 2.74,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "corollarium (Latin)",
+     "meaning": "a small gift"
+    },
+    {
+     "part": "corolla (Latin)",
+     "meaning": "small garland"
+    }
+   ],
+   "context": {
+    "text": "As a ______ of the new tax on sugary drinks, sales of bottled water rose steadily, since many shoppers switched to the untaxed alternative.",
+    "options": [
+     "corollary",
+     "critic",
+     "prediction",
+     "substitute"
+    ],
+    "answer": 0,
+    "why": "Rising water sales followed naturally from the tax."
    }
   },
   {
@@ -19313,7 +19340,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "polite and respectful"
+     "def": "polite and respectful",
+     "synonyms": [
+      "polite",
+      "respectful",
+      "gracious"
+     ],
+     "antonyms": [
+      "rude",
+      "discourteous",
+      "impolite"
+     ]
     }
    ],
    "examples": [
@@ -19386,6 +19423,27 @@
     "zipf": 3.2,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "corteis (Old French)",
+     "meaning": "having court manners"
+    },
+    {
+     "part": "cohors (Latin)",
+     "meaning": "enclosed yard, court"
+    }
+   ],
+   "context": {
+    "text": "Even when customers shouted at him, the clerk stayed ______, thanking each one for waiting and apologizing for the delay.",
+    "options": [
+     "nervous",
+     "courteous",
+     "defensive",
+     "hurried"
+    ],
+    "answer": 1,
+    "why": "Thanking angry customers shows polite, respectful behavior."
    }
   },
   {
@@ -19401,7 +19459,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "done without careful choice or judgment"
+     "def": "done without careful choice or judgment",
+     "synonyms": [
+      "haphazard",
+      "unselective",
+      "random"
+     ],
+     "antonyms": [
+      "selective",
+      "discerning",
+      "discriminating"
+     ]
     }
    ],
    "examples": [
@@ -19474,6 +19542,27 @@
     "zipf": 3,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "discriminare (Latin)",
+     "meaning": "to separate, to distinguish"
+    }
+   ],
+   "context": {
+    "text": "The storm's damage was ______ across the neighborhood, tearing roofs from some homes, flooding others, and splintering trees with no regard for which properties were hit.",
+    "options": [
+     "deliberate",
+     "predictable",
+     "justified",
+     "indiscriminate"
+    ],
+    "answer": 3,
+    "why": "Destruction with no pattern or choice is done without careful selection."
    }
   },
   {
@@ -19489,7 +19578,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "believing in luck, magic, or signs that have no scientific basis"
+     "def": "believing in luck, magic, or signs that have no scientific basis",
+     "synonyms": [
+      "credulous",
+      "fanciful",
+      "unscientific"
+     ],
+     "antonyms": [
+      "rational",
+      "skeptical"
+     ]
     }
    ],
    "examples": [
@@ -19562,6 +19660,23 @@
     "zipf": 3.14,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "superstitio (Latin)",
+     "meaning": "excessive religious dread, belief in omens"
+    }
+   ],
+   "context": {
+    "text": "Because he was ______, the pitcher wore the same unwashed socks for every game, convinced that changing them would end his winning streak.",
+    "options": [
+     "careless",
+     "stubborn",
+     "superstitious",
+     "frugal"
+    ],
+    "answer": 2,
+    "why": "Believing socks control his luck is belief in luck without scientific basis."
    }
   },
   {
@@ -19577,11 +19692,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "careful and thorough in doing one's work or duty"
+     "def": "careful and thorough in doing one's work or duty",
+     "synonyms": [
+      "diligent",
+      "thorough",
+      "meticulous"
+     ],
+     "antonyms": [
+      "careless",
+      "negligent",
+      "sloppy"
+     ]
     },
     {
      "pos": "adj",
-     "def": "guided by a sense of right and wrong"
+     "def": "guided by a sense of right and wrong",
+     "synonyms": [
+      "principled",
+      "scrupulous",
+      "upright"
+     ],
+     "antonyms": [
+      "unprincipled",
+      "unscrupulous"
+     ]
     }
    ],
    "examples": [
@@ -19654,6 +19788,27 @@
     "zipf": 3.24,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "conscientia (Latin)",
+     "meaning": "inner knowledge, conscience"
+    },
+    {
+     "part": "scire (Latin)",
+     "meaning": "to know"
+    }
+   ],
+   "context": {
+    "text": "Although no inspector was watching, the ______ contractor refused to use cheaper materials that would have weakened the bridge.",
+    "options": [
+     "ambitious",
+     "conscientious",
+     "impatient",
+     "talkative"
+    ],
+    "answer": 1,
+    "why": "Refusing to cut corners unobserved shows a sense of right and wrong."
    }
   },
   {
@@ -19669,11 +19824,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "friendly and welcoming to guests"
+     "def": "friendly and welcoming to guests",
+     "synonyms": [
+      "welcoming",
+      "friendly",
+      "cordial"
+     ],
+     "antonyms": [
+      "unwelcoming",
+      "unfriendly"
+     ]
     },
     {
      "pos": "adj",
-     "def": "(of an environment) favorable for living or growing"
+     "def": "(of an environment) favorable for living or growing",
+     "synonyms": [
+      "favorable",
+      "conducive",
+      "supportive"
+     ],
+     "antonyms": [
+      "hostile",
+      "barren",
+      "harsh"
+     ]
     }
    ],
    "examples": [
@@ -19746,6 +19920,27 @@
     "zipf": 2.96,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "hospitalis (Latin)",
+     "meaning": "relating to a guest"
+    },
+    {
+     "part": "hospes (Latin)",
+     "meaning": "host, guest"
+    }
+   ],
+   "context": {
+    "text": "The thin, salty soil of the coastal flats is far from ______ to farming, and most crops wither within weeks of being planted.",
+    "options": [
+     "hospitable",
+     "attentive",
+     "irrelevant",
+     "visible"
+    ],
+    "answer": 0,
+    "why": "Crops withering shows the soil does not favor growth."
    }
   },
   {
@@ -19761,11 +19956,22 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "able to spread disease"
+     "def": "able to spread disease",
+     "synonyms": [
+      "contagious",
+      "communicable",
+      "transmissible"
+     ],
+     "antonyms": []
     },
     {
      "pos": "adj",
-     "def": "likely to spread quickly to others, as a feeling or laugh"
+     "def": "likely to spread quickly to others, as a feeling or laugh",
+     "synonyms": [
+      "catching",
+      "spreading"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -19838,6 +20044,27 @@
     "zipf": 3.81,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "inficere (Latin)",
+     "meaning": "to stain, to taint"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to make, to do"
+    }
+   ],
+   "context": {
+    "text": "Her ______ laughter filled the room until even the bored guests at the back were giggling along with her.",
+    "options": [
+     "forced",
+     "nervous",
+     "awkward",
+     "infectious"
+    ],
+    "answer": 3,
+    "why": "Laughter that spreads to others is quick to pass on."
    }
   },
   {
@@ -19853,11 +20080,27 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "relating to the study of basic ideas about knowledge and life"
+     "def": "relating to the study of basic ideas about knowledge and life",
+     "synonyms": [
+      "theoretical",
+      "abstract",
+      "contemplative"
+     ],
+     "antonyms": []
     },
     {
      "pos": "adj",
-     "def": "calm and accepting in the face of difficulty"
+     "def": "calm and accepting in the face of difficulty",
+     "synonyms": [
+      "calm",
+      "stoic",
+      "composed"
+     ],
+     "antonyms": [
+      "agitated",
+      "distraught",
+      "panicky"
+     ]
     }
    ],
    "examples": [
@@ -19930,6 +20173,27 @@
     "zipf": 3.95,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "philosophos (Greek)",
+     "meaning": "lover of wisdom"
+    },
+    {
+     "part": "sophia (Greek)",
+     "meaning": "wisdom"
+    }
+   ],
+   "context": {
+    "text": "Told that his flight had been canceled for the third time, he was surprisingly ______, shrugging and settling in with a book instead of complaining.",
+    "options": [
+     "resentful",
+     "puzzled",
+     "philosophical",
+     "grateful"
+    ],
+    "answer": 2,
+    "why": "Shrugging off a third cancellation shows calm acceptance."
    }
   },
   {
@@ -19945,7 +20209,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "dull and repetitive; lacking variety"
+     "def": "dull and repetitive; lacking variety",
+     "synonyms": [
+      "tedious",
+      "repetitive",
+      "humdrum"
+     ],
+     "antonyms": [
+      "varied",
+      "diverse",
+      "lively"
+     ]
     }
    ],
    "examples": [
@@ -20018,6 +20292,27 @@
     "zipf": 2.95,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "monotonos (Greek)",
+     "meaning": "of one tone"
+    },
+    {
+     "part": "tonos (Greek)",
+     "meaning": "tone, stretching"
+    }
+   ],
+   "context": {
+    "text": "Working on the assembly line meant performing the same three motions all day, a ______ routine that left many workers longing for a change.",
+    "options": [
+     "monotonous",
+     "dangerous",
+     "demanding",
+     "prestigious"
+    ],
+    "answer": 0,
+    "why": "Same motions all day with no variety is dull and repetitive."
    }
   },
   {
@@ -20033,7 +20328,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "full of danger or risk"
+     "def": "full of danger or risk",
+     "synonyms": [
+      "dangerous",
+      "hazardous",
+      "risky"
+     ],
+     "antonyms": [
+      "safe",
+      "secure",
+      "harmless"
+     ]
     }
    ],
    "examples": [
@@ -20106,6 +20411,23 @@
     "zipf": 3.18,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "periculum (Latin)",
+     "meaning": "danger, risk, trial"
+    }
+   ],
+   "context": {
+    "text": "The mountain pass was so narrow and icy that crossing it in winter was a ______ journey, and several travelers had been lost there.",
+    "options": [
+     "remote",
+     "scenic",
+     "perilous",
+     "expensive"
+    ],
+    "answer": 2,
+    "why": "Travelers being lost there shows the crossing was full of danger."
    }
   },
   {
