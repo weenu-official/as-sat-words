@@ -4907,11 +4907,22 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "something that makes a situation more difficult or complex"
+     "def": "something that makes a situation more difficult or complex",
+     "synonyms": [
+      "difficulty",
+      "snag",
+      "impediment"
+     ],
+     "antonyms": []
     },
     {
      "pos": "noun",
-     "def": "a new medical problem that develops during an illness"
+     "def": "a new medical problem that develops during an illness",
+     "synonyms": [
+      "setback",
+      "difficulty"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -4984,6 +4995,23 @@
     "zipf": 3.31,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "complicare (Latin)",
+     "meaning": "to fold together"
+    }
+   ],
+   "context": {
+    "text": "The picnic plan seemed simple at first, but one ______ arose when the only bridge to the park was closed for repairs, forcing the group to drive an extra hour.",
+    "options": [
+     "complication",
+     "shortcut",
+     "compromise",
+     "coincidence"
+    ],
+    "answer": 0,
+    "why": "A closed bridge adds a new difficulty to an easy plan."
    }
   },
   {
@@ -4999,7 +5027,16 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to make something less harmful, serious, or severe"
+     "def": "to make something less harmful, serious, or severe",
+     "synonyms": [
+      "alleviate",
+      "lessen",
+      "moderate"
+     ],
+     "antonyms": [
+      "aggravate",
+      "worsen"
+     ]
     }
    ],
    "examples": [
@@ -5072,6 +5109,27 @@
     "zipf": 3.54,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "mitigare (Latin)",
+     "meaning": "to soften, to make mild"
+    },
+    {
+     "part": "mitis (Latin)",
+     "meaning": "mild, soft"
+    }
+   ],
+   "context": {
+    "text": "Engineers planted thousands of trees along the riverbank to ______ the damage from future floods, because deep roots hold the soil in place when water levels rise.",
+    "options": [
+     "measure",
+     "accelerate",
+     "document",
+     "mitigate"
+    ],
+    "answer": 3,
+    "why": "Trees that hold the soil make flood damage less severe."
    }
   },
   {
@@ -5087,11 +5145,28 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "(of animals) to move from one region to another with the seasons"
+     "def": "(of animals) to move from one region to another with the seasons",
+     "synonyms": [
+      "travel",
+      "journey",
+      "roam"
+     ],
+     "antonyms": [
+      "stay"
+     ]
     },
     {
      "pos": "verb",
-     "def": "(of people) to move to another country or region to live"
+     "def": "(of people) to move to another country or region to live",
+     "synonyms": [
+      "relocate",
+      "emigrate",
+      "resettle"
+     ],
+     "antonyms": [
+      "remain",
+      "settle"
+     ]
     }
    ],
    "examples": [
@@ -5164,6 +5239,23 @@
     "zipf": 3.43,
     "satSignal": "Other RW text",
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "migrare (Latin)",
+     "meaning": "to move from one place to another"
+    }
+   ],
+   "context": {
+    "text": "Each autumn, many monarch butterflies in eastern North America ______ hundreds of miles south to overwintering sites in central Mexico, and later generations move north the following spring.",
+    "options": [
+     "hibernate",
+     "migrate",
+     "hatch",
+     "multiply"
+    ],
+    "answer": 1,
+    "why": "A seasonal journey to a warmer region is what animals do when they move with the seasons."
    }
   },
   {
@@ -5179,11 +5271,27 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to arrange things into groups according to shared features"
+     "def": "to arrange things into groups according to shared features",
+     "synonyms": [
+      "categorize",
+      "sort",
+      "group"
+     ],
+     "antonyms": []
     },
     {
      "pos": "verb",
-     "def": "to officially declare information secret"
+     "def": "to officially declare information secret",
+     "synonyms": [
+      "restrict",
+      "designate",
+      "seal"
+     ],
+     "antonyms": [
+      "declassify",
+      "disclose",
+      "reveal"
+     ]
     }
    ],
    "examples": [
@@ -5256,6 +5364,27 @@
     "zipf": 3.39,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "classis (Latin)",
+     "meaning": "group, division"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to make"
+    }
+   ],
+   "context": {
+    "text": "The librarian spent the afternoon learning to ______ the donated books by subject, placing the history titles on one shelf, the science titles on another, and the poetry on a third.",
+    "options": [
+     "repair",
+     "insure",
+     "classify",
+     "translate"
+    ],
+    "answer": 2,
+    "why": "Placing books on shelves by subject means arranging them into groups."
    }
   },
   {
@@ -5271,7 +5400,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "arousing curiosity or interest"
+     "def": "arousing curiosity or interest",
+     "synonyms": [
+      "fascinating",
+      "captivating",
+      "enticing"
+     ],
+     "antonyms": [
+      "boring",
+      "tedious",
+      "uninspiring"
+     ]
     }
    ],
    "examples": [
@@ -5344,6 +5483,27 @@
     "zipf": 3.69,
     "satSignal": "WIC answer choice",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "intrigue (French)",
+     "meaning": "to plot, to puzzle"
+    },
+    {
+     "part": "intricare (Latin)",
+     "meaning": "to entangle"
+    }
+   ],
+   "context": {
+    "text": "The detective found the empty frame of the missing painting ______ because the thief had left behind a single red feather and a note written in ancient Greek.",
+    "options": [
+     "intriguing",
+     "disturbing",
+     "predictable",
+     "trivial"
+    ],
+    "answer": 0,
+    "why": "A feather and a Greek note arouse curiosity."
    }
   },
   {
@@ -5359,11 +5519,25 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "the ancient past, especially before the Middle Ages"
+     "def": "the ancient past, especially before the Middle Ages",
+     "synonyms": [
+      "ancientness",
+      "yesteryear"
+     ],
+     "antonyms": [
+      "modernity",
+      "present"
+     ]
     },
     {
      "pos": "noun",
-     "def": "an object that has survived from ancient times"
+     "def": "an object that has survived from ancient times",
+     "synonyms": [
+      "relic",
+      "artifact",
+      "remnant"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -5436,6 +5610,23 @@
     "zipf": 3.43,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "antiquus (Latin)",
+     "meaning": "old, ancient"
+    }
+   ],
+   "context": {
+    "text": "Visitors to the museum were amazed by the ______ on display: a bronze mirror that had survived in the sand for more than two thousand years.",
+    "options": [
+     "replica",
+     "ornament",
+     "souvenir",
+     "antiquity"
+    ],
+    "answer": 3,
+    "why": "A mirror surviving two thousand years is an object from ancient times."
    }
   },
   {
@@ -5451,11 +5642,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "likely to cause disagreement or argument"
+     "def": "likely to cause disagreement or argument",
+     "synonyms": [
+      "controversial",
+      "debated",
+      "divisive"
+     ],
+     "antonyms": [
+      "uncontroversial",
+      "undisputed",
+      "settled"
+     ]
     },
     {
      "pos": "adj",
-     "def": "inclined to argue or quarrel"
+     "def": "inclined to argue or quarrel",
+     "synonyms": [
+      "argumentative",
+      "quarrelsome",
+      "combative"
+     ],
+     "antonyms": [
+      "peaceable",
+      "agreeable"
+     ]
     }
    ],
    "examples": [
@@ -5528,6 +5738,23 @@
     "zipf": 3.31,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "contendere (Latin)",
+     "meaning": "to strive, to dispute"
+    }
+   ],
+   "context": {
+    "text": "The question of where to build the new stadium proved so ______ that city council meetings ran past midnight, with residents on both sides shouting over one another for hours.",
+    "options": [
+     "premature",
+     "contentious",
+     "ambitious",
+     "wasteful"
+    ],
+    "answer": 1,
+    "why": "Residents shouting on both sides shows the issue causes disagreement."
    }
   },
   {
@@ -5543,7 +5770,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "opposing each other so that both cannot be true"
+     "def": "opposing each other so that both cannot be true",
+     "synonyms": [
+      "conflicting",
+      "inconsistent",
+      "opposed"
+     ],
+     "antonyms": [
+      "consistent",
+      "compatible",
+      "concordant"
+     ]
     }
    ],
    "examples": [
@@ -5616,6 +5853,27 @@
     "zipf": 3.48,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "contradicere (Latin)",
+     "meaning": "to speak against"
+    },
+    {
+     "part": "contra- (Latin)",
+     "meaning": "against"
+    }
+   ],
+   "context": {
+    "text": "The two witnesses gave ______ accounts of the robbery: one swore the thief was tall and wore a hat, while the other insisted he was short and bareheaded.",
+    "options": [
+     "detailed",
+     "vague",
+     "rehearsed",
+     "contradictory"
+    ],
+    "answer": 3,
+    "why": "The accounts oppose each other so both cannot be true."
    }
   },
   {
@@ -5631,11 +5889,22 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to get or acquire something, usually with effort"
+     "def": "to get or acquire something, usually with effort",
+     "synonyms": [
+      "acquire",
+      "secure",
+      "procure"
+     ],
+     "antonyms": []
     },
     {
      "pos": "verb",
-     "def": "(formal) to exist or be in effect"
+     "def": "(formal) to exist or be in effect",
+     "synonyms": [
+      "prevail",
+      "exist"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -5708,6 +5977,27 @@
     "zipf": 4.4,
     "satSignal": "WIC answer choice",
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "obtinere (Latin)",
+     "meaning": "to hold, to get"
+    },
+    {
+     "part": "tenere (Latin)",
+     "meaning": "to hold"
+    }
+   ],
+   "context": {
+    "text": "After weeks of paperwork and interviews, the young engineer finally managed to ______ a visa that allowed her to work in Japan for three years.",
+    "options": [
+     "inspect",
+     "forfeit",
+     "obtain",
+     "submit"
+    ],
+    "answer": 2,
+    "why": "Weeks of effort to get a visa fits getting something with effort."
    }
   },
   {
@@ -5723,11 +6013,28 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "a situation in which two ideas or facts cannot both be true"
+     "def": "a situation in which two ideas or facts cannot both be true",
+     "synonyms": [
+      "inconsistency",
+      "incompatibility",
+      "discrepancy"
+     ],
+     "antonyms": [
+      "consistency",
+      "congruity"
+     ]
     },
     {
      "pos": "noun",
-     "def": "a statement that denies or opposes another statement"
+     "def": "a statement that denies or opposes another statement",
+     "synonyms": [
+      "denial",
+      "rebuttal"
+     ],
+     "antonyms": [
+      "confirmation",
+      "corroboration"
+     ]
     }
    ],
    "examples": [
@@ -5800,6 +6107,27 @@
     "zipf": 3.45,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "contradictio (Latin)",
+     "meaning": "a speaking against"
+    },
+    {
+     "part": "dicere (Latin)",
+     "meaning": "to say"
+    }
+   ],
+   "context": {
+    "text": "Detectives noticed a glaring ______ in his story: he claimed to have been at home all evening, yet security footage showed him buying gas at a station across town at nine o'clock.",
+    "options": [
+     "coincidence",
+     "motive",
+     "contradiction",
+     "omission"
+    ],
+    "answer": 2,
+    "why": "Home all evening versus gas across town cannot both be true."
    }
   },
   {
