@@ -56403,15 +56403,107 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "skilled at doing something well through practice or training",
+     "synonyms": [
+      "skilled",
+      "adept",
+      "competent"
+     ],
+     "antonyms": [
+      "unskilled",
+      "inept"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval monks became proficient at copying manuscripts by hand after years of training in monastery workshops, where they learned to form clear letters and keep their pages neat.",
+     "form": "proficient",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Viking sailors were proficient navigators who crossed the North Atlantic in open ships, using the sun, the stars, and their knowledge of coastlines and winds to find their way.",
+     "form": "proficient",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A proficient lab technician can measure tiny amounts of liquid with a pipette accurately, because repeated practice makes the hand movements steady and the readings consistent.",
+     "form": "proficient",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Honeybees become more proficient at locating rewarding flowers as they learn to recognize the colors and scents linked to nectar.",
+     "form": "proficient",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the proficient young pianist plays the difficult piece without a mistake, while the nervous beginner beside her fumbles through the opening notes.",
+     "form": "proficient",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the proficient blacksmith shapes a perfect horseshoe in minutes, and villagers line up with broken tools because they trust his steady hands.",
+     "form": "proficient",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Learners often become proficient in a second language faster when they practice speaking daily with fluent speakers rather than relying only on textbooks and written exercises.",
+     "form": "proficient",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Many employers prefer applicants who are proficient at writing clear emails and reports, since poor communication can slow projects and confuse teams.",
+     "form": "proficient",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "As online shopping expands, delivery services increasingly rely on drivers who are proficient with navigation apps and digital route-planning tools.",
+     "form": "proficient",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Students need to become proficient at evaluating online sources, checking an author's credentials, comparing evidence, and distinguishing reliable reporting from misinformation.",
+     "form": "proficient",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 658,
     "zipf": 3.29,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "proficere (Latin)",
+     "meaning": "to make progress, to advance"
+    }
+   ],
+   "context": {
+    "text": "After years of lessons and daily practice, the young chef had become so ______ in the kitchen that she could prepare a complicated meal quickly, without a recipe, and without a single wasted step.",
+    "options": [
+     "ambitious",
+     "proficient",
+     "creative",
+     "generous"
+    ],
+    "answer": 1,
+    "why": "Years of practice let her cook a complex meal smoothly, so the missing word means skilled."
    }
   },
   {
@@ -56424,15 +56516,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "easily annoyed and sulky over small disappointments",
+     "synonyms": [
+      "peevish",
+      "sulky",
+      "cranky"
+     ],
+     "antonyms": [
+      "cheerful",
+      "easygoing"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Some historians have described King John of England as petulant, noting that he often sulked or lashed out whenever his barons challenged his authority.",
+     "form": "petulant",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ancient writers portrayed the emperor Nero as petulant when he reacted angrily to criticism, although historians read their hostile accounts with caution.",
+     "form": "petulant",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A toddler who has missed a nap may become petulant, whining and refusing food, because tiredness makes it harder for young children to manage frustration.",
+     "form": "petulant",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Sleep deprivation can make adults petulant, so small annoyances such as a slow computer or a noisy hallway may provoke sharp complaints they would normally ignore.",
+     "form": "petulant",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the petulant clerk slams his ledger shut and mutters that nobody appreciates his work, though his only complaint is that someone moved his favorite chair.",
+     "form": "petulant",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the petulant heiress sulks in her room after losing a card game, and her servants whisper that she behaves like a spoiled child.",
+     "form": "petulant",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Parents often notice that children become petulant when routines change, since unexpected delays and new rules can leave young children feeling that they have lost control.",
+     "form": "petulant",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "In workplaces, a petulant response to criticism, such as sulking or refusing to cooperate, can damage trust and make colleagues reluctant to offer honest feedback.",
+     "form": "petulant",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A petulant reaction to a referee's decision, such as throwing a towel or glaring at the crowd, can draw criticism from fans and commentators who expect good sportsmanship.",
+     "form": "petulant",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Some customers post petulant online reviews after minor inconveniences, using angry language and demanding compensation far beyond the value of the problem.",
+     "form": "petulant",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 670,
     "zipf": 2.73,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "petulans (Latin)",
+     "meaning": "forward, insolent"
+    },
+    {
+     "part": "petere (Latin)",
+     "meaning": "to attack, to seek"
+    }
+   ],
+   "context": {
+    "text": "When the waiter explained that the dessert was sold out, the diner crossed his arms, stared at the table, and gave a ______ answer, as though a minor disappointment were a great injustice.",
+    "options": [
+     "impatient",
+     "defensive",
+     "petulant",
+     "indifferent"
+    ],
+    "answer": 2,
+    "why": "He sulked over a small problem as if it were a serious wrong, so the missing word means easily annoyed."
    }
   },
   {
@@ -56445,15 +56633,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "showing great determination and not easily defeated or discouraged",
+     "synonyms": [
+      "unconquerable",
+      "undaunted",
+      "unyielding"
+     ],
+     "antonyms": [
+      "submissive",
+      "timid"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Residents of London showed an indomitable spirit during the Blitz of 1940 and 1941, sheltering in subway stations at night and returning to work each morning.",
+     "form": "indomitable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Harriet Tubman's indomitable courage allowed her to make repeated trips into slaveholding territory, guiding many enslaved people north to freedom despite the constant danger of capture.",
+     "form": "indomitable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Tardigrades have earned an indomitable reputation among scientists because they survive extreme drying and, in some species, freezing and radiation by entering a dormant state.",
+     "form": "indomitable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Even after heavy fires, some fire-adapted plants show indomitable resilience, sending up new shoots from protected buds underground while the ground above still looks lifeless.",
+     "form": "indomitable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the indomitable heroine keeps rowing through the storm even after her oar breaks, refusing to let the waves or her own fear turn her back.",
+     "form": "indomitable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the legend, the indomitable queen rallies her scattered army after a crushing defeat, and her steady voice convinces the soldiers to march again at dawn.",
+     "form": "indomitable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Stories of ordinary people who rebuilt their lives after disasters often describe an indomitable will to continue, though recovery usually depends on support from family and community as well.",
+     "form": "indomitable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "An indomitable drive to build a new life can help immigrants persist through language barriers, unfamiliar institutions, and the uncertainty of starting over.",
+     "form": "indomitable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Public health workers showed indomitable resolve during the long Ebola outbreak in West Africa, treating patients and tracing contacts for months despite exhaustion and danger.",
+     "form": "indomitable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Fans admired the marathon runner's indomitable grit as she finished the race after a fall, limping across the finish line to loud cheers.",
+     "form": "indomitable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 691,
     "zipf": 2.77,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "domitare (Latin)",
+     "meaning": "to tame"
+    }
+   ],
+   "context": {
+    "text": "Even after three failed expeditions and the loss of most of her equipment, the explorer remained ______, setting out again the next spring with a new team and a stronger plan.",
+    "options": [
+     "cautious",
+     "methodical",
+     "modest",
+     "indomitable"
+    ],
+    "answer": 3,
+    "why": "She refused to give up after repeated failures, so the missing word means impossible to discourage."
    }
   },
   {
@@ -56466,15 +56750,110 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "feel bitter anger about something you think is unfair",
+     "synonyms": [
+      "begrudge",
+      "grudge"
+     ],
+     "antonyms": [
+      "forgive",
+      "welcome"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "American colonists began to resent the Stamp Act of 1765, arguing that Parliament was taxing them without giving them any voice in the government.",
+     "form": "resent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After World War I, many Germans came to resent the Treaty of Versailles, which imposed reparations, territorial losses, and responsibility for wartime damage.",
+     "form": "resent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some scientists say capuchin monkeys resent unequal rewards, but whether this reaction reflects a human-like emotion remains debated.",
+     "form": "resent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In a hypothetical experiment, a child who receives a smaller reward than a classmate for the same task may resent the difference, even if the reward itself is still welcome.",
+     "form": "resent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the younger sister begins to resent her brother, who receives all the praise at home while her own quiet efforts go unnoticed.",
+     "form": "resent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the villagers resent the wealthy landowner, who raises their rent each year and refuses to repair the broken bridge.",
+     "form": "resent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Workers who feel that bosses reward favorites rather than effort may resent their employers, and this feeling can lower motivation and make cooperation harder.",
+     "form": "resent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Neighbors may resent a new building project that blocks sunlight or adds traffic, especially when they feel that city officials ignored their concerns during planning.",
+     "form": "resent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Commuters may resent fare increases when public transportation remains unreliable, particularly if higher ticket prices do not bring improvements in service.",
+     "form": "resent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Workers may resent being expected to answer messages late at night, prompting debate over whether employers should respect employees' time away from work.",
+     "form": "resent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 694,
     "zipf": 3.38,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ressentir (Old French)",
+     "meaning": "to feel strongly"
+    },
+    {
+     "part": "sentire (Latin)",
+     "meaning": "to feel"
+    }
+   ],
+   "context": {
+    "text": "The new employee did not complain aloud, but she began to ______ her manager, who took credit for her ideas in every meeting and never thanked her for the extra hours she worked.",
+    "options": [
+     "envy",
+     "resent",
+     "distrust",
+     "criticize"
+    ],
+    "answer": 1,
+    "why": "The manager treated her unfairly, so the missing word means feel bitter toward."
    }
   },
   {
@@ -56487,15 +56866,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "expressing a low opinion of someone or something in an insulting way",
+     "synonyms": [
+      "insulting",
+      "disparaging",
+      "belittling"
+     ],
+     "antonyms": [
+      "complimentary",
+      "flattering",
+      "respectful"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the 1850s, newspapers sometimes used derogatory nicknames for immigrants, and such insulting labels helped spread prejudice that made it harder for newcomers to find work.",
+     "form": "derogatory",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ancient Greeks used the word barbarian for people who did not speak Greek, and the term later acquired derogatory meanings when applied to outsiders.",
+     "form": "derogatory",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Nineteenth-century racial theorists sometimes used derogatory language to rank human populations, relying on assumptions and methods that modern genetics does not support.",
+     "form": "derogatory",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Good scientists avoid derogatory remarks about rival researchers in published papers, since insults distract readers from the evidence and make the argument seem personal rather than careful.",
+     "form": "derogatory",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the cruel schoolmaster makes derogatory comments about the poor student's clothes, and the other children laugh nervously because they fear becoming his next target.",
+     "form": "derogatory",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, a jealous rival makes a derogatory remark about the young painter's humble origins, and the gallery falls silent as the painter slowly sets down her brush.",
+     "form": "derogatory",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Derogatory jokes about a group can make its members feel excluded, even when the speaker insists that the comments were harmless and meant only to entertain.",
+     "form": "Derogatory",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Many schools have rules against derogatory language, because name-calling can leave students feeling unwelcome and may make it harder for them to concentrate in class.",
+     "form": "derogatory",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A company may face public criticism when a manager's derogatory remarks about customers become public and employees question the organization's values.",
+     "form": "derogatory",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Online platforms use moderation tools to identify derogatory comments, although automated systems can struggle to recognize insults expressed through sarcasm or slang.",
+     "form": "derogatory",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 695,
     "zipf": 3.24,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "derogare (Latin)",
+     "meaning": "to take away from"
+    },
+    {
+     "part": "rogare (Latin)",
+     "meaning": "to ask"
+    }
+   ],
+   "context": {
+    "text": "The coach later apologized for the ______ remark he made about the rival team, admitting that mocking the players had been unfair and had hurt people who had worked hard all season.",
+    "options": [
+     "candid",
+     "derogatory",
+     "offhand",
+     "hasty"
+    ],
+    "answer": 1,
+    "why": "His remark mocked the players and hurt them, so the missing word means insulting."
    }
   },
   {
@@ -56508,15 +56984,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "full of energy and cheerfully lively in a way people enjoy",
+     "synonyms": [
+      "lively",
+      "spirited",
+      "animated"
+     ],
+     "antonyms": [
+      "lifeless",
+      "dull",
+      "listless"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Paris in the 1920s had a vivacious nightlife, with crowded cafes, jazz clubs, and artists gathering late into the night to talk, dance, and exchange ideas.",
+     "form": "vivacious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Dolley Madison was celebrated for her vivacious hosting, welcoming guests from different political circles to lively gatherings at the White House.",
+     "form": "vivacious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Psychologists sometimes describe the most vivacious toddlers as those who smile at strangers, chatter constantly, and seem to enjoy every new activity.",
+     "form": "vivacious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A vivacious puppy may race around a room, leap at toys, and eagerly greet visitors, while a calmer puppy explores its surroundings more slowly.",
+     "form": "vivacious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the vivacious heroine laughs loudly at the dinner party, dances with every guest, and brightens the whole gloomy house.",
+     "form": "vivacious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the vivacious young actress bursts onto the stage with a bright smile and fast, playful speech, and the tired audience sits up eagerly.",
+     "form": "vivacious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In classroom discussions, a vivacious speaker may hold classmates' attention through energetic gestures and expressive delivery, even when the topic is unfamiliar.",
+     "form": "vivacious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A vivacious personality may be welcomed at social gatherings, although people with quieter temperaments can form equally meaningful connections through more reserved conversation.",
+     "form": "vivacious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A vivacious television host can keep an interview lively through quick humor, expressive reactions, and an energetic style of conversation.",
+     "form": "vivacious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Tourists at the street festival cheered the vivacious lead dancer, whose joyful leaps and bright smile encouraged onlookers to join the parade.",
+     "form": "vivacious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 698,
     "zipf": 2.68,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "vivax (Latin)",
+     "meaning": "lively, long-lived"
+    },
+    {
+     "part": "vivere (Latin)",
+     "meaning": "to live"
+    }
+   ],
+   "context": {
+    "text": "The shy new student was surprised by her cousin, a ______ girl who laughed loudly, told jokes to strangers, and seemed to fill every room with cheerful energy within seconds.",
+    "options": [
+     "stubborn",
+     "tidy",
+     "vivacious",
+     "sensible"
+    ],
+    "answer": 2,
+    "why": "The cousin was cheerful and full of energy, so the missing word means lively."
    }
   },
   {
@@ -56529,15 +57102,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "not clearly fixed, known, or established; uncertain",
+     "synonyms": [
+      "uncertain",
+      "unclear",
+      "undefined"
+     ],
+     "antonyms": [
+      "definite",
+      "exact",
+      "specific"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Homer's identity and lifetime remain indeterminate, since ancient traditions disagree and scholars debate whether the epics were composed by one poet or developed over time.",
+     "form": "indeterminate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The death toll of the 1918 influenza pandemic remains indeterminate in many regions, because incomplete records make it difficult to establish reliable totals.",
+     "form": "indeterminate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A patient's diagnosis may remain indeterminate until further tests distinguish among illnesses that produce similar symptoms, such as fever and fatigue.",
+     "form": "indeterminate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A fossil's age may remain indeterminate when its geological context is poorly documented and scientists lack suitable material for reliable dating.",
+     "form": "indeterminate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the traveler's indeterminate shape moves through the fog, and the frightened villagers cannot tell whether it is a man, an animal, or a shadow.",
+     "form": "indeterminate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the ghost's indeterminate origin puzzles the family, because no two elders in the village can agree on who haunted the manor first.",
+     "form": "indeterminate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Survey results can be indeterminate when many respondents skip questions or answer inconsistently, and researchers may then hesitate to draw firm conclusions about the whole population.",
+     "form": "indeterminate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "For workers on short-term contracts, the date when their employment will end may remain indeterminate, making it difficult to plan a move or sign a long lease.",
+     "form": "indeterminate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "When engineers cannot identify the cause of a power failure, officials may describe its origin as indeterminate until equipment inspections are complete.",
+     "form": "indeterminate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "When a storm's path remains indeterminate, coastal communities may prepare for several possible routes instead of relying on a single forecast.",
+     "form": "indeterminate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 699,
     "zipf": 2.88,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "determinare (Latin)",
+     "meaning": "to set limits"
+    }
+   ],
+   "context": {
+    "text": "Because the witnesses gave conflicting accounts and the camera footage was blurry, the identity of the thief remained ______, and the police could not say whether the same person had committed the earlier robberies.",
+    "options": [
+     "confidential",
+     "irrelevant",
+     "unlikely",
+     "indeterminate"
+    ],
+    "answer": 3,
+    "why": "Conflicting accounts and blurry footage left the thief's identity unclear, so the missing word means not clearly known."
    }
   },
   {
@@ -56550,15 +57220,107 @@
    "pos": [
     "adv"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adv",
+     "def": "regardless of; without being influenced by a particular factor",
+     "synonyms": [
+      "regardless",
+      "notwithstanding"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Fourteenth Amendment, ratified in 1868, guarantees equal protection of the laws to people within each state's jurisdiction, irrespective of their background.",
+     "form": "irrespective",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Magna Carta of 1215 placed limits on royal authority, and later generations cited it as a principle that even a king must obey the law, irrespective of his power.",
+     "form": "irrespective",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "At a fixed atmospheric pressure, pure water boils at the same temperature irrespective of the amount in the pot, although larger volumes take longer to heat.",
+     "form": "irrespective",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In a vacuum, light travels at the same speed irrespective of the motion of its source, a principle central to special relativity.",
+     "form": "irrespective",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the old innkeeper welcomes every traveler irrespective of rank or wealth, offering the same warm bread and fire to dukes and beggars alike.",
+     "form": "irrespective",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fable, the king's judge promises to decide each case irrespective of who the parties are, and soon peasants and nobles alike line up before him.",
+     "form": "irrespective",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "A fair hiring policy evaluates applicants irrespective of their family connections, although personal networks can still influence who learns about job openings.",
+     "form": "irrespective",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A speed limit is intended to apply irrespective of a driver's wealth or social status, so the same legal standard governs everyone on the road.",
+     "form": "irrespective",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Some public libraries provide free internet access irrespective of a visitor's income, helping residents who cannot afford a reliable connection at home.",
+     "form": "irrespective",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Airlines require passengers to follow safety instructions irrespective of their travel experience, since familiarity with flying does not remove the need for precautions.",
+     "form": "irrespective",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 705,
     "zipf": 3.41,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ir- (Latin in-)",
+     "meaning": "not"
+    },
+    {
+     "part": "respectus (Latin)",
+     "meaning": "regard, a looking back"
+    }
+   ],
+   "context": {
+    "text": "The scholarship committee announced that it would review every application ______ of the student's hometown, so that a small rural school would receive the same consideration as a famous city academy.",
+    "options": [
+     "irrespective",
+     "indicative",
+     "reminiscent",
+     "representative"
+    ],
+    "answer": 0,
+    "why": "A rural school and a famous academy get the same consideration, so the missing word means regardless."
    }
   },
   {
@@ -56571,15 +57333,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "not strict or harsh when judging or punishing people",
+     "synonyms": [
+      "merciful",
+      "tolerant",
+      "forgiving"
+     ],
+     "antonyms": [
+      "strict",
+      "harsh",
+      "severe"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After the American Civil War, Lincoln proposed a lenient plan for Reconstruction, offering relatively forgiving terms to Southern states that met specified conditions.",
+     "form": "lenient",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some Roman governors were lenient toward local customs, allowing communities to retain familiar practices when these did not challenge Roman authority or public order.",
+     "form": "lenient",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Regulators cannot be lenient when reviewing medicine safety, because weak testing may allow harmful side effects to go undetected before a drug reaches patients.",
+     "form": "lenient",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Ecologists warn that lenient enforcement of fishing rules can let fish populations decline faster than they can recover, which is why governments sometimes impose stricter catch limits.",
+     "form": "lenient",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the lenient headmaster forgives the boys for breaking the window, telling them only to repair it and to be more careful in the future.",
+     "form": "lenient",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the lenient captain spares the mutinous sailors from harsh punishment, hoping mercy will earn their loyalty during the coming storm.",
+     "form": "lenient",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Parents who are lenient about bedtime may find it harder to maintain consistent routines, especially when children resist going to sleep at a regular hour.",
+     "form": "lenient",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "When managers are lenient about repeated missed deadlines, employees may become uncertain about whether workplace expectations apply equally to everyone.",
+     "form": "lenient",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A lenient sentence can prompt public debate when critics believe the punishment does not reflect the seriousness of an offense.",
+     "form": "lenient",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Some schools have adopted lenient late-work policies, allowing students to turn in assignments a few days after the deadline without losing many points.",
+     "form": "lenient",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 709,
     "zipf": 3.13,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "leniens (Latin)",
+     "meaning": "softening, mild"
+    },
+    {
+     "part": "lenis (Latin)",
+     "meaning": "soft, gentle"
+    }
+   ],
+   "context": {
+    "text": "The teacher was known for being ______ with students who handed in work late; she usually accepted it without penalty and simply asked them to try harder next time.",
+    "options": [
+     "meticulous",
+     "lenient",
+     "indifferent",
+     "skeptical"
+    ],
+    "answer": 1,
+    "why": "She accepted late work without penalty, so the missing word means not strict."
    }
   },
   {
@@ -56592,15 +57451,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "move toward or feel naturally attracted to something or someone",
+     "synonyms": [
+      "incline",
+      "lean",
+      "tend"
+     ],
+     "antonyms": [
+      "avoid",
+      "shun"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the Gold Rush that began in 1848, thousands of people gravitated toward California, leaving farms and jobs behind in the hope of finding gold.",
+     "form": "gravitated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In the 1500s, scholars and artists gravitated to wealthy Italian cities such as Florence, where rich patrons paid for paintings, sculptures, and books.",
+     "form": "gravitated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Moths often gravitate toward artificial lights at night, although scientists continue to investigate why many species show this behavior.",
+     "form": "gravitate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Many bees gravitate toward flowers with ultraviolet patterns, because those markings, invisible to humans, guide them to nectar.",
+     "form": "gravitate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the lonely boy gravitates toward the old library each afternoon, drawn by its quiet shelves and the kindly librarian who never asks him questions.",
+     "form": "gravitates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the sailors gravitate toward the storyteller's lantern, drawn by his mysterious tales of distant islands and the secrets hidden beyond the harbor.",
+     "form": "gravitate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "During a difficult first year, some students gravitate toward classmates who share their interests, finding reassurance in familiar hobbies and conversation.",
+     "form": "gravitate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "When choosing leisure activities, people may gravitate to familiar hobbies because past enjoyment makes those activities feel comfortable and rewarding.",
+     "form": "gravitate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Some professionals gravitate toward remote work because flexible schedules and reduced commuting can make it easier to balance work with personal responsibilities.",
+     "form": "gravitate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Shoppers may gravitate to retailers with simple return policies, especially when they are comparing similar products and want to reduce the risk of buying online.",
+     "form": "gravitate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 715,
     "zipf": 2.87,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "gravitas (Latin)",
+     "meaning": "weight, heaviness"
+    },
+    {
+     "part": "gravis (Latin)",
+     "meaning": "heavy"
+    }
+   ],
+   "context": {
+    "text": "Visitors to the museum tend to ______ toward the largest dinosaur skeleton in the main hall, ignoring the smaller displays around it, because its enormous size attracts attention immediately.",
+    "options": [
+     "wander",
+     "retreat",
+     "gravitate",
+     "hurry"
+    ],
+    "answer": 2,
+    "why": "Visitors are drawn to the huge skeleton, so the missing word means move toward something attractive."
    }
   },
   {
