@@ -1,0 +1,1012 @@
+[
+ {
+  "id": "intrusive",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "disturbingly entering into someone's private space, time, or affairs",
+    "synonyms": [
+     "invasive",
+     "meddling",
+     "prying"
+    ],
+    "antonyms": [
+     "discreet",
+     "unobtrusive"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Many American colonists in the 1700s resented the British practice of searching homes without proper warrants, calling the writs of assistance an intrusive abuse of power.",
+    "form": "intrusive",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Historians note that the secret police of East Germany ran an intrusive system of surveillance, with informers reporting on neighbors, coworkers, and even family members.",
+    "form": "intrusive",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Wildlife researchers try not to be intrusive, since a camera placed too close to a nest can frighten the parents away from their eggs.",
+    "form": "intrusive",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Biologists who study bats try not to be intrusive, since bright artificial lights near a roost can disturb the animals' feeding and flight patterns.",
+    "form": "intrusive",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the landlady's intrusive questions about the lodger's visitors make him lock his door and speak to her only in whispers.",
+    "form": "intrusive",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the play, the queen's intrusive spies follow the young prince everywhere, listening at doors and reading his private letters.",
+    "form": "intrusive",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that parents who check every message on a teenager's phone may seem intrusive, which can reduce trust between them.",
+    "form": "intrusive",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Psychologists observe that people often find constant notifications intrusive, since each alert breaks their focus and can make it harder to return to the task.",
+    "form": "intrusive",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Civil liberties groups warned that police use of intrusive facial-recognition cameras at public protests could discourage people from speaking freely.",
+    "form": "intrusive",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Regulators in several countries have fined technology companies whose default settings were intrusive, collecting location data without clear consent from users.",
+    "form": "intrusive",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "in, into"
+   },
+   {
+    "part": "trudere (Latin)",
+    "meaning": "to push"
+   }
+  ],
+  "context": {
+   "text": "The neighbor's ______ questions about our salaries, our guests, and our weekend plans made the whole family uncomfortable, and we began to avoid him in the hallway.",
+   "options": [
+    "perceptive",
+    "intrusive",
+    "evasive",
+    "pedantic"
+   ],
+   "answer": 1,
+   "why": "His questions pried into private matters, so the missing word means entering into private affairs."
+  }
+ },
+ {
+  "id": "immaculate",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "perfectly clean, neat, or free from any flaw",
+    "synonyms": [
+     "spotless",
+     "pristine",
+     "flawless"
+    ],
+    "antonyms": [
+     "filthy",
+     "stained"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Roman public baths were not always immaculate, but workers cleared debris and scrubbed surfaces each day to keep the pools usable for large crowds of bathers.",
+    "form": "immaculate",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Florence Nightingale insisted that hospital wards be kept immaculate, and many historians credit better cleanliness with saving lives among wounded soldiers.",
+    "form": "immaculate",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Surgeons work in an immaculate operating room, where sterilized tools and careful cleaning help lower the risk of infection during an operation.",
+    "form": "immaculate",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Factories that make computer chips must be immaculate, because tiny particles of dust can damage the delicate circuits printed on a silicon wafer.",
+    "form": "immaculate",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the old maid keeps the house immaculate, polishing the silver every day even though no guest has visited for years.",
+    "form": "immaculate",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the detective notices that the dead man's study is strangely immaculate, with no dust, no papers, and no sign of a struggle.",
+    "form": "immaculate",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that people who expect immaculate homes at all times may feel stress when visitors arrive, because they fear being judged.",
+    "form": "immaculate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Psychologists observe that some people with an immaculate desk feel calmer at work, though others work well in what looks like clutter.",
+    "form": "immaculate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Ahead of the international summit, city crews worked overnight to make the streets and train stations look immaculate for the visiting delegates.",
+    "form": "immaculate",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Aviation inspectors praised the airline's maintenance hangar as immaculate, noting that every tool was accounted for and no debris lay on the floor.",
+    "form": "immaculate",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "macula (Latin)",
+    "meaning": "spot, stain"
+   }
+  ],
+  "context": {
+   "text": "The inspector ran a finger along the shelves and found no dust at all, since the owner kept the restaurant kitchen ______ from the floor to the ceiling.",
+   "options": [
+    "immaculate",
+    "spacious",
+    "insulated",
+    "ventilated"
+   ],
+   "answer": 0,
+   "why": "No dust was found anywhere, so the missing word means perfectly clean."
+  }
+ },
+ {
+  "id": "precocious",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "showing mature skills or understanding at an unusually early age",
+    "synonyms": [
+     "gifted",
+     "advanced",
+     "mature"
+    ],
+    "antonyms": [
+     "immature",
+     "backward"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Mozart was a precocious musician who composed his first short pieces at about age five and toured the royal courts of Europe as a child.",
+    "form": "precocious",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Blaise Pascal was precocious in mathematics, writing a famous essay on geometry at sixteen that impressed some of the leading thinkers of France.",
+    "form": "precocious",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A precocious student at a science fair explained how photosynthesis works so clearly that the judges forgot she was only ten years old.",
+    "form": "precocious",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Child development researchers call a child precocious when a skill such as reading appears years earlier than usual, though early gains do not always last.",
+    "form": "precocious",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the precocious little girl corrects the teacher's grammar and quotes poetry at the dinner table, to the amusement of the guests.",
+    "form": "precocious",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In To Kill a Mockingbird, Scout is precocious, having learned to read before she starts school, which puzzles and annoys her teacher.",
+    "form": "precocious",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that a precocious child may become isolated from classmates, since interests and humor that seem mature can set the child apart.",
+    "form": "precocious",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Educators note that precocious children may need more challenging lessons than classmates, though they also benefit from friendships with children of their own age.",
+    "form": "precocious",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "News reports about child prodigies often describe a precocious teenager who begins university courses years early, raising questions about how schools should support such students.",
+    "form": "precocious",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Some schools now offer special programs for precocious students, letting them take advanced classes in mathematics or music years before their classmates.",
+    "form": "precocious",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "prae (Latin)",
+    "meaning": "before"
+   },
+   {
+    "part": "coquere (Latin)",
+    "meaning": "to ripen, to cook"
+   }
+  ],
+  "context": {
+   "text": "At only seven years old, the ______ boy explained the rules of chess to the adults, solved their puzzles in seconds, and even gave lessons on openings to the older players at the club.",
+   "options": [
+    "reluctant",
+    "clumsy",
+    "sociable",
+    "precocious"
+   ],
+   "answer": 3,
+   "why": "A seven-year-old teaching adults shows mature skill, so the missing word means unusually advanced for his age."
+  }
+ },
+ {
+  "id": "indelible",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "impossible or very hard to erase, remove, or forget",
+    "synonyms": [
+     "permanent",
+     "lasting",
+     "ineradicable"
+    ],
+    "antonyms": [
+     "erasable",
+     "washable"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The Battle of Gettysburg left an indelible mark on the nation, and the speech Lincoln gave there in 1863 remains one of the most remembered in American history.",
+    "form": "indelible",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The eruption of Vesuvius in 79 CE left an indelible record of Roman life, preserving buildings, household objects, and the hollow shapes where victims had fallen.",
+    "form": "indelible",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Chemists develop indelible ink that resists washing and rubbing, which makes it useful when writing must stay readable on documents or skin.",
+    "form": "indelible",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Some tattoo pigments remain indelible for years because particles become trapped in the skin, although laser treatments can gradually break them apart.",
+    "form": "indelible",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the fire leaves an indelible scar on the hero's cheek, reminding him of the disaster whenever he looks in a mirror.",
+    "form": "indelible",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In Shakespeare's Macbeth, Lady Macbeth imagines an indelible bloodstain on her hands and scrubs desperately, yet she cannot wash away her guilt.",
+    "form": "indelible",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that early childhood experiences can leave an indelible impression on a person's values, although later experiences may also change them.",
+    "form": "indelible",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Psychologists observe that vivid memories of a first day at school or a frightening event may feel indelible even when some details have slowly changed.",
+    "form": "indelible",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Election officials in several countries put indelible ink on voters' fingers, which helps prevent anyone from casting more than one ballot.",
+    "form": "indelible",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Documentaries about the earthquake showed survivors whose memories of collapsing walls remained indelible, even years after the buildings had been rebuilt.",
+    "form": "indelible",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "delere (Latin)",
+    "meaning": "to erase, destroy"
+   }
+  ],
+  "context": {
+   "text": "She wrote her name on the suitcase with ______ ink, so even after the long journey through rain and mud, her name was still clearly visible on the leather.",
+   "options": [
+    "scarce",
+    "liquid",
+    "indelible",
+    "glossy"
+   ],
+   "answer": 2,
+   "why": "The name survived rain and mud, so the missing word means impossible to erase."
+  }
+ },
+ {
+  "id": "exuberant",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "full of lively, joyful energy and excitement",
+    "synonyms": [
+     "lively",
+     "enthusiastic",
+     "spirited"
+    ],
+    "antonyms": [
+     "subdued",
+     "listless"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Crowds in the streets of Paris were exuberant on the day the city was freed in 1944, singing, waving flags, and hugging the soldiers who marched past.",
+    "form": "exuberant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Exuberant Berliners climbed on the wall in November 1989, chipping off pieces of stone and embracing strangers after decades of division.",
+    "form": "Exuberant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Botanists describe the exuberant growth of ferns and vines on volcanic slopes, where rich ash soil and heavy rain produce dense green layers.",
+    "form": "exuberant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Young dolphins sometimes leap repeatedly from the water in exuberant displays that observers often interpret as play.",
+    "form": "exuberant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the exuberant girl dashes across the fields, shouting greetings to the cows and singing at the top of her voice.",
+    "form": "exuberant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the play, the exuberant young lover bursts into the room, laughing and announcing his news before anyone can ask a question.",
+    "form": "exuberant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that crowds at festivals can become more exuberant when strangers dance and sing together, since shared joy spreads easily.",
+    "form": "exuberant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Psychologists observe that exuberant people may seem tiring to quiet friends, even though their energy often lifts the mood of a group.",
+    "form": "exuberant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Economists warned that exuberant investor enthusiasm for new clean-energy companies could inflate a speculative bubble before the factories are even built.",
+    "form": "exuberant",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Critics said the museum's exuberant new wing, with its sweeping curves and bright murals, broke sharply with the plain style of the older galleries.",
+    "form": "exuberant",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "ex- (Latin)",
+    "meaning": "out, thoroughly"
+   },
+   {
+    "part": "uberare (Latin)",
+    "meaning": "to be fruitful, abundant"
+   }
+  ],
+  "context": {
+   "text": "The ______ puppy raced around the yard, barking happily, leaping at the children, and rolling in the grass as if every minute of the day were a party.",
+   "options": [
+    "exuberant",
+    "hostile",
+    "fragile",
+    "careful"
+   ],
+   "answer": 0,
+   "why": "The puppy was bursting with joyful energy, so the missing word means lively and excited."
+  }
+ },
+ {
+  "id": "interrogate",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "to question someone closely and thoroughly to get information",
+    "synonyms": [
+     "grill",
+     "cross-examine",
+     "quiz"
+    ],
+    "antonyms": [
+     "ignore",
+     "dismiss"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "During the Salem witch trials of 1692, magistrates would interrogate accused villagers, pressing some of them to name other neighbors suspected of witchcraft.",
+    "form": "interrogate",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "After World War II, Allied officers interrogated captured Nazi officials to gather evidence about wartime crimes before the Nuremberg trials began.",
+    "form": "interrogated",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Forensic psychologists interrogate criminal suspects using structured interviews designed to uncover concealed facts without encouraging false confessions.",
+    "form": "interrogate",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Cognitive scientists interrogate volunteers about what they remember, then compare the answers with recordings to measure how accurately human memory works.",
+    "form": "interrogate",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the detective novel, the inspector interrogates the butler for an hour, noticing that his story about the evening changes twice.",
+    "form": "interrogates",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the play, the king interrogates the guard about the missing crown, and the man's shaking voice reveals his fear.",
+    "form": "interrogates",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Researchers who interrogate community members too aggressively may find that people stop sharing, while trust built over time often encourages more honest answers.",
+    "form": "interrogate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Studies suggest that police who interrogate a suspect for many hours with coercive tactics may sometimes cause an innocent person to confess falsely.",
+    "form": "interrogate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Reporters interrogated the minister about the budget during the press conference, pressing him to explain why spending on schools had fallen.",
+    "form": "interrogated",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Parliamentary investigators will interrogate aviation executives at Tuesday's public inquiry, asking them to explain why critical inspection warnings were shelved for months.",
+    "form": "interrogate",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "inter- (Latin)",
+    "meaning": "between, among"
+   },
+   {
+    "part": "rogare (Latin)",
+    "meaning": "to ask"
+   }
+  ],
+  "context": {
+   "text": "At the hearing, the lawyer planned to ______ the witness for hours, asking sharp questions about every detail of that evening until the gaps in the story became clear.",
+   "options": [
+    "coach",
+    "interrogate",
+    "pacify",
+    "endorse"
+   ],
+   "answer": 1,
+   "why": "The lawyer asked sharp questions for hours, so the missing word means to question closely."
+  }
+ },
+ {
+  "id": "evasive",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "deliberately avoiding a direct answer or avoiding being caught",
+    "synonyms": [
+     "noncommittal",
+     "vague",
+     "cagey"
+    ],
+    "antonyms": [
+     "direct",
+     "frank"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "During the Watergate scandal, Richard Nixon's public explanations were often evasive, avoiding direct answers about what he knew of the break-in and cover-up.",
+    "form": "evasive",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "During the 1950s congressional hearings on communism, some witnesses gave evasive answers about their associations, while others refused to testify and risked jail.",
+    "form": "evasive",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "When a deer senses a predator, it takes evasive action by zigzagging and leaping, which makes it much harder to catch.",
+    "form": "evasive",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Engineers design military aircraft to make evasive maneuvers quickly, using flaps and powerful engines to change direction in seconds.",
+    "form": "evasive",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the courtroom drama, the evasive defendant deflects every question about the forged will by claiming sudden lapses in memory.",
+    "form": "evasive",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the play, the evasive prince gives only vague hints about his plans, so the court cannot tell whether he is mad or clever.",
+    "form": "evasive",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "People may give evasive answers on surveys about sensitive topics, which can make the results less reliable for researchers who study public opinion.",
+    "form": "evasive",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A child who feels uneasy about a question may become evasive, changing the subject or offering unrelated details instead of answering directly.",
+    "form": "evasive",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The company's spokesperson gave evasive replies to journalists' questions about the data leak, saying only that an investigation was underway.",
+    "form": "evasive",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Critics called the minister evasive after he repeated the same general statement in reply to five different questions about the new law.",
+    "form": "evasive",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "e- (Latin)",
+    "meaning": "out, away"
+   },
+   {
+    "part": "vadere (Latin)",
+    "meaning": "to go"
+   }
+  ],
+  "context": {
+   "text": "When the teacher asked who had broken the window, the boy gave an ______ answer, talking about the weather and his lunch and never saying a word about the ball.",
+   "options": [
+    "hasty",
+    "rehearsed",
+    "evasive",
+    "sympathetic"
+   ],
+   "answer": 2,
+   "why": "He talked about everything except the question, so the missing word means avoiding a direct answer."
+  }
+ },
+ {
+  "id": "omnipotent",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "having unlimited power or authority",
+    "synonyms": [
+     "almighty",
+     "all-powerful",
+     "supreme"
+    ],
+    "antonyms": [
+     "powerless",
+     "helpless"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Ancient Egyptians regarded their pharaoh as nearly omnipotent, a living god whose divine authority was believed to protect the kingdom and defeat its enemies.",
+    "form": "omnipotent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Roman emperors such as Augustus were never truly omnipotent, since they depended on the army, the Senate, and wealthy supporters.",
+    "form": "omnipotent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Physicists remind us that no machine is omnipotent, since real devices always lose some useful energy as heat and cannot run forever without fuel.",
+    "form": "omnipotent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Evolutionary biologists emphasize that natural selection is not an omnipotent force, since genetic drift and physical limits also shape living organisms.",
+    "form": "omnipotent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the epic poem, the omnipotent sky god commands storms and earthquakes with a nod, inspiring terror among mortal kings who dare to defy him.",
+    "form": "omnipotent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the fantasy novel, the omnipotent sorcerer reshapes mountains at will, yet his absolute power leaves him lonely and cut off from ordinary people.",
+    "form": "omnipotent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "To young children, parents can seem omnipotent, since adults appear to know everything and to fix almost any problem that arises.",
+    "form": "omnipotent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Observers of cult movements say that followers may come to see a charismatic leader as omnipotent, which makes it harder for them to question his orders.",
+    "form": "omnipotent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Critics warned that no technology company should become omnipotent in its market, since a single firm that controls everything may ignore its customers.",
+    "form": "omnipotent",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The commentator said voters should not treat any leader as omnipotent, because laws, courts, and elections limit what officials can do.",
+    "form": "omnipotent",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "omni- (Latin)",
+    "meaning": "all"
+   },
+   {
+    "part": "potens (Latin)",
+    "meaning": "powerful"
+   }
+  ],
+  "context": {
+   "text": "The villagers in the old tale believed their king was ______, convinced that he could command the weather, silence every army, and bend the whole kingdom to his will with a single word.",
+   "options": [
+    "gracious",
+    "anxious",
+    "frugal",
+    "omnipotent"
+   ],
+   "answer": 3,
+   "why": "He could control weather and armies, so the missing word means having unlimited power."
+  }
+ },
+ {
+  "id": "culminate",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "to reach a final high point or result",
+    "synonyms": [
+     "peak",
+     "climax",
+     "conclude"
+    ],
+    "antonyms": [
+     "begin",
+     "start"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Years of colonial protest against British rule culminated in July 1776 with the adoption of the Declaration of Independence by the Continental Congress.",
+    "form": "culminated",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The Allied breakout from Normandy in the summer of 1944 culminated in the liberation of Paris in late August of that year.",
+    "form": "culminated",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Over millions of years, gradual changes in early whale ancestors culminated in species with streamlined bodies and other adaptations for life in the sea.",
+    "form": "culminated",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In 2012, decades of theoretical work and experiments culminated in scientists announcing the discovery of a particle consistent with the Higgs boson.",
+    "form": "culminated",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the tragedy, the hero's mistakes culminate in a final duel where almost every main character dies.",
+    "form": "culminate",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, years of quiet jealousy culminate in a dramatic confrontation at the wedding, where the secret finally comes out.",
+    "form": "culminate",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Years of public protest may culminate in new laws when sustained pressure and shifting opinion persuade leaders to respond to demands for change.",
+    "form": "culminate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Long periods of rising debt can culminate in a financial crisis when lenders suddenly lose confidence in borrowers' ability to repay what they owe.",
+    "form": "culminate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A week of nationwide climate demonstrations is expected to culminate on Sunday with a march through the capital, according to the organizers.",
+    "form": "culminate",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Months of negotiations culminated in a signed agreement between the union and the company, which ended the strike on Friday.",
+    "form": "culminated",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "culmen (Latin)",
+    "meaning": "peak, summit"
+   },
+   {
+    "part": "-ate (Latin)",
+    "meaning": "to make, to act"
+   }
+  ],
+  "context": {
+   "text": "The tournament's three weeks of qualifying matches will ______ in Sunday's final, where the two remaining teams will compete for the championship trophy in front of a large crowd.",
+   "options": [
+    "culminate",
+    "hesitate",
+    "evaporate",
+    "contradict"
+   ],
+   "answer": 0,
+   "why": "Weeks of matches reach their final point on Sunday, so the missing word means to reach a peak or end."
+  }
+ },
+ {
+  "id": "culpable",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "deserving blame for a wrong or harmful act",
+    "synonyms": [
+     "guilty",
+     "blameworthy",
+     "responsible"
+    ],
+    "antonyms": [
+     "innocent",
+     "blameless"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Article 231 of the 1919 Treaty of Versailles held Germany and its allies culpable for wartime damages, a judgment that many Germans resented for years.",
+    "form": "culpable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "At the Nuremberg trials, judges held many Nazi officials culpable for war crimes, rejecting the argument that they had only followed orders.",
+    "form": "culpable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Toxicologists traced the fish deaths to a chemical spill, showing that the factory upstream was culpable for the contamination of the river.",
+    "form": "culpable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Forensic metallurgists concluded that flawed welding, not extreme weather, was culpable for the sudden fracture of the steel bridge girder.",
+    "form": "culpable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the banker is culpable for the family's ruin, since he secretly sold their land and lied about it for years.",
+    "form": "culpable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the play, the queen feels culpable for her husband's death, though she never held the knife.",
+    "form": "culpable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Courts and communities decide who is culpable for a crime by weighing intent as well as outcome, which is why accidents and planned acts are punished differently.",
+    "form": "culpable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Survivors of disasters sometimes judge themselves culpable for tragedies they had no power to prevent, a pattern that counselors often work to gently correct.",
+    "form": "culpable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The court found the driver culpable for the crash after video showed him running a red light at high speed.",
+    "form": "culpable",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Reporters asked whether the company was culpable for the factory fire, since inspectors had warned managers about blocked exits months earlier.",
+    "form": "culpable",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "culpa (Latin)",
+    "meaning": "fault, blame"
+   },
+   {
+    "part": "-able (Latin)",
+    "meaning": "able to be, worthy of"
+   }
+  ],
+  "context": {
+   "text": "After the investigation showed that the manager had ignored three safety warnings, the court declared him ______ for the accident and ordered him to pay for the repairs.",
+   "options": [
+    "reluctant",
+    "impartial",
+    "culpable",
+    "gracious"
+   ],
+   "answer": 2,
+   "why": "He ignored safety warnings and was ordered to pay, so the missing word means deserving blame."
+  }
+ }
+]
