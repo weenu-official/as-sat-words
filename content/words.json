@@ -55247,15 +55247,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "wishing harm or evil on other people",
+     "synonyms": [
+      "malicious",
+      "spiteful",
+      "sinister"
+     ],
+     "antonyms": [
+      "benevolent",
+      "kindly"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ancient writers portrayed the emperor Caligula as malevolent, describing how he humiliated senators and punished people for small offenses.",
+     "form": "malevolent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1678, Titus Oates spread claims of a malevolent Catholic plot to kill the king, and the false accusations led to the execution of innocent people.",
+     "form": "malevolent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some ancient explanations of epilepsy blamed malevolent spirits, but modern medicine recognizes it as a neurological disorder linked to abnormal electrical activity in the brain.",
+     "form": "malevolent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A virus is not malevolent; it has no thoughts or goals, and it spreads only because its structure lets it copy itself inside living cells.",
+     "form": "malevolent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In Shakespeare's Othello, Iago is a malevolent schemer who whispers false suspicions into the general's ear, hoping to destroy him and everyone he loves.",
+     "form": "malevolent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fairy tale, the malevolent witch lures the children into her candy house, planning to trap them and keep them there forever.",
+     "form": "malevolent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "People who feel powerless may sometimes imagine a malevolent group secretly controlling events, because blaming a hidden enemy can seem easier than accepting random bad luck.",
+     "form": "malevolent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Some online users post malevolent comments intended to humiliate or threaten others, which can turn discussion spaces into hostile places for their targets.",
+     "form": "malevolent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Cybersecurity experts warned that a malevolent program had spread through the hospital network, locking patient records until the attackers received payment.",
+     "form": "malevolent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Investigators said a malevolent caller had threatened several elderly residents by telephone, hoping to frighten them into handing over their savings.",
+     "form": "malevolent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 643,
     "zipf": 2.92,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "male (Latin)",
+     "meaning": "badly"
+    },
+    {
+     "part": "volens (Latin)",
+     "meaning": "wishing"
+    }
+   ],
+   "context": {
+    "text": "The old tale describes a ______ sorcerer who delighted in the suffering of villagers, poisoning their wells and spreading rumors so that neighbors would turn against one another.",
+    "options": [
+     "mysterious",
+     "solitary",
+     "malevolent",
+     "elderly"
+    ],
+    "answer": 2,
+    "why": "The sorcerer enjoyed harming others, so the missing word means wishing evil on people."
    }
   },
   {
@@ -55268,15 +55364,107 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "requiring great effort and very tiring to do",
+     "synonyms": [
+      "strenuous",
+      "grueling",
+      "demanding"
+     ],
+     "antonyms": [
+      "easy",
+      "undemanding"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Pioneers on the Oregon Trail faced an arduous journey of about two thousand miles, crossing rivers, mountains, and deserts in wagons pulled by oxen.",
+     "form": "arduous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Building the Great Pyramid was an arduous task that required a large, organized workforce to quarry, move, and lift enormous blocks of stone.",
+     "form": "arduous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Climbing Mount Everest is arduous because low air pressure reduces the oxygen climbers breathe, so they must rest often and spend weeks adjusting to the altitude.",
+     "form": "arduous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Tracking migrating sharks can be arduous, since researchers must collect reliable location data across vast stretches of ocean while working in rough weather.",
+     "form": "arduous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the epic, the hero's arduous journey home takes ten years and tests him with storms, monsters, and temptations at every turn.",
+     "form": "arduous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the apprentice's arduous training under the master clockmaker lasts five winters of eyestrain, cramped fingers, and endless repetition.",
+     "form": "arduous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "For an adult learning a language with few chances to practice, the process can be arduous, requiring steady effort over many months.",
+     "form": "arduous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Caring for an ill family member can be arduous, especially when one person must manage daily medical tasks, household chores, and emotional support alone.",
+     "form": "arduous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Rescue workers carried out an arduous search through the collapsed buildings, working through the night in the cold to reach survivors under the rubble.",
+     "form": "arduous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The arduous cleanup after the coastal oil spill stretched across eight months, as volunteers scrubbed rocks by hand and workers hauled contaminated sand in freezing winds.",
+     "form": "arduous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 644,
     "zipf": 3.18,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "arduus (Latin)",
+     "meaning": "steep, difficult"
+    }
+   ],
+   "context": {
+    "text": "The mountaineers faced a long and ______ climb, with steep ice, heavy packs, and thin air, and by the end of the ninth hour all of them were exhausted.",
+    "options": [
+     "arduous",
+     "solitary",
+     "uncharted",
+     "costly"
+    ],
+    "answer": 0,
+    "why": "The climb took great effort and left everyone exhausted, so the missing word means requiring great effort."
    }
   },
   {
@@ -55289,15 +55477,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "serving as a clear example that explains an idea",
+     "synonyms": [
+      "representative",
+      "illuminating",
+      "explanatory"
+     ],
+     "antonyms": [
+      "uninformative",
+      "irrelevant"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Boston Tea Party is illustrative of colonial resistance to British taxation, since protesters destroyed tea to challenge Parliament's authority to tax the colonies.",
+     "form": "illustrative",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Pompeii offers an illustrative glimpse of daily Roman life, since shops, homes, and wall inscriptions remained preserved under volcanic ash.",
+     "form": "illustrative",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A drop of food coloring spreading through water is illustrative of diffusion, because the dye particles slowly move from a crowded area to a less crowded one.",
+     "form": "illustrative",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The varied beaks of Galapagos finches are an illustrative case of adaptation, since differences in shape help the birds use different food sources.",
+     "form": "illustrative",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the fable, the ant's winter preparation provides an illustrative contrast to the grasshopper's carelessness, teaching readers to plan ahead.",
+     "form": "illustrative",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the king's refusal to listen to his advisers is illustrative of the pride that eventually destroys him.",
+     "form": "illustrative",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "A study of one small town may be illustrative of changing rural employment patterns, but researchers must examine other communities before drawing broad conclusions.",
+     "form": "illustrative",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The growth of fast-food restaurants can be illustrative of changing work and eating habits, including the increasing demand for convenient meals.",
+     "form": "illustrative",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Long lines at a food bank can be an illustrative sign of food insecurity, especially when families who have jobs still struggle to afford groceries.",
+     "form": "illustrative",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The rapid spread of a false emergency alert can serve as an illustrative case of how misinformation travels online before authorities can correct it.",
+     "form": "illustrative",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 647,
     "zipf": 3.02,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "in, upon"
+    },
+    {
+     "part": "lustrare (Latin)",
+     "meaning": "to light up"
+    }
+   ],
+   "context": {
+    "text": "The photograph of the crowded market was ______ of the city's busy daily life, showing vendors, shoppers, and delivery carts packed into a single narrow street.",
+    "options": [
+     "dismissive",
+     "protective",
+     "wary",
+     "illustrative"
+    ],
+    "answer": 3,
+    "why": "The photo clearly shows what daily life in the city is like, so the missing word means serving as an example."
    }
   },
   {
@@ -55310,15 +55594,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "showing a playful or mocking lack of respect for serious things",
+     "synonyms": [
+      "disrespectful",
+      "flippant",
+      "mocking"
+     ],
+     "antonyms": [
+      "respectful",
+      "reverent"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Eighteenth-century British political cartoons were often irreverent, mocking kings, ministers, and generals through exaggerated images that invited public laughter.",
+     "form": "irreverent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some medieval court jesters used irreverent jokes to tease nobles and rulers, although their freedom to criticize powerful people depended on the court.",
+     "form": "irreverent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicist Richard Feynman was famous for an irreverent style, joking about academic ceremony while explaining difficult ideas through simple, playful examples.",
+     "form": "irreverent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "An irreverent science video might joke about laboratory jargon and exaggerated scientist stereotypes while still explaining chemical reactions accurately.",
+     "form": "irreverent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the irreverent narrator jokes about the strict headmaster, the school rules, and even the solemn funeral, shocking the more respectful characters.",
+     "form": "irreverent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In Chaucer's Canterbury Tales, an irreverent tone undercuts corrupt church officials, exposing their greed through bawdy humor instead of solemn sermons.",
+     "form": "irreverent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "An irreverent joke about a strict school rule may help some students express shared frustration, although others may consider the humor disrespectful.",
+     "form": "irreverent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Satire often uses irreverent humor to challenge authority, encouraging audiences to question leaders and ideas that are usually treated as beyond criticism.",
+     "form": "irreverent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Late-night comedy shows have become more irreverent about politicians in recent years, and viewers often share clips of the sharpest jokes online.",
+     "form": "irreverent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "A new animated series drew attention for its irreverent humor about school life, though some parents complained that it showed too little respect for teachers.",
+     "form": "irreverent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 649,
     "zipf": 2.82,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ir- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "revereri (Latin)",
+     "meaning": "to respect, to fear"
+    }
+   ],
+   "context": {
+    "text": "The comedian's ______ jokes about the strict dress code and the solemn ceremony made the students roar with laughter, though the principal in the front row did not smile.",
+    "options": [
+     "rehearsed",
+     "irreverent",
+     "subtle",
+     "timely"
+    ],
+    "answer": 1,
+    "why": "The jokes made fun of serious things, so the missing word means showing no respect for them."
    }
   },
   {
@@ -55331,15 +55711,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "meant to reduce conflict and encourage peace or compromise",
+     "synonyms": [
+      "placating",
+      "soothing",
+      "peacemaking"
+     ],
+     "antonyms": [
+      "hostile",
+      "provocative"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Lincoln's Second Inaugural Address struck a conciliatory tone, calling for national healing after the Civil War while acknowledging the moral cost of slavery.",
+     "form": "conciliatory",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "At the Congress of Vienna in 1815, diplomats took a fairly conciliatory approach toward France by restoring it to the European balance of power while limiting its influence.",
+     "form": "conciliatory",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After conflicts, chimpanzees sometimes groom or embrace former opponents, and researchers study these conciliatory behaviors because they may reduce tension within the group.",
+     "form": "conciliatory",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Scientists who disagreed over a disputed experiment adopted a conciliatory tone in their joint report, agreeing to repeat the test together before announcing any conclusion.",
+     "form": "conciliatory",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the captain offers a conciliatory toast to his mutinous crew, promising double rations if they return to their posts.",
+     "form": "conciliatory",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the queen offers a conciliatory speech to the rebel lords, promising to hear their complaints if they will lay down their swords.",
+     "form": "conciliatory",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "A conciliatory opening in a negotiation, such as acknowledging the other side's concerns, may reduce hostility even when the parties still disagree.",
+     "form": "conciliatory",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "After an argument, a conciliatory apology or gesture may help neighbors rebuild trust by showing a willingness to resolve the disagreement.",
+     "form": "conciliatory",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The foreign minister struck a conciliatory tone at the summit, saying that his country was ready to resume talks if the other side stopped its military exercises.",
+     "form": "conciliatory",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The company's conciliatory message to angry customers offered refunds and a public apology, and the protests outside its stores slowly faded.",
+     "form": "conciliatory",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 650,
     "zipf": 2.76,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "concilium (Latin)",
+     "meaning": "meeting, council"
+    },
+    {
+     "part": "-ory",
+     "meaning": "serving to"
+    }
+   ],
+   "context": {
+    "text": "After the heated argument, the manager sent a ______ email to the team, thanking everyone for their honesty and promising to change the schedule that had caused so much anger.",
+    "options": [
+     "brief",
+     "formal",
+     "conciliatory",
+     "routine"
+    ],
+    "answer": 2,
+    "why": "The email thanked people and promised a change to ease the anger, so the missing word means meant to make peace."
    }
   },
   {
@@ -55352,15 +55828,108 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "giving a false impression that leads people to believe something untrue",
+     "synonyms": [
+      "misleading",
+      "illusory",
+      "untruthful"
+     ],
+     "antonyms": [
+      "accurate",
+      "straightforward",
+      "genuine"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1939, German agents staged a deceptive attack on a radio station near the Polish border, pretending Poland had started the fighting so Germany could justify invading.",
+     "form": "deceptive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During World War II, the Allies used deceptive tactics such as inflatable tanks and false radio messages to make German commanders believe the invasion would land at a different place.",
+     "form": "deceptive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some harmless butterflies have deceptive wing patterns that look like the warning colors of poisonous species, which helps protect them from hungry birds.",
+     "form": "deceptive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The anglerfish uses a deceptive glowing lure on its head to attract smaller fish, which swim toward the light and are quickly caught.",
+     "form": "deceptive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the fairy tale, the wolf's deceptive soft voice convinces the little girl that he is her grandmother, until she notices his large teeth.",
+     "form": "deceptive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the deceptive fog hides the cliff edge, and the traveler walks forward believing the road continues across smooth, safe ground.",
+     "form": "deceptive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Vague health claims in advertisements can create deceptive impressions, leading shoppers to believe a product offers benefits that have not been demonstrated.",
+     "form": "deceptive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "People often find deceptive online profiles hard to spot, since photos and stories can be edited to create a false picture of someone's life.",
+     "form": "deceptive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Some regulators have moved to require online stores to show full prices upfront, because deceptive fees added at checkout can mislead customers who expected a lower total.",
+     "form": "deceptive",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Consumer groups warned that deceptive emails pretending to come from banks are tricking people into sharing passwords, and they urged users to check the sender's address.",
+     "form": "deceptive",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 651,
     "zipf": 3.34,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "decipere (Latin)",
+     "meaning": "to catch, to trick"
+    }
+   ],
+   "context": {
+    "text": "The shop's ______ sign claimed that everything was half price, but the small print revealed that the discount applied only to a few old items in the back.",
+    "options": [
+     "deceptive",
+     "generous",
+     "temporary",
+     "prominent"
+    ],
+    "answer": 0,
+    "why": "The sign gave a false impression of big savings, so the missing word means leading people to believe something untrue."
    }
   },
   {
@@ -55373,15 +55942,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "unfriendly to visitors, or too harsh to live in",
+     "synonyms": [
+      "unwelcoming",
+      "hostile",
+      "forbidding"
+     ],
+     "antonyms": [
+      "welcoming",
+      "friendly",
+      "habitable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During Robert Scott's final Antarctic expedition in 1912, the party faced inhospitable conditions, including freezing winds, scarce supplies, and exhausting treks across the ice.",
+     "form": "inhospitable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many early Jamestown colonists found the region inhospitable, since disease, food shortages, and conflict killed a large share of them within a few years.",
+     "form": "inhospitable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Few plants can survive in the inhospitable soil of salt flats, where high salt levels draw water out of roots and block normal growth.",
+     "form": "inhospitable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Scientists study microbes that live in inhospitable places such as boiling hot springs and deep ice, hoping to learn how life might survive on other planets.",
+     "form": "inhospitable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the inhospitable innkeeper slams the door on the cold, tired travelers and tells them to find shelter somewhere else.",
+     "form": "inhospitable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the castle's inhospitable halls are cold and dark, and the visiting knight feels unwelcome from the moment the heavy gates close behind him.",
+     "form": "inhospitable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Newcomers may feel that a neighborhood is inhospitable when neighbors avoid eye contact, ignore greetings, and show little interest in learning who has moved in.",
+     "form": "inhospitable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A workplace can feel inhospitable when new employees are ignored or mocked, which makes it harder for them to build relationships and feel accepted.",
+     "form": "inhospitable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Some climate researchers warn that rising temperatures could make parts of the Persian Gulf region inhospitable for outdoor work during the hottest months.",
+     "form": "inhospitable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Some cities have been criticized for adopting inhospitable benches and fences designed to stop homeless people from sleeping in public spaces.",
+     "form": "inhospitable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 652,
     "zipf": 2.76,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "hospes (Latin)",
+     "meaning": "guest, host"
+    }
+   ],
+   "context": {
+    "text": "The desert was so ______ that explorers carried every drop of water on their backs, since no rivers, shade, or food could be found for hundreds of miles.",
+    "options": [
+     "scenic",
+     "silent",
+     "ancient",
+     "inhospitable"
+    ],
+    "answer": 3,
+    "why": "The desert offered no water, shade, or food, so the missing word means too harsh to live in."
    }
   },
   {
@@ -55394,15 +56060,107 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "very careful about details, cleanliness, and being correct",
+     "synonyms": [
+      "meticulous",
+      "particular",
+      "finicky"
+     ],
+     "antonyms": [
+      "careless",
+      "sloppy"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "King Louis XIV was fastidious about court etiquette, requiring nobles to follow strict rules for how to dress, bow, and stand in his presence.",
+     "form": "fastidious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Florence Nightingale was fastidious about hospital cleanliness during the Crimean War, insisting that wards be scrubbed and ventilated, and later sanitary reforms helped lower soldier deaths.",
+     "form": "fastidious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Laboratory technicians must be fastidious when preparing samples, since a single fingerprint or speck of dust can ruin a delicate experiment.",
+     "form": "fastidious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Some cats are fastidious about grooming, repeatedly licking their coats and paws to remove dirt and keep their fur in good condition.",
+     "form": "fastidious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the fastidious detective straightens every picture on the wall and refuses to sit until the dust has been wiped from the chair.",
+     "form": "fastidious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the fastidious bride rejects three wedding cakes because the frosting is uneven, and the baker begins to lose his patience.",
+     "form": "fastidious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "People who are fastidious about cleanliness may feel more stress in shared homes, where roommates often have different ideas about what counts as clean.",
+     "form": "fastidious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Employers often value fastidious workers in jobs such as accounting or editing, but too much attention to tiny details can slow down a team.",
+     "form": "fastidious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Food safety rules expect fastidious kitchen workers to wipe preparation surfaces, wash their hands often, and check labels so that allergens do not reach customers.",
+     "form": "fastidious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Modern film productions often hire fastidious costume designers who research clothing from the period to be sure that every garment suits the story.",
+     "form": "fastidious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 653,
     "zipf": 2.64,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "fastidium (Latin)",
+     "meaning": "disgust, pride"
+    }
+   ],
+   "context": {
+    "text": "The ______ librarian wiped every shelf each morning, aligned every book spine, and scolded visitors who left even a single page folded or a pencil mark on the table.",
+    "options": [
+     "talkative",
+     "fastidious",
+     "weary",
+     "ambitious"
+    ],
+    "answer": 1,
+    "why": "She paid close attention to tiny details of neatness, so the missing word means very careful about details."
    }
   },
   {
@@ -55415,15 +56173,107 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "friendly, pleasant, and easy to get along with",
+     "synonyms": [
+      "genial",
+      "cordial",
+      "agreeable"
+     ],
+     "antonyms": [
+      "hostile",
+      "unfriendly"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Visitors to Paris described Benjamin Franklin as an amiable companion who charmed guests with humor, kindness, and easy conversation during his years as an American diplomat.",
+     "form": "amiable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Travelers along the Silk Road often depended on amiable hosts, since a friendly welcome at a trading town could mean safe lodging, food, and useful news.",
+     "form": "amiable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Golden retrievers are often described as amiable dogs, though individual temperament varies with genetics, early experience, training, and environment.",
+     "form": "amiable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Bonobos often use grooming after conflicts, behavior that scientists describe as helping restore amiable relations between group members.",
+     "form": "amiable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the amiable schoolteacher greets every child by name with a warm smile, and soon the whole village considers her a friend.",
+     "form": "amiable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the amiable stranger shares jokes with the suspicious villagers, and by the end of the evening even the grumpiest man is laughing.",
+     "form": "amiable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "People may judge an amiable stranger as more trustworthy because smiling and attentive listening can create a favorable first impression, even if character remains unknown.",
+     "form": "amiable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "In many service jobs, workers are expected to appear amiable to customers, which can be tiring when they must smile through rude or impatient behavior.",
+     "form": "amiable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "An amiable public official may build rapport with residents by listening to their concerns and speaking in a relaxed, approachable way that makes officials seem easier to talk to.",
+     "form": "amiable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Diplomatic meetings can remain amiable even when participants disagree, allowing representatives to keep communicating while negotiations continue.",
+     "form": "amiable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 654,
     "zipf": 2.84,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "amicus (Latin)",
+     "meaning": "friend"
+    }
+   ],
+   "context": {
+    "text": "Everyone in the neighborhood liked the ______ baker, who remembered every customer's name, joked with the children, and always slipped an extra cookie into the bag.",
+    "options": [
+     "amiable",
+     "talented",
+     "punctual",
+     "elderly"
+    ],
+    "answer": 0,
+    "why": "The baker was warm and friendly to everyone, so the missing word means pleasant and easy to get along with."
    }
   },
   {
@@ -55436,15 +56286,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "very sad and discouraged because hope seems lost",
+     "synonyms": [
+      "dejected",
+      "downcast",
+      "gloomy"
+     ],
+     "antonyms": [
+      "cheerful",
+      "hopeful"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After the Confederate defeats at Gettysburg and Vicksburg in July 1863, some Southerners became despondent, as news of heavy losses made final victory seem less likely.",
+     "form": "despondent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many families grew despondent during the Great Depression, as factories closed and savings disappeared, yet neighbors and community groups often helped one another survive.",
+     "form": "despondent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Prolonged hopelessness can interfere with sleep, appetite, and daily routines, so people who feel despondent for weeks often benefit from emotional support and professional care.",
+     "form": "despondent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "During long polar winters, isolation and limited daylight can make some expedition members feel despondent, especially when they are separated from family.",
+     "form": "despondent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the despondent orphan sits by the window all afternoon, watching the rain and wondering if anyone will ever come to adopt him.",
+     "form": "despondent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the despondent king wanders the empty halls after losing the war, believing that he will never again recover his kingdom or his pride.",
+     "form": "despondent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Losing a job can leave people despondent, particularly when few local opportunities are available and financial pressure makes finding new work more difficult.",
+     "form": "despondent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Long-term caregivers who feel overwhelmed and unsupported may become despondent, losing interest in activities they once enjoyed and believing that their situation will never improve.",
+     "form": "despondent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Aid workers have reported that refugees stuck in crowded camps for years can become despondent, especially when they see no clear path to safety or a permanent home.",
+     "form": "despondent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "After a wildfire destroyed their neighborhood, some residents felt despondent, uncertain whether they could afford to rebuild their lives.",
+     "form": "despondent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 657,
     "zipf": 2.68,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "de- (Latin)",
+     "meaning": "away, down"
+    },
+    {
+     "part": "spondere (Latin)",
+     "meaning": "to promise"
+    }
+   ],
+   "context": {
+    "text": "After the storm destroyed his small farm and washed away all his crops, the farmer sat ______ on the porch, convinced that he would never be able to start again.",
+    "options": [
+     "restless",
+     "furious",
+     "embarrassed",
+     "despondent"
+    ],
+    "answer": 3,
+    "why": "He lost everything and saw no hope, so the missing word means very sad and discouraged."
    }
   },
   {
