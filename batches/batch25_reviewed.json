@@ -1,0 +1,1026 @@
+[
+ {
+  "id": "posthumous",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "occurring, published, or awarded after a person's death",
+    "synonyms": [
+     "after-death",
+     "postmortem",
+     "post-death"
+    ],
+    "antonyms": [
+     "antemortem",
+     "lifetime",
+     "living"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Vincent van Gogh's fame was largely posthumous, since he sold very few paintings while alive and became widely celebrated only years after his death in 1890.",
+    "form": "posthumous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "After Anne Frank died in 1945, her father published her diary, and the posthumous release introduced her words to readers around the world.",
+    "form": "posthumous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Gregor Mendel's work on pea plants gained posthumous recognition around 1900, years after his death, when several scientists independently confirmed his laws of inheritance.",
+    "form": "posthumous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Rosalind Franklin's role in discovering the structure of DNA received greater posthumous recognition after her death in 1958, as historians examined her X-ray images and notes.",
+    "form": "posthumous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the poet's posthumous collection reveals secrets that his family had hidden for decades, shocking readers who admired his public image.",
+    "form": "posthumous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the widow opens a posthumous letter from her husband, written years earlier and left with a lawyer for delivery after his death.",
+    "form": "posthumous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Communities often create posthumous honors, such as statues or street names, to express gratitude to people who can no longer receive thanks.",
+    "form": "posthumous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Legal scholars debate whether a posthumous reputation deserves protection, since a person who has died cannot defend himself against false claims.",
+    "form": "posthumous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The athlete received a posthumous award at the ceremony, and her family accepted the trophy while the audience stood in silence.",
+    "form": "posthumous",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Museums now often present posthumous exhibitions of an artist's work, and curators debate whether unfinished pieces should be shown beside finished ones.",
+    "form": "posthumous",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "post- (Latin)",
+    "meaning": "after"
+   },
+   {
+    "part": "humus (Latin)",
+    "meaning": "earth, ground"
+   }
+  ],
+  "context": {
+   "text": "The painter sold almost nothing in her lifetime, but her ______ fame grew rapidly after her death, when museums began to display her work in major exhibitions.",
+   "options": [
+    "sudden",
+    "posthumous",
+    "international",
+    "temporary"
+   ],
+   "answer": 1,
+   "why": "Her fame came after her death, so the missing word means occurring after death."
+  }
+ },
+ {
+  "id": "discretionary",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "left to personal judgment rather than strictly required",
+    "synonyms": [
+     "optional",
+     "noncompulsory",
+     "voluntary"
+    ],
+    "antonyms": [
+     "mandatory",
+     "required",
+     "compulsory"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Some Roman provincial governors held discretionary powers, which meant they could decide many local cases on their own because messages to Rome took weeks to arrive.",
+    "form": "discretionary",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Medieval monarchs often controlled discretionary funds drawn from royal lands, which they could spend on feasts, wars, or gifts without asking any council for permission.",
+    "form": "discretionary",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Research laboratories often keep discretionary funds that let scientists test an early idea quickly, since these flexible grants do not require the detailed approval of a formal proposal.",
+    "form": "discretionary",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A doctor has discretionary power to adjust a treatment within approved guidelines, depending on the patient's age, medical history, and response to the medicine.",
+    "form": "discretionary",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the captain's discretionary authority lets him choose a safer route during a storm, since the distant owner cannot send any message in time.",
+    "form": "discretionary",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, the magistrate uses his discretionary power to dismiss the starving boy's theft charge, choosing mercy over the strict letter of the law.",
+    "form": "discretionary",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Economists distinguish necessary spending on food and rent from discretionary spending on entertainment, because families can reduce the second kind more easily when money is short.",
+    "form": "discretionary",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Police officers on routine patrol often have discretionary power to give a verbal warning instead of a ticket for minor offenses, a pattern that scholars of law enforcement study.",
+    "form": "discretionary",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "During budget talks, lawmakers argued over discretionary programs such as parks and research grants, which are set by yearly spending bills, unlike benefits fixed by law.",
+    "form": "discretionary",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Public school principals sometimes receive discretionary grants and decide whether to spend them on tutoring, equipment, or field trips, depending on what students need most that year.",
+    "form": "discretionary",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "discretio (Latin)",
+    "meaning": "separation, judgment"
+   },
+   {
+    "part": "-ary",
+    "meaning": "relating to"
+   }
+  ],
+  "context": {
+   "text": "The manager explained that the extra holiday payment was ______, so she could decide each year whether to give it, and no employee had a legal right to expect it.",
+   "options": [
+    "discretionary",
+    "contractual",
+    "taxable",
+    "retroactive"
+   ],
+   "answer": 0,
+   "why": "She could decide each year, so the missing word means left to personal judgment."
+  }
+ },
+ {
+  "id": "preeminent",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "more distinguished or influential than all others in a field",
+    "synonyms": [
+     "foremost",
+     "leading",
+     "outstanding"
+    ],
+    "antonyms": [
+     "inferior",
+     "subordinate",
+     "undistinguished"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Athens was the preeminent cultural center of ancient Greece, producing philosophers, playwrights, and architects whose work shaped later European thought.",
+    "form": "preeminent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "By the late nineteenth century, Britain was the preeminent naval power, with a fleet designed to equal the next two largest navies combined.",
+    "form": "preeminent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Isaac Newton became the preeminent scientist of his age after publishing his laws of motion and gravitation, and later researchers still build on his mathematical methods.",
+    "form": "preeminent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Charles Darwin remains preeminent among biologists because his theory of natural selection explains how species change, and modern evolutionary biology still builds on it.",
+    "form": "preeminent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the preeminent surgeon of the city is summoned to treat the duke, and even rival doctors step aside to let him work.",
+    "form": "preeminent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, the preeminent architect of the capital is commissioned to design the cathedral, though rival builders conspire to sabotage his ambitious plans.",
+    "form": "preeminent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Younger researchers often seek advice from a preeminent scholar, since leaders in a field influence which questions seem important and which studies receive funding.",
+    "form": "preeminent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "In a small village, a preeminent elder is often sought out to settle disputes, because years of service have earned that person unusual respect.",
+    "form": "preeminent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The university is regarded as a preeminent center for climate research, thanks to laboratories that have produced influential studies of oceans and weather.",
+    "form": "preeminent",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Analysts called the company the preeminent maker of electric buses in the region, noting that it sells more vehicles than any competitor.",
+    "form": "preeminent",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "prae- (Latin)",
+    "meaning": "before"
+   },
+   {
+    "part": "eminere (Latin)",
+    "meaning": "to stand out"
+   }
+  ],
+  "context": {
+   "text": "Among the many talented violinists in the competition, one stood out as the ______ performer of the evening, and judges agreed that no one else played with such skill.",
+   "options": [
+    "punctual",
+    "versatile",
+    "preeminent",
+    "prudent"
+   ],
+   "answer": 2,
+   "why": "Judges ranked her above all others, so the missing word means better than all others."
+  }
+ },
+ {
+  "id": "unobtrusive",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "not attracting attention or interfering; blending in quietly",
+    "synonyms": [
+     "inconspicuous",
+     "unassuming",
+     "low-key"
+    ],
+    "antonyms": [
+     "conspicuous",
+     "flashy",
+     "intrusive"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "During the Cold War, undercover agents often chose unobtrusive clothing and ordinary habits, hoping to blend into crowds in Berlin and Vienna without being noticed.",
+    "form": "unobtrusive",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Some eighteenth-century Quaker meetinghouses had plain and unobtrusive furniture, reflecting a religious preference for simplicity over showy decoration.",
+    "form": "unobtrusive",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Wildlife photographers use an unobtrusive blind made of branches and cloth, hoping animals will feed near the camera without noticing the person inside.",
+    "form": "unobtrusive",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Hospital designers favor unobtrusive monitoring devices that track a patient's heartbeat without bulky wires, reducing clutter around the bed and disturbing sleep less.",
+    "form": "unobtrusive",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the unobtrusive butler moves through the dinner party like a shadow, and the guests only realize how much he has overheard when he speaks.",
+    "form": "unobtrusive",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the unobtrusive music teacher sits in the back of the hall during rehearsals, offering quiet advice only when a student asks for help.",
+    "form": "unobtrusive",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Social researchers sometimes use unobtrusive observation, such as studying how visitors move through a public park, to limit the influence of the observer on behavior.",
+    "form": "unobtrusive",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "In a good team, a supportive manager can be unobtrusive, offering resources and advice quietly while letting employees take credit for the results.",
+    "form": "unobtrusive",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Many people prefer unobtrusive advertising on websites, such as a small banner at the edge of a page, instead of videos that start playing automatically.",
+    "form": "unobtrusive",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Designers of household sensors aim for unobtrusive technology that blends into walls and furniture, so residents can use it without feeling interrupted.",
+    "form": "unobtrusive",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "un- (English)",
+    "meaning": "not"
+   },
+   {
+    "part": "ob- (Latin)",
+    "meaning": "against"
+   },
+   {
+    "part": "trudere (Latin)",
+    "meaning": "to thrust, push"
+   }
+  ],
+  "context": {
+   "text": "The security guard was so ______ that visitors in the museum hardly noticed him standing by the door, yet he saw everything that happened in the room.",
+   "options": [
+    "vigilant",
+    "imposing",
+    "unobtrusive",
+    "talkative"
+   ],
+   "answer": 2,
+   "why": "Visitors hardly noticed him, so the missing word means not attracting attention."
+  }
+ },
+ {
+  "id": "obligatory",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "required by law, rule, duty, or custom; not optional",
+    "synonyms": [
+     "mandatory",
+     "compulsory",
+     "required"
+    ],
+    "antonyms": [
+     "optional",
+     "voluntary",
+     "elective"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "In ancient Sparta, the agoge made military-style training obligatory for male citizens from childhood, and families could not keep their sons out of it.",
+    "form": "obligatory",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In parts of medieval Europe, serfs owed obligatory labor to their lords, although the amount of service varied by local custom, and refusing to work could bring harsh punishment.",
+    "form": "obligatory",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Double-blind testing is obligatory for many rigorous drug trials, so that neither researchers nor participants can unconsciously bias the results of the experiment.",
+    "form": "obligatory",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Hand washing is obligatory for surgeons before an operation, because contaminated hands can carry microbes and cause deadly infections in patients.",
+    "form": "obligatory",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the tragedy, avenging his murdered father feels obligatory to the young prince, and the duty slowly drives him toward violence and ruin.",
+    "form": "obligatory",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, an obligatory toast at the royal banquet forces the shy knight to stand and speak before the entire court.",
+    "form": "obligatory",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In some social circles, a thank-you note after a gift is an obligatory courtesy, and people may judge a person's manners harshly if it never arrives.",
+    "form": "obligatory",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "At schools that require uniforms, wearing the prescribed clothing is obligatory, and supporters argue it reduces social pressure while critics say it limits self-expression.",
+    "form": "obligatory",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "In countries with seat-belt laws, wearing a belt is obligatory for drivers and front-seat passengers, and violations can result in fines.",
+    "form": "obligatory",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Airport security screening is obligatory for passengers entering secure departure areas, and travelers who refuse it may be denied boarding on their flights.",
+    "form": "obligatory",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "ob- (Latin)",
+    "meaning": "toward"
+   },
+   {
+    "part": "ligare (Latin)",
+    "meaning": "to bind"
+   }
+  ],
+  "context": {
+   "text": "The invitation said that formal clothing was ______ at the awards dinner, so guests in jeans were politely asked to change before entering the hall, and no exceptions were made.",
+   "options": [
+    "obligatory",
+    "stylish",
+    "traditional",
+    "impractical"
+   ],
+   "answer": 0,
+   "why": "Guests in jeans had to change, so the missing word means required."
+  }
+ },
+ {
+  "id": "predatory",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "hunting other animals for food, or exploiting others for gain",
+    "synonyms": [
+     "carnivorous",
+     "exploitative",
+     "rapacious"
+    ],
+    "antonyms": [
+     "benign",
+     "protective",
+     "benevolent"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Viking raiders launched predatory expeditions against coastal monasteries, seizing silver and provisions before escaping in swift ships ahead of local defenders.",
+    "form": "predatory",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Some nineteenth-century railroad companies used predatory pricing, temporarily cutting fares to drive rival lines out of business before restoring higher prices.",
+    "form": "predatory",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Gray wolves are predatory carnivores that coordinate in packs to bring down elk and deer across open land.",
+    "form": "predatory",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In parts of the North Pacific, predatory sea otters help protect kelp forests by eating sea urchins that would otherwise consume large amounts of kelp.",
+    "form": "predatory",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the predatory landlord pressures poor tenants into signing unfair leases, knowing they have few other places to live and cannot afford to refuse.",
+    "form": "predatory",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the fable, the predatory fox stalks the henhouse each night, and the old farmer sits awake with a lantern to guard the flock.",
+    "form": "predatory",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Predatory scams often target isolated or elderly people, using false promises of friendship or help to exploit their trust and drain their savings.",
+    "form": "predatory",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The bully's predatory behavior became clear when he repeatedly singled out younger students who were too afraid to report his threats to teachers.",
+    "form": "predatory",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Predatory Burmese pythons have contributed to sharp declines in several Everglades mammal populations, including raccoons and rabbits, and have disrupted the region's food webs.",
+    "form": "predatory",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Predatory home-repair contractors may pressure older homeowners into signing expensive contracts for unneeded work, exploiting their limited ability to judge the repairs.",
+    "form": "predatory",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "praeda (Latin)",
+    "meaning": "booty, prey"
+   },
+   {
+    "part": "-ory",
+    "meaning": "tending to"
+   }
+  ],
+  "context": {
+   "text": "The loan company was accused of ______ practices, such as hiding fees in tiny print and targeting families who were desperate for quick cash and unlikely to repay.",
+   "options": [
+    "wasteful",
+    "predatory",
+    "confusing",
+    "outdated"
+   ],
+   "answer": 1,
+   "why": "The company exploited desperate families, so the missing word means exploiting others for gain."
+  }
+ },
+ {
+  "id": "veritable",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "used to emphasize that a description is fitting, even if figurative",
+    "synonyms": [
+     "genuine",
+     "sheer",
+     "outright"
+    ],
+    "antonyms": [
+     "nominal",
+     "so-called",
+     "supposed"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "When the gold rush brought thousands of newcomers in 1849, San Francisco grew from a small settlement into a veritable boomtown within a few years.",
+    "form": "veritable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In the seventeenth century, Amsterdam's harbor was a veritable forest of masts, crowded with merchant vessels that connected the Dutch Republic to distant trading networks.",
+    "form": "veritable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "After the cloudburst, the dry canyon became a veritable river of mud, sweeping boulders and uprooted trees downstream.",
+    "form": "veritable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "The coral reef is a veritable underwater city, crowded with fish, crabs, and sponges that shelter and feed among its countless crevices.",
+    "form": "veritable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the attic is a veritable museum of forgotten treasures, crowded with old maps, broken clocks, and trunks full of faded dresses.",
+    "form": "veritable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the quiet library becomes a veritable battlefield whenever the rival scholars debate historical manuscripts.",
+    "form": "veritable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "For the family, preparing the holiday meal became a veritable marathon, with hours of cooking, cleaning, and coordinating everyone's arrival.",
+    "form": "veritable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "To the new student, the enormous school seemed a veritable maze, with identical corridors and staircases leading in every direction.",
+    "form": "veritable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The new shopping mall opened as a veritable palace of lights and glass, drawing crowds that waited for hours to enter on the first day.",
+    "form": "veritable",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "During the festival, the town's streets became a veritable sea of cars, with vehicles filling nearly every available space for miles.",
+    "form": "veritable",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "veritas (Latin)",
+    "meaning": "truth"
+   },
+   {
+    "part": "-able",
+    "meaning": "able to be"
+   }
+  ],
+  "context": {
+   "text": "After the storm, the small island looked like a ______ junkyard, with boats, roofs, and furniture scattered across the beach for as far as anyone could see.",
+   "options": [
+    "modest",
+    "valuable",
+    "veritable",
+    "temporary"
+   ],
+   "answer": 2,
+   "why": "The island truly looked like a junkyard, so the missing word means truly deserving the description."
+  }
+ },
+ {
+  "id": "virulent",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "extremely harmful or disease-causing, or full of bitter hostility",
+    "synonyms": [
+     "toxic",
+     "vitriolic",
+     "malignant"
+    ],
+    "antonyms": [
+     "harmless",
+     "mild",
+     "benign"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The Black Death of the fourteenth century was caused by a virulent bacterium that spread through rodent fleas and killed millions across Europe and Asia.",
+    "form": "virulent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "After the Dreyfus Affair divided France in the 1890s, newspapers published virulent articles that attacked opponents with bitter and hateful language.",
+    "form": "virulent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A virulent strain may spread less widely than a milder one, because very sick hosts often cannot travel or meet other people, although the pattern varies by disease.",
+    "form": "virulent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Unlike mild seasonal viruses, a virulent pathogen can multiply rapidly inside host cells, causing severe tissue damage before the immune system can respond.",
+    "form": "virulent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the virulent rivalry between the two families poisons every wedding and funeral in the village, and neither side remembers how it began.",
+    "form": "virulent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the old queen unleashes a virulent speech against the traitors, accusing them of every crime and demanding that they leave the kingdom at dawn.",
+    "form": "virulent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Online comment sections sometimes fill with virulent insults, because strangers feel free to post cruel attacks that they would never say face to face.",
+    "form": "virulent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Sociologists warn that virulent propaganda against a minority group can normalize hatred, making discriminatory laws and even violence seem acceptable to ordinary people.",
+    "form": "virulent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Health officials monitor each new influenza strain for severity, because a highly virulent variant that makes people severely ill can quickly overwhelm hospitals.",
+    "form": "virulent",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "A virulent strain of Fusarium wilt has devastated banana plantations in several regions, and researchers are racing to develop resistant varieties.",
+    "form": "virulent",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "virus (Latin)",
+    "meaning": "poison"
+   },
+   {
+    "part": "-ent",
+    "meaning": "having the quality of"
+   }
+  ],
+  "context": {
+   "text": "The speaker's ______ attack on her opponent, full of insults and bitter accusations, shocked the audience, which had expected a polite debate, and led the moderator to end the debate early.",
+   "options": [
+    "measured",
+    "tentative",
+    "candid",
+    "virulent"
+   ],
+   "answer": 3,
+   "why": "The attack was full of bitter hostility, so the missing word means bitterly hostile."
+  }
+ },
+ {
+  "id": "lethargic",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "sluggish and lacking energy",
+    "synonyms": [
+     "sluggish",
+     "listless",
+     "languid"
+    ],
+    "antonyms": [
+     "energetic",
+     "lively",
+     "vigorous"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "During the winter at Valley Forge in 1777, many soldiers grew lethargic from hunger, illness, and exposure, leaving them with little energy for drills.",
+    "form": "lethargic",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "After the long retreat from Moscow in 1812, many of Napoleon's exhausted soldiers marched in a lethargic daze, too weak to resist the bitter cold.",
+    "form": "lethargic",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "On cold mornings, many ectothermic reptiles remain lethargic because low body temperatures slow their muscles until the sun warms them.",
+    "form": "lethargic",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A person with significantly low blood sugar may become lethargic or confused, because the brain depends on a steady supply of glucose for energy.",
+    "form": "lethargic",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the lethargic king spends his days lying on a couch, ignoring letters from his generals while enemy armies move closer.",
+    "form": "lethargic",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the lethargic cat sleeps through every thunderstorm, and the children laugh that it would even ignore a parade of mice.",
+    "form": "lethargic",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Teenagers who regularly get too little sleep may feel lethargic in morning classes, finding it difficult to concentrate or stay alert.",
+    "form": "lethargic",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Researchers on workplace stress report that employees with heavy, unrelenting workloads often become lethargic, moving slowly and losing interest in tasks they once enjoyed.",
+    "form": "lethargic",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "After a long flight across several time zones, many travelers feel lethargic the next day, because their body clocks are still set to a different hour.",
+    "form": "lethargic",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Public health officials noted that residents in heat-wave zones became noticeably lethargic, prompting cities to open air-conditioned cooling centers.",
+    "form": "lethargic",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "lethe (Greek)",
+    "meaning": "forgetfulness"
+   },
+   {
+    "part": "argos (Greek)",
+    "meaning": "idle, inactive"
+   }
+  ],
+  "context": {
+   "text": "After the heavy lunch and a warm afternoon in the sun, the students were so ______ that the teacher struggled to keep anyone awake during the long history lesson.",
+   "options": [
+    "restless",
+    "lethargic",
+    "studious",
+    "nostalgic"
+   ],
+   "answer": 1,
+   "why": "The students could barely stay awake, so the missing word means lacking energy."
+  }
+ },
+ {
+  "id": "illusory",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "giving a false impression of being real or attainable",
+    "synonyms": [
+     "deceptive",
+     "unreal",
+     "misleading"
+    ],
+    "antonyms": [
+     "authentic",
+     "substantial",
+     "factual"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "After the Munich Agreement of 1938, the hope that concessions would secure lasting peace proved illusory when Germany occupied the remaining Czech lands in March 1939.",
+    "form": "illusory",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "For some investors in 1929, paper wealth proved illusory when falling stock prices wiped out gains that had existed only on paper.",
+    "form": "illusory",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A mirage creates an illusory pool of water on a hot road when light bends through layers of air at different temperatures and densities.",
+    "form": "illusory",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "The apparent motion in a film is illusory: a rapid sequence of still images creates the perception of continuous movement on the screen.",
+    "form": "illusory",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the hero's dream of a quiet life in the village proves illusory, as secrets from his past arrive one by one at his door.",
+    "form": "illusory",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, the villain's illusory charm deceives the townspeople until his forged financial ledgers are discovered.",
+    "form": "illusory",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "The belief that choosing particular lottery numbers improves one's odds is illusory, because every valid combination has the same probability of being drawn.",
+    "form": "illusory",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The impression that everyone else is happier can be illusory, since people often share selected moments rather than the full range of their experiences.",
+    "form": "illusory",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The startup's apparent profits proved illusory when auditors discovered that several reported sales had never occurred.",
+    "form": "illusory",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The levee's sense of security proved illusory when engineers discovered internal cracks that had weakened the structure for years.",
+    "form": "illusory",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "upon, at"
+   },
+   {
+    "part": "ludere (Latin)",
+    "meaning": "to play, mock"
+   }
+  ],
+  "context": {
+   "text": "The bank statement showed a large balance, but the windfall was ______, since it stemmed from a clerical error that the bank soon reversed, leaving the account almost empty again.",
+   "options": [
+    "abundant",
+    "permanent",
+    "illusory",
+    "stolen"
+   ],
+   "answer": 2,
+   "why": "The wealth was not truly theirs, so the missing word means not real."
+  }
+ }
+]
