@@ -1,0 +1,1046 @@
+[
+ {
+  "id": "zealous",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "intensely eager to promote a cause, sometimes to an extreme degree",
+    "synonyms": [
+     "crusading",
+     "fanatical",
+     "driven",
+     "single-minded"
+    ],
+    "antonyms": [
+     "apathetic",
+     "indifferent",
+     "halfhearted"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "During the Reformation, zealous iconoclasts smashed statues and stained-glass windows in many churches, convinced that religious images encouraged the worship of idols.",
+    "form": "zealous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "During the Salem witch trials of 1692, zealous townspeople accused neighbors of witchcraft on flimsy evidence, fueling a panic in which nineteen people were hanged.",
+    "form": "zealous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A zealous lab assistant might label every bottle twice and scold coworkers over tiny spills, enforcing safety rules far more strictly than any supervisor asked.",
+    "form": "zealous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Joseph Lister was a zealous promoter of antiseptic surgery, spraying carbolic acid in operating rooms and urging skeptical surgeons to clean their instruments and wounds.",
+    "form": "zealous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "The zealous young missionary in the novel travels to a remote village, determined to change every local custom whether or not the villagers want her help.",
+    "form": "zealous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the comic play, a zealous new sheriff arrests half the town during his first week, including the mayor for crossing the street in the wrong place.",
+    "form": "zealous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "New members of a club are sometimes especially zealous, following every rule and attending every event to prove that they truly belong.",
+    "form": "zealous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "People who take up a new diet or hobby can grow so zealous that they lecture friends constantly, pressuring everyone around them to adopt the same habits.",
+    "form": "zealous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Zealous inspectors ticketed nearly every car on the block during the first week of the new parking rules, even cars parked only seconds past the limit.",
+    "form": "Zealous",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Some parents grow so zealous about their children's sports that they shout at referees, leading many youth leagues to post rules about sideline behavior.",
+    "form": "zealous",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "zēlos (Greek)",
+    "meaning": "eager rivalry, zeal"
+   },
+   {
+    "part": "zelosus (Medieval Latin)",
+    "meaning": "full of zeal"
+   }
+  ],
+  "context": {
+   "text": "The new hall monitor took his job seriously, perhaps too seriously. Within a week he had written up forty students, including one for walking slightly too fast and another for whispering a greeting in the hallway. Teachers finally asked him to tone down his ______ enforcement of the rules.",
+   "options": [
+    "consistent",
+    "official",
+    "zealous",
+    "polite"
+   ],
+   "answer": 2,
+   "why": "Writing up forty students for tiny things and being asked to tone it down show eagerness pushed to an extreme degree."
+  }
+ },
+ {
+  "id": "anomalous",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "different from what is normal, usual, or expected",
+    "synonyms": [
+     "abnormal",
+     "irregular",
+     "unusual",
+     "atypical"
+    ],
+    "antonyms": [
+     "normal",
+     "typical",
+     "regular"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Among early archaeological sites in North America, L'Anse aux Meadows is anomalous: it is the only confirmed Norse settlement, built nearly five centuries before Columbus.",
+    "form": "anomalous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In 1816, often called the \"Year Without a Summer,\" anomalous snowstorms struck New England in June after a massive volcanic eruption in Indonesia the year before.",
+    "form": "anomalous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Mercury's orbit showed an anomalous precession, a slow turning of its closest point to the Sun that Newton's laws could not fully explain until Einstein's general relativity.",
+    "form": "anomalous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "When a weather station records an anomalous reading, such as a summer temperature far below every nearby station, scientists first check whether the instrument is broken.",
+    "form": "anomalous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In one Sherlock Holmes story, the detective seizes on an anomalous detail: a guard dog that should have barked during the night but stayed silent.",
+    "form": "anomalous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the poem, a single anomalous line breaks the steady rhyme, startling readers at the very moment the speaker learns of her brother's death.",
+    "form": "anomalous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Economists treat a single anomalous month of sales with caution, since one strange result may come from a holiday or a storm rather than a lasting trend.",
+    "form": "anomalous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Survey researchers often recheck anomalous answers, such as a person claiming to sleep twenty hours a day, before including them in the final results.",
+    "form": "anomalous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Banks may freeze a card after spotting anomalous purchases, such as a sudden string of expensive orders from a country the customer has never visited.",
+    "form": "anomalous",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Forecasters called the November heat wave anomalous, noting that afternoon temperatures in the city matched those usually recorded in midsummer.",
+    "form": "anomalous",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "anōmalos (Greek)",
+    "meaning": "uneven, irregular"
+   },
+   {
+    "part": "an- + homalos (Greek)",
+    "meaning": "not + even, level"
+   }
+  ],
+  "context": {
+   "text": "For ten years, the lake's water temperature had risen and fallen in the same gentle yearly pattern. So when a sensor reported a jump of twelve degrees in a single hour, the researchers flagged the reading as ______ and sent a technician to inspect the equipment.",
+   "options": [
+    "anomalous",
+    "seasonal",
+    "official",
+    "accurate"
+   ],
+   "answer": 0,
+   "why": "The reading broke a ten-year pattern so sharply that the team doubted it, so it was far from normal or expected."
+  }
+ },
+ {
+  "id": "fragmentary",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "existing only in small, broken, or incomplete pieces",
+    "synonyms": [
+     "incomplete",
+     "partial",
+     "piecemeal",
+     "scattered"
+    ],
+    "antonyms": [
+     "complete",
+     "whole",
+     "intact"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Our knowledge of the Greek poet Sappho is fragmentary, since most of her work survives only as scattered lines on torn papyrus or in quotations by later writers.",
+    "form": "fragmentary",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Evidence of what happened to the lost Roanoke colony is fragmentary, leaving historians with little more than the carved word CROATOAN and a few secondhand reports.",
+    "form": "fragmentary",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Because dinosaur skeletons are often fragmentary, paleontologists may reconstruct a whole animal from a few bones by comparing them with more complete relatives.",
+    "form": "fragmentary",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Early maps of the ocean floor were fragmentary, built from scattered depth soundings until sonar allowed scientists to chart large areas in detail.",
+    "form": "fragmentary",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "The narrator's memories of the fire are fragmentary: a red glow, a broken window, and her father's voice calling from somewhere in the smoke.",
+    "form": "fragmentary",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, the heroine pieces together a family secret from fragmentary letters, many torn or water-stained, that were hidden in the attic for decades.",
+    "form": "fragmentary",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Data on informal work is often fragmentary, because street vendors and day laborers rarely appear in official records or government surveys.",
+    "form": "fragmentary",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Witnesses to a sudden accident often give fragmentary accounts, each remembering only a few details such as a color, a sound, or part of a license plate.",
+    "form": "fragmentary",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Early reports after the earthquake were fragmentary, with officials receiving only scattered calls from towns whose phone lines and roads had been cut.",
+    "form": "fragmentary",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Because the old school's paper files are fragmentary, staff are scanning every surviving page before more of them crumble or go missing.",
+    "form": "fragmentary",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "fragmentum (Latin)",
+    "meaning": "a piece broken off"
+   },
+   {
+    "part": "frangere (Latin)",
+    "meaning": "to break"
+   }
+  ],
+  "context": {
+   "text": "Archaeologists hoped the clay tablet would explain the ancient city's laws, but only one corner of it survived the fire. With just a few lines still readable, the team could offer only a ______ picture of how justice worked there.",
+   "options": [
+    "consistent",
+    "official",
+    "biased",
+    "fragmentary"
+   ],
+   "answer": 3,
+   "why": "Only one corner and a few readable lines survived, so the picture the team could give was broken and incomplete."
+  }
+ },
+ {
+  "id": "defiant",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "boldly refusing to obey or give in to authority or pressure",
+    "synonyms": [
+     "rebellious",
+     "disobedient",
+     "resistant",
+     "insubordinate"
+    ],
+    "antonyms": [
+     "obedient",
+     "compliant",
+     "submissive"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "In 1955, Rosa Parks remained defiant when a Montgomery bus driver ordered her to give up her seat, and her arrest sparked a citywide bus boycott.",
+    "form": "defiant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Defiant colonists dumped chests of taxed tea into Boston Harbor in 1773, openly rejecting Parliament's claim that it could tax them without representation.",
+    "form": "Defiant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Ignaz Semmelweis remained defiant when senior doctors rejected his claim that handwashing saved mothers' lives, writing angry open letters to critics who refused to change.",
+    "form": "defiant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Galileo was defiant in 1632, publishing a book that clearly favored a sun-centered universe despite an earlier church warning not to defend the idea.",
+    "form": "defiant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "When the king commands her to leave her brother unburied, Antigone stays defiant, insisting that the laws of the gods matter more than any ruler's order.",
+    "form": "defiant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "The defiant orphan in the novel refuses to apologize to her cruel aunt, declaring that she will never again pretend to love the woman who mistreats her.",
+    "form": "defiant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Teenagers who feel constantly controlled may become more defiant, breaking rules partly to show that they can make their own decisions.",
+    "form": "defiant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "During long strikes, workers may stay defiant for months, refusing to return to their jobs even when employers threaten to hire permanent replacements.",
+    "form": "defiant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The defiant restaurant owner kept her patio open after the city ordered it closed, arguing that the rule was unfair to small businesses.",
+    "form": "defiant",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Despite official warnings, a few defiant residents refused to evacuate the coastal town, insisting they would ride out the hurricane at home.",
+    "form": "defiant",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "defier (Old French)",
+    "meaning": "to challenge; to renounce loyalty"
+   },
+   {
+    "part": "disfidare (Vulgar Latin)",
+    "meaning": "to renounce one's faith or loyalty"
+   }
+  ],
+  "context": {
+   "text": "When the principal announced that phones would be banned at lunch, most students grumbled but obeyed. Jonah, however, set his phone on the table in plain view and calmly kept texting, even as a teacher walked toward him. His ______ attitude soon earned him a meeting with the principal.",
+   "options": [
+    "hesitant",
+    "defiant",
+    "indifferent",
+    "forgetful"
+   ],
+   "answer": 1,
+   "why": "Jonah openly kept using his phone in front of a teacher after the ban, which shows bold refusal to obey."
+  }
+ },
+ {
+  "id": "heterogeneous",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "made up of parts or members that are very different from one another",
+    "synonyms": [
+     "diverse",
+     "varied",
+     "mixed",
+     "assorted"
+    ],
+    "antonyms": [
+     "homogeneous",
+     "uniform"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The Ottoman Empire ruled a heterogeneous population of Turks, Arabs, Greeks, Armenians, and many others, each with its own language and religious traditions.",
+    "form": "heterogeneous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The Continental Army was a heterogeneous force, mixing farmers, merchants, free Black soldiers, and European officers who sometimes spoke little English.",
+    "form": "heterogeneous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Granite is a heterogeneous rock, made of visibly different minerals such as pink feldspar, glassy quartz, and dark flecks of mica.",
+    "form": "heterogeneous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A tropical rainforest is a heterogeneous habitat, where a small patch of forest can hold many different tree species, each supporting its own insects and birds.",
+    "form": "heterogeneous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "The novel follows a heterogeneous group of travelers, from a wealthy banker to a runaway sailor, who are stranded together at a remote mountain inn.",
+    "form": "heterogeneous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Chaucer's pilgrims form a heterogeneous company, including a knight, a miller, a nun, and a cook, each telling a very different kind of tale.",
+    "form": "heterogeneous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Large cities tend to be more heterogeneous than small towns, bringing together people of many backgrounds, incomes, languages, and religions.",
+    "form": "heterogeneous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Teachers in heterogeneous classrooms must plan for students with very different skill levels, from beginners to those already working well ahead.",
+    "form": "heterogeneous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The new city council is a heterogeneous group, including a nurse, a retired firefighter, a software engineer, and a college student.",
+    "form": "heterogeneous",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Hospitals serving heterogeneous communities often provide interpreters in many languages so that every patient can understand a doctor's instructions.",
+    "form": "heterogeneous",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "heterogenēs (Greek)",
+    "meaning": "of different kinds"
+   },
+   {
+    "part": "heteros (Greek)",
+    "meaning": "other, different"
+   },
+   {
+    "part": "genos (Greek)",
+    "meaning": "kind, type"
+   }
+  ],
+  "context": {
+   "text": "The new book club surprised its founder. She had expected a few retired teachers like herself, but the first meeting drew a high school junior, a truck driver, two nurses, and a chef from Peru. The group's ______ makeup led to lively debates about every book.",
+   "options": [
+    "cooperative",
+    "hierarchical",
+    "heterogeneous",
+    "temporary"
+   ],
+   "answer": 2,
+   "why": "The members came from very different ages, jobs, and backgrounds, so the group was made of very different parts."
+  }
+ },
+ {
+  "id": "ardent",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "feeling or showing warm, deep passion, love, or admiration",
+    "synonyms": [
+     "passionate",
+     "devoted",
+     "affectionate",
+     "adoring"
+    ],
+    "antonyms": [
+     "apathetic",
+     "indifferent",
+     "lukewarm"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Thomas Jefferson had an ardent love of architecture, spending some forty years designing, tearing down, and rebuilding parts of his hilltop home at Monticello.",
+    "form": "ardent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Abraham Lincoln was an ardent admirer of Shakespeare, reading the plays so often that he could recite long passages from memory.",
+    "form": "ardent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "John James Audubon had an ardent fascination with American birds, spending decades traveling through forests and swamps to study and paint hundreds of species.",
+    "form": "ardent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "As an ardent admirer of Yosemite's granite cliffs and alpine meadows, John Muir filled notebooks with glowing descriptions of the valley's plants and glaciers.",
+    "form": "ardent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the ardent young violinist practices in the attic for hours, pouring her love of music into every melody she plays.",
+    "form": "ardent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Romeo is an ardent suitor, falling so passionately for Juliet that he forgets his heartbreak over Rosaline within a single night.",
+    "form": "ardent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Societies devoted to classic authors such as Jane Austen show how ardent readers can build lasting communities around their shared affection for a writer's books.",
+    "form": "ardent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Immigrant families often remain ardent lovers of their homeland's music and food, warmly passing those traditions on to children born in a new country.",
+    "form": "ardent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Ardent admirers of the neighborhood cinema raised funds to save its historic screen, sharing fond memories of films they had watched there for decades.",
+    "form": "Ardent",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "An ardent gardener, the retired teacher speaks of the tomatoes in her community plot as fondly as old friends, and neighbors often stop just to hear her.",
+    "form": "ardent",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "ardens (Latin)",
+    "meaning": "burning, glowing"
+   },
+   {
+    "part": "ardere (Latin)",
+    "meaning": "to burn"
+   }
+  ],
+  "context": {
+   "text": "Unlike most visitors, who hurried past the museum's quiet landscape gallery, Priya returned every Sunday, sketching the brushwork and speaking with unmistakable warmth about the painter's use of light. She was the artist's most ______ admirer.",
+   "options": [
+    "ardent",
+    "recent",
+    "famous",
+    "critical"
+   ],
+   "answer": 0,
+   "why": "Returning every week, studying the brushwork, and speaking about the painter with warmth show deep, loving admiration."
+  }
+ },
+ {
+  "id": "paradoxical",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "seeming to contradict itself or common sense, yet possibly true",
+    "synonyms": [
+     "contradictory",
+     "puzzling",
+     "self-contradictory"
+    ],
+    "antonyms": []
+   }
+  ],
+  "examples": [
+   {
+    "text": "It seems paradoxical that the Black Death, which killed a huge share of Europe's people, left many surviving peasants better off, since scarce workers could demand higher wages.",
+    "form": "paradoxical",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Victorian Britain presents a paradoxical picture, with dazzling new railways and factories standing beside crowded slums where many workers lived in deep poverty.",
+    "form": "paradoxical",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Light behaves in a paradoxical way, acting like a wave in some experiments and like a stream of particles in others.",
+    "form": "paradoxical",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "It may sound paradoxical, but adding a new road to a crowded network can sometimes make overall traffic slower, an effect that engineers have studied for decades.",
+    "form": "paradoxical",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Hamlet's line \"I must be cruel only to be kind\" is paradoxical, since he claims that harsh words to his mother can be a form of love.",
+    "form": "paradoxical",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "The hero of the novel is paradoxical: a timid clerk by day who becomes the boldest rebel in the city once night falls.",
+    "form": "paradoxical",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Economists describe a paradoxical way that saving can hurt an economy: when everyone cuts spending at once, businesses suffer and incomes fall.",
+    "form": "paradoxical",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "It seems paradoxical that people can feel lonely in crowded cities, surrounded by millions of neighbors yet knowing few of them by name.",
+    "form": "paradoxical",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A town might see a paradoxical result if a new parking garage drew so many extra drivers downtown that open spaces became even harder to find.",
+    "form": "paradoxical",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Doctors warn of the paradoxical effect of overusing pain relievers for headaches, which can sometimes trigger even more frequent headaches.",
+    "form": "paradoxical",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "paradoxos (Greek)",
+    "meaning": "contrary to expectation"
+   },
+   {
+    "part": "para- + doxa (Greek)",
+    "meaning": "beyond, contrary to + opinion, belief"
+   }
+  ],
+  "context": {
+   "text": "The coach's advice puzzled the young swimmers. To swim faster in the race, she said, they should stop fighting the water and try to relax their arms and shoulders. The idea seemed ______ at first, yet their times improved once they followed it.",
+   "options": [
+    "generous",
+    "outdated",
+    "dangerous",
+    "paradoxical"
+   ],
+   "answer": 3,
+   "why": "Relaxing in order to go faster seemed to contradict common sense, yet it turned out to be true."
+  }
+ },
+ {
+  "id": "analogous",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "similar in some important way, so that a useful comparison can be made",
+    "synonyms": [
+     "similar",
+     "comparable",
+     "parallel",
+     "akin"
+    ],
+    "antonyms": [
+     "dissimilar",
+     "unlike",
+     "different"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The Erie Canal was analogous to later railroads in one important way: both cut shipping costs and drew settlers and trade toward the West.",
+    "form": "analogous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The printing press of the 1400s played a role analogous to that of the internet today, making information far cheaper and faster to share.",
+    "form": "analogous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A bird's wing and an insect's wing are analogous structures, serving the same purpose of flight even though they evolved separately.",
+    "form": "analogous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "The heart works in a way analogous to a pump, pushing blood through the body's vessels much as a pump moves water through pipes.",
+    "form": "analogous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "The storm in the novel is analogous to the family's growing quarrel, darkening and gathering strength in each chapter until both finally break.",
+    "form": "analogous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In Aesop's fable, the fox who flatters the crow out of her cheese behaves in a way analogous to a con artist charming a victim.",
+    "form": "analogous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Some people treat a household budget as analogous to a government budget, though economists point out important differences between the two.",
+    "form": "analogous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Learning a second language as an adult is in some ways analogous to learning a musical instrument, since both require daily practice and patience.",
+    "form": "analogous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Some commentators see today's debates over AI and copyright as analogous to early fights over online music sharing, when laws struggled to keep up with new technology.",
+    "form": "analogous",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Some lawmakers argue that online platforms are analogous to newspapers and should follow similar rules, while others see the two as fundamentally different.",
+    "form": "analogous",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "analogos (Greek)",
+    "meaning": "proportionate, corresponding"
+   },
+   {
+    "part": "ana- + logos (Greek)",
+    "meaning": "according to + ratio, reason"
+   }
+  ],
+  "context": {
+   "text": "Teachers often explain the cell by comparing it to a factory: the nucleus gives instructions like a manager's office, and the mitochondria supply energy like a power plant. In this comparison, each part of the cell plays a role ______ to a part of the factory.",
+   "options": [
+    "identical",
+    "analogous",
+    "superior",
+    "unknown"
+   ],
+   "answer": 1,
+   "why": "Each cell part is matched with a factory part that does a similar job, so their roles are comparable."
+  }
+ },
+ {
+  "id": "superficial",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "concerned only with obvious or surface things; not thorough or deep",
+    "synonyms": [
+     "shallow",
+     "cursory",
+     "hasty",
+     "sketchy"
+    ],
+    "antonyms": [
+     "thorough",
+     "profound",
+     "deep"
+    ]
+   },
+   {
+    "pos": "adj",
+    "def": "located on or near the surface, not going deep",
+    "synonyms": [
+     "surface",
+     "external",
+     "minor"
+    ],
+    "antonyms": [
+     "deep"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "A superficial reading of the Emancipation Proclamation suggests that it freed all enslaved people, but it applied only to areas in rebellion against the Union.",
+    "form": "superficial",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Some early European visitors formed superficial impressions of Japan, describing its clothing and temples while understanding little of its language or beliefs.",
+    "form": "superficial",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A superficial burn affects only the outer layer of skin, causing redness and pain but usually healing within about a week without scarring.",
+    "form": "superficial",
+    "sense": 1,
+    "field": "Science"
+   },
+   {
+    "text": "Doctors may close a superficial cut with a simple adhesive strip, while a deep wound that reaches muscle often needs stitches.",
+    "form": "superficial",
+    "sense": 1,
+    "field": "Science"
+   },
+   {
+    "text": "The heroine soon realizes that her charming suitor is superficial, caring only about fine clothes and fashionable parties and never asking about her thoughts.",
+    "form": "superficial",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Critics who dismissed the novel as a superficial love story missed its sharp commentary on money, class, and the limited choices open to women.",
+    "form": "superficial",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "First impressions are often superficial, based on a person's clothing or voice rather than on character, skills, or values.",
+    "form": "superficial",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A superficial count of online friends may reveal little about how supported a person actually feels in daily life.",
+    "form": "superficial",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "After the storm, inspectors found that most homes on the street had only superficial damage, such as torn shingles and broken gutters.",
+    "form": "superficial",
+    "sense": 1,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Viewers complained that the televised debate stayed superficial, with candidates trading slogans instead of explaining how they would pay for their plans.",
+    "form": "superficial",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "superficialis (Late Latin)",
+    "meaning": "of the surface"
+   },
+   {
+    "part": "superficies (Latin)",
+    "meaning": "surface"
+   },
+   {
+    "part": "super- + facies (Latin)",
+    "meaning": "above + face, form"
+   }
+  ],
+  "context": {
+   "text": "Mr. Lee returned the essay with a note. Maya had listed every event in the novel correctly, but she never explained why any of them mattered or what they revealed about the characters. Her analysis, he wrote, was ______.",
+   "options": [
+    "superficial",
+    "inaccurate",
+    "lengthy",
+    "original"
+   ],
+   "answer": 0,
+   "why": "Maya covered events correctly but never explained their meaning, so her analysis noticed only obvious things and lacked depth."
+  }
+ },
+ {
+  "id": "contemptuous",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "showing that you think someone or something is worthless or beneath you",
+    "synonyms": [
+     "scornful",
+     "disdainful",
+     "sneering",
+     "dismissive"
+    ],
+    "antonyms": [
+     "respectful",
+     "admiring",
+     "reverent"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Some British officers were openly contemptuous of colonial militias early in the Revolution, sneering at farmers who lacked uniforms and formal training.",
+    "form": "contemptuous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Critics at the first Impressionist exhibition in 1874 were often contemptuous, mocking the loose brushstrokes as unfinished sketches unworthy of serious art.",
+    "form": "contemptuous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Some scientists were contemptuous of Alfred Wegener's idea of drifting continents, dismissing it as fantasy until evidence from the seafloor emerged decades later.",
+    "form": "contemptuous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Before 1803, many scientists were contemptuous of reports that stones fell from the sky, until a shower of meteorites in France convinced the skeptics.",
+    "form": "contemptuous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the proud duchess gives the young governess a contemptuous glance, as if the girl were a stain on the carpet.",
+    "form": "contemptuous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Mr. Darcy's early remarks at the country dance are contemptuous, dismissing Elizabeth as merely tolerable and not handsome enough to tempt him.",
+    "form": "contemptuous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Psychologists who study marriage consider contemptuous behavior, such as eye-rolling and mockery, an especially damaging sign in a relationship.",
+    "form": "contemptuous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A manager who is contemptuous of employees, mocking their ideas in meetings, can quickly drain a team's willingness to speak up.",
+    "form": "contemptuous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Fans booed the referee's contemptuous response as he dismissed the coach's complaint without even turning to listen.",
+    "form": "contemptuous",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Residents were angered by the company's contemptuous reply to their complaints about the factory's smoke, which called their concerns \"silly and uninformed.\"",
+    "form": "contemptuous",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "contemptus (Latin)",
+    "meaning": "scorn"
+   },
+   {
+    "part": "contemnere (Latin)",
+    "meaning": "to scorn, despise"
+   }
+  ],
+  "context": {
+   "text": "When the young chef proposed adding a spicy dish to the menu, the restaurant's owner laughed, rolled her eyes, and said that nobody would ever pay for food cooked by a beginner. Her ______ response left the chef embarrassed in front of the entire kitchen staff.",
+   "options": [
+    "cautious",
+    "doubtful",
+    "contemptuous",
+    "confused"
+   ],
+   "answer": 2,
+   "why": "Laughing, rolling her eyes, and belittling the chef as a beginner show that the owner treated the idea as worthless."
+  }
+ }
+]
