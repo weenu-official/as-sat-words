@@ -44557,15 +44557,107 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to express deep sorrow or regret about something",
+     "synonyms": [
+      "mourn",
+      "grieve",
+      "bewail"
+     ],
+     "antonyms": [
+      "celebrate",
+      "rejoice"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After the Great War began in 1914, many writers lamented the end of a peaceful Europe, which they felt had vanished almost overnight.",
+     "form": "lamented",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Roman poet Ovid, sent into exile on the Black Sea in 8 CE, lamented in his poems that he would never see Rome again.",
+     "form": "lamented",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists lamented the 1993 cancellation of the Superconducting Super Collider in Texas, which was designed to be the largest and highest-energy particle accelerator in the world.",
+     "form": "lamented",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Conservation biologists lament the rapid loss of coral reefs, which warming oceans and pollution have damaged across much of the world.",
+     "form": "lament",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the poem, the old shepherd laments the lost days of his youth, when the hills rang with the songs of harvest.",
+     "form": "laments",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the widow laments her husband's absence each evening, setting two cups on the table out of habit.",
+     "form": "laments",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that older generations often lament changes in youth culture, even though their own parents once said the same things about them.",
+     "form": "lament",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists lament that many families cannot save for emergencies because wages have not kept pace with rent and food prices.",
+     "form": "lament",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Local shop owners lamented the closing of the town's only bookstore, saying that it had been a gathering place for decades.",
+     "form": "lamented",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Fans lamented the sudden cancellation of the television series, flooding social media with messages asking the network to bring it back.",
+     "form": "lamented",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1048,
     "zipf": 3.25,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "lamentari (Latin)",
+     "meaning": "to wail, weep"
+    }
+   ],
+   "context": {
+    "text": "The old fisherman stood on the empty dock and ______ the days when the harbor was crowded with boats, sighing that nothing would ever be the same again.",
+    "options": [
+     "lamented",
+     "announced",
+     "imagined",
+     "forgot"
+    ],
+    "answer": 0,
+    "why": "He sighs sadly about the lost past, so the missing word means expressed deep sorrow about something."
    }
   },
   {
@@ -44578,15 +44670,111 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a story or picture whose characters and events stand for deeper ideas",
+     "synonyms": [
+      "parable",
+      "fable",
+      "symbolic story"
+     ],
+     "antonyms": [
+      "reality",
+      "plain statement"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the American Revolution, political cartoons often showed Britain as a mother and the colonies as a rebellious child, an allegory that made the conflict feel like a family quarrel.",
+     "form": "allegory",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Dutch painters in the 1600s often painted tables of wilting flowers and skulls as an allegory of how short human life is.",
+     "form": "allegory",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "To explain how white blood cells fight infection, a science writer might create an allegory in which tiny castle guards defend a walled city from invaders.",
+     "form": "allegory",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In a well-known ecology allegory, passengers keep prying rivets from an airplane wing until it fails, showing how losing too many species can collapse an ecosystem.",
+     "form": "allegory",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "George Orwell's Animal Farm, published in 1945, is an allegory of the Russian Revolution and the rise of Stalin, told through farm animals.",
+     "form": "allegory",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "John Bunyan's The Pilgrim's Progress is an allegory in which a traveler named Christian journeys toward heaven, meeting figures such as Faithful and Hopeful.",
+     "form": "allegory",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists sometimes read the story of the emperor's new clothes as an allegory about conformity, showing how people stay silent when everyone else pretends.",
+     "form": "allegory",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists often use the story of a shared pasture as an allegory for how people overuse resources that nobody owns.",
+     "form": "allegory",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics called the new film an allegory for modern fears about technology, since its robot villains seemed to stand for artificial intelligence.",
+     "form": "allegory",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Reviewers described the animated series as an allegory of climate change, since its rival kingdoms fight over the last fertile land and stand for nations disputing resources.",
+     "form": "allegory",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1086,
     "zipf": 3.07,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "allos (Greek)",
+     "meaning": "other"
+    },
+    {
+     "part": "agoreuein (Greek)",
+     "meaning": "to speak publicly"
+    }
+   ],
+   "context": {
+    "text": "The book seems to be about a village of rabbits, but the teacher explained that it is really a political ______, in which each rabbit stands for a real leader.",
+    "options": [
+     "biography",
+     "allegory",
+     "survey",
+     "manifesto"
+    ],
+    "answer": 1,
+    "why": "Each rabbit stands for a real leader, so the missing word means a story whose characters stand for deeper ideas."
    }
   },
   {
@@ -44599,15 +44787,111 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the act of coming together or becoming more alike from different starting points",
+     "synonyms": [
+      "meeting",
+      "merging",
+      "union"
+     ],
+     "antonyms": [
+      "divergence",
+      "separation"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The convergence of three rivers at Pittsburgh made the site valuable to both the French and the British in the 1750s.",
+     "form": "convergence",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The convergence of caravan routes at Samarkand helped make it a rich trading city in Central Asia.",
+     "form": "convergence",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Oceanographers study the convergence of warm and cold currents off Newfoundland, a region whose nutrient-rich waters support productive fishing grounds.",
+     "form": "convergence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists call it convergence when unrelated animals, such as sharks and dolphins, develop similar body shapes because they face similar challenges in water.",
+     "form": "convergence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the convergence of the hero's three separate journeys at the castle gate brings long-lost friends face to face.",
+     "form": "convergence",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the convergence of two feuding families at the wedding feast fills the hall with tension.",
+     "form": "convergence",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists point to the convergence of cultures in port cities, where sailors, merchants, and settlers from many lands share foods and languages.",
+     "form": "convergence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Political scientists describe the convergence of the two major parties on certain issues, when their positions grow closer over time.",
+     "form": "convergence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Experts credit the convergence of cheaper batteries, faster charging, and new government rules with the rapid rise of electric cars.",
+     "form": "convergence",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "At the summit, a convergence of interests among neighboring countries made a shared water agreement possible.",
+     "form": "convergence",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 436,
     "zipf": 3.46,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "con- (Latin)",
+     "meaning": "together"
+    },
+    {
+     "part": "vergere (Latin)",
+     "meaning": "to bend, turn"
+    }
+   ],
+   "context": {
+    "text": "Where the two rivers meet, the ______ of their waters creates a much wider channel, and a small trading town was built at that exact spot many centuries ago.",
+    "options": [
+     "depth",
+     "source",
+     "convergence",
+     "temperature"
+    ],
+    "answer": 2,
+    "why": "Two rivers come together at one spot, so the missing word means the act of coming together."
    }
   },
   {
@@ -44620,15 +44904,111 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "an oversimplified, fixed idea about a whole group of people",
+     "synonyms": [
+      "caricature",
+      "generalization",
+      "preconception"
+     ],
+     "antonyms": [
+      "individuality",
+      "nuance"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In the 1800s, newspapers often printed a harsh stereotype of Irish immigrants as lazy and violent, which made it harder for them to find work.",
+     "form": "stereotype",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Posters during World War II sometimes relied on a stereotype of enemy soldiers, showing them with cartoon faces rather than as real people.",
+     "form": "stereotype",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medical researchers warn that the stereotype of heart disease as an illness of older men has delayed diagnosis and treatment for many women.",
+     "form": "stereotype",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Human geneticists point out that the stereotype of sharply distinct biological races ignores the fact that humans share more than ninety-nine percent of their DNA.",
+     "form": "stereotype",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the author breaks a stereotype by making the quiet librarian the bravest character in the story.",
+     "form": "stereotype",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The play begins with a stereotype of the greedy merchant, but later scenes reveal him to be a generous and complicated man.",
+     "form": "stereotype",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Psychologists find that a stereotype can shape how people act, since students who expect to be judged by one may feel nervous and perform worse.",
+     "form": "stereotype",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists note that a stereotype about a group often survives because people notice cases that fit it and forget the many that do not.",
+     "form": "stereotype",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The advertisement was criticized for repeating a stereotype that women cannot understand technology, and the company later removed it.",
+     "form": "stereotype",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Lawmakers debated new hiring rules after a report showed that a stereotype about older workers being unable to adapt kept qualified applicants from interviews.",
+     "form": "stereotype",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 491,
     "zipf": 3.43,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "stereos (Greek)",
+     "meaning": "solid, firm"
+    },
+    {
+     "part": "typos (Greek)",
+     "meaning": "mark, impression"
+    }
+   ],
+   "context": {
+    "text": "Assuming that every teenager is lazy is a ______: it ignores the many who work hard and treats a huge group of people as if all its members were the same.",
+    "options": [
+     "habit",
+     "discovery",
+     "tradition",
+     "stereotype"
+    ],
+    "answer": 3,
+    "why": "It treats a whole group as identical, so the missing word means an oversimplified fixed idea about a group."
    }
   },
   {
@@ -44641,15 +45021,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "able to be noticed or recognized, often only with some effort",
+     "synonyms": [
+      "noticeable",
+      "detectable",
+      "perceptible"
+     ],
+     "antonyms": [
+      "invisible",
+      "imperceptible"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In the first photograph, taken by Nicéphore Niépce in the 1820s, only dim outlines of rooftops were discernible, since the exposure lasted for hours.",
+     "form": "discernible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "By 1900, a clear shift from farms to factories was discernible in census records, as more Americans lived in cities than in earlier decades.",
+     "form": "discernible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Through a good telescope, Saturn's rings become discernible as separate bands, with a dark gap called the Cassini Division between two of them.",
+     "form": "discernible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A faint signal from the distant star was barely discernible among the background noise, so astronomers needed hours of data to confirm it.",
+     "form": "discernible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, a faint smile is discernible on the stranger's face, though he says nothing and keeps his eyes on the road.",
+     "form": "discernible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the poem, no path is discernible through the snow, yet the traveler walks on, guided only by the sound of distant bells.",
+     "form": "discernible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Researchers found a discernible link between hours of sleep and test scores, although many other factors also affected the results.",
+     "form": "discernible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists note that a discernible change in neighborly habits can follow the opening of a public park, where people begin to meet.",
+     "form": "discernible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "After the new law took effect, voters could see no discernible drop in prices, even though officials had promised quick relief.",
+     "form": "discernible",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The difference between the real photo and the edited one was barely discernible, so experts used software to find the changes.",
+     "form": "discernible",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 351,
     "zipf": 2.97,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "dis- (Latin)",
+     "meaning": "apart"
+    },
+    {
+     "part": "cernere (Latin)",
+     "meaning": "to separate, distinguish"
+    }
+   ],
+   "context": {
+    "text": "The writing on the old gravestone was worn so smooth by rain and wind that only a few letters were still ______, and the family could not read the name.",
+    "options": [
+     "discernible",
+     "valuable",
+     "accurate",
+     "fortunate"
+    ],
+    "answer": 0,
+    "why": "Only a few letters could still be made out, so the missing word means able to be seen or recognized."
    }
   },
   {
@@ -44662,15 +45138,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "deserving strong criticism because it is wrong or shameful",
+     "synonyms": [
+      "shameful",
+      "blameworthy",
+      "disgraceful"
+     ],
+     "antonyms": [
+      "admirable",
+      "praiseworthy"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Many historians call the Atlantic slave trade one of the most reprehensible chapters in history, since millions of people were seized and sold as property.",
+     "form": "reprehensible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Reformers in the early 1900s described child labor in coal mines as reprehensible, and their reports helped lead to laws that limited it.",
+     "form": "reprehensible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Conservationists consider illegal wildlife trafficking reprehensible, since poaching pangolins and rhinos pushes vulnerable species toward extinction.",
+     "form": "reprehensible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The Tuskegee study, in which treatment was withheld from Black men with syphilis from 1932 to 1972, is widely seen as a reprehensible violation of medical ethics.",
+     "form": "reprehensible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the guardian's reprehensible treatment of the orphans, who are locked in a cold attic, turns every reader against him.",
+     "form": "reprehensible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the epic, the king's reprehensible betrayal of his loyal guest shocks the court and brings a curse upon his house.",
+     "form": "reprehensible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists observe that societies often label behaviors such as cheating or betraying a friend as reprehensible, to protect the trust that groups depend on.",
+     "form": "reprehensible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Ethicists argue that it is reprehensible to exploit people's fear for profit, even when the practice is not against the law.",
+     "form": "reprehensible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Many viewers found the reality show's mocking of contestants reprehensible, and thousands signed a petition asking for its cancellation.",
+     "form": "reprehensible",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The mayor called the vandalism of the memorial reprehensible and promised that the city would repair it by the end of the month.",
+     "form": "reprehensible",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 352,
     "zipf": 2.97,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "re- (Latin)",
+     "meaning": "back"
+    },
+    {
+     "part": "prehendere (Latin)",
+     "meaning": "to seize, hold"
+    }
+   ],
+   "context": {
+    "text": "Cheating on a final exam and then blaming a classmate was a ______ act, and the principal told the student that such behavior would never be tolerated.",
+    "options": [
+     "clever",
+     "reprehensible",
+     "common",
+     "private"
+    ],
+    "answer": 1,
+    "why": "The principal says it cannot be tolerated, so the missing word means deserving strong criticism as wrong."
    }
   },
   {
@@ -44683,15 +45255,119 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "involving much sitting and very little physical activity",
+     "synonyms": [
+      "inactive",
+      "deskbound",
+      "seated"
+     ],
+     "antonyms": [
+      "active",
+      "energetic"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "staying in one place rather than moving around",
+     "synonyms": [
+      "settled",
+      "stationary"
+     ],
+     "antonyms": [
+      "nomadic",
+      "migratory"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In several regions, the spread of farming encouraged hunter-gatherers to become sedentary, building permanent villages near their fields.",
+     "form": "sedentary",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "The Pueblo peoples of the American Southwest were sedentary farmers, living in stone and adobe villages near their fields of corn.",
+     "form": "sedentary",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "Doctors warn that a sedentary lifestyle, with long hours of sitting and little exercise, raises the risk of heart disease.",
+     "form": "sedentary",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In laboratory experiments, sedentary mice kept without exercise wheels often gain more weight than mice that can run.",
+     "form": "sedentary",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the story, the sedentary clerk spends ten hours a day at his desk and grows pale and weak from lack of sunlight.",
+     "form": "sedentary",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the sedentary villagers stay in their permanent homes in the valley, while visiting traders tell of distant seas.",
+     "form": "sedentary",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that sedentary habits, such as hours of screen time, have become common among teenagers in many countries.",
+     "form": "sedentary",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists observe that sedentary residents who have lived in one neighborhood for decades are more likely to join local civic groups than people who move often.",
+     "form": "sedentary",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "Many companies now offer standing desks to help employees whose sedentary jobs keep them seated for most of the day.",
+     "form": "sedentary",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Health officials urged adults with sedentary routines to take short walking breaks, even five minutes each hour.",
+     "form": "sedentary",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 353,
     "zipf": 3.14,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "sedere (Latin)",
+     "meaning": "to sit"
+    }
+   ],
+   "context": {
+    "text": "Maya spends most of her day at a desk and then on the couch, and her doctor encouraged her to add more exercise because her daily routine is so ______.",
+    "options": [
+     "hurried",
+     "adventurous",
+     "sedentary",
+     "expensive"
+    ],
+    "answer": 2,
+    "why": "She sits almost all day, so the missing word means involving much sitting and little activity."
    }
   },
   {
@@ -44704,15 +45380,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "careless about the feelings or needs of other people",
+     "synonyms": [
+      "thoughtless",
+      "careless",
+      "rude"
+     ],
+     "antonyms": [
+      "thoughtful",
+      "caring"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Passengers on early railways complained about inconsiderate travelers who smoked in crowded carriages, which led some companies to create separate smoking compartments.",
+     "form": "inconsiderate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During the 1918 influenza pandemic, public health posters warned that inconsiderate people who coughed without covering their mouths endangered everyone on crowded streetcars.",
+     "form": "inconsiderate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Epidemiologists say that people who go to work while sick with a contagious illness are inconsiderate to coworkers, since the infection can spread quickly through an office.",
+     "form": "inconsiderate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Wildlife biologists warn that campers who leave food out are inconsiderate to later visitors, since bears that learn to expect human food may approach campsites.",
+     "form": "inconsiderate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the inconsiderate guest eats the last of the bread without asking, and then complains that the host has not served dessert.",
+     "form": "inconsiderate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the prince's inconsiderate habit of arriving hours late to every dinner leaves the cook furious and the servants exhausted.",
+     "form": "inconsiderate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists observe that people in crowded cities often judge loud phone calls on trains as inconsiderate, because shared spaces depend on unwritten rules.",
+     "form": "inconsiderate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists studying workplace teamwork find that inconsiderate habits, such as interrupting colleagues in meetings, lower group morale and weaken creative problem solving.",
+     "form": "inconsiderate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "City officials fined several delivery companies after residents complained that inconsiderate drivers routinely blocked wheelchair ramps and crosswalks during morning rush hour.",
+     "form": "inconsiderate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Riders criticized the passenger who left trash on the train seat as inconsiderate, and posted the photo online to shame the behavior.",
+     "form": "inconsiderate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 357,
     "zipf": 3.04,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "considerare (Latin)",
+     "meaning": "to examine, think about"
+    }
+   ],
+   "context": {
+    "text": "Leo played loud music at midnight while his roommate studied for an important exam, and she told him that his behavior was ______ and unfair to her.",
+    "options": [
+     "dishonest",
+     "ambitious",
+     "confusing",
+     "inconsiderate"
+    ],
+    "answer": 3,
+    "why": "He ignored her need for quiet, so the missing word means careless about other people's needs."
    }
   },
   {
@@ -44725,15 +45497,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "so attractive or strong that it cannot be resisted",
+     "synonyms": [
+      "compelling",
+      "overpowering",
+      "tempting"
+     ],
+     "antonyms": [
+      "repellent",
+      "unappealing"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The discovery of gold at Sutter's Mill in 1848 made California irresistible to tens of thousands of prospectors, who sailed or trekked west the following year.",
+     "form": "irresistible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "To many Europeans in the 1400s, the spices of Asia were irresistible, and their high prices pushed sailors to seek new sea routes.",
+     "form": "irresistible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many moths find a bright lamp irresistible, circling it for hours, although scientists are still studying exactly why artificial light draws them in.",
+     "form": "irresistible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "For many animals, the smell of ripe fruit is irresistible, and a bear may travel miles to reach a tree heavy with berries.",
+     "form": "irresistible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the mystery of the locked attic room proves irresistible to the young detective, who sneaks upstairs with a lantern at midnight.",
+     "form": "irresistible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the epic, the song of the sirens is irresistible, so the sailors must be tied to the mast.",
+     "form": "irresistible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Psychologists find that sugary snacks can seem irresistible when people are tired, since weak self-control makes temptation harder to ignore.",
+     "form": "irresistible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Marketers know that a free gift can be irresistible to shoppers, which is why stores advertise bonuses next to their prices.",
+     "form": "irresistible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The new video game was so irresistible to teenagers that some schools asked parents to limit playing time on school nights.",
+     "form": "irresistible",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Travel companies called the half-price flight deal irresistible, and the tickets sold out within an hour of going on sale.",
+     "form": "irresistible",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 360,
     "zipf": 3.47,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "resistere (Latin)",
+     "meaning": "to stand against"
+    }
+   ],
+   "context": {
+    "text": "The smell of fresh bread drifting from the bakery was ______ to the hungry children, who stopped at the window and pressed their noses to the glass.",
+    "options": [
+     "irresistible",
+     "expensive",
+     "unfamiliar",
+     "harmless"
+    ],
+    "answer": 0,
+    "why": "The children could not walk past it, so the missing word means too attractive to resist."
    }
   },
   {
@@ -44746,15 +45614,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "too great, large, or extreme to be measured",
+     "synonyms": [
+      "boundless",
+      "vast",
+      "limitless"
+     ],
+     "antonyms": [
+      "measurable",
+      "finite"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Black Death, which reached Europe in 1347, caused immeasurable grief, and perhaps a third of the population died within a few years.",
+     "form": "immeasurable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The invention of the printing press in the 1400s had an immeasurable effect on learning, since books became cheaper and spread across Europe.",
+     "form": "immeasurable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Before 1838, the distance to the stars seemed immeasurable, until Friedrich Bessel used careful observations to calculate the distance to the star 61 Cygni.",
+     "form": "immeasurable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Ecologists say the value of a healthy forest, which cleans the air and holds the soil, is immeasurable in money alone.",
+     "form": "immeasurable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the epic, the hero's grief at his friend's death is immeasurable, and he refuses food for days.",
+     "form": "immeasurable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the old miser's immeasurable wealth fills three vaults, though he lives in a single cold room.",
+     "form": "immeasurable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that the value of a good teacher can seem immeasurable, since the effects may appear years later in a student's choices.",
+     "form": "immeasurable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Historians of education say the benefit of free public libraries has been immeasurable for families who could not afford to buy books.",
+     "form": "immeasurable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Volunteers said the kindness of strangers after the flood had an immeasurable effect on the families who lost their homes.",
+     "form": "immeasurable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Arts advocates warned that closing neighborhood music programs would cause immeasurable harm to students, robbing young people of creative confidence that test scores cannot capture.",
+     "form": "immeasurable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 361,
     "zipf": 2.85,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "im- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "metiri (Latin)",
+     "meaning": "to measure"
+    }
+   ],
+   "context": {
+    "text": "The little boy's love for his grandmother was ______; no number or word could describe how much he missed her every single day after she moved far away.",
+    "options": [
+     "temporary",
+     "immeasurable",
+     "reasonable",
+     "fragile"
+    ],
+    "answer": 1,
+    "why": "No number could describe it, so the missing word means too great to be measured."
    }
   },
   {
