@@ -15918,11 +15918,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "empty, bare, and lifeless"
+     "def": "empty, bare, and lifeless",
+     "synonyms": [
+      "barren",
+      "bleak",
+      "deserted"
+     ],
+     "antonyms": [
+      "fertile",
+      "lush",
+      "populated"
+     ]
     },
     {
      "pos": "adj",
-     "def": "very lonely and unhappy"
+     "def": "very lonely and unhappy",
+     "synonyms": [
+      "forlorn",
+      "despondent",
+      "wretched"
+     ],
+     "antonyms": [
+      "cheerful",
+      "joyful"
+     ]
     }
    ],
    "examples": [
@@ -15995,6 +16014,27 @@
     "zipf": 3.17,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "desolare (Latin)",
+     "meaning": "to abandon, to leave alone"
+    },
+    {
+     "part": "solus (Latin)",
+     "meaning": "alone"
+    }
+   ],
+   "context": {
+    "text": "After the factory closed and most families moved away, the once-busy town grew ______, its shops shuttered and its streets silent after dark.",
+    "options": [
+     "historic",
+     "scenic",
+     "restless",
+     "desolate"
+    ],
+    "answer": 3,
+    "why": "Shuttered shops and silent streets describe a bare, lifeless place."
    }
   },
   {
@@ -16010,7 +16050,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "too bad or painful to be endured"
+     "def": "too bad or painful to be endured",
+     "synonyms": [
+      "unbearable",
+      "insufferable",
+      "unendurable"
+     ],
+     "antonyms": [
+      "tolerable",
+      "bearable",
+      "acceptable"
+     ]
     }
    ],
    "examples": [
@@ -16083,6 +16133,27 @@
     "zipf": 3.17,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "tolerare (Latin)",
+     "meaning": "to bear, to endure"
+    }
+   ],
+   "context": {
+    "text": "The noise from the construction site next door became so ______ that the neighbors filed a formal complaint and demanded that work stop before sunrise.",
+    "options": [
+     "intolerable",
+     "rhythmic",
+     "impressive",
+     "distant"
+    ],
+    "answer": 0,
+    "why": "Neighbors who demand an end to the noise cannot put up with it."
    }
   },
   {
@@ -16098,7 +16169,16 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to come or happen before something"
+     "def": "to come or happen before something",
+     "synonyms": [
+      "antecede",
+      "predate"
+     ],
+     "antonyms": [
+      "follow",
+      "succeed",
+      "trail"
+     ]
     }
    ],
    "examples": [
@@ -16171,6 +16251,27 @@
     "zipf": 2.86,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "prae- (Latin)",
+     "meaning": "before"
+    },
+    {
+     "part": "cedere (Latin)",
+     "meaning": "to go"
+    }
+   ],
+   "context": {
+    "text": "In the program, a short speech by the mayor will ______ the performance, and the orchestra will not begin until she has finished.",
+    "options": [
+     "interrupt",
+     "precede",
+     "replace",
+     "conclude"
+    ],
+    "answer": 1,
+    "why": "The speech comes first and the orchestra waits until it ends."
    }
   },
   {
@@ -16186,7 +16287,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "following as a result"
+     "def": "following as a result",
+     "synonyms": [
+      "resulting",
+      "ensuing",
+      "resultant"
+     ],
+     "antonyms": [
+      "preceding"
+     ]
     }
    ],
    "examples": [
@@ -16259,6 +16368,27 @@
     "zipf": 3.02,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "consequi (Latin)",
+     "meaning": "to follow closely"
+    },
+    {
+     "part": "sequi (Latin)",
+     "meaning": "to follow"
+    }
+   ],
+   "context": {
+    "text": "The factory's closure and the ______ loss of hundreds of jobs devastated the town's economy.",
+    "options": [
+     "voluntary",
+     "temporary",
+     "consequent",
+     "partial"
+    ],
+    "answer": 2,
+    "why": "The job losses follow as a result of the closure."
    }
   },
   {
@@ -16274,11 +16404,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "very serious and severe"
+     "def": "very serious and severe",
+     "synonyms": [
+      "severe",
+      "grave",
+      "serious"
+     ],
+     "antonyms": [
+      "minor",
+      "trivial",
+      "slight"
+     ]
     },
     {
      "pos": "adj",
-     "def": "causing great sorrow or pain"
+     "def": "causing great sorrow or pain",
+     "synonyms": [
+      "painful",
+      "distressing",
+      "heartbreaking"
+     ],
+     "antonyms": [
+      "comforting",
+      "soothing"
+     ]
     }
    ],
    "examples": [
@@ -16351,6 +16500,27 @@
     "zipf": 3.18,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "grever (Old French)",
+     "meaning": "to burden, to afflict"
+    },
+    {
+     "part": "gravis (Latin)",
+     "meaning": "heavy"
+    }
+   ],
+   "context": {
+    "text": "Historians describe the loss of the library's ancient manuscripts in the fire as a ______ blow to scholarship, one whose effects are still felt today.",
+    "options": [
+     "symbolic",
+     "deliberate",
+     "temporary",
+     "grievous"
+    ],
+    "answer": 3,
+    "why": "Lasting effects show the blow was extremely serious."
    }
   },
   {
@@ -16366,7 +16536,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "based on observation or experiment rather than theory"
+     "def": "based on observation or experiment rather than theory",
+     "synonyms": [
+      "observational",
+      "experimental"
+     ],
+     "antonyms": [
+      "theoretical",
+      "speculative"
+     ]
     }
    ],
    "examples": [
@@ -16439,6 +16617,27 @@
     "zipf": 3.62,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "empeirikos (Greek)",
+     "meaning": "experienced, skilled"
+    },
+    {
+     "part": "peira (Greek)",
+     "meaning": "trial, attempt"
+    }
+   ],
+   "context": {
+    "text": "The committee refused to accept the claims about the new fertilizer without ______ evidence, such as harvest measurements taken from test fields.",
+    "options": [
+     "empirical",
+     "anecdotal",
+     "legal",
+     "symbolic"
+    ],
+    "answer": 0,
+    "why": "Measurements from test fields are evidence from observation and experiment."
    }
   },
   {
@@ -16454,11 +16653,29 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "pleasant and enjoyable"
+     "def": "pleasant and enjoyable",
+     "synonyms": [
+      "pleasant",
+      "enjoyable",
+      "pleasing"
+     ],
+     "antonyms": [
+      "unpleasant",
+      "disagreeable",
+      "objectionable"
+     ]
     },
     {
      "pos": "adj",
-     "def": "willing to agree"
+     "def": "willing to agree",
+     "synonyms": [
+      "amenable",
+      "willing"
+     ],
+     "antonyms": [
+      "reluctant",
+      "opposed"
+     ]
     }
    ],
    "examples": [
@@ -16531,6 +16748,27 @@
     "zipf": 3.19,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "agreer (Old French)",
+     "meaning": "to please, to be willing"
+    },
+    {
+     "part": "gre (Old French)",
+     "meaning": "pleasure, liking"
+    }
+   ],
+   "context": {
+    "text": "The restaurant's quiet patio and soft music made the evening so ______ that the friends stayed long after dessert.",
+    "options": [
+     "expensive",
+     "awkward",
+     "agreeable",
+     "formal"
+    ],
+    "answer": 2,
+    "why": "Staying long after dessert shows they found the evening enjoyable."
    }
   },
   {
@@ -16546,7 +16784,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "too satisfied with oneself to notice problems or dangers"
+     "def": "too satisfied with oneself to notice problems or dangers",
+     "synonyms": [
+      "smug",
+      "overconfident"
+     ],
+     "antonyms": [
+      "vigilant",
+      "cautious",
+      "wary"
+     ]
     }
    ],
    "examples": [
@@ -16619,6 +16866,27 @@
     "zipf": 3.19,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "complacere (Latin)",
+     "meaning": "to please greatly"
+    },
+    {
+     "part": "placere (Latin)",
+     "meaning": "to please"
+    }
+   ],
+   "context": {
+    "text": "After winning three titles in a row, the team grew ______ and stopped training as hard, so a younger rival easily overtook them the next season.",
+    "options": [
+     "complacent",
+     "ambitious",
+     "jealous",
+     "exhausted"
+    ],
+    "answer": 0,
+    "why": "Easing off after success and then losing shows overconfident satisfaction."
    }
   },
   {
@@ -16634,7 +16902,17 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to describe something as larger, better, or worse than it really is"
+     "def": "to describe something as larger, better, or worse than it really is",
+     "synonyms": [
+      "overstate",
+      "inflate",
+      "magnify"
+     ],
+     "antonyms": [
+      "understate",
+      "minimize",
+      "downplay"
+     ]
     }
    ],
    "examples": [
@@ -16707,6 +16985,27 @@
     "zipf": 3.19,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "exaggerare (Latin)",
+     "meaning": "to heap up, to magnify"
+    },
+    {
+     "part": "agger (Latin)",
+     "meaning": "heap, mound"
+    }
+   ],
+   "context": {
+    "text": "The fisherman liked to ______ the size of his catch, so that a trout of ordinary length became, by the end of the evening, a monster as long as his arm.",
+    "options": [
+     "measure",
+     "exaggerate",
+     "record",
+     "protect"
+    ],
+    "answer": 1,
+    "why": "An ordinary trout becoming a monster shows he makes things sound larger."
    }
   },
   {
@@ -16722,11 +17021,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "requiring great effort or energy"
+     "def": "requiring great effort or energy",
+     "synonyms": [
+      "arduous",
+      "demanding",
+      "taxing"
+     ],
+     "antonyms": [
+      "easy",
+      "effortless",
+      "light"
+     ]
     },
     {
      "pos": "adj",
-     "def": "forceful and determined"
+     "def": "forceful and determined",
+     "synonyms": [
+      "vigorous",
+      "determined",
+      "forceful"
+     ],
+     "antonyms": [
+      "halfhearted",
+      "tentative"
+     ]
     }
    ],
    "examples": [
@@ -16799,6 +17117,23 @@
     "zipf": 3.12,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "strenuus (Latin)",
+     "meaning": "vigorous, active"
+    }
+   ],
+   "context": {
+    "text": "The doctor warned him to avoid ______ exercise for six weeks, such as running uphill or lifting heavy boxes, while his heart recovered.",
+    "options": [
+     "outdoor",
+     "daily",
+     "strenuous",
+     "solitary"
+    ],
+    "answer": 2,
+    "why": "Running uphill and lifting boxes are exercises that demand great effort."
    }
   },
   {

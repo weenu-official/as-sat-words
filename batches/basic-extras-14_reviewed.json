@@ -1,0 +1,415 @@
+[
+ {
+  "id": "desolate",
+  "senses": [
+   {
+    "synonyms": [
+     "barren",
+     "bleak",
+     "deserted"
+    ],
+    "antonyms": [
+     "fertile",
+     "lush",
+     "populated"
+    ]
+   },
+   {
+    "synonyms": [
+     "forlorn",
+     "despondent",
+     "wretched"
+    ],
+    "antonyms": [
+     "cheerful",
+     "joyful"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "desolare (Latin)",
+    "meaning": "to abandon, to leave alone"
+   },
+   {
+    "part": "solus (Latin)",
+    "meaning": "alone"
+   }
+  ],
+  "context": {
+   "text": "After the factory closed and most families moved away, the once-busy town grew ______, its shops shuttered and its streets silent after dark.",
+   "options": [
+    "historic",
+    "scenic",
+    "restless",
+    "desolate"
+   ],
+   "answer": 3,
+   "why": "Shuttered shops and silent streets describe a bare, lifeless place."
+  }
+ },
+ {
+  "id": "intolerable",
+  "senses": [
+   {
+    "synonyms": [
+     "unbearable",
+     "insufferable",
+     "unendurable"
+    ],
+    "antonyms": [
+     "tolerable",
+     "bearable",
+     "acceptable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "tolerare (Latin)",
+    "meaning": "to bear, to endure"
+   }
+  ],
+  "context": {
+   "text": "The noise from the construction site next door became so ______ that the neighbors filed a formal complaint and demanded that work stop before sunrise.",
+   "options": [
+    "intolerable",
+    "rhythmic",
+    "impressive",
+    "distant"
+   ],
+   "answer": 0,
+   "why": "Neighbors who demand an end to the noise cannot put up with it."
+  }
+ },
+ {
+  "id": "precede",
+  "senses": [
+   {
+    "synonyms": [
+     "antecede",
+     "predate"
+    ],
+    "antonyms": [
+     "follow",
+     "succeed",
+     "trail"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "prae- (Latin)",
+    "meaning": "before"
+   },
+   {
+    "part": "cedere (Latin)",
+    "meaning": "to go"
+   }
+  ],
+  "context": {
+   "text": "In the program, a short speech by the mayor will ______ the performance, and the orchestra will not begin until she has finished.",
+   "options": [
+    "interrupt",
+    "precede",
+    "replace",
+    "conclude"
+   ],
+   "answer": 1,
+   "why": "The speech comes first and the orchestra waits until it ends."
+  }
+ },
+ {
+  "id": "consequent",
+  "senses": [
+   {
+    "synonyms": [
+     "resulting",
+     "ensuing",
+     "resultant"
+    ],
+    "antonyms": [
+     "preceding"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "consequi (Latin)",
+    "meaning": "to follow closely"
+   },
+   {
+    "part": "sequi (Latin)",
+    "meaning": "to follow"
+   }
+  ],
+  "context": {
+   "text": "The factory's closure and the ______ loss of hundreds of jobs devastated the town's economy.",
+   "options": [
+    "voluntary",
+    "temporary",
+    "consequent",
+    "partial"
+   ],
+   "answer": 2,
+   "why": "The job losses follow as a result of the closure."
+  }
+ },
+ {
+  "id": "grievous",
+  "senses": [
+   {
+    "synonyms": [
+     "severe",
+     "grave",
+     "serious"
+    ],
+    "antonyms": [
+     "minor",
+     "trivial",
+     "slight"
+    ]
+   },
+   {
+    "synonyms": [
+     "painful",
+     "distressing",
+     "heartbreaking"
+    ],
+    "antonyms": [
+     "comforting",
+     "soothing"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "grever (Old French)",
+    "meaning": "to burden, to afflict"
+   },
+   {
+    "part": "gravis (Latin)",
+    "meaning": "heavy"
+   }
+  ],
+  "context": {
+   "text": "Historians describe the loss of the library's ancient manuscripts in the fire as a ______ blow to scholarship, one whose effects are still felt today.",
+   "options": [
+    "symbolic",
+    "deliberate",
+    "temporary",
+    "grievous"
+   ],
+   "answer": 3,
+   "why": "Lasting effects show the blow was extremely serious."
+  }
+ },
+ {
+  "id": "empirical",
+  "senses": [
+   {
+    "synonyms": [
+     "observational",
+     "experimental"
+    ],
+    "antonyms": [
+     "theoretical",
+     "speculative"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "empeirikos (Greek)",
+    "meaning": "experienced, skilled"
+   },
+   {
+    "part": "peira (Greek)",
+    "meaning": "trial, attempt"
+   }
+  ],
+  "context": {
+   "text": "The committee refused to accept the claims about the new fertilizer without ______ evidence, such as harvest measurements taken from test fields.",
+   "options": [
+    "empirical",
+    "anecdotal",
+    "legal",
+    "symbolic"
+   ],
+   "answer": 0,
+   "why": "Measurements from test fields are evidence from observation and experiment."
+  }
+ },
+ {
+  "id": "agreeable",
+  "senses": [
+   {
+    "synonyms": [
+     "pleasant",
+     "enjoyable",
+     "pleasing"
+    ],
+    "antonyms": [
+     "unpleasant",
+     "disagreeable",
+     "objectionable"
+    ]
+   },
+   {
+    "synonyms": [
+     "amenable",
+     "willing"
+    ],
+    "antonyms": [
+     "reluctant",
+     "opposed"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "agreer (Old French)",
+    "meaning": "to please, to be willing"
+   },
+   {
+    "part": "gre (Old French)",
+    "meaning": "pleasure, liking"
+   }
+  ],
+  "context": {
+   "text": "The restaurant's quiet patio and soft music made the evening so ______ that the friends stayed long after dessert.",
+   "options": [
+    "expensive",
+    "awkward",
+    "agreeable",
+    "formal"
+   ],
+   "answer": 2,
+   "why": "Staying long after dessert shows they found the evening enjoyable."
+  }
+ },
+ {
+  "id": "complacent",
+  "senses": [
+   {
+    "synonyms": [
+     "smug",
+     "overconfident"
+    ],
+    "antonyms": [
+     "vigilant",
+     "cautious",
+     "wary"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "complacere (Latin)",
+    "meaning": "to please greatly"
+   },
+   {
+    "part": "placere (Latin)",
+    "meaning": "to please"
+   }
+  ],
+  "context": {
+   "text": "After winning three titles in a row, the team grew ______ and stopped training as hard, so a younger rival easily overtook them the next season.",
+   "options": [
+    "complacent",
+    "ambitious",
+    "jealous",
+    "exhausted"
+   ],
+   "answer": 0,
+   "why": "Easing off after success and then losing shows overconfident satisfaction."
+  }
+ },
+ {
+  "id": "exaggerate",
+  "senses": [
+   {
+    "synonyms": [
+     "overstate",
+     "inflate",
+     "magnify"
+    ],
+    "antonyms": [
+     "understate",
+     "minimize",
+     "downplay"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "exaggerare (Latin)",
+    "meaning": "to heap up, to magnify"
+   },
+   {
+    "part": "agger (Latin)",
+    "meaning": "heap, mound"
+   }
+  ],
+  "context": {
+   "text": "The fisherman liked to ______ the size of his catch, so that a trout of ordinary length became, by the end of the evening, a monster as long as his arm.",
+   "options": [
+    "measure",
+    "exaggerate",
+    "record",
+    "protect"
+   ],
+   "answer": 1,
+   "why": "An ordinary trout becoming a monster shows he makes things sound larger."
+  }
+ },
+ {
+  "id": "strenuous",
+  "senses": [
+   {
+    "synonyms": [
+     "arduous",
+     "demanding",
+     "taxing"
+    ],
+    "antonyms": [
+     "easy",
+     "effortless",
+     "light"
+    ]
+   },
+   {
+    "synonyms": [
+     "vigorous",
+     "determined",
+     "forceful"
+    ],
+    "antonyms": [
+     "halfhearted",
+     "tentative"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "strenuus (Latin)",
+    "meaning": "vigorous, active"
+   }
+  ],
+  "context": {
+   "text": "The doctor warned him to avoid ______ exercise for six weeks, such as running uphill or lifting heavy boxes, while his heart recovered.",
+   "options": [
+    "outdoor",
+    "daily",
+    "strenuous",
+    "solitary"
+   ],
+   "answer": 2,
+   "why": "Running uphill and lifting boxes are exercises that demand great effort."
+  }
+ }
+]
