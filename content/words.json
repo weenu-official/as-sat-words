@@ -45731,15 +45731,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "openly hostile toward or strongly opposed to someone or something",
+     "synonyms": [
+      "hostile",
+      "combative",
+      "unfriendly"
+     ],
+     "antonyms": [
+      "friendly",
+      "cooperative"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Relations between the United States and the Soviet Union grew antagonistic after 1945, as the two powers disagreed sharply over the future of Europe.",
+     "form": "antagonistic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Roman senators grew increasingly antagonistic toward Julius Caesar as his power expanded, and a group of them stabbed him to death in 44 BCE.",
+     "form": "antagonistic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some species of ants are antagonistic toward neighboring colonies, attacking any foreign ants that wander into their territory.",
+     "form": "antagonistic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Certain soil bacteria release chemicals that are antagonistic to rival microbes, which helps them compete for limited food.",
+     "form": "antagonistic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the play, the two rival families are antagonistic from the first scene, when their servants start a brawl in the street.",
+     "form": "antagonistic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the stepmother is openly antagonistic toward the heroine, mocking her at dinner and giving her the hardest chores.",
+     "form": "antagonistic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that groups competing for scarce jobs or housing can become antagonistic toward one another, even when no one has a personal grievance.",
+     "form": "antagonistic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Educators observe that students in an antagonistic classroom, where classmates mock one another's answers, tend to speak up less.",
+     "form": "antagonistic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The leaders of the two rival companies took an antagonistic tone at the hearing, interrupting each other and accusing each other of lying.",
+     "form": "antagonistic",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Online comment sections can turn antagonistic quickly, as strangers argue about politics and begin to insult one another within minutes.",
+     "form": "antagonistic",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 367,
     "zipf": 3.02,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "anti- (Greek)",
+     "meaning": "against"
+    },
+    {
+     "part": "agon (Greek)",
+     "meaning": "contest, struggle"
+    }
+   ],
+   "context": {
+    "text": "After the merger, the two managers were openly ______ toward each other, refusing to share information and arguing about every small decision in each weekly meeting.",
+    "options": [
+     "curious",
+     "nervous",
+     "antagonistic",
+     "forgetful"
+    ],
+    "answer": 2,
+    "why": "They refuse to cooperate and argue constantly, so the missing word means openly hostile."
    }
   },
   {
@@ -45752,15 +45848,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to make something required or unavoidable",
+     "synonyms": [
+      "require",
+      "demand",
+      "call for"
+     ],
+     "antonyms": [
+      "obviate",
+      "preclude"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The droughts of the 1930s necessitated a mass move westward, as thousands of farm families left the Great Plains in search of work in California.",
+     "form": "necessitated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ottoman control of eastern trade routes is sometimes said to have necessitated new European sea routes to Asia, though other motives also mattered.",
+     "form": "necessitated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A broken bone that heals at the wrong angle may necessitate surgery, since doctors must reset it to restore normal use of the limb.",
+     "form": "necessitate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Long spaceflights necessitate carefully planned food and water systems, since crews may spend months far from any source of fresh supplies.",
+     "form": "necessitate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the epic, the hero's vow to avenge his friend necessitates a long voyage across stormy seas to a distant island.",
+     "form": "necessitates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the flood that destroys the village necessitates a hurried escape through the forest at night.",
+     "form": "necessitates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that rapid population growth in a city necessitates new housing, schools, and public transport, and that cities often struggle to build them fast enough.",
+     "form": "necessitates",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists say that aging populations necessitate higher spending on health care and retirement support in many countries.",
+     "form": "necessitate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The heavy snowstorm necessitated the closing of schools across the region for two days, and many parents worked from home.",
+     "form": "necessitated",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The new safety law necessitates regular inspections of every public building in the city, including libraries and schools.",
+     "form": "necessitates",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 371,
     "zipf": 2.84,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "necesse (Latin)",
+     "meaning": "unavoidable"
+    },
+    {
+     "part": "-ate (Latin)",
+     "meaning": "to make, to cause"
+    }
+   ],
+   "context": {
+    "text": "A small leak in the roof can ______ costly repairs if the owner waits too long, since the water slowly ruins the walls and the floor beneath it.",
+    "options": [
+     "necessitate",
+     "discourage",
+     "decorate",
+     "predict"
+    ],
+    "answer": 0,
+    "why": "A leak left alone makes repairs unavoidable, so the missing word means to make something required."
    }
   },
   {
@@ -45773,15 +45965,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "unable to exist or work together because of basic differences",
+     "synonyms": [
+      "conflicting",
+      "clashing",
+      "mismatched"
+     ],
+     "antonyms": [
+      "compatible",
+      "harmonious"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Abraham Lincoln argued in 1858 that a nation half slave and half free could not last, because the two systems were incompatible.",
+     "form": "incompatible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Meiji reformers argued in the 1870s that Japan's old feudal order was incompatible with the demands of a modern industrial economy.",
+     "form": "incompatible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Two different blood types can be incompatible, and a patient who receives the wrong type may suffer a dangerous reaction.",
+     "form": "incompatible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "General relativity and quantum mechanics are in some respects incompatible, and physicists still search for a theory that joins them.",
+     "form": "incompatible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the cheerful sister and her gloomy husband are so incompatible that every dinner ends in a long, cold silence.",
+     "form": "incompatible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fable, the fox and the stork prove incompatible dinner companions, since each serves food in a dish that the other cannot use.",
+     "form": "incompatible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that long work hours and the care of young children can seem incompatible for many parents, which strains families.",
+     "form": "incompatible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Counselors note that partners with incompatible goals, such as one wanting children and the other not, often decide to part ways.",
+     "form": "incompatible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The airline said its old booking software was incompatible with the new payment system, so customers could not buy tickets for two days.",
+     "form": "incompatible",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Critics argued that allowing heavy mining inside the protected wildlife refuge was incompatible with the government's promise to preserve local habitats.",
+     "form": "incompatible",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 374,
     "zipf": 3.48,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "com- (Latin)",
+     "meaning": "together"
+    },
+    {
+     "part": "pati (Latin)",
+     "meaning": "to suffer, endure"
+    }
+   ],
+   "context": {
+    "text": "The two plans were so ______ that choosing one meant giving up the other completely, and the committee could not find any way to combine them.",
+    "options": [
+     "unclear",
+     "expensive",
+     "temporary",
+     "incompatible"
+    ],
+    "answer": 3,
+    "why": "Choosing one meant giving up the other, so the missing word means unable to exist together."
    }
   },
   {
@@ -45794,15 +46086,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "much larger or smaller than what is fair or expected",
+     "synonyms": [
+      "excessive",
+      "unbalanced",
+      "out of proportion"
+     ],
+     "antonyms": [
+      "balanced",
+      "proportional"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After World War I, many Germans felt that the reparations demanded by the Treaty of Versailles were disproportionate to what their country could afford to pay.",
+     "form": "disproportionate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Before the French Revolution, many members of the Third Estate carried a disproportionate tax burden, while the clergy and nobility enjoyed large exemptions.",
+     "form": "disproportionate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Autoimmune diseases affect women at a disproportionate rate, and women account for most of the patients with many of these conditions.",
+     "form": "disproportionate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A giraffe's neck may look disproportionate to its body, yet the long neck lets it reach leaves high in the trees.",
+     "form": "disproportionate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the queen's disproportionate anger over a broken cup frightens everyone in the palace, and the servants hide for hours.",
+     "form": "disproportionate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fairy tale, the stepsisters show disproportionate anger when a neighbor praises another house, treating a harmless compliment as an insult.",
+     "form": "disproportionate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists observe that a small group of people often holds a disproportionate share of the wealth in many societies.",
+     "form": "disproportionate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Criminologists note that harsh sentences for minor offenses can feel disproportionate and may weaken public trust in the courts.",
+     "form": "disproportionate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Environmental groups note that low-lying coastal neighborhoods often suffer a disproportionate share of flood damage during major storms.",
+     "form": "disproportionate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Critics said the company's response to a small online complaint was disproportionate, since it threatened legal action against the person who posted it.",
+     "form": "disproportionate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 375,
     "zipf": 3.34,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "dis- (Latin)",
+     "meaning": "not, apart"
+    },
+    {
+     "part": "pro- (Latin)",
+     "meaning": "for, forward"
+    },
+    {
+     "part": "portio (Latin)",
+     "meaning": "share, part"
+    }
+   ],
+   "context": {
+    "text": "Parents complained that the punishment was ______ for such a small mistake, since a student who arrived late just once faced several long months of afternoon detention.",
+    "options": [
+     "pleasant",
+     "disproportionate",
+     "forgettable",
+     "careful"
+    ],
+    "answer": 1,
+    "why": "A huge punishment for a tiny mistake is out of balance, so the missing word means much larger than fair."
    }
   },
   {
@@ -45815,15 +46207,122 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "willing to accept a suggestion or go along with a plan",
+     "synonyms": [
+      "agreeable",
+      "cooperative",
+      "receptive"
+     ],
+     "antonyms": [
+      "stubborn",
+      "unyielding"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "able to be treated or shaped in a particular way",
+     "synonyms": [
+      "responsive",
+      "suited"
+     ],
+     "antonyms": [
+      "resistant"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Elizabeth I was not always amenable to parliamentary pressure, particularly when members urged her to marry or settle the question of who would succeed her.",
+     "form": "amenable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After months of talks in 1815, the European powers were amenable to a compromise at the Congress of Vienna and agreed on a new balance of power.",
+     "form": "amenable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many bacterial infections are amenable to treatment with antibiotics, though some strains have grown resistant to common drugs.",
+     "form": "amenable",
+     "sense": 1,
+     "field": "Science"
+    },
+    {
+     "text": "Soft metals such as gold are amenable to shaping, so a jeweler can hammer them into very thin sheets.",
+     "form": "amenable",
+     "sense": 1,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the proud duke is not amenable to advice, and he ignores every warning from his oldest friend.",
+     "form": "amenable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the tale, the dragon proves amenable to a bargain and agrees to leave the village in exchange for a great feast.",
+     "form": "amenable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that people are more amenable to change when they hear it from a friend than from a stranger.",
+     "form": "amenable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Negotiation experts say that workers are more amenable to new rules when they have a voice in creating them.",
+     "form": "amenable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The mayor said she was amenable to changing the bus schedule if riders could show that the new times would help them.",
+     "form": "amenable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Neighbors became amenable to the new playground once the city agreed to plant trees along its edge.",
+     "form": "amenable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 377,
     "zipf": 2.89,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "a- (Old French)",
+     "meaning": "to"
+    },
+    {
+     "part": "mener (Old French)",
+     "meaning": "to lead"
+    }
+   ],
+   "context": {
+    "text": "The landlord, who had refused every request for years, finally became ______ to a lower rent after the tenants offered to sign a much longer lease.",
+    "options": [
+     "grateful",
+     "indifferent",
+     "amenable",
+     "suspicious"
+    ],
+    "answer": 2,
+    "why": "He changed from refusing to accepting the offer, so the missing word means willing to go along."
    }
   },
   {
@@ -45836,15 +46335,107 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to state clearly as a required condition",
+     "synonyms": [
+      "specify",
+      "require",
+      "spell out"
+     ],
+     "antonyms": [
+      "waive",
+      "leave open"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Treaty of Versailles stipulated that Germany must reduce its army to 100,000 men and give up its air force.",
+     "form": "stipulated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Magna Carta of 1215 stipulated that the king could not impose certain special taxes without consulting the kingdom's leading nobles.",
+     "form": "stipulated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Clinical trial protocols stipulate that researchers must record every side effect that participants report before judging whether a new medicine is safe.",
+     "form": "stipulate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "International rules of biological naming stipulate that every newly described species must receive a unique two-part Latin name.",
+     "form": "stipulate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the fairy tale, the witch stipulates that the prince must bring her three golden hairs before she will help him.",
+     "form": "stipulates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the old man's will stipulates that his daughter may inherit his land only if she marries before the age of thirty.",
+     "form": "stipulates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Anthropologists note that some societies stipulate in their marriage customs that the two families must exchange gifts before the wedding.",
+     "form": "stipulate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists point out that loan contracts usually stipulate the interest rate and the date by which each payment is due.",
+     "form": "stipulate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The city's new law stipulates that all rental apartments must have working smoke detectors on every floor.",
+     "form": "stipulates",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The streaming contract stipulates that the show cannot be moved to another network without the lead actor's approval.",
+     "form": "stipulates",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 383,
     "zipf": 2.77,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "stipulari (Latin)",
+     "meaning": "to bargain, demand a formal promise"
+    }
+   ],
+   "context": {
+    "text": "The rental agreement ______ that tenants must give sixty days' notice before moving out, so Amir sent his letter to the landlord two full months early.",
+    "options": [
+     "stipulates",
+     "ignores",
+     "celebrates",
+     "forgives"
+    ],
+    "answer": 0,
+    "why": "The agreement states a required condition, so the missing word means states clearly as a requirement."
    }
   },
   {
@@ -45857,15 +46448,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "showing signs that future success is likely",
+     "synonyms": [
+      "promising",
+      "favorable",
+      "encouraging"
+     ],
+     "antonyms": [
+      "ominous",
+      "unfavorable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Many Romans looked for auspicious signs, such as the flight of birds, before a battle or an important vote.",
+     "form": "auspicious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The successful launch of Sputnik in 1957 was an auspicious beginning for Soviet space efforts, which put the first human in orbit in 1961.",
+     "form": "auspicious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers called the clear, dry weather an auspicious sign for the observation, since clouds can ruin a night at the telescope.",
+     "form": "auspicious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Doctors saw the patient's steady heartbeat after surgery as an auspicious sign, though they kept monitoring other signs of recovery.",
+     "form": "auspicious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the story, the rainbow over the village is an auspicious omen, and the people begin the harvest with new hope.",
+     "form": "auspicious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the young sailor takes the calm sea on the morning he leaves home as an auspicious sign that his long voyage will end safely.",
+     "form": "auspicious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that many cultures treat certain dates as auspicious for weddings, and families may wait months to pick one.",
+     "form": "auspicious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Educators note that early reading encouragement at home often gives children an auspicious start to formal schooling.",
+     "form": "auspicious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The team's win in its very first game was an auspicious opening to the season, and fans filled the stadium for the next match.",
+     "form": "auspicious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Diplomats called the peaceful prisoner exchange an auspicious step toward ending the border conflict between the two countries.",
+     "form": "auspicious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 386,
     "zipf": 3.09,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "avis (Latin)",
+     "meaning": "bird"
+    },
+    {
+     "part": "specere (Latin)",
+     "meaning": "to look at"
+    }
+   ],
+   "context": {
+    "text": "The first day of the garden project brought bright sunshine and a crowd of volunteers, which seemed ______ to the organizers, who felt sure the whole plan would succeed.",
+    "options": [
+     "tiring",
+     "confusing",
+     "accidental",
+     "auspicious"
+    ],
+    "answer": 3,
+    "why": "The good start made them sure of success, so the missing word means showing signs of future success."
    }
   },
   {
@@ -45878,15 +46565,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to find a way around a rule or obstacle",
+     "synonyms": [
+      "evade",
+      "bypass",
+      "sidestep"
+     ],
+     "antonyms": [
+      "obey",
+      "face"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During Prohibition in the 1920s, many Americans circumvented the ban on alcohol by buying drinks at secret bars called speakeasies.",
+     "form": "circumvented",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Colonial merchants circumvented British taxes in the 1760s by smuggling goods such as tea and sugar into American ports.",
+     "form": "circumvented",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some viruses circumvent immune defenses because mutations change their outer proteins, making them harder for the immune system to recognize.",
+     "form": "circumvent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Engineers circumvent a steep hillside by routing a railway along a longer, gentler curve that trains can climb safely.",
+     "form": "circumvent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the epic, the hero circumvents the guardian monster by sneaking through a hidden tunnel beneath its cave.",
+     "form": "circumvents",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the clever girl circumvents the king's ban on singing by humming her songs in a whisper.",
+     "form": "circumvents",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that people often circumvent unpopular rules by finding small loopholes rather than openly breaking them.",
+     "form": "circumvent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists observe that companies may circumvent high taxes by moving profits to countries where tax rates are lower.",
+     "form": "circumvent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Drivers circumvented the closed bridge by taking a longer route through the northern suburbs, and the morning commute stretched to two hours.",
+     "form": "circumvented",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many students circumvent school phone rules by hiding their devices inside textbooks during class, hoping that teachers will not notice.",
+     "form": "circumvent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 389,
     "zipf": 3.15,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "circum- (Latin)",
+     "meaning": "around"
+    },
+    {
+     "part": "venire (Latin)",
+     "meaning": "to come"
+    }
+   ],
+   "context": {
+    "text": "The company wanted to ______ the long approval process, so it quietly split one large project into several small ones that needed no outside review at all.",
+    "options": [
+     "repair",
+     "circumvent",
+     "measure",
+     "forbid"
+    ],
+    "answer": 1,
+    "why": "Splitting the project avoids the process, so the missing word means to find a way around an obstacle."
    }
   },
   {
@@ -45899,15 +46682,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "invented or imaginary, not real or true",
+     "synonyms": [
+      "imaginary",
+      "made-up",
+      "false"
+     ],
+     "antonyms": [
+      "real",
+      "genuine"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Donation of Constantine, a fictitious document used in the Middle Ages to support Church claims to land, was exposed as a forgery by Lorenzo Valla in 1440.",
+     "form": "fictitious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1938, a radio drama described a fictitious Martian invasion, and some listeners who missed the introduction mistook parts of it for real news reports.",
+     "form": "fictitious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Late in the 1800s some astronomers drew networks of canals on Mars, but the canals were fictitious, tricks of the eye caused by blurry telescope images.",
+     "form": "fictitious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Scientists once proposed a fictitious substance called phlogiston to explain combustion, but later experiments showed that the theory was wrong.",
+     "form": "fictitious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the fictitious kingdom of Verdania has no true map, yet readers can describe every road and river.",
+     "form": "fictitious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The author gave the villain a fictitious name so that no real family would be linked with his crimes in the story.",
+     "form": "fictitious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that fictitious social media profiles can make a small group appear to be a large movement.",
+     "form": "fictitious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists studying eyewitness memory warn that leading questions can cause witnesses to recall fictitious details that never occurred during an event.",
+     "form": "fictitious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Police warned residents about a fictitious charity that had collected donations after the storm and then disappeared.",
+     "form": "fictitious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Fact-checkers found that the viral story relied on a fictitious quote that no official had ever said.",
+     "form": "fictitious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 390,
     "zipf": 3.25,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "fingere (Latin)",
+     "meaning": "to shape, invent"
+    },
+    {
+     "part": "-icius (Latin)",
+     "meaning": "of the nature of"
+    }
+   ],
+   "context": {
+    "text": "The detective discovered that the man's address was ______; no such house existed on that street, and the name on the lease belonged to nobody at all.",
+    "options": [
+     "fictitious",
+     "expensive",
+     "familiar",
+     "crowded"
+    ],
+    "answer": 0,
+    "why": "No such house or person existed, so the missing word means invented and not real."
    }
   },
   {
@@ -45920,15 +46799,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "good at coming up with new ideas or methods",
+     "synonyms": [
+      "creative",
+      "resourceful",
+      "original"
+     ],
+     "antonyms": [
+      "uninspired",
+      "dull"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Leonardo da Vinci was one of the most inventive minds of the Renaissance, filling notebooks with sketches of flying machines and diving gear.",
+     "form": "inventive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Inventive farmers in the Netherlands during the 1600s drained huge areas of lake bed with windmill-powered pumps, creating new farmland.",
+     "form": "Inventive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During the Apollo 13 crisis in 1970, ground controllers devised an inventive way to fit the command module's square carbon-dioxide filters to round connectors.",
+     "form": "Inventive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Octopuses are inventive problem-solvers, and in laboratory tests some have opened screw-top jars to reach food placed inside.",
+     "form": "inventive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the story, the inventive tailor sews a coat from a hundred small patches that keeps out both wind and rain.",
+     "form": "inventive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the tale, the inventive girl builds a boat from a washtub and two broomsticks to cross the flooded field.",
+     "form": "inventive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Some creativity research suggests that people may produce more inventive ideas when they have time to explore possibilities without pressure.",
+     "form": "inventive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists say that cities where many different kinds of people mix often become centers of inventive business ideas.",
+     "form": "inventive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Inventive chefs in the city are mixing traditional recipes with new ingredients, and lines now form outside their small restaurants.",
+     "form": "Inventive",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Urban planners praised the city's inventive cooling program, which coats dark asphalt streets with reflective paint to lower summer temperatures.",
+     "form": "inventive",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 393,
     "zipf": 3.26,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "invenire (Latin)",
+     "meaning": "to come upon, find"
+    },
+    {
+     "part": "-ive (Latin)",
+     "meaning": "tending to"
+    }
+   ],
+   "context": {
+    "text": "The ______ mechanic fixed the broken bus using parts from three old machines, a clever solution that nobody else in the busy garage had ever thought of.",
+    "options": [
+     "careless",
+     "talkative",
+     "inventive",
+     "wealthy"
+    ],
+    "answer": 2,
+    "why": "He found a new, clever solution, so the missing word means good at coming up with new ideas."
    }
   },
   {
