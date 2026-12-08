@@ -39823,15 +39823,112 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to make something clear by explaining it in detail",
+     "synonyms": [
+      "clarify",
+      "explain",
+      "illuminate"
+     ],
+     "antonyms": [
+      "confuse",
+      "obscure",
+      "muddle"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Letters written by Roman soldiers at the fort of Vindolanda help historians elucidate daily life on the empire's northern frontier, from food supplies to birthday invitations.",
+     "form": "elucidate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Dead Sea Scrolls, found in caves between 1947 and 1956, are helping scholars elucidate how Jewish communities practiced their religion more than two thousand years ago.",
+     "form": "elucidate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The 1953 model of DNA as a double helix helped elucidate how genetic information can be copied each time a cell divides.",
+     "form": "elucidate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Using a powerful microscope, the biologist hoped to elucidate how the tiny hairs on a single cell move together to push it forward.",
+     "form": "elucidate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the final chapter of the mystery, the detective gathers the suspects and elucidates, step by step, how each small clue pointed to the gardener.",
+     "form": "elucidates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The narrator's grandmother never elucidated the strange family proverb, so the children puzzled over its meaning for years.",
+     "form": "elucidated",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Anthropologists living among the villagers kept detailed journals to elucidate how local customs about gift giving shaped trust between families.",
+     "form": "elucidate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Surveys alone could not elucidate why some neighborhoods recovered quickly after the flood, so researchers also interviewed residents about how neighbors had helped one another.",
+     "form": "elucidate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "At the press briefing, the mayor agreed to elucidate the new parking rules after several residents said the posted signs were confusing.",
+     "form": "elucidate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "A skilled science journalist can elucidate complicated medical findings for readers with no training, using plain words and everyday comparisons.",
+     "form": "elucidate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 902,
     "zipf": 2.7,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "e- (Latin)",
+     "meaning": "out, thoroughly"
+    },
+    {
+     "part": "lucidus (Latin)",
+     "meaning": "bright, clear"
+    }
+   ],
+   "context": {
+    "text": "The first draft of the report was so full of technical shorthand that even experts struggled to follow it. The editor asked the authors to ______ their main argument in plain language so that general readers could understand it.",
+    "options": [
+     "justify",
+     "shorten",
+     "elucidate",
+     "emphasize"
+    ],
+    "answer": 2,
+    "why": "The jargon-filled draft was hard to follow, and the goal is understanding, so the authors must make the argument clear by explaining it."
    }
   },
   {
@@ -39844,15 +39941,112 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to urge or provoke people into strong, often angry or violent action",
+     "synonyms": [
+      "provoke",
+      "inflame",
+      "rouse"
+     ],
+     "antonyms": [
+      "calm",
+      "pacify",
+      "soothe"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Angry speeches by local leaders helped incite western Pennsylvania farmers to attack federal tax collectors during the Whiskey Rebellion of 1794, a protest over a tax on liquor.",
+     "form": "incite",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Opponents of Tiberius Gracchus accused him of trying to incite poor citizens against wealthy landowners by proposing, in 133 BCE, to redistribute public land.",
+     "form": "incite",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists often play recordings of a rival's song to incite territorial birds to swoop at a decoy placed near their nests.",
+     "form": "incite",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "When a honeybee stings an intruder, the alarm scent it releases can incite nearby bees to join the attack on the same target.",
+     "form": "incite",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In Shakespeare's Julius Caesar, Mark Antony's funeral speech helps incite the Roman crowd to turn on the men who killed Caesar.",
+     "form": "incite",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fable, a sly crow tries to incite two sleeping hounds to snarl at each other by dropping a single bone between them.",
+     "form": "incite",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that crowds are easier to incite when people feel anonymous, because they worry less about being blamed personally for what happens.",
+     "form": "incite",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Political scientists warn that leaders who blame an entire group for a country's problems may incite ordinary citizens to harass their neighbors.",
+     "form": "incite",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The city denied the group a march permit, saying that the planned route and slogans were likely to incite violence downtown.",
+     "form": "incite",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Airlines can ban passengers who incite others to ignore the crew's instructions, because panic spreads quickly inside a crowded cabin.",
+     "form": "incite",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 913,
     "zipf": 3.12,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "toward, upon"
+    },
+    {
+     "part": "citare (Latin)",
+     "meaning": "to set in motion, rouse"
+    }
+   ],
+   "context": {
+    "text": "The organizer chose a calm tone and a hopeful message. She said she wanted the rally to unite the town, not to ______ anger among listeners who might then lash out at neighbors who disagreed.",
+    "options": [
+     "incite",
+     "express",
+     "conceal",
+     "deny"
+    ],
+    "answer": 0,
+    "why": "She wants to avoid causing listeners to become angry and lash out, so the missing word means to stir up strong feelings."
    }
   },
   {
@@ -39865,15 +40059,121 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "not genuine, even though made to look real",
+     "synonyms": [
+      "fake",
+      "bogus",
+      "counterfeit"
+     ],
+     "antonyms": [
+      "genuine",
+      "authentic",
+      "real"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "seeming logical or connected but actually false or misleading",
+     "synonyms": [
+      "misleading",
+      "unfounded",
+      "false"
+     ],
+     "antonyms": [
+      "valid",
+      "sound"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval pilgrims sometimes paid for spurious relics, such as bones that dishonest merchants falsely claimed had belonged to saints.",
+     "form": "spurious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1440, the scholar Lorenzo Valla proved that the Donation of Constantine, a document claiming imperial gifts to the pope, was spurious by studying its Latin.",
+     "form": "spurious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Early X-ray photographs sometimes contained spurious spots, which turned out to be scratches or dust on the film rather than real features of the bone.",
+     "form": "spurious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Because both ice cream sales and shark sightings rise in summer, a graph can show a spurious connection between them even though neither causes the other.",
+     "form": "spurious",
+     "sense": 1,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the con man hands the widow a spurious deed to the land, printed on old paper so that it looks decades old.",
+     "form": "spurious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The poet scorned the critic's spurious praise, suspecting that it was meant to flatter a rich patron rather than to judge the poems honestly.",
+     "form": "spurious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Scholars of propaganda note that governments often spread spurious statistics, numbers that look scientific but have no honest source, to make their policies seem successful.",
+     "form": "spurious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Social scientists test whether a result is spurious by checking if it disappears once other factors, such as income, are held constant.",
+     "form": "spurious",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "Fraud investigators warn that spurious charities often copy the names and logos of well-known relief organizations to trick generous donors.",
+     "form": "spurious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The newspaper printed a correction after a spurious quotation, invented by an anonymous website, was wrongly credited to a local official.",
+     "form": "spurious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 920,
     "zipf": 2.96,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "spurius (Latin)",
+     "meaning": "illegitimate, false, not genuine"
+    }
+   ],
+   "context": {
+    "text": "The collector paid a large sum for the letter, believing it was written by a famous general. Experts later found that the paper was modern and the handwriting had been copied, proving that the letter was ______.",
+    "options": [
+     "rare",
+     "spurious",
+     "faded",
+     "private"
+    ],
+    "answer": 1,
+    "why": "Modern paper and copied handwriting show that the letter was a fake, not a real document by the general."
    }
   },
   {
@@ -39886,15 +40186,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "with everyone in complete agreement",
+     "synonyms": [
+      "united",
+      "undivided",
+      "unified"
+     ],
+     "antonyms": [
+      "divided",
+      "split"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Supreme Court's 1954 decision in Brown v. Board of Education was unanimous, with all nine justices agreeing that separate schools for Black and white children were unequal.",
+     "form": "unanimous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Continental Congress adopted the Declaration of Independence by a unanimous vote of the twelve colonies that voted, although New York's delegates did not vote.",
+     "form": "unanimous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Paleontologists were unanimous in classifying the fossil as a pterosaur, since its elongated finger bone matched the wing-supporting finger of known specimens.",
+     "form": "unanimous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Honeybee scouts advertise possible nest sites with dances, and over several hours their support usually settles on one site, so the swarm's choice becomes almost unanimous.",
+     "form": "unanimous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the classic courtroom drama Twelve Angry Men, the first vote is far from unanimous, since one juror votes not guilty.",
+     "form": "unanimous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The villagers in the story are unanimous in their praise for the baker, so the stranger begins to suspect that they are afraid of him.",
+     "form": "unanimous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Anthropologists have described small communities that make major decisions by talking until everyone agrees, because a unanimous result keeps the group united without any voting.",
+     "form": "unanimous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists who study group decisions note that requiring unanimous agreement can give one stubborn member the power to block everyone else.",
+     "form": "unanimous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Federal criminal juries must reach a unanimous verdict, meaning every juror must agree before a defendant can be convicted.",
+     "form": "unanimous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The committee's unanimous decision to ban phones during class surprised parents, who had expected at least one member to object.",
+     "form": "unanimous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 921,
     "zipf": 3.68,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "unus (Latin)",
+     "meaning": "one"
+    },
+    {
+     "part": "animus (Latin)",
+     "meaning": "mind, spirit"
+    }
+   ],
+   "context": {
+    "text": "Before the meeting, several members expected a fierce argument. Instead, every member of the council raised a hand in favor of the plan, and the ______ vote surprised even its supporters.",
+    "options": [
+     "narrow",
+     "secret",
+     "unanimous",
+     "rushed"
+    ],
+    "answer": 2,
+    "why": "Every member raised a hand in favor, so the vote showed complete agreement rather than a close or divided result."
    }
   },
   {
@@ -39907,15 +40303,108 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "based on a mistake in reasoning, so false or misleading",
+     "synonyms": [
+      "flawed",
+      "faulty",
+      "misleading"
+     ],
+     "antonyms": [
+      "sound",
+      "valid",
+      "logical"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Nineteenth-century scientific racism relied on fallacious arguments, such as measuring skulls and then claiming that the numbers proved one group was naturally superior.",
+     "form": "fallacious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "For centuries, people accepted Aristotle's fallacious claim that heavier objects fall faster than lighter ones, until careful experiments around 1600 showed that, without air resistance, they fall at the same rate.",
+     "form": "fallacious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The idea that lightning never strikes the same place twice is fallacious, since tall buildings such as the Empire State Building are hit many times each year.",
+     "form": "fallacious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "It is fallacious to conclude that a medicine works just because a patient felt better after taking it, since many illnesses improve on their own.",
+     "form": "fallacious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the satire, the mayor offers a fallacious argument: all good leaders wear hats, and he wears a hat, so he must be a good leader.",
+     "form": "fallacious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The lawyer in the novel wins over the jury with fallacious reasoning, hiding the holes in his story behind passionate speeches and dramatic pauses.",
+     "form": "fallacious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "A fallacious argument often attacks a speaker's character instead of the idea, as when someone dismisses a proposal simply because its author dresses badly.",
+     "form": "fallacious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists say it is fallacious to assume that one group's gain must be another's loss, since trade and new jobs can leave both groups better off.",
+     "form": "fallacious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The advertisement offered a fallacious comparison, claiming that its juice is healthier because it has no cholesterol, though no fruit juice contains any.",
+     "form": "fallacious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Fact-checkers called the viral post's reasoning fallacious, because it blamed a new local tax for store closings that had actually begun two years earlier.",
+     "form": "fallacious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 925,
     "zipf": 2.64,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "fallax (Latin), from fallere",
+     "meaning": "deceptive; to deceive"
+    }
+   ],
+   "context": {
+    "text": "A student argued that because her team won every game when she wore her lucky socks, the socks must cause the wins. Her teacher replied that the reasoning was ______, since it confuses coincidence with cause.",
+    "options": [
+     "fallacious",
+     "persuasive",
+     "dishonest",
+     "popular"
+    ],
+    "answer": 0,
+    "why": "The teacher says the argument mistakes coincidence for cause, which means the reasoning itself is flawed."
    }
   },
   {
@@ -39928,15 +40417,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to mention something indirectly, without naming it directly",
+     "synonyms": [
+      "hint",
+      "refer",
+      "imply"
+     ],
+     "antonyms": [
+      "specify",
+      "state"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Because censors read every letter, soldiers in World War I often alluded to battles only vaguely, writing that they had seen some excitement instead of naming places or events.",
+     "form": "alluded",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some spirituals sung by enslaved people may have alluded to escape, using the image of crossing the River Jordan to hint at reaching freedom in the North.",
+     "form": "alluded",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The name dandelion comes from the French dent de lion, meaning lion's tooth, and alludes to the plant's jagged leaves.",
+     "form": "alludes",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In her lab notebook, the physicist only alluded to the unexpected spark, writing that something odd happened, and gave no details until she could repeat it.",
+     "form": "alluded",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Poets often borrow from ancient myths; a poem that mentions someone flying too near the sun alludes to the story of Icarus.",
+     "form": "alludes",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the grandfather alludes to the family's money troubles only by sighing and glancing at the empty fireplace, never speaking of them aloud.",
+     "form": "alludes",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Anthropologists observe that in many cultures people allude to death with soft phrases, such as saying that someone passed away, rather than naming it plainly.",
+     "form": "allude",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A teacher who says some students seem distracted may be alluding to one particular student without embarrassing him in front of the class.",
+     "form": "alluding",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The senator never named her rival but alluded to him, telling reporters that some people in this race have never run a business.",
+     "form": "alluded",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Music videos often allude to classic films, hoping that older viewers will recognize the reference and feel a pleasant jolt of nostalgia.",
+     "form": "allude",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 931,
     "zipf": 2.7,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ad- (Latin)",
+     "meaning": "toward"
+    },
+    {
+     "part": "ludere (Latin)",
+     "meaning": "to play"
+    }
+   ],
+   "context": {
+    "text": "The manager never once said the word layoffs. Instead, she ______ to difficult choices ahead and a smaller team, leaving the employees to guess her meaning.",
+    "options": [
+     "objected",
+     "listened",
+     "admitted",
+     "alluded"
+    ],
+    "answer": 3,
+    "why": "She never stated the news directly and left others to guess, so the missing word means to refer to it indirectly."
    }
   },
   {
@@ -39949,15 +40534,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "directly related to the matter being discussed",
+     "synonyms": [
+      "relevant",
+      "applicable",
+      "related"
+     ],
+     "antonyms": [
+      "irrelevant",
+      "unrelated"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "When Howard Carter opened Tutankhamun's tomb in 1922, his team catalogued every object, recording pertinent details such as exactly where each item had been found.",
+     "form": "pertinent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Before the Apollo 11 landing in 1969, engineers practiced simulated emergencies so that they could quickly find the pertinent checklist whenever something went wrong.",
+     "form": "pertinent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A clear lab report highlights only pertinent variables, such as temperature and pressure, rather than unrelated details like the color of the laboratory walls.",
+     "form": "pertinent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Before prescribing a medicine, a doctor asks pertinent questions, such as whether the patient has allergies or takes other drugs.",
+     "form": "pertinent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The detective in the story ignores gossip about the victim's hat and listens only for pertinent facts, like who had a key to the locked study.",
+     "form": "pertinent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "When the young heroine finally speaks to the king, she tells him only what is pertinent, trusting that a short, clear answer will earn his respect.",
+     "form": "pertinent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Survey designers try to ask only pertinent questions, since long forms that wander off topic cause many people to quit before they finish.",
+     "form": "pertinent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists note that witnesses may remember fewer pertinent details of a crime when a weapon draws their attention away from everything else.",
+     "form": "pertinent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The librarian showed the student how to search a database for articles pertinent to her topic instead of scrolling through thousands of results.",
+     "form": "pertinent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The moderator reminded the candidates to keep their answers pertinent to each question rather than repeating familiar campaign slogans.",
+     "form": "pertinent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 941,
     "zipf": 3.36,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "per- (Latin)",
+     "meaning": "through, thoroughly"
+    },
+    {
+     "part": "tenere (Latin)",
+     "meaning": "to hold"
+    }
+   ],
+   "context": {
+    "text": "The witness kept drifting into stories about his family vacation. The judge cut him off. Please stay on topic, she said, and share only ______ details about the broken window.",
+    "options": [
+     "personal",
+     "pertinent",
+     "colorful",
+     "dramatic"
+    ],
+    "answer": 1,
+    "why": "The judge wants him to stay on topic, so the missing word means details that are directly related to the broken window."
    }
   },
   {
@@ -39970,15 +40651,104 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "meant to teach a lesson, sometimes in a preachy way",
+     "synonyms": [
+      "instructive",
+      "educational",
+      "moralizing"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "In the 1800s, the McGuffey Readers filled American classrooms with didactic stories that taught children honesty, thrift, and obedience along with reading.",
+     "form": "didactic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Victorian etiquette manuals for young women were so didactic that they listed rules for everything from posture to the proper way to answer a letter.",
+     "form": "didactic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The museum's new exhibit avoids didactic signs and instead lets visitors discover the laws of motion by rolling balls down ramps.",
+     "form": "didactic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A good science textbook explains ideas clearly without sounding didactic, trusting students to see why careful experiments matter instead of lecturing them about how to study.",
+     "form": "didactic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Many fables are didactic, ending with a short moral that states the lesson plainly, such as the advice that slow and steady wins the race.",
+     "form": "didactic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Some readers found the novel too didactic, since the author kept stopping the story so that a character could give a speech about honesty.",
+     "form": "didactic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Educators debate whether didactic teaching, in which the teacher lectures and students listen, helps children learn as well as hands-on projects do.",
+     "form": "didactic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Parents who are too didactic, turning every ordinary moment into a lecture, may find that their teenagers simply stop listening.",
+     "form": "didactic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The streaming series was praised for avoiding didactic scenes about climate change, instead showing the problem through its characters' daily struggles.",
+     "form": "didactic",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Critics called the public safety video didactic, complaining that its narrator lectured viewers instead of showing them why seatbelts matter.",
+     "form": "didactic",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 945,
     "zipf": 2.74,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "didaskein (Greek)",
+     "meaning": "to teach"
+    }
+   ],
+   "context": {
+    "text": "The author's new picture book has a talking squirrel who stops every few pages to explain exactly why sharing is good. Reviewers called the story ______, saying it felt more like a lecture than an adventure.",
+    "options": [
+     "heartwarming",
+     "gloomy",
+     "suspenseful",
+     "didactic"
+    ],
+    "answer": 3,
+    "why": "The squirrel keeps stopping to explain the lesson, so the story feels like a lecture, which is what didactic means."
    }
   },
   {
@@ -39991,15 +40761,110 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "happening or existing during the same period of time",
+     "synonyms": [
+      "concurrent",
+      "simultaneous",
+      "coincident"
+     ],
+     "antonyms": [
+      "subsequent"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The diary of Samuel Pepys offers a contemporaneous account of the Great Fire of London in 1666, written while flames were still burning across the city.",
+     "form": "contemporaneous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The ancient Maya and the early Roman Empire were contemporaneous civilizations, flourishing during the same centuries even though neither knew the other existed.",
+     "form": "contemporaneous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Because two rock layers contain contemporaneous fossils, geologists conclude that the animals lived at the same time, even though the layers lie far apart.",
+     "form": "contemporaneous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers noticed that a brief burst of X-rays was contemporaneous with a flash of radio waves, suggesting that both signals came from the same event in space.",
+     "form": "contemporaneous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Some of the war poems are contemporaneous with the fighting, written in trenches and tents while the battles were still going on.",
+     "form": "contemporaneous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the narrator's quarrel with her sister is contemporaneous with the town's great flood, so the two disasters blur together in her memory.",
+     "form": "contemporaneous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Demographers study how contemporaneous shifts in housing costs and childcare expenses combine to influence when young adults decide to start families.",
+     "form": "contemporaneous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists have noted that the rise of radio and the growth of mass advertising were contemporaneous, each helping the other spread across the country in the 1920s.",
+     "form": "contemporaneous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Reporters on the scene posted contemporaneous updates during the storm, so readers could follow events as they happened instead of waiting for the evening news.",
+     "form": "contemporaneous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Courts often favor contemporaneous records, such as time-stamped text messages, over memories of a conversation described years afterward.",
+     "form": "contemporaneous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 946,
     "zipf": 2.84,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "con- (Latin)",
+     "meaning": "together, with"
+    },
+    {
+     "part": "tempus (Latin)",
+     "meaning": "time"
+    }
+   ],
+   "context": {
+    "text": "The two inventors worked in different countries and never met, yet each built a nearly identical machine in the same year. Historians describe their breakthroughs as ______, not as copies of each other.",
+    "options": [
+     "scattered",
+     "inherited",
+     "accidental",
+     "contemporaneous"
+    ],
+    "answer": 3,
+    "why": "The machines were built in the same year without contact, so the breakthroughs happened during the same period."
    }
   },
   {
@@ -40012,15 +40877,112 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to let go of something you have, such as a claim, job, or control",
+     "synonyms": [
+      "surrender",
+      "yield",
+      "release"
+     ],
+     "antonyms": [
+      "keep",
+      "retain",
+      "hold"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1936, King Edward VIII chose to relinquish the British throne so that he could marry Wallis Simpson, an American divorcee.",
+     "form": "relinquish",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Roman leader Cincinnatus is said to have relinquished absolute power and returned to his farm as soon as the emergency had passed.",
+     "form": "relinquished",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "As a glacier retreats, it relinquishes land it covered for thousands of years, leaving bare rock and gravel exposed to the open air.",
+     "form": "relinquishes",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "When a hermit crab finds a larger shell, it relinquishes its old one, which another crab may then claim as a new home.",
+     "form": "relinquishes",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the stubborn captain will not relinquish command of the sinking ship, even when the crew begs him to reach the lifeboats.",
+     "form": "relinquish",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "At the end of the tale, the miser finally relinquishes his hoard of gold to feed the starving village, and his cold heart begins to soften.",
+     "form": "relinquishes",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Behavioral economists have found that people often demand more money to relinquish a mug they own than they would pay to buy the same mug.",
+     "form": "relinquish",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "In many families, an aging parent finds it difficult to relinquish control of the household finances, even when a son or daughter offers help.",
+     "form": "relinquish",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The company's founder agreed to relinquish control of the board after investors pressed for new leadership.",
+     "form": "relinquish",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Under the agreement, the tenant promised to relinquish the apartment by the end of the month, and the landlord promised to return her deposit.",
+     "form": "relinquish",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 951,
     "zipf": 3.12,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "re- (Latin)",
+     "meaning": "back, behind"
+    },
+    {
+     "part": "linquere (Latin)",
+     "meaning": "to leave"
+    }
+   ],
+   "context": {
+    "text": "The old mayor had led the town for thirty years, and he insisted that no one else could do the job. Even after losing the election, he was slow to ______ his office and hand over the keys.",
+    "options": [
+     "defend",
+     "expand",
+     "relinquish",
+     "decorate"
+    ],
+    "answer": 2,
+    "why": "He lost the election and was supposed to hand over the keys, so the missing word means to give up the office."
    }
   },
   {
