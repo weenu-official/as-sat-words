@@ -1,0 +1,420 @@
+[
+ {
+  "id": "benevolent",
+  "senses": [
+   {
+    "synonyms": [
+     "kind",
+     "generous",
+     "charitable"
+    ],
+    "antonyms": [
+     "malevolent",
+     "unkind"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "benevolens (Latin)",
+    "meaning": "well-wishing"
+   },
+   {
+    "part": "bene (Latin)",
+    "meaning": "well"
+   },
+   {
+    "part": "velle (Latin)",
+    "meaning": "to wish"
+   }
+  ],
+  "context": {
+   "text": "The retired teacher was known as a ______ neighbor, quietly paying for groceries and winter coats for families who were struggling to get by.",
+   "options": [
+    "thrifty",
+    "benevolent",
+    "reclusive",
+    "eccentric"
+   ],
+   "answer": 1,
+   "why": "Quietly paying for others' needs shows kindness and generosity."
+  }
+ },
+ {
+  "id": "indispensable",
+  "senses": [
+   {
+    "synonyms": [
+     "essential",
+     "vital",
+     "crucial"
+    ],
+    "antonyms": [
+     "unnecessary",
+     "dispensable",
+     "optional"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "dispensare (Latin)",
+    "meaning": "to weigh out, to distribute"
+   }
+  ],
+  "context": {
+   "text": "On a long space mission, a steady supply of oxygen is ______ to the crew, because the crew cannot breathe without it.",
+   "options": [
+    "scarce",
+    "predictable",
+    "unfamiliar",
+    "indispensable"
+   ],
+   "answer": 3,
+   "why": "No one survives without oxygen, so it is absolutely necessary."
+  }
+ },
+ {
+  "id": "involuntary",
+  "senses": [
+   {
+    "synonyms": [
+     "automatic",
+     "reflexive",
+     "unconscious"
+    ],
+    "antonyms": [
+     "deliberate",
+     "intentional",
+     "controlled"
+    ]
+   },
+   {
+    "synonyms": [
+     "forced",
+     "coerced",
+     "compelled"
+    ],
+    "antonyms": [
+     "voluntary",
+     "willing",
+     "optional"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "voluntas (Latin)",
+    "meaning": "will, wish"
+   }
+  ],
+  "context": {
+   "text": "When the doctor tapped just below the patient's kneecap, her leg gave a sudden ______ kick that she could neither start nor stop by deciding to.",
+   "options": [
+    "involuntary",
+    "hesitant",
+    "rhythmic",
+    "painful"
+   ],
+   "answer": 0,
+   "why": "A kick she cannot start or stop by choice happens without conscious control."
+  }
+ },
+ {
+  "id": "figurative",
+  "senses": [
+   {
+    "synonyms": [
+     "metaphorical",
+     "nonliteral",
+     "symbolic"
+    ],
+    "antonyms": [
+     "literal"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "figura (Latin)",
+    "meaning": "form, shape, figure"
+   }
+  ],
+  "context": {
+   "text": "When the coach told his team that the other squad was a wall of steel, he meant it in a ______ sense, and the players understood he was not describing the other team's equipment.",
+   "options": [
+    "technical",
+    "narrow",
+    "figurative",
+    "formal"
+   ],
+   "answer": 2,
+   "why": "No one is truly made of metal, so the phrase is a non-literal comparison."
+  }
+ },
+ {
+  "id": "preposterous",
+  "senses": [
+   {
+    "synonyms": [
+     "absurd",
+     "ridiculous",
+     "ludicrous"
+    ],
+    "antonyms": [
+     "sensible",
+     "reasonable",
+     "rational"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "praeposterus (Latin)",
+    "meaning": "inverted, absurd"
+   },
+   {
+    "part": "prae- (Latin)",
+    "meaning": "before"
+   },
+   {
+    "part": "posterus (Latin)",
+    "meaning": "coming after"
+   }
+  ],
+  "context": {
+   "text": "The inventor's claim that his bicycle could cross the Atlantic by pedaling underwater was so ______ that the engineers in the audience burst out laughing before he finished.",
+   "options": [
+    "preposterous",
+    "ambitious",
+    "controversial",
+    "premature"
+   ],
+   "answer": 0,
+   "why": "A claim that makes experts laugh is absurd and contrary to reason."
+  }
+ },
+ {
+  "id": "reiterate",
+  "senses": [
+   {
+    "synonyms": [
+     "repeat",
+     "restate",
+     "recapitulate"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "re- (Latin)",
+    "meaning": "again"
+   },
+   {
+    "part": "iterare (Latin)",
+    "meaning": "to repeat"
+   }
+  ],
+  "context": {
+   "text": "Because several students had missed the announcement, the principal chose to ______ the new bell schedule at the end of the assembly to make sure every student had heard it.",
+   "options": [
+    "postpone",
+    "cancel",
+    "reiterate",
+    "shorten"
+   ],
+   "answer": 2,
+   "why": "Saying the schedule again ensures everyone hears it."
+  }
+ },
+ {
+  "id": "audacious",
+  "senses": [
+   {
+    "synonyms": [
+     "bold",
+     "daring",
+     "venturesome"
+    ],
+    "antonyms": [
+     "timid",
+     "fearful",
+     "diffident"
+    ]
+   },
+   {
+    "synonyms": [
+     "brazen",
+     "impudent",
+     "insolent"
+    ],
+    "antonyms": [
+     "respectful",
+     "deferential"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "audax (Latin)",
+    "meaning": "bold, daring"
+   },
+   {
+    "part": "audere (Latin)",
+    "meaning": "to dare"
+   }
+  ],
+  "context": {
+   "text": "Few investors believed the ______ plan to build a solar-powered city in the middle of the desert would succeed, but its founder was willing to risk everything on it.",
+   "options": [
+    "secretive",
+    "premature",
+    "temporary",
+    "audacious"
+   ],
+   "answer": 3,
+   "why": "A huge, risky plan that few believed in is boldly daring."
+  }
+ },
+ {
+  "id": "scandalous",
+  "senses": [
+   {
+    "synonyms": [
+     "shocking",
+     "outrageous",
+     "disgraceful"
+    ],
+    "antonyms": [
+     "respectable",
+     "honorable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "scandalum (Late Latin)",
+    "meaning": "cause of offense"
+   },
+   {
+    "part": "skandalon (Greek)",
+    "meaning": "trap, stumbling block"
+   }
+  ],
+  "context": {
+   "text": "The newspaper's report that the senator had used campaign funds for private vacations was so ______ that thousands of readers wrote angry letters demanding his resignation.",
+   "options": [
+    "unverified",
+    "scandalous",
+    "exaggerated",
+    "confidential"
+   ],
+   "answer": 1,
+   "why": "Angry letters show public outrage at shocking misconduct."
+  }
+ },
+ {
+  "id": "prevalence",
+  "senses": [
+   {
+    "synonyms": [
+     "commonness",
+     "pervasiveness",
+     "ubiquity"
+    ],
+    "antonyms": [
+     "rarity",
+     "scarcity",
+     "uncommonness"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "praevalere (Latin)",
+    "meaning": "to be stronger, to prevail"
+   },
+   {
+    "part": "prae- (Latin)",
+    "meaning": "before"
+   },
+   {
+    "part": "valere (Latin)",
+    "meaning": "to be strong"
+   }
+  ],
+  "context": {
+   "text": "Public health officials track the ______ of seasonal flu each winter by measuring what share of a city's residents are sick at a given time, which helps hospitals decide how many beds to prepare.",
+   "options": [
+    "prevalence",
+    "severity",
+    "origin",
+    "duration"
+   ],
+   "answer": 0,
+   "why": "Counting the share of residents who are sick measures how widespread it is."
+  }
+ },
+ {
+  "id": "concede",
+  "senses": [
+   {
+    "synonyms": [
+     "admit",
+     "acknowledge",
+     "confess"
+    ],
+    "antonyms": [
+     "deny",
+     "dispute",
+     "reject"
+    ]
+   },
+   {
+    "synonyms": [
+     "yield",
+     "surrender",
+     "relinquish"
+    ],
+    "antonyms": [
+     "retain",
+     "withhold"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "concedere (Latin)",
+    "meaning": "to give way, to grant"
+   },
+   {
+    "part": "com- (Latin)",
+    "meaning": "together"
+   },
+   {
+    "part": "cedere (Latin)",
+    "meaning": "to yield, to go"
+   }
+  ],
+  "context": {
+   "text": "After watching the replay several times, the defender reluctantly had to ______ that the shot had crossed the line before the goalkeeper pulled it back.",
+   "options": [
+    "insist",
+    "speculate",
+    "concede",
+    "complain"
+   ],
+   "answer": 2,
+   "why": "Reluctantly admitting a fact against his side is conceding it."
+  }
+ }
+]
