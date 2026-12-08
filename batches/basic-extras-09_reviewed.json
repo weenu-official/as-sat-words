@@ -1,0 +1,397 @@
+[
+ {
+  "id": "similarity",
+  "senses": [
+   {
+    "synonyms": [
+     "likeness",
+     "resemblance",
+     "correspondence"
+    ],
+    "antonyms": [
+     "dissimilarity",
+     "difference"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "similis (Latin)",
+    "meaning": "like, resembling"
+   }
+  ],
+  "context": {
+   "text": "Although the two languages developed in different regions, linguists were struck by the ______ between their basic vocabularies, since the words for family members and numbers were hard to tell apart.",
+   "options": [
+    "complexity",
+    "similarity",
+    "independence",
+    "evolution"
+   ],
+   "answer": 1,
+   "why": "Words that are almost the same show a likeness between the languages."
+  }
+ },
+ {
+  "id": "definite",
+  "senses": [
+   {
+    "synonyms": [
+     "explicit",
+     "specific",
+     "unambiguous"
+    ],
+    "antonyms": [
+     "vague",
+     "unclear",
+     "ambiguous"
+    ]
+   },
+   {
+    "synonyms": [
+     "certain",
+     "sure",
+     "inevitable"
+    ],
+    "antonyms": [
+     "doubtful",
+     "uncertain"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "definire (Latin)",
+    "meaning": "to set limits, to define"
+   },
+   {
+    "part": "finis (Latin)",
+    "meaning": "end, boundary"
+   }
+  ],
+  "context": {
+   "text": "Before signing the contract, the buyer asked the seller for a ______ answer about the delivery date, since earlier emails had only promised that the goods would arrive sometime this spring.",
+   "options": [
+    "provisional",
+    "conditional",
+    "polite",
+    "definite"
+   ],
+   "answer": 3,
+   "why": "Replies that were too general call for an answer that is clear and specific."
+  }
+ },
+ {
+  "id": "disturbance",
+  "senses": [
+   {
+    "synonyms": [
+     "disruption",
+     "interruption",
+     "intrusion"
+    ],
+    "antonyms": [
+     "stability",
+     "continuity"
+    ]
+   },
+   {
+    "synonyms": [
+     "riot",
+     "commotion",
+     "disorder"
+    ],
+    "antonyms": [
+     "order",
+     "peace"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "dis- (Latin)",
+    "meaning": "apart"
+   },
+   {
+    "part": "turbare (Latin)",
+    "meaning": "to throw into confusion"
+   }
+  ],
+  "context": {
+   "text": "Police were called to the square late that night after a ______ broke out in the crowd and several market stalls were overturned.",
+   "options": [
+    "disturbance",
+    "celebration",
+    "rehearsal",
+    "inspection"
+   ],
+   "answer": 0,
+   "why": "Shouting and overturned stalls describe a noisy, disorderly outbreak."
+  }
+ },
+ {
+  "id": "volition",
+  "senses": [
+   {
+    "synonyms": [
+     "will",
+     "choice"
+    ],
+    "antonyms": [
+     "compulsion",
+     "coercion"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "velle (Latin)",
+    "meaning": "to wish, to will"
+   }
+  ],
+  "context": {
+   "text": "The defendant argued that he had chosen freely, yet messages showed that weeks of pressure had left little room for his own ______ when he signed the agreement.",
+   "options": [
+    "knowledge",
+    "curiosity",
+    "volition",
+    "generosity"
+   ],
+   "answer": 2,
+   "why": "Pressure undercuts the claim that he acted from his own free will."
+  }
+ },
+ {
+  "id": "compensate",
+  "senses": [
+   {
+    "synonyms": [
+     "offset",
+     "counterbalance",
+     "counteract"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "pay",
+     "reimburse",
+     "remunerate"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "com- (Latin)",
+    "meaning": "together, with"
+   },
+   {
+    "part": "pensare (Latin)",
+    "meaning": "to weigh, to pay"
+   }
+  ],
+  "context": {
+   "text": "Because he had lost the sight in one eye and could no longer judge distances well, the old carpenter learned to ______ by moving his head constantly and trusting his sense of touch to judge each board.",
+   "options": [
+    "recover",
+    "retire",
+    "compensate",
+    "concentrate"
+   ],
+   "answer": 2,
+   "why": "He makes up for a weakness in sight by relying on other skills."
+  }
+ },
+ {
+  "id": "accumulation",
+  "senses": [
+   {
+    "synonyms": [
+     "buildup",
+     "accretion",
+     "gathering"
+    ],
+    "antonyms": [
+     "dispersal",
+     "reduction"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "accumulare (Latin)",
+    "meaning": "to heap up"
+   },
+   {
+    "part": "cumulus (Latin)",
+    "meaning": "heap, pile"
+   }
+  ],
+  "context": {
+   "text": "Geologists explained that the thick bands of sedimentary rock along the canyon wall were the result of a slow ______ of sand and mud over millions of years.",
+   "options": [
+    "accumulation",
+    "excavation",
+    "migration",
+    "inspection"
+   ],
+   "answer": 0,
+   "why": "Thick layers arising slowly over time point to a gradual build-up."
+  }
+ },
+ {
+  "id": "substitution",
+  "senses": [
+   {
+    "synonyms": [
+     "replacement",
+     "swap"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "sub- (Latin)",
+    "meaning": "under, in place of"
+   },
+   {
+    "part": "statuere (Latin)",
+    "meaning": "to set, to place"
+   }
+  ],
+  "context": {
+   "text": "When the star player was injured in the first half, the coach made a quick ______ and a young reserve ran onto the field.",
+   "options": [
+    "announcement",
+    "timeout",
+    "penalty",
+    "substitution"
+   ],
+   "answer": 3,
+   "why": "Sending a reserve onto the field is putting one player in place of another."
+  }
+ },
+ {
+  "id": "tolerate",
+  "senses": [
+   {
+    "synonyms": [
+     "endure",
+     "bear",
+     "brook"
+    ],
+    "antonyms": [
+     "reject",
+     "refuse"
+    ]
+   },
+   {
+    "synonyms": [
+     "withstand",
+     "survive",
+     "resist"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "tolerare (Latin)",
+    "meaning": "to bear, to endure"
+   }
+  ],
+  "context": {
+   "text": "Many desert cacti are able to ______ long periods without rain because their thick stems store water.",
+   "options": [
+    "anticipate",
+    "tolerate",
+    "prevent",
+    "avoid"
+   ],
+   "answer": 1,
+   "why": "Stored water lets the plants endure drought without harm."
+  }
+ },
+ {
+  "id": "proponent",
+  "senses": [
+   {
+    "synonyms": [
+     "advocate",
+     "supporter",
+     "backer"
+    ],
+    "antonyms": [
+     "opponent",
+     "adversary"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "pro- (Latin)",
+    "meaning": "forward"
+   },
+   {
+    "part": "ponere (Latin)",
+    "meaning": "to put, to place"
+   }
+  ],
+  "context": {
+   "text": "As a leading ______ of free public libraries, the industrialist funded hundreds of them and urged other wealthy donors to do the same.",
+   "options": [
+    "proponent",
+    "historian",
+    "regulator",
+    "beneficiary"
+   ],
+   "answer": 0,
+   "why": "Funding libraries and urging every town to have one marks a supporter of the cause."
+  }
+ },
+ {
+  "id": "approximate",
+  "senses": [
+   {
+    "synonyms": [
+     "estimated",
+     "inexact",
+     "imprecise"
+    ],
+    "antonyms": [
+     "exact"
+    ]
+   },
+   {
+    "synonyms": [
+     "approach",
+     "near"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "approximare (Latin)",
+    "meaning": "to come near"
+   },
+   {
+    "part": "proximus (Latin)",
+    "meaning": "nearest"
+   }
+  ],
+  "context": {
+   "text": "Because the old records were incomplete, historians could give only an ______ date for the building's construction, somewhere between 1820 and 1840.",
+   "options": [
+    "official",
+    "documented",
+    "approximate",
+    "obvious"
+   ],
+   "answer": 2,
+   "why": "A range of twenty years shows the date is close but not exact."
+  }
+ }
+]
