@@ -26593,7 +26593,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "providing a benefit or advantage"
+     "def": "providing a benefit or advantage",
+     "synonyms": [
+      "beneficial",
+      "favorable",
+      "profitable"
+     ],
+     "antonyms": [
+      "disadvantageous",
+      "harmful",
+      "unfavorable"
+     ]
     }
    ],
    "examples": [
@@ -26666,6 +26676,27 @@
     "zipf": 3.33,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "avantage (Old French)",
+     "meaning": "advantage, benefit"
+    },
+    {
+     "part": "abante (Late Latin)",
+     "meaning": "from before"
+    }
+   ],
+   "context": {
+    "text": "Because the corner shop sat beside the busy train station, the owner knew the location would be ______ for sales, since thousands of commuters walked past every morning.",
+    "options": [
+     "costly",
+     "temporary",
+     "advantageous",
+     "unusual"
+    ],
+    "answer": 2,
+    "why": "Heavy foot traffic gives the shop a benefit."
    }
   },
   {
@@ -26681,11 +26712,28 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "relating to basic questions about reality and existence"
+     "def": "relating to basic questions about reality and existence",
+     "synonyms": [
+      "philosophical",
+      "ontological"
+     ],
+     "antonyms": [
+      "physical",
+      "material"
+     ]
     },
     {
      "pos": "adj",
-     "def": "highly abstract or theoretical"
+     "def": "highly abstract or theoretical",
+     "synonyms": [
+      "abstract",
+      "theoretical",
+      "abstruse"
+     ],
+     "antonyms": [
+      "concrete",
+      "tangible"
+     ]
     }
    ],
    "examples": [
@@ -26758,6 +26806,27 @@
     "zipf": 3.22,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "meta (Greek)",
+     "meaning": "after, beyond"
+    },
+    {
+     "part": "physika (Greek)",
+     "meaning": "things of nature"
+    }
+   ],
+   "context": {
+    "text": "The seminar moved from lab results to ______ questions, such as whether numbers exist apart from the minds that think about them.",
+    "options": [
+     "metaphysical",
+     "historical",
+     "ethical",
+     "legal"
+    ],
+    "answer": 0,
+    "why": "Asking whether numbers exist independently is a question about the nature of reality."
    }
   },
   {
@@ -26773,7 +26842,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "famous and admired for past achievements"
+     "def": "famous and admired for past achievements",
+     "synonyms": [
+      "distinguished",
+      "renowned",
+      "eminent"
+     ],
+     "antonyms": [
+      "obscure",
+      "unknown",
+      "undistinguished"
+     ]
     }
    ],
    "examples": [
@@ -26846,6 +26925,27 @@
     "zipf": 3.31,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "illustris (Latin)",
+     "meaning": "bright, distinguished"
+    },
+    {
+     "part": "lux (Latin)",
+     "meaning": "light"
+    }
+   ],
+   "context": {
+    "text": "The university's most ______ graduate, who had won two Nobel Prizes, returned to give the opening lecture, and the hall filled hours before she arrived.",
+    "options": [
+     "youngest",
+     "illustrious",
+     "outspoken",
+     "reclusive"
+    ],
+    "answer": 1,
+    "why": "Two Nobel Prizes make her famous and admired for achievements."
    }
   },
   {
@@ -26861,7 +26961,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "impossible to control or restrain"
+     "def": "impossible to control or restrain",
+     "synonyms": [
+      "unmanageable",
+      "unruly",
+      "ungovernable"
+     ],
+     "antonyms": [
+      "manageable",
+      "controllable",
+      "restrained"
+     ]
     }
    ],
    "examples": [
@@ -26934,6 +27044,27 @@
     "zipf": 3.16,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "contreroller (Old French)",
+     "meaning": "to check against a register"
+    }
+   ],
+   "context": {
+    "text": "Once the grease fire jumped to the curtains, the flames spread so fast that the cook knew the blaze was ______ and ran to call the fire department.",
+    "options": [
+     "suspicious",
+     "localized",
+     "smoldering",
+     "uncontrollable"
+    ],
+    "answer": 3,
+    "why": "Fast-spreading flames that cannot be stopped are impossible to restrain."
    }
   },
   {
@@ -26949,7 +27080,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "clever, original, and inventive"
+     "def": "clever, original, and inventive",
+     "synonyms": [
+      "clever",
+      "inventive",
+      "resourceful"
+     ],
+     "antonyms": [
+      "unimaginative",
+      "uninventive",
+      "unoriginal"
+     ]
     }
    ],
    "examples": [
@@ -27022,6 +27163,27 @@
     "zipf": 3.35,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ingenium (Latin)",
+     "meaning": "innate talent"
+    },
+    {
+     "part": "gignere (Latin)",
+     "meaning": "to beget, to produce"
+    }
+   ],
+   "context": {
+    "text": "Stranded without tools, the hikers found a way across the stream that rescuers later called ______: they bent young saplings into a rope bridge that held all four of them.",
+    "options": [
+     "ingenious",
+     "laborious",
+     "hazardous",
+     "temporary"
+    ],
+    "answer": 0,
+    "why": "Making a bridge from saplings with no tools is clever and inventive."
    }
   },
   {
@@ -27037,7 +27199,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "impossible to avoid or prevent"
+     "def": "impossible to avoid or prevent",
+     "synonyms": [
+      "inevitable",
+      "inescapable",
+      "certain"
+     ],
+     "antonyms": [
+      "avoidable",
+      "preventable",
+      "optional"
+     ]
     }
    ],
    "examples": [
@@ -27110,6 +27282,27 @@
     "zipf": 3.35,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "esvuidier (Old French)",
+     "meaning": "to empty out, to escape"
+    }
+   ],
+   "context": {
+    "text": "Because the only bridge to the island had washed away, a long boat ride was ______ for anyone who wished to reach the village before the festival.",
+    "options": [
+     "forbidden",
+     "pleasant",
+     "unavoidable",
+     "unprecedented"
+    ],
+    "answer": 2,
+    "why": "With no bridge, the boat is the only way, so it cannot be skipped."
    }
   },
   {
@@ -27125,7 +27318,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "easy to see or notice; standing out"
+     "def": "easy to see or notice; standing out",
+     "synonyms": [
+      "noticeable",
+      "obvious",
+      "prominent"
+     ],
+     "antonyms": [
+      "inconspicuous",
+      "hidden",
+      "unnoticeable"
+     ]
     }
    ],
    "examples": [
@@ -27198,6 +27401,27 @@
     "zipf": 3.35,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "conspicuus (Latin)",
+     "meaning": "visible, striking"
+    },
+    {
+     "part": "specere (Latin)",
+     "meaning": "to look at"
+    }
+   ],
+   "context": {
+    "text": "The surveyor's bright orange vest made him ______ against the gray hillside, and the pilot easily spotted him from several miles away.",
+    "options": [
+     "isolated",
+     "careless",
+     "vulnerable",
+     "conspicuous"
+    ],
+    "answer": 3,
+    "why": "Being spotted from miles away means standing out."
    }
   },
   {
@@ -27213,7 +27437,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "showing warmth and fondness"
+     "def": "showing warmth and fondness",
+     "synonyms": [
+      "loving",
+      "tender",
+      "fond"
+     ],
+     "antonyms": [
+      "aloof",
+      "indifferent",
+      "unloving"
+     ]
     }
    ],
    "examples": [
@@ -27286,6 +27520,27 @@
     "zipf": 3.35,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "affectio (Latin)",
+     "meaning": "disposition, feeling"
+    },
+    {
+     "part": "afficere (Latin)",
+     "meaning": "to influence, to affect"
+    }
+   ],
+   "context": {
+    "text": "The shelter's oldest dog was famously ______, greeting every visitor with a wagging tail and resting his head on their knees until they petted him.",
+    "options": [
+     "energetic",
+     "affectionate",
+     "mischievous",
+     "obedient"
+    ],
+    "answer": 1,
+    "why": "Seeking pets and leaning on visitors shows warmth and fondness."
    }
   },
   {
@@ -27301,11 +27556,28 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to become weak or lose energy"
+     "def": "to become weak or lose energy",
+     "synonyms": [
+      "weaken",
+      "wither",
+      "flag"
+     ],
+     "antonyms": [
+      "thrive",
+      "flourish",
+      "strengthen"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to be kept in an unpleasant situation for a long time"
+     "def": "to be kept in an unpleasant situation for a long time",
+     "synonyms": [
+      "linger",
+      "endure"
+     ],
+     "antonyms": [
+      "escape"
+     ]
     }
    ],
    "examples": [
@@ -27378,6 +27650,23 @@
     "zipf": 2.55,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "languere (Latin)",
+     "meaning": "to be weak, to be faint"
+    }
+   ],
+   "context": {
+    "text": "Without sunlight or water, the seedlings began to ______, their leaves turning pale and drooping within a week.",
+    "options": [
+     "languish",
+     "adapt",
+     "mature",
+     "recover"
+    ],
+    "answer": 0,
+    "why": "Pale, drooping leaves show the plants losing strength."
    }
   },
   {
@@ -27393,11 +27682,25 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to become involved to change or prevent an outcome"
+     "def": "to become involved to change or prevent an outcome",
+     "synonyms": [
+      "interpose",
+      "intercede",
+      "mediate"
+     ],
+     "antonyms": [
+      "abstain",
+      "refrain"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to come between two events in time"
+     "def": "to come between two events in time",
+     "synonyms": [
+      "interpose",
+      "separate"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -27470,6 +27773,27 @@
     "zipf": 3.65,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "inter- (Latin)",
+     "meaning": "between"
+    },
+    {
+     "part": "venire (Latin)",
+     "meaning": "to come"
+    }
+   ],
+   "context": {
+    "text": "When the two toddlers began pulling at the same toy, their father had to ______ before the game turned into a real fight.",
+    "options": [
+     "observe",
+     "hesitate",
+     "intervene",
+     "complain"
+    ],
+    "answer": 2,
+    "why": "He steps in to change the outcome before a fight begins."
    }
   },
   {

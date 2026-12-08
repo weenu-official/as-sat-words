@@ -1,0 +1,402 @@
+[
+ {
+  "id": "advantageous",
+  "senses": [
+   {
+    "synonyms": [
+     "beneficial",
+     "favorable",
+     "profitable"
+    ],
+    "antonyms": [
+     "disadvantageous",
+     "harmful",
+     "unfavorable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "avantage (Old French)",
+    "meaning": "advantage, benefit"
+   },
+   {
+    "part": "abante (Late Latin)",
+    "meaning": "from before"
+   }
+  ],
+  "context": {
+   "text": "Because the corner shop sat beside the busy train station, the owner knew the location would be ______ for sales, since thousands of commuters walked past every morning.",
+   "options": [
+    "costly",
+    "temporary",
+    "advantageous",
+    "unusual"
+   ],
+   "answer": 2,
+   "why": "Heavy foot traffic gives the shop a benefit."
+  }
+ },
+ {
+  "id": "metaphysical",
+  "senses": [
+   {
+    "synonyms": [
+     "philosophical",
+     "ontological"
+    ],
+    "antonyms": [
+     "physical",
+     "material"
+    ]
+   },
+   {
+    "synonyms": [
+     "abstract",
+     "theoretical",
+     "abstruse"
+    ],
+    "antonyms": [
+     "concrete",
+     "tangible"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "meta (Greek)",
+    "meaning": "after, beyond"
+   },
+   {
+    "part": "physika (Greek)",
+    "meaning": "things of nature"
+   }
+  ],
+  "context": {
+   "text": "The seminar moved from lab results to ______ questions, such as whether numbers exist apart from the minds that think about them.",
+   "options": [
+    "metaphysical",
+    "historical",
+    "ethical",
+    "legal"
+   ],
+   "answer": 0,
+   "why": "Asking whether numbers exist independently is a question about the nature of reality."
+  }
+ },
+ {
+  "id": "illustrious",
+  "senses": [
+   {
+    "synonyms": [
+     "distinguished",
+     "renowned",
+     "eminent"
+    ],
+    "antonyms": [
+     "obscure",
+     "unknown",
+     "undistinguished"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "illustris (Latin)",
+    "meaning": "bright, distinguished"
+   },
+   {
+    "part": "lux (Latin)",
+    "meaning": "light"
+   }
+  ],
+  "context": {
+   "text": "The university's most ______ graduate, who had won two Nobel Prizes, returned to give the opening lecture, and the hall filled hours before she arrived.",
+   "options": [
+    "youngest",
+    "illustrious",
+    "outspoken",
+    "reclusive"
+   ],
+   "answer": 1,
+   "why": "Two Nobel Prizes make her famous and admired for achievements."
+  }
+ },
+ {
+  "id": "uncontrollable",
+  "senses": [
+   {
+    "synonyms": [
+     "unmanageable",
+     "unruly",
+     "ungovernable"
+    ],
+    "antonyms": [
+     "manageable",
+     "controllable",
+     "restrained"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "un- (Old English)",
+    "meaning": "not"
+   },
+   {
+    "part": "contreroller (Old French)",
+    "meaning": "to check against a register"
+   }
+  ],
+  "context": {
+   "text": "Once the grease fire jumped to the curtains, the flames spread so fast that the cook knew the blaze was ______ and ran to call the fire department.",
+   "options": [
+    "suspicious",
+    "localized",
+    "smoldering",
+    "uncontrollable"
+   ],
+   "answer": 3,
+   "why": "Fast-spreading flames that cannot be stopped are impossible to restrain."
+  }
+ },
+ {
+  "id": "ingenious",
+  "senses": [
+   {
+    "synonyms": [
+     "clever",
+     "inventive",
+     "resourceful"
+    ],
+    "antonyms": [
+     "unimaginative",
+     "uninventive",
+     "unoriginal"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "ingenium (Latin)",
+    "meaning": "innate talent"
+   },
+   {
+    "part": "gignere (Latin)",
+    "meaning": "to beget, to produce"
+   }
+  ],
+  "context": {
+   "text": "Stranded without tools, the hikers found a way across the stream that rescuers later called ______: they bent young saplings into a rope bridge that held all four of them.",
+   "options": [
+    "ingenious",
+    "laborious",
+    "hazardous",
+    "temporary"
+   ],
+   "answer": 0,
+   "why": "Making a bridge from saplings with no tools is clever and inventive."
+  }
+ },
+ {
+  "id": "unavoidable",
+  "senses": [
+   {
+    "synonyms": [
+     "inevitable",
+     "inescapable",
+     "certain"
+    ],
+    "antonyms": [
+     "avoidable",
+     "preventable",
+     "optional"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "un- (Old English)",
+    "meaning": "not"
+   },
+   {
+    "part": "esvuidier (Old French)",
+    "meaning": "to empty out, to escape"
+   }
+  ],
+  "context": {
+   "text": "Because the only bridge to the island had washed away, a long boat ride was ______ for anyone who wished to reach the village before the festival.",
+   "options": [
+    "forbidden",
+    "pleasant",
+    "unavoidable",
+    "unprecedented"
+   ],
+   "answer": 2,
+   "why": "With no bridge, the boat is the only way, so it cannot be skipped."
+  }
+ },
+ {
+  "id": "conspicuous",
+  "senses": [
+   {
+    "synonyms": [
+     "noticeable",
+     "obvious",
+     "prominent"
+    ],
+    "antonyms": [
+     "inconspicuous",
+     "hidden",
+     "unnoticeable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "conspicuus (Latin)",
+    "meaning": "visible, striking"
+   },
+   {
+    "part": "specere (Latin)",
+    "meaning": "to look at"
+   }
+  ],
+  "context": {
+   "text": "The surveyor's bright orange vest made him ______ against the gray hillside, and the pilot easily spotted him from several miles away.",
+   "options": [
+    "isolated",
+    "careless",
+    "vulnerable",
+    "conspicuous"
+   ],
+   "answer": 3,
+   "why": "Being spotted from miles away means standing out."
+  }
+ },
+ {
+  "id": "affectionate",
+  "senses": [
+   {
+    "synonyms": [
+     "loving",
+     "tender",
+     "fond"
+    ],
+    "antonyms": [
+     "aloof",
+     "indifferent",
+     "unloving"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "affectio (Latin)",
+    "meaning": "disposition, feeling"
+   },
+   {
+    "part": "afficere (Latin)",
+    "meaning": "to influence, to affect"
+   }
+  ],
+  "context": {
+   "text": "The shelter's oldest dog was famously ______, greeting every visitor with a wagging tail and resting his head on their knees until they petted him.",
+   "options": [
+    "energetic",
+    "affectionate",
+    "mischievous",
+    "obedient"
+   ],
+   "answer": 1,
+   "why": "Seeking pets and leaning on visitors shows warmth and fondness."
+  }
+ },
+ {
+  "id": "languish",
+  "senses": [
+   {
+    "synonyms": [
+     "weaken",
+     "wither",
+     "flag"
+    ],
+    "antonyms": [
+     "thrive",
+     "flourish",
+     "strengthen"
+    ]
+   },
+   {
+    "synonyms": [
+     "linger",
+     "endure"
+    ],
+    "antonyms": [
+     "escape"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "languere (Latin)",
+    "meaning": "to be weak, to be faint"
+   }
+  ],
+  "context": {
+   "text": "Without sunlight or water, the seedlings began to ______, their leaves turning pale and drooping within a week.",
+   "options": [
+    "languish",
+    "adapt",
+    "mature",
+    "recover"
+   ],
+   "answer": 0,
+   "why": "Pale, drooping leaves show the plants losing strength."
+  }
+ },
+ {
+  "id": "intervene",
+  "senses": [
+   {
+    "synonyms": [
+     "interpose",
+     "intercede",
+     "mediate"
+    ],
+    "antonyms": [
+     "abstain",
+     "refrain"
+    ]
+   },
+   {
+    "synonyms": [
+     "interpose",
+     "separate"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "inter- (Latin)",
+    "meaning": "between"
+   },
+   {
+    "part": "venire (Latin)",
+    "meaning": "to come"
+   }
+  ],
+  "context": {
+   "text": "When the two toddlers began pulling at the same toy, their father had to ______ before the game turned into a real fight.",
+   "options": [
+    "observe",
+    "hesitate",
+    "intervene",
+    "complain"
+   ],
+   "answer": 2,
+   "why": "He steps in to change the outcome before a fight begins."
+  }
+ }
+]
