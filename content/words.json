@@ -38619,15 +38619,120 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to notice or recognize a difference between things",
+     "synonyms": [
+      "distinguish",
+      "differentiate",
+      "discern"
+     ],
+     "antonyms": [
+      "confuse",
+      "conflate"
+     ]
+    },
+    {
+     "pos": "verb",
+     "def": "to treat people unfairly because of their race, sex, age, or other group",
+     "synonyms": [
+      "bias",
+      "marginalize"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Civil Rights Act of 1964 made it illegal for employers to discriminate against workers, such as refusing to hire or promote them, because of race, color, religion, sex, or national origin.",
+     "form": "discriminate",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "During World War II, radar operators had to discriminate between flocks of birds, storms, and approaching aircraft, all of which could appear as blips on their screens.",
+     "form": "discriminate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Bats use echolocation to discriminate between a moth and a falling leaf, telling them apart by the way each one reflects their high-pitched calls.",
+     "form": "discriminate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Most people can discriminate between thousands of different smells, though they often struggle to name exactly what they are smelling.",
+     "form": "discriminate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The blind piano tuner in the novel can discriminate between two notes so close in pitch that his apprentice insists they sound exactly alike.",
+     "form": "discriminate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the hotel manager discriminates against the newly arrived immigrant family, claiming every room is full while welcoming wealthier guests moments later.",
+     "form": "discriminates",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "Audit studies send employers identical resumes with different names to test whether they discriminate against applicants based on apparent race or gender.",
+     "form": "discriminate",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "Babies can discriminate between the sounds of many languages, but by their first birthday they usually lose some ability to hear differences their own language does not use.",
+     "form": "discriminate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Fair-housing laws forbid most landlords from discriminating against families with children, so an apartment ad that says \"adults only\" may break the law.",
+     "form": "discriminating",
+     "sense": 1,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Shoppers who can discriminate between real sales and inflated \"original\" prices are less likely to be fooled by flashy discount signs.",
+     "form": "discriminate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 716,
     "zipf": 3.51,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "discriminare (Latin)",
+     "meaning": "to divide, separate"
+    },
+    {
+     "part": "discrimen (Latin)",
+     "meaning": "distinction, dividing line"
+    }
+   ],
+   "context": {
+    "text": "In the blind taste test, students sipped water from six different sources. Most insisted the cups all tasted the same, but Ava correctly sorted every sample by its source. She was able to ______ between flavors that seemed identical to everyone else.",
+    "options": [
+     "waver",
+     "choose",
+     "discriminate",
+     "alternate"
+    ],
+    "answer": 2,
+    "why": "Ava correctly told apart samples that seemed identical to others, so she could recognize differences between them."
    }
   },
   {
@@ -38640,15 +38745,109 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "telling a story in which characters and events stand for deeper ideas",
+     "synonyms": [
+      "symbolic",
+      "emblematic"
+     ],
+     "antonyms": [
+      "literal"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval morality plays such as Everyman were allegorical, featuring characters named Death, Good Deeds, and Knowledge who represented ideas rather than real people.",
+     "form": "allegorical",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In the 1330s, Ambrogio Lorenzetti painted allegorical frescoes in Siena's town hall that show Good and Bad Government as figures surrounded by virtues and vices.",
+     "form": "allegorical",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "To explain how the immune system fights infection, the science teacher wrote an allegorical story in which white blood cells appear as castle guards battling invading viruses.",
+     "form": "allegorical",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Some science writers use allegorical fables, turning competing species into rival merchants, to help young readers understand how natural selection shapes an ecosystem.",
+     "form": "allegorical",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "George Orwell's Animal Farm is allegorical: its rebellious pigs and farm animals stand for leaders and groups during the Russian Revolution.",
+     "form": "allegorical",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the allegorical poem, a weary traveler named Hope must cross a swamp called Despair before reaching the shining city on the hill.",
+     "form": "allegorical",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Many cultures pass down allegorical folktales in which clever animals stand for virtues, teaching children lessons about honesty and patience.",
+     "form": "allegorical",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Scholars of religion study allegorical readings of sacred texts, in which readers treat stories as symbols of spiritual truths rather than as literal events.",
+     "form": "allegorical",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Reviewers often call animated films allegorical when talking animals or toys clearly stand for real social problems, such as prejudice or greed.",
+     "form": "allegorical",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The city's new community play is allegorical, using a cast of squabbling neighbors to represent the competing groups debating how to rebuild after the flood.",
+     "form": "allegorical",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 733,
     "zipf": 2.86,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "allēgoria (Greek)",
+     "meaning": "speaking otherwise; figurative speech"
+    },
+    {
+     "part": "allos + agoreuein (Greek)",
+     "meaning": "other + to speak in public"
+    }
+   ],
+   "context": {
+    "text": "In the novel, a girl named Charity shares her bread with a starving stranger called Want, while her brother Greed hides his food in a locked chest. Readers soon realize the story is ______, using each character to represent a moral quality.",
+    "options": [
+     "allegorical",
+     "chronological",
+     "autobiographical",
+     "humorous"
+    ],
+    "answer": 0,
+    "why": "Characters named Charity, Want, and Greed each stand for a moral quality, so the whole story carries a symbolic meaning."
    }
   },
   {
@@ -38661,15 +38860,113 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "lasting only a short time; not permanent",
+     "synonyms": [
+      "temporary",
+      "fleeting",
+      "brief",
+      "passing"
+     ],
+     "antonyms": [
+      "permanent",
+      "lasting",
+      "enduring"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Klondike Gold Rush created transitory boomtowns such as Dawson City, which swelled to tens of thousands of people around 1898 and then shrank sharply within a few years.",
+     "form": "transitory",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Napoleon's control of Spain proved transitory, as years of guerrilla fighting and British support helped drive French forces out by 1814.",
+     "form": "transitory",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Rainbows are transitory, appearing only while sunlight strikes falling raindrops at the right angle and fading as soon as the shower passes.",
+     "form": "transitory",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Exercise causes transitory changes in heart rate, which climbs during a hard run and returns to normal within minutes of resting.",
+     "form": "transitory",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The poet compares youth to cherry blossoms, transitory beauties that cover the trees in pink for a week before the wind scatters them.",
+     "form": "transitory",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the young actor learns that fame is transitory when the crowds who cheered him last spring now pass him on the street without a glance.",
+     "form": "transitory",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Economists separate transitory price jumps, such as a brief spike after a storm, from inflation that lasts for years.",
+     "form": "transitory",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Fads are often transitory, sweeping through a school in a few weeks and vanishing just as quickly once students find something new.",
+     "form": "transitory",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Officials described the downtown traffic jams as transitory, expected to ease once the bridge repairs end in the spring.",
+     "form": "transitory",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Pop-up shops are deliberately transitory, opening in empty storefronts for a few weeks to create excitement before they disappear.",
+     "form": "transitory",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 738,
     "zipf": 2.68,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "transitorius (Late Latin)",
+     "meaning": "passing, short-lived"
+    },
+    {
+     "part": "transire (Latin)",
+     "meaning": "to go across, pass by"
+    }
+   ],
+   "context": {
+    "text": "The town's new skating rink drew huge crowds in its first month, and the mayor bragged that it had changed downtown forever. By spring, however, the lines had disappeared and the rink sat empty most nights. Its popularity had proved ______.",
+    "options": [
+     "widespread",
+     "unpredictable",
+     "expensive",
+     "transitory"
+    ],
+    "answer": 3,
+    "why": "The crowds vanished within a few months, so the popularity lasted only a short time."
    }
   },
   {
@@ -38682,15 +38979,113 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "careful and sensible, especially about avoiding risks and planning ahead",
+     "synonyms": [
+      "cautious",
+      "careful",
+      "sensible",
+      "farsighted"
+     ],
+     "antonyms": [
+      "reckless",
+      "rash",
+      "careless"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roald Amundsen's prudent planning, including carefully placed food depots and sled dogs suited to the ice, helped his team reach the South Pole safely in 1911.",
+     "form": "prudent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During the Cuban Missile Crisis, American leaders chose a prudent naval quarantine over an immediate air strike, giving both sides time to step back from nuclear war.",
+     "form": "prudent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Squirrels show what looks like prudent behavior in autumn, burying acorns in many separate spots so that a single thief cannot take their whole winter supply.",
+     "form": "prudent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Doctors often consider it prudent to wait for a second test result before starting a risky treatment, especially when the first result was unexpected.",
+     "form": "prudent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The prudent older sister in the novel saves every coin from her sewing work, and her savings rescue the family when their father loses his job.",
+     "form": "prudent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Unlike his careless brothers, the prudent youngest son in the folktale builds his house of stone, and it alone survives the winter storms.",
+     "form": "prudent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Financial planners consider it prudent to keep several months of living expenses in savings in case of a job loss or medical emergency.",
+     "form": "prudent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Businesses that keep suppliers in several different countries are making a prudent choice, since one flood or strike cannot halt all their production.",
+     "form": "prudent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "With a major storm approaching, officials said it would be prudent for residents to stock up on water and charge their phones.",
+     "form": "prudent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The school board took the prudent step of hiring an engineer to inspect the old gym roof before allowing crowds back in for games.",
+     "form": "prudent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 745,
     "zipf": 3.41,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "prudens (Latin)",
+     "meaning": "foreseeing, wise in practical matters"
+    },
+    {
+     "part": "providens (Latin)",
+     "meaning": "seeing ahead"
+    }
+   ],
+   "context": {
+    "text": "Before signing the lease, Mei read every page, asked the landlord about heating costs, and checked online reviews of the building. Her friends teased her for being slow, but her ______ approach saved her from a surprise bill that caught other tenants off guard.",
+    "options": [
+     "generous",
+     "prudent",
+     "indecisive",
+     "ambitious"
+    ],
+    "answer": 1,
+    "why": "Mei checked costs and reviews ahead of time to avoid trouble, which shows careful, sensible planning."
    }
   },
   {
@@ -38703,15 +39098,113 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to spread something, especially information, widely",
+     "synonyms": [
+      "spread",
+      "distribute",
+      "circulate",
+      "broadcast"
+     ],
+     "antonyms": [
+      "suppress",
+      "withhold",
+      "conceal"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the American Revolution, Committees of Correspondence used letters carried by riders to disseminate news of British actions among the colonies.",
+     "form": "disseminate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval monasteries helped disseminate knowledge by copying books by hand and sending them to other monasteries across Europe.",
+     "form": "disseminate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Scientists disseminate their findings through journal articles and conferences, so that other researchers can test and build on the results.",
+     "form": "disseminate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Public health laboratories disseminate genetic data on new flu strains through global databases so that vaccine makers can prepare for the coming season.",
+     "form": "disseminate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the young printer secretly disseminates pamphlets exposing the governor's corruption, slipping them under doors in the dead of night.",
+     "form": "disseminates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The old storyteller in the tale travels from village to village to disseminate the legends of his people before they are forgotten.",
+     "form": "disseminate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Public health agencies disseminate advice about handwashing through posters, schools, and radio, reaching people who may never read a medical article.",
+     "form": "disseminate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Social media allows ordinary people to disseminate their opinions to thousands of strangers, a reach once limited to newspapers and broadcasters.",
+     "form": "disseminate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The weather service disseminated tornado warnings through phone alerts, sirens, and radio, giving families several minutes to reach shelter.",
+     "form": "disseminated",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Libraries help disseminate information about local elections, offering voter guides and hosting candidate forums that are open to everyone.",
+     "form": "disseminate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 750,
     "zipf": 3.03,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "disseminare (Latin)",
+     "meaning": "to scatter seed"
+    },
+    {
+     "part": "dis- + seminare (Latin)",
+     "meaning": "apart + to sow"
+    }
+   ],
+   "context": {
+    "text": "When the research team discovered that a common cooking oil could catch fire at lower temperatures than its label claimed, they did not keep the result to themselves. They posted their data online, briefed reporters, and contacted safety agencies in order to ______ the warning as widely as possible.",
+    "options": [
+     "disseminate",
+     "investigate",
+     "summarize",
+     "translate"
+    ],
+    "answer": 0,
+    "why": "Posting data, briefing reporters, and contacting agencies spread the warning to as many people as possible."
    }
   },
   {
@@ -38724,15 +39217,113 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "showing little or no interest, concern, or feeling",
+     "synonyms": [
+      "indifferent",
+      "uninterested",
+      "unconcerned",
+      "listless"
+     ],
+     "antonyms": [
+      "enthusiastic",
+      "eager",
+      "concerned"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Critics described some state delegates as apathetic when they repeatedly skipped sessions of the Confederation Congress, leaving it unable to gather enough members to vote.",
+     "form": "apathetic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In his newspaper The Liberator, William Lloyd Garrison attacked Northerners he saw as apathetic, people who disliked slavery yet did nothing to end it.",
+     "form": "apathetic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Doctors watch for apathetic behavior in older patients, since a sudden loss of interest in favorite activities can signal depression or another illness.",
+     "form": "apathetic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In a hypothetical experiment, mice raised in bare cages might become apathetic, ignoring new objects that curious mice from richer cages would eagerly explore.",
+     "form": "apathetic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The apathetic prince in the novel yawns through every council meeting, ignoring reports that floods have destroyed half his kingdom's farms.",
+     "form": "apathetic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the once-eager teacher grows apathetic after years of being ignored, and she stops even reading her students' essays.",
+     "form": "apathetic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Political scientists study why some young adults feel apathetic about voting, believing that a single ballot will not change anything.",
+     "form": "apathetic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Students in classes that offer no choices or feedback can become apathetic, doing the bare minimum and showing little curiosity about the subject.",
+     "form": "apathetic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "City leaders worried that commuters had grown apathetic about the transit overhaul after fewer than twenty residents attended the public hearing.",
+     "form": "apathetic",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Health officials worry that people may grow apathetic about flu shots after a mild season, skipping vaccines just when a stronger strain might arrive.",
+     "form": "apathetic",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 762,
     "zipf": 2.84,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "apathēs (Greek)",
+     "meaning": "without feeling"
+    },
+    {
+     "part": "a- + pathos (Greek)",
+     "meaning": "without + feeling, suffering"
+    }
+   ],
+   "context": {
+    "text": "The student council planned a debate about the new phone policy, expecting heated arguments. Instead, only five students came, most stared at the ceiling, and no one raised a hand during the question period. The council was disappointed by how ______ the students seemed.",
+    "options": [
+     "confused",
+     "resentful",
+     "apathetic",
+     "nervous"
+    ],
+    "answer": 2,
+    "why": "Few students came and those who did showed no interest at all, so they seemed to lack concern."
    }
   },
   {
@@ -38745,15 +39336,128 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "not yet final or certain; open to change",
+     "synonyms": [
+      "provisional",
+      "preliminary",
+      "unconfirmed",
+      "conditional"
+     ],
+     "antonyms": [
+      "final",
+      "definite",
+      "settled"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "done in a hesitant or unsure way",
+     "synonyms": [
+      "hesitant",
+      "cautious",
+      "timid",
+      "uncertain"
+     ],
+     "antonyms": [
+      "confident",
+      "bold",
+      "assured"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The armistice of November 1918 stopped the fighting of World War I, but it was a tentative arrangement, and the final peace terms were not settled until 1919.",
+     "form": "tentative",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The first tentative contacts between the United States and China in 1971 included a visit by American table tennis players, later called Ping-Pong diplomacy.",
+     "form": "tentative",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers gave the newly spotted object a tentative label as a comet, planning to confirm it once more observations revealed its orbit.",
+     "form": "tentative",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Doctors may make a tentative diagnosis from a patient's symptoms, then confirm or revise it after blood tests and scans come back.",
+     "form": "tentative",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The shy boy in the novel makes a tentative wave toward the new girl, then quickly drops his hand when she does not notice.",
+     "form": "tentative",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "After the long winter, the narrator takes tentative steps onto the frozen pond, testing the ice with each foot before trusting it with her weight.",
+     "form": "tentative",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "Children learning a new language often give tentative answers at first, speaking softly and watching the teacher's face for signs that they are right.",
+     "form": "tentative",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers treat early survey results as tentative, since a larger sample may reveal a very different pattern.",
+     "form": "tentative",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The city released a tentative schedule for the subway repairs, warning that the dates could change if crews found more damage.",
+     "form": "tentative",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The union and the company reached a tentative contract late Sunday, but members must still vote before the agreement takes effect.",
+     "form": "tentative",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 795,
     "zipf": 3.45,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "tentativus (Medieval Latin)",
+     "meaning": "trying, testing"
+    },
+    {
+     "part": "tentare (Latin)",
+     "meaning": "to try, test"
+    }
+   ],
+   "context": {
+    "text": "The class had not yet voted on a destination for the field trip, but the teacher wrote \"Science Museum, May 12\" on the board with a question mark beside it. She explained that the plan was only ______ until the principal approved the bus.",
+    "options": [
+     "ambitious",
+     "controversial",
+     "expensive",
+     "tentative"
+    ],
+    "answer": 3,
+    "why": "The question mark and the missing approval show the plan was not final and could still change."
    }
   },
   {
@@ -38766,15 +39470,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "mysterious and difficult to understand or explain",
+     "synonyms": [
+      "mysterious",
+      "puzzling",
+      "inscrutable",
+      "cryptic"
+     ],
+     "antonyms": [
+      "obvious",
+      "transparent"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The enigmatic stone circle at Stonehenge has puzzled visitors for centuries, since its builders left no writing to explain exactly why they raised it.",
+     "form": "enigmatic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Voynich manuscript, written in an unknown script in the early 1400s, remains enigmatic, as no one has convincingly read a single page.",
+     "form": "enigmatic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Dark matter remains enigmatic to physicists, who can measure its pull on galaxies but have never directly detected what it is made of.",
+     "form": "enigmatic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Scientists still debate the enigmatic glowing lights that witnesses have reported during some earthquakes, since no single explanation accounts for every sighting.",
+     "form": "enigmatic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The novel's enigmatic stranger answers every question with a riddle, leaving the villagers unsure whether he is a wise man or a fraud.",
+     "form": "enigmatic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the poem, the speaker describes the cat's enigmatic stare, as if the animal knows a secret it will never share.",
+     "form": "enigmatic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Some leaders cultivate an enigmatic image, revealing little about their private thoughts so that rivals find it hard to predict their moves.",
+     "form": "enigmatic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists still find the painted hand outlines in some ancient caves enigmatic, since no records reveal who made them or why.",
+     "form": "enigmatic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Visitors wait in long lines to see a famous portrait's enigmatic smile, which seems to change depending on where they stand.",
+     "form": "enigmatic",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The company's enigmatic teaser, a black screen with a single blinking dot, sent fans online guessing what product it would announce.",
+     "form": "enigmatic",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 845,
     "zipf": 3.11,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "aenigmaticus (Late Latin)",
+     "meaning": "riddling, obscure"
+    },
+    {
+     "part": "ainigma (Greek)",
+     "meaning": "riddle"
+    }
+   ],
+   "context": {
+    "text": "The old map in Grandpa's attic had no title, no compass rose, and no names, only a winding line that ended at a small red star. Even the town historian could not explain what it showed. To everyone who studied it, the map remained ______.",
+    "options": [
+     "incomplete",
+     "enigmatic",
+     "decorative",
+     "valuable"
+    ],
+    "answer": 1,
+    "why": "No one, not even the historian, could explain the map, so it stayed mysterious."
    }
   },
   {
@@ -38787,15 +39588,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "open to more than one meaning or interpretation; not clear",
+     "synonyms": [
+      "equivocal",
+      "unclear"
+     ],
+     "antonyms": [
+      "clear",
+      "explicit",
+      "definite"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The 1494 Treaty of Tordesillas drew a dividing line across the Atlantic, but its ambiguous wording about where to measure from led Spain and Portugal into later disputes.",
+     "form": "ambiguous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The 1783 peace treaty described the border between Maine and British Canada in ambiguous terms, leading to decades of dispute until a new treaty settled it in 1842.",
+     "form": "ambiguous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some optical illusions are ambiguous, such as a drawing that looks like a duck to some viewers and like a rabbit to others.",
+     "form": "ambiguous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "An ambiguous test result, neither clearly positive nor clearly negative, usually means that the lab must repeat the test.",
+     "form": "ambiguous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The novel's ambiguous ending leaves readers arguing whether the heroine boards the ship to a new life or turns back toward home.",
+     "form": "ambiguous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the king's ambiguous promise to give his daughter \"what she deserves\" sparks a bitter quarrel over what he truly meant.",
+     "form": "ambiguous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Survey questions should not be ambiguous; asking whether people \"often\" exercise can mean daily to one person and monthly to another.",
+     "form": "ambiguous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Text messages can be ambiguous, since a short reply like \"fine\" may sound cheerful to one reader and angry to another.",
+     "form": "ambiguous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Drivers complained that the new parking sign was ambiguous, since it did not say whether \"no parking after 6\" meant morning or evening.",
+     "form": "ambiguous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Lawyers rewrite ambiguous contract clauses, because a phrase that can be read two ways may lead to costly court battles.",
+     "form": "ambiguous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 853,
     "zipf": 3.57,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ambiguus (Latin)",
+     "meaning": "doubtful, shifting"
+    },
+    {
+     "part": "ambigere (Latin)",
+     "meaning": "to waver, go around"
+    }
+   ],
+   "context": {
+    "text": "When Jonah asked his mom whether he could go to the concert, she answered, \"We'll see what happens after your test.\" Jonah took it as a yes, while his sister was sure it meant no. Their mother's ______ reply led to an argument at dinner.",
+    "options": [
+     "ambiguous",
+     "sarcastic",
+     "generous",
+     "impatient"
+    ],
+    "answer": 0,
+    "why": "Jonah and his sister read the same reply in two opposite ways, so it was open to more than one meaning."
    }
   },
   {
@@ -38808,15 +39705,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "belonging naturally to something as a basic part of what it is",
+     "synonyms": [
+      "inherent",
+      "built-in",
+      "natural"
+     ],
+     "antonyms": [
+      "extrinsic",
+      "external",
+      "acquired"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval coins had intrinsic value because they were made of gold or silver, unlike modern paper money, whose worth depends on public trust.",
+     "form": "intrinsic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The authors of the Declaration of Independence argued that people have rights intrinsic to being human, such as life and liberty, rather than rights granted by a king.",
+     "form": "intrinsic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Every substance has intrinsic properties, such as its boiling point at a given pressure, that stay the same no matter how much of it you have.",
+     "form": "intrinsic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Some bacteria have intrinsic resistance to certain antibiotics, a natural trait of their cell walls rather than something they acquired over time.",
+     "form": "intrinsic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The novel suggests that kindness is intrinsic to the old fisherman's character, since he helps strangers even when no one is watching.",
+     "form": "intrinsic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the poem, the speaker insists that the wildflower has intrinsic beauty, needing no vase, no garden, and no admirer to make it lovely.",
+     "form": "intrinsic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Psychologists describe intrinsic motivation as doing something because it is satisfying in itself, like reading for fun rather than for a grade.",
+     "form": "intrinsic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Workers who see intrinsic purpose in their jobs, such as helping patients or students, often stay committed even when the pay is modest.",
+     "form": "intrinsic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics argue that many trendy digital tokens have no intrinsic value, since their prices depend entirely on what the next buyer will pay.",
+     "form": "intrinsic",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Engineers say some risk is intrinsic to space travel, since every launch depends on controlling enormous amounts of high-energy fuel.",
+     "form": "intrinsic",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 897,
     "zipf": 3.47,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "intrinsecus (Latin)",
+     "meaning": "on the inside, inwardly"
+    },
+    {
+     "part": "intrinsèque (French)",
+     "meaning": "inner, inward"
+    }
+   ],
+   "context": {
+    "text": "Leo practiced the piano for hours each day, even though no one asked him to and he never planned to perform. When asked why, he shrugged and said the music itself was the reward. His love of playing was entirely ______.",
+    "options": [
+     "borrowed",
+     "habitual",
+     "competitive",
+     "intrinsic"
+    ],
+    "answer": 3,
+    "why": "Leo played because the music itself rewarded him, so his love of playing came from within."
    }
   },
   {
