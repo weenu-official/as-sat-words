@@ -1,0 +1,1030 @@
+[
+  {
+    "id": "conjecture",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "an opinion formed without enough proof or evidence",
+        "synonyms": [
+          "guess",
+          "speculation",
+          "supposition"
+        ],
+        "antonyms": [
+          "fact",
+          "certainty"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "For centuries, the purpose of Stonehenge was a matter of conjecture, since its builders left no written records explaining why they raised the stones.",
+        "form": "conjecture",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The fate of the lost colony of Roanoke, whose settlers had vanished by 1590, remains a matter of conjecture because no clear evidence survives.",
+        "form": "conjecture",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Before good telescopes existed, ideas about the strange shape of Saturn were mostly conjecture, since astronomers could not clearly see its rings.",
+        "form": "conjecture",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Scientists may treat a conjecture as a possible explanation, but they must test it against evidence before accepting it as reliable.",
+        "form": "conjecture",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the mystery, the detective warns that his theory about the stolen jewels is mere conjecture until the missing footman is found.",
+        "form": "conjecture",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the novel, the villagers' conjecture about the stranger grows wilder each day, though none of them has ever spoken to him.",
+        "form": "conjecture",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists caution that explanations for a sudden rise in crime are often conjecture, since many causes can change at the same time.",
+        "form": "conjecture",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists warn that predictions about the next recession involve conjecture, because economic models cannot account for every decision and unexpected event.",
+        "form": "conjecture",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Reporters said the cause of the power outage was still a matter of conjecture, since engineers had not yet finished inspecting the equipment.",
+        "form": "conjecture",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Online forums were full of conjecture about the actor's next film, though the studio had announced nothing.",
+        "form": "conjecture",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "con- (Latin)",
+        "meaning": "together"
+      },
+      {
+        "part": "jacere (Latin)",
+        "meaning": "to throw"
+      }
+    ],
+    "context": {
+      "text": "The scientists had no samples from the ancient lake yet, so their claim about what had lived there was only ______ until the first drill cores came back from the laboratory.",
+      "options": [
+        "conjecture",
+        "discovery",
+        "conclusion",
+        "tradition"
+      ],
+      "answer": 0,
+      "why": "They have no samples or proof yet, so the missing word means an opinion formed without enough evidence."
+    }
+  },
+  {
+    "id": "eloquence",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "skillful, persuasive, and graceful use of speech or writing",
+        "synonyms": [
+          "articulateness",
+          "expressiveness",
+          "persuasiveness"
+        ],
+        "antonyms": [
+          "awkwardness",
+          "clumsiness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Abraham Lincoln's eloquence at Gettysburg helped make his brief address one of the most widely remembered speeches in American history.",
+        "form": "eloquence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Greek orator Demosthenes was admired for his eloquence, and his speeches urged Athens to resist the growing power of Philip of Macedon.",
+        "form": "eloquence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Astronomer Carl Sagan used eloquence to explain the vastness of space in clear, engaging language, helping many viewers develop an interest in science.",
+        "form": "eloquence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In his 1859 book on evolution, Charles Darwin wrote with such clarity and eloquence that general readers could follow his evidence for natural selection.",
+        "form": "eloquence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the play, the young lawyer's eloquence wins over the jury, who forget for a moment that his evidence is weak.",
+        "form": "eloquence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the epic, the hero's eloquence calms the angry crowd, and the soldiers lower their spears to hear him out.",
+        "form": "eloquence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Researchers who study persuasion suggest that eloquence alone rarely changes minds; listeners also weigh whether a speaker seems honest and well informed.",
+        "form": "eloquence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists note that eloquence can open doors in school and work, since people often treat a polished speaker as more capable.",
+        "form": "eloquence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The senator's eloquence on the Senate floor drew applause, but critics said the speech offered few specific plans.",
+        "form": "eloquence",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Many viewers praised the young activist's eloquence at the climate rally, where she described her town's flooding in plain, moving words.",
+        "form": "eloquence",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "e- (Latin)",
+        "meaning": "out"
+      },
+      {
+        "part": "loqui (Latin)",
+        "meaning": "to speak"
+      }
+    ],
+    "context": {
+      "text": "The class expected a dull talk, but the guest speaker described her years in a refugee camp with such ______ that the whole room fell silent and several students wiped their eyes.",
+      "options": [
+        "confidence",
+        "eloquence",
+        "accuracy",
+        "enthusiasm"
+      ],
+      "answer": 1,
+      "why": "Her graceful, moving words silenced the room, so the missing word means skillful and persuasive speech."
+    }
+  },
+  {
+    "id": "intangible",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "not physical or able to be touched, but still real or meaningful",
+        "synonyms": [
+          "abstract",
+          "immaterial",
+          "nonphysical"
+        ],
+        "antonyms": [
+          "tangible",
+          "physical"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The Silk Road carried goods, but it also moved intangible gifts such as religious ideas, stories, and mathematical knowledge between distant lands.",
+        "form": "intangible",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After the First World War, many nations lost soldiers and money, but the intangible loss of trust between neighbors proved harder to repair.",
+        "form": "intangible",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Gravitational potential energy is intangible: you cannot hold stored energy in your hands, yet physicists can calculate how much work it will do.",
+        "form": "intangible",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Genes are made of physical DNA, but the information they carry is intangible, more like a recipe than a thing you could pick up.",
+        "form": "intangible",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the old house holds intangible treasures, such as the family's songs and stories, that no thief could ever carry off.",
+        "form": "intangible",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the poem, the memory of summer is an intangible treasure that warms the narrator's heart long after the season has ended.",
+        "form": "intangible",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Economists count a company's reputation and customer loyalty as intangible assets, even though they never appear as objects in a warehouse.",
+        "form": "intangible",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists note that the benefits of friendship are often intangible: a friend's encouragement cannot be weighed or sold, yet it changes how people cope.",
+        "form": "intangible",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Software and streaming music are intangible products: customers pay for access to them, not for a box they can carry home.",
+        "form": "intangible",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Voters said the biggest effect of the mayor's visit was intangible: the neighborhood felt noticed for the first time in years.",
+        "form": "intangible",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "tangere (Latin)",
+        "meaning": "to touch"
+      }
+    ],
+    "context": {
+      "text": "The museum gave each volunteer a certificate, but the ______ rewards mattered more: pride in the work, new friendships, and the feeling of belonging to something larger than themselves.",
+      "options": [
+        "monetary",
+        "temporary",
+        "intangible",
+        "official"
+      ],
+      "answer": 2,
+      "why": "Pride and friendship are real but cannot be touched or counted, so the missing word means real but not physical."
+    }
+  },
+  {
+    "id": "derision",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "scornful laughter or mockery that treats someone as foolish",
+        "synonyms": [
+          "mockery",
+          "ridicule",
+          "taunting"
+        ],
+        "antonyms": [
+          "respect",
+          "admiration"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "When Robert Fulton demonstrated his steamboat in 1807, some skeptics met the invention with derision, doubting that steam-powered travel could succeed.",
+        "form": "derision",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Early suffragists often faced derision in newspapers, which printed cartoons that portrayed women who wanted the vote as foolish.",
+        "form": "derision",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "When Ignaz Semmelweis urged doctors in the 1840s to wash their hands, some dismissed his findings with derision rather than accept his evidence.",
+        "form": "derision",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "When the idea that birds evolved from dinosaurs gained attention, some scientists responded with derision, although later fossil discoveries strengthened the connection.",
+        "form": "derision",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the play, the king's jester turns the court's derision back on the nobles, mocking their pride until even the queen laughs.",
+        "form": "derision",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the novel, the arrogant duke greets the peasant's warning with derision, laughing aloud at the idea that a commoner could outsmart him.",
+        "form": "derision",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that derision can be used to push people into line, since few want to be laughed at for breaking a group's unwritten rules.",
+        "form": "derision",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Education researchers note that derision from classmates, such as laughing at a wrong answer, can make students afraid to speak in class.",
+        "form": "derision",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Comedians often aim derision at powerful people, but critics argue that mocking ordinary people crosses a line.",
+        "form": "derision",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The new logo was met with online derision, as users posted jokes comparing its shape to everyday objects.",
+        "form": "derision",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "de- (Latin)",
+        "meaning": "down, away"
+      },
+      {
+        "part": "ridere (Latin)",
+        "meaning": "to laugh"
+      }
+    ],
+    "context": {
+      "text": "When the actor forgot his lines, a few people in the audience began to laugh at him, and he left the stage burning with shame at their ______.",
+      "options": [
+        "astonishment",
+        "sympathy",
+        "politeness",
+        "derision"
+      ],
+      "answer": 3,
+      "why": "They laughed at him and he felt shame, so the missing word means scornful mockery."
+    }
+  },
+  {
+    "id": "stagnation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a lack of movement, growth, or change over time",
+        "synonyms": [
+          "stillness",
+          "standstill",
+          "lack of progress"
+        ],
+        "antonyms": [
+          "growth",
+          "progress"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians describe periods of economic stagnation in the late Roman Empire, when trade weakened in some regions and political instability disrupted local economies.",
+        "form": "stagnation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In the late 1970s, the Soviet economy suffered stagnation, as growth slowed and aging leaders resisted reforms.",
+        "form": "stagnation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In a lake with little water circulation, stagnation can limit the replacement of oxygen in deep water, putting fish and other aquatic life at risk.",
+        "form": "stagnation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Scientists warn that stagnation in research funding can slow the search for new medicines by limiting the resources available for experiments.",
+        "form": "stagnation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the sleepy town sinks into stagnation: its shops close one by one, and no young person stays long enough to open a new one.",
+        "form": "stagnation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the poem, the swamp's stagnation mirrors the narrator's mood, with green water that never moves and a sky that never changes.",
+        "form": "stagnation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists describe wage stagnation as a period when pay stays almost flat for years while the cost of living keeps rising.",
+        "form": "stagnation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators warn that stagnation can set in when a teacher uses the same lessons for decades and never learns new methods.",
+        "form": "stagnation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Lawmakers warned of legislative stagnation after months of gridlock left dozens of major infrastructure and education bills stalled without a vote.",
+        "form": "stagnation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Politicians in the capital debated how to end stagnation in the housing market, where few homes were being built and prices kept rising.",
+        "form": "stagnation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "stagnum (Latin)",
+        "meaning": "pool, standing water"
+      }
+    ],
+    "context": {
+      "text": "For ten years the company sold the same product in the same way, and its sales never rose or fell. Analysts blamed ______ for its failure to keep up with rivals.",
+      "options": [
+        "stagnation",
+        "competition",
+        "inflation",
+        "regulation"
+      ],
+      "answer": 0,
+      "why": "Nothing changed or grew for ten years, so the missing word means a lack of growth or change."
+    }
+  },
+  {
+    "id": "scarcity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a condition in which there is too little of something",
+        "synonyms": [
+          "shortage",
+          "lack",
+          "dearth"
+        ],
+        "antonyms": [
+          "abundance",
+          "plenty"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "During the Irish Famine of the 1840s, repeated potato crop failures created severe food scarcity, contributing to mass emigration as hunger and disease spread.",
+        "form": "scarcity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During the oil crisis of the 1970s, scarcity of gasoline in the United States produced long lines at gas stations.",
+        "form": "scarcity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Scarcity of fresh water is a growing concern for scientists who study dry regions, where underground supplies are used faster than rain can refill them.",
+        "form": "Scarcity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In a desert ecosystem, scarcity of rain favors adaptations such as deep roots, water storage, or short life cycles that allow plants to survive dry periods.",
+        "form": "scarcity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the scarcity of timber on the windswept island forces the shipwrecked sailors to build their shelters out of stone and driftwood.",
+        "form": "scarcity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the fable, the ant's careful saving makes sense: a winter of scarcity follows the summer abundance that the grasshopper wastes.",
+        "form": "scarcity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Economics begins with scarcity: because people's wants are larger than the supply of time, money, and goods, every choice has a cost.",
+        "form": "scarcity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists observe that scarcity of jobs in a town can push young people to move away, shrinking the community's population over time.",
+        "form": "scarcity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "A global scarcity of computer chips in recent years delayed car production, leaving many dealers with few vehicles to sell.",
+        "form": "scarcity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Hospitals warned of a scarcity of nurses in rural areas, saying some clinics could not stay open at night.",
+        "form": "scarcity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "escars (Old French)",
+        "meaning": "scarce, in short supply"
+      },
+      {
+        "part": "-ity (Latin)",
+        "meaning": "state or quality of"
+      }
+    ],
+    "context": {
+      "text": "After a long drought ruined the harvest across the whole valley, the village faced a ______ of grain, and the price of a single loaf doubled within a week.",
+      "options": [
+        "rationing",
+        "scarcity",
+        "demand",
+        "donation"
+      ],
+      "answer": 1,
+      "why": "The harvest failed and prices doubled, so the missing word means a shortage."
+    }
+  },
+  {
+    "id": "manifestation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a clear sign or display that something exists or is true",
+        "synonyms": [
+          "sign",
+          "display",
+          "expression"
+        ],
+        "antonyms": [
+          "concealment",
+          "absence"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians view the Boston Tea Party of 1773 as a bold manifestation of colonial anger over taxes imposed by a Parliament in which the colonists had no vote.",
+        "form": "manifestation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The great cathedrals of medieval Europe were a manifestation of faith, built over decades by communities that gave money and labor.",
+        "form": "manifestation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "A fever can be a manifestation of infection, as the body's immune response may raise its temperature while responding to invading microbes.",
+        "form": "manifestation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Auroras are a visible manifestation of charged particles interacting with gases in Earth's upper atmosphere, causing those gases to emit light.",
+        "form": "manifestation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the sudden chill in the hallway is the first manifestation of the curse that haunts the family.",
+        "form": "manifestation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the fairy tale, the dragon is a manifestation of the king's greed, growing larger each time he takes gold from the village.",
+        "form": "manifestation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists treat large public protests as a manifestation of collective concern, although participants may have different reasons for joining the same demonstration.",
+        "form": "manifestation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists note that trembling hands can be a manifestation of anxiety, one of several outward signs of inner worry.",
+        "form": "manifestation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Analysts view the surge in empty downtown office towers as a visible manifestation of how deeply remote work has changed modern business.",
+        "form": "manifestation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Officials said the crowded stadium was a manifestation of the city's enthusiasm for the team, which had not won a title in decades.",
+        "form": "manifestation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "manifestus (Latin)",
+        "meaning": "clear, evident"
+      },
+      {
+        "part": "-ation (Latin)",
+        "meaning": "the act or result of"
+      }
+    ],
+    "context": {
+      "text": "Her sudden shyness around strangers, which seemed to appear out of nowhere, was one ______ of a deeper fear, and a counselor helped her see the pattern behind it.",
+      "options": [
+        "cause",
+        "celebration",
+        "manifestation",
+        "treatment"
+      ],
+      "answer": 2,
+      "why": "The shyness is an outward sign of a deeper fear, so the missing word means a clear sign that something exists."
+    }
+  },
+  {
+    "id": "aberration",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a departure from what is normal, expected, or typical",
+        "synonyms": [
+          "anomaly",
+          "deviation",
+          "oddity"
+        ],
+        "antonyms": [
+          "norm",
+          "regularity"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians regard Akhenaten's promotion of the Aten as an aberration in Egyptian religious history, since his reforms sharply challenged long-established traditions of worship.",
+        "form": "aberration",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The year 1816, known as the year without a summer after Mount Tambora erupted in 1815, was a climatic aberration that damaged crops in parts of Europe and North America.",
+        "form": "aberration",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Astronomers found that Mercury's orbit advanced slightly more than Newton's laws predicted, an aberration that Einstein's theory of gravity later explained.",
+        "form": "aberration",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In a laboratory experiment, one measurement far from all the others is treated as a possible aberration, and scientists repeat the test to see whether it was a mistake.",
+        "form": "aberration",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the midsummer snowstorm is a bizarre aberration that buries the blooming orchards and convinces the townspeople that magic is at work.",
+        "form": "aberration",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the poem, one black sheep among a flock of white becomes an aberration, drawing the shepherd's attention to its unusual appearance.",
+        "form": "aberration",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that one unusually high crime year may be an aberration rather than a trend, so they wait for more data before drawing conclusions.",
+        "form": "aberration",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists say a single rude remark from a friendly person may be an aberration, a bad-day exception rather than a sign of changed character.",
+        "form": "aberration",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The company called the sharp drop in sales an aberration caused by a temporary strike, and it expected a recovery by spring.",
+        "form": "aberration",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Meteorologists described the region's record December heat as an aberration compared with its historical averages, while noting that warming trends can make extremes more likely.",
+        "form": "aberration",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "ab- (Latin)",
+        "meaning": "away"
+      },
+      {
+        "part": "errare (Latin)",
+        "meaning": "to wander"
+      }
+    ],
+    "context": {
+      "text": "The team usually won by ten points, so the forty-point loss was a shocking ______, and the coach called it a one-time failure, not a pattern.",
+      "options": [
+        "reward",
+        "coincidence",
+        "strategy",
+        "aberration"
+      ],
+      "answer": 3,
+      "why": "The loss was far from normal and unlikely to repeat, so the missing word means a departure from what is typical."
+    }
+  },
+  {
+    "id": "censure",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "strong, formal disapproval of someone's actions",
+        "synonyms": [
+          "condemnation",
+          "rebuke",
+          "disapproval"
+        ],
+        "antonyms": [
+          "praise",
+          "approval"
+        ]
+      },
+      {
+        "pos": "verb",
+        "def": "to criticize someone formally and severely",
+        "synonyms": [
+          "condemn",
+          "rebuke",
+          "reprimand"
+        ],
+        "antonyms": [
+          "praise",
+          "commend"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In 1954, the United States Senate voted to censure Senator Joseph McCarthy, formally condemning his conduct during his hunt for alleged Communists.",
+        "form": "censure",
+        "sense": 1,
+        "field": "History"
+      },
+      {
+        "text": "In 1834, the Senate passed a resolution of censure against President Andrew Jackson over his handling of the Bank of the United States, though it was later erased from the record.",
+        "form": "censure",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "A medical board issued a censure of the doctor who falsified research results, publicly condemning the misconduct and warning other physicians against similar behavior.",
+        "form": "censure",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "An astronomy society voted to censure a senior researcher after discovering that he had published a junior colleague's telescope observations under his own name.",
+        "form": "censure",
+        "sense": 1,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the headmaster's public censure of the star student shames him more than any punishment, and he stops speaking in class.",
+        "form": "censure",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the play, the queen censures her advisor in front of the court for hiding the news of the lost battle.",
+        "form": "censures",
+        "sense": 1,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that formal public censure can discourage misconduct, although it may also cause people to hide their behavior rather than change it.",
+        "form": "censure",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Anthropologists describe small communities where elders formally censure members who repeatedly violate important local customs.",
+        "form": "censure",
+        "sense": 1,
+        "field": "Social science"
+      },
+      {
+        "text": "The city council voted to censure the mayor for using public funds on private trips, though the vote carries no legal penalty.",
+        "form": "censure",
+        "sense": 1,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The company's board issued a public censure of its chief executive after reports that she had hidden safety problems from regulators.",
+        "form": "censure",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "censere (Latin)",
+        "meaning": "to judge, assess"
+      }
+    ],
+    "context": {
+      "text": "Last week the school board issued a formal ______ of the principal's decision to cancel the arts program, stating that it violated district policy, and the statement was read aloud at a public meeting.",
+      "options": [
+        "censure",
+        "examination",
+        "protection",
+        "imitation"
+      ],
+      "answer": 0,
+      "why": "The board formally and publicly condemned the decision, so the missing word means strong formal disapproval."
+    }
+  },
+  {
+    "id": "assimilation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the process of becoming part of a larger group by adopting its ways",
+        "synonyms": [
+          "integration",
+          "absorption",
+          "adaptation"
+        ],
+        "antonyms": [
+          "segregation",
+          "isolation"
+        ]
+      },
+      {
+        "pos": "noun",
+        "def": "the process of taking in and fully absorbing food, facts, or ideas",
+        "synonyms": [
+          "absorption",
+          "learning",
+          "digestion"
+        ],
+        "antonyms": [
+          "rejection",
+          "neglect"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In the early 1900s, many immigrants arriving at Ellis Island faced pressure toward assimilation, such as learning English quickly and giving their children American-sounding names.",
+        "form": "assimilation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Rome encouraged the assimilation of some conquered peoples by extending citizenship and spreading Roman law, although local customs often continued across the empire.",
+        "form": "assimilation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After digestion, the body's assimilation of nutrients involves cells taking up absorbed substances and using them for energy, growth, and repair.",
+        "form": "assimilation",
+        "sense": 1,
+        "field": "Science"
+      },
+      {
+        "text": "Plant assimilation of nitrogen begins when roots absorb nitrate or ammonium from the soil and the plant builds that nitrogen into amino acids and other molecules.",
+        "form": "assimilation",
+        "sense": 1,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the apprentice's assimilation of the master's teachings becomes clear when he applies their principles to solve a problem on his own.",
+        "form": "assimilation",
+        "sense": 1,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the traveler's assimilation into the island community is complete when the villagers give him a local name and invite him to their festival.",
+        "form": "assimilation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists debate whether assimilation helps newcomers succeed or erases valuable parts of their culture, since families often want to keep their language.",
+        "form": "assimilation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators note that real assimilation of a lesson takes practice, since students remember ideas better when they use them instead of only hearing them.",
+        "form": "assimilation",
+        "sense": 1,
+        "field": "Social science"
+      },
+      {
+        "text": "Local leaders said the city's program for new residents, including language classes and job help, was designed to support assimilation without asking families to give up their heritage.",
+        "form": "assimilation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Voters complained that the ballot measure was written in dense legal jargon, making rapid assimilation of its actual rules nearly impossible before election day.",
+        "form": "assimilation",
+        "sense": 1,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "ad- (Latin)",
+        "meaning": "to, toward"
+      },
+      {
+        "part": "similis (Latin)",
+        "meaning": "like, similar"
+      }
+    ],
+    "context": {
+      "text": "After years in the new country, the family's ______ into the community showed in small ways: the children spoke without an accent, and the parents hosted neighbors at holiday dinners.",
+      "options": [
+        "migration",
+        "assimilation",
+        "inspection",
+        "collection"
+      ],
+      "answer": 1,
+      "why": "They had become part of the community and its ways, so the missing word means becoming part of a larger group."
+    }
+  }
+]
