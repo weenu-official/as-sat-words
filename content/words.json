@@ -12301,11 +12301,23 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "involving comparison between two or more things"
+     "def": "involving comparison between two or more things",
+     "synonyms": [
+      "contrastive",
+      "relational"
+     ],
+     "antonyms": []
     },
     {
      "pos": "adj",
-     "def": "measured in relation to something else; relative"
+     "def": "measured in relation to something else; relative",
+     "synonyms": [
+      "relative",
+      "dependent"
+     ],
+     "antonyms": [
+      "absolute"
+     ]
     }
    ],
    "examples": [
@@ -12378,6 +12390,27 @@
     "zipf": 3.77,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "comparare (Latin)",
+     "meaning": "to pair, to match"
+    },
+    {
+     "part": "par (Latin)",
+     "meaning": "equal"
+    }
+   ],
+   "context": {
+    "text": "A ______ study of the two school systems, run over five years, showed that students in the smaller districts scored higher on reading tests than students in the larger ones.",
+    "options": [
+     "longitudinal",
+     "comparative",
+     "experimental",
+     "historical"
+    ],
+    "answer": 1,
+    "why": "A study that sets two systems against each other is comparative."
    }
   },
   {
@@ -12393,7 +12426,15 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "an estimate that is close but not exact"
+     "def": "an estimate that is close but not exact",
+     "synonyms": [
+      "estimate",
+      "estimation"
+     ],
+     "antonyms": [
+      "exactness",
+      "precision"
+     ]
     }
    ],
    "examples": [
@@ -12466,6 +12507,27 @@
     "zipf": 3.32,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "approximare (Latin)",
+     "meaning": "to come near"
+    },
+    {
+     "part": "proximus (Latin)",
+     "meaning": "nearest"
+    }
+   ],
+   "context": {
+    "text": "Because the survey reached only a fraction of the population, researchers described the final figure as a preliminary ______ and cautioned against treating it as a verified total.",
+    "options": [
+     "approximation",
+     "projection",
+     "calculation",
+     "measurement"
+    ],
+    "answer": 0,
+    "why": "A figure from a partial survey is close but not exact."
    }
   },
   {
@@ -12481,11 +12543,29 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to come together from different directions"
+     "def": "to come together from different directions",
+     "synonyms": [
+      "meet",
+      "join",
+      "unite"
+     ],
+     "antonyms": [
+      "diverge",
+      "separate"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to become similar or reach the same point"
+     "def": "to become similar or reach the same point",
+     "synonyms": [
+      "merge",
+      "coincide",
+      "coalesce"
+     ],
+     "antonyms": [
+      "differ",
+      "deviate"
+     ]
     }
    ],
    "examples": [
@@ -12558,6 +12638,27 @@
     "zipf": 3.23,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "convergere (Latin)",
+     "meaning": "to incline together"
+    },
+    {
+     "part": "vergere (Latin)",
+     "meaning": "to bend, to turn"
+    }
+   ],
+   "context": {
+    "text": "The two rivers ______ near the old fort, where they form a single wide channel that flows on toward the sea.",
+    "options": [
+     "meander",
+     "erode",
+     "converge",
+     "recede"
+    ],
+    "answer": 2,
+    "why": "Two rivers forming a single channel have come together."
    }
   },
   {
@@ -12573,7 +12674,13 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to form an idea or concept of something in the mind"
+     "def": "to form an idea or concept of something in the mind",
+     "synonyms": [
+      "envision",
+      "imagine",
+      "conceive"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -12646,6 +12753,27 @@
     "zipf": 2.59,
     "satSignal": "WIC answer choice",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "conceptus (Latin)",
+     "meaning": "a conceiving, thought"
+    },
+    {
+     "part": "concipere (Latin)",
+     "meaning": "to take in, to conceive"
+    }
+   ],
+   "context": {
+    "text": "Young children often find it hard to ______ vast ideas such as a million years, because nothing in their everyday experience matches such a span.",
+    "options": [
+     "estimate",
+     "classify",
+     "recall",
+     "conceptualize"
+    ],
+    "answer": 3,
+    "why": "Forming a mental picture of a vast idea is conceptualizing it."
    }
   },
   {
@@ -12661,11 +12789,30 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to confuse or surprise someone by being unexpected"
+     "def": "to confuse or surprise someone by being unexpected",
+     "synonyms": [
+      "baffle",
+      "perplex",
+      "bewilder"
+     ],
+     "antonyms": [
+      "clarify",
+      "explain"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to mix up or fail to separate things"
+     "def": "to mix up or fail to separate things",
+     "synonyms": [
+      "confuse",
+      "conflate",
+      "muddle"
+     ],
+     "antonyms": [
+      "distinguish",
+      "differentiate",
+      "separate"
+     ]
     }
    ],
    "examples": [
@@ -12738,6 +12885,27 @@
     "zipf": 2.65,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "confundere (Latin)",
+     "meaning": "to pour together, to mix up"
+    },
+    {
+     "part": "fundere (Latin)",
+     "meaning": "to pour"
+    }
+   ],
+   "context": {
+    "text": "The results of the trial ______ the researchers, who had predicted that the group receiving the drug would recover faster, found instead that it recovered more slowly than the comparison group, and could not explain the pattern.",
+    "options": [
+     "disappoint",
+     "confound",
+     "persuade",
+     "impress"
+    ],
+    "answer": 1,
+    "why": "Unexpected results leave the researchers puzzled."
    }
   },
   {
@@ -12753,7 +12921,13 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to think carefully about something for a long time"
+     "def": "to think carefully about something for a long time",
+     "synonyms": [
+      "contemplate",
+      "consider",
+      "reflect"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -12826,6 +13000,27 @@
     "zipf": 3.35,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ponderare (Latin)",
+     "meaning": "to weigh"
+    },
+    {
+     "part": "pondus (Latin)",
+     "meaning": "weight"
+    }
+   ],
+   "context": {
+    "text": "Before accepting the job offer in another country, Lena took several days to ______ what moving would mean for her family, her friends and her career.",
+    "options": [
+     "ponder",
+     "announce",
+     "postpone",
+     "predict"
+    ],
+    "answer": 0,
+    "why": "Taking days to think about the move's consequences is pondering."
    }
   },
   {
@@ -12841,11 +13036,23 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to be a sign of; to indicate"
+     "def": "to be a sign of; to indicate",
+     "synonyms": [
+      "indicate",
+      "signal",
+      "show"
+     ],
+     "antonyms": []
     },
     {
      "pos": "verb",
-     "def": "to mean or name something"
+     "def": "to mean or name something",
+     "synonyms": [
+      "mean",
+      "signify",
+      "represent"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -12918,6 +13125,27 @@
     "zipf": 3.29,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "denotare (Latin)",
+     "meaning": "to mark out"
+    },
+    {
+     "part": "notare (Latin)",
+     "meaning": "to mark"
+    }
+   ],
+   "context": {
+    "text": "In this atlas, a small triangle is used to ______ a mountain peak, and a thin blue line is used for each river.",
+    "options": [
+     "obscure",
+     "border",
+     "denote",
+     "connect"
+    ],
+    "answer": 2,
+    "why": "The symbol stands for a mountain peak."
    }
   },
   {
@@ -12933,7 +13161,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "based on random choice or personal whim rather than reason"
+     "def": "based on random choice or personal whim rather than reason",
+     "synonyms": [
+      "capricious",
+      "whimsical",
+      "unreasoned"
+     ],
+     "antonyms": [
+      "reasoned",
+      "principled",
+      "justified"
+     ]
     }
    ],
    "examples": [
@@ -13006,6 +13244,27 @@
     "zipf": 3.85,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "arbitrarius (Latin)",
+     "meaning": "depending on one's decision"
+    },
+    {
+     "part": "arbiter (Latin)",
+     "meaning": "judge"
+    }
+   ],
+   "context": {
+    "text": "The students complained that the teacher's grading seemed ______: two essays with identical rubric scores received sharply different final marks.",
+    "options": [
+     "lenient",
+     "strict",
+     "public",
+     "arbitrary"
+    ],
+    "answer": 3,
+    "why": "Different marks for identical work with no explanation show decisions without reason."
    }
   },
   {
@@ -13021,11 +13280,23 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "a general idea or understanding of something"
+     "def": "a general idea or understanding of something",
+     "synonyms": [
+      "notion",
+      "idea",
+      "view"
+     ],
+     "antonyms": []
     },
     {
      "pos": "noun",
-     "def": "the forming or beginning of a plan or idea"
+     "def": "the forming or beginning of a plan or idea",
+     "synonyms": [
+      "inception",
+      "formulation",
+      "beginning"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -13098,6 +13369,27 @@
     "zipf": 3.75,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "conceptio (Latin)",
+     "meaning": "a conceiving, a taking in"
+    },
+    {
+     "part": "concipere (Latin)",
+     "meaning": "to take in, to conceive"
+    }
+   ],
+   "context": {
+    "text": "Many people have a mistaken ______ of what scientists do all day, imagining white coats and bubbling flasks when most of the work involves reading, writing and analyzing data.",
+    "options": [
+     "conception",
+     "recollection",
+     "observation",
+     "criticism"
+    ],
+    "answer": 0,
+    "why": "Their general idea of scientists' work is wrong."
    }
   },
   {
@@ -13113,7 +13405,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "having enough skill or knowledge to do something well"
+     "def": "having enough skill or knowledge to do something well",
+     "synonyms": [
+      "capable",
+      "qualified",
+      "able"
+     ],
+     "antonyms": [
+      "incompetent",
+      "incapable"
+     ]
     }
    ],
    "examples": [
@@ -13186,6 +13487,27 @@
     "zipf": 3.92,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "competere (Latin)",
+     "meaning": "to be suitable, to strive together"
+    },
+    {
+     "part": "petere (Latin)",
+     "meaning": "to seek"
+    }
+   ],
+   "context": {
+    "text": "The new hire was not brilliant, but she was ______ in her work: she completed every task correctly, met each deadline and rarely needed help.",
+    "options": [
+     "inexperienced",
+     "careless",
+     "competent",
+     "eccentric"
+    ],
+    "answer": 2,
+    "why": "Doing tasks correctly and on time shows adequate skill."
    }
   },
   {

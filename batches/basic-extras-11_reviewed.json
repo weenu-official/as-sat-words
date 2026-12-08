@@ -1,0 +1,404 @@
+[
+ {
+  "id": "comparative",
+  "senses": [
+   {
+    "synonyms": [
+     "contrastive",
+     "relational"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "relative",
+     "dependent"
+    ],
+    "antonyms": [
+     "absolute"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "comparare (Latin)",
+    "meaning": "to pair, to match"
+   },
+   {
+    "part": "par (Latin)",
+    "meaning": "equal"
+   }
+  ],
+  "context": {
+   "text": "A ______ study of the two school systems, run over five years, showed that students in the smaller districts scored higher on reading tests than students in the larger ones.",
+   "options": [
+    "longitudinal",
+    "comparative",
+    "experimental",
+    "historical"
+   ],
+   "answer": 1,
+   "why": "A study that sets two systems against each other is comparative."
+  }
+ },
+ {
+  "id": "approximation",
+  "senses": [
+   {
+    "synonyms": [
+     "estimate",
+     "estimation"
+    ],
+    "antonyms": [
+     "exactness",
+     "precision"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "approximare (Latin)",
+    "meaning": "to come near"
+   },
+   {
+    "part": "proximus (Latin)",
+    "meaning": "nearest"
+   }
+  ],
+  "context": {
+   "text": "Because the survey reached only a fraction of the population, researchers described the final figure as a preliminary ______ and cautioned against treating it as a verified total.",
+   "options": [
+    "approximation",
+    "projection",
+    "calculation",
+    "measurement"
+   ],
+   "answer": 0,
+   "why": "A figure from a partial survey is close but not exact."
+  }
+ },
+ {
+  "id": "converge",
+  "senses": [
+   {
+    "synonyms": [
+     "meet",
+     "join",
+     "unite"
+    ],
+    "antonyms": [
+     "diverge",
+     "separate"
+    ]
+   },
+   {
+    "synonyms": [
+     "merge",
+     "coincide",
+     "coalesce"
+    ],
+    "antonyms": [
+     "differ",
+     "deviate"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "convergere (Latin)",
+    "meaning": "to incline together"
+   },
+   {
+    "part": "vergere (Latin)",
+    "meaning": "to bend, to turn"
+   }
+  ],
+  "context": {
+   "text": "The two rivers ______ near the old fort, where they form a single wide channel that flows on toward the sea.",
+   "options": [
+    "meander",
+    "erode",
+    "converge",
+    "recede"
+   ],
+   "answer": 2,
+   "why": "Two rivers forming a single channel have come together."
+  }
+ },
+ {
+  "id": "conceptualize",
+  "senses": [
+   {
+    "synonyms": [
+     "envision",
+     "imagine",
+     "conceive"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "conceptus (Latin)",
+    "meaning": "a conceiving, thought"
+   },
+   {
+    "part": "concipere (Latin)",
+    "meaning": "to take in, to conceive"
+   }
+  ],
+  "context": {
+   "text": "Young children often find it hard to ______ vast ideas such as a million years, because nothing in their everyday experience matches such a span.",
+   "options": [
+    "estimate",
+    "classify",
+    "recall",
+    "conceptualize"
+   ],
+   "answer": 3,
+   "why": "Forming a mental picture of a vast idea is conceptualizing it."
+  }
+ },
+ {
+  "id": "confound",
+  "senses": [
+   {
+    "synonyms": [
+     "baffle",
+     "perplex",
+     "bewilder"
+    ],
+    "antonyms": [
+     "clarify",
+     "explain"
+    ]
+   },
+   {
+    "synonyms": [
+     "confuse",
+     "conflate",
+     "muddle"
+    ],
+    "antonyms": [
+     "distinguish",
+     "differentiate",
+     "separate"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "confundere (Latin)",
+    "meaning": "to pour together, to mix up"
+   },
+   {
+    "part": "fundere (Latin)",
+    "meaning": "to pour"
+   }
+  ],
+  "context": {
+   "text": "The results of the trial ______ the researchers, who had predicted that the group receiving the drug would recover faster, found instead that it recovered more slowly than the comparison group, and could not explain the pattern.",
+   "options": [
+    "disappoint",
+    "confound",
+    "persuade",
+    "impress"
+   ],
+   "answer": 1,
+   "why": "Unexpected results leave the researchers puzzled."
+  }
+ },
+ {
+  "id": "ponder",
+  "senses": [
+   {
+    "synonyms": [
+     "contemplate",
+     "consider",
+     "reflect"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "ponderare (Latin)",
+    "meaning": "to weigh"
+   },
+   {
+    "part": "pondus (Latin)",
+    "meaning": "weight"
+   }
+  ],
+  "context": {
+   "text": "Before accepting the job offer in another country, Lena took several days to ______ what moving would mean for her family, her friends and her career.",
+   "options": [
+    "ponder",
+    "announce",
+    "postpone",
+    "predict"
+   ],
+   "answer": 0,
+   "why": "Taking days to think about the move's consequences is pondering."
+  }
+ },
+ {
+  "id": "denote",
+  "senses": [
+   {
+    "synonyms": [
+     "indicate",
+     "signal",
+     "show"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "mean",
+     "signify",
+     "represent"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "denotare (Latin)",
+    "meaning": "to mark out"
+   },
+   {
+    "part": "notare (Latin)",
+    "meaning": "to mark"
+   }
+  ],
+  "context": {
+   "text": "In this atlas, a small triangle is used to ______ a mountain peak, and a thin blue line is used for each river.",
+   "options": [
+    "obscure",
+    "border",
+    "denote",
+    "connect"
+   ],
+   "answer": 2,
+   "why": "The symbol stands for a mountain peak."
+  }
+ },
+ {
+  "id": "arbitrary",
+  "senses": [
+   {
+    "synonyms": [
+     "capricious",
+     "whimsical",
+     "unreasoned"
+    ],
+    "antonyms": [
+     "reasoned",
+     "principled",
+     "justified"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "arbitrarius (Latin)",
+    "meaning": "depending on one's decision"
+   },
+   {
+    "part": "arbiter (Latin)",
+    "meaning": "judge"
+   }
+  ],
+  "context": {
+   "text": "The students complained that the teacher's grading seemed ______: two essays with identical rubric scores received sharply different final marks.",
+   "options": [
+    "lenient",
+    "strict",
+    "public",
+    "arbitrary"
+   ],
+   "answer": 3,
+   "why": "Different marks for identical work with no explanation show decisions without reason."
+  }
+ },
+ {
+  "id": "conception",
+  "senses": [
+   {
+    "synonyms": [
+     "notion",
+     "idea",
+     "view"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "inception",
+     "formulation",
+     "beginning"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "conceptio (Latin)",
+    "meaning": "a conceiving, a taking in"
+   },
+   {
+    "part": "concipere (Latin)",
+    "meaning": "to take in, to conceive"
+   }
+  ],
+  "context": {
+   "text": "Many people have a mistaken ______ of what scientists do all day, imagining white coats and bubbling flasks when most of the work involves reading, writing and analyzing data.",
+   "options": [
+    "conception",
+    "recollection",
+    "observation",
+    "criticism"
+   ],
+   "answer": 0,
+   "why": "Their general idea of scientists' work is wrong."
+  }
+ },
+ {
+  "id": "competent",
+  "senses": [
+   {
+    "synonyms": [
+     "capable",
+     "qualified",
+     "able"
+    ],
+    "antonyms": [
+     "incompetent",
+     "incapable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "competere (Latin)",
+    "meaning": "to be suitable, to strive together"
+   },
+   {
+    "part": "petere (Latin)",
+    "meaning": "to seek"
+   }
+  ],
+  "context": {
+   "text": "The new hire was not brilliant, but she was ______ in her work: she completed every task correctly, met each deadline and rarely needed help.",
+   "options": [
+    "inexperienced",
+    "careless",
+    "competent",
+    "eccentric"
+   ],
+   "answer": 2,
+   "why": "Doing tasks correctly and on time shows adequate skill."
+  }
+ }
+]
