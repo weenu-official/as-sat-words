@@ -54051,15 +54051,107 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "showing strong, forceful feeling, often with great intensity",
+     "synonyms": [
+      "fierce",
+      "fervent",
+      "impassioned"
+     ],
+     "antonyms": [
+      "gentle",
+      "halfhearted"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Frederick Douglass gave vehement speeches against slavery in the 1840s, using his own life story and forceful arguments to challenge audiences in the United States and Britain.",
+     "form": "vehement",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some Roman senators became vehement opponents of Julius Caesar's growing power, and a group of conspirators assassinated him in 44 BCE.",
+     "form": "vehement",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some climate researchers have issued vehement warnings about rising carbon dioxide levels, citing measurements from ice cores, oceans, and the atmosphere.",
+     "form": "vehement",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "When the first reports of cold fusion appeared in 1989, several physicists were vehement in rejecting the claim, insisting that no one had repeated the experiment under careful conditions.",
+     "form": "vehement",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the old farmer's vehement refusal to sell his land shocks the buyers, who had expected him to accept the generous offer without a word.",
+     "form": "vehement",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In Shakespeare's King Lear, the aging king unleashes a vehement curse against his daughter Goneril, calling on nature to make her childless.",
+     "form": "vehement",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "People with strong group identities may become vehement when outsiders criticize their traditions, often defending them more forcefully than they would in a private conversation.",
+     "form": "vehement",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "In online debates, vehement comments may attract attention and replies, encouraging some users to express disagreement in increasingly forceful language.",
+     "form": "vehement",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Many teachers have been vehement in their criticism of the proposed budget cuts, saying that larger classes would hurt students who already struggle to keep up.",
+     "form": "vehement",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Farmers across the region voiced vehement opposition to the new water restrictions, warning that crops would fail if irrigation were cut during the dry months.",
+     "form": "vehement",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 614,
     "zipf": 2.62,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "vehere (Latin)",
+     "meaning": "to carry"
+    }
+   ],
+   "context": {
+    "text": "The senator's ______ objection to the bill, delivered with a raised voice and a pounding fist, surprised colleagues who had expected only a quiet and mild comment from her.",
+    "options": [
+     "humble",
+     "vehement",
+     "hesitant",
+     "gradual"
+    ],
+    "answer": 1,
+    "why": "Her raised voice and pounding fist show strong feeling, so the missing word means forceful and passionate."
    }
   },
   {
@@ -54072,15 +54164,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "not letting something pass through, or not affected by it",
+     "synonyms": [
+      "impermeable",
+      "resistant",
+      "immune"
+     ],
+     "antonyms": [
+      "permeable",
+      "vulnerable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval castle builders relied on thick stone walls to make their fortresses impervious to attack, but powerful cannons in the 1400s eventually made many walls less effective.",
+     "form": "impervious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some early modern European rulers grew impervious to the complaints of ordinary people, continuing unpopular policies despite protests about taxes and food shortages.",
+     "form": "impervious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Raincoats use impervious coatings or membranes that stop liquid water from passing through the fabric and soaking the clothing underneath.",
+     "form": "impervious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Dense clay is relatively impervious to water, so it can slow groundwater movement and help hold water in underground layers.",
+     "form": "impervious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the cold-hearted landlord remains impervious to the tenants' tears, counting his coins while the family begs him for more time.",
+     "form": "impervious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In Great Expectations, Estella seems impervious to Pip's love, since Miss Havisham raised her from childhood to break men's hearts without feeling pity.",
+     "form": "impervious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "People who strongly identify with a political group may seem impervious to facts that contradict their views, often explaining the evidence away instead of changing their minds.",
+     "form": "impervious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A small town is not impervious to economic change: when its largest factory closes, local shops lose customers and many families move away.",
+     "form": "impervious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Engineers designed the new flood barrier to be impervious to the highest tides expected this century, using layers of concrete and steel along the harbor.",
+     "form": "impervious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Despite mounting criticism from consumer advocates, the automaker's board remained impervious to calls for a recall until safety regulators finally stepped in.",
+     "form": "impervious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 617,
     "zipf": 2.88,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "per (Latin)",
+     "meaning": "through"
+    },
+    {
+     "part": "via (Latin)",
+     "meaning": "way"
+    }
+   ],
+   "context": {
+    "text": "The tent's fabric was ______ to rain, so even after a night of heavy storms, the campers woke up warm and completely dry inside their sleeping bags.",
+    "options": [
+     "sensitive",
+     "accustomed",
+     "attracted",
+     "impervious"
+    ],
+    "answer": 3,
+    "why": "The campers stayed dry through a storm, so the missing word means not letting water pass through."
    }
   },
   {
@@ -54093,15 +54285,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "very hard to manage, control, or solve",
+     "synonyms": [
+      "unmanageable",
+      "unyielding",
+      "insoluble"
+     ],
+     "antonyms": [
+      "manageable",
+      "tractable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The conflict over slavery remained intractable in the 1850s, as political compromises repeatedly failed to resolve the widening divisions between free and slave states.",
+     "form": "intractable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval rulers often found border disputes between neighboring kingdoms intractable, since each new treaty was broken once an army felt strong enough to attack.",
+     "form": "intractable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Neurologists classify epilepsy as intractable when seizures continue despite trials of at least two properly chosen anti-seizure medications.",
+     "form": "intractable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Long-range weather prediction remains intractable in some respects because small errors in atmospheric measurements can grow and reduce the accuracy of forecasts.",
+     "form": "intractable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the intractable mule refuses to climb the hill, and no amount of pulling or pleading can move it from the road.",
+     "form": "intractable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Throughout Melville's novel, Captain Ahab's intractable obsession with the white whale drives him to ignore every warning of disaster.",
+     "form": "intractable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Poverty can seem intractable when low wages, poor schools, and unsafe housing all reinforce one another, so that fixing a single problem rarely helps for long.",
+     "form": "intractable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A dispute may become intractable when both sides see compromise as weakness and fear that concessions will hurt their standing with supporters.",
+     "form": "intractable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Congress has struggled with the intractable problem of rising health-care costs, since every proposed solution angers patients, hospitals, insurers, or taxpayers.",
+     "form": "intractable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Traffic in many large cities remains intractable, since adding roads often attracts more cars and transit projects can take decades to finish.",
+     "form": "intractable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 618,
     "zipf": 2.88,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "tractare (Latin)",
+     "meaning": "to handle"
+    }
+   ],
+   "context": {
+    "text": "The software bug proved so ______ that three teams of engineers worked for weeks without finding its cause, and every fix they tried made another part of the program fail.",
+    "options": [
+     "intractable",
+     "generous",
+     "portable",
+     "elegant"
+    ],
+    "answer": 0,
+    "why": "No team could solve the bug despite weeks of work, so the missing word means very hard to solve."
    }
   },
   {
@@ -54114,15 +54402,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to officially declare someone ineligible or remove them from a contest",
+     "synonyms": [
+      "bar",
+      "exclude",
+      "ban"
+     ],
+     "antonyms": [
+      "reinstate",
+      "admit"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "At the ancient Olympic Games, officials could disqualify athletes for cheating, and fines from offenders funded bronze statues displayed along the route to the stadium.",
+     "form": "disqualify",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Months after the 1904 Tour de France ended, cycling officials disqualified the top four finishers for rule violations, leaving Henri Cornet as the official winner.",
+     "form": "disqualified",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Clinical trial coordinators must disqualify volunteers who have taken restricted medications, so that outside drugs do not distort the test results.",
+     "form": "disqualify",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Laboratory tests that detect banned substances in a blood sample can disqualify an athlete, because the chemicals leave measurable traces in the body.",
+     "form": "disqualify",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the judges disqualify the runner for stepping outside his lane, and the crowd boos as he walks away with his head down.",
+     "form": "disqualify",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "At the climax of the tournament, the herald steps forward to disqualify the masked knight after discovering the illegal blade hidden in his glove.",
+     "form": "disqualify",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Competition rules must be applied consistently, or participants may suspect that officials treat some competitors unfairly, especially when a decision to disqualify a favorite sparks protests.",
+     "form": "disqualify",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Social scientists note that clear rules about when a team may be disqualified help participants trust a competition, even when they lose.",
+     "form": "disqualified",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Election officials may disqualify a candidate who fails to collect enough valid signatures, and several hopefuls have lost their place on the ballot for that reason.",
+     "form": "disqualify",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "International chess arbiters disqualified a competitor from a regional championship after discovering that he was secretly consulting a computer program on his phone during games.",
+     "form": "disqualified",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 624,
     "zipf": 2.94,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "dis- (Latin)",
+     "meaning": "apart, not"
+    },
+    {
+     "part": "qualis (Latin)",
+     "meaning": "of what kind"
+    },
+    {
+     "part": "-fy",
+     "meaning": "to make"
+    }
+   ],
+   "context": {
+    "text": "After the referee saw the sprinter start before the signal for the third time, the officials had to ______ her from the race, even though she had crossed the finish line first.",
+    "options": [
+     "reward",
+     "introduce",
+     "disqualify",
+     "delay"
+    ],
+    "answer": 2,
+    "why": "She broke the starting rule three times, so the missing word means to remove her from the contest."
    }
   },
   {
@@ -54135,15 +54523,124 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "having a full, rich sound that vibrates strongly and lasts",
+     "synonyms": [
+      "sonorous",
+      "rich",
+      "reverberant"
+     ],
+     "antonyms": [
+      "muffled",
+      "dull"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "bringing strong memories or feelings to mind",
+     "synonyms": [
+      "evocative",
+      "poignant",
+      "moving"
+     ],
+     "antonyms": [
+      "forgettable",
+      "unmoving"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Martin Luther King Jr.'s speech at the 1963 March on Washington remains resonant today because its call for equality still speaks to people facing injustice.",
+     "form": "resonant",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "The great bells of medieval cathedrals produced a resonant sound that carried far through nearby streets, announcing prayers, festivals, and warnings of danger.",
+     "form": "resonant",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A cello's wooden body is resonant, amplifying the strings' vibrations and shaping them into the rich, full tone that listeners hear.",
+     "form": "resonant",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A resonant hall can strengthen certain frequencies, while reflections from its hard walls may make sounds linger after the original note has ended.",
+     "form": "resonant",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In The Great Gatsby, the green light at the end of a distant dock is a resonant symbol of longing, reminding readers of dreams just out of reach.",
+     "form": "resonant",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the captain's resonant voice rolls across the deck like thunder, and even the loudest sailors fall silent when he speaks.",
+     "form": "resonant",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "A story about family sacrifice may feel resonant to readers who recognize its themes of loyalty, hardship, and care from their own experiences.",
+     "form": "resonant",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "A political message may be resonant when it connects with voters' everyday concerns, such as housing costs, employment, and the price of food.",
+     "form": "resonant",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "Reviewers said the documentary about families displaced by floods was resonant, since viewers who had lost homes recognized their own grief and hope in the stories.",
+     "form": "resonant",
+     "sense": 1,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Acoustic designers say a well-built concert hall can have resonant acoustics, allowing the rich tones of a solo violin to reach listeners throughout the room.",
+     "form": "resonant",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 629,
     "zipf": 3.13,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "re- (Latin)",
+     "meaning": "again, back"
+    },
+    {
+     "part": "sonare (Latin)",
+     "meaning": "to sound"
+    }
+   ],
+   "context": {
+    "text": "The old church bell had such a ______ tone that people in the village could hear it clearly from the far side of the valley, even over the strong wind.",
+    "options": [
+     "shrill",
+     "resonant",
+     "thin",
+     "nasal"
+    ],
+    "answer": 1,
+    "why": "The bell's deep tone carried far across the valley, so the missing word means deep, full, and lasting in sound."
    }
   },
   {
@@ -54156,15 +54653,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "not fitting with the surroundings or what is expected",
+     "synonyms": [
+      "mismatched",
+      "unsuitable",
+      "discordant"
+     ],
+     "antonyms": [
+      "fitting",
+      "harmonious"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The queen's rustic village at Versailles looked incongruous beside the palace, since thatched cottages and farm animals stood a short walk from golden halls and marble fountains.",
+     "form": "incongruous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "When early steam locomotives began hauling passengers in the 1820s, the loud iron engines looked incongruous beside horse-drawn carts, yet they soon transformed travel.",
+     "form": "incongruous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Geologists found it incongruous that fossils of tropical ferns appeared in Antarctica, until the theory of drifting continents explained how the land had moved from warmer latitudes.",
+     "form": "incongruous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The measurement was incongruous with the rest of the data, so the chemist repeated the test and discovered that the scale had not been cleaned.",
+     "form": "incongruous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, a bright pink umbrella looks incongruous in the hand of the stern, gray-suited banker, and the townspeople whisper about it for days.",
+     "form": "incongruous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the princess's loud, cheerful laughter seems incongruous at the funeral, and the mourners turn to stare as it echoes through the church.",
+     "form": "incongruous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "A newcomer to a workplace may find strict greeting rituals incongruous with its informal dress code, since formal and casual habits seem to send mixed signals.",
+     "form": "incongruous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A person whose actions seem incongruous with their stated beliefs, such as someone who praises honesty yet cheats on small matters, may feel uncomfortable about the gap.",
+     "form": "incongruous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics called the luxury advertisement incongruous with the company's claims about saving money, since it showed expensive yachts in a campaign for affordable products.",
+     "form": "incongruous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many viewers found it incongruous that the serious news broadcast ended with a cheerful dance routine, and the station received hundreds of complaints.",
+     "form": "incongruous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 631,
     "zipf": 2.69,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "congruere (Latin)",
+     "meaning": "to agree"
+    }
+   ],
+   "context": {
+    "text": "A shiny sports car looked ______ parked beside the muddy tractors and rusty wagons at the village fair, and several visitors stopped to stare at the odd sight.",
+    "options": [
+     "sentimental",
+     "durable",
+     "nervous",
+     "incongruous"
+    ],
+    "answer": 3,
+    "why": "The fancy car did not fit among the farm vehicles, so the missing word means out of place."
    }
   },
   {
@@ -54177,15 +54770,124 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to grow back after being lost or damaged",
+     "synonyms": [
+      "regrow",
+      "replenish",
+      "rebuild"
+     ],
+     "antonyms": [
+      "decay",
+      "wither"
+     ]
+    },
+    {
+     "pos": "verb",
+     "def": "to bring new life or energy to a place or system",
+     "synonyms": [
+      "revive",
+      "renew",
+      "revitalize"
+     ],
+     "antonyms": [
+      "neglect",
+      "undermine"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After the Great Fire of 1666, planners and builders worked to regenerate the burned city, replacing wooden houses with new streets and buildings of brick and stone.",
+     "form": "regenerate",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "In the years after World War II, Marshall Plan aid helped Western European countries regenerate their economies by funding repairs to factories, railways, and ports.",
+     "form": "regenerate",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "A salamander can regenerate a lost leg, growing new bone, muscle, and nerves that look almost identical to the ones it had before.",
+     "form": "regenerate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Some planarian flatworms can regenerate a complete body from a small fragment, which makes them useful for studying how cells develop into specialized tissues.",
+     "form": "regenerate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the new schoolteacher hopes to regenerate the failing village school by repairing its roof, inviting parents to visit, and teaching with fresh energy.",
+     "form": "regenerate",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "In the myth, the monster's heads regenerate as fast as the hero can cut them off, so he must find another way to defeat it.",
+     "form": "regenerate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Cities often try to regenerate old industrial districts by turning empty factories into homes, offices, and parks, though rising rents can push out longtime residents.",
+     "form": "regenerate",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "Some communities regenerate local traditions that were nearly lost, with older residents teaching languages, songs, and crafts to young people.",
+     "form": "regenerate",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "After years of coastal erosion, local groups worked to regenerate damaged mangrove forests, replanting seedlings whose thick roots shelter young fish and protect shorelines from storms.",
+     "form": "regenerate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Researchers are testing experimental therapies that may help damaged heart tissue regenerate after a heart attack, though reliable regrowth of lost heart muscle remains a major challenge.",
+     "form": "regenerate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 633,
     "zipf": 3.15,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "re- (Latin)",
+     "meaning": "again"
+    },
+    {
+     "part": "generare (Latin)",
+     "meaning": "to produce"
+    }
+   ],
+   "context": {
+    "text": "After the wildfire, native grasses and shrubs began to ______ across the hillside, slowly covering the bare, blackened soil and bringing back the insects and birds that had left.",
+    "options": [
+     "regenerate",
+     "survey",
+     "harvest",
+     "insulate"
+    ],
+    "answer": 0,
+    "why": "Plants grew back over the burned hillside, so the missing word means to grow again and renew."
    }
   },
   {
@@ -54198,15 +54900,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to make a process happen faster or more smoothly",
+     "synonyms": [
+      "speed",
+      "hasten",
+      "accelerate"
+     ],
+     "antonyms": [
+      "delay",
+      "hinder"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Completed in 1861, the transcontinental telegraph helped expedite communication across the United States, since messages could travel far faster than mail carried by horse or wagon.",
+     "form": "expedite",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Roman road network was built to expedite the movement of legions and grain supplies, so that governors could send reinforcements to distant provinces far more quickly.",
+     "form": "expedite",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Adding a small amount of a catalyst can expedite a chemical reaction, allowing it to finish in minutes instead of days without being used up.",
+     "form": "expedite",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Enzymes such as pepsin expedite protein digestion in the stomach by breaking large protein molecules into smaller fragments that are processed further in the small intestine.",
+     "form": "expedite",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the attorney files an emergency motion to expedite the probate hearing, hoping to settle the estate before creditors can seize the family home.",
+     "form": "expedite",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the fairy godmother waves her wand to expedite the preparations for the ball, and a pumpkin becomes a carriage in an instant.",
+     "form": "expedite",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Clear rules and trusted institutions can expedite business deals because people spend less time checking whether the other side will keep its word.",
+     "form": "expedite",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A hospital may create a dedicated team to expedite urgent patient transfers, so that staff can handle time-sensitive cases without changing the ordinary admissions process.",
+     "form": "expedite",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The government promised to expedite visa applications for medical workers, hoping that hospitals facing shortages could hire foreign nurses within weeks instead of months.",
+     "form": "expedite",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Some airports are testing facial scanners that could expedite security checks, but privacy groups worry about how the images will be stored and used.",
+     "form": "expedite",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 634,
     "zipf": 3.05,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ex- (Latin)",
+     "meaning": "out"
+    },
+    {
+     "part": "pes (Latin)",
+     "meaning": "foot"
+    }
+   ],
+   "context": {
+    "text": "To ______ the delivery of food to the flooded town, the mayor asked the army to open a second road and send extra trucks that same afternoon.",
+    "options": [
+     "inspect",
+     "forecast",
+     "expedite",
+     "protect"
+    ],
+    "answer": 2,
+    "why": "The mayor wanted food to arrive sooner, so the missing word means to make something happen faster."
    }
   },
   {
@@ -54219,15 +55017,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to feel sorry for wrongdoing and decide to change",
+     "synonyms": [
+      "regret",
+      "atone",
+      "reform"
+     ],
+     "antonyms": [
+      "persist",
+      "defy"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1077, Emperor Henry IV traveled to Canossa to seek the pope's forgiveness, hoping that public penance would show he would repent and end his excommunication.",
+     "form": "repent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many medieval pilgrims traveled hundreds of miles to holy sites to repent for their sins, believing that the hardship of the journey showed their sincere regret.",
+     "form": "repent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Psychologists studying guilt find that people are more likely to repent after harming someone when they directly see the distress they caused.",
+     "form": "repent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Researchers use brain scans to study how people process guilt, and their findings may help explain the emotional pull that leads many people to repent after harming others.",
+     "form": "repent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In Dickens's A Christmas Carol, Ebenezer Scrooge repents after the ghosts show him his lonely future, and he begins giving gifts and kindness to everyone he meets.",
+     "form": "repents",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the folktale, the greedy merchant decides to repent after losing his fortune in a storm, spending the rest of his life repaying the villagers he cheated.",
+     "form": "repent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Many religious traditions teach that people can repent and be forgiven, an idea that shapes how some communities treat those who have broken rules.",
+     "form": "repent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "In many communities, a wrongdoer who publicly shows remorse and tries to repent by making amends may be forgiven more readily than one who denies what happened.",
+     "form": "repent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "At the sentencing hearing, the former official said he had begun to repent of his fraud, though the judge noted that he had hidden the money for years.",
+     "form": "repent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "After the scandal, the mayor's offer to repent publicly drew mixed reactions: some voters forgave him, while others wanted proof that his behavior would really change.",
+     "form": "repent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 638,
     "zipf": 3.35,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "re- (Latin)",
+     "meaning": "again, back"
+    },
+    {
+     "part": "paenitere (Latin)",
+     "meaning": "to regret"
+    }
+   ],
+   "context": {
+    "text": "After years of cheating customers, the shopkeeper finally decided to ______, returning the extra money he had taken and apologizing to every family in the village.",
+    "options": [
+     "retaliate",
+     "repent",
+     "rehearse",
+     "retreat"
+    ],
+    "answer": 1,
+    "why": "He felt sorry, returned the money, and apologized, so the missing word means to feel sorry and change."
    }
   },
   {
@@ -54240,15 +55134,107 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "basic, undeveloped, or limited to the simplest form",
+     "synonyms": [
+      "basic",
+      "crude",
+      "elementary"
+     ],
+     "antonyms": [
+      "advanced",
+      "sophisticated"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The first printing presses of the 1400s were rudimentary wooden machines, yet they spread books across Europe far faster than hand copying ever could.",
+     "form": "rudimentary",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Roman medicine was rudimentary in its understanding of infection, since doctors had no knowledge of germs, though they used herbs, surgery, and careful observation.",
+     "form": "rudimentary",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Early telescopes were rudimentary instruments with small lenses and blurry images, but Galileo used one in 1609 to observe the moons of Jupiter.",
+     "form": "rudimentary",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Some animals have rudimentary eyes that detect changes in light but cannot form the detailed images produced by more complex visual systems.",
+     "form": "rudimentary",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the shipwrecked sailor builds a rudimentary raft from driftwood and vines, hoping to paddle across the calm lagoon to the mainland.",
+     "form": "rudimentary",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the boy's rudimentary map shows only a crooked river and a big tree, yet it leads him to the hidden cave.",
+     "form": "rudimentary",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Children's first understanding of money is often rudimentary, since they may know that coins buy things but not how prices or wages work.",
+     "form": "rudimentary",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "An adult with only rudimentary reading skills may struggle to understand official forms or medicine labels, especially when the language is technical or unfamiliar.",
+     "form": "rudimentary",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "After a severe storm, volunteers may set up a rudimentary clinic in a school gym, using a few beds and basic supplies to treat injured residents.",
+     "form": "rudimentary",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Experts warned that the country's rudimentary power grid could not handle the growing demand, leading to blackouts during the hottest weeks of summer.",
+     "form": "rudimentary",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 640,
     "zipf": 3.17,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "rudis (Latin)",
+     "meaning": "rough, unformed"
+    }
+   ],
+   "context": {
+    "text": "The campers built a ______ shelter from a few sticks and a tarp, which kept off light rain but would not have survived a real storm.",
+    "options": [
+     "rudimentary",
+     "crowded",
+     "dignified",
+     "nervous"
+    ],
+    "answer": 0,
+    "why": "The shelter was made from only a few sticks and a tarp, so the missing word means very basic."
    }
   },
   {
