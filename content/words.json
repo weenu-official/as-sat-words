@@ -51695,15 +51695,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "unable to be changed, always staying the same",
+     "synonyms": [
+      "unchangeable",
+      "fixed",
+      "permanent"
+     ],
+     "antonyms": [
+      "changeable",
+      "alterable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Some European kings in the 1600s claimed that their divine right to rule was immutable, yet the English Civil War showed that even a king's power could be overthrown.",
+     "form": "immutable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many people in medieval Europe believed that social rank was immutable, so the child of a peasant was usually expected to remain a peasant for life.",
+     "form": "immutable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists often describe the speed of light in a vacuum as an immutable constant, a number that appears in equations used across the universe.",
+     "form": "immutable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Nineteenth-century scientists often thought atoms were immutable, but the discovery of radioactivity showed that the atoms of some elements can change into the atoms of others.",
+     "form": "immutable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the fantasy novel, the old wizard warns that the law of the ancient magic is immutable, and no spell, however powerful, can bend it.",
+     "form": "immutable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the myth, fate is immutable, so every attempt the king makes to avoid the prophecy only brings its terrible fulfillment closer.",
+     "form": "immutable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Economists note that spending habits once treated as fixed can shift quickly when new technology lowers prices, so few consumer trends are truly immutable.",
+     "form": "immutable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists observe that people who treat intelligence as immutable may give up quickly, while those who see it as something that grows often keep trying.",
+     "form": "immutable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics noted that the company's new policy, once called immutable by its founder, was changed after only a month of complaints from customers.",
+     "form": "immutable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Supporters of blockchain technology describe its records as immutable, but critics point out that thefts and mistakes have sometimes led communities to rewrite the ledger.",
+     "form": "immutable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 549,
     "zipf": 2.85,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "mutare (Latin)",
+     "meaning": "to change"
+    }
+   ],
+   "context": {
+    "text": "The captain insisted that the rules painted on the wall of the old ship were ______, never to be altered by any crew, no matter how the sea or the times might change.",
+    "options": [
+     "immutable",
+     "ancient",
+     "hesitant",
+     "spacious"
+    ],
+    "answer": 0,
+    "why": "The rules were never to be altered, so the missing word means unable to be changed."
    }
   },
   {
@@ -51716,15 +51812,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "so annoying or unpleasant that it is hard to bear",
+     "synonyms": [
+      "intolerable",
+      "unbearable",
+      "obnoxious"
+     ],
+     "antonyms": [
+      "delightful",
+      "charming"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Courtiers at the French court found the arrogant minister insufferable, and several quietly asked the king to remove him from the royal council.",
+     "form": "insufferable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Roman writers such as Suetonius described Nero as insufferable in his later years, claiming that he kept audiences in the theater through his long performances.",
+     "form": "insufferable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The heat inside the unventilated laboratory became insufferable by noon, and the students had to leave before they could finish measuring the reaction.",
+     "form": "insufferable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Meteorologists noted that the humid heat in the coastal basin had become insufferable, with nights staying above thirty degrees Celsius for a full week.",
+     "form": "insufferable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the vain cousin is so insufferable at dinner, bragging endlessly about his horses, that the heroine invents a headache to escape.",
+     "form": "insufferable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the pedantic tutor becomes so insufferable with his constant corrections that the young nobleman locks him in the library.",
+     "form": "insufferable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Organizational psychologists note that micromanagers who track every minute of a worker's day may become insufferable to skilled employees, who often leave for freer jobs.",
+     "form": "insufferable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists observe that people may find a neighbor's loud parties insufferable when they happen every night, yet tolerate them once a year.",
+     "form": "insufferable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Fans found the commentator's constant self-praise insufferable, and thousands of viewers asked the network to replace him before the final.",
+     "form": "insufferable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Commuters called the delays insufferable after the line failed twice in one week, and many demanded refunds from the train operator.",
+     "form": "insufferable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 550,
     "zipf": 2.79,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "sufferre (Latin)",
+     "meaning": "to bear, endure"
+    },
+    {
+     "part": "-able (Latin)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "By the end of the long flight, the passenger's loud jokes and endless bragging had become ______ to everyone nearby, and the flight attendant politely asked him to lower his voice.",
+    "options": [
+     "unusual",
+     "prudent",
+     "insufferable",
+     "fragile"
+    ],
+    "answer": 2,
+    "why": "Everyone nearby was bothered by his loud bragging, so the missing word means hard to bear."
    }
   },
   {
@@ -51737,15 +51933,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to stand for or represent an idea or quality",
+     "synonyms": [
+      "represent",
+      "signify",
+      "embody"
+     ],
+     "antonyms": [
+      "obscure",
+      "misrepresent"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In ancient Rome, an olive branch could symbolize peace, an idea that later returned in European art and in the emblem of the United Nations.",
+     "form": "symbolize",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Statue of Liberty, a gift from France in 1886, was built to symbolize freedom and the friendship between the two nations.",
+     "form": "symbolize",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In chemistry class, the letter O is used to symbolize an oxygen atom, so students can write long reactions without spelling out every element.",
+     "form": "symbolize",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers use a small circle with a dot inside to symbolize the Sun on charts, which saves space in crowded diagrams.",
+     "form": "symbolize",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In Melville's Moby-Dick, the white whale seems to symbolize an indifferent force of nature that no sailor can ever fully conquer or understand.",
+     "form": "symbolize",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the stormy night is meant to symbolize the king's confused mind as his power slowly slips away.",
+     "form": "symbolize",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that a wedding ring may symbolize lifelong commitment in many cultures, although the same shape can carry other meanings elsewhere.",
+     "form": "symbolize",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists note that a flag can symbolize shared identity for a community, which may explain why damage to it often provokes strong reactions.",
+     "form": "symbolize",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Organizers of the climate march asked everyone to wear green scarves that would symbolize their wish for a cleaner future.",
+     "form": "symbolize",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The city planted a young oak in the new park to symbolize its promise to protect green space for future generations.",
+     "form": "symbolize",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 554,
     "zipf": 3.04,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "symbolon (Greek)",
+     "meaning": "token, sign"
+    },
+    {
+     "part": "-ize (Greek)",
+     "meaning": "to make, to act as"
+    }
+   ],
+   "context": {
+    "text": "The designers hoped the white dove on the school's banner would ______ peace, since the students had come from many countries and wanted a clear sign of friendship.",
+    "options": [
+     "undermine",
+     "symbolize",
+     "obscure",
+     "imitate"
+    ],
+    "answer": 1,
+    "why": "A dove on a banner stands for peace, so the missing word means to represent an idea."
    }
   },
   {
@@ -51758,15 +52050,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "showy in a way meant to impress or attract attention",
+     "synonyms": [
+      "flashy",
+      "showy",
+      "flamboyant"
+     ],
+     "antonyms": [
+      "modest",
+      "understated"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The nobles at Versailles wore ostentatious jewels and gowns, competing to show who was richest while ordinary families outside the palace struggled to buy bread.",
+     "form": "ostentatious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Roman generals returning from war held ostentatious parades through the city, with captured treasure and prisoners carried past the cheering crowds.",
+     "form": "ostentatious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Male peacocks have ostentatious tails that attract mates, though the heavy feathers also make it harder for the birds to escape predators.",
+     "form": "ostentatious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Some orchids produce ostentatious flowers with bright colors and strong scents that attract bees and other pollinators from far across the forest.",
+     "form": "ostentatious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In The Great Gatsby, Jay Gatsby throws ostentatious parties at his mansion, hoping that the glittering crowds will bring back the woman he loves.",
+     "form": "ostentatious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fairy tale, the vain king wears an ostentatious crown covered with so many jewels that he can barely lift his head.",
+     "form": "ostentatious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that people may buy ostentatious luxury goods to signal status, even when quieter items would serve the same practical purpose.",
+     "form": "ostentatious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists observe that ostentatious spending at weddings can pressure other families to spend more than they can comfortably afford.",
+     "form": "ostentatious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics called the ministry's ostentatious new headquarters a waste, saying the money could have repaired rural hospitals instead of building marble halls.",
+     "form": "ostentatious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Local residents disliked the ostentatious new hotel, with its gold-colored towers and flashing lights, which looked out of place beside the old fishing harbor.",
+     "form": "ostentatious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 558,
     "zipf": 2.68,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ostentare (Latin)",
+     "meaning": "to display, show off"
+    },
+    {
+     "part": "-ous (Latin)",
+     "meaning": "full of"
+    }
+   ],
+   "context": {
+    "text": "The mayor arrived at the small village fair in a gold-painted car with flashing lights, a ______ display that made the farmers whisper and shake their heads.",
+    "options": [
+     "practical",
+     "gradual",
+     "secretive",
+     "ostentatious"
+    ],
+    "answer": 3,
+    "why": "The gold car and flashing lights were meant to impress, so the missing word means showy."
    }
   },
   {
@@ -51779,15 +52167,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "showing no concern for the suffering of others",
+     "synonyms": [
+      "heartless",
+      "unfeeling",
+      "cold-hearted"
+     ],
+     "antonyms": [
+      "compassionate",
+      "caring"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Some factory owners of the early Industrial Revolution were callous toward child workers, forcing them to labor long hours beside dangerous machines.",
+     "form": "callous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During the Irish famine of the 1840s, critics condemned parts of the British relief policy as callous, since food kept leaving Ireland while families starved.",
+     "form": "callous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Neuroscientists who study empathy report that damage to certain parts of the brain can leave some patients unusually callous toward other people's pain.",
+     "form": "callous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Doctors warn that years of stressful emergency work can make some staff seem callous, since they may protect themselves by not feeling each patient's pain.",
+     "form": "callous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In A Christmas Carol, Scrooge is callous toward the poor at the start, telling the visitors that prisons and workhouses should take care of them.",
+     "form": "callous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the callous guard laughs at the prisoners' cries and refuses them water, which makes the hero determined to expose him.",
+     "form": "callous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that automated systems that reject benefit claims without human review can seem callous to families who urgently need help.",
+     "form": "callous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists observe that people overwhelmed by bad news may become callous, turning away from stories of suffering as a way to protect themselves.",
+     "form": "callous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Many viewers called the company's decision to fire workers by text message callous, and its leaders later apologized for the way it was handled.",
+     "form": "callous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Critics said the official's callous remark about flood victims showed how little he understood their losses, and several leaders asked him to resign.",
+     "form": "callous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 561,
     "zipf": 3.07,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "callosus (Latin)",
+     "meaning": "hardened, thick-skinned"
+    },
+    {
+     "part": "-ous (Latin)",
+     "meaning": "full of"
+    }
+   ],
+   "context": {
+    "text": "The manager gave a ______ reply, telling the grieving worker to return to his desk right after the funeral, and the whole office was shocked by his lack of sympathy.",
+    "options": [
+     "callous",
+     "defensive",
+     "distracted",
+     "formal"
+    ],
+    "answer": 0,
+    "why": "He showed no sympathy for the grieving worker, so the missing word means showing no concern for others."
    }
   },
   {
@@ -51800,15 +52284,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "extremely hungry, or having a greedy and intense desire for something",
+     "synonyms": [
+      "starving",
+      "famished",
+      "voracious"
+     ],
+     "antonyms": [
+      "full",
+      "satisfied"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After weeks at sea with little food, the sailors were ravenous when they finally reached land, and they ate every scrap the villagers offered.",
+     "form": "ravenous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Roman crowds, ravenous for entertainment, filled the Colosseum on feast days, and emperors often paid for games to keep the people content.",
+     "form": "ravenous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After hibernating all winter, a bear wakes up ravenous and may eat for hours each day to rebuild the fat it has lost.",
+     "form": "ravenous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Before crossing the sea each autumn, migrating songbirds become ravenous and feed constantly on berries and insects to build the fat that fuels their long flight.",
+     "form": "ravenous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the fairy tale, the ravenous wolf swallows the grandmother whole and then waits in her bed for the little girl.",
+     "form": "ravenous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the orphan boy is so ravenous after days of walking that he forgets his manners and grabs the bread with both hands.",
+     "form": "ravenous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that people who go without food for long periods may become ravenous and think of little else, which can strain work and relationships.",
+     "form": "ravenous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists observe that a ravenous demand for cheap goods can push factories to cut safety and pay, since each firm competes to lower prices.",
+     "form": "ravenous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "After a hurricane cut power along the coast, ravenous residents lined up outside emergency kitchens that were serving hot meals for the first time in two days.",
+     "form": "ravenous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "After the holiday, food banks saw ravenous families lining up before dawn, and volunteers worked late to refill the empty shelves.",
+     "form": "ravenous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 563,
     "zipf": 2.76,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "raviner (Old French)",
+     "meaning": "to seize, to plunder"
+    },
+    {
+     "part": "-ous (Latin)",
+     "meaning": "full of"
+    }
+   ],
+   "context": {
+    "text": "After hiking for eight hours without lunch, the campers were so ______ that they finished two plates of pasta each and even scraped the pot clean.",
+    "options": [
+     "exhausted",
+     "cautious",
+     "ravenous",
+     "nauseous"
+    ],
+    "answer": 2,
+    "why": "They ate everything after a long hike, so the missing word means extremely hungry."
    }
   },
   {
@@ -51821,15 +52401,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "very large in size or amount, filling a great deal of space",
+     "synonyms": [
+      "bulky",
+      "ample",
+      "extensive"
+     ],
+     "antonyms": [
+      "tiny",
+      "scanty"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Edward Gibbon's voluminous history of the Roman Empire, published in the late 1700s, filled six large volumes and remains famous for its sweeping detail.",
+     "form": "voluminous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ancient Egyptian scribes kept voluminous records of grain, taxes, and labor, and some of those papyrus documents survive today.",
+     "form": "voluminous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Charles Darwin kept voluminous notes during his voyage on the Beagle, filling notebooks with drawings and measurements that he used for years afterward.",
+     "form": "voluminous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Marine biologists collected voluminous data on coral bleaching, logging thousands of underwater photographs and temperature readings over a ten-year study.",
+     "form": "voluminous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the eccentric professor hides his will inside a voluminous dictionary that sits untouched on the library shelf for years.",
+     "form": "voluminous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the queen's voluminous gown spreads across the whole staircase, so the guards cannot pass her without stepping on the lace.",
+     "form": "voluminous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that large bureaucracies often produce voluminous paperwork, which can slow decisions as workers spend more time filling forms than helping people.",
+     "form": "voluminous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers who study social media point out that users now generate voluminous archives of text and video each day, which makes careful analysis difficult.",
+     "form": "voluminous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Lawyers received a voluminous file of emails and contracts from the company, and it took the team three weeks to read everything.",
+     "form": "voluminous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Ahead of the climate summit, delegates received a voluminous briefing packet containing hundreds of pages of emissions data and policy drafts.",
+     "form": "voluminous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 564,
     "zipf": 2.84,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "volumen (Latin)",
+     "meaning": "roll, scroll"
+    },
+    {
+     "part": "-ous (Latin)",
+     "meaning": "full of"
+    }
+   ],
+   "context": {
+    "text": "The detective needed several days to read the ______ report, which ran to nearly a thousand pages and included charts, interviews, and photographs of every room.",
+    "options": [
+     "confidential",
+     "accurate",
+     "anonymous",
+     "voluminous"
+    ],
+    "answer": 3,
+    "why": "The report ran to nearly a thousand pages, so the missing word means very large in amount."
    }
   },
   {
@@ -51842,15 +52518,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "impossible to take back, cancel, or change",
+     "synonyms": [
+      "final",
+      "binding",
+      "permanent"
+     ],
+     "antonyms": [
+      "reversible",
+      "temporary"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "When Caesar crossed the Rubicon in 49 BCE, his decision became irrevocable, because entering Italy with an army meant open war against the Senate.",
+     "form": "irrevocable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After the Declaration of Independence was signed in 1776, the break with Britain seemed irrevocable to many colonists, though the war would last for years.",
+     "form": "irrevocable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Scientists warn that the loss of a species is irrevocable, since once the last animal dies, no technology can bring that life form back.",
+     "form": "irrevocable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Once a patient receives certain gene-editing treatments, the genetic changes may be irrevocable, so doctors weigh the risks carefully before beginning therapy.",
+     "form": "irrevocable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the tragedy, the hero's irrevocable vow to take revenge seals his fate, and he cannot step back even when he begins to doubt.",
+     "form": "irrevocable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fairy tale, the witch's curse is irrevocable, and no kiss, gift, or clever trick can undo it.",
+     "form": "irrevocable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Behavioral economists have found that buyers who make an irrevocable purchase often report more satisfaction than those who are given a generous return window.",
+     "form": "irrevocable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists note that public marriage rituals in many traditional societies often mark an irrevocable shift in a person's social status and duties.",
+     "form": "irrevocable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The council's vote to sell the old library was irrevocable, and residents who regretted it later learned that the building could not be bought back.",
+     "form": "irrevocable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "After the businessman signed an irrevocable trust, neither he nor his family could take the money back, even when his plans changed.",
+     "form": "irrevocable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 566,
     "zipf": 2.76,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ir- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "revocare (Latin)",
+     "meaning": "to call back"
+    }
+   ],
+   "context": {
+    "text": "Once the signed papers were mailed, the decision became ______, and no letter, phone call, or sincere apology could ever return the house to its original owner.",
+    "options": [
+     "expensive",
+     "irrevocable",
+     "regrettable",
+     "awkward"
+    ],
+    "answer": 1,
+    "why": "No apology could undo the decision, so the missing word means impossible to take back."
    }
   },
   {
@@ -51863,15 +52635,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to examine something very closely and carefully",
+     "synonyms": [
+      "inspect",
+      "examine",
+      "study"
+     ],
+     "antonyms": [
+      "overlook",
+      "ignore"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman inspectors would scrutinize every shipment of grain at the port, since a bad harvest or a cheat could leave the city hungry.",
+     "form": "scrutinize",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval monks would scrutinize each copied page for errors, because a single wrong word could change the meaning of a sacred text.",
+     "form": "scrutinize",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers scrutinize the faint light of distant stars to look for tiny dips that may reveal a planet passing in front.",
+     "form": "scrutinize",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Doctors scrutinize blood test results for subtle shifts in white cell counts, which can signal an infection before any symptoms appear.",
+     "form": "scrutinize",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the detective story, the inspector scrutinizes the torn letter under a lamp, noticing that the ink changes color halfway through.",
+     "form": "scrutinizes",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the girl scrutinizes the stranger's muddy boots for any sign that he is lying about where he has been.",
+     "form": "scrutinizes",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Political scientists note that voters may scrutinize a candidate's record most closely in tight races, when a few undecided ballots can decide the outcome.",
+     "form": "scrutinize",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists observe that people instinctively scrutinize a stranger's face when trying to judge whether a story is true.",
+     "form": "scrutinize",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Reporters scrutinized the city budget for hidden costs, and their questions led the council to explain spending left out of the summary.",
+     "form": "scrutinized",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Regulators will scrutinize the merger plans for signs that the two companies could raise prices for customers.",
+     "form": "scrutinize",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 567,
     "zipf": 2.76,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "scrutari (Latin)",
+     "meaning": "to search, examine"
+    },
+    {
+     "part": "-ize (Greek)",
+     "meaning": "to make, to act"
+    }
+   ],
+   "context": {
+    "text": "Before buying the used car, the careful customer began to ______ the engine, the tires, and the paperwork, looking for any sign that the seller was hiding a problem.",
+    "options": [
+     "purchase",
+     "insure",
+     "scrutinize",
+     "repair"
+    ],
+    "answer": 2,
+    "why": "He looked carefully for hidden problems, so the missing word means to examine very closely."
    }
   },
   {
@@ -51884,15 +52752,123 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to strengthen something to protect it against attack or damage",
+     "synonyms": [
+      "strengthen",
+      "reinforce",
+      "bolster"
+     ],
+     "antonyms": [
+      "weaken",
+      "expose"
+     ]
+    },
+    {
+     "pos": "verb",
+     "def": "to add vitamins or minerals to food to improve its nutritional value",
+     "synonyms": [
+      "enrich",
+      "supplement"
+     ],
+     "antonyms": [
+      "deplete",
+      "strip"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval lords fortified their towns with high stone walls and deep ditches, hoping that attackers would give up before reaching the gates.",
+     "form": "fortified",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1922, Switzerland began to fortify table salt with iodine to prevent goiter, a swelling of the thyroid gland caused by a lack of iodine.",
+     "form": "fortify",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "Food scientists fortify breakfast cereal with iron and vitamins so that people who eat it receive nutrients their diets might otherwise lack.",
+     "form": "fortify",
+     "sense": 1,
+     "field": "Science"
+    },
+    {
+     "text": "Engineers fortify bridges against earthquakes with reinforced supports and flexible connections that absorb movement without collapsing.",
+     "form": "fortify",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the epic, the king orders his men to fortify the castle gates before the army of the north arrives at dawn.",
+     "form": "fortify",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fairy tale, the witch fortifies her soup with iron-rich herbs, giving the villagers a nourishing meal before their long journey.",
+     "form": "fortifies",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "Urban sociologists note that wealthy neighborhoods often fortify their borders with private security gates, which may deepen divisions within a city.",
+     "form": "fortify",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Public health experts note that governments may fortify flour with folic acid to help prevent neural tube defects, a policy used in many countries.",
+     "form": "fortify",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "The city plans to fortify the seawall before the storm season, adding concrete blocks to hold back rising waves.",
+     "form": "fortify",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Health agencies in some countries have urged bakeries to fortify bread with extra calcium and vitamin D to help people who eat few dairy products.",
+     "form": "fortify",
+     "sense": 1,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 575,
     "zipf": 2.9,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "fortis (Latin)",
+     "meaning": "strong"
+    },
+    {
+     "part": "-fy (Latin)",
+     "meaning": "to make"
+    }
+   ],
+   "context": {
+    "text": "To protect the village from the coming raids, the elders ordered everyone to ______ the wooden gate with heavy stones and extra wooden posts before the first night of danger arrived.",
+    "options": [
+     "fortify",
+     "patrol",
+     "abandon",
+     "evacuate"
+    ],
+    "answer": 0,
+    "why": "They added stones and posts to protect the gate, so the missing word means to strengthen against attack."
    }
   },
   {
