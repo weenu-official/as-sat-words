@@ -1,0 +1,1034 @@
+[
+ {
+  "id": "studious",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "devoted to careful study and learning, with sustained effort",
+    "synonyms": [
+     "diligent",
+     "assiduous",
+     "hardworking"
+    ],
+    "antonyms": [
+     "lazy",
+     "idle",
+     "negligent"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The studious monks of medieval monasteries copied religious and classical manuscripts by hand, helping preserve many texts that later generations could read.",
+    "form": "studious",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Benjamin Franklin, a studious self-taught reader, spent his spare hours learning French, Italian, and Spanish through careful practice as an adult.",
+    "form": "studious",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Charles Darwin was a studious naturalist who read widely on geology and animal breeding before publishing his theory of evolution.",
+    "form": "studious",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A studious graduate student reads many earlier papers before designing an experiment, so the new test builds on methods other scientists have already checked.",
+    "form": "studious",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the studious girl reads by candlelight long after the household sleeps, determined to win a scholarship to the distant university.",
+    "form": "studious",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the studious young scholar annotates every margin of his borrowed law books, hoping to pass the royal examination.",
+    "form": "studious",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Studious habits formed in early childhood, such as reading daily and reviewing lessons, can help children build knowledge and routines that support later schooling.",
+    "form": "Studious",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A studious classroom culture gives students time to read carefully, review difficult ideas, and ask questions without feeling rushed.",
+    "form": "studious",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Studious first-year students may visit tutoring centers early to strengthen weak skills and keep up with the demands of college coursework.",
+    "form": "studious",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "A studious teenager might spend quiet weekends at the library, balancing practice tests and reading with enough sleep and time for friends.",
+    "form": "studious",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "studium (Latin)",
+    "meaning": "eager pursuit, zeal"
+   },
+   {
+    "part": "-ous",
+    "meaning": "full of"
+   }
+  ],
+  "context": {
+   "text": "Unlike his classmates, who played video games after dinner, the ______ boy spent every evening reviewing his notes and solving extra practice problems at the kitchen table.",
+   "options": [
+    "distracted",
+    "studious",
+    "competitive",
+    "impulsive"
+   ],
+   "answer": 1,
+   "why": "Reviewing notes and solving extra problems every evening shows devotion to study."
+  }
+ },
+ {
+  "id": "contemptible",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "deserving strong disrespect for disgraceful or dishonorable behavior",
+    "synonyms": [
+     "despicable",
+     "disgraceful",
+     "reprehensible"
+    ],
+    "antonyms": [
+     "admirable",
+     "honorable",
+     "praiseworthy"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Some Roman writers portrayed informers who betrayed their neighbors for personal gain as contemptible, even when emperors rewarded them for the information.",
+    "form": "contemptible",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "During the American Civil War, profiteers who sold shoddy supplies to the army were condemned as contemptible because their dishonesty endangered soldiers.",
+    "form": "contemptible",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A researcher who invents data to support a favorite theory commits a contemptible act, because fraud damages trust in all scientific work.",
+    "form": "contemptible",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Experiments that harmed prisoners without their consent are contemptible violations of research ethics, which now emphasize informed consent and protections for vulnerable participants.",
+    "form": "contemptible",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the contemptible landlord steals the widow's savings and then pretends to be her friend, so readers feel no pity when his scheme fails.",
+    "form": "contemptible",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the contemptible general abandons his wounded soldiers during the retreat, seizing the last supply wagon for himself.",
+    "form": "contemptible",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Deliberately abandoning a dependent family member during an emergency for personal gain may be seen as contemptible because it violates expectations of care and responsibility.",
+    "form": "contemptible",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Students may regard a classmate's repeated humiliation of vulnerable peers as contemptible, even when they are too intimidated to challenge it publicly.",
+    "form": "contemptible",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Voters criticized the candidate's contemptible attempt to spread false rumors about an opponent's family, and several newspapers urged him to apologize publicly.",
+    "form": "contemptible",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Many people find it contemptible when online scammers pretend to be charities after a natural disaster, stealing donations meant for families who lost their homes.",
+    "form": "contemptible",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "contemnere (Latin)",
+    "meaning": "to despise"
+   },
+   {
+    "part": "-ible",
+    "meaning": "able to be"
+   }
+  ],
+  "context": {
+   "text": "The newspaper called the company's decision to hide the serious safety defect from customers ______, saying that no honest business would ever put profit above human lives.",
+   "options": [
+    "inconvenient",
+    "confidential",
+    "inevitable",
+    "contemptible"
+   ],
+   "answer": 3,
+   "why": "Hiding a deadly defect for profit is shameful behavior that deserves scorn."
+  }
+ },
+ {
+  "id": "inordinate",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "excessive in amount or degree, beyond what is reasonable",
+    "synonyms": [
+     "excessive",
+     "immoderate",
+     "exorbitant"
+    ],
+    "antonyms": [
+     "moderate",
+     "reasonable",
+     "proportionate"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Louis XVI's court was criticized for inordinate spending on feasts and clothing while the monarchy struggled with debt and ordinary families faced rising bread prices.",
+    "form": "inordinate",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In 1381, resentment over repeated poll taxes and other burdens helped fuel the English Peasants' Revolt, as many villagers considered the demands inordinate.",
+    "form": "inordinate",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Overfishing can remove an inordinate number of individuals from a fish population, disrupting food webs when predators depend heavily on that species.",
+    "form": "inordinate",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Laboratories must avoid exposing animals to inordinate amounts of a chemical, since heavy exposure can cause poisoning and compromise an experiment.",
+    "form": "inordinate",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the miser's inordinate love of gold leaves him alone in a cold house, counting coins while his family drifts away.",
+    "form": "inordinate",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the young prince's inordinate pride convinces him that no one in the kingdom is wise enough to advise him.",
+    "form": "inordinate",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "An inordinate number of working hours can leave parents with little time for family responsibilities and increase tension between work and home life.",
+    "form": "inordinate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Some households devote an inordinate share of their income to unnecessary purchases, leaving too little money for essential expenses or savings.",
+    "form": "inordinate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Residents complained that the city devoted an inordinate amount of its budget to a new stadium while neglecting roads, schools, and public transit.",
+    "form": "inordinate",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "An inordinate amount of screen time immediately before bed may interfere with sleep, especially when the activity is stimulating or delays a regular bedtime.",
+    "form": "inordinate",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "ordinare (Latin)",
+    "meaning": "to arrange, put in order"
+   },
+   {
+    "part": "-ate",
+    "meaning": "having the quality of"
+   }
+  ],
+  "context": {
+   "text": "The tourists were shocked by the ______ prices at the airport cafe, where a small sandwich and a bottle of water cost more than a full dinner in town.",
+   "options": [
+    "inordinate",
+    "fluctuating",
+    "customary",
+    "competitive"
+   ],
+   "answer": 0,
+   "why": "Prices higher than a full dinner are far greater than reasonable."
+  }
+ },
+ {
+  "id": "procrastinate",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "keep putting off a task that should be done sooner",
+    "synonyms": [
+     "defer",
+     "postpone",
+     "dally"
+    ],
+    "antonyms": [
+     "expedite",
+     "act promptly",
+     "start early"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "During the Peninsula Campaign in 1862, General McClellan's tendency to procrastinate delayed the Union advance and gave Confederate forces time to strengthen Richmond's defenses.",
+    "form": "procrastinate",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A medieval ruler who continued to procrastinate over paying his soldiers risked unrest, desertion, or demands for compensation from an increasingly frustrated army.",
+    "form": "procrastinate",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "People may procrastinate when an immediate pleasure seems more appealing than a distant reward, even though they understand that delay could create problems later.",
+    "form": "procrastinate",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A researcher who procrastinated on replacing the nutrient medium in a fragile cell culture found that the cells had deteriorated before the next measurement.",
+    "form": "procrastinated",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the hero continues to procrastinate about confronting his rival, giving the villain more time to gather allies.",
+    "form": "procrastinate",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the sleepy clerk procrastinated until midnight before writing the letter, and the messenger left without it at dawn.",
+    "form": "procrastinated",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "People may procrastinate when a task feels boring or unclear, and dividing it into smaller steps can make the first action seem more manageable.",
+    "form": "procrastinate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Behavioral economists observe that many workers procrastinate on retirement saving, preferring to spend money today rather than secure a comfortable future.",
+    "form": "procrastinate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Congress is often criticized for its tendency to procrastinate on budget decisions, passing temporary measures at the last minute and risking a government shutdown.",
+    "form": "procrastinate",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Time-management experts advise workers who procrastinate to start with a ten-minute task, since beginning is often harder than finishing.",
+    "form": "procrastinate",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "pro- (Latin)",
+    "meaning": "forward"
+   },
+   {
+    "part": "crastinus (Latin)",
+    "meaning": "of tomorrow"
+   }
+  ],
+  "context": {
+   "text": "Although the science project was due on Friday, Leo decided to ______ and play video games, which left him frantically gluing posters at midnight on Thursday night.",
+   "options": [
+    "overthink",
+    "improvise",
+    "procrastinate",
+    "multitask"
+   ],
+   "answer": 2,
+   "why": "Playing games instead of working until the last minute means putting the task off."
+  }
+ },
+ {
+  "id": "commemorate",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "honor the memory of a person or event, often through a ceremony",
+    "synonyms": [
+     "honor",
+     "memorialize",
+     "observe"
+    ],
+    "antonyms": [
+     "ignore",
+     "disregard",
+     "overlook"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Each July 4, communities across the United States commemorate the adoption of the Declaration of Independence in 1776 with parades, speeches, and fireworks.",
+    "form": "commemorate",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "After World War I, many European communities erected memorials to commemorate fallen soldiers, recording their names on stone plaques, walls, or monuments.",
+    "form": "commemorate",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In 2019, museums and science centers held exhibitions to commemorate the fiftieth anniversary of the Apollo 11 Moon landing.",
+    "form": "commemorate",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Botanists often commemorate pioneering plant collectors by giving newly described species scientific names derived from the collectors' surnames.",
+    "form": "commemorate",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the villagers carve a wooden statue each spring to commemorate the sailors lost at sea, and the children place wildflowers at its base.",
+    "form": "commemorate",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the old widow lights a lamp each autumn to commemorate the night her husband sailed away, a ritual she never explains to the neighbors.",
+    "form": "commemorate",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Communities commemorate disasters and wars with memorials and annual ceremonies, preserving public memory and giving survivors and families chances to gather.",
+    "form": "commemorate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Many cultures hold rituals to commemorate births, marriages, and deaths, using ceremonies to mark important transitions in people's lives.",
+    "form": "commemorate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The city plans to hold a twilight vigil next month to commemorate the nurses and doctors who worked through the pandemic.",
+    "form": "commemorate",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Each year, communities hold ceremonies to commemorate Holocaust victims, while museums and educators preserve survivors' testimony for future generations.",
+    "form": "commemorate",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "com- (Latin)",
+    "meaning": "together, intensive"
+   },
+   {
+    "part": "memorare (Latin)",
+    "meaning": "to remember"
+   },
+   {
+    "part": "-ate",
+    "meaning": "to make"
+   }
+  ],
+  "context": {
+   "text": "The town holds a parade every June to ______ the founding of the first school, and students dress in old-fashioned clothes to march past the original building.",
+   "options": [
+    "commemorate",
+    "inaugurate",
+    "publicize",
+    "reconstruct"
+   ],
+   "answer": 0,
+   "why": "A parade honoring the founding of the school remembers that event."
+  }
+ },
+ {
+  "id": "valiant",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "showing courage and determination in difficult situations",
+    "synonyms": [
+     "brave",
+     "courageous",
+     "gallant"
+    ],
+    "antonyms": [
+     "cowardly",
+     "craven",
+     "spineless"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The valiant Greek defenders at Thermopylae resisted the Persian advance in 480 BCE, delaying the much larger invading army despite being vastly outnumbered.",
+    "form": "valiant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Harriet Tubman made valiant journeys into slaveholding states to guide enslaved people to freedom, repeatedly risking capture and severe punishment.",
+    "form": "valiant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "During Scott's Terra Nova expedition, three men made a valiant winter journey through Antarctic darkness to collect emperor penguin eggs for embryological study.",
+    "form": "valiant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "The Apollo 13 crew and ground engineers mounted a valiant struggle to return safely after an oxygen tank exploded, improvising a filter from tape, cardboard, and hoses.",
+    "form": "valiant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the valiant knight crosses the frozen river alone to carry a warning to the besieged castle, though archers line the far bank.",
+    "form": "valiant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the valiant little mouse climbs the clock tower to warn the town of the flood, ignoring the cat that stalks below.",
+    "form": "valiant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Accounts of bystander rescues suggest that valiant acts, such as pulling a stranger from a river, often come from ordinary people rather than trained responders.",
+    "form": "valiant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Social psychologists note that observers often praise a valiant effort even when it fails, valuing courage and persistence above practical outcomes.",
+    "form": "valiant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Firefighters mounted a valiant defense of the historic theater, battling flames through the night even as the roof began to collapse.",
+    "form": "valiant",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Journalists mounted a valiant campaign to expose contaminated drinking water, publishing test records despite threats of costly lawsuits from the polluting company.",
+    "form": "valiant",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "valere (Latin)",
+    "meaning": "to be strong, be worthy"
+   },
+   {
+    "part": "-ant",
+    "meaning": "tending to"
+   }
+  ],
+  "context": {
+   "text": "Although the team lost by twenty points, the coach praised their ______ effort, noting that the players never stopped running or encouraging each other until the final whistle.",
+   "options": [
+    "reckless",
+    "cautious",
+    "routine",
+    "valiant"
+   ],
+   "answer": 3,
+   "why": "Never stopping despite a heavy loss shows courage and determination."
+  }
+ },
+ {
+  "id": "tranquil",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "calm and peaceful, largely free from disturbance or agitation",
+    "synonyms": [
+     "peaceful",
+     "serene",
+     "calm"
+    ],
+    "antonyms": [
+     "turbulent",
+     "chaotic",
+     "disturbed"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Under Augustus, the Pax Romana brought a tranquil era to much of the Roman Empire, as trade flourished, though frontier conflicts and local unrest continued.",
+    "form": "tranquil",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Under the Tokugawa shogunate, long political stability allowed many Edo-period villages to enjoy tranquil seasons of rice farming, though famines and local protests still occurred.",
+    "form": "tranquil",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "On a windless morning, a tranquil lake can reflect the surrounding mountains clearly because its smooth surface produces orderly reflections of light.",
+    "form": "tranquil",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A tranquil habitat with reliable food and shelter can help some animals rest, feed, and raise their young without frequent disturbance.",
+    "form": "tranquil",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the tranquil garden behind the convent gives the exhausted heroine her first quiet afternoon in months.",
+    "form": "tranquil",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the tranquil harbor town sleeps beside the sea until a stranger arrives at midnight carrying a mysterious letter.",
+    "form": "tranquil",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "People may find a tranquil neighborhood less stressful, although access to green space, housing conditions, and financial security can also affect well-being.",
+    "form": "tranquil",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Meditation can create a tranquil state of mind, allowing a person to set aside immediate worries and focus on steady breathing.",
+    "form": "tranquil",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The city opened a tranquil rooftop park for office workers, with benches, trees, a small pond, and tall hedges that soften the noise of traffic below.",
+    "form": "tranquil",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Travel companies advertise tranquil resorts with no televisions or crowds, as many tourists seek quiet escapes from busy digital lives.",
+    "form": "tranquil",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "tranquillus (Latin)",
+    "meaning": "calm, quiet"
+   }
+  ],
+  "context": {
+   "text": "After the noisy festival ended, the town returned to its usual ______ rhythm, with only birdsong and the occasional bicycle bell breaking the silence of the lanes.",
+   "options": [
+    "hurried",
+    "restless",
+    "tranquil",
+    "predictable"
+   ],
+   "answer": 2,
+   "why": "Only birdsong and a bicycle bell remain, so the rhythm is calm and peaceful."
+  }
+ },
+ {
+  "id": "habitual",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "done repeatedly or regularly as a habit; customary or usual",
+    "synonyms": [
+     "customary",
+     "regular",
+     "repeated"
+    ],
+    "antonyms": [
+     "occasional",
+     "rare",
+     "sporadic"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Some Roman senators made a habitual morning visit to the Forum, where they could hear speeches, meet political allies, and conduct public business.",
+    "form": "habitual",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In some Victorian factories, habitual lateness could lead to wage deductions or dismissal, as employers imposed strict rules on workers' arrival times.",
+    "form": "habitual",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Keeping a habitual wake-up time each morning helps synchronize the body's internal clock, which regulates sleep, hunger, and daytime alertness.",
+    "form": "habitual",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Neuroscientists have found that rats running a familiar maze rely on habitual movement sequences once the route is well learned.",
+    "form": "habitual",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the old sailor takes his habitual seat by the harbor window each evening, watching ships he no longer commands sail past.",
+    "form": "habitual",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the habitual liar is believed by no one, so when he finally tells the truth about the fire, the villagers laugh.",
+    "form": "habitual",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Habitual behaviors, such as brushing teeth or checking a phone, can become automatic through repetition, making them difficult to change without deliberate planning.",
+    "form": "Habitual",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Habitual greetings, such as handshakes or bows, vary across cultures and can signal politeness, familiarity, or respect depending on the social setting.",
+    "form": "habitual",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Some cities now fine habitual offenders who dump trash in parks, using cameras to identify drivers who repeatedly leave bags behind.",
+    "form": "habitual",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Public health campaigns warn that habitual consumption of sugary drinks can increase the risk of tooth decay and other health problems, especially among children.",
+    "form": "habitual",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "habitus (Latin)",
+    "meaning": "condition, custom"
+   },
+   {
+    "part": "-al",
+    "meaning": "relating to"
+   }
+  ],
+  "context": {
+   "text": "My uncle's ______ grumbling about the weather no longer bothered us, since he complained about rain, heat, and snow with equal enthusiasm every single morning of the year.",
+   "options": [
+    "habitual",
+    "bitter",
+    "theatrical",
+    "reluctant"
+   ],
+   "answer": 0,
+   "why": "He complained every single morning, so the grumbling was a regular practice."
+  }
+ },
+ {
+  "id": "appreciable",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "large enough to be noticed or measured",
+    "synonyms": [
+     "noticeable",
+     "substantial",
+     "measurable"
+    ],
+    "antonyms": [
+     "negligible",
+     "insignificant",
+     "imperceptible"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The printing press had an appreciable effect on the circulation of books in Europe, making texts more available than costly handwritten manuscripts had been.",
+    "form": "appreciable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In the nineteenth century, railroads brought an appreciable reduction in transport costs in some regions, allowing farmers to send produce to more distant markets.",
+    "form": "appreciable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A sustained rise in ocean temperature can have an appreciable effect on coral reefs, increasing the likelihood of bleaching when corals expel their symbiotic algae.",
+    "form": "appreciable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "By comparing photographs taken six months apart, astronomers detected an appreciable shift in the star's apparent position against distant background stars and estimated its distance.",
+    "form": "appreciable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the heroine feels an appreciable drop in temperature when the stranger enters the room, as though a window had suddenly opened.",
+    "form": "appreciable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the narrator hears an appreciable quickening in the ticking of the clock as the visitors linger, and his own pulse races to match it.",
+    "form": "appreciable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "An appreciable increase in school funding can provide additional resources for tutoring and classroom materials, although its effects depend on how the money is used.",
+    "form": "appreciable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Even a small act of kindness can make an appreciable difference to a lonely person's day, such as providing company during an otherwise quiet afternoon.",
+    "form": "appreciable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The new bike lanes produced an appreciable decline in traffic accidents downtown, according to city officials, though some drivers still complained about lost parking.",
+    "form": "appreciable",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Energy analysts expect no appreciable change in natural gas prices this winter, since storage levels remain high and demand is steady.",
+    "form": "appreciable",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "ad- (Latin)",
+    "meaning": "to"
+   },
+   {
+    "part": "pretium (Latin)",
+    "meaning": "price, value"
+   },
+   {
+    "part": "-able",
+    "meaning": "able to be"
+   }
+  ],
+  "context": {
+   "text": "Although the new fertilizer cost more, farmers saw no ______ increase in their harvests, so most decided to return to the cheaper product the following season.",
+   "options": [
+    "immediate",
+    "predictable",
+    "artificial",
+    "appreciable"
+   ],
+   "answer": 3,
+   "why": "The increase was too small to notice, so farmers went back to the cheaper product."
+  }
+ },
+ {
+  "id": "pacify",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "calm someone who is angry, upset, or frightened",
+    "synonyms": [
+     "soothe",
+     "calm",
+     "placate"
+    ],
+    "antonyms": [
+     "provoke",
+     "agitate",
+     "enrage"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Roman emperors sometimes distributed free grain and sponsored public games to pacify urban crowds and maintain support for their rule.",
+    "form": "pacify",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "During the Whiskey Rebellion of 1794, President George Washington sent commissioners to pacify angry farmers in western Pennsylvania before ordering federal militia to march.",
+    "form": "pacify",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A mother monkey may groom a frightened infant to pacify it, using familiar physical contact that can help the young animal settle.",
+    "form": "pacify",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Veterinarians sometimes use soft music and gentle handling to pacify nervous animals before an examination, since calm patients are easier to treat.",
+    "form": "pacify",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the captain tries to pacify his mutinous sailors by promising extra rations, but one jeer from the back ruins his plan.",
+    "form": "pacify",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the old ferryman speaks gently to pacify the terrified horse as the raft drifts across the stormy river.",
+    "form": "pacify",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Conflict mediators often acknowledge each party's grievances first to pacify hostile negotiators before introducing formal compromise proposals.",
+    "form": "pacify",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A sincere apology may pacify an angry customer by acknowledging the problem, especially when the business also explains how it will prevent a repeat.",
+    "form": "pacify",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The airline offered free meals and hotel rooms to pacify passengers stranded by the storm, though many still demanded refunds for their cancelled flights.",
+    "form": "pacify",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "City officials hope that a public meeting and new street lights will pacify residents who have complained about safety near the park for months.",
+    "form": "pacify",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "pax (Latin)",
+    "meaning": "peace"
+   },
+   {
+    "part": "facere (Latin)",
+    "meaning": "to make"
+   },
+   {
+    "part": "-fy",
+    "meaning": "to make"
+   }
+  ],
+  "context": {
+   "text": "The museum director stepped onto the podium to ______ the restless crowd after a power outage delayed the keynote lecture by nearly an hour, and several visitors had begun to leave.",
+   "options": [
+    "address",
+    "pacify",
+    "dismiss",
+    "scrutinize"
+   ],
+   "answer": 1,
+   "why": "Speaking softly and offering a toy aims to calm the upset child."
+  }
+ }
+]
