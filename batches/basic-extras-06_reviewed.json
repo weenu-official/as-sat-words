@@ -1,0 +1,412 @@
+[
+ {
+  "id": "grammatical",
+  "senses": [
+   {
+    "synonyms": [
+     "syntactic",
+     "linguistic"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "correct",
+     "proper",
+     "standard"
+    ],
+    "antonyms": [
+     "ungrammatical",
+     "incorrect"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "grammatica (Latin)",
+    "meaning": "grammar, learning of letters"
+   },
+   {
+    "part": "-ical (English)",
+    "meaning": "relating to"
+   }
+  ],
+  "context": {
+   "text": "The editor circled every sentence in which the verb failed to match its subject, insisting that even a casual email should be ______ before it was sent to a client.",
+   "options": [
+    "grammatical",
+    "concise",
+    "persuasive",
+    "humorous"
+   ],
+   "answer": 0,
+   "why": "Following the accepted rules of the language is what makes a sentence correct in form."
+  }
+ },
+ {
+  "id": "estimation",
+  "senses": [
+   {
+    "synonyms": [
+     "approximation",
+     "appraisal",
+     "calculation"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "regard",
+     "esteem",
+     "opinion"
+    ],
+    "antonyms": [
+     "disregard",
+     "disdain"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "aestimare (Latin)",
+    "meaning": "to value, to appraise"
+   }
+  ],
+  "context": {
+   "text": "Based on a quick look at the crowded stadium, the guide's ______ was that about thirty thousand fans had come, although no one had counted the tickets.",
+   "options": [
+    "guarantee",
+    "exaggeration",
+    "confession",
+    "estimation"
+   ],
+   "answer": 3,
+   "why": "A rough judgment of the crowd size without counting is an estimate."
+  }
+ },
+ {
+  "id": "revolutionize",
+  "senses": [
+   {
+    "synonyms": [
+     "transform",
+     "overhaul",
+     "reshape"
+    ],
+    "antonyms": [
+     "preserve"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "revolutio (Latin)",
+    "meaning": "a turning over"
+   },
+   {
+    "part": "revolvere (Latin)",
+    "meaning": "to roll back, to turn over"
+   }
+  ],
+  "context": {
+   "text": "Supporters of the new battery technology believe it could ______ the way people travel by replacing gasoline engines in nearly every car within twenty years.",
+   "options": [
+    "postpone",
+    "revolutionize",
+    "standardize",
+    "imitate"
+   ],
+   "answer": 1,
+   "why": "Replacing engines in nearly every car would change travel completely."
+  }
+ },
+ {
+  "id": "dispense",
+  "senses": [
+   {
+    "synonyms": [
+     "distribute",
+     "issue",
+     "allocate"
+    ],
+    "antonyms": [
+     "withhold",
+     "retain",
+     "hoard"
+    ]
+   },
+   {
+    "synonyms": [
+     "forgo",
+     "waive",
+     "omit"
+    ],
+    "antonyms": [
+     "require",
+     "need"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "dispensare (Latin)",
+    "meaning": "to weigh out, to distribute"
+   },
+   {
+    "part": "pendere (Latin)",
+    "meaning": "to weigh"
+   }
+  ],
+  "context": {
+   "text": "The clinic's machine was programmed to ______ exactly two tablets at a time, so that no patient could take more than the doctor's limit in a single visit.",
+   "options": [
+    "prescribe",
+    "compound",
+    "dispense",
+    "diagnose"
+   ],
+   "answer": 2,
+   "why": "Giving out medicine to a patient is dispensing it."
+  }
+ },
+ {
+  "id": "plausible",
+  "senses": [
+   {
+    "synonyms": [
+     "believable",
+     "credible",
+     "reasonable"
+    ],
+    "antonyms": [
+     "implausible",
+     "improbable",
+     "unbelievable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "plausibilis (Latin)",
+    "meaning": "deserving applause"
+   },
+   {
+    "part": "plaudere (Latin)",
+    "meaning": "to clap, to applaud"
+   }
+  ],
+  "context": {
+   "text": "The suspect's alibi sounded ______ at first, since several neighbors said they had seen him at home, but security footage later placed his car outside the bank at midnight.",
+   "options": [
+    "plausible",
+    "incomplete",
+    "contradictory",
+    "dramatic"
+   ],
+   "answer": 0,
+   "why": "Neighbors seeing him made the alibi seem reasonable at first."
+  }
+ },
+ {
+  "id": "utterance",
+  "senses": [
+   {
+    "synonyms": [
+     "remark",
+     "statement",
+     "comment"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "utter (Middle English)",
+    "meaning": "to speak out"
+   }
+  ],
+  "context": {
+   "text": "The senator's final ______ before the vote lasted only ten seconds, a single sentence that reporters quoted in headlines across the country.",
+   "options": [
+    "gesture",
+    "pause",
+    "signature",
+    "utterance"
+   ],
+   "answer": 3,
+   "why": "A single spoken sentence is something that is said."
+  }
+ },
+ {
+  "id": "profound",
+  "senses": [
+   {
+    "synonyms": [
+     "deep",
+     "intense",
+     "immense"
+    ],
+    "antonyms": [
+     "slight",
+     "mild"
+    ]
+   },
+   {
+    "synonyms": [
+     "insightful",
+     "perceptive",
+     "wise"
+    ],
+    "antonyms": [
+     "shallow",
+     "superficial"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "profundus (Latin)",
+    "meaning": "deep"
+   },
+   {
+    "part": "fundus (Latin)",
+    "meaning": "bottom"
+   }
+  ],
+  "context": {
+   "text": "After the earthquake, a ______ silence fell over the village, and for several minutes no one spoke or moved as survivors stared at the ruined buildings.",
+   "options": [
+    "brief",
+    "familiar",
+    "profound",
+    "playful"
+   ],
+   "answer": 2,
+   "why": "A silence in which nobody moves or speaks is very great or intense."
+  }
+ },
+ {
+  "id": "prominent",
+  "senses": [
+   {
+    "synonyms": [
+     "eminent",
+     "notable",
+     "distinguished"
+    ],
+    "antonyms": [
+     "obscure",
+     "unknown"
+    ]
+   },
+   {
+    "synonyms": [
+     "conspicuous",
+     "noticeable",
+     "protruding"
+    ],
+    "antonyms": [
+     "inconspicuous",
+     "subtle"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "prominere (Latin)",
+    "meaning": "to jut out, to project"
+   }
+  ],
+  "context": {
+   "text": "The curator placed the smallest painting in the most ______ spot in the gallery, on the wall directly facing the entrance, even though it was smaller than every other work in the room.",
+   "options": [
+    "damp",
+    "prominent",
+    "cramped",
+    "ancient"
+   ],
+   "answer": 1,
+   "why": "A spot every visitor sees immediately is easy to see."
+  }
+ },
+ {
+  "id": "persevere",
+  "senses": [
+   {
+    "synonyms": [
+     "persist",
+     "endure"
+    ],
+    "antonyms": [
+     "quit",
+     "abandon"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "perseverare (Latin)",
+    "meaning": "to continue steadily"
+   },
+   {
+    "part": "severus (Latin)",
+    "meaning": "serious, strict"
+   }
+  ],
+  "context": {
+   "text": "Even after failing the driving test three times, Marta decided to ______ and practiced every weekend until she finally earned her license.",
+   "options": [
+    "persevere",
+    "withdraw",
+    "hesitate",
+    "compromise"
+   ],
+   "answer": 0,
+   "why": "Practicing after three failures is trying despite difficulty."
+  }
+ },
+ {
+  "id": "generalize",
+  "senses": [
+   {
+    "synonyms": [
+     "extrapolate",
+     "induce",
+     "conclude"
+    ],
+    "antonyms": [
+     "specify",
+     "particularize"
+    ]
+   },
+   {
+    "synonyms": [
+     "oversimplify",
+     "stereotype"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "generalis (Latin)",
+    "meaning": "of a kind or class"
+   },
+   {
+    "part": "genus (Latin)",
+    "meaning": "kind, type"
+   }
+  ],
+  "context": {
+   "text": "After meeting two rude tourists from one country, it would be unfair to ______ and claim that everyone from that country is impolite, since two people prove nothing about millions.",
+   "options": [
+    "intervene",
+    "apologize",
+    "generalize",
+    "rebel"
+   ],
+   "answer": 2,
+   "why": "Claiming everyone is rude from two cases is a broad statement ignoring exceptions."
+  }
+ }
+]
