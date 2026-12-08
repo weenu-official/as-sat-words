@@ -7375,7 +7375,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "present from birth rather than learned"
+     "def": "present from birth rather than learned",
+     "synonyms": [
+      "inborn",
+      "inherent",
+      "congenital"
+     ],
+     "antonyms": [
+      "learned",
+      "acquired"
+     ]
     }
    ],
    "examples": [
@@ -7448,6 +7457,27 @@
     "zipf": 3.48,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "innatus (Latin)",
+     "meaning": "inborn"
+    },
+    {
+     "part": "nasci (Latin)",
+     "meaning": "to be born"
+    }
+   ],
+   "context": {
+    "text": "Researchers found that newly hatched ducklings show a strong ______ preference for the call of their own species, responding to it within hours of hatching before they have had any contact with adult birds.",
+    "options": [
+     "innate",
+     "seasonal",
+     "gradual",
+     "unpredictable"
+    ],
+    "answer": 0,
+    "why": "A preference present at birth, before any learning, is inborn."
    }
   },
   {
@@ -7463,11 +7493,29 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "happening naturally without planning or outside cause"
+     "def": "happening naturally without planning or outside cause",
+     "synonyms": [
+      "natural",
+      "unforced",
+      "unbidden"
+     ],
+     "antonyms": [
+      "planned",
+      "contrived"
+     ]
     },
     {
      "pos": "adj",
-     "def": "done on impulse, without planning"
+     "def": "done on impulse, without planning",
+     "synonyms": [
+      "impulsive",
+      "unplanned",
+      "unpremeditated"
+     ],
+     "antonyms": [
+      "premeditated",
+      "calculated"
+     ]
     }
    ],
    "examples": [
@@ -7540,6 +7588,27 @@
     "zipf": 3.71,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "sponte (Latin)",
+     "meaning": "of one's own accord"
+    },
+    {
+     "part": "spontaneus (Latin)",
+     "meaning": "willing, voluntary"
+    }
+   ],
+   "context": {
+    "text": "When the team scored in the final second, the crowd burst into a ______ celebration, hugging strangers and dancing in the aisles as the whole stadium exploded with noise.",
+    "options": [
+     "ceremonial",
+     "brief",
+     "private",
+     "spontaneous"
+    ],
+    "answer": 3,
+    "why": "A sudden celebration without planning is done on impulse."
    }
   },
   {
@@ -7555,7 +7624,16 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "a difference or separation that develops between things"
+     "def": "a difference or separation that develops between things",
+     "synonyms": [
+      "difference",
+      "disparity",
+      "separation"
+     ],
+     "antonyms": [
+      "convergence",
+      "agreement"
+     ]
     }
    ],
    "examples": [
@@ -7628,6 +7706,27 @@
     "zipf": 3.17,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "dis- (Latin)",
+     "meaning": "apart"
+    },
+    {
+     "part": "vergere (Latin)",
+     "meaning": "to turn, to bend"
+    }
+   ],
+   "context": {
+    "text": "Although the two sisters grew up in the same house, a growing ______ in their interests became obvious as they entered adulthood, and they spent less and less time together.",
+    "options": [
+     "rivalry",
+     "divergence",
+     "balance",
+     "curiosity"
+    ],
+    "answer": 1,
+    "why": "Studying music versus training as a pilot shows a developing difference between them."
    }
   },
   {
@@ -7643,7 +7742,16 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "a departure from what is normal, expected, or planned"
+     "def": "a departure from what is normal, expected, or planned",
+     "synonyms": [
+      "departure",
+      "variation",
+      "detour"
+     ],
+     "antonyms": [
+      "conformity",
+      "adherence"
+     ]
     }
    ],
    "examples": [
@@ -7716,6 +7824,27 @@
     "zipf": 3.4,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "deviare (Latin)",
+     "meaning": "to turn out of the way"
+    },
+    {
+     "part": "via (Latin)",
+     "meaning": "road, way"
+    }
+   ],
+   "context": {
+    "text": "Because of a storm, the pilot reported a slight ______ and flew twenty miles north of the planned route before returning to it.",
+    "options": [
+     "delay",
+     "warning",
+     "deviation",
+     "upgrade"
+    ],
+    "answer": 2,
+    "why": "Leaving the planned route is a departure from what was planned."
    }
   },
   {
@@ -7731,11 +7860,28 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "a difference or disagreement"
+     "def": "a difference or disagreement",
+     "synonyms": [
+      "difference",
+      "disparity",
+      "discrepancy"
+     ],
+     "antonyms": [
+      "uniformity",
+      "consistency"
+     ]
     },
     {
      "pos": "noun",
-     "def": "at variance: in conflict or disagreement"
+     "def": "at variance: in conflict or disagreement",
+     "synonyms": [
+      "conflict",
+      "discord"
+     ],
+     "antonyms": [
+      "agreement",
+      "accord"
+     ]
     }
    ],
    "examples": [
@@ -7808,6 +7954,27 @@
     "zipf": 3.45,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "variance (Old French)",
+     "meaning": "difference"
+    },
+    {
+     "part": "varius (Latin)",
+     "meaning": "varied, diverse"
+    }
+   ],
+   "context": {
+    "text": "The accountant noticed a large ______ between the budget and the actual spending: the department had planned to spend ten thousand dollars on supplies but had spent nearly twenty.",
+    "options": [
+     "variance",
+     "deadline",
+     "ceiling",
+     "allocation"
+    ],
+    "answer": 0,
+    "why": "Ten thousand planned versus twenty thousand spent shows a difference."
    }
   },
   {
@@ -7823,7 +7990,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "easily affected or harmed by something"
+     "def": "easily affected or harmed by something",
+     "synonyms": [
+      "vulnerable",
+      "prone",
+      "exposed"
+     ],
+     "antonyms": [
+      "resistant",
+      "immune"
+     ]
     }
    ],
    "examples": [
@@ -7896,6 +8072,27 @@
     "zipf": 3.67,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "susceptibilis (Latin)",
+     "meaning": "capable of undergoing"
+    },
+    {
+     "part": "suscipere (Latin)",
+     "meaning": "to take up"
+    }
+   ],
+   "context": {
+    "text": "Because the old wooden bridge had been exposed to rain for decades, it was highly ______ to rot, and inspectors urged the town to replace its main beams.",
+    "options": [
+     "superior",
+     "related",
+     "accustomed",
+     "susceptible"
+    ],
+    "answer": 3,
+    "why": "Decades of rain make the bridge easily harmed by rot."
    }
   },
   {
@@ -7911,11 +8108,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "based on clear, sound reasoning"
+     "def": "based on clear, sound reasoning",
+     "synonyms": [
+      "rational",
+      "sound",
+      "reasoned"
+     ],
+     "antonyms": [
+      "illogical",
+      "irrational",
+      "unsound"
+     ]
     },
     {
      "pos": "adj",
-     "def": "expected or sensible given the situation"
+     "def": "expected or sensible given the situation",
+     "synonyms": [
+      "sensible",
+      "reasonable",
+      "appropriate"
+     ],
+     "antonyms": [
+      "unreasonable",
+      "inappropriate"
+     ]
     }
    ],
    "examples": [
@@ -7988,6 +8204,27 @@
     "zipf": 4.14,
     "satSignal": "Other RW text",
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "logikos (Greek)",
+     "meaning": "of reasoning"
+    },
+    {
+     "part": "logos (Greek)",
+     "meaning": "word, reason"
+    }
+   ],
+   "context": {
+    "text": "After the printer failed twice in a row, the next ______ step was to check whether the cable had come loose, rather than replacing the entire machine.",
+    "options": [
+     "drastic",
+     "urgent",
+     "logical",
+     "unusual"
+    ],
+    "answer": 2,
+    "why": "Checking the cable first is the sensible expected step."
    }
   },
   {
@@ -8003,11 +8240,26 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "openly showing feelings, especially affection"
+     "def": "openly showing feelings, especially affection",
+     "synonyms": [
+      "expressive",
+      "effusive",
+      "outgoing"
+     ],
+     "antonyms": [
+      "reserved",
+      "undemonstrative",
+      "restrained"
+     ]
     },
     {
      "pos": "adj",
-     "def": "serving to show or prove something"
+     "def": "serving to show or prove something",
+     "synonyms": [
+      "illustrative",
+      "indicative"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -8080,6 +8332,27 @@
     "zipf": 2.63,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "demonstrare (Latin)",
+     "meaning": "to point out, to show"
+    },
+    {
+     "part": "monstrare (Latin)",
+     "meaning": "to show"
+    }
+   ],
+   "context": {
+    "text": "Ana was quite ______ with her friends, hugging them at every meeting and telling them often how much she valued them.",
+    "options": [
+     "wary",
+     "demonstrative",
+     "forgetful",
+     "strict"
+    ],
+    "answer": 1,
+    "why": "Hugging and saying she values them shows openly displayed affection."
    }
   },
   {
@@ -8095,11 +8368,29 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to show or confirm that something is true or correct"
+     "def": "to show or confirm that something is true or correct",
+     "synonyms": [
+      "confirm",
+      "verify"
+     ],
+     "antonyms": [
+      "refute",
+      "disprove"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to officially approve or make legally valid"
+     "def": "to officially approve or make legally valid",
+     "synonyms": [
+      "approve",
+      "authorize",
+      "certify"
+     ],
+     "antonyms": [
+      "reject",
+      "revoke",
+      "annul"
+     ]
     }
    ],
    "examples": [
@@ -8172,6 +8463,27 @@
     "zipf": 3.4,
     "satSignal": "WIC answer choice",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "validus (Latin)",
+     "meaning": "strong, effective"
+    },
+    {
+     "part": "valere (Latin)",
+     "meaning": "to be strong"
+    }
+   ],
+   "context": {
+    "text": "The new experiment's results helped ______ the scientists' earlier theory, because the measurements matched the predictions the theory had made months before the experiment began.",
+    "options": [
+     "validate",
+     "generalize",
+     "publicize",
+     "erase"
+    ],
+    "answer": 0,
+    "why": "Matching predictions confirms that the theory is correct."
    }
   },
   {
@@ -8187,11 +8499,22 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to create a model or imitation of a real process"
+     "def": "to create a model or imitation of a real process",
+     "synonyms": [
+      "model",
+      "emulate",
+      "represent"
+     ],
+     "antonyms": []
     },
     {
      "pos": "verb",
-     "def": "to pretend to have a feeling or condition"
+     "def": "to pretend to have a feeling or condition",
+     "synonyms": [
+      "feign",
+      "fake"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -8264,6 +8587,27 @@
     "zipf": 3.44,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "simulare (Latin)",
+     "meaning": "to make similar, to copy"
+    },
+    {
+     "part": "similis (Latin)",
+     "meaning": "like, similar"
+    }
+   ],
+   "context": {
+    "text": "Engineers use computer software to ______ how a building would shake during an earthquake, allowing them to test designs without ever building a real structure.",
+    "options": [
+     "measure",
+     "prevent",
+     "simulate",
+     "observe"
+    ],
+    "answer": 2,
+    "why": "Software that models a real process without the real thing is a simulation."
    }
   },
   {

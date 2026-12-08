@@ -1,0 +1,428 @@
+[
+ {
+  "id": "innate",
+  "senses": [
+   {
+    "synonyms": [
+     "inborn",
+     "inherent",
+     "congenital"
+    ],
+    "antonyms": [
+     "learned",
+     "acquired"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "innatus (Latin)",
+    "meaning": "inborn"
+   },
+   {
+    "part": "nasci (Latin)",
+    "meaning": "to be born"
+   }
+  ],
+  "context": {
+   "text": "Researchers found that newly hatched ducklings show a strong ______ preference for the call of their own species, responding to it within hours of hatching before they have had any contact with adult birds.",
+   "options": [
+    "innate",
+    "seasonal",
+    "gradual",
+    "unpredictable"
+   ],
+   "answer": 0,
+   "why": "A preference present at birth, before any learning, is inborn."
+  }
+ },
+ {
+  "id": "spontaneous",
+  "senses": [
+   {
+    "synonyms": [
+     "natural",
+     "unforced",
+     "unbidden"
+    ],
+    "antonyms": [
+     "planned",
+     "contrived"
+    ]
+   },
+   {
+    "synonyms": [
+     "impulsive",
+     "unplanned",
+     "unpremeditated"
+    ],
+    "antonyms": [
+     "premeditated",
+     "calculated"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "sponte (Latin)",
+    "meaning": "of one's own accord"
+   },
+   {
+    "part": "spontaneus (Latin)",
+    "meaning": "willing, voluntary"
+   }
+  ],
+  "context": {
+   "text": "When the team scored in the final second, the crowd burst into a ______ celebration, hugging strangers and dancing in the aisles as the whole stadium exploded with noise.",
+   "options": [
+    "ceremonial",
+    "brief",
+    "private",
+    "spontaneous"
+   ],
+   "answer": 3,
+   "why": "A sudden celebration without planning is done on impulse."
+  }
+ },
+ {
+  "id": "divergence",
+  "senses": [
+   {
+    "synonyms": [
+     "difference",
+     "disparity",
+     "separation"
+    ],
+    "antonyms": [
+     "convergence",
+     "agreement"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "dis- (Latin)",
+    "meaning": "apart"
+   },
+   {
+    "part": "vergere (Latin)",
+    "meaning": "to turn, to bend"
+   }
+  ],
+  "context": {
+   "text": "Although the two sisters grew up in the same house, a growing ______ in their interests became obvious as they entered adulthood, and they spent less and less time together.",
+   "options": [
+    "rivalry",
+    "divergence",
+    "balance",
+    "curiosity"
+   ],
+   "answer": 1,
+   "why": "Studying music versus training as a pilot shows a developing difference between them."
+  }
+ },
+ {
+  "id": "deviation",
+  "senses": [
+   {
+    "synonyms": [
+     "departure",
+     "variation",
+     "detour"
+    ],
+    "antonyms": [
+     "conformity",
+     "adherence"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "deviare (Latin)",
+    "meaning": "to turn out of the way"
+   },
+   {
+    "part": "via (Latin)",
+    "meaning": "road, way"
+   }
+  ],
+  "context": {
+   "text": "Because of a storm, the pilot reported a slight ______ and flew twenty miles north of the planned route before returning to it.",
+   "options": [
+    "delay",
+    "warning",
+    "deviation",
+    "upgrade"
+   ],
+   "answer": 2,
+   "why": "Leaving the planned route is a departure from what was planned."
+  }
+ },
+ {
+  "id": "variance",
+  "senses": [
+   {
+    "synonyms": [
+     "difference",
+     "disparity",
+     "discrepancy"
+    ],
+    "antonyms": [
+     "uniformity",
+     "consistency"
+    ]
+   },
+   {
+    "synonyms": [
+     "conflict",
+     "discord"
+    ],
+    "antonyms": [
+     "agreement",
+     "accord"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "variance (Old French)",
+    "meaning": "difference"
+   },
+   {
+    "part": "varius (Latin)",
+    "meaning": "varied, diverse"
+   }
+  ],
+  "context": {
+   "text": "The accountant noticed a large ______ between the budget and the actual spending: the department had planned to spend ten thousand dollars on supplies but had spent nearly twenty.",
+   "options": [
+    "variance",
+    "deadline",
+    "ceiling",
+    "allocation"
+   ],
+   "answer": 0,
+   "why": "Ten thousand planned versus twenty thousand spent shows a difference."
+  }
+ },
+ {
+  "id": "susceptible",
+  "senses": [
+   {
+    "synonyms": [
+     "vulnerable",
+     "prone",
+     "exposed"
+    ],
+    "antonyms": [
+     "resistant",
+     "immune"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "susceptibilis (Latin)",
+    "meaning": "capable of undergoing"
+   },
+   {
+    "part": "suscipere (Latin)",
+    "meaning": "to take up"
+   }
+  ],
+  "context": {
+   "text": "Because the old wooden bridge had been exposed to rain for decades, it was highly ______ to rot, and inspectors urged the town to replace its main beams.",
+   "options": [
+    "superior",
+    "related",
+    "accustomed",
+    "susceptible"
+   ],
+   "answer": 3,
+   "why": "Decades of rain make the bridge easily harmed by rot."
+  }
+ },
+ {
+  "id": "logical",
+  "senses": [
+   {
+    "synonyms": [
+     "rational",
+     "sound",
+     "reasoned"
+    ],
+    "antonyms": [
+     "illogical",
+     "irrational",
+     "unsound"
+    ]
+   },
+   {
+    "synonyms": [
+     "sensible",
+     "reasonable",
+     "appropriate"
+    ],
+    "antonyms": [
+     "unreasonable",
+     "inappropriate"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "logikos (Greek)",
+    "meaning": "of reasoning"
+   },
+   {
+    "part": "logos (Greek)",
+    "meaning": "word, reason"
+   }
+  ],
+  "context": {
+   "text": "After the printer failed twice in a row, the next ______ step was to check whether the cable had come loose, rather than replacing the entire machine.",
+   "options": [
+    "drastic",
+    "urgent",
+    "logical",
+    "unusual"
+   ],
+   "answer": 2,
+   "why": "Checking the cable first is the sensible expected step."
+  }
+ },
+ {
+  "id": "demonstrative",
+  "senses": [
+   {
+    "synonyms": [
+     "expressive",
+     "effusive",
+     "outgoing"
+    ],
+    "antonyms": [
+     "reserved",
+     "undemonstrative",
+     "restrained"
+    ]
+   },
+   {
+    "synonyms": [
+     "illustrative",
+     "indicative"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "demonstrare (Latin)",
+    "meaning": "to point out, to show"
+   },
+   {
+    "part": "monstrare (Latin)",
+    "meaning": "to show"
+   }
+  ],
+  "context": {
+   "text": "Ana was quite ______ with her friends, hugging them at every meeting and telling them often how much she valued them.",
+   "options": [
+    "wary",
+    "demonstrative",
+    "forgetful",
+    "strict"
+   ],
+   "answer": 1,
+   "why": "Hugging and saying she values them shows openly displayed affection."
+  }
+ },
+ {
+  "id": "validate",
+  "senses": [
+   {
+    "synonyms": [
+     "confirm",
+     "verify"
+    ],
+    "antonyms": [
+     "refute",
+     "disprove"
+    ]
+   },
+   {
+    "synonyms": [
+     "approve",
+     "authorize",
+     "certify"
+    ],
+    "antonyms": [
+     "reject",
+     "revoke",
+     "annul"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "validus (Latin)",
+    "meaning": "strong, effective"
+   },
+   {
+    "part": "valere (Latin)",
+    "meaning": "to be strong"
+   }
+  ],
+  "context": {
+   "text": "The new experiment's results helped ______ the scientists' earlier theory, because the measurements matched the predictions the theory had made months before the experiment began.",
+   "options": [
+    "validate",
+    "generalize",
+    "publicize",
+    "erase"
+   ],
+   "answer": 0,
+   "why": "Matching predictions confirms that the theory is correct."
+  }
+ },
+ {
+  "id": "simulate",
+  "senses": [
+   {
+    "synonyms": [
+     "model",
+     "emulate",
+     "represent"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "feign",
+     "fake"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "simulare (Latin)",
+    "meaning": "to make similar, to copy"
+   },
+   {
+    "part": "similis (Latin)",
+    "meaning": "like, similar"
+   }
+  ],
+  "context": {
+   "text": "Engineers use computer software to ______ how a building would shake during an earthquake, allowing them to test designs without ever building a real structure.",
+   "options": [
+    "measure",
+    "prevent",
+    "simulate",
+    "observe"
+   ],
+   "answer": 2,
+   "why": "Software that models a real process without the real thing is a simulation."
+  }
+ }
+]
