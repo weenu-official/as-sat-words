@@ -1209,7 +1209,15 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "a broad statement or conclusion based on a limited number of examples"
+     "def": "a broad statement or conclusion based on a limited number of examples",
+     "synonyms": [
+      "assumption",
+      "inference",
+      "stereotype"
+     ],
+     "antonyms": [
+      "particular"
+     ]
     }
    ],
    "examples": [
@@ -1282,6 +1290,27 @@
     "zipf": 3.21,
     "satSignal": "Other RW text",
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "generalis (Latin)",
+     "meaning": "relating to a whole class or kind"
+    },
+    {
+     "part": "genus (Latin)",
+     "meaning": "birth, kind, class"
+    }
+   ],
+   "context": {
+    "text": "After meeting two rude waiters in one city, Mia announced that everyone who lived there was impolite, a sweeping ______ that ignored the many kind people she had never met.",
+    "options": [
+     "apology",
+     "observation",
+     "generalization",
+     "explanation"
+    ],
+    "answer": 2,
+    "why": "Judging a whole city by two waiters is a broad claim built on very few examples."
    }
   },
   {
@@ -1298,11 +1327,28 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to make someone very curious or interested"
+     "def": "to make someone very curious or interested",
+     "synonyms": [
+      "fascinate",
+      "captivate",
+      "engross"
+     ],
+     "antonyms": [
+      "bore"
+     ]
     },
     {
      "pos": "noun",
-     "def": "secret planning or scheming, often to gain power"
+     "def": "secret planning or scheming, often to gain power",
+     "synonyms": [
+      "plot",
+      "scheme",
+      "machination"
+     ],
+     "antonyms": [
+      "candor",
+      "openness"
+     ]
     }
    ],
    "examples": [
@@ -1375,6 +1421,27 @@
     "zipf": 3.36,
     "satSignal": "WIC answer choice",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "intricare (Latin)",
+     "meaning": "to entangle, to perplex"
+    },
+    {
+     "part": "tricae (Latin)",
+     "meaning": "trifles, perplexities"
+    }
+   ],
+   "context": {
+    "text": "The strange symbols carved into the cave wall began to ______ the archaeologist, who spent the whole night wondering who had made them and what they meant.",
+    "options": [
+     "intrigue",
+     "frighten",
+     "instruct",
+     "embarrass"
+    ],
+    "answer": 0,
+    "why": "Wondering all night about the symbols shows they made her very curious."
    }
   },
   {
@@ -1390,7 +1457,15 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to be greater, better, or more than; to exceed"
+     "def": "to be greater, better, or more than; to exceed",
+     "synonyms": [
+      "exceed",
+      "outdo",
+      "outstrip"
+     ],
+     "antonyms": [
+      "trail"
+     ]
     }
    ],
    "examples": [
@@ -1463,6 +1538,27 @@
     "zipf": 3.37,
     "satSignal": "WIC answer choice",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "surpasser (Old French)",
+     "meaning": "to go beyond, to exceed"
+    },
+    {
+     "part": "passer (Old French)",
+     "meaning": "to pass"
+    }
+   ],
+   "context": {
+    "text": "The young pianist practiced for hours each day, even on holidays, hoping to ______ her famous teacher's skill someday and become the most celebrated pianist in the whole country.",
+    "options": [
+     "imitate",
+     "admire",
+     "question",
+     "surpass"
+    ],
+    "answer": 3,
+    "why": "Playing where her teacher never played means she hopes to do better than her teacher."
    }
   },
   {
@@ -1478,11 +1574,29 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "something that draws attention away from what one should be focusing on"
+     "def": "something that draws attention away from what one should be focusing on",
+     "synonyms": [
+      "interruption",
+      "diversion",
+      "disturbance"
+     ],
+     "antonyms": [
+      "focus",
+      "concentration"
+     ]
     },
     {
      "pos": "noun",
-     "def": "(literary) a state of extreme mental agitation or confusion"
+     "def": "(literary) a state of extreme mental agitation or confusion",
+     "synonyms": [
+      "agitation",
+      "frenzy",
+      "turmoil"
+     ],
+     "antonyms": [
+      "calm",
+      "composure"
+     ]
     }
    ],
    "examples": [
@@ -1555,6 +1669,27 @@
     "zipf": 3.78,
     "satSignal": "WIC answer choice",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "distrahere (Latin)",
+     "meaning": "to pull apart, to draw away"
+    },
+    {
+     "part": "trahere (Latin)",
+     "meaning": "to pull, to draw"
+    }
+   ],
+   "context": {
+    "text": "The buzzing phone on her desk was such a constant ______ that Lena could not finish a single paragraph of her history essay without checking the screen.",
+    "options": [
+     "reminder",
+     "distraction",
+     "companion",
+     "comfort"
+    ],
+    "answer": 1,
+    "why": "Being unable to finish a paragraph shows the phone kept pulling her attention away."
    }
   },
   {
@@ -1570,11 +1705,28 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to move continuously through a system or space"
+     "def": "to move continuously through a system or space",
+     "synonyms": [
+      "flow",
+      "course",
+      "cycle"
+     ],
+     "antonyms": [
+      "stagnate"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to pass from person to person; to spread"
+     "def": "to pass from person to person; to spread",
+     "synonyms": [
+      "spread",
+      "distribute",
+      "disseminate"
+     ],
+     "antonyms": [
+      "withhold",
+      "suppress"
+     ]
     }
    ],
    "examples": [
@@ -1647,6 +1799,27 @@
     "zipf": 3.17,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "circulare (Latin)",
+     "meaning": "to make round, to form a circle"
+    },
+    {
+     "part": "circulus (Latin)",
+     "meaning": "small ring, circle"
+    }
+   ],
+   "context": {
+    "text": "Ceiling fans help ______ the air in a stuffy, crowded room on hot afternoons, creating a steady gentle breeze that makes the people sitting below feel cooler.",
+    "options": [
+     "purify",
+     "heat",
+     "circulate",
+     "scent"
+    ],
+    "answer": 2,
+    "why": "Pushing air upward and bringing a breeze down describes keeping the air moving around the room."
    }
   },
   {
@@ -1662,11 +1835,31 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to withdraw from involvement or emotional connection"
+     "def": "to withdraw from involvement or emotional connection",
+     "synonyms": [
+      "withdraw",
+      "detach",
+      "retreat"
+     ],
+     "antonyms": [
+      "engage",
+      "participate",
+      "commit"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to release or detach one thing from another"
+     "def": "to release or detach one thing from another",
+     "synonyms": [
+      "detach",
+      "release",
+      "unfasten"
+     ],
+     "antonyms": [
+      "attach",
+      "connect",
+      "fasten"
+     ]
     }
    ],
    "examples": [
@@ -1739,6 +1932,27 @@
     "zipf": 2.9,
     "satSignal": "WIC answer choice",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "dis- (Latin)",
+     "meaning": "apart, undo"
+    },
+    {
+     "part": "engagier (Old French)",
+     "meaning": "to pledge, to bind"
+    }
+   ],
+   "context": {
+    "text": "After years of bitter arguments with the other directors, the board member chose to ______ from the discussions entirely, no longer attending meetings or answering messages about the project.",
+    "options": [
+     "disengage",
+     "dissent",
+     "profit",
+     "graduate"
+    ],
+    "answer": 0,
+    "why": "No longer attending meetings or answering messages shows she pulled out of the process."
    }
   },
   {
@@ -1754,11 +1968,28 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to prepare land and grow crops or plants"
+     "def": "to prepare land and grow crops or plants",
+     "synonyms": [
+      "farm",
+      "grow",
+      "till"
+     ],
+     "antonyms": [
+      "neglect"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to develop or improve a quality, skill, or relationship through effort"
+     "def": "to develop or improve a quality, skill, or relationship through effort",
+     "synonyms": [
+      "develop",
+      "foster",
+      "nurture"
+     ],
+     "antonyms": [
+      "neglect",
+      "stifle"
+     ]
     }
    ],
    "examples": [
@@ -1831,6 +2062,27 @@
     "zipf": 3.42,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "colere (Latin)",
+     "meaning": "to tend, to till, to inhabit"
+    },
+    {
+     "part": "cultivare (Medieval Latin)",
+     "meaning": "to till land"
+    }
+   ],
+   "context": {
+    "text": "To ______ patience and calm focus, the coach asked the young swimmers to spend ten quiet minutes each morning concentrating on their breathing before every practice began.",
+    "options": [
+     "maintain",
+     "measure",
+     "praise",
+     "cultivate"
+    ],
+    "answer": 3,
+    "why": "Daily quiet breathing practice is a way to build patience over time."
    }
   },
   {
@@ -1846,7 +2098,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "impossible to understand"
+     "def": "impossible to understand",
+     "synonyms": [
+      "incomprehensible",
+      "indecipherable",
+      "garbled"
+     ],
+     "antonyms": [
+      "clear",
+      "coherent",
+      "comprehensible"
+     ]
     }
    ],
    "examples": [
@@ -1919,6 +2181,27 @@
     "zipf": 2.82,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "intelligere (Latin)",
+     "meaning": "to understand, to perceive"
+    }
+   ],
+   "context": {
+    "text": "Through the crackling, static-filled radio, the pilot's message was nearly ______, so the controller had to ask him to repeat every word twice before understanding the warning.",
+    "options": [
+     "urgent",
+     "unintelligible",
+     "polite",
+     "brief"
+    ],
+    "answer": 1,
+    "why": "Having to repeat every word shows the message could hardly be understood."
    }
   },
   {
@@ -1934,7 +2217,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "proving something beyond reasonable doubt; decisive"
+     "def": "proving something beyond reasonable doubt; decisive",
+     "synonyms": [
+      "decisive",
+      "definitive",
+      "irrefutable"
+     ],
+     "antonyms": [
+      "inconclusive",
+      "indecisive",
+      "indeterminate"
+     ]
     }
    ],
    "examples": [
@@ -2007,6 +2300,27 @@
     "zipf": 3.3,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "concludere (Latin)",
+     "meaning": "to shut up, to bring to an end"
+    },
+    {
+     "part": "claudere (Latin)",
+     "meaning": "to close, to shut"
+    }
+   ],
+   "context": {
+    "text": "Although several witnesses offered guesses, only the security video, which showed the truck, its license plate, and a midnight timestamp outside the store, provided ______ proof of where the delivery truck had been parked.",
+    "options": [
+     "conclusive",
+     "circumstantial",
+     "preliminary",
+     "verbal"
+    ],
+    "answer": 0,
+    "why": "Unlike guesses, clear video leaves no doubt, so the proof settles the question."
    }
   },
   {
@@ -2022,7 +2336,13 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to form an idea or plan in the mind; to imagine"
+     "def": "to form an idea or plan in the mind; to imagine",
+     "synonyms": [
+      "imagine",
+      "devise",
+      "envision"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -2095,6 +2415,27 @@
     "zipf": 3.4,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "concipere (Latin)",
+     "meaning": "to take in, to form an idea"
+    },
+    {
+     "part": "capere (Latin)",
+     "meaning": "to take, to seize"
+    }
+   ],
+   "context": {
+    "text": "Few people in 1900 could ______ that humans would walk on the Moon by 1969, a goal that seemed like pure fantasy to most readers of science fiction.",
+    "options": [
+     "promise",
+     "deny",
+     "conceive",
+     "regret"
+    ],
+    "answer": 2,
+    "why": "A goal that seemed like pure fantasy was something most people could not imagine."
    }
   },
   {

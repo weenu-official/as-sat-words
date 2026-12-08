@@ -1,0 +1,423 @@
+[
+ {
+  "id": "generalization",
+  "senses": [
+   {
+    "synonyms": [
+     "assumption",
+     "inference",
+     "stereotype"
+    ],
+    "antonyms": [
+     "particular"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "generalis (Latin)",
+    "meaning": "relating to a whole class or kind"
+   },
+   {
+    "part": "genus (Latin)",
+    "meaning": "birth, kind, class"
+   }
+  ],
+  "context": {
+   "text": "After meeting two rude waiters in one city, Mia announced that everyone who lived there was impolite, a sweeping ______ that ignored the many kind people she had never met.",
+   "options": [
+    "apology",
+    "observation",
+    "generalization",
+    "explanation"
+   ],
+   "answer": 2,
+   "why": "Judging a whole city by two waiters is a broad claim built on very few examples."
+  }
+ },
+ {
+  "id": "intrigue",
+  "senses": [
+   {
+    "synonyms": [
+     "fascinate",
+     "captivate",
+     "engross"
+    ],
+    "antonyms": [
+     "bore"
+    ]
+   },
+   {
+    "synonyms": [
+     "plot",
+     "scheme",
+     "machination"
+    ],
+    "antonyms": [
+     "candor",
+     "openness"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "intricare (Latin)",
+    "meaning": "to entangle, to perplex"
+   },
+   {
+    "part": "tricae (Latin)",
+    "meaning": "trifles, perplexities"
+   }
+  ],
+  "context": {
+   "text": "The strange symbols carved into the cave wall began to ______ the archaeologist, who spent the whole night wondering who had made them and what they meant.",
+   "options": [
+    "intrigue",
+    "frighten",
+    "instruct",
+    "embarrass"
+   ],
+   "answer": 0,
+   "why": "Wondering all night about the symbols shows they made her very curious."
+  }
+ },
+ {
+  "id": "surpass",
+  "senses": [
+   {
+    "synonyms": [
+     "exceed",
+     "outdo",
+     "outstrip"
+    ],
+    "antonyms": [
+     "trail"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "surpasser (Old French)",
+    "meaning": "to go beyond, to exceed"
+   },
+   {
+    "part": "passer (Old French)",
+    "meaning": "to pass"
+   }
+  ],
+  "context": {
+   "text": "The young pianist practiced for hours each day, even on holidays, hoping to ______ her famous teacher's skill someday and become the most celebrated pianist in the whole country.",
+   "options": [
+    "imitate",
+    "admire",
+    "question",
+    "surpass"
+   ],
+   "answer": 3,
+   "why": "Playing where her teacher never played means she hopes to do better than her teacher."
+  }
+ },
+ {
+  "id": "distraction",
+  "senses": [
+   {
+    "synonyms": [
+     "interruption",
+     "diversion",
+     "disturbance"
+    ],
+    "antonyms": [
+     "focus",
+     "concentration"
+    ]
+   },
+   {
+    "synonyms": [
+     "agitation",
+     "frenzy",
+     "turmoil"
+    ],
+    "antonyms": [
+     "calm",
+     "composure"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "distrahere (Latin)",
+    "meaning": "to pull apart, to draw away"
+   },
+   {
+    "part": "trahere (Latin)",
+    "meaning": "to pull, to draw"
+   }
+  ],
+  "context": {
+   "text": "The buzzing phone on her desk was such a constant ______ that Lena could not finish a single paragraph of her history essay without checking the screen.",
+   "options": [
+    "reminder",
+    "distraction",
+    "companion",
+    "comfort"
+   ],
+   "answer": 1,
+   "why": "Being unable to finish a paragraph shows the phone kept pulling her attention away."
+  }
+ },
+ {
+  "id": "circulate",
+  "senses": [
+   {
+    "synonyms": [
+     "flow",
+     "course",
+     "cycle"
+    ],
+    "antonyms": [
+     "stagnate"
+    ]
+   },
+   {
+    "synonyms": [
+     "spread",
+     "distribute",
+     "disseminate"
+    ],
+    "antonyms": [
+     "withhold",
+     "suppress"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "circulare (Latin)",
+    "meaning": "to make round, to form a circle"
+   },
+   {
+    "part": "circulus (Latin)",
+    "meaning": "small ring, circle"
+   }
+  ],
+  "context": {
+   "text": "Ceiling fans help ______ the air in a stuffy, crowded room on hot afternoons, creating a steady gentle breeze that makes the people sitting below feel cooler.",
+   "options": [
+    "purify",
+    "heat",
+    "circulate",
+    "scent"
+   ],
+   "answer": 2,
+   "why": "Pushing air upward and bringing a breeze down describes keeping the air moving around the room."
+  }
+ },
+ {
+  "id": "disengage",
+  "senses": [
+   {
+    "synonyms": [
+     "withdraw",
+     "detach",
+     "retreat"
+    ],
+    "antonyms": [
+     "engage",
+     "participate",
+     "commit"
+    ]
+   },
+   {
+    "synonyms": [
+     "detach",
+     "release",
+     "unfasten"
+    ],
+    "antonyms": [
+     "attach",
+     "connect",
+     "fasten"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "dis- (Latin)",
+    "meaning": "apart, undo"
+   },
+   {
+    "part": "engagier (Old French)",
+    "meaning": "to pledge, to bind"
+   }
+  ],
+  "context": {
+   "text": "After years of bitter arguments with the other directors, the board member chose to ______ from the discussions entirely, no longer attending meetings or answering messages about the project.",
+   "options": [
+    "disengage",
+    "dissent",
+    "profit",
+    "graduate"
+   ],
+   "answer": 0,
+   "why": "No longer attending meetings or answering messages shows she pulled out of the process."
+  }
+ },
+ {
+  "id": "cultivate",
+  "senses": [
+   {
+    "synonyms": [
+     "farm",
+     "grow",
+     "till"
+    ],
+    "antonyms": [
+     "neglect"
+    ]
+   },
+   {
+    "synonyms": [
+     "develop",
+     "foster",
+     "nurture"
+    ],
+    "antonyms": [
+     "neglect",
+     "stifle"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "colere (Latin)",
+    "meaning": "to tend, to till, to inhabit"
+   },
+   {
+    "part": "cultivare (Medieval Latin)",
+    "meaning": "to till land"
+   }
+  ],
+  "context": {
+   "text": "To ______ patience and calm focus, the coach asked the young swimmers to spend ten quiet minutes each morning concentrating on their breathing before every practice began.",
+   "options": [
+    "maintain",
+    "measure",
+    "praise",
+    "cultivate"
+   ],
+   "answer": 3,
+   "why": "Daily quiet breathing practice is a way to build patience over time."
+  }
+ },
+ {
+  "id": "unintelligible",
+  "senses": [
+   {
+    "synonyms": [
+     "incomprehensible",
+     "indecipherable",
+     "garbled"
+    ],
+    "antonyms": [
+     "clear",
+     "coherent",
+     "comprehensible"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "un- (Old English)",
+    "meaning": "not"
+   },
+   {
+    "part": "intelligere (Latin)",
+    "meaning": "to understand, to perceive"
+   }
+  ],
+  "context": {
+   "text": "Through the crackling, static-filled radio, the pilot's message was nearly ______, so the controller had to ask him to repeat every word twice before understanding the warning.",
+   "options": [
+    "urgent",
+    "unintelligible",
+    "polite",
+    "brief"
+   ],
+   "answer": 1,
+   "why": "Having to repeat every word shows the message could hardly be understood."
+  }
+ },
+ {
+  "id": "conclusive",
+  "senses": [
+   {
+    "synonyms": [
+     "decisive",
+     "definitive",
+     "irrefutable"
+    ],
+    "antonyms": [
+     "inconclusive",
+     "indecisive",
+     "indeterminate"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "concludere (Latin)",
+    "meaning": "to shut up, to bring to an end"
+   },
+   {
+    "part": "claudere (Latin)",
+    "meaning": "to close, to shut"
+   }
+  ],
+  "context": {
+   "text": "Although several witnesses offered guesses, only the security video, which showed the truck, its license plate, and a midnight timestamp outside the store, provided ______ proof of where the delivery truck had been parked.",
+   "options": [
+    "conclusive",
+    "circumstantial",
+    "preliminary",
+    "verbal"
+   ],
+   "answer": 0,
+   "why": "Unlike guesses, clear video leaves no doubt, so the proof settles the question."
+  }
+ },
+ {
+  "id": "conceive",
+  "senses": [
+   {
+    "synonyms": [
+     "imagine",
+     "devise",
+     "envision"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "concipere (Latin)",
+    "meaning": "to take in, to form an idea"
+   },
+   {
+    "part": "capere (Latin)",
+    "meaning": "to take, to seize"
+   }
+  ],
+  "context": {
+   "text": "Few people in 1900 could ______ that humans would walk on the Moon by 1969, a goal that seemed like pure fantasy to most readers of science fiction.",
+   "options": [
+    "promise",
+    "deny",
+    "conceive",
+    "regret"
+   ],
+   "answer": 2,
+   "why": "A goal that seemed like pure fantasy was something most people could not imagine."
+  }
+ }
+]
