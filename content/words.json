@@ -15,7 +15,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "having little or no significance"
+     "def": "having little or no significance",
+     "synonyms": [
+      "trivial",
+      "minor",
+      "insignificant"
+     ],
+     "antonyms": [
+      "important",
+      "significant",
+      "crucial"
+     ]
     }
    ],
    "examples": [
@@ -88,6 +98,27 @@
     "zipf": 3.23,
     "satSignal": "WIC answer key",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "importare (Latin)",
+     "meaning": "to bring in; later, to be of consequence"
+    }
+   ],
+   "context": {
+    "text": "At first the committee dismissed the missing receipt as ______, but an auditor later showed that it hid a pattern of overcharging that had cost the town thousands of dollars.",
+    "options": [
+     "alarming",
+     "unimportant",
+     "confusing",
+     "incomplete"
+    ],
+    "answer": 1,
+    "why": "The word 'but' shows the committee wrongly thought the receipt did not matter."
    }
   },
   {
@@ -103,7 +134,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "similar enough in size, quality, or kind to be compared; roughly equivalent"
+     "def": "similar enough in size, quality, or kind to be compared; roughly equivalent",
+     "synonyms": [
+      "similar",
+      "equivalent",
+      "analogous"
+     ],
+     "antonyms": [
+      "incomparable",
+      "unlike",
+      "disparate"
+     ]
     }
    ],
    "examples": [
@@ -176,6 +217,27 @@
     "zipf": 4.08,
     "satSignal": "WIC answer key",
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "comparare (Latin)",
+     "meaning": "to pair together, to match"
+    },
+    {
+     "part": "-abilis (Latin)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "Although the two apartments differ in layout, their monthly rents are ______, so a renter weighing the two would barely notice a difference in cost and would decide mainly by neighborhood.",
+    "options": [
+     "unaffordable",
+     "negotiable",
+     "refundable",
+     "comparable"
+    ],
+    "answer": 3,
+    "why": "Costs within a few dollars of each other means the rents are close enough to compare."
    }
   },
   {
@@ -191,7 +253,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "easy to identify because of familiar or distinctive features"
+     "def": "easy to identify because of familiar or distinctive features",
+     "synonyms": [
+      "identifiable",
+      "discernible",
+      "distinguishable"
+     ],
+     "antonyms": [
+      "unrecognizable",
+      "indistinguishable"
+     ]
     }
    ],
    "examples": [
@@ -264,6 +335,27 @@
     "zipf": 3.45,
     "satSignal": "WIC answer key",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "re- (Latin)",
+     "meaning": "again"
+    },
+    {
+     "part": "cognoscere (Latin)",
+     "meaning": "to know, to become acquainted with"
+    }
+   ],
+   "context": {
+    "text": "Even after she dyed her hair and wore a long coat, the famous singer was still ______ to the crowd as soon as she began to speak.",
+    "options": [
+     "recognizable",
+     "suspicious",
+     "predictable",
+     "available"
+    ],
+    "answer": 0,
+    "why": "The crowd knew her voice at once, so she could still be identified despite the disguise."
    }
   },
   {
@@ -279,7 +371,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "incapable of making mistakes or failing"
+     "def": "incapable of making mistakes or failing",
+     "synonyms": [
+      "faultless",
+      "unerring",
+      "flawless"
+     ],
+     "antonyms": [
+      "fallible",
+      "erroneous"
+     ]
     }
    ],
    "examples": [
@@ -352,6 +453,27 @@
     "zipf": 3.02,
     "satSignal": "WIC answer choice",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "fallere (Latin)",
+     "meaning": "to deceive, to fail"
+    }
+   ],
+   "context": {
+    "text": "The fictional King Aldric of Varnia boasted that he was ______ and refused to admit even the smallest error, but court records show that his advisers quietly reversed several of his rulings.",
+    "options": [
+     "generous",
+     "impartial",
+     "infallible",
+     "merciful"
+    ],
+    "answer": 2,
+    "why": "He claimed none of his rulings could be mistaken, which describes someone who never errs."
    }
   },
   {
@@ -367,7 +489,17 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to examine closely, especially to find problems or check quality"
+     "def": "to examine closely, especially to find problems or check quality",
+     "synonyms": [
+      "examine",
+      "check",
+      "scrutinize"
+     ],
+     "antonyms": [
+      "ignore",
+      "overlook",
+      "neglect"
+     ]
     }
    ],
    "examples": [
@@ -440,6 +572,27 @@
     "zipf": 3.63,
     "satSignal": "WIC answer key",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "inspicere (Latin)",
+     "meaning": "to look into"
+    },
+    {
+     "part": "specere (Latin)",
+     "meaning": "to look"
+    }
+   ],
+   "context": {
+    "text": "Before each flight, the mechanic uses a bright flashlight to ______ the wings of the plane for tiny cracks, because even a hairline flaw can grow dangerous at high altitude.",
+    "options": [
+     "inspect",
+     "repaint",
+     "reinforce",
+     "weigh"
+    ],
+    "answer": 0,
+    "why": "Using a flashlight to look for tiny cracks describes examining the wings closely."
    }
   },
   {
@@ -455,11 +608,29 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to raise to a higher position or level"
+     "def": "to raise to a higher position or level",
+     "synonyms": [
+      "raise",
+      "lift",
+      "hoist"
+     ],
+     "antonyms": [
+      "lower",
+      "drop"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to raise in rank, status, or quality"
+     "def": "to raise in rank, status, or quality",
+     "synonyms": [
+      "promote",
+      "advance",
+      "boost"
+     ],
+     "antonyms": [
+      "demote",
+      "downgrade"
+     ]
     }
    ],
    "examples": [
@@ -532,6 +703,27 @@
     "zipf": 3.38,
     "satSignal": "Other RW text",
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "e- (Latin)",
+     "meaning": "up, out"
+    },
+    {
+     "part": "levare (Latin)",
+     "meaning": "to lift, to raise"
+    }
+   ],
+   "context": {
+    "text": "Because traffic jams at the crossing last for hours each day, the city plans to ______ the old railway above street level so that cars can pass beneath it without waiting for the trains.",
+    "options": [
+     "expand",
+     "reroute",
+     "demolish",
+     "elevate"
+    ],
+    "answer": 3,
+    "why": "The railway will be above street level while cars pass beneath, so it must be raised."
    }
   },
   {
@@ -547,7 +739,16 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to respond to an action or feeling by doing or feeling something similar in return"
+     "def": "to respond to an action or feeling by doing or feeling something similar in return",
+     "synonyms": [
+      "return",
+      "repay",
+      "requite"
+     ],
+     "antonyms": [
+      "withhold",
+      "spurn"
+     ]
     }
    ],
    "examples": [
@@ -620,6 +821,23 @@
     "zipf": 2.78,
     "satSignal": "WIC answer choice",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "reciprocus (Latin)",
+     "meaning": "moving back and forth, returning the same"
+    }
+   ],
+   "context": {
+    "text": "When her neighbor shoveled snow from her driveway every morning all winter, she wanted to ______ his kindness by baking him a loaf of bread every Saturday.",
+    "options": [
+     "accept",
+     "reciprocate",
+     "mention",
+     "measure"
+    ],
+    "answer": 1,
+    "why": "Baking bread in return for his help shows she wants to answer kindness with kindness."
    }
   },
   {
@@ -635,7 +853,18 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "boring and tiring because it is long, slow, or repetitive"
+     "def": "boring and tiring because it is long, slow, or repetitive",
+     "synonyms": [
+      "boring",
+      "tiresome",
+      "monotonous",
+      "dull"
+     ],
+     "antonyms": [
+      "exciting",
+      "thrilling",
+      "engaging"
+     ]
     }
    ],
    "examples": [
@@ -708,6 +937,27 @@
     "zipf": 3.5,
     "satSignal": "WIC answer choice",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "taedium (Latin)",
+     "meaning": "weariness, boredom"
+    },
+    {
+     "part": "taediosus (Latin)",
+     "meaning": "wearisome, tiresome"
+    }
+   ],
+   "context": {
+    "text": "Counting thousands of identical screws by hand was so ______ that the workers began taking turns, since no one could stay focused for more than twenty minutes.",
+    "options": [
+     "dangerous",
+     "profitable",
+     "tedious",
+     "confusing"
+    ],
+    "answer": 2,
+    "why": "Repeating the same simple task makes it tiring and boring, so no one can stay focused."
    }
   },
   {
@@ -723,7 +973,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "producing a large amount of money or profit"
+     "def": "producing a large amount of money or profit",
+     "synonyms": [
+      "profitable",
+      "moneymaking",
+      "gainful"
+     ],
+     "antonyms": [
+      "unprofitable"
+     ]
     }
    ],
    "examples": [
@@ -796,6 +1054,27 @@
     "zipf": 3.56,
     "satSignal": "WIC answer choice",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "lucrum (Latin)",
+     "meaning": "profit, gain"
+    },
+    {
+     "part": "lucrativus (Latin)",
+     "meaning": "profitable"
+    }
+   ],
+   "context": {
+    "text": "Although the small shop looked ordinary from the street, selling rare coins proved so ______ that its owner paid off a large loan within just two years.",
+    "options": [
+     "lucrative",
+     "risky",
+     "costly",
+     "tiring"
+    ],
+    "answer": 0,
+    "why": "Paying off a large loan so quickly shows the business earned a lot of money."
    }
   },
   {
@@ -811,7 +1090,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "not usual or typical; different from what is normal or expected"
+     "def": "not usual or typical; different from what is normal or expected",
+     "synonyms": [
+      "unusual",
+      "abnormal",
+      "uncharacteristic"
+     ],
+     "antonyms": [
+      "typical",
+      "normal",
+      "usual"
+     ]
     }
    ],
    "examples": [
@@ -884,6 +1173,27 @@
     "zipf": 3.12,
     "satSignal": "WIC answer key",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "a- (Greek)",
+     "meaning": "not"
+    },
+    {
+     "part": "typikos (Greek)",
+     "meaning": "of a pattern or type"
+    }
+   ],
+   "context": {
+    "text": "A recorded temperature of ninety degrees Fahrenheit in northern Alaska in the middle of January would be highly ______ for the region, where winter days usually stay far below freezing.",
+    "options": [
+     "welcome",
+     "severe",
+     "atypical",
+     "harmful"
+    ],
+    "answer": 2,
+    "why": "Winter days usually stay far below freezing, so such heat would be far from normal."
    }
   },
   {
