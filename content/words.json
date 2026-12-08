@@ -49292,15 +49292,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "claiming to hold values that one's own actions do not follow",
+     "synonyms": [
+      "two-faced",
+      "insincere",
+      "false"
+     ],
+     "antonyms": [
+      "sincere",
+      "genuine"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Critics in the early United States called it hypocritical that Thomas Jefferson wrote that all men are created equal while he held enslaved people at Monticello.",
+     "form": "hypocritical",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Critics accused the Roman writer Seneca of being hypocritical because his essays praised modest living while he built up a huge personal fortune.",
+     "form": "hypocritical",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Doctors who smoke while advising patients to quit may seem hypocritical, even though the medical advice about tobacco remains scientifically sound.",
+     "form": "hypocritical",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A researcher who demands open data from others but hides her own results would be hypocritical, and fellow scientists would quickly lose trust in her work.",
+     "form": "hypocritical",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the hypocritical preacher condemns gambling from the pulpit on Sunday but plays cards for money in secret every Saturday night.",
+     "form": "hypocritical",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fable, the hypocritical fox lectures the hens about honesty while hiding feathers from last night's dinner behind his back.",
+     "form": "hypocritical",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that people often judge others as hypocritical when a leader's private behavior contradicts the rules he asks everyone else to follow.",
+     "form": "hypocritical",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists note that parents who forbid shouting while yelling at their children may appear hypocritical, which can weaken the lesson they hope to teach.",
+     "form": "hypocritical",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A mayor who urges residents to save water while watering his own large lawn every day would be called hypocritical by his neighbors.",
+     "form": "hypocritical",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Shoppers called the clothing company hypocritical for advertising its commitment to recycling while throwing away unsold clothes by the truckload.",
+     "form": "hypocritical",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 481,
     "zipf": 3.31,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "hypo- (Greek)",
+     "meaning": "under"
+    },
+    {
+     "part": "krinein (Greek)",
+     "meaning": "to judge, to separate"
+    }
+   ],
+   "context": {
+    "text": "The coach seemed ______ when he lectured the whole team about always arriving early, because he himself walked into practice twenty minutes late almost every single week of the season.",
+    "options": [
+     "generous",
+     "hypocritical",
+     "forgetful",
+     "curious"
+    ],
+    "answer": 1,
+    "why": "He demanded what he did not do himself, so the missing word means acting against the values one claims."
    }
   },
   {
@@ -49313,15 +49409,123 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to be a sign of something, or to mean something",
+     "synonyms": [
+      "indicate",
+      "mean",
+      "represent"
+     ],
+     "antonyms": [
+      "obscure",
+      "mask"
+     ]
+    },
+    {
+     "pos": "verb",
+     "def": "to make a feeling, wish, or intention known by a gesture, word, or action",
+     "synonyms": [
+      "express",
+      "communicate"
+     ],
+     "antonyms": [
+      "conceal",
+      "hide"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In ancient Egypt, a cobra on a pharaoh's crown was meant to signify royal power and protection from enemies.",
+     "form": "signify",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In the early 1900s, British suffragists wore purple, white, and green ribbons to signify dignity, purity, and hope in their campaign for the vote.",
+     "form": "signify",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Meteorologists watch for a rapidly falling barometer, which can signify an approaching storm even while the sky overhead still looks clear.",
+     "form": "signify",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In chemistry, a color change in a liquid may signify that a reaction has taken place, although other tests are needed to be sure.",
+     "form": "signify",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the white flag on the tower signified that the castle was ready to surrender.",
+     "form": "signified",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "At the banquet in the tale, the old queen raises her hand to signify that the feast may begin, and the hall falls silent.",
+     "form": "signify",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that wedding rings in many countries signify a lasting commitment between two people, though the customs differ from culture to culture.",
+     "form": "signify",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists observe that a person who leans forward and nods during a talk may signify interest to the speaker without saying a word.",
+     "form": "signify",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "Election officials said that a long line outside the polling station did not necessarily signify a larger turnout than in earlier years.",
+     "form": "signify",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "During the televised debate, the candidate raised two fingers to signify that she wished to make a short reply to her opponent.",
+     "form": "signify",
+     "sense": 1,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 487,
     "zipf": 3.22,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "signum (Latin)",
+     "meaning": "sign, mark"
+    },
+    {
+     "part": "-fy (Latin facere)",
+     "meaning": "to make"
+    }
+   ],
+   "context": {
+    "text": "A red light at a busy crossing is meant to ______ that drivers must stop and wait, and ignoring the signal can cause serious accidents for everyone nearby.",
+    "options": [
+     "signify",
+     "predict",
+     "protect",
+     "discover"
+    ],
+    "answer": 0,
+    "why": "The light is a sign that drivers must stop, so the missing word means to be a sign of something."
    }
   },
   {
@@ -49334,15 +49538,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to frighten someone so that they do what one wants",
+     "synonyms": [
+      "frighten",
+      "threaten",
+      "scare"
+     ],
+     "antonyms": [
+      "reassure",
+      "encourage"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In the 1920s, the Ku Klux Klan used threats and violence to intimidate Black voters and their neighbors across the American South.",
+     "form": "intimidate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Roman gangs in the late Republic sometimes tried to intimidate voters and judges, since open threats could change the result of an election or trial.",
+     "form": "intimidate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists describe how a frilled lizard spreads its large neck frill and hisses to intimidate a predator, which often retreats instead of attacking.",
+     "form": "intimidate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "When facing a rival troop, male silverback gorillas rely on chest-beating and loud calls to intimidate challengers without risking a damaging fight.",
+     "form": "intimidate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the play, the king's guards intimidate the messenger into changing his report by drawing their swords in front of him.",
+     "form": "intimidate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the new boy is not intimidated by the school bully and calmly stares back until the bully walks away.",
+     "form": "intimidated",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists observe that workplace bullies often use public ridicule to intimidate junior colleagues into accepting unfair workloads without complaining.",
+     "form": "intimidate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers who study classrooms say teachers can unintentionally intimidate shy students by calling on them without warning in front of everyone.",
+     "form": "intimidate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Police arrested two men for trying to intimidate a witness before the trial, and the judge ordered both held without bail.",
+     "form": "intimidate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Labor regulators fined the firm after supervisors tried to intimidate warehouse employees into voting against a union by hinting at sudden closures.",
+     "form": "intimidate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 488,
     "zipf": 3.31,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "in, into"
+    },
+    {
+     "part": "timidus (Latin)",
+     "meaning": "fearful"
+    }
+   ],
+   "context": {
+    "text": "The older boys tried to ______ the new student by crowding around his locker and shouting at him, but he calmly picked up his books and walked away.",
+    "options": [
+     "provoke",
+     "entertain",
+     "intimidate",
+     "praise"
+    ],
+    "answer": 2,
+    "why": "The boys tried to frighten him into giving in, so the missing word means to frighten someone to control them."
    }
   },
   {
@@ -49355,15 +49655,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "so blocked or rough that nobody can travel through it",
+     "synonyms": [
+      "blocked",
+      "closed",
+      "barred"
+     ],
+     "antonyms": [
+      "clear",
+      "open"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In winter, the Alps were nearly impassable for medieval travelers, so merchants waited in valley towns until the snow melted.",
+     "form": "impassable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Heavy rain and shelling turned parts of the Western Front into impassable mud during the Battle of Passchendaele in 1917.",
+     "form": "impassable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists note that steep waterfalls can act as impassable barriers for fish, keeping the populations above and below them genetically separate.",
+     "form": "impassable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Glaciologists note that crevasses hidden under fresh snow can make a glacier impassable for hikers who are not roped together.",
+     "form": "impassable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the fairy tale, the thorn hedge around the sleeping castle grows so thick that it is impassable to every prince who tries to enter.",
+     "form": "impassable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, a sudden flood makes the river impassable, and the travelers are forced to wait in the old inn for a week.",
+     "form": "impassable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Geographers note that an impassable mountain range can keep two peoples apart for centuries, so their languages and customs develop in different ways.",
+     "form": "impassable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Urban planners warn that wide, multi-lane highways cut through city centers can become impassable barriers that isolate neighborhoods from nearby shops and schools.",
+     "form": "impassable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Heavy monsoon flooding left rural supply routes impassable across several provinces, delaying emergency food shipments to isolated farming villages.",
+     "form": "impassable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "A fallen tree and a power line left the narrow street impassable, and neighbors waited hours for the repair crews to arrive.",
+     "form": "impassable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 489,
     "zipf": 2.74,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "im- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "passer (French)",
+     "meaning": "to pass"
+    },
+    {
+     "part": "-able (Latin)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "After the heavy storm, fallen trees and loose rocks left the mountain road ______, so the bus driver turned around and took a much longer route.",
+    "options": [
+     "slippery",
+     "expensive",
+     "narrow",
+     "impassable"
+    ],
+    "answer": 3,
+    "why": "Trees and rocks blocked the road completely, so the missing word means too blocked to travel through."
    }
   },
   {
@@ -49376,15 +49776,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to create or perform something on the spot without preparing",
+     "synonyms": [
+      "ad-lib",
+      "extemporize",
+      "make up"
+     ],
+     "antonyms": [
+      "rehearse",
+      "plan"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Jazz musicians in New Orleans in the early 1900s often improvised, changing a melody on the spot instead of playing written notes.",
+     "form": "improvised",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "When an oxygen tank exploded in 1970, NASA engineers and the Apollo 13 crew had to improvise a way to remove carbon dioxide from the cabin using spare parts.",
+     "form": "improvise",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Veined octopuses in Indonesia have been seen to improvise shelters, carrying coconut shell halves across the seafloor to use later as hiding places.",
+     "form": "improvise",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Field biologists often improvise equipment when supplies run out, using simple items like string and bottles to collect water samples.",
+     "form": "improvise",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the stranded sailors improvise a raft from barrels and sailcloth, then paddle toward the distant lights of the harbor.",
+     "form": "improvise",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the actor forgets his lines and decides to improvise a speech, making the other characters laugh in confusion.",
+     "form": "improvise",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that families facing sudden hardship often improvise new routines, such as sharing meals or rides, to get through the crisis.",
+     "form": "improvise",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Educators note that children who improvise stories during play get to practice language and learn how narratives are built from characters and events.",
+     "form": "improvise",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "When a cyberattack shut down hospital computers, emergency doctors had to improvise paper systems to keep track of the patients arriving each hour.",
+     "form": "improvise",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "After the storm closed the school, teachers had to improvise lessons over the phone for students without computers at home.",
+     "form": "improvise",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 490,
     "zipf": 3.02,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "provisus (Latin)",
+     "meaning": "foreseen"
+    }
+   ],
+   "context": {
+    "text": "The speaker forgot her notes, so she had to ______ the rest of her talk, choosing her words as she went while the audience waited patiently for her next point.",
+    "options": [
+     "memorize",
+     "improvise",
+     "postpone",
+     "applaud"
+    ],
+    "answer": 1,
+    "why": "She had no notes and invented the talk on the spot, so the missing word means to create without preparing."
    }
   },
   {
@@ -49397,15 +49893,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "impossible to defend or keep because of strong objections",
+     "synonyms": [
+      "indefensible",
+      "unsustainable",
+      "unsound"
+     ],
+     "antonyms": [
+      "defensible",
+      "sound"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After the fall of the Berlin Wall in 1989, East Germany's position became untenable, and the state ceased to exist within a year.",
+     "form": "untenable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "By 1865, the Confederacy's military position was untenable, since its armies were exhausted and its supply lines were broken.",
+     "form": "untenable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Once telescopes showed moons circling Jupiter, the view that everything orbits the Earth became untenable for many astronomers.",
+     "form": "untenable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The idea that the Earth is only a few thousand years old is untenable, since radiometric dating of rocks shows ages of billions of years.",
+     "form": "untenable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the captain's position becomes untenable when the crew learns that he lied about the food supplies.",
+     "form": "untenable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the lord's claim to the throne becomes untenable after the old servant produces the missing royal letter.",
+     "form": "untenable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that a social system built on open unfairness may become untenable once enough people refuse to accept it.",
+     "form": "untenable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists say that a business model can become untenable when costs rise faster than prices, leaving the firm unable to stay open.",
+     "form": "untenable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Farmers argued that the state's old water rules had become untenable during the severe drought, since pump costs kept rising and wells were running dry.",
+     "form": "untenable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Residents called the plan to close the only library untenable, arguing that no other building in town could serve so many people.",
+     "form": "untenable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 496,
     "zipf": 3.01,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "tenere (Latin)",
+     "meaning": "to hold"
+    }
+   ],
+   "context": {
+    "text": "After the newspaper printed the emails, the mayor's claim that he knew nothing about the secret deal became ______, and even his closest supporters stopped defending him.",
+    "options": [
+     "plausible",
+     "unanimous",
+     "untenable",
+     "candid"
+    ],
+    "answer": 2,
+    "why": "The emails proved his claim false, so the missing word means impossible to defend."
    }
   },
   {
@@ -49418,15 +50010,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to take something away from someone by official power",
+     "synonyms": [
+      "seize",
+      "impound",
+      "expropriate"
+     ],
+     "antonyms": [
+      "return",
+      "restore"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After the Norman Conquest of 1066, King William confiscated the lands of many English nobles and gave them to his Norman followers.",
+     "form": "confiscated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During the French Revolution, the government confiscated Church property in 1789 and sold much of it to raise money.",
+     "form": "confiscated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists say that when customs officers confiscate illegally traded ivory, the seized tusks can be tested to trace which elephant populations are being poached.",
+     "form": "confiscate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Archaeologists warn that when looters remove artifacts before authorities can confiscate them, vital scientific information about the ancient site is lost forever.",
+     "form": "confiscate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the strict teacher confiscates a boy's secret notebook, and the class waits to see whether she will read it aloud.",
+     "form": "confiscates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the tale, the giant confiscates the villagers' lanterns, hoping that the dark will keep them inside their homes at night.",
+     "form": "confiscates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that when authorities confiscate a community's land without payment, people often lose both their income and their sense of belonging.",
+     "form": "confiscate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Criminologists point out that laws allowing police to confiscate property linked to crime remain controversial, because innocent owners can lose belongings.",
+     "form": "confiscate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Following a new statewide ban, principals across the district confiscated hundreds of phones during the first week of classes.",
+     "form": "confiscated",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Border officials confiscated a shipment of fake medicine, and the company that ordered it now faces a large fine.",
+     "form": "confiscated",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 502,
     "zipf": 2.93,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "con- (Latin)",
+     "meaning": "together, thoroughly"
+    },
+    {
+     "part": "fiscus (Latin)",
+     "meaning": "money chest, treasury"
+    }
+   ],
+   "context": {
+    "text": "The guard will ______ any sharp tools found in the bags, and visitors will get them back only when they leave the building at the end of the day.",
+    "options": [
+     "ignore",
+     "imagine",
+     "measure",
+     "confiscate"
+    ],
+    "answer": 3,
+    "why": "The guard takes the tools by authority and returns them later, so the missing word means to take away officially."
    }
   },
   {
@@ -49439,15 +50127,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "fair to everyone, giving each person what is right",
+     "synonyms": [
+      "fair",
+      "just",
+      "impartial"
+     ],
+     "antonyms": [
+      "unfair",
+      "biased"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1913 the Sixteenth Amendment allowed a federal income tax, which supporters called a more equitable way to fund the government than tariffs.",
+     "form": "equitable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Abolitionists such as Frederick Douglass demanded equitable treatment for Black Americans, arguing that the nation's promise of liberty had to apply to everyone.",
+     "form": "equitable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Climate researchers use equitable weighting so that dense clusters of weather stations in cities do not skew the average temperature of a whole region.",
+     "form": "equitable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Researchers designing a clinical trial try to be equitable by including patients of different ages and backgrounds, so that the results apply to everyone.",
+     "form": "equitable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the folk tale, the judge makes an equitable ruling by giving the contested harvest to the brother who actually tended the dry soil.",
+     "form": "equitable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the new governor promises equitable treatment for the poor farmers and the rich merchants alike, and the town begins to trust him.",
+     "form": "equitable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that people accept rules more easily when the system feels equitable, even if they do not always get the result they hoped for.",
+     "form": "equitable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists say that an equitable tax system does not necessarily mean everyone pays the same amount, but that people pay in proportion to their means.",
+     "form": "equitable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Parents asked the school board for a more equitable way to divide sports funding, so that girls' teams would have the same access to fields and equipment.",
+     "form": "equitable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The city council approved an equitable plan to spread new parks across every neighborhood instead of only the wealthiest ones.",
+     "form": "equitable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 507,
     "zipf": 3.36,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "aequus (Latin)",
+     "meaning": "equal, fair"
+    },
+    {
+     "part": "-able (Latin)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "The two brothers asked their neighbor to divide the harvest in an ______ way, so that each family received a share that matched the work it had done.",
+    "options": [
+     "equitable",
+     "arbitrary",
+     "extravagant",
+     "emotional"
+    ],
+    "answer": 0,
+    "why": "Each family got a share matching its work, so the missing word means fair to everyone."
    }
   },
   {
@@ -49460,15 +50244,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "deserving official honor or reward for excellent service or achievement",
+     "synonyms": [
+      "deserving",
+      "worthy",
+      "commendable"
+     ],
+     "antonyms": [
+      "undeserving",
+      "unworthy"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Florence Nightingale became the first woman to receive the Order of Merit in 1907, an honor given for meritorious service to the nation.",
+     "form": "meritorious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In imperial China, the civil service examinations allowed a candidate with meritorious essays to rise from a modest village family into government service.",
+     "form": "meritorious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Peer reviewers recommended publishing the study as a meritorious piece of work because its controls were careful and its data could be repeated by other labs.",
+     "form": "meritorious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomer Henrietta Leavitt's meritorious work on pulsating stars gave scientists a way to measure distances across the universe, though she received little recognition in her lifetime.",
+     "form": "meritorious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the epic, the king rewards the meritorious soldier with a golden helmet while the cowardly knight receives only a stern warning.",
+     "form": "meritorious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the headmaster reads out the names of the pupils whose meritorious efforts will be honored at the end-of-year ceremony.",
+     "form": "meritorious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that societies often honor meritorious service, such as long years of teaching or nursing, with public awards and ceremonies.",
+     "form": "meritorious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Educators observe that schools give certificates for meritorious effort so that students who made great progress can be recognized too.",
+     "form": "meritorious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "City council members voted to create a medal for transit workers who kept buses running through the historic blizzard, calling their meritorious service essential.",
+     "form": "meritorious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The university announced a meritorious service award for a janitor who spent thirty years keeping the library safe and clean.",
+     "form": "meritorious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 510,
     "zipf": 2.98,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "merere (Latin)",
+     "meaning": "to earn, to deserve"
+    },
+    {
+     "part": "-ious (Latin)",
+     "meaning": "full of"
+    }
+   ],
+   "context": {
+    "text": "At the ceremony, the police chief presented the officer with a medal for ______ service and praised the many difficult years she had spent protecting the city.",
+    "options": [
+     "routine",
+     "meritorious",
+     "ceremonial",
+     "temporary"
+    ],
+    "answer": 1,
+    "why": "The medal honors excellent service, so the missing word means deserving official honor."
    }
   },
   {
@@ -49481,15 +50361,123 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "impossible to explain or understand",
+     "synonyms": [
+      "inexplicable",
+      "mysterious",
+      "puzzling"
+     ],
+     "antonyms": [
+      "explainable",
+      "obvious"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "not required to answer to anyone for one's actions",
+     "synonyms": [
+      "unchecked",
+      "unsupervised"
+     ],
+     "antonyms": [
+      "responsible",
+      "answerable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Many English kings before Magna Carta in 1215 acted as if they were unaccountable to anyone, until the barons forced limits on their power.",
+     "form": "unaccountable",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "Medieval people often blamed unaccountable events, such as sudden plagues or failed harvests, on witchcraft or the anger of heaven.",
+     "form": "unaccountable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Early astronomers noticed an unaccountable wobble in the orbit of Uranus, and the puzzle later led to the discovery of Neptune.",
+     "form": "unaccountable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Doctors sometimes meet an unaccountable recovery, in which a patient gets well without any clear medical explanation, and they study such cases carefully.",
+     "form": "unaccountable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the Gothic novel, an unaccountable shadow appears on the portrait every dusk, baffling everyone who examines the old canvas.",
+     "form": "unaccountable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the unaccountable tyrant answers to no council and no court, and his people can do nothing but obey.",
+     "form": "unaccountable",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "Political scientists warn that unaccountable officials, who do not have to explain their decisions, are more likely to waste money or abuse power.",
+     "form": "unaccountable",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists note that people sometimes feel an unaccountable sadness on a bright day and may not be able to say why it comes.",
+     "form": "unaccountable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics called the agency unaccountable because it spent public money for years without publishing a single report on how it was used.",
+     "form": "unaccountable",
+     "sense": 1,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Investigators could not explain the unaccountable delay in the airport's baggage system, which lost thousands of bags in a single week.",
+     "form": "unaccountable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 513,
     "zipf": 2.66,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "computare (Latin)",
+     "meaning": "to count, to reckon"
+    }
+   ],
+   "context": {
+    "text": "The old house had an ______ chill in one upstairs room that no heater could fix, and nobody in the family could ever explain where it came from.",
+    "options": [
+     "unmistakable",
+     "expensive",
+     "unaccountable",
+     "unbearable"
+    ],
+    "answer": 2,
+    "why": "Nobody could explain the chill, so the missing word means impossible to explain."
    }
   },
   {
