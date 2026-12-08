@@ -1,0 +1,1034 @@
+[
+ {
+  "id": "irreparable",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "impossible to fix, restore, or put right again",
+    "synonyms": [
+     "irreversible",
+     "irremediable",
+     "irrecoverable"
+    ],
+    "antonyms": [
+     "fixable",
+     "curable",
+     "reversible"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The loss of many ancient texts from the Library of Alexandria is often called irreparable, since some works survived in no other known copy and could never be recovered.",
+    "form": "irreparable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "After the Allied bombing of Dresden in 1945, many residents felt that the destruction of the historic city center had caused irreparable damage that no rebuilding could fully undo.",
+    "form": "irreparable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The extinction of a species is irreparable, because no conservation effort can restore the complete evolutionary history that vanished with it.",
+    "form": "irreparable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Severe damage to certain brain regions can be irreparable, because lost neurons and their complex connections may not be fully replaced or restored.",
+    "form": "irreparable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, a careless remark at the wedding causes irreparable harm to the friendship, and the two sisters never speak to each other again.",
+    "form": "irreparable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the sailor's broken compass proves irreparable, so the crew must trust the stars and a faded map to find the harbor before the storm.",
+    "form": "irreparable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "A repeated betrayal of trust can cause irreparable harm to a friendship when the injured person can no longer believe the other's promises.",
+    "form": "irreparable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Linguists note that when a language loses its last speaker, the loss of its stories and songs can be irreparable, since no written record may remain.",
+    "form": "irreparable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Environmental groups warned that the spill could do irreparable harm to the coastal marsh if it permanently wiped out a rare snail found nowhere else on Earth.",
+    "form": "irreparable",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "After a data breach exposed medical records, the hospital admitted that some patients had suffered irreparable harm, since their private diagnoses could never be made secret again.",
+    "form": "irreparable",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "ir- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "reparare (Latin)",
+    "meaning": "to restore"
+   }
+  ],
+  "context": {
+   "text": "The flood destroyed the only handwritten copy of the diary, and the family realized with sorrow that the loss was ______, because no museum or archive had ever made another copy.",
+   "options": [
+    "dramatic",
+    "accidental",
+    "irreparable",
+    "unnoticed"
+   ],
+   "answer": 2,
+   "why": "No other copy existed, so the missing word means impossible to fix or restore."
+  }
+ },
+ {
+  "id": "fanatical",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "extremely and uncritically devoted to a cause, belief, or activity",
+    "synonyms": [
+     "obsessive",
+     "zealous",
+     "overzealous"
+    ],
+    "antonyms": [
+     "moderate",
+     "indifferent",
+     "restrained"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "During the French Revolution, fanatical supporters of the Reign of Terror treated political disagreement as betrayal and helped justify mass executions in the name of defending the republic.",
+    "form": "fanatical",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Some fanatical participants in the Crusades attacked civilians and religious communities, treating violence against people of another faith as justified by their cause.",
+    "form": "fanatical",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In early astronomy, some fanatical defenders of an Earth-centered universe reportedly refused to look through Galileo's telescope, rejecting visual evidence that challenged their long-held beliefs.",
+    "form": "fanatical",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A researcher who rejects every result that challenges a favored theory may become fanatical, valuing loyalty to the idea more than the evidence.",
+    "form": "fanatical",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the fanatical captain hunts a single whale across every ocean, refusing to listen to his crew's pleas to turn the ship toward home.",
+    "form": "fanatical",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the fanatical gardener measures each rose with a ruler every morning and bursts into tears when a neighbor's dog steps on a single flower.",
+    "form": "fanatical",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In a tightly closed group, members may become fanatical when repeated agreement reinforces extreme beliefs and discourages serious consideration of opposing views.",
+    "form": "fanatical",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A fanatical devotee of a strict diet may refuse every invitation to dinner, neglecting friendships and family time while chasing a perfect routine.",
+    "form": "fanatical",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Online forums can reinforce fanatical beliefs when users repeatedly encounter the same extreme views and rarely engage with credible disagreement.",
+    "form": "fanatical",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "A fanatical minority of supporters may become so devoted to a sports club that they threaten officials and attack rival fans after a defeat.",
+    "form": "fanatical",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "fanum (Latin)",
+    "meaning": "temple"
+   },
+   {
+    "part": "-ical",
+    "meaning": "relating to"
+   }
+  ],
+  "context": {
+   "text": "Although most chess players enjoyed the club's weekend tournaments, one member was ______ about the game, studying openings for ten hours a day and refusing to speak to anyone who suggested a break.",
+   "options": [
+    "fanatical",
+    "skeptical",
+    "nostalgic",
+    "ambitious"
+   ],
+   "answer": 0,
+   "why": "Their devotion was extreme and uncritical, so the missing word means extremely devoted."
+  }
+ },
+ {
+  "id": "scrupulous",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "very careful and thorough, and guided by strong honesty and fairness",
+    "synonyms": [
+     "meticulous",
+     "conscientious",
+     "diligent"
+    ],
+    "antonyms": [
+     "careless",
+     "dishonest",
+     "sloppy"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Stories about Abraham Lincoln's early career often portray him as scrupulous, stressing his reputation for honesty and his careful handling of customers' money.",
+    "form": "scrupulous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Some medieval monks were scrupulous copyists, carefully comparing their manuscripts with older versions to reduce errors when reproducing religious texts.",
+    "form": "scrupulous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A scrupulous scientist records every measurement, even the ones that do not fit her hypothesis, so that other researchers can repeat the experiment and judge the results fairly.",
+    "form": "scrupulous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Clinical trial auditors must be scrupulous when verifying patient data, ensuring that researchers neither alter unfavorable results nor overlook subtle side effects.",
+    "form": "scrupulous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the scrupulous lawyer refuses a large bribe and insists on reading every clause of the contract aloud before he lets his client sign it.",
+    "form": "scrupulous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "The scrupulous clerk refused to alter the ledger to hide a colleague's mistake, even when the manager promised that no one would discover the change.",
+    "form": "scrupulous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "A scrupulous manager discloses a personal connection before joining a hiring decision, so that private interests cannot influence who gets the job.",
+    "form": "scrupulous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A scrupulous judge avoids even the appearance of favoritism, so she may refuse to hear a case involving a family friend, however small the dispute seems.",
+    "form": "scrupulous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Scrupulous journalists verify quotations against recordings or transcripts before publication and correct errors promptly when they discover them.",
+    "form": "scrupulous",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Scrupulous election officials document each stage of ballot counting and follow set procedures so that results can be independently checked.",
+    "form": "scrupulous",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "scrupulus (Latin)",
+    "meaning": "small sharp stone"
+   },
+   {
+    "part": "-ous",
+    "meaning": "full of"
+   }
+  ],
+  "context": {
+   "text": "The museum curator was so ______ that she verified the origin of every donated artifact and declined pieces whose legal ownership could not be confirmed, even when the gift came from a famous collector.",
+   "options": [
+    "generous",
+    "hurried",
+    "nostalgic",
+    "scrupulous"
+   ],
+   "answer": 3,
+   "why": "She was careful and honest about tiny details, so the missing word means careful and honest."
+  }
+ },
+ {
+  "id": "perceptible",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "able to be noticed by the senses or mind",
+    "synonyms": [
+     "noticeable",
+     "detectable",
+     "discernible"
+    ],
+    "antonyms": [
+     "unnoticeable",
+     "undetectable",
+     "invisible"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "By the late 1780s, a perceptible change in public mood had spread across France, as rising bread prices turned quiet complaints into open anger toward the government.",
+    "form": "perceptible",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "After Napoleon escaped from Elba in 1815, a perceptible unease spread through European capitals, as diplomats feared that the fragile peace would soon end.",
+    "form": "perceptible",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Using a spectrograph, astronomers detected a perceptible shift toward red in light from distant galaxies, giving key evidence that the universe is expanding.",
+    "form": "perceptible",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Under quiet conditions, a listener may notice a perceptible difference between two musical notes only when their pitches are far enough apart for the ear to separate them.",
+    "form": "perceptible",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, a perceptible tremor in the old woman's voice reveals her fear, although her face stays calm and her words remain polite.",
+    "form": "perceptible",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, a perceptible shadow moved behind the frosted glass door, alerting the detective that someone was listening in the hallway.",
+    "form": "perceptible",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "A perceptible pause before someone answers a difficult question may make listeners suspect hesitation, even when the speaker is simply choosing words carefully.",
+    "form": "perceptible",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Parents sometimes notice a perceptible shift in a teenager's mood after a move to a new school, such as longer silences at dinner and fewer phone calls.",
+    "form": "perceptible",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Meteorologists observed a perceptible haze over the city by noon, as smoke from distant wildfires drifted south and dimmed the afternoon sun.",
+    "form": "perceptible",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Engineers investigate unusual, perceptible vibrations in an aircraft wing because they may indicate structural problems that require further inspection.",
+    "form": "perceptible",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "per- (Latin)",
+    "meaning": "thoroughly"
+   },
+   {
+    "part": "capere (Latin)",
+    "meaning": "to take, grasp"
+   },
+   {
+    "part": "-ible",
+    "meaning": "able to be"
+   }
+  ],
+  "context": {
+   "text": "In the quiet room, the change in the patient's breathing was barely ______ at first, but the nurse's trained ear caught it and she called for the doctor at once.",
+   "options": [
+    "painful",
+    "perceptible",
+    "irregular",
+    "voluntary"
+   ],
+   "answer": 1,
+   "why": "Only a trained ear caught the change, so the missing word means able to be noticed."
+  }
+ },
+ {
+  "id": "materialistic",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "placing excessive importance on money, possessions, and comfort over other values",
+    "synonyms": [
+     "acquisitive",
+     "consumerist",
+     "money-minded"
+    ],
+    "antonyms": [
+     "spiritual",
+     "ascetic",
+     "idealistic"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "In his 1873 novel The Gilded Age, co-written with Charles Dudley Warner, Mark Twain satirized a materialistic society obsessed with quick fortunes, lavish mansions, and political influence.",
+    "form": "materialistic",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Some ancient writers described parts of the late Roman elite as materialistic, because wealthy families competed in lavish banquets and private villas while ordinary citizens struggled to afford bread.",
+    "form": "materialistic",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A person who is materialistic may prioritize acquiring expensive possessions over relationships and experiences, even when those choices bring little lasting satisfaction.",
+    "form": "materialistic",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Children may develop materialistic attitudes when they repeatedly hear that owning new toys is a measure of popularity or success among their classmates.",
+    "form": "materialistic",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the materialistic heiress judges every guest by the price of his coat and loses interest in anyone who cannot afford a fashionable carriage.",
+    "form": "materialistic",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, the materialistic protagonist abandons his childhood friends and artistic dreams to marry into a wealthy banking family he secretly despises.",
+    "form": "materialistic",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "A materialistic culture may encourage people to judge success by the size of their homes and the price of their cars rather than by relationships or personal fulfillment.",
+    "form": "materialistic",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Some educators worry that a materialistic peer culture, where teenagers judge status by designer labels, can increase anxiety among lower-income students.",
+    "form": "materialistic",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Social media can encourage materialistic attitudes by repeatedly presenting luxury travel and expensive clothing as signs of success, although viewers may respond to these images in different ways.",
+    "form": "materialistic",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "During holiday seasons, some commentators call shopping events a materialistic frenzy, pointing to crowded stores, long lines, and shoppers who rush to buy discounted goods they may not need.",
+    "form": "materialistic",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "materia (Latin)",
+    "meaning": "matter, substance"
+   },
+   {
+    "part": "-istic",
+    "meaning": "characterized by"
+   }
+  ],
+  "context": {
+   "text": "Her mentor warned that a ______ outlook, which measures personal worth solely by net worth and luxury status symbols, rarely brings lasting fulfillment, and she advised her to invest time in friends instead.",
+   "options": [
+    "materialistic",
+    "pragmatic",
+    "ambitious",
+    "frugal"
+   ],
+   "answer": 0,
+   "why": "Chasing houses and gadgets shows concern for possessions, so the missing word means caring too much about possessions."
+  }
+ },
+ {
+  "id": "attributable",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "able to be credited to a particular cause or source",
+    "synonyms": [
+     "traceable",
+     "linked",
+     "ascribable"
+    ],
+    "antonyms": [
+     "unrelated",
+     "unconnected",
+     "unassociated"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The fall of the Western Roman Empire is attributable to several interacting factors, including political instability, economic pressure, military defeats, and invasions by outside groups.",
+    "form": "attributable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The Irish Potato Famine of the 1840s was partly attributable to potato blight, which destroyed a staple crop on which many impoverished families depended.",
+    "form": "attributable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The patient's sudden fever was attributable to a bacterial infection, which laboratory tests helped identify before doctors chose an appropriate treatment.",
+    "form": "attributable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Much of the Earth's seasonal change is attributable to the tilt of its axis, not to changes in its distance from the Sun.",
+    "form": "attributable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the detective finds that every strange noise in the old mansion is attributable to loose pipes, not to the ghosts that frighten the servants.",
+    "form": "attributable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the villagers decide that the bad harvest is attributable to a curse, although the old teacher quietly points to the unusually dry summer.",
+    "form": "attributable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "A sharp rise in a town's crime rate is sometimes attributable to a single factory closing, since lost jobs can strain families and weaken neighborhood ties.",
+    "form": "attributable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Differences in educational opportunity are attributable to several factors, including family income, school resources, neighborhood conditions, and access to support.",
+    "form": "attributable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Investigators concluded that the bridge collapse was attributable to a hidden crack in a steel support, not to the storm that struck the town the night before.",
+    "form": "attributable",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Analysts say that a large share of the company's rising profit is attributable to its popular new phone, which sold faster than any earlier product.",
+    "form": "attributable",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "ad- (Latin)",
+    "meaning": "to"
+   },
+   {
+    "part": "tribuere (Latin)",
+    "meaning": "to assign, give"
+   },
+   {
+    "part": "-able",
+    "meaning": "able to be"
+   }
+  ],
+  "context": {
+   "text": "Economists argued that the sudden drop in consumer spending was primarily ______ to rising interest rates rather than to seasonal shopping trends, since the decline began just after the central bank raised its borrowing rates.",
+   "options": [
+    "impervious",
+    "accustomed",
+    "attributable",
+    "indifferent"
+   ],
+   "answer": 2,
+   "why": "The fire was credited to a specific cause, so the missing word means able to be credited to a source."
+  }
+ },
+ {
+  "id": "reputable",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "known for good quality and honesty, and generally trusted",
+    "synonyms": [
+     "respected",
+     "trustworthy",
+     "credible"
+    ],
+    "antonyms": [
+     "dubious",
+     "shady",
+     "unreliable"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "In some medieval European towns, a reputable merchant guild helped assure buyers that its members followed recognized standards of trade and workmanship.",
+    "form": "reputable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "After the Great Chicago Fire of 1871, property owners sought reputable builders who could construct durable buildings as the city was rebuilt.",
+    "form": "reputable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Scientists often submit findings to reputable journals, where independent experts evaluate the methods and evidence before publication.",
+    "form": "reputable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A reputable laboratory keeps careful records and calibrates its instruments regularly, so that other scientists can trust the numbers it reports from each experiment.",
+    "form": "reputable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the seemingly reputable doctor is admired by the whole village, yet the young nurse discovers that he has quietly hidden a serious mistake for years.",
+    "form": "reputable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the reputable jeweler refuses to sell a fake diamond, even when a wealthy customer offers him twice the price for keeping silent.",
+    "form": "reputable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "People are generally more willing to accept economic data from a reputable institution than from an anonymous blog that lacks any verifiable credentials.",
+    "form": "reputable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Citizens often trust election results more readily when independent, reputable observers monitor polling stations and publish clear audit reports.",
+    "form": "reputable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Readers can judge whether a news outlet is reputable by checking its corrections policy, sourcing practices, and record of separating reporting from opinion.",
+    "form": "reputable",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Travelers choosing an online agency should look for a reputable business with a documented history of fulfilling bookings and resolving customer complaints.",
+    "form": "reputable",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "re- (Latin)",
+    "meaning": "again"
+   },
+   {
+    "part": "putare (Latin)",
+    "meaning": "to think, reckon"
+   },
+   {
+    "part": "-able",
+    "meaning": "able to be"
+   }
+  ],
+  "context": {
+   "text": "Before buying the used car, Maya checked reviews and chose a ______ dealer with many satisfied customers, rather than a stranger who offered a very low price and no paperwork.",
+   "options": [
+    "wealthy",
+    "reputable",
+    "lenient",
+    "ambitious"
+   ],
+   "answer": 1,
+   "why": "She chose a trusted dealer with good reviews, so the missing word means having a good name."
+  }
+ },
+ {
+  "id": "futile",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "unlikely to succeed or achieve the result wanted, and therefore pointless",
+    "synonyms": [
+     "useless",
+     "pointless",
+     "fruitless"
+    ],
+    "antonyms": [
+     "effective",
+     "successful",
+     "productive"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Napoleon's 1812 invasion of Russia ultimately proved futile, as his army failed to win a decisive victory and suffered catastrophic losses during its long retreat.",
+    "form": "futile",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "The Charge of the Light Brigade in 1854 became a symbol of futile sacrifice, as the cavalry suffered devastating losses during a confused and poorly directed attack.",
+    "form": "futile",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Trying to stop a hurricane with human effort is futile, because the storm's immense energy cannot be controlled by any available technology.",
+    "form": "futile",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Early alchemists spent decades in a futile search for a way to turn lead into gold, though their experiments eventually helped to build modern chemistry.",
+    "form": "futile",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the prisoner's attempts to dig through the thick stone wall with a spoon seem futile, yet he keeps scratching every night.",
+    "form": "futile",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the old fisherman realizes that fighting against the rising gale is futile, so he secures his boat tightly and waits for dawn.",
+    "form": "futile",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Behavioral economists note that trying to curb impulse spending through willpower alone is often futile unless people also remove easy payment options.",
+    "form": "futile",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A protest may seem futile when leaders refuse to respond, but sustained public pressure can sometimes influence later decisions.",
+    "form": "futile",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Firefighters said that efforts to save the old wooden warehouse were futile, because strong winds spread the flames faster than crews could reach them.",
+    "form": "futile",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Diplomats warned that imposing sanctions without regional enforcement would prove futile, since neighboring states could easily reroute restricted goods across open borders.",
+    "form": "futile",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "futilis (Latin)",
+    "meaning": "easily poured out, useless"
+   },
+   {
+    "part": "fundere (Latin)",
+    "meaning": "to pour"
+   }
+  ],
+  "context": {
+   "text": "Rescuers shouted and dug through the night, but every attempt to reach the trapped miners was ______ because the tunnel had collapsed far deeper than anyone had guessed.",
+   "options": [
+    "methodical",
+    "futile",
+    "reckless",
+    "gradual"
+   ],
+   "answer": 1,
+   "why": "Their efforts achieved nothing, so the missing word means having no chance of success."
+  }
+ },
+ {
+  "id": "formulate",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "develop or express an idea or plan carefully and systematically",
+    "synonyms": [
+     "devise",
+     "develop",
+     "draft"
+    ],
+    "antonyms": [
+     "muddle",
+     "botch",
+     "disorganize"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "In 1776, Thomas Jefferson drafted the first version of the Declaration of Independence, helping formulate the argument for the American colonies' separation from Britain.",
+    "form": "formulate",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In 1869, Dmitri Mendeleev formulated an early periodic table by arranging elements according to atomic weight and chemical properties, leaving gaps for elements he predicted would be discovered.",
+    "form": "formulated",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Before testing a medicine, researchers must formulate a clear question, such as whether the drug lowers blood pressure more than a harmless pill does.",
+    "form": "formulate",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A chemist formulating a new paint tests many mixtures, adjusting the amounts of color and liquid until the paint dries evenly and does not crack.",
+    "form": "formulating",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the young lawyer formulates a careful plan to prove her client innocent, and she rehearses each question before the trial begins.",
+    "form": "formulates",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the lonely prince spends the winter formulating a letter that explains his feelings, but he never finds the courage to send it.",
+    "form": "formulating",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Linguists study how young children formulate complex grammatical rules naturally without receiving formal instruction in syntax or sentence structure.",
+    "form": "formulate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Central bank economists must carefully formulate monetary policy so that inflation slows without triggering a severe rise in unemployment.",
+    "form": "formulate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Health officials worked quickly to formulate guidelines for schools, listing clear steps for cleaning, spacing desks, and informing parents when a student became sick.",
+    "form": "formulate",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Government leaders are expected to formulate a response to the budget crisis, and reporters asked which spending cuts or taxes they would consider first.",
+    "form": "formulate",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "forma (Latin)",
+    "meaning": "shape, form"
+   },
+   {
+    "part": "-ate",
+    "meaning": "to make"
+   }
+  ],
+  "context": {
+   "text": "Before the debate, the students worked together to ______ a clear and persuasive argument, listing their main points in order and testing each one against likely objections.",
+   "options": [
+    "formulate",
+    "refute",
+    "recite",
+    "abandon"
+   ],
+   "answer": 0,
+   "why": "They built the argument carefully step by step, so the missing word means create carefully."
+  }
+ },
+ {
+  "id": "rectify",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "correct a mistake or put right something wrong",
+    "synonyms": [
+     "correct",
+     "remedy",
+     "fix"
+    ],
+    "antonyms": [
+     "worsen",
+     "exacerbate",
+     "perpetuate"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The Thirteenth Amendment abolished slavery in the United States, but further laws and reforms were needed to rectify other injustices that formerly enslaved people continued to face.",
+    "form": "rectify",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In 1752, Britain rectified the calendar's accumulated error by adopting the Gregorian system and omitting eleven days to bring dates back into line with the seasons.",
+    "form": "rectified",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Astronomers can rectify distortions in telescope images by calibrating instruments and applying corrections that account for known optical flaws.",
+    "form": "rectify",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A doctor who discovers a wrong dose must act quickly to rectify the mistake, because a patient could become ill if the error continues even for a few hours.",
+    "form": "rectify",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the proud banker tries to rectify his earlier cruelty by quietly paying the debts of the family he once ruined.",
+    "form": "rectify",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the young apprentice stays awake all night trying to rectify the accounting error before the master inspects the ledger at dawn.",
+    "form": "rectify",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Managers can rarely rectify a collapse in workplace trust through memos alone unless they also change unfair promotion practices.",
+    "form": "rectify",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Many teachers allow students to rectify incorrect answers by explaining each mistake and submitting a corrected solution, because learning from errors can be more valuable than a single failed attempt.",
+    "form": "rectify",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The airline offered free tickets to rectify the confusion caused by the canceled flights, but many passengers said the apology came too late.",
+    "form": "rectify",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "A newspaper that publishes a false story must rectify it quickly with a visible correction, since readers may continue to share the mistake online for weeks.",
+    "form": "rectify",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "rectus (Latin)",
+    "meaning": "straight, right"
+   },
+   {
+    "part": "facere (Latin)",
+    "meaning": "to make"
+   }
+  ],
+  "context": {
+   "text": "The bank apologized for the billing error and promised to ______ it within two days by returning the extra money to every customer who had been overcharged.",
+   "options": [
+    "conceal",
+    "rectify",
+    "justify",
+    "escalate"
+   ],
+   "answer": 1,
+   "why": "The bank would correct the mistake by refunding customers, so the missing word means put right."
+  }
+ }
+]
