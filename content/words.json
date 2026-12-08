@@ -42168,15 +42168,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "done by accident, without planning or intending it",
+     "synonyms": [
+      "accidental",
+      "unintended",
+      "unplanned"
+     ],
+     "antonyms": [
+      "intentional",
+      "planned"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Columbus's 1492 voyage had an inadvertent result: while seeking a western route to Asia, he reached Caribbean islands that soon became known to many Europeans.",
+     "form": "inadvertent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After 1492, inadvertent transmission of smallpox and other diseases contributed to devastating epidemics among Indigenous peoples in the Americas, who had little prior exposure to them.",
+     "form": "inadvertent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Scientists note that inadvertent contamination, such as a stray hair or a speck of dust in a sample, can ruin an otherwise careful laboratory measurement.",
+     "form": "inadvertent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Boats moving between lakes can cause inadvertent harm by carrying tiny animals on their hulls into waters where those species never lived before.",
+     "form": "inadvertent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the butler's inadvertent remark at dinner reveals that he already knew where the missing necklace was hidden before the theft was reported.",
+     "form": "inadvertent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the boy's inadvertent kick sends a stone rolling down the hill and starts the slide that blocks the village road.",
+     "form": "inadvertent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Psychologists find that even people who sincerely want to be fair can make inadvertent errors when reviewing job applications quickly under tight deadlines.",
+     "form": "inadvertent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists note that an inadvertent insult, such as mispronouncing a stranger's name, can still damage trust if the speaker never apologizes.",
+     "form": "inadvertent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The company apologized for an inadvertent data leak in which a staff member accidentally emailed customers' addresses to the wrong mailing list.",
+     "form": "inadvertent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The senator said her inadvertent vote against the bill was caused by a faulty voting screen, and she asked that the record be corrected.",
+     "form": "inadvertent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1057,
     "zipf": 2.79,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "advertere (Latin)",
+     "meaning": "to turn toward, pay attention"
+    }
+   ],
+   "context": {
+    "text": "The pianist had practiced for months, but a loose sleeve brushed the keys during her solo and sounded a wrong note. She apologized for the ______ mistake, which the audience hardly noticed.",
+    "options": [
+     "inadvertent",
+     "habitual",
+     "daring",
+     "public"
+    ],
+    "answer": 0,
+    "why": "The sleeve hit the keys by accident, so the missing word means done without intending it."
    }
   },
   {
@@ -42189,15 +42285,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "willing to obey rules, requests, or orders",
+     "synonyms": [
+      "obedient",
+      "cooperative",
+      "submissive"
+     ],
+     "antonyms": [
+      "defiant",
+      "stubborn"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the Allied occupation after 1945, Japanese officials were often compliant with occupation directives, helping implement reforms such as new land laws and a new constitution.",
+     "form": "compliant",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Rome often allowed conquered cities to keep their own customs if their leaders stayed compliant and paid taxes on time.",
+     "form": "compliant",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Patients who are compliant with a doctor's antibiotic instructions help ensure that an infection is treated properly, although recovery also depends on the illness and the medicine prescribed.",
+     "form": "compliant",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Dogs trained with rewards often become compliant, sitting or staying when asked, because they have learned that following commands brings treats.",
+     "form": "compliant",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the compliant servant bows to every order from the cruel duchess, though he secretly keeps a list of her wrongs.",
+     "form": "compliant",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the science-fiction story, the ship's compliant computer obeys every spoken command without hesitation, even when the captain orders a dangerous course change.",
+     "form": "compliant",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Studies of obedience, such as Stanley Milgram's experiments of the 1960s, showed that many ordinary people stay compliant even when an authority figure asks for something troubling.",
+     "form": "compliant",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists note that workers in very strict offices often grow compliant, following every rule without question, because they fear being blamed for any mistake.",
+     "form": "compliant",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Airlines must stay compliant with safety rules, and inspectors can ground any plane that fails to meet them.",
+     "form": "compliant",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "After a new privacy policy took effect, the company asked staff to stay compliant by following its rules for storing and deleting customer records.",
+     "form": "compliant",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1081,
     "zipf": 3.42,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "com- (Latin)",
+     "meaning": "completely, together"
+    },
+    {
+     "part": "plere (Latin)",
+     "meaning": "to fill"
+    }
+   ],
+   "context": {
+    "text": "Unlike her brother, who argued with every rule, Lena was ______: she cleaned her room when asked, arrived on time, and followed each instruction from her parents without a word of protest.",
+    "options": [
+     "wealthy",
+     "compliant",
+     "nervous",
+     "talented"
+    ],
+    "answer": 1,
+    "why": "She follows every instruction without protest, so the missing word means willing to obey."
    }
   },
   {
@@ -42210,15 +42402,107 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "seeming to be present everywhere at the same time",
+     "synonyms": [
+      "widespread",
+      "omnipresent",
+      "pervasive"
+     ],
+     "antonyms": [
+      "rare",
+      "scarce"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "By the late 1800s, telegraph lines had become ubiquitous along major American railroads, connecting many cities and towns across the country.",
+     "form": "ubiquitous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In the Roman Empire, coins bearing the emperor's face were ubiquitous, carrying his image to markets from Britain to Egypt.",
+     "form": "ubiquitous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Bacteria are ubiquitous: they inhabit soil, water, and even deep rock, while others become suspended in the air and travel on dust particles.",
+     "form": "ubiquitous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Carbon is ubiquitous in living things, forming the backbone of sugars, fats, proteins, and DNA.",
+     "form": "ubiquitous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the fog is ubiquitous, seeping into the streets, the courtroom, and even the characters' thoughts.",
+     "form": "ubiquitous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The poem's narrator complains that the ubiquitous crows follow him from the village to the hills to the shore.",
+     "form": "ubiquitous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists point out that smartphones have become ubiquitous among teenagers, shaping how they make friends and spend free time.",
+     "form": "ubiquitous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists have found that some form of music is ubiquitous across human cultures, appearing in celebrations, ceremonies, and lullabies.",
+     "form": "ubiquitous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Electric scooters have become ubiquitous on many city sidewalks, which has led some towns to limit where they can be parked.",
+     "form": "ubiquitous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Streaming services are now ubiquitous, and many households subscribe to several of them at the same time.",
+     "form": "ubiquitous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1083,
     "zipf": 3.42,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ubique (Latin)",
+     "meaning": "everywhere"
+    }
+   ],
+   "context": {
+    "text": "From the airport to the farm town, the same brand of soft drink appeared on every corner, so the traveler found its bright red signs ______ wherever he went.",
+    "options": [
+     "scattered",
+     "suspicious",
+     "ubiquitous",
+     "impressive"
+    ],
+    "answer": 2,
+    "why": "The signs were on every corner everywhere he went, so the missing word means seeming to be everywhere."
    }
   },
   {
@@ -42231,15 +42515,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to give formal approval to an agreement, making it official",
+     "synonyms": [
+      "approve",
+      "confirm",
+      "endorse"
+     ],
+     "antonyms": [
+      "reject",
+      "veto"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1919, the German National Assembly voted to ratify the Treaty of Versailles, which formally ended the war between Germany and the Allies.",
+     "form": "ratify",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Nineteenth Amendment, which gave women the right to vote, became law in 1920 when Tennessee became the thirty-sixth state to ratify it.",
+     "form": "ratify",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Before the clinical trial began, the hospital's ethics board met to ratify the updated safety protocol so that researchers could start enrolling patients.",
+     "form": "ratify",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The Antarctic Treaty, signed in 1959, took effect in 1961 after all twelve original nations ratified it, reserving the continent for peaceful scientific research.",
+     "form": "ratified",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the play, the council must ratify the king's treaty before it takes effect, and the rival lord schemes to make sure the vote fails.",
+     "form": "ratify",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the elders ratify the marriage by lighting a fire in the village square, and from that moment the pact between the families is binding.",
+     "form": "ratify",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Political scientists note that in many democracies a constitution is not changed until voters or state legislatures ratify the amendment, which makes change slow on purpose.",
+     "form": "ratify",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists note that when a village council meets to ratify a shared water agreement, a public ceremony may help ensure that every household respects the rules.",
+     "form": "ratify",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Under the United States Constitution, the President can ratify a treaty only after two-thirds of the Senate votes to approve it.",
+     "form": "ratify",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Union members voted this week to ratify the new contract, which includes higher pay and shorter shifts.",
+     "form": "ratify",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1093,
     "zipf": 2.94,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ratus (Latin)",
+     "meaning": "fixed, settled"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to make"
+    }
+   ],
+   "context": {
+    "text": "The two countries signed the trade agreement in March, but it would not take effect until each parliament voted to ______ it, a step that officials expected to finish within the year.",
+    "options": [
+     "amend",
+     "translate",
+     "withdraw",
+     "ratify"
+    ],
+    "answer": 3,
+    "why": "The agreement needs each parliament's formal vote to become official, so the missing word means formally approve."
    }
   },
   {
@@ -42252,15 +42632,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "using threats or force to make someone act against their will",
+     "synonyms": [
+      "forceful",
+      "compulsory",
+      "intimidating"
+     ],
+     "antonyms": [
+      "persuasive",
+      "consensual"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Under apartheid, South Africa's government used coercive laws, including the pass system, to control where Black citizens could live and work.",
+     "form": "coercive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Historians describe the labor system of the Congo Free State under King Leopold II as coercive: villagers who failed to deliver rubber faced violence.",
+     "form": "coercive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Neuroscientists note that coercive environments, in which people face constant threats or punishment, can produce prolonged stress that disrupts memory and learning.",
+     "form": "coercive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Studies of chimpanzee groups show that a dominant male sometimes uses coercive displays, such as charging and screaming, to take food from weaker animals.",
+     "form": "coercive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the landlord's coercive visits, with armed guards waiting at the gate, leave the farmers no choice but to sign.",
+     "form": "coercive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fable, the wind tries the coercive approach first, blowing hard to tear the traveler's cloak away, but the sun succeeds with warmth.",
+     "form": "coercive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Scholars of education argue that coercive discipline, which relies on fear of punishment, may produce quick obedience but little real learning.",
+     "form": "coercive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Political scientists describe a coercive state as one that keeps power through threats, arrests, and censorship rather than the consent of its citizens.",
+     "form": "coercive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Consumer agencies warn that coercive sales tactics, such as threatening customers with fabricated penalties, may violate laws against fraud or deceptive business practices.",
+     "form": "coercive",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Human rights groups criticized the coercive methods used to force workers to stay at the factory, including taking away their passports.",
+     "form": "coercive",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1094,
     "zipf": 2.98,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "co- (Latin)",
+     "meaning": "together"
+    },
+    {
+     "part": "arcere (Latin)",
+     "meaning": "to enclose, restrain"
+    }
+   ],
+   "context": {
+    "text": "The gang did not ask the shopkeeper politely. They threatened to smash his windows unless he paid them every week, and the police later described their tactics as ______ and illegal.",
+    "options": [
+     "coercive",
+     "generous",
+     "secretive",
+     "efficient"
+    ],
+    "answer": 0,
+    "why": "The gang used threats to force him to pay, so the missing word means using threats or force."
    }
   },
   {
@@ -42273,15 +42749,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to find out something for certain by checking",
+     "synonyms": [
+      "determine",
+      "verify",
+      "establish"
+     ],
+     "antonyms": [
+      "guess",
+      "assume"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians used tree rings to ascertain the dates of ancient wooden buildings, matching the pattern of thick and thin rings to a known calendar.",
+     "form": "ascertain",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Before accepting a letter as genuine, scholars worked to ascertain who wrote it, comparing the handwriting with other documents from the period.",
+     "form": "ascertain",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Using carbon-14 dating, scientists can ascertain the approximate age of once-living material by measuring how much radioactive carbon remains after thousands of years.",
+     "form": "ascertain",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Doctors take blood samples to ascertain whether a patient has an infection, instead of relying only on symptoms such as fever.",
+     "form": "ascertain",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the mystery, the detective travels to the coast to ascertain whether the baker really was away on the night the safe was opened.",
+     "form": "ascertain",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the captain sends a scout ahead to ascertain how many soldiers guard the bridge before the army moves.",
+     "form": "ascertain",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Survey researchers test every question on a small group first to ascertain whether people understand it the way the authors intended.",
+     "form": "ascertain",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists spend months living in a village to ascertain how families really share food, not just how they say they do.",
+     "form": "ascertain",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Inspectors arrived at the plant to ascertain the cause of the leak before allowing the factory to reopen.",
+     "form": "ascertain",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Fact-checkers ascertain whether a viral photo is real by tracing it back to the first person who posted it online.",
+     "form": "ascertain",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1097,
     "zipf": 3.29,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ad- (Latin)",
+     "meaning": "to"
+    },
+    {
+     "part": "certus (Latin)",
+     "meaning": "sure, settled"
+    }
+   ],
+   "context": {
+    "text": "The reporter did not want to print a rumor, so she called three officials and checked the public records to ______ whether the mayor had actually signed the order.",
+    "options": [
+     "imagine",
+     "ascertain",
+     "forget",
+     "announce"
+    ],
+    "answer": 1,
+    "why": "She checked records so she could be sure of the facts, so the missing word means find out for certain."
    }
   },
   {
@@ -42294,15 +42866,124 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "long and careful thought before making a decision",
+     "synonyms": [
+      "consideration",
+      "reflection",
+      "thought"
+     ],
+     "antonyms": [
+      "haste",
+      "impulsiveness"
+     ]
+    },
+    {
+     "pos": "noun",
+     "def": "formal discussion of a matter before deciding it",
+     "synonyms": [
+      "debate",
+      "discussion",
+      "consultation"
+     ],
+     "antonyms": [
+      "haste",
+      "decree"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After days of deliberation, the delegates at the 1787 Constitutional Convention agreed to the Great Compromise, which created a two-part Congress.",
+     "form": "deliberation",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "Roman senators were known for long deliberation, and the speaker Cato the Elder ended many speeches by calling for the destruction of Carthage.",
+     "form": "deliberation",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "A careful scientist treats a surprising result with deliberation, rechecking the equipment and the data before announcing a discovery.",
+     "form": "deliberation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Researchers who study chess note that experts often see good moves quickly but spend more time in deliberation when a position is especially unclear.",
+     "form": "deliberation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the play, the prince's long deliberation over whether to avenge his father leaves him stuck while others act.",
+     "form": "deliberation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the village council's deliberation lasts until dawn, as elders argue over whether to rebuild beside the river or move away.",
+     "form": "deliberation",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "Psychologists find that choices made after calm deliberation tend to be better planned than choices made in a rush, although quick decisions can work for simple problems.",
+     "form": "deliberation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists studying town meetings note that public deliberation can change opinions, since residents must explain their reasoning to neighbors.",
+     "form": "deliberation",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "After two days of deliberation, the jury returned a verdict, and the judge thanked its members for their careful service.",
+     "form": "deliberation",
+     "sense": 1,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Before casting a deciding vote on the budget, the councilwoman spent the weekend in quiet deliberation, weighing how higher taxes would affect local families.",
+     "form": "deliberation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 413,
     "zipf": 3.06,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "de- (Latin)",
+     "meaning": "completely"
+    },
+    {
+     "part": "librare (Latin)",
+     "meaning": "to weigh, balance"
+    }
+   ],
+   "context": {
+    "text": "The buyer was ready to sign the contract in a hurry, but her sister urged her to wait. After some quiet ______, she saw that the price was too high and walked away from the deal.",
+    "options": [
+     "negotiation",
+     "payment",
+     "deliberation",
+     "celebration"
+    ],
+    "answer": 2,
+    "why": "She stopped to think carefully before deciding, so the missing word means careful thought before a decision."
    }
   },
   {
@@ -42315,15 +42996,107 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "something that makes progress slower or more difficult",
+     "synonyms": [
+      "obstacle",
+      "drawback",
+      "setback"
+     ],
+     "antonyms": [
+      "help",
+      "aid"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Deep snow was a hindrance to Napoleon's retreating army in the winter of 1812, slowing wagons and weakening horses that were already short of food.",
+     "form": "hindrance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "For early explorers crossing the Rocky Mountains, thick forests were a constant hindrance, forcing them to cut a path for their pack animals.",
+     "form": "hindrance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "For a hunting cheetah, a heavy coat would be a hindrance, because the extra heat could force it to stop after a short sprint.",
+     "form": "hindrance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers find that city lights are a hindrance, since glare from the ground makes faint stars harder to see.",
+     "form": "hindrance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the hero's long cloak is a hindrance during the chase, catching on every branch and slowing him down.",
+     "form": "hindrance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the courier's unfamiliarity with the local dialect proves a major hindrance, forcing him to spend hours translating simple directions at every crossroads.",
+     "form": "hindrance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Researchers on workplace productivity note that constant meetings can be a hindrance, since employees have little uninterrupted time for their real tasks.",
+     "form": "hindrance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists note that crowded housing can be a hindrance to students, who may lack a quiet place to study at home.",
+     "form": "hindrance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Drivers said the roadwork was a hindrance during rush hour, adding twenty minutes to a trip that normally took half an hour.",
+     "form": "hindrance",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "For small farmers, the lack of fast internet is a hindrance, because it makes it harder to check prices and weather reports.",
+     "form": "hindrance",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 448,
     "zipf": 3.01,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "hindrian (Old English)",
+     "meaning": "to hold back, harm"
+    }
+   ],
+   "context": {
+    "text": "The new hiker's heavy backpack was not a wall across her path, only a ______ that made every climb slower and more tiring, and she kept walking anyway.",
+    "options": [
+     "detour",
+     "shortcut",
+     "landmark",
+     "hindrance"
+    ],
+    "answer": 3,
+    "why": "The pack made the climb harder but did not stop her, so the missing word means something that slows progress."
    }
   },
   {
@@ -42336,15 +43109,124 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "an idea accepted as true without proof",
+     "synonyms": [
+      "assumption",
+      "supposition",
+      "belief"
+     ],
+     "antonyms": [
+      "fact",
+      "proof"
+     ]
+    },
+    {
+     "pos": "noun",
+     "def": "rude confidence in acting beyond one's rights or position",
+     "synonyms": [
+      "arrogance",
+      "audacity",
+      "nerve"
+     ],
+     "antonyms": [
+      "humility",
+      "modesty"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "For centuries, scholars shared the presumption that the Sun and planets circled the Earth, until Copernicus proposed a Sun-centered model in 1543.",
+     "form": "presumption",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many colonized peoples resented the presumption of European officials, who drew borders across Africa at the 1884 Berlin Conference without consulting a single African leader.",
+     "form": "presumption",
+     "sense": 1,
+     "field": "History"
+    },
+    {
+     "text": "Scientists must test their presumptions, because an idea that seems obvious, such as heavier objects always falling faster, can turn out to be wrong.",
+     "form": "presumptions",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Medical researchers once held the presumption that stomach ulcers came from stress, until Barry Marshall and Robin Warren showed that bacteria played a major role.",
+     "form": "presumption",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the maid's presumption shocks the guests when she corrects the duchess in front of the whole dinner table.",
+     "form": "presumption",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "In the detective story, the inspector warns his assistant that their presumption of guilt has blinded them to the one clue that does not fit.",
+     "form": "presumption",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists warn that the presumption that poor people are lazy ignores the many who work two jobs and still struggle to pay rent.",
+     "form": "presumption",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists say that visitors who give orders in a village without learning its customs show a presumption that local people often find offensive.",
+     "form": "presumption",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "A judge reminded the jury that the presumption of innocence applies to every defendant, no matter how serious the charge.",
+     "form": "presumption",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Critics called it presumption for the new manager to rewrite the department's rules on his first morning, before he had met a single employee.",
+     "form": "presumption",
+     "sense": 1,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 483,
     "zipf": 3.22,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "prae- (Latin)",
+     "meaning": "before"
+    },
+    {
+     "part": "sumere (Latin)",
+     "meaning": "to take"
+    }
+   ],
+   "context": {
+    "text": "Because she was always on time, her teacher's ______ was that the empty desk meant she was ill, but the truth was that her bus had broken down on the way to school.",
+    "options": [
+     "presumption",
+     "announcement",
+     "invitation",
+     "punishment"
+    ],
+    "answer": 0,
+    "why": "The teacher assumed illness without proof, so the missing word means an idea accepted as true without proof."
    }
   },
   {
@@ -42357,15 +43239,124 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "something that blocks someone from doing or achieving a thing",
+     "synonyms": [
+      "barrier",
+      "obstruction",
+      "block"
+     ],
+     "antonyms": [
+      "aid",
+      "advantage"
+     ]
+    },
+    {
+     "pos": "noun",
+     "def": "a difficulty that makes speaking clearly or smoothly harder",
+     "synonyms": [
+      "speech disorder",
+      "speech difficulty",
+      "speech problem"
+     ],
+     "antonyms": [
+      "fluency",
+      "clarity"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Poor roads were a major impediment to trade in medieval Europe, since merchants' wagons could move only a few miles a day in wet weather.",
+     "form": "impediment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Berlin Wall was an impediment to travel that kept most East Germans from leaving their country until it fell in 1989.",
+     "form": "impediment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Scientists in cold regions find that thick ice is an impediment to drilling, so they use heated tips to melt through it.",
+     "form": "impediment",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Speech-language therapists may help children with a speech impediment, such as a stutter, by teaching techniques that support smoother, more comfortable speech.",
+     "form": "impediment",
+     "sense": 1,
+     "field": "Science"
+    },
+    {
+     "text": "In the play, the only impediment to the lovers' marriage is a feud between their families, which no one remembers how to end.",
+     "form": "impediment",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the young king's speech impediment makes him dread public speeches, but he practices quietly until he can address the crowd.",
+     "form": "impediment",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that a lack of reliable transportation can be a serious impediment to employment, since workers who miss buses may lose their jobs.",
+     "form": "impediment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Education researchers note that lacking a high school diploma can be a formal impediment to entering some licensed trades, since certain certification exams require one.",
+     "form": "impediment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The city said that a shortage of building permits was the main impediment to constructing new housing, and it promised to speed up approvals.",
+     "form": "impediment",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Legal experts said the court order removed the last impediment to the merger, which both companies hoped to complete before the end of the year.",
+     "form": "impediment",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 597,
     "zipf": 3.05,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "impedire (Latin)",
+     "meaning": "to shackle the feet, hold back"
+    },
+    {
+     "part": "pes (Latin)",
+     "meaning": "foot"
+    }
+   ],
+   "context": {
+    "text": "The delivery truck could not cross the bridge, and until crews cleared the fallen tree from the road, the tree remained a serious ______ to every driver heading into town.",
+    "options": [
+     "warning",
+     "impediment",
+     "invitation",
+     "alternative"
+    ],
+    "answer": 1,
+    "why": "The tree blocked the road and stopped the trucks, so the missing word means something that blocks an action."
    }
   },
   {
