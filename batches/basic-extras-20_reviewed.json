@@ -1,0 +1,431 @@
+[
+ {
+  "id": "palpable",
+  "senses": [
+   {
+    "synonyms": [
+     "evident",
+     "manifest",
+     "perceptible"
+    ],
+    "antonyms": [
+     "imperceptible",
+     "undetectable"
+    ]
+   },
+   {
+    "synonyms": [
+     "tangible",
+     "touchable",
+     "concrete"
+    ],
+    "antonyms": [
+     "intangible",
+     "ethereal"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "palpare (Latin)",
+    "meaning": "to touch gently"
+   }
+  ],
+  "context": {
+   "text": "A ______ tension filled the courtroom as the jury returned, and everyone in the gallery sat motionless, afraid even to cough.",
+   "options": [
+    "gradual",
+    "palpable",
+    "familiar",
+    "brief"
+   ],
+   "answer": 1,
+   "why": "Tension so strong that people freeze is almost physically felt."
+  }
+ },
+ {
+  "id": "dissolve",
+  "senses": [
+   {
+    "synonyms": [
+     "liquefy",
+     "disperse",
+     "diffuse"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "disband",
+     "terminate",
+     "discontinue"
+    ],
+    "antonyms": [
+     "establish",
+     "found",
+     "form"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "dis- (Latin)",
+    "meaning": "apart"
+   },
+   {
+    "part": "solvere (Latin)",
+    "meaning": "to loosen, to release"
+   }
+  ],
+  "context": {
+   "text": "After the scandal, the board voted to ______ the committee, and its members returned to their regular jobs.",
+   "options": [
+    "reorganize",
+    "investigate",
+    "expand",
+    "dissolve"
+   ],
+   "answer": 3,
+   "why": "Members going back to their jobs shows the committee was officially ended."
+  }
+ },
+ {
+  "id": "uneventful",
+  "senses": [
+   {
+    "synonyms": [
+     "dull",
+     "routine",
+     "ordinary"
+    ],
+    "antonyms": [
+     "eventful",
+     "memorable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "un- (Old English)",
+    "meaning": "not"
+   },
+   {
+    "part": "eventus (Latin)",
+    "meaning": "outcome, occurrence"
+   }
+  ],
+  "context": {
+   "text": "The long train ride was ______, with nothing to see but flat fields and no delays or surprises from the first mile to the last.",
+   "options": [
+    "uneventful",
+    "exhausting",
+    "crowded",
+    "expensive"
+   ],
+   "answer": 0,
+   "why": "No surprises from start to finish means nothing unusual happened."
+  }
+ },
+ {
+  "id": "habitable",
+  "senses": [
+   {
+    "synonyms": [
+     "livable",
+     "suitable"
+    ],
+    "antonyms": [
+     "uninhabitable",
+     "unlivable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "habitare (Latin)",
+    "meaning": "to live in, to dwell"
+   },
+   {
+    "part": "habere (Latin)",
+    "meaning": "to have, to hold"
+   }
+  ],
+  "context": {
+   "text": "After the storm, the engineers inspected the old farmhouse and declared that it was still ______, since the roof, walls, and plumbing were intact.",
+   "options": [
+    "ancient",
+    "spacious",
+    "habitable",
+    "valuable"
+   ],
+   "answer": 2,
+   "why": "An intact roof, walls and plumbing make a house fit to live in."
+  }
+ },
+ {
+  "id": "unscrupulous",
+  "senses": [
+   {
+    "synonyms": [
+     "dishonest",
+     "unethical",
+     "unprincipled"
+    ],
+    "antonyms": [
+     "honest",
+     "principled",
+     "upright"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "un- (Old English)",
+    "meaning": "not"
+   },
+   {
+    "part": "scrupulus (Latin)",
+    "meaning": "small sharp stone, uneasiness"
+   }
+  ],
+  "context": {
+   "text": "The ______ dealer sold cars with hidden damage and rolled back their odometers, knowing the buyers would never discover the truth.",
+   "options": [
+    "unscrupulous",
+    "ambitious",
+    "cautious",
+    "retired"
+   ],
+   "answer": 0,
+   "why": "Cheating buyers knowingly is dishonest and unfair."
+  }
+ },
+ {
+  "id": "circumstantial",
+  "senses": [
+   {
+    "synonyms": [
+     "indirect",
+     "inferential",
+     "implicit"
+    ],
+    "antonyms": [
+     "direct",
+     "conclusive"
+    ]
+   },
+   {
+    "synonyms": [
+     "detailed",
+     "elaborate",
+     "specific"
+    ],
+    "antonyms": [
+     "vague",
+     "sketchy",
+     "general"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "circumstantia (Latin)",
+    "meaning": "surrounding condition"
+   },
+   {
+    "part": "stare (Latin)",
+    "meaning": "to stand"
+   }
+  ],
+  "context": {
+   "text": "The prosecutor admitted that her case rested on ______ evidence, such as a muddy boot print near the scene, rather than on a witness or a confession.",
+   "options": [
+    "confidential",
+    "fabricated",
+    "circumstantial",
+    "written"
+   ],
+   "answer": 2,
+   "why": "A boot print suggests guilt without directly proving it."
+  }
+ },
+ {
+  "id": "treacherous",
+  "senses": [
+   {
+    "synonyms": [
+     "hazardous",
+     "risky",
+     "unsafe"
+    ],
+    "antonyms": [
+     "safe",
+     "harmless",
+     "secure"
+    ]
+   },
+   {
+    "synonyms": [
+     "disloyal",
+     "traitorous",
+     "faithless"
+    ],
+    "antonyms": [
+     "loyal",
+     "faithful",
+     "trustworthy"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "trichier (Old French)",
+    "meaning": "to cheat, to deceive"
+   }
+  ],
+  "context": {
+   "text": "Heavy rain turned the mountain road into a ______ strip of mud, and several drivers slid toward the cliff edge before the road was closed.",
+   "options": [
+    "congested",
+    "secluded",
+    "popular",
+    "treacherous"
+   ],
+   "answer": 3,
+   "why": "Sliding toward a cliff shows a road that is dangerous and unpredictable."
+  }
+ },
+ {
+  "id": "annihilate",
+  "senses": [
+   {
+    "synonyms": [
+     "obliterate",
+     "destroy",
+     "eradicate"
+    ],
+    "antonyms": [
+     "preserve",
+     "protect",
+     "spare"
+    ]
+   },
+   {
+    "synonyms": [
+     "crush",
+     "trounce",
+     "vanquish"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "ad- (Latin)",
+    "meaning": "to"
+   },
+   {
+    "part": "nihil (Latin)",
+    "meaning": "nothing"
+   }
+  ],
+  "context": {
+   "text": "The home team was expected to ______ its weaker rival by a wide margin, and fans were stunned when the game ended in a narrow one-point loss.",
+   "options": [
+    "underestimate",
+    "annihilate",
+    "imitate",
+    "recruit"
+   ],
+   "answer": 1,
+   "why": "A narrow loss was shocking only because a total victory was expected."
+  }
+ },
+ {
+  "id": "submissive",
+  "senses": [
+   {
+    "synonyms": [
+     "obedient",
+     "compliant",
+     "docile"
+    ],
+    "antonyms": [
+     "defiant",
+     "rebellious",
+     "resistant"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "sub- (Latin)",
+    "meaning": "under"
+   },
+   {
+    "part": "mittere (Latin)",
+    "meaning": "to send"
+   }
+  ],
+  "context": {
+   "text": "Unlike the aggressive older dog, the puppy was ______, rolling onto its back whenever a larger dog approached and never once growling.",
+   "options": [
+    "submissive",
+    "territorial",
+    "independent",
+    "protective"
+   ],
+   "answer": 0,
+   "why": "Rolling over and never growling shows yielding without resistance."
+  }
+ },
+ {
+  "id": "sensible",
+  "senses": [
+   {
+    "synonyms": [
+     "practical",
+     "prudent",
+     "rational"
+    ],
+    "antonyms": [
+     "foolish",
+     "irrational",
+     "impractical"
+    ]
+   },
+   {
+    "synonyms": [
+     "aware",
+     "conscious",
+     "mindful"
+    ],
+    "antonyms": [
+     "unaware",
+     "ignorant"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "sensibilis (Latin)",
+    "meaning": "capable of feeling"
+   },
+   {
+    "part": "sentire (Latin)",
+    "meaning": "to feel, to perceive"
+   }
+  ],
+  "context": {
+   "text": "Wearing sturdy boots and carrying extra water on a long desert hike was the ______ choice, and the group was glad of it by midday.",
+   "options": [
+    "costly",
+    "popular",
+    "sensible",
+    "unusual"
+   ],
+   "answer": 2,
+   "why": "Preparing for the desert shows good practical judgment."
+  }
+ }
+]

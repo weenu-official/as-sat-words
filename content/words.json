@@ -22860,11 +22860,29 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "so intense it can almost be felt; obvious"
+     "def": "so intense it can almost be felt; obvious",
+     "synonyms": [
+      "evident",
+      "manifest",
+      "perceptible"
+     ],
+     "antonyms": [
+      "imperceptible",
+      "undetectable"
+     ]
     },
     {
      "pos": "adj",
-     "def": "able to be touched or felt"
+     "def": "able to be touched or felt",
+     "synonyms": [
+      "tangible",
+      "touchable",
+      "concrete"
+     ],
+     "antonyms": [
+      "intangible",
+      "ethereal"
+     ]
     }
    ],
    "examples": [
@@ -22937,6 +22955,23 @@
     "zipf": 3.19,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "palpare (Latin)",
+     "meaning": "to touch gently"
+    }
+   ],
+   "context": {
+    "text": "A ______ tension filled the courtroom as the jury returned, and everyone in the gallery sat motionless, afraid even to cough.",
+    "options": [
+     "gradual",
+     "palpable",
+     "familiar",
+     "brief"
+    ],
+    "answer": 1,
+    "why": "Tension so strong that people freeze is almost physically felt."
    }
   },
   {
@@ -22952,11 +22987,27 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to mix completely into a liquid"
+     "def": "to mix completely into a liquid",
+     "synonyms": [
+      "liquefy",
+      "disperse",
+      "diffuse"
+     ],
+     "antonyms": []
     },
     {
      "pos": "verb",
-     "def": "to officially end an organization or agreement"
+     "def": "to officially end an organization or agreement",
+     "synonyms": [
+      "disband",
+      "terminate",
+      "discontinue"
+     ],
+     "antonyms": [
+      "establish",
+      "found",
+      "form"
+     ]
     }
    ],
    "examples": [
@@ -23029,6 +23080,27 @@
     "zipf": 3.49,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "dis- (Latin)",
+     "meaning": "apart"
+    },
+    {
+     "part": "solvere (Latin)",
+     "meaning": "to loosen, to release"
+    }
+   ],
+   "context": {
+    "text": "After the scandal, the board voted to ______ the committee, and its members returned to their regular jobs.",
+    "options": [
+     "reorganize",
+     "investigate",
+     "expand",
+     "dissolve"
+    ],
+    "answer": 3,
+    "why": "Members going back to their jobs shows the committee was officially ended."
    }
   },
   {
@@ -23044,7 +23116,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "without anything interesting or unusual happening"
+     "def": "without anything interesting or unusual happening",
+     "synonyms": [
+      "dull",
+      "routine",
+      "ordinary"
+     ],
+     "antonyms": [
+      "eventful",
+      "memorable"
+     ]
     }
    ],
    "examples": [
@@ -23117,6 +23198,27 @@
     "zipf": 2.91,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "eventus (Latin)",
+     "meaning": "outcome, occurrence"
+    }
+   ],
+   "context": {
+    "text": "The long train ride was ______, with nothing to see but flat fields and no delays or surprises from the first mile to the last.",
+    "options": [
+     "uneventful",
+     "exhausting",
+     "crowded",
+     "expensive"
+    ],
+    "answer": 0,
+    "why": "No surprises from start to finish means nothing unusual happened."
    }
   },
   {
@@ -23132,7 +23234,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "suitable for living in"
+     "def": "suitable for living in",
+     "synonyms": [
+      "livable",
+      "suitable"
+     ],
+     "antonyms": [
+      "uninhabitable",
+      "unlivable"
+     ]
     }
    ],
    "examples": [
@@ -23205,6 +23315,27 @@
     "zipf": 3.13,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "habitare (Latin)",
+     "meaning": "to live in, to dwell"
+    },
+    {
+     "part": "habere (Latin)",
+     "meaning": "to have, to hold"
+    }
+   ],
+   "context": {
+    "text": "After the storm, the engineers inspected the old farmhouse and declared that it was still ______, since the roof, walls, and plumbing were intact.",
+    "options": [
+     "ancient",
+     "spacious",
+     "habitable",
+     "valuable"
+    ],
+    "answer": 2,
+    "why": "An intact roof, walls and plumbing make a house fit to live in."
    }
   },
   {
@@ -23220,7 +23351,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "willing to act dishonestly or unfairly to get what one wants"
+     "def": "willing to act dishonestly or unfairly to get what one wants",
+     "synonyms": [
+      "dishonest",
+      "unethical",
+      "unprincipled"
+     ],
+     "antonyms": [
+      "honest",
+      "principled",
+      "upright"
+     ]
     }
    ],
    "examples": [
@@ -23293,6 +23434,27 @@
     "zipf": 3.07,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "scrupulus (Latin)",
+     "meaning": "small sharp stone, uneasiness"
+    }
+   ],
+   "context": {
+    "text": "The ______ dealer sold cars with hidden damage and rolled back their odometers, knowing the buyers would never discover the truth.",
+    "options": [
+     "unscrupulous",
+     "ambitious",
+     "cautious",
+     "retired"
+    ],
+    "answer": 0,
+    "why": "Cheating buyers knowingly is dishonest and unfair."
    }
   },
   {
@@ -23308,11 +23470,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "(of evidence) suggesting something without directly proving it"
+     "def": "(of evidence) suggesting something without directly proving it",
+     "synonyms": [
+      "indirect",
+      "inferential",
+      "implicit"
+     ],
+     "antonyms": [
+      "direct",
+      "conclusive"
+     ]
     },
     {
      "pos": "adj",
-     "def": "giving many specific details"
+     "def": "giving many specific details",
+     "synonyms": [
+      "detailed",
+      "elaborate",
+      "specific"
+     ],
+     "antonyms": [
+      "vague",
+      "sketchy",
+      "general"
+     ]
     }
    ],
    "examples": [
@@ -23385,6 +23566,27 @@
     "zipf": 3.14,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "circumstantia (Latin)",
+     "meaning": "surrounding condition"
+    },
+    {
+     "part": "stare (Latin)",
+     "meaning": "to stand"
+    }
+   ],
+   "context": {
+    "text": "The prosecutor admitted that her case rested on ______ evidence, such as a muddy boot print near the scene, rather than on a witness or a confession.",
+    "options": [
+     "confidential",
+     "fabricated",
+     "circumstantial",
+     "written"
+    ],
+    "answer": 2,
+    "why": "A boot print suggests guilt without directly proving it."
    }
   },
   {
@@ -23400,11 +23602,31 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "dangerous and unpredictable"
+     "def": "dangerous and unpredictable",
+     "synonyms": [
+      "hazardous",
+      "risky",
+      "unsafe"
+     ],
+     "antonyms": [
+      "safe",
+      "harmless",
+      "secure"
+     ]
     },
     {
      "pos": "adj",
-     "def": "likely to betray trust"
+     "def": "likely to betray trust",
+     "synonyms": [
+      "disloyal",
+      "traitorous",
+      "faithless"
+     ],
+     "antonyms": [
+      "loyal",
+      "faithful",
+      "trustworthy"
+     ]
     }
    ],
    "examples": [
@@ -23477,6 +23699,23 @@
     "zipf": 3.32,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "trichier (Old French)",
+     "meaning": "to cheat, to deceive"
+    }
+   ],
+   "context": {
+    "text": "Heavy rain turned the mountain road into a ______ strip of mud, and several drivers slid toward the cliff edge before the road was closed.",
+    "options": [
+     "congested",
+     "secluded",
+     "popular",
+     "treacherous"
+    ],
+    "answer": 3,
+    "why": "Sliding toward a cliff shows a road that is dangerous and unpredictable."
    }
   },
   {
@@ -23492,11 +23731,27 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to destroy completely"
+     "def": "to destroy completely",
+     "synonyms": [
+      "obliterate",
+      "destroy",
+      "eradicate"
+     ],
+     "antonyms": [
+      "preserve",
+      "protect",
+      "spare"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to defeat completely"
+     "def": "to defeat completely",
+     "synonyms": [
+      "crush",
+      "trounce",
+      "vanquish"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -23569,6 +23824,27 @@
     "zipf": 2.88,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ad- (Latin)",
+     "meaning": "to"
+    },
+    {
+     "part": "nihil (Latin)",
+     "meaning": "nothing"
+    }
+   ],
+   "context": {
+    "text": "The home team was expected to ______ its weaker rival by a wide margin, and fans were stunned when the game ended in a narrow one-point loss.",
+    "options": [
+     "underestimate",
+     "annihilate",
+     "imitate",
+     "recruit"
+    ],
+    "answer": 1,
+    "why": "A narrow loss was shocking only because a total victory was expected."
    }
   },
   {
@@ -23584,7 +23860,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "willing to obey others without resistance"
+     "def": "willing to obey others without resistance",
+     "synonyms": [
+      "obedient",
+      "compliant",
+      "docile"
+     ],
+     "antonyms": [
+      "defiant",
+      "rebellious",
+      "resistant"
+     ]
     }
    ],
    "examples": [
@@ -23657,6 +23943,27 @@
     "zipf": 3.25,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "sub- (Latin)",
+     "meaning": "under"
+    },
+    {
+     "part": "mittere (Latin)",
+     "meaning": "to send"
+    }
+   ],
+   "context": {
+    "text": "Unlike the aggressive older dog, the puppy was ______, rolling onto its back whenever a larger dog approached and never once growling.",
+    "options": [
+     "submissive",
+     "territorial",
+     "independent",
+     "protective"
+    ],
+    "answer": 0,
+    "why": "Rolling over and never growling shows yielding without resistance."
    }
   },
   {
@@ -23672,11 +23979,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "showing good judgment; practical"
+     "def": "showing good judgment; practical",
+     "synonyms": [
+      "practical",
+      "prudent",
+      "rational"
+     ],
+     "antonyms": [
+      "foolish",
+      "irrational",
+      "impractical"
+     ]
     },
     {
      "pos": "adj",
-     "def": "(formal) aware of something"
+     "def": "(formal) aware of something",
+     "synonyms": [
+      "aware",
+      "conscious",
+      "mindful"
+     ],
+     "antonyms": [
+      "unaware",
+      "ignorant"
+     ]
     }
    ],
    "examples": [
@@ -23749,6 +24075,27 @@
     "zipf": 3.98,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "sensibilis (Latin)",
+     "meaning": "capable of feeling"
+    },
+    {
+     "part": "sentire (Latin)",
+     "meaning": "to feel, to perceive"
+    }
+   ],
+   "context": {
+    "text": "Wearing sturdy boots and carrying extra water on a long desert hike was the ______ choice, and the group was glad of it by midday.",
+    "options": [
+     "costly",
+     "popular",
+     "sensible",
+     "unusual"
+    ],
+    "answer": 2,
+    "why": "Preparing for the desert shows good practical judgment."
    }
   },
   {
