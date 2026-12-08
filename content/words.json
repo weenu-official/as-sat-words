@@ -57568,15 +57568,125 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "covering a large area or wide in range",
+     "synonyms": [
+      "spacious",
+      "sweeping",
+      "broad"
+     ],
+     "antonyms": [
+      "narrow",
+      "cramped",
+      "limited"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "warm, open, and happy to talk freely",
+     "synonyms": [
+      "outgoing",
+      "talkative",
+      "genial"
+     ],
+     "antonyms": [
+      "reserved",
+      "withdrawn"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Great Plains once offered settlers an expansive landscape of grass, where wagons could travel for many days before reaching a town.",
+     "form": "expansive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Mongol Empire of the thirteenth century became the largest contiguous land empire in history, and its expansive territory stretched from Eastern Europe across Asia toward the Pacific.",
+     "form": "expansive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Amazon rainforest covers an expansive area of South America, and its trees release huge amounts of water vapor that help form rain clouds across the region.",
+     "form": "expansive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers use telescopes to survey the expansive stretches of nearly empty space between galaxies, where matter is spread so thinly that a cubic meter may hold only a few atoms.",
+     "form": "expansive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the expansive old captain greets every guest with a booming laugh, fills their glasses twice, and tells sea stories until long after midnight.",
+     "form": "expansive",
+     "sense": 1,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the explorers climb a hill and see an expansive valley below, with rivers shining like silver threads across fields that stretch to the horizon.",
+     "form": "expansive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "People who feel relaxed and trusted often become expansive in conversation, sharing stories and opinions they might hide from strangers.",
+     "form": "expansive",
+     "sense": 1,
+     "field": "Social science"
+    },
+    {
+     "text": "A teacher who takes an expansive view of learning may include music, sports, and community projects in the curriculum rather than limiting lessons to reading and math.",
+     "form": "expansive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "City planners proposed an expansive network of bike lanes that would link neighborhoods, schools, and parks, so that families could travel across town without using a car.",
+     "form": "expansive",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "In a relaxed interview, the retired astronaut grew expansive, describing her training, her fears, and her first view of Earth from orbit in remarkable detail.",
+     "form": "expansive",
+     "sense": 1,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 718,
     "zipf": 3.38,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ex- (Latin)",
+     "meaning": "out"
+    },
+    {
+     "part": "pandere (Latin)",
+     "meaning": "to spread out"
+    }
+   ],
+   "context": {
+    "text": "From the mountaintop, the hikers looked out over ______ plains that stretched flat to the horizon, with no buildings, roads, or trees to interrupt the view.",
+    "options": [
+     "rolling",
+     "crowded",
+     "expansive",
+     "shaded"
+    ],
+    "answer": 2,
+    "why": "The plains stretched flat to the horizon, so the missing word means covering a large area."
    }
   },
   {
@@ -57589,15 +57699,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "calm and willing to accept control or instruction",
+     "synonyms": [
+      "obedient",
+      "tame",
+      "meek"
+     ],
+     "antonyms": [
+      "unruly",
+      "defiant",
+      "stubborn"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Spanish colonial authorities in the Americas often hoped that forced laborers would remain docile, but repeated revolts showed that the workers resisted harsh treatment whenever they could.",
+     "form": "docile",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Domestication of cattle in ancient times favored animals that were docile enough to stay near people, so early herders gradually kept the calmer animals for breeding.",
+     "form": "docile",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Laboratory rats handled gently from an early age often become more docile, making routine procedures less stressful for both the animals and researchers.",
+     "form": "docile",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A docile horse is easier for a veterinarian to examine because it remains calm while its legs, teeth, and heartbeat are checked.",
+     "form": "docile",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the docile servant follows every order without a word, but the cook suspects that behind his silence he is quietly planning to escape.",
+     "form": "docile",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the docile giant lets the village children climb on his shoulders and never raises his voice, even when they tug at his beard.",
+     "form": "docile",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In a strict classroom, students may appear docile because they fear punishment, yet their quiet behavior does not always mean that they understand or agree with the lesson.",
+     "form": "docile",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Some critics of authoritarian governments argue that fearful citizens become docile, avoiding protest because speaking out can lead to arrest, even when they privately disagree with leaders.",
+     "form": "docile",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Customers who once seemed docile may become outspoken when a company ignores complaints, sharing their experiences online and organizing boycotts.",
+     "form": "docile",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Analysts noted that shareholders remained surprisingly docile during the annual meeting, declining to challenge the board despite steep quarterly losses.",
+     "form": "docile",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 721,
     "zipf": 2.93,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "docilis (Latin)",
+     "meaning": "easily taught"
+    },
+    {
+     "part": "docere (Latin)",
+     "meaning": "to teach"
+    }
+   ],
+   "context": {
+    "text": "Everyone expected the large dog to bark and pull at its leash, but it was surprisingly ______ and walked beside the children without any fuss, even when strangers approached it.",
+    "options": [
+     "suspicious",
+     "playful",
+     "alert",
+     "docile"
+    ],
+    "answer": 3,
+    "why": "The dog stayed calm and followed along, so the missing word means calm and easy to control."
    }
   },
   {
@@ -57610,15 +57817,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "suggesting that something bad or dangerous will happen soon",
+     "synonyms": [
+      "threatening",
+      "menacing",
+      "foreboding"
+     ],
+     "antonyms": [
+      "promising",
+      "reassuring",
+      "auspicious"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Before the attack on Pearl Harbor in 1941, worsening relations between Japan and the United States created an ominous atmosphere as diplomatic negotiations continued.",
+     "form": "ominous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1912, wireless operators aboard the Titanic received ominous ice warnings from nearby ships hours before the liner struck an iceberg.",
+     "form": "ominous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Storm watchers regard a rotating wall cloud as ominous because it can accompany a developing tornado, although not every rotating wall cloud produces one.",
+     "form": "ominous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Doctors treat a sudden drop in a patient's blood pressure as an ominous sign, since it can mean that the body is not sending enough blood to vital organs.",
+     "form": "ominous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the ominous silence in the forest warns the travelers that something is wrong, and even the horses refuse to walk farther along the dark path.",
+     "form": "ominous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the ominous knock at midnight makes the family freeze, and the father slowly reaches for a candle as the knocking grows louder.",
+     "form": "ominous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "A rapid rise in unemployment can be an ominous sign for a community, as households may reduce spending and local businesses may struggle.",
+     "form": "ominous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A sudden increase in threats between rival groups can create an ominous atmosphere in a neighborhood, making residents fear that violence may follow.",
+     "form": "ominous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Cybersecurity experts say a surge in attacks on water systems would be an ominous sign, since failures could disrupt drinking water and public health.",
+     "form": "ominous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "A sharp fall in shipping orders can be an ominous signal for manufacturers, suggesting that demand may weaken and production could slow.",
+     "form": "ominous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 724,
     "zipf": 3.4,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "omen (Latin)",
+     "meaning": "a sign of the future"
+    },
+    {
+     "part": "-osus (Latin)",
+     "meaning": "full of"
+    }
+   ],
+   "context": {
+    "text": "Despite the clear morning forecast, the captain eyed the ______ wall of black clouds on the horizon and ordered the crew to turn back to port before the wind rose.",
+    "options": [
+     "fleeting",
+     "ominous",
+     "placid",
+     "scattered"
+    ],
+    "answer": 1,
+    "why": "The thunder warned of a coming storm, so the missing word means suggesting danger ahead."
    }
   },
   {
@@ -57631,15 +57935,107 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "be the strongest or most common part of something",
+     "synonyms": [
+      "prevail",
+      "dominate"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "In the early United States, rural communities predominated, and most Americans lived in farming areas rather than in growing industrial cities.",
+     "form": "predominated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In medieval Europe, the Latin language predominated in churches and universities, so scholars from different countries could read the same books even when they spoke different native languages.",
+     "form": "predominated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In Earth's atmosphere, nitrogen predominates, making up about 78 percent of the air by volume, while oxygen accounts for about 21 percent.",
+     "form": "predominates",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In a healthy grassland, a few hardy grass species may predominate, forming thick cover that limits sunlight for smaller plants growing near the ground.",
+     "form": "predominate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, gloom seems to predominate in the old mansion, where heavy curtains block the sun and every conversation drifts toward sorrow.",
+     "form": "predominate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fable, greed predominates among the king's advisers, who each hope to win a larger share of the treasure.",
+     "form": "predominates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In some rural communities, older residents predominate because younger adults move to cities for education and employment opportunities.",
+     "form": "predominate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "In some occupations, one gender may predominate, prompting researchers to examine how access to training, workplace expectations, and hiring practices shape career choices.",
+     "form": "predominate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Online shopping may predominate in some product categories, changing how local stores compete for customers and manage their inventory.",
+     "form": "predominate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Apartment buildings often predominate in dense city centers, while detached houses are more common in lower-density neighborhoods farther from downtown.",
+     "form": "predominate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 728,
     "zipf": 2.59,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "prae- (Latin)",
+     "meaning": "before, over"
+    },
+    {
+     "part": "dominari (Latin)",
+     "meaning": "to rule"
+    }
+   ],
+   "context": {
+    "text": "Among the trees covering the hillside above the town, pines ______, while oak and maple appear only occasionally near the creek at the bottom of the valley.",
+    "options": [
+     "cluster",
+     "predominate",
+     "vanish",
+     "wander"
+    ],
+    "answer": 1,
+    "why": "Pines are the most common tree and other trees are rare, so the missing word means be the most common."
    }
   },
   {
@@ -57652,15 +58048,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "causing harm or damage to health or interests",
+     "synonyms": [
+      "harmful",
+      "damaging",
+      "detrimental"
+     ],
+     "antonyms": [
+      "beneficial",
+      "harmless",
+      "helpful"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the Industrial Revolution, factory work could be injurious to health, since workers breathed dust and smoke for long hours in poorly ventilated buildings.",
+     "form": "injurious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Radium dial painters in the 1920s did not realize that the radioactive material was injurious, so many licked their brushes to make fine points and later suffered serious illness.",
+     "form": "injurious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ultraviolet light from the sun can be injurious to unprotected skin, because repeated burns damage cells and raise the long-term risk of skin cancer.",
+     "form": "injurious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Some cleaning products contain chemicals that are injurious if swallowed, which is why safety labels warn users to keep them away from children.",
+     "form": "injurious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the injurious rumor spreads through the village and ruins the baker's good name, even though no one can say who first told the lie.",
+     "form": "injurious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the injurious advice of a jealous friend persuades the young farmer to sell his land cheaply, leaving him unable to support his family.",
+     "form": "injurious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Industrial pollution can be injurious to fishing communities, because contaminated rivers reduce fish catches and force families to look for other ways to earn a living.",
+     "form": "injurious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Repeated public humiliation can be injurious to a student's confidence, making it harder to participate in class or form friendships.",
+     "form": "injurious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Smoking is injurious to nearly every organ in the body, and public-health campaigns emphasize the serious risks associated with long-term tobacco use.",
+     "form": "injurious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "False online reviews can be injurious to a small business, discouraging potential customers who mistake fabricated complaints for reliable accounts of poor service.",
+     "form": "injurious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 729,
     "zipf": 2.58,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "injuriosus (Latin)",
+     "meaning": "harmful, unjust"
+    },
+    {
+     "part": "in- + jus (Latin)",
+     "meaning": "not + right, law"
+    }
+   ],
+   "context": {
+    "text": "The doctor warned that staying in the sun for hours without protection could be ______ to the child's delicate skin, and she advised the family to use shade and sunscreen.",
+    "options": [
+     "sensitive",
+     "essential",
+     "injurious",
+     "irrelevant"
+    ],
+    "answer": 2,
+    "why": "Long sun exposure damages delicate skin, so the missing word means harmful."
    }
   },
   {
@@ -57673,15 +58166,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "lasting so long that it seems endless and tiresome",
+     "synonyms": [
+      "endless",
+      "unending",
+      "prolonged"
+     ],
+     "antonyms": [
+      "brief",
+      "fleeting",
+      "short"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Hundred Years' War, which lasted from 1337 to 1453, felt interminable to the French and English families whose lives were repeatedly disrupted by raids and taxes.",
+     "form": "interminable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "For soldiers in the trenches of World War I, the waiting between attacks could feel interminable, as days of cold, mud, and boredom passed with little change.",
+     "form": "interminable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Polar winters feel interminable to researchers at remote stations, where the sun stays below the horizon for weeks or months and the long darkness strains sleep and mood.",
+     "form": "interminable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "During a slow chemical reaction, a student watching the beaker may find the wait interminable, even though the reaction needs only a few hours to finish.",
+     "form": "interminable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the interminable sermon drones on until the children in the back pew fall asleep and the candles burn low.",
+     "form": "interminable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the interminable train ride across the snowy plain makes the restless boy count every pole beside the track until night finally falls.",
+     "form": "interminable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Waiting in long lines at a crowded government office can feel interminable, and people usually find uncertain waits more frustrating than waits with a clear estimate.",
+     "form": "interminable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Students who dislike a subject often describe the class as interminable, because boredom stretches each minute and makes the clock seem to move more slowly.",
+     "form": "interminable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Passengers stranded at the airport faced an interminable delay after storms closed the runways, and many slept on the floor while airlines searched for new flights.",
+     "form": "interminable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Some viewers complained that the movie's interminable final scene dragged on for nearly an hour and repeated the same ideas without moving the story forward.",
+     "form": "interminable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 731,
     "zipf": 2.58,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "terminare (Latin)",
+     "meaning": "to end, to limit"
+    }
+   ],
+   "context": {
+    "text": "The meeting was so long and repetitive that the weary employees began to call it ______, and several of them quietly checked their watches every few minutes.",
+    "options": [
+     "informal",
+     "interminable",
+     "contentious",
+     "confidential"
+    ],
+    "answer": 1,
+    "why": "The meeting seemed to go on forever, so the missing word means endless and tiresome."
    }
   },
   {
@@ -57694,15 +58284,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "not harmful, offensive, or likely to cause trouble",
+     "synonyms": [
+      "harmless",
+      "inoffensive",
+      "benign"
+     ],
+     "antonyms": [
+      "harmful",
+      "offensive",
+      "toxic"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Ems telegram of 1870 described a polite meeting between the Prussian king and a French ambassador, but Bismarck edited the innocuous report to sound insulting, helping push France toward war.",
+     "form": "innocuous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Spies in World War II sometimes hid messages inside innocuous letters about family news or the weather, hoping that censors would not notice the secret code.",
+     "form": "innocuous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many bacteria living on human skin are innocuous, and some even help protect the body by crowding out harmful germs.",
+     "form": "innocuous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The museum conservator confirmed that the diluted cleaning solution was innocuous, since tests showed it would not damage the stone or leave harmful residues.",
+     "form": "innocuous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the innocuous comment about the weather seems harmless to the guests, but the detective notices that it was a signal to the thief.",
+     "form": "innocuous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old man's innocuous hobby of feeding pigeons wins the neighbors' trust, which later makes his sudden disappearance from the street seem all the more puzzling.",
+     "form": "innocuous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Some jokes seem innocuous to the speaker, yet listeners from another background may hear an insult, which shows that harm depends on shared understanding as well as intent.",
+     "form": "innocuous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Ordinary habits such as checking a phone during dinner seem innocuous to many people, but they can make companions feel ignored when repeated again and again.",
+     "form": "innocuous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A seemingly innocuous email attachment can carry hidden malware, so security experts advise workers to confirm the sender before opening any unexpected file.",
+     "form": "innocuous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Officials described the new software update as innocuous, but users reported that it had changed their privacy settings without asking for permission first.",
+     "form": "innocuous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 735,
     "zipf": 3.06,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "nocere (Latin)",
+     "meaning": "to harm"
+    }
+   ],
+   "context": {
+    "text": "The note looked ______ at first, only a friendly reminder about the picnic, but the detective later realized that the dates it mentioned matched the thefts perfectly.",
+    "options": [
+     "anonymous",
+     "urgent",
+     "sentimental",
+     "innocuous"
+    ],
+    "answer": 3,
+    "why": "The note seemed to be a harmless reminder, so the missing word means harmless."
    }
   },
   {
@@ -57715,15 +58402,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "impossible to tell apart from something else",
+     "synonyms": [
+      "identical",
+      "alike",
+      "indiscernible"
+     ],
+     "antonyms": [
+      "distinct",
+      "different",
+      "discernible"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "At the Battle of Gettysburg, smoke from thousands of rifles and cannons often made troops indistinguishable from a distance, increasing the risk of confusion among units.",
+     "form": "indistinguishable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Early printing presses produced pages in the same typeface, so books printed in one workshop could look indistinguishable, unlike hand-copied manuscripts where each scribe's handwriting was distinctive.",
+     "form": "indistinguishable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Identical twins have nearly identical DNA, so standard genetic tests often find them indistinguishable, although environmental factors can still lead to differences in their health.",
+     "form": "indistinguishable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Under a basic microscope, the cells from two related plant species may look indistinguishable, so scientists often compare their DNA to tell the species apart.",
+     "form": "indistinguishable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the twin brothers are so indistinguishable that even their grandmother mixes up their names, and they enjoy swapping places during family dinners.",
+     "form": "indistinguishable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the soldiers' gray uniforms make them indistinguishable in the fog, and the lost scout cannot tell which group is friendly.",
+     "form": "indistinguishable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "When a company uses the same uniform and script for every employee, customers may find the workers indistinguishable, which can improve consistency but reduce personal connection.",
+     "form": "indistinguishable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "In large crowds, strangers can seem indistinguishable to one another, and this feeling of anonymity may make some people act less carefully than they would alone.",
+     "form": "indistinguishable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Some AI image tools can produce pictures that look indistinguishable from real photographs, so news organizations check where an image came from before publishing it.",
+     "form": "indistinguishable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Some counterfeit banknotes are nearly indistinguishable from genuine money at a glance, which is why banks check features such as watermarks, security threads, and ultraviolet markings.",
+     "form": "indistinguishable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 740,
     "zipf": 3.16,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "distinguere (Latin)",
+     "meaning": "to separate, to mark off"
+    }
+   ],
+   "context": {
+    "text": "The two paintings were so alike that, even after an hour of close study, the experts declared them ______, and no visitor could tell which one was the original.",
+    "options": [
+     "indistinguishable",
+     "authentic",
+     "complementary",
+     "unrelated"
+    ],
+    "answer": 0,
+    "why": "No one could tell the paintings apart, so the missing word means impossible to tell apart."
    }
   },
   {
@@ -57736,15 +58520,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "wise and careful in speech or action; tactful",
+     "synonyms": [
+      "prudent",
+      "tactful",
+      "diplomatic"
+     ],
+     "antonyms": [
+      "reckless",
+      "tactless",
+      "unwise"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Benjamin Franklin thought it politic to cultivate friendly relationships with French officials during the American Revolution, since their support was essential to the colonies' struggle for independence.",
+     "form": "politic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After Rome's civil wars, Augustus thought it politic to refuse the title of king and to call himself the first citizen, since Romans distrusted kings.",
+     "form": "politic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A researcher whose experiment contradicted a famous theory might find it politic to present the results carefully, giving full data and inviting other scientists to repeat the work.",
+     "form": "politic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Doctors often find it politic to explain a serious diagnosis gently and clearly, since patients who feel respected are more likely to ask questions and follow the treatment plan.",
+     "form": "politic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the cunning minister thinks it politic to praise the queen's poor poetry aloud, knowing that any honest criticism would cost him his place at court.",
+     "form": "politic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the politic servant answers the angry master with a soft voice and a polite bow, hoping to calm the storm before it grows worse.",
+     "form": "politic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "People often consider it politic to avoid arguing about sensitive topics at family gatherings, since a careless remark can start a dispute that lasts long after the meal ends.",
+     "form": "politic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "In many workplaces, employees find it politic to share criticism privately with a manager instead of announcing it in a meeting, because public disagreement can cause embarrassment.",
+     "form": "politic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The mayor thought it politic to thank the protesters for their concerns before explaining why the city would still proceed with the construction plan.",
+     "form": "politic",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Company spokespeople often find it politic to apologize quickly after a mistake, because a calm and honest response can limit damage to the firm's reputation.",
+     "form": "politic",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 744,
     "zipf": 2.79,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "politicus (Latin)",
+     "meaning": "of the state or citizens"
+    },
+    {
+     "part": "polites (Greek)",
+     "meaning": "citizen"
+    }
+   ],
+   "context": {
+    "text": "Knowing that the director disliked criticism, the new assistant thought it ______ to praise the strong parts of the plan first and mention the weaker parts only afterward.",
+    "options": [
+     "confrontational",
+     "impulsive",
+     "evasive",
+     "politic"
+    ],
+    "answer": 3,
+    "why": "Praising first avoids angering the director, so the missing word means wise and tactful."
    }
   },
   {
@@ -57757,15 +58638,108 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "trying to seem more important, clever, or cultured than you are",
+     "synonyms": [
+      "showy",
+      "affected",
+      "pompous"
+     ],
+     "antonyms": [
+      "modest",
+      "humble",
+      "unassuming"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In the Gilded Age, some newly rich American families built pretentious mansions modeled on European castles, hoping that grand towers and gold decoration would make society accept them.",
+     "form": "pretentious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Although Napoleon came from a family of minor Corsican nobility, critics could regard his lavish 1804 coronation as pretentious because it imitated the grandeur of Europe's established monarchies.",
+     "form": "pretentious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A science writer may sound pretentious when using elaborate terminology to describe a simple animal, especially when familiar scientific names would communicate the same information more clearly.",
+     "form": "pretentious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A lecturer who uses pretentious jargon to explain a simple chemical reaction may impress some listeners, but students usually learn more from clear examples than from complicated words.",
+     "form": "pretentious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the pretentious host quotes French poets at dinner, mispronounces every word, and keeps glancing around to see whether the guests are impressed.",
+     "form": "pretentious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the pretentious young lord boasts about his famous ancestors and expensive coat, but the servants notice that he cannot even tie his own boots.",
+     "form": "pretentious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "People who act pretentious, such as constantly mentioning expensive vacations or famous acquaintances, often make listeners doubt their sincerity rather than admire them.",
+     "form": "pretentious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A speaker who fills an ordinary presentation with obscure references may seem pretentious, especially when those references add little to the audience's understanding.",
+     "form": "pretentious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Restaurant reviewers sometimes call a menu pretentious when it uses long foreign words and elaborate descriptions to make a plain dish of beans and rice sound extraordinary.",
+     "form": "pretentious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Online, some influencers are criticized for pretentious posts that present ordinary breakfasts as rare luxuries, and followers sometimes respond with jokes that mock the exaggerated tone.",
+     "form": "pretentious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 748,
     "zipf": 3.17,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "praetendere (Latin)",
+     "meaning": "to stretch out in front, to put forward"
+    }
+   ],
+   "context": {
+    "text": "The restaurant's menu was so ______ that a plain bowl of soup was described as a rustic celebration of garden textures, which made several customers laugh.",
+    "options": [
+     "confusing",
+     "seasonal",
+     "pretentious",
+     "vegetarian"
+    ],
+    "answer": 2,
+    "why": "The menu used grand language for an ordinary dish to seem sophisticated, so the missing word means showy."
    }
   },
   {
