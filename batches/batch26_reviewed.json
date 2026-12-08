@@ -1,0 +1,1038 @@
+[
+ {
+  "id": "buoyant",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "floating easily, or cheerful and optimistic",
+    "synonyms": [
+     "afloat",
+     "cheerful",
+     "upbeat"
+    ],
+    "antonyms": [
+     "heavy",
+     "gloomy",
+     "downcast"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The Polynesian voyagers built buoyant double-hulled canoes that stayed afloat while carrying families, food, and plants across thousands of miles of open ocean.",
+    "form": "buoyant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "When news of the armistice reached Paris in November 1918, crowds grew buoyant, filling the streets with singing as four years of war finally ended.",
+    "form": "buoyant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Because salt water is denser than fresh water, it pushes up harder on a floating ship, so a vessel sits higher and is more buoyant in the ocean than in a river.",
+    "form": "buoyant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A hot air balloon becomes buoyant when its burner heats the trapped air enough that the craft weighs less than the cooler air it displaces.",
+    "form": "buoyant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the buoyant young sailor refuses to let the ship's grim rations or leaks dampen his spirits, rallying the crew every morning.",
+    "form": "buoyant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the heroine's buoyant resilience keeps her moving forward even after her family loses its estate and her friends abandon her.",
+    "form": "buoyant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "A buoyant outlook can help people face setbacks with hope, but optimism alone cannot replace practical steps such as asking for support or solving the problem.",
+    "form": "buoyant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "During the recession, the town stayed buoyant through crowded community events, where residents kept organizing concerts and neighborhood gatherings to lift each other's spirits.",
+    "form": "buoyant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "After the central bank announced that interest rates would remain unchanged, investors grew buoyant about companies sensitive to borrowing costs.",
+    "form": "buoyant",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "After several weak years, the coastal town's tourism trade grew buoyant, bringing renewed business to its hotels, restaurants, and small shops.",
+    "form": "buoyant",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "boye (Old French, Dutch)",
+    "meaning": "float, marker"
+   },
+   {
+    "part": "-ant",
+    "meaning": "tending to"
+   }
+  ],
+  "context": {
+   "text": "Despite the long delays and the heavy rain, the team stayed ______, laughing and singing on the bus as they headed to the championship game that afternoon.",
+   "options": [
+    "restless",
+    "cautious",
+    "buoyant",
+    "sleepy"
+   ],
+   "answer": 2,
+   "why": "Laughing and singing show cheerful optimism despite the problems."
+  }
+ },
+ {
+  "id": "analytic",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "using careful, logical examination of parts to understand something",
+    "synonyms": [
+     "logical",
+     "methodical",
+     "reasoned"
+    ],
+    "antonyms": [
+     "intuitive",
+     "unsystematic",
+     "holistic"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Thucydides wrote an analytic history of the Peloponnesian War, examining the causes and decisions behind the conflict instead of merely listing battles.",
+    "form": "analytic",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Historians take an analytic approach to the Industrial Revolution by comparing factory records, wages, and population data to explain why change spread unevenly.",
+    "form": "analytic",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "An analytic approach to a water sample separates it into its components and measures each one, helping chemists identify pollutants or trace substances.",
+    "form": "analytic",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Scientists use analytic methods to isolate variables in a complex problem, test each factor separately, and see how the factors shape the whole system.",
+    "form": "analytic",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the detective's analytic mind sorts every muddy footprint and torn letter into a pattern, while the police rely on hunches.",
+    "form": "analytic",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Before she dares to share her opinion with the class, the analytic young scholar in the story studies the poem line by line, noting every image.",
+    "form": "analytic",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists use analytic frameworks to study inequality, breaking society into categories such as income, education, and neighborhood to see how each affects opportunity.",
+    "form": "analytic",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Economists use analytic tools to separate seasonal job changes from long-term wage trends when judging the health of a labor market.",
+    "form": "analytic",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Newsrooms increasingly hire data journalists with analytic skills who can sort through large public records and explain what the numbers mean for readers.",
+    "form": "analytic",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Hiring managers in healthcare increasingly seek candidates with analytic skills who can interpret patient outcome data to help reduce hospital readmissions.",
+    "form": "analytic",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "ana- (Greek)",
+    "meaning": "up, throughout"
+   },
+   {
+    "part": "lysis (Greek)",
+    "meaning": "loosening, breaking up"
+   }
+  ],
+  "context": {
+   "text": "The lawyer was known for her ______ mind, which broke every complicated contract into small clauses and tested each one before offering advice to the nervous client.",
+   "options": [
+    "creative",
+    "analytic",
+    "decisive",
+    "persuasive"
+   ],
+   "answer": 1,
+   "why": "Breaking contracts into parts and testing each one shows careful logical examination."
+  }
+ },
+ {
+  "id": "comprehensible",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "able to be understood clearly",
+    "synonyms": [
+     "understandable",
+     "clear",
+     "intelligible"
+    ],
+    "antonyms": [
+     "baffling",
+     "obscure",
+     "unintelligible"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Champollion's decipherment of the Rosetta Stone, found in 1799, made many Egyptian hieroglyphs comprehensible to scholars, opening new paths for studying ancient history.",
+    "form": "comprehensible",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "During the Reformation, printed translations of the Bible made its text comprehensible to readers who did not understand Latin.",
+    "form": "comprehensible",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Good science writing turns complex research into comprehensible ideas by using clear examples, so that readers without technical training can follow how an experiment works.",
+    "form": "comprehensible",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "By labeling each rock layer by age, a geological cross-section makes millions of years of Earth's history comprehensible to park visitors.",
+    "form": "comprehensible",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the old sailor's thick accent is barely comprehensible to the visitors, who must ask the innkeeper to repeat each of his stories.",
+    "form": "comprehensible",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the spy's coded messages are comprehensible only to the confederate who holds the matching cipher key.",
+    "form": "comprehensible",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Speakers of closely related dialects may find one another's speech comprehensible, although unfamiliar vocabulary and pronunciation can still cause misunderstandings.",
+    "form": "comprehensible",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Anthropologists note that traders along many trade routes developed simplified pidgin languages so that basic bargains stayed comprehensible across cultures.",
+    "form": "comprehensible",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Loan agreements can be hard to follow, so banks should make fees, repayment schedules, and penalties comprehensible to ordinary borrowers.",
+    "form": "comprehensible",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Tech regulators are pushing software companies to make privacy policies comprehensible so that users know what personal data they are sharing.",
+    "form": "comprehensible",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "com- (Latin)",
+    "meaning": "together"
+   },
+   {
+    "part": "prehendere (Latin)",
+    "meaning": "to grasp"
+   },
+   {
+    "part": "-ible",
+    "meaning": "able to be"
+   }
+  ],
+  "context": {
+   "text": "After the engineer rewrote the manual in short sentences and added pictures, the once confusing instructions became ______ even to beginners who had never assembled furniture before.",
+   "options": [
+    "concise",
+    "accurate",
+    "technical",
+    "comprehensible"
+   ],
+   "answer": 3,
+   "why": "Short sentences and pictures made the instructions easy to understand."
+  }
+ },
+ {
+  "id": "congenial",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "friendly and pleasant, or well suited to one's needs",
+    "synonyms": [
+     "friendly",
+     "agreeable",
+     "compatible"
+    ],
+    "antonyms": [
+     "hostile",
+     "disagreeable",
+     "unsuitable"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "In the 1920s, some Paris cafes provided a congenial setting for writers and artists to exchange ideas, although modernist movements grew from many influences.",
+    "form": "congenial",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "During his diplomatic mission in France, Benjamin Franklin cultivated congenial relationships with influential hosts, helping secure French support for the American struggle for independence.",
+    "form": "congenial",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Warm sugar water provides a congenial environment for baker's yeast, supplying the moisture and nutrients the microbes need to ferment quickly.",
+    "form": "congenial",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Warm, shallow tide pools are a congenial home for many small animals, offering food, shelter, and enough sunlight to support the algae that the animals eat.",
+    "form": "congenial",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the innkeeper's congenial manner makes weary travelers feel welcome, and they linger by the fire long after their supper is finished.",
+    "form": "congenial",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the exiled scholar finally finds a congenial sanctuary in a quiet coastal monastery where she can write undisturbed.",
+    "form": "congenial",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "A congenial office atmosphere can make employees more willing to exchange ideas, ask questions, and discuss disagreements without feeling personally attacked.",
+    "form": "congenial",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "People often feel most comfortable with congenial companions whose interests and sense of humor make conversation enjoyable and relaxed.",
+    "form": "congenial",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Diplomatic aides arranged a congenial retreat at a mountain lodge, hoping the relaxed setting would help the two ministers resolve their border dispute.",
+    "form": "congenial",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Many cities now market themselves to remote workers as congenial places to live, with affordable housing, reliable internet, and welcoming neighborhoods.",
+    "form": "congenial",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "con- (Latin)",
+    "meaning": "together, with"
+   },
+   {
+    "part": "genialis (Latin)",
+    "meaning": "pleasant, festive"
+   }
+  ],
+  "context": {
+   "text": "The new neighbors were so ______ that within a week they had invited everyone on the street to dinner and offered to water our plants while we traveled.",
+   "options": [
+    "congenial",
+    "generous",
+    "talkative",
+    "attentive"
+   ],
+   "answer": 0,
+   "why": "Inviting everyone to dinner and offering help shows a friendly, agreeable nature."
+  }
+ },
+ {
+  "id": "odious",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "deserving hatred; extremely unpleasant or offensive",
+    "synonyms": [
+     "hateful",
+     "repugnant",
+     "detestable"
+    ],
+    "antonyms": [
+     "admirable",
+     "delightful",
+     "pleasant"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Abolitionists condemned the Fugitive Slave Act of 1850 as an odious law that forced ordinary citizens to help return escaped people to bondage.",
+    "form": "odious",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Following the fall of the Berlin Wall in 1989, Stasi archives exposed the odious extent to which East Germany's secret police turned ordinary people into informants.",
+    "form": "odious",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Hydrogen sulfide has an odious rotten-egg smell at low concentrations, but high exposure can overwhelm the sense of smell and cause serious harm.",
+    "form": "odious",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Some animals, such as skunks, release an odious spray when threatened, making predators recoil and giving the animal time to escape.",
+    "form": "odious",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the odious headmaster humiliates the orphans in front of the whole school, and readers long to see him finally lose his power.",
+    "form": "odious",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the odious usurper boasts of murdering his own brother to claim the throne, turning even his loyal generals against him.",
+    "form": "odious",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Most societies consider betraying a friend for profit an odious act, which shows how strongly shared moral values shape what people find acceptable.",
+    "form": "odious",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Political scientists note that regimes relying on odious practices like public torture often provoke international sanctions and domestic uprisings.",
+    "form": "odious",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Forced labor is an odious abuse because workers are compelled to work through threats or coercion, sometimes without receiving the wages they are owed.",
+    "form": "odious",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Online harassment that humiliates people for their appearance can be odious, especially when repeated attacks encourage others to join in.",
+    "form": "odious",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "odium (Latin)",
+    "meaning": "hatred"
+   },
+   {
+    "part": "-ous",
+    "meaning": "full of"
+   }
+  ],
+  "context": {
+   "text": "Everyone in the village agreed that the landlord's ______ treatment of his elderly tenants, forcing them out in winter without warning, was a shameful act that no decent person could defend.",
+   "options": [
+    "petty",
+    "strict",
+    "efficient",
+    "odious"
+   ],
+   "answer": 3,
+   "why": "Forcing the elderly out in winter is hateful and deeply offensive behavior."
+  }
+ },
+ {
+  "id": "synonymous",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "having nearly the same meaning, or so closely linked as to suggest each other",
+    "synonyms": [
+     "equivalent",
+     "tantamount",
+     "interchangeable"
+    ],
+    "antonyms": [
+     "opposite",
+     "dissimilar",
+     "unlike"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "For Spanish conquistadors seeking wealth, the Americas became synonymous with gold, a belief that drew thousands of adventurers across the Atlantic.",
+    "form": "synonymous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "For many ancient observers, Rome became synonymous with imperial power, as its legions and roads connected a vast empire from Britain to Egypt.",
+    "form": "synonymous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In everyday speech, people treat weight and mass as synonymous, but physicists separate them because weight depends on gravity while mass stays the same everywhere.",
+    "form": "synonymous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Heat and temperature are not synonymous, since temperature measures how fast particles move on average, while heat describes the energy transferred between objects.",
+    "form": "synonymous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the family name has become synonymous with generosity, so strangers send desperate letters asking for help before they try anyone else.",
+    "form": "synonymous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Throughout the story, the old wizard's laughter is synonymous with danger, and villagers hide indoors whenever they hear it echo across the hills.",
+    "form": "synonymous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In some communities, success is synonymous with wealth, while others measure it by family, health, or service, which shows that cultures define achievement differently.",
+    "form": "synonymous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "In some films and novels, the word 'teenager' becomes synonymous with rebellion, even though adolescents' experiences and responsibilities vary widely across cultures.",
+    "form": "synonymous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The word 'organic' is sometimes treated as synonymous with healthy, although certification concerns production methods rather than a food's nutritional value.",
+    "form": "synonymous",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Some critics argue that online fame is not synonymous with talent, because social media algorithms often reward shocking behavior rather than skill.",
+    "form": "synonymous",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "syn- (Greek)",
+    "meaning": "together, same"
+   },
+   {
+    "part": "onyma (Greek)",
+    "meaning": "name"
+   }
+  ],
+  "context": {
+   "text": "For many city commuters who travel in the evening, rush hour has become ______ with frustration, as overcrowded trains and stalled traffic turn a short trip into an ordeal.",
+   "options": [
+    "compatible",
+    "familiar",
+    "synonymous",
+    "entangled"
+   ],
+   "answer": 2,
+   "why": "The bakery's name was so closely associated with fresh bread that the two ideas were nearly the same."
+  }
+ },
+ {
+  "id": "egotistical",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "excessively focused on oneself and one's own importance",
+    "synonyms": [
+     "self-centered",
+     "conceited",
+     "self-important"
+    ],
+    "antonyms": [
+     "humble",
+     "modest",
+     "unassuming"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Ancient Roman writers portrayed Nero as egotistical, describing how he performed in public and expected admiration, although their accounts reflected political hostility toward his rule.",
+    "form": "egotistical",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Louis XIV used the elaborate court at Versailles to display royal power and keep nobles close, a practice later critics sometimes portrayed as egotistical.",
+    "form": "egotistical",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Evolutionary biologists use the phrase 'selfish gene' to explain behavior, but they do not mean that genes are egotistical in the human sense.",
+    "form": "egotistical",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A chimpanzee that repeatedly monopolizes food may look egotistical to human observers, but its behavior is better explained by competition and social hierarchy.",
+    "form": "egotistical",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the egotistical actor talks only about his own triumphs at dinner and never once asks his hosts a single question about their lives.",
+    "form": "egotistical",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Throughout the play, the egotistical general insists that every victory belongs to him alone, erasing the courage of the soldiers under his command.",
+    "form": "egotistical",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Organizational psychologists note that an egotistical leader who claims credit for every success can erode team trust and lower workplace morale.",
+    "form": "egotistical",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "In settings where modesty is highly valued, an egotistical speaker who keeps boasting about personal achievements may be judged arrogant rather than confident.",
+    "form": "egotistical",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The founder's egotistical insistence that every company announcement feature his portrait irritated employees, especially when their own contributions went unrecognized.",
+    "form": "egotistical",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Fans criticized the celebrity's egotistical remarks at the awards show, where he spent his speech praising himself and never thanked the people who worked with him.",
+    "form": "egotistical",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "ego (Latin)",
+    "meaning": "I"
+   },
+   {
+    "part": "-ist",
+    "meaning": "one who"
+   },
+   {
+    "part": "-ical",
+    "meaning": "relating to"
+   }
+  ],
+  "context": {
+   "text": "Although the singer had real talent, her ______ habit of interrupting others to talk about her own awards made the other band members dread each rehearsal and slowly drift apart.",
+   "options": [
+    "charismatic",
+    "egotistical",
+    "eccentric",
+    "forgetful"
+   ],
+   "answer": 1,
+   "why": "Constantly talking about her own awards shows excessive focus on herself."
+  }
+ },
+ {
+  "id": "illogical",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "not based on sound reasoning; containing errors in logic",
+    "synonyms": [
+     "irrational",
+     "unreasonable",
+     "unsound"
+    ],
+    "antonyms": [
+     "logical",
+     "rational",
+     "well-reasoned"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Later writers questioned the reasoning behind Socrates' execution, arguing that condemning a philosopher for questioning accepted beliefs seemed illogical in a city that valued public debate.",
+    "form": "illogical",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Abolitionists argued that it was illogical for societies to proclaim liberty while continuing to profit from slavery, exposing a contradiction between their ideals and their practices.",
+    "form": "illogical",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "It is illogical to conclude that a medicine works just because patients improved after taking it, since many illnesses fade on their own without any treatment.",
+    "form": "illogical",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A scientist who ignores data that contradicts a favorite theory is being illogical, because evidence is supposed to test ideas rather than protect them.",
+    "form": "illogical",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the king's illogical decree that all clocks must run backward bewilders his advisers, but no one dares to question him aloud.",
+    "form": "illogical",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "At the garden party in the story, the queen's rules are so illogical that every guest is baffled, yet all nod politely because they fear her temper.",
+    "form": "illogical",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "After witnessing an aircraft accident, a person may develop an illogical fear of flying, even when statistics show that commercial air travel is relatively safe.",
+    "form": "illogical",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Buying an unnecessary item solely because it is advertised as a bargain can be illogical, since spending money on something unneeded is no saving at all.",
+    "form": "illogical",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Residents called the city's new parking rule illogical, since it banned cars from the very streets where they had no other place to leave them overnight.",
+    "form": "illogical",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Some commuters find it illogical that two short connecting bus rides cost more than an express train trip covering three times the distance.",
+    "form": "illogical",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "logos (Greek)",
+    "meaning": "reason, word"
+   },
+   {
+    "part": "-ical",
+    "meaning": "relating to"
+   }
+  ],
+  "context": {
+   "text": "It seemed ______ to the students that the school would cancel the science fair to save money while spending far more on a new fountain for the lobby.",
+   "options": [
+    "illogical",
+    "inevitable",
+    "prudent",
+    "typical"
+   ],
+   "answer": 0,
+   "why": "Cutting a cheap event while paying for a costly fountain does not make sense."
+  }
+ },
+ {
+  "id": "neutralize",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "make something ineffective or harmless by counteracting its effect",
+    "synonyms": [
+     "counteract",
+     "nullify",
+     "disable"
+    ],
+    "antonyms": [
+     "intensify",
+     "reinforce",
+     "aggravate"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "After Napoleon's defeat, the Congress of Vienna sought to neutralize the threat of renewed French expansion by strengthening neighboring states and restoring a balance of power.",
+    "form": "neutralize",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "During World War I, the Allied blockade helped neutralize Germany's access to imported food and raw materials, weakening its economy and worsening civilian shortages.",
+    "form": "neutralize",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Baking soda can neutralize some small acid spills through a chemical reaction, but the substance and its concentration must be identified before anyone attempts cleanup.",
+    "form": "neutralize",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Vaccines train the immune system to produce antibodies that can neutralize a virus before it infects healthy cells.",
+    "form": "neutralize",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the spy slips a sleeping powder into the guard's tea to neutralize the only person who could sound the alarm.",
+    "form": "neutralize",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the hero uses a silver mirror to neutralize the basilisk's deadly gaze before entering the cavern.",
+    "form": "neutralize",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Supportive friendships may help neutralize some of the emotional effects of workplace stress by giving people a trusted place to discuss their worries.",
+    "form": "neutralize",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Good schools can help neutralize some disadvantages associated with poverty by providing free meals, tutoring, and access to counseling.",
+    "form": "neutralize",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Cybersecurity teams try to neutralize an active malware threat by isolating infected computers and removing malicious code before the infection spreads.",
+    "form": "neutralize",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Cities use flood barriers and restored wetlands to neutralize some of the force of storm surges, although these measures cannot eliminate the risk of flooding.",
+    "form": "neutralize",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "neuter (Latin)",
+    "meaning": "neither"
+   },
+   {
+    "part": "-ize (Greek)",
+    "meaning": "to make"
+   }
+  ],
+  "context": {
+   "text": "The coach moved her tallest defender to guard the rival team's best scorer, hoping to ______ the main threat to her team's chances without changing the rest of the plan.",
+   "options": [
+    "exploit",
+    "neutralize",
+    "anticipate",
+    "overlook"
+   ],
+   "answer": 1,
+   "why": "Guarding the best scorer aims to cancel out the main threat."
+  }
+ },
+ {
+  "id": "melodramatic",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "exaggeratedly emotional or dramatic, often in an insincere way",
+    "synonyms": [
+     "overdramatic",
+     "histrionic",
+     "overwrought"
+    ],
+    "antonyms": [
+     "restrained",
+     "understated",
+     "measured"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Victorian audiences flocked to theaters for melodramatic plays that featured wicked villains, helpless heroines, and last-minute rescues at the edge of a cliff.",
+    "form": "melodramatic",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In the 1890s, some American newspapers published melodramatic accounts of events in Cuba, using sensational language that helped fuel public anger toward Spain.",
+    "form": "melodramatic",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Science journalists warn that melodramatic headlines about small laboratory studies can distort public understanding of real medical risks.",
+    "form": "melodramatic",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A nature documentary can become melodramatic when its narration exaggerates an animal's suffering, turning an ordinary struggle for survival into a theatrical tragedy.",
+    "form": "melodramatic",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the heroine's melodramatic farewell, with trembling hands and a sob on every line, makes her sensible brother roll his eyes.",
+    "form": "melodramatic",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Rather than grieving quietly, the narrator delivers a melodramatic monologue at the grave, comparing his heartbreak to the collapse of an empire.",
+    "form": "melodramatic",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "A teenager's response may seem melodramatic when a minor disappointment prompts declarations that life is ruined rather than a proportionate expression of frustration.",
+    "form": "melodramatic",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Social media can reward melodramatic posts, since dramatic stories about friendship or heartbreak attract more attention than calm descriptions of ordinary days.",
+    "form": "melodramatic",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Critics dismissed the advertisement as overly melodramatic because it portrayed a minor kitchen spill as a household tragedy.",
+    "form": "melodramatic",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The politician's melodramatic speech, filled with warnings of doom, drew more laughter than applause, since the proposed law was a small change to parking rules.",
+    "form": "melodramatic",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "melos (Greek)",
+    "meaning": "song, music"
+   },
+   {
+    "part": "drama (Greek)",
+    "meaning": "action, play"
+   },
+   {
+    "part": "-ic",
+    "meaning": "relating to"
+   }
+  ],
+  "context": {
+   "text": "When her brother lost the board game, he threw himself on the floor and wailed about the injustice of the world, a ______ display that made the rest of the family giggle.",
+   "options": [
+    "patient",
+    "spontaneous",
+    "melodramatic",
+    "reckless"
+   ],
+   "answer": 2,
+   "why": "Wailing over a lost game is exaggerated emotion, and the family laughs at it."
+  }
+ }
+]
