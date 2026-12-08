@@ -1,0 +1,1035 @@
+[
+ {
+  "id": "genial",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "warm, friendly, and pleasant in manner",
+    "synonyms": [
+     "cordial",
+     "affable",
+     "amiable"
+    ],
+    "antonyms": [
+     "hostile",
+     "unfriendly",
+     "gruff"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Dwight Eisenhower's genial manner helped him keep smooth working relations with American and British officers while he commanded Allied forces in Europe during World War II.",
+    "form": "genial",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Benjamin Franklin charmed French society with his genial wit when he served as American envoy in Paris, and his friendliness helped win support for the American cause.",
+    "form": "genial",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Some well-trained therapy dogs have a genial temperament, staying calm and welcoming around unfamiliar people during visits to hospitals, schools, and care centers.",
+    "form": "genial",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Grooming lowers stress in many primates, so a chimpanzee that patiently grooms troop mates may strike human observers as genial, though the animal is simply keeping the peace.",
+    "form": "genial",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the genial innkeeper greets every weary traveler with a joke and a hot meal, so strangers soon feel like old friends.",
+    "form": "genial",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the genial old bookseller remembers every customer's favorite author and brews tea for regulars, turning his cramped shop into a neighborhood haven.",
+    "form": "genial",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Social scientists often note that a genial leader who uses warm humor in tense meetings can lower defensiveness and make colleagues more willing to speak openly.",
+    "form": "genial",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "In many communities, a genial neighbor who greets newcomers with a wave and a plate of cookies can make a new resident feel welcome within days.",
+    "form": "genial",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The genial mayor greeted crowds at the neighborhood festival, shook hands with shopkeepers, and posed for photos with children, hoping to show that city hall was welcoming.",
+    "form": "genial",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "During the televised town hall, the genial candidate answered tough questions with self-deprecating humor, which seemed to disarm skeptical voters in the audience.",
+    "form": "genial",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "genialis (Latin)",
+    "meaning": "festive, pleasant, cheerful"
+   },
+   {
+    "part": "genius (Latin)",
+    "meaning": "guardian spirit"
+   }
+  ],
+  "context": {
+   "text": "The ______ shopkeeper greeted every customer with a warm smile and a cheerful remark, so even people who had come only to browse lingered in the store and chatted about the weather.",
+   "options": [
+    "aloof",
+    "genial",
+    "irritable",
+    "hurried"
+   ],
+   "answer": 1,
+   "why": "A warm smile and cheerful remarks show a friendly, pleasant manner."
+  }
+ },
+ {
+  "id": "precautionary",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "done in advance to reduce the risk of harm or trouble",
+    "synonyms": [
+     "preventive",
+     "protective",
+     "prophylactic"
+    ],
+    "antonyms": [
+     "reckless",
+     "careless"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "After the Great Chicago Fire of 1871, the city tightened its building rules as a precautionary measure, restricting wooden construction in the crowded downtown.",
+    "form": "precautionary",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "During the Cold War, some American schools held precautionary drills in which children practiced taking cover under desks in case of a nuclear attack.",
+    "form": "precautionary",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Chemists wear splash goggles as a precautionary step before mixing volatile liquids, since even a routine reaction can spatter without any warning.",
+    "form": "precautionary",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Before travel to regions where yellow fever occurs, visitors may receive a precautionary vaccine if health authorities recommend it, so protection begins before any exposure.",
+    "form": "precautionary",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the captain orders a precautionary change of course when the sky darkens, though the crew grumbles that the storm may never reach them.",
+    "form": "precautionary",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the old lighthouse keeper makes a precautionary check of the lamp whenever the barometer drops, remembering the night a failed light sent a ship onto the rocks.",
+    "form": "precautionary",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "People take precautionary steps, such as locking doors or buying insurance, more readily when a harm feels likely and personal than when it seems remote.",
+    "form": "precautionary",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Parents may take precautionary steps, such as locking cleaning products in high cabinets, before a curious toddler can reach them, since preventing an accident is easier than repairing damage.",
+    "form": "precautionary",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Officials ordered a precautionary evacuation of the coastal town as the hurricane approached, preferring to move residents early rather than wait for flooding to begin.",
+    "form": "precautionary",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The airline grounded the plane as a precautionary measure after the crew noticed a warning light, and engineers inspected the engine before allowing any passengers to board.",
+    "form": "precautionary",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "prae- (Latin)",
+    "meaning": "before"
+   },
+   {
+    "part": "cavere (Latin)",
+    "meaning": "to beware, take care"
+   },
+   {
+    "part": "-ary",
+    "meaning": "relating to"
+   }
+  ],
+  "context": {
+   "text": "As a ______ measure, the school closed early on Friday, even though forecasters were not certain that the storm would reach the town, since officials wanted every student home before the roads became dangerous.",
+   "options": [
+    "punitive",
+    "ceremonial",
+    "retroactive",
+    "precautionary"
+   ],
+   "answer": 3,
+   "why": "Closing before the storm is certain is done in advance to prevent harm."
+  }
+ },
+ {
+  "id": "radiant",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "shining brightly, or glowing with joy and happiness",
+    "synonyms": [
+     "glowing",
+     "beaming",
+     "luminous"
+    ],
+    "antonyms": [
+     "dull",
+     "gloomy",
+     "dim"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "On V-E Day in May 1945, many Londoners had radiant faces as church bells rang and crowds celebrated the end of the war in Europe.",
+    "form": "radiant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "When the Berlin Wall opened in November 1989, families separated for years reunited with radiant joy, laughing and crying as they embraced in the streets.",
+    "form": "radiant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "At dawn, the radiant horizon shifts from violet to fiery orange as low sunlight travels through more atmosphere, which scatters much of the shorter blue light away.",
+    "form": "radiant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A radiant full moon can cast sharp shadows across a desert because its pale surface reflects sunlight, even though the Moon makes no light of its own.",
+    "form": "radiant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the bride looks radiant beneath the cathedral windows, her flushed cheeks and sparkling eyes drawing the attention of every guest along the aisle.",
+    "form": "radiant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the radiant princess enters the candlelit hall with such a joyful expression that even the worried courtiers begin to smile.",
+    "form": "radiant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "At a family celebration, a new mother often looks radiant as relatives gather around, a moment when shared joy seems to make the whole room feel warmer.",
+    "form": "radiant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Social psychologists note that a radiant smile can be contagious, since people often copy the expressions they see and feel their own mood lift in response.",
+    "form": "radiant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The champion looked radiant after crossing the finish line in record time, and fans at home cheered as the cameras showed her waving to the crowd.",
+    "form": "radiant",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "A radiant graduate beamed at the cameras after receiving her diploma, while her parents, who had worked two jobs to pay for school, wiped away tears.",
+    "form": "radiant",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "radiare (Latin)",
+    "meaning": "to emit rays, shine"
+   },
+   {
+    "part": "radius (Latin)",
+    "meaning": "ray, spoke of a wheel"
+   }
+  ],
+  "context": {
+   "text": "After weeks of illness, Maria walked into the room looking ______, with bright eyes and a wide smile, and her friends cheered because she seemed happier than they had ever seen her.",
+   "options": [
+    "radiant",
+    "pensive",
+    "secretive",
+    "puzzled"
+   ],
+   "answer": 0,
+   "why": "Bright eyes and a wide smile show glowing happiness."
+  }
+ },
+ {
+  "id": "solidify",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "become hard or firm, or make a position or bond more definite and secure",
+    "synonyms": [
+     "harden",
+     "set",
+     "cement"
+    ],
+    "antonyms": [
+     "melt",
+     "liquefy",
+     "weaken"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "After the Articles of Confederation proved weak, delegates met in Philadelphia in 1787 and wrote a Constitution meant to solidify the new nation's federal government.",
+    "form": "solidify",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Augustus worked to solidify his power in Rome by keeping familiar Republican offices while quietly concentrating real authority in his own hands.",
+    "form": "solidify",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "As molten wax cools, its particles lose energy and move less freely, so the liquid begins to solidify around the wick of a candle.",
+    "form": "solidify",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "When lava flows into the ocean, its outer surface can solidify rapidly on contact with seawater, forming dark rock along the coast.",
+    "form": "solidify",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the young general wins one last battle to solidify his reputation, and soldiers who once doubted him now cheer his name in the camp.",
+    "form": "solidify",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the old tailor's refusal to flee during the plague helped solidify his bond with the mayor, who had once treated him as a stranger.",
+    "form": "solidify",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Shared weekly dinners can solidify a family's sense of belonging, since repeated experiences turn casual relationships into lasting loyalty.",
+    "form": "solidify",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A newly elected leader may solidify public support by delivering an important campaign promise early, since voters who see real benefits are more likely to stay loyal.",
+    "form": "solidify",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The team's third straight win helped solidify its place at the top of the league standings, giving fans hope that it would reach the championship.",
+    "form": "solidify",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The company signed long-term contracts with three major suppliers to solidify its supply chain and avoid shortages that could stop production.",
+    "form": "solidify",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "solidus (Latin)",
+    "meaning": "firm, solid"
+   },
+   {
+    "part": "-ify (from facere, Latin)",
+    "meaning": "to make"
+   }
+  ],
+  "context": {
+   "text": "The glue needs several hours to ______ completely, so the carpenter told the apprentices not to move the shelf until the next morning, when the joints would hold firmly.",
+   "options": [
+    "evaporate",
+    "soften",
+    "solidify",
+    "expand"
+   ],
+   "answer": 2,
+   "why": "The joints will hold firmly only after the glue becomes hard."
+  }
+ },
+ {
+  "id": "supervise",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "oversee and guide people or activities to make sure work is done properly",
+    "synonyms": [
+     "oversee",
+     "direct",
+     "monitor"
+    ],
+    "antonyms": [
+     "ignore",
+     "neglect"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "In the 1930s, the Civilian Conservation Corps employed young men to plant trees and build trails while army officers and forestry experts supervised camp life and projects.",
+    "form": "supervised",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Ancient Egyptian officials helped supervise pyramid construction by organizing labor teams, arranging supplies, and keeping records of the stone and food delivered to workers.",
+    "form": "supervise",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A senior lab technician must supervise junior researchers who handle volatile chemicals, checking that they monitor pressure gauges and wear protective gear.",
+    "form": "supervise",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "At an animal research facility, veterinary directors supervise technicians, making sure staff follow feeding schedules and welfare protocols.",
+    "form": "supervise",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the stern housekeeper supervises every servant in the manor, inspecting the silver and counting the linens before the guests arrive.",
+    "form": "supervises",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the master blacksmith agrees to supervise the apprentice at the forge, correcting each hammer blow before allowing him to shape a blade alone.",
+    "form": "supervise",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Many schools ask experienced teachers to supervise student lab groups, because adults who watch each step can catch safety hazards while keeping experiments on schedule.",
+    "form": "supervise",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "When several managers supervise the same project without clear roles, employees may receive conflicting instructions about which tasks to do first.",
+    "form": "supervise",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A newspaper editor supervises a team of reporters covering the election, assigning stories and checking each fact before an article is published.",
+    "form": "supervises",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Municipal engineers supervise road crews during overnight bridge resurfacing, directing lane closures and verifying asphalt thickness before morning traffic resumes.",
+    "form": "supervise",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "super- (Latin)",
+    "meaning": "over"
+   },
+   {
+    "part": "videre (Latin)",
+    "meaning": "to see"
+   }
+  ],
+  "context": {
+   "text": "The head cook will ______ the new kitchen helpers during their first week, watching how they chop vegetables and correcting mistakes before the busy dinner rush begins.",
+   "options": [
+    "assist",
+    "supervise",
+    "imitate",
+    "recruit"
+   ],
+   "answer": 1,
+   "why": "Watching new helpers and correcting their mistakes is directing their work."
+  }
+ },
+ {
+  "id": "insulate",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "cover something to limit heat or electricity passing through, or shield someone from harsh effects",
+    "synonyms": [
+     "shield",
+     "protect",
+     "isolate"
+    ],
+    "antonyms": [
+     "expose",
+     "uncover"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "During the 1911 push to the South Pole, Roald Amundsen's party wore layers of fur clothing designed to insulate their bodies against the extreme cold.",
+    "form": "insulate",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In the 1850s, engineers protected the first transatlantic telegraph cable with gutta-percha, a natural material that helped insulate its copper conductor from seawater.",
+    "form": "insulate",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Wool, feathers, and fiberglass insulate well because they trap pockets of air, which reduces heat transfer between a warm surface and the colder surroundings.",
+    "form": "insulate",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A thick layer of blubber helps insulate whales and seals in icy water, slowing the loss of body heat to the surrounding sea.",
+    "form": "insulate",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the lonely heiress tries to insulate herself from painful memories by avoiding her brother's room, though the silence only deepens her grief.",
+    "form": "insulate",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the shepherd packs moss and clay into the cracks of his hut to insulate it against the freezing mountain winter.",
+    "form": "insulate",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Wealth can insulate residents from some everyday hardships, such as unreliable public transport or overcrowded housing, leaving them less aware of their poorer neighbors' struggles.",
+    "form": "insulate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Some parents try to insulate children from every disappointment, but handling manageable setbacks can help young people develop independence and resilience.",
+    "form": "insulate",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Many homeowners insulate their attics and walls to reduce heat transfer, keeping rooms warmer in winter and cooler in summer, which also lowers energy bills.",
+    "form": "insulate",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Electricians insulate exposed wires with plastic coverings, because a bare wire can shock people or start a fire if it touches metal or damp surfaces.",
+    "form": "insulate",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "insula (Latin)",
+    "meaning": "island"
+   },
+   {
+    "part": "-ate",
+    "meaning": "to make or act upon"
+   }
+  ],
+  "context": {
+   "text": "To ______ the old farmhouse before winter, the family stuffed wool into the walls and hung heavy curtains, hoping to keep the warm air inside and the bitter wind out.",
+   "options": [
+    "ventilate",
+    "repair",
+    "renovate",
+    "insulate"
+   ],
+   "answer": 3,
+   "why": "Wool in the walls and heavy curtains keep warm air in and wind out."
+  }
+ },
+ {
+  "id": "outlive",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "continue to live or exist longer than a person, thing, or idea",
+    "synonyms": [
+     "outlast",
+     "endure"
+    ],
+    "antonyms": [
+     "predecease"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Queen Victoria outlived her husband Albert by nearly forty years, wearing black mourning clothes for the rest of her life after his death in 1861.",
+    "form": "outlived",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Louis XIV outlived his son and grandson, so the French throne passed in 1715 to his five-year-old great-grandson, Louis XV.",
+    "form": "outlived",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Some giant tortoises can outlive many other land animals, reaching well over a century in age under suitable conditions.",
+    "form": "outlive",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In many human populations, females outlive males on average, a pattern that researchers examine through biological, social, and behavioral factors.",
+    "form": "outlive",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the old nurse never imagines that she will outlive the young heir she raised, so his sudden death leaves her silent at the funeral.",
+    "form": "outlive",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the ancient oak tree seems to outlive every generation of the village, standing quietly while grandparents, parents, and children pass beneath its branches.",
+    "form": "outlive",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "As life expectancy rises, more people may outlive their spouses, increasing the need for communities to support widows and widowers.",
+    "form": "outlive",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A village's annual harvest festival may outlive the farming custom that inspired it, continuing because residents value how it brings neighbors together.",
+    "form": "outlive",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Consumer groups urge manufacturers to design phones that outlive their software support periods, so devices stay useful for years instead of becoming electronic waste.",
+    "form": "outlive",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Many older buildings outlive the businesses that first occupied them, which is why some cities now convert vacant factories and department stores into apartments and libraries.",
+    "form": "outlive",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "ut (Old English)",
+    "meaning": "out, beyond"
+   },
+   {
+    "part": "libban (Old English)",
+    "meaning": "to live"
+   }
+  ],
+  "context": {
+   "text": "The tortoise at the zoo is expected to ______ everyone who works there, since it is already over seventy years old and giant tortoises often live well past a hundred years.",
+   "options": [
+    "outrun",
+    "replace",
+    "outlive",
+    "outrank"
+   ],
+   "answer": 2,
+   "why": "A tortoise that can live past a hundred will still be alive after the workers are gone."
+  }
+ },
+ {
+  "id": "unthinkable",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "so shocking or extreme that it is hard to imagine or accept as possible",
+    "synonyms": [
+     "inconceivable",
+     "unimaginable",
+     "incredible"
+    ],
+    "antonyms": [
+     "conceivable",
+     "imaginable",
+     "acceptable"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Before 1914, many Europeans considered a prolonged war among the great powers unthinkable, yet the crisis after the assassination in Sarajevo helped trigger World War I.",
+    "form": "unthinkable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Before Hiroshima was bombed in 1945, the destruction caused by a single atomic weapon seemed unthinkable to many people who had never witnessed such power.",
+    "form": "unthinkable",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "For decades after the idea of continental drift was first proposed, many geologists found it nearly unthinkable because no known force could move entire continents across the globe.",
+    "form": "unthinkable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Before the first spacewalks of the 1960s, leaving a spacecraft in orbit seemed unthinkable to many people, who doubted that any suit could protect a human in a vacuum.",
+    "form": "unthinkable",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, betraying her best friend is unthinkable to the heroine, even when the wealthy suitor offers a fortune in exchange for a single secret.",
+    "form": "unthinkable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the prince finds it unthinkable that his oldest adviser could betray the kingdom, until a hidden letter in the adviser's own handwriting reveals the truth.",
+    "form": "unthinkable",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Social norms make some actions unthinkable in a community, such as stealing from a church collection plate, even when no written rule forbids them.",
+    "form": "unthinkable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "For residents of a town with a long history of peaceful relations, violence between neighboring families may seem unthinkable until a bitter dispute erupts.",
+    "form": "unthinkable",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "In a hypothetical town, residents might call the sudden collapse of an inspected bridge unthinkable, since nothing in its regular safety reports had ever hinted at serious danger.",
+    "form": "unthinkable",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "For many families, leaving pets behind during an evacuation is unthinkable, so some emergency shelters now set aside separate spaces for dogs and cats.",
+    "form": "unthinkable",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "un- (Old English)",
+    "meaning": "not"
+   },
+   {
+    "part": "thencan (Old English)",
+    "meaning": "to think"
+   },
+   {
+    "part": "-able",
+    "meaning": "able to be"
+   }
+  ],
+  "context": {
+   "text": "To the loyal captain, abandoning his sinking ship before every passenger was safe was ______, so he stayed on deck and kept helping people into the lifeboats until the water reached his knees.",
+   "options": [
+    "unthinkable",
+    "forgivable",
+    "convenient",
+    "tiresome"
+   ],
+   "answer": 0,
+   "why": "He refused to leave until everyone was safe, so leaving was something he could not accept."
+  }
+ },
+ {
+  "id": "disapprove",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "regard something as wrong or unacceptable, or express a negative judgment about it",
+    "synonyms": [
+     "condemn",
+     "deplore",
+     "criticize"
+    ],
+    "antonyms": [
+     "approve",
+     "endorse",
+     "applaud"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Many colonists disapproved of the Stamp Act of 1765 because it taxed printed paper without the consent of colonial legislatures, and angry crowds protested in several cities.",
+    "form": "disapproved",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Frederick Douglass disapproved of political compromises that protected slavery, arguing in speeches and newspapers that freedom could not be sacrificed for national unity.",
+    "form": "disapproved",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Research ethics committees disapprove of experiments that cause unnecessary animal suffering, so investigators must justify their methods and consider gentler alternatives first.",
+    "form": "disapprove",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Many biologists disapprove of releasing lab-modified organisms into the wild before long-term ecological trials show that native species will not be harmed.",
+    "form": "disapprove",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the heroine's strict aunt disapproves of her niece's friendship with the poor musician, and she scolds the girl each time she returns from the market.",
+    "form": "disapproves",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the old king disapproves of the prince's plan to sail across the sea, and his stern frown silences the whole council.",
+    "form": "disapproves",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Parents may disapprove of a teenager's choice of friends, but expressing that concern harshly can make the teenager less willing to discuss the friendship.",
+    "form": "disapprove",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "In a close-knit community, residents may disapprove of rule-breaking by criticizing the offender, withdrawing invitations, or refusing to cooperate with him.",
+    "form": "disapprove",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Many residents disapprove of the plan to close the neighborhood library, and they have signed petitions and spoken at city meetings to ask officials to reconsider.",
+    "form": "disapprove",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Fans disapproved of the referee's decision to stop the game early, booing loudly and shouting from the stands until the stadium announcer asked everyone to remain calm.",
+    "form": "disapproved",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "dis- (Latin)",
+    "meaning": "not, the opposite of"
+   },
+   {
+    "part": "approbare (Latin)",
+    "meaning": "to approve, consider good"
+   }
+  ],
+  "context": {
+   "text": "Although she smiled politely at dinner, Grandmother clearly seemed to ______ of the loud music, because she sighed, crossed her arms, and glanced at the clock until the party finally ended.",
+   "options": [
+    "boast",
+    "dream",
+    "disapprove",
+    "speak"
+   ],
+   "answer": 2,
+   "why": "Sighing, crossing her arms, and watching the clock show she thought the music was bad."
+  }
+ },
+ {
+  "id": "overwhelm",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "affect someone or something so strongly that it cannot cope",
+    "synonyms": [
+     "swamp",
+     "flood",
+     "overpower"
+    ],
+    "antonyms": [
+     "calm",
+     "soothe"
+    ]
+   },
+   {
+    "pos": "verb",
+    "def": "defeat completely by greater force or numbers",
+    "synonyms": [
+     "crush",
+     "rout",
+     "conquer"
+    ],
+    "antonyms": [
+     "lose"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "At the Battle of Agincourt in 1415, English archers and muddy ground helped overwhelm the advancing French forces, whose crowded ranks struggled to maneuver.",
+    "form": "overwhelm",
+    "sense": 1,
+    "field": "History"
+   },
+   {
+    "text": "During the 1521 siege of Tenochtitlan, Spanish forces and numerous Indigenous allies overwhelmed the city's defenders, while disease and hunger further weakened the population.",
+    "form": "overwhelmed",
+    "sense": 1,
+    "field": "History"
+   },
+   {
+    "text": "An intense flood of sensory information can overwhelm a person, making it hard to concentrate when loud noise, bright lights, and crowds compete for attention.",
+    "form": "overwhelm",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "When heavy rain sends more water into a drainage system than its channels can carry, the flow can overwhelm the network and flood nearby streets.",
+    "form": "overwhelm",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, grief begins to overwhelm the widow on the day of the funeral, and she sits motionless at the kitchen table while neighbors quietly bring food.",
+    "form": "overwhelm",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the bandits overwhelm the small caravan before dawn, tying the guards and carrying away every sack of grain.",
+    "form": "overwhelm",
+    "sense": 1,
+    "field": "Literature"
+   },
+   {
+    "text": "A large number of similar choices can overwhelm shoppers, making it harder for them to compare products and decide which one best meets their needs.",
+    "form": "overwhelm",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A sudden family emergency can overwhelm a student who is already balancing school responsibilities, leaving little time to complete assignments or rest.",
+    "form": "overwhelm",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "A sudden surge of patients can overwhelm a hospital's emergency department, forcing staff to prioritize urgent cases and direct minor problems to local clinics.",
+    "form": "overwhelm",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "The home team's quick passing and coordinated defense overwhelmed its opponents, producing a final score with a margin of nearly thirty points.",
+    "form": "overwhelmed",
+    "sense": 1,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "ofer (Old English)",
+    "meaning": "over"
+   },
+   {
+    "part": "whelmen (Middle English)",
+    "meaning": "to turn upside down, cover over"
+   }
+  ],
+  "context": {
+   "text": "The first week of college brought so many new classes, clubs, and deadlines that Sam feared the workload might ______ him, so he made a weekly schedule and tackled one task at a time.",
+   "options": [
+    "overwhelm",
+    "bore",
+    "confuse",
+    "delay"
+   ],
+   "answer": 0,
+   "why": "Fearing too many tasks, he made a schedule to handle one at a time."
+  }
+ }
+]
