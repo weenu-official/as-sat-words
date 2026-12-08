@@ -1,0 +1,1047 @@
+[
+ {
+  "id": "repugnant",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "so unpleasant or offensive that it causes strong disgust",
+    "synonyms": [
+     "repulsive",
+     "revolting",
+     "nauseating"
+    ],
+    "antonyms": [
+     "pleasing",
+     "appealing"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Many Romans found the bloodshed of the gladiator games repugnant, and the philosopher Seneca wrote of his disgust at the cruelty of the arena.",
+    "form": "repugnant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Abolitionists in the 1800s declared slavery repugnant to the principles of liberty, and their writings helped turn public opinion against it.",
+    "form": "repugnant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Many people find the smell of rotting meat repugnant, a reaction that may help them avoid food carrying harmful bacteria.",
+    "form": "repugnant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Many birds learn to avoid monarch butterflies, whose body chemicals taste repugnant and teach the predator to leave the insects alone afterward.",
+    "form": "repugnant",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel Frankenstein, Victor finds the creature's appearance so repugnant that he flees his laboratory the moment it opens its yellow eyes.",
+    "form": "repugnant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the fairy tale, the prince finds the witch's potion repugnant, yet he drinks it anyway to save his sister.",
+    "form": "repugnant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that behavior one group finds repugnant, such as certain foods or customs, may seem perfectly ordinary to another.",
+    "form": "repugnant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Psychologists note that people often call an idea repugnant when it clashes with strongly held beliefs about fairness or purity.",
+    "form": "repugnant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Many readers found the sports columnist's mocking comments about the injured player repugnant and demanded that the newspaper apologize.",
+    "form": "repugnant",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Citizens in the town called the plan to build a landfill beside the school repugnant and packed the council meeting in protest.",
+    "form": "repugnant",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "re- (Latin)",
+    "meaning": "back, against"
+   },
+   {
+    "part": "pugnare (Latin)",
+    "meaning": "to fight"
+   }
+  ],
+  "context": {
+   "text": "The smell coming from the broken refrigerator was so ______ that the students held their noses, hurried past the door, and begged the janitor to clean it right away.",
+   "options": [
+    "repugnant",
+    "spacious",
+    "fragile",
+    "punctual"
+   ],
+   "answer": 0,
+   "why": "The smell made the students hold their noses, so the missing word means causing strong disgust."
+  }
+ },
+ {
+  "id": "imperious",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "arrogantly bossy and expecting to be obeyed without question",
+    "synonyms": [
+     "domineering",
+     "overbearing",
+     "authoritarian"
+    ],
+    "antonyms": [
+     "humble",
+     "meek"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The Roman emperor Caligula was known for his imperious commands, and senators who hesitated to obey him risked punishment or death.",
+    "form": "imperious",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Queen Elizabeth I could be imperious with her advisers, scolding them sharply when they questioned her decisions, although she also listened carefully to their advice.",
+    "form": "imperious",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "In the lab, the imperious department head demanded that every experiment follow his method, even when younger scientists showed that another approach worked better.",
+    "form": "imperious",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Safety experts in medicine warn that an imperious surgeon who brushes aside a nurse's concerns can raise the risk of errors, since good teams depend on open speech.",
+    "form": "imperious",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the imperious duchess snaps her fingers and expects the servants to bring her tea without a word.",
+    "form": "imperious",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the play, the king's imperious tone makes the young messenger tremble as he waits to hear the decision.",
+    "form": "imperious",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that imperious managers may get fast results at first, but employees often stop sharing ideas when they feel they cannot disagree.",
+    "form": "imperious",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Psychologists observe that children raised by imperious parents who allow no questions may become either fearful or rebellious as teenagers.",
+    "form": "imperious",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The coach's imperious attitude toward reporters, answering questions with a wave of the hand, irritated fans and journalists alike.",
+    "form": "imperious",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Critics described the company founder as imperious, since he overruled his board without listening and expected every executive to agree.",
+    "form": "imperious",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "imperare (Latin)",
+    "meaning": "to command"
+   },
+   {
+    "part": "-ous (Latin)",
+    "meaning": "full of"
+   }
+  ],
+  "context": {
+   "text": "The ______ boss waved his hand and expected the whole office to obey at once, never asking anyone for advice and never thanking those who faithfully served him.",
+   "options": [
+    "charming",
+    "drowsy",
+    "imperious",
+    "curious"
+   ],
+   "answer": 2,
+   "why": "She expected obedience without question, so the missing word means arrogantly bossy."
+  }
+ },
+ {
+  "id": "stupendous",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "amazingly large, impressive, or wonderful",
+    "synonyms": [
+     "astounding",
+     "tremendous",
+     "colossal"
+    ],
+    "antonyms": [
+     "ordinary",
+     "trivial"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The pyramids of Giza, built over four thousand years ago, were a stupendous achievement for a society without modern machines.",
+    "form": "stupendous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "When the Panama Canal opened in 1914, the world marveled at the stupendous effort of engineering that joined two oceans.",
+    "form": "stupendous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "A single galaxy can hold hundreds of billions of stars, a stupendous number that is hard for the human mind to picture.",
+    "form": "stupendous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "The blue whale, the largest animal known to have ever lived, is a creature of stupendous size, stretching about thirty meters from nose to tail.",
+    "form": "stupendous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the epic, the hero stands before a stupendous mountain of gold guarded by a dragon whose wings blot out the sun.",
+    "form": "stupendous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the novel, the narrator describes the stupendous waterfall, whose thunder shakes the ground long before the travelers can see it.",
+    "form": "stupendous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that the stupendous growth of cities in the last two centuries has changed how families live, work, and meet each other.",
+    "form": "stupendous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Economists marvel at the stupendous rise in global trade since the 1950s, as container ships and the internet have linked distant markets.",
+    "form": "stupendous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The marathon runner's stupendous finish, passing five rivals in the last kilometer, drew roaring applause from the crowd.",
+    "form": "stupendous",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Crowds gathered to see the stupendous fireworks display over the harbor, which lit the sky for nearly forty minutes.",
+    "form": "stupendous",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "stupere (Latin)",
+    "meaning": "to be amazed"
+   },
+   {
+    "part": "-ous (Latin)",
+    "meaning": "full of"
+   }
+  ],
+  "context": {
+   "text": "The first-time visitors gasped at the ______ cathedral, whose towers rose higher than any building they had ever seen and whose ceiling glowed with golden light.",
+   "options": [
+    "cramped",
+    "stupendous",
+    "abandoned",
+    "frequent"
+   ],
+   "answer": 1,
+   "why": "The towers and golden ceiling amazed the visitors, so the missing word means amazingly large and impressive."
+  }
+ },
+ {
+  "id": "abhorrent",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "morally hateful, inspiring deep horror and rejection",
+    "synonyms": [
+     "detestable",
+     "loathsome",
+     "odious"
+    ],
+    "antonyms": [
+     "admirable",
+     "commendable"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Many nations declared the use of poison gas in World War I abhorrent, and in 1925 they signed the Geneva Protocol prohibiting its use in war.",
+    "form": "abhorrent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Many Europeans in the 1700s found the public torture of prisoners abhorrent, and writers such as Cesare Beccaria argued that it should end.",
+    "form": "abhorrent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Many scientists consider experiments that cause needless suffering to animals abhorrent, which is why modern research follows strict ethical rules.",
+    "form": "abhorrent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Many bioethicists consider medical experiments on people without their consent abhorrent, which is why modern research requires informed consent from every volunteer.",
+    "form": "abhorrent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the hero finds the baron's cruelty to his servants abhorrent and leaves the castle rather than serve him a day longer.",
+    "form": "abhorrent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the myth, the king's plan to sacrifice his own daughter seems abhorrent to everyone in the court, though no one dares to stop him.",
+    "form": "abhorrent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Psychologists note that most people find cruelty to helpless victims abhorrent, a reaction that often appears across many different cultures.",
+    "form": "abhorrent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Anthropologists note that practices once seen as ordinary, such as child labor, are now often regarded as abhorrent as public attitudes change over time.",
+    "form": "abhorrent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Leaders from many countries condemned the attack on civilians as abhorrent and called for those responsible to be brought to justice.",
+    "form": "abhorrent",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Several sponsors dropped the team after a video showed coaches mistreating young players, calling the behavior abhorrent.",
+    "form": "abhorrent",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "ab- (Latin)",
+    "meaning": "away from"
+   },
+   {
+    "part": "horrere (Latin)",
+    "meaning": "to shudder"
+   }
+  ],
+  "context": {
+   "text": "Most of the villagers found the cruelty of the new landlord ______, and they gathered in the square to demand that he stop mistreating the farmers.",
+   "options": [
+    "humorous",
+    "confusing",
+    "fashionable",
+    "abhorrent"
+   ],
+   "answer": 3,
+   "why": "They demanded he stop his cruelty, so the missing word means morally hateful."
+  }
+ },
+ {
+  "id": "pompous",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "acting self-important and trying to impress others with grand words or manners",
+    "synonyms": [
+     "pretentious",
+     "self-important",
+     "bombastic"
+    ],
+    "antonyms": [
+     "modest",
+     "humble"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Some courtiers privately found the gold-covered rooms and long ceremonies of Louis XIV at Versailles pompous, though few dared to say so aloud.",
+    "form": "pompous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Foreign observers often described Mussolini's balcony speeches in Rome, with their grand poses and loud promises, as pompous.",
+    "form": "pompous",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Scientists sometimes criticize pompous language in research papers, since long, fancy words can hide weak evidence rather than explain it.",
+    "form": "pompous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Patients often trust a doctor less when the physician acts pompous and lists his titles instead of listening carefully to their symptoms.",
+    "form": "pompous",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In Pride and Prejudice, Mr. Collins gives pompous speeches full of flattery and stiff phrases, boasting constantly about his connection to a noble lady.",
+    "form": "pompous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the play, the pompous lord uses long, fancy words to describe a simple breakfast, and the servants struggle not to laugh.",
+    "form": "pompous",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that people who show off their titles and wealth in every conversation often come across as pompous rather than impressive.",
+    "form": "pompous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Sociolinguists note that speakers who use overly formal words in casual settings may be seen as pompous rather than well educated by their peers.",
+    "form": "pompous",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Viewers mocked the pompous way the talk show host introduced himself as the greatest interviewer of his generation.",
+    "form": "pompous",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Critics said the senator's pompous speech, full of long phrases and self-praise, said very little about the actual bill.",
+    "form": "pompous",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "pompa (Latin)",
+    "meaning": "procession, display"
+   },
+   {
+    "part": "-ous (Latin)",
+    "meaning": "full of"
+   }
+  ],
+  "context": {
+   "text": "The ______ speaker talked for an hour about his own awards and famous friends, using long, fancy words that left the audience yawning and checking their watches.",
+   "options": [
+    "pompous",
+    "exhausted",
+    "hasty",
+    "nervous"
+   ],
+   "answer": 0,
+   "why": "He bragged and used fancy words to impress, so the missing word means self-important."
+  }
+ },
+ {
+  "id": "patronize",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "to treat someone as less intelligent or capable than oneself",
+    "synonyms": [
+     "condescend",
+     "talk down to"
+    ],
+    "antonyms": [
+     "respect",
+     "honor"
+    ]
+   },
+   {
+    "pos": "verb",
+    "def": "to be a regular customer of a shop or business",
+    "synonyms": [
+     "frequent",
+     "shop at"
+    ],
+    "antonyms": [
+     "avoid",
+     "boycott"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Many nineteenth-century male reformers patronized women activists, praising their kindness while refusing to take their political demands seriously.",
+    "form": "patronized",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Wealthy Parisians in the 1700s patronized the city's cafés and salons, and these places became centers of conversation and new ideas.",
+    "form": "patronized",
+    "sense": 1,
+    "field": "History"
+   },
+   {
+    "text": "Medical researchers who study doctor-patient talk warn that clinicians may patronize patients by oversimplifying, which can leave patients less able to follow treatment.",
+    "form": "patronize",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "A science teacher who patronizes students by explaining every step slowly may discourage the curious questions that drive real experiments.",
+    "form": "patronizes",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the wealthy aunt patronizes the poor cousin, praising her small talents in a tone that makes the girl feel foolish.",
+    "form": "patronizes",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the old king patronizes the village bakery every morning, buying warm bread and leaving a gold coin on the counter.",
+    "form": "patronizes",
+    "sense": 1,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that adults who patronize teenagers, talking down to them about growing up, often lose their trust.",
+    "form": "patronize",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Economists observe that small neighborhood shops survive when local residents choose to patronize them instead of buying everything from large chains.",
+    "form": "patronize",
+    "sense": 1,
+    "field": "Social science"
+   },
+   {
+    "text": "Viewers criticized the presenter for patronizing the young athlete, praising her for speaking so clearly on live television as if that were surprising.",
+    "form": "patronizing",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "City leaders urged residents to patronize local restaurants during the festival, hoping that the extra customers would help small businesses recover.",
+    "form": "patronize",
+    "sense": 1,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "pater (Latin)",
+    "meaning": "father"
+   },
+   {
+    "part": "patronus (Latin)",
+    "meaning": "protector, defender"
+   }
+  ],
+  "context": {
+   "text": "The professor tried to be kind, but he began to ______ the students, explaining simple ideas in a slow, sugary voice as though they were small children.",
+   "options": [
+    "reassure",
+    "interview",
+    "patronize",
+    "outwit"
+   ],
+   "answer": 2,
+   "why": "He talked down to the students as if they were children, so the missing word means to treat as less capable."
+  }
+ },
+ {
+  "id": "recurrent",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "happening or appearing again and again over time",
+    "synonyms": [
+     "repeated",
+     "periodic",
+     "frequent"
+    ],
+    "antonyms": [
+     "rare",
+     "isolated"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "The Nile's recurrent floods each year left rich soil on the fields, and the ancient Egyptians planned their farming calendar around them.",
+    "form": "recurrent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Recurrent outbreaks of plague struck Europe after the Black Death of the 1340s, and repeated waves of disease slowed the recovery of its cities.",
+    "form": "Recurrent",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Scientists track recurrent patterns such as El Niño, a warming of Pacific waters that returns every few years and changes weather around the world.",
+    "form": "recurrent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "Doctors say that recurrent infections, which keep coming back after treatment, may signal that the immune system needs closer study.",
+    "form": "recurrent",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, a recurrent dream of a burning house haunts the heroine every winter and finally leads her back to her childhood home.",
+    "form": "recurrent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the poem, the recurrent image of a lighthouse returns in every stanza, giving the stormy sea a steady sense of hope.",
+    "form": "recurrent",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that recurrent economic crises can slowly change how people save money and trust banks, especially after they lose jobs or savings.",
+    "form": "recurrent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Political scientists note that recurrent conflicts between neighboring states can last for generations when old disputes remain unresolved and each side remembers past wars.",
+    "form": "recurrent",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Residents complained about recurrent power cuts in the neighborhood, which seemed to happen every time the weather turned hot.",
+    "form": "recurrent",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Fans were frustrated by the team's recurrent mistakes in the final minutes, which cost it three games in a single month.",
+    "form": "recurrent",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "re- (Latin)",
+    "meaning": "again"
+   },
+   {
+    "part": "currere (Latin)",
+    "meaning": "to run"
+   }
+  ],
+  "context": {
+   "text": "Because of the ______ floods that returned to the valley every spring, the villagers built their houses on high ground and kept boats ready at all times.",
+   "options": [
+    "catastrophic",
+    "recurrent",
+    "unexpected",
+    "gigantic"
+   ],
+   "answer": 1,
+   "why": "The floods returned every spring, so the missing word means happening again and again."
+  }
+ },
+ {
+  "id": "intolerant",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "unwilling to accept people or ideas that differ from one's own",
+    "synonyms": [
+     "bigoted",
+     "narrow-minded",
+     "prejudiced"
+    ],
+    "antonyms": [
+     "tolerant",
+     "open-minded"
+    ]
+   },
+   {
+    "pos": "adj",
+    "def": "unable to withstand or digest a certain substance or condition",
+    "synonyms": [
+     "sensitive",
+     "vulnerable"
+    ],
+    "antonyms": [
+     "resistant",
+     "hardy"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "In 1492, the intolerant rulers of Spain ordered Jews who refused to convert to leave the kingdom, forcing many families to abandon their homes.",
+    "form": "intolerant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Intolerant leaders in Europe during the 1600s often punished people who followed a different faith, and some families fled to the American colonies.",
+    "form": "Intolerant",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Some plants are intolerant of shade and grow poorly under tall trees, which is why they thrive in open fields.",
+    "form": "intolerant",
+    "sense": 1,
+    "field": "Science"
+   },
+   {
+    "text": "People who are lactose intolerant lack enough of an enzyme to digest milk sugar, so dairy products can upset their stomachs.",
+    "form": "intolerant",
+    "sense": 1,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the intolerant headmaster punishes any student who hums, laughs, or reads a book he has not approved.",
+    "form": "intolerant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the fable, the intolerant owl scolds every bird that sings during the day and drives the sparrows from the forest.",
+    "form": "intolerant",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Sociologists note that intolerant communities, which reject newcomers and unfamiliar customs, may lose the new ideas that outsiders could bring.",
+    "form": "intolerant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Psychologists observe that people who feel afraid or insecure are sometimes more intolerant of those who think differently.",
+    "form": "intolerant",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Critics called the town council's ban on signs in other languages intolerant, arguing that it made immigrant families feel unwelcome in their own neighborhood.",
+    "form": "intolerant",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Students at the university signed a letter criticizing the intolerant tone of the online comments, which mocked anyone with a different opinion.",
+    "form": "intolerant",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "tolerare (Latin)",
+    "meaning": "to bear, to endure"
+   }
+  ],
+  "context": {
+   "text": "The ______ neighbor shouted at every family that played music or cooked foods from other countries, and he demanded that the whole street follow his own customs.",
+   "options": [
+    "protective",
+    "nostalgic",
+    "boisterous",
+    "intolerant"
+   ],
+   "answer": 3,
+   "why": "He rejected other customs, so the missing word means unwilling to accept what is different."
+  }
+ },
+ {
+  "id": "sentient",
+  "senses": [
+   {
+    "pos": "adj",
+    "def": "able to feel and perceive things through the senses",
+    "synonyms": [
+     "conscious",
+     "aware",
+     "feeling"
+    ],
+    "antonyms": [
+     "insentient",
+     "unfeeling"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Jeremy Bentham argued in the late 1700s that animals deserve moral concern because they are sentient and can suffer, whether or not they can reason.",
+    "form": "sentient",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Ancient Greek philosophers debated which creatures were sentient, with Aristotle describing animals as having senses and feelings but not human reason.",
+    "form": "sentient",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Many scientists think that vertebrates are sentient, since their nervous systems process pain and other feelings in ways that resemble our own.",
+    "form": "sentient",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In 2012, a group of neuroscientists issued the Cambridge Declaration, stating that mammals, birds, and other animals have brain structures linked to conscious experience and are likely sentient.",
+    "form": "sentient",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the explorers discover that the planet's glowing mist is a sentient being that can feel loneliness and fear.",
+    "form": "sentient",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the story, the old robot slowly becomes sentient, noticing the warmth of the sun and feeling sad when its owner leaves.",
+    "form": "sentient",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "Psychologists note that once people see an animal as sentient, they are often more willing to support laws that protect it from cruelty.",
+    "form": "sentient",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Cognitive scientists debate whether a machine could ever be sentient or whether it would only imitate the feelings of living things.",
+    "form": "sentient",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Britain passed an animal welfare law in 2022 that recognizes octopuses and crabs as sentient animals, so officials must consider their welfare when making new policies.",
+    "form": "sentient",
+    "sense": 0,
+    "field": "Current affairs"
+   },
+   {
+    "text": "Tech experts argue about whether chatbots could ever become sentient, though most say today's programs only predict words rather than feel anything.",
+    "form": "sentient",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "sentire (Latin)",
+    "meaning": "to feel"
+   },
+   {
+    "part": "-ent (Latin)",
+    "meaning": "being, doing"
+   }
+  ],
+  "context": {
+   "text": "The scientists argued that the dog is ______, because it shows signs of feeling pain, fear, and joy and, in careful tests, remembers people who treat it kindly or badly.",
+   "options": [
+    "domesticated",
+    "fragile",
+    "sentient",
+    "nocturnal"
+   ],
+   "answer": 2,
+   "why": "The dog feels pain, fear, and joy, so the missing word means able to feel and perceive."
+  }
+ },
+ {
+  "id": "refine",
+  "senses": [
+   {
+    "pos": "verb",
+    "def": "to improve something by making small changes",
+    "synonyms": [
+     "polish",
+     "revise",
+     "hone"
+    ],
+    "antonyms": [
+     "worsen",
+     "spoil"
+    ]
+   },
+   {
+    "pos": "verb",
+    "def": "to remove unwanted materials from a substance",
+    "synonyms": [
+     "purify",
+     "cleanse"
+    ],
+    "antonyms": [
+     "contaminate",
+     "pollute"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "text": "Medieval metalworkers learned to refine silver by heating it with lead in a small furnace, which drew away impurities and left the bright metal.",
+    "form": "refine",
+    "sense": 1,
+    "field": "History"
+   },
+   {
+    "text": "Johannes Gutenberg spent years working to refine his printing method, testing metal type and oil-based ink until the pages came out clean and sharp.",
+    "form": "refine",
+    "sense": 0,
+    "field": "History"
+   },
+   {
+    "text": "Oil companies refine crude oil by heating it and separating the liquid into gasoline, diesel, and other fuels.",
+    "form": "refine",
+    "sense": 1,
+    "field": "Science"
+   },
+   {
+    "text": "Scientists refine their theories as new evidence appears, changing small details so that the idea matches the data more closely.",
+    "form": "refine",
+    "sense": 0,
+    "field": "Science"
+   },
+   {
+    "text": "In the novel, the poet spends the whole winter trying to refine a single poem, changing a word here and a comma there.",
+    "form": "refine",
+    "sense": 0,
+    "field": "Literature"
+   },
+   {
+    "text": "In the tale, the dwarf uses his furnace to refine the raw gold and remove every trace of dirt.",
+    "form": "refine",
+    "sense": 1,
+    "field": "Literature"
+   },
+   {
+    "text": "Survey researchers often refine their questions after a pilot test, since unclear wording can lead to confusing answers from the people who respond.",
+    "form": "refine",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "Writing teachers note that students can refine their writing by revising drafts several times and listening to feedback from their classmates.",
+    "form": "refine",
+    "sense": 0,
+    "field": "Social science"
+   },
+   {
+    "text": "The plant will refine sugar from sugar cane, and local officials hope that the new factory will create jobs in the region.",
+    "form": "refine",
+    "sense": 1,
+    "field": "Current affairs"
+   },
+   {
+    "text": "After weeks of public comments, city officials decided to refine the bus plan, moving two stops closer to the hospital.",
+    "form": "refine",
+    "sense": 0,
+    "field": "Current affairs"
+   }
+  ],
+  "roots": [
+   {
+    "part": "re- (Latin)",
+    "meaning": "again"
+   },
+   {
+    "part": "finis (Latin)",
+    "meaning": "end, limit"
+   }
+  ],
+  "context": {
+   "text": "After the first test, the engineers decided to ______ their design, making small changes to the wings so the paper airplane would fly farther across the room.",
+   "options": [
+    "abandon",
+    "refine",
+    "replicate",
+    "photograph"
+   ],
+   "answer": 1,
+   "why": "They made small changes to improve the design, so the missing word means to improve by small changes."
+  }
+ }
+]
