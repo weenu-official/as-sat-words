@@ -8623,7 +8623,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "widespread; common in a particular place or time"
+     "def": "widespread; common in a particular place or time",
+     "synonyms": [
+      "widespread",
+      "common",
+      "pervasive"
+     ],
+     "antonyms": [
+      "rare",
+      "uncommon"
+     ]
     }
    ],
    "examples": [
@@ -8696,6 +8705,27 @@
     "zipf": 3.78,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "prae- (Latin)",
+     "meaning": "before, beyond"
+    },
+    {
+     "part": "valere (Latin)",
+     "meaning": "to be strong"
+    }
+   ],
+   "context": {
+    "text": "In the nineteenth century, tuberculosis was so ______ in many crowded cities that numerous families knew someone who had suffered from it.",
+    "options": [
+     "prevalent",
+     "deadly",
+     "seasonal",
+     "mysterious"
+    ],
+    "answer": 0,
+    "why": "Nearly every family knowing a sufferer shows the illness was widespread."
    }
   },
   {
@@ -8711,7 +8741,15 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "the ability to understand something"
+     "def": "the ability to understand something",
+     "synonyms": [
+      "understanding",
+      "grasp"
+     ],
+     "antonyms": [
+      "incomprehension",
+      "misunderstanding"
+     ]
     }
    ],
    "examples": [
@@ -8784,6 +8822,27 @@
     "zipf": 3.57,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "com- (Latin)",
+     "meaning": "completely, together"
+    },
+    {
+     "part": "prehendere (Latin)",
+     "meaning": "to grasp"
+    }
+   ],
+   "context": {
+    "text": "The teacher noticed that the students could read the passage aloud fluently, yet their ______ of its meaning was poor, since few could explain what the author was arguing.",
+    "options": [
+     "retention",
+     "appreciation",
+     "critique",
+     "comprehension"
+    ],
+    "answer": 3,
+    "why": "Being unable to explain the argument shows poor understanding."
    }
   },
   {
@@ -8799,11 +8858,28 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to speed up"
+     "def": "to speed up",
+     "synonyms": [
+      "quicken",
+      "hasten",
+      "hurry"
+     ],
+     "antonyms": [
+      "decelerate",
+      "slow"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to make something happen sooner or faster"
+     "def": "to make something happen sooner or faster",
+     "synonyms": [
+      "expedite",
+      "precipitate"
+     ],
+     "antonyms": [
+      "delay",
+      "postpone"
+     ]
     }
    ],
    "examples": [
@@ -8876,6 +8952,27 @@
     "zipf": 3.66,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "accelerare (Latin)",
+     "meaning": "to hasten"
+    },
+    {
+     "part": "celer (Latin)",
+     "meaning": "swift, quick"
+    }
+   ],
+   "context": {
+    "text": "The coach hoped the new training program would ______ the young swimmer's progress, helping her reach national level a year earlier than she otherwise might.",
+    "options": [
+     "monitor",
+     "accelerate",
+     "maintain",
+     "measure"
+    ],
+    "answer": 1,
+    "why": "Reaching a goal a year earlier means making progress happen sooner."
    }
   },
   {
@@ -8891,11 +8988,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "logical and consistent; clearly connected"
+     "def": "logical and consistent; clearly connected",
+     "synonyms": [
+      "consistent",
+      "logical",
+      "unified"
+     ],
+     "antonyms": [
+      "incoherent",
+      "disjointed"
+     ]
     },
     {
      "pos": "adj",
-     "def": "able to speak or think clearly"
+     "def": "able to speak or think clearly",
+     "synonyms": [
+      "lucid",
+      "intelligible",
+      "clearheaded"
+     ],
+     "antonyms": [
+      "muddled",
+      "confused",
+      "unintelligible"
+     ]
     }
    ],
    "examples": [
@@ -8968,6 +9084,27 @@
     "zipf": 3.63,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "cohaerere (Latin)",
+     "meaning": "to stick together"
+    },
+    {
+     "part": "co- (Latin)",
+     "meaning": "together"
+    }
+   ],
+   "context": {
+    "text": "The lawyer's closing argument was so ______ that jurors who had struggled for weeks to follow the trial said the whole case finally made sense to them.",
+    "options": [
+     "lengthy",
+     "emotional",
+     "coherent",
+     "repetitive"
+    ],
+    "answer": 2,
+    "why": "Pieces of evidence clearly connected to one another make the argument logical and connected."
    }
   },
   {
@@ -8983,7 +9120,16 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "bitter anger about being treated unfairly"
+     "def": "bitter anger about being treated unfairly",
+     "synonyms": [
+      "bitterness",
+      "indignation",
+      "animosity"
+     ],
+     "antonyms": [
+      "goodwill",
+      "forgiveness"
+     ]
     }
    ],
    "examples": [
@@ -9056,6 +9202,27 @@
     "zipf": 3.61,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ressentir (French)",
+     "meaning": "to feel strongly, to feel again"
+    },
+    {
+     "part": "sentire (Latin)",
+     "meaning": "to feel"
+    }
+   ],
+   "context": {
+    "text": "Years after being passed over for a promotion he believed he had earned, Marcus still felt a quiet ______ toward his manager, whom he blamed for the unfair decision, and he avoided speaking to her at company parties.",
+    "options": [
+     "resentment",
+     "disappointment",
+     "embarrassment",
+     "anxiety"
+    ],
+    "answer": 0,
+    "why": "Still avoiding the manager years later shows lingering bitter anger."
    }
   },
   {
@@ -9071,7 +9238,16 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "the quality of being based on reason and logic"
+     "def": "the quality of being based on reason and logic",
+     "synonyms": [
+      "reasonableness",
+      "logic",
+      "reason"
+     ],
+     "antonyms": [
+      "irrationality",
+      "unreason"
+     ]
     }
    ],
    "examples": [
@@ -9144,6 +9320,27 @@
     "zipf": 3.1,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "rationalis (Latin)",
+     "meaning": "of reason"
+    },
+    {
+     "part": "ratio (Latin)",
+     "meaning": "reckoning, reason"
+    }
+   ],
+   "context": {
+    "text": "In the middle of the panic, the captain's calm ______ kept the crew from making rash decisions, and he gave each order only after the facts were clear.",
+    "options": [
+     "confidence",
+     "optimism",
+     "intuition",
+     "rationality"
+    ],
+    "answer": 3,
+    "why": "Weighing each option carefully shows reason and logic."
    }
   },
   {
@@ -9159,11 +9356,31 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to be opposite to or inconsistent with something"
+     "def": "to be opposite to or inconsistent with something",
+     "synonyms": [
+      "negate",
+      "counter",
+      "conflict"
+     ],
+     "antonyms": [
+      "confirm",
+      "corroborate",
+      "accord"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to say that what someone said is wrong"
+     "def": "to say that what someone said is wrong",
+     "synonyms": [
+      "deny",
+      "refute",
+      "dispute"
+     ],
+     "antonyms": [
+      "agree",
+      "concur",
+      "affirm"
+     ]
     }
    ],
    "examples": [
@@ -9236,6 +9453,27 @@
     "zipf": 3.35,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "contradicere (Latin)",
+     "meaning": "to speak against"
+    },
+    {
+     "part": "dicere (Latin)",
+     "meaning": "to say"
+    }
+   ],
+   "context": {
+    "text": "The witness's new statement seemed to ______ the one she had given the police last week, in which she admitted entering the store, since she now claimed she had never been near it.",
+    "options": [
+     "clarify",
+     "supplement",
+     "contradict",
+     "paraphrase"
+    ],
+    "answer": 2,
+    "why": "Now denying what she earlier said opposes her earlier statement."
    }
   },
   {
@@ -9251,11 +9489,26 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to explain or show clearly by using examples"
+     "def": "to explain or show clearly by using examples",
+     "synonyms": [
+      "demonstrate",
+      "exemplify",
+      "clarify"
+     ],
+     "antonyms": [
+      "obscure",
+      "obfuscate"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to add pictures to a book or text"
+     "def": "to add pictures to a book or text",
+     "synonyms": [
+      "draw",
+      "depict",
+      "sketch"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -9328,6 +9581,23 @@
     "zipf": 3.71,
     "satSignal": "WIC answer choice",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "illustrare (Latin)",
+     "meaning": "to light up, to make clear"
+    }
+   ],
+   "context": {
+    "text": "To ______ how quickly bacteria can multiply, the teacher placed one grain of rice on the first square of a chessboard and then doubled the number of grains on each square that followed.",
+    "options": [
+     "summarize",
+     "illustrate",
+     "challenge",
+     "calculate"
+    ],
+    "answer": 1,
+    "why": "Using the rice example shows the idea clearly."
    }
   },
   {
@@ -9343,7 +9613,13 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "the most important and basic quality of something"
+     "def": "the most important and basic quality of something",
+     "synonyms": [
+      "core",
+      "heart",
+      "nature"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -9416,6 +9692,27 @@
     "zipf": 4.03,
     "satSignal": "Other RW text",
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "essentia (Latin)",
+     "meaning": "being, nature"
+    },
+    {
+     "part": "esse (Latin)",
+     "meaning": "to be"
+    }
+   ],
+   "context": {
+    "text": "Though the film skipped most of the town's landmarks and its history, critics said it captured the ______ of small-town life.",
+    "options": [
+     "essence",
+     "history",
+     "structure",
+     "irony"
+    ],
+    "answer": 0,
+    "why": "The basic defining quality, rather than every detail."
    }
   },
   {
@@ -9431,7 +9728,16 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to weaken something gradually or secretly"
+     "def": "to weaken something gradually or secretly",
+     "synonyms": [
+      "weaken",
+      "erode",
+      "subvert"
+     ],
+     "antonyms": [
+      "strengthen",
+      "reinforce"
+     ]
     }
    ],
    "examples": [
@@ -9504,6 +9810,27 @@
     "zipf": 3.65,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "under- (Old English)",
+     "meaning": "beneath"
+    },
+    {
+     "part": "minen (Middle English, from Old French miner)",
+     "meaning": "to dig, to tunnel"
+    }
+   ],
+   "context": {
+    "text": "Rumors spread by a jealous rival began to ______ the young manager's authority, as employees gradually lost confidence in her.",
+    "options": [
+     "publicize",
+     "imitate",
+     "undermine",
+     "centralize"
+    ],
+    "answer": 2,
+    "why": "Employees gradually losing trust shows authority being weakened gradually."
    }
   },
   {
