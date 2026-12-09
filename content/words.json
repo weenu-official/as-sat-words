@@ -27809,7 +27809,16 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to resist or remain undamaged by something"
+     "def": "to resist or remain undamaged by something",
+     "synonyms": [
+      "resist",
+      "endure",
+      "survive"
+     ],
+     "antonyms": [
+      "succumb",
+      "yield"
+     ]
     }
    ],
    "examples": [
@@ -27882,6 +27891,31 @@
     "zipf": 3.65,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "wiðstandan (Old English)",
+     "meaning": "to resist, to stand against"
+    },
+    {
+     "part": "wið (Old English)",
+     "meaning": "against"
+    },
+    {
+     "part": "standan (Old English)",
+     "meaning": "to stand"
+    }
+   ],
+   "context": {
+    "text": "The lighthouse was built of thick granite so that it could ______ the fierce storms that struck the rocky coast every winter.",
+    "options": [
+     "withstand",
+     "illuminate",
+     "monitor",
+     "deflect"
+    ],
+    "answer": 0,
+    "why": "Thick granite lets the tower resist storm damage."
    }
   },
   {
@@ -27897,7 +27931,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "based on personal feelings or opinions rather than facts"
+     "def": "based on personal feelings or opinions rather than facts",
+     "synonyms": [
+      "personal",
+      "opinionated",
+      "interpretive"
+     ],
+     "antonyms": [
+      "objective",
+      "impartial"
+     ]
     }
    ],
    "examples": [
@@ -27970,6 +28013,31 @@
     "zipf": 3.79,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "subjectus (Latin)",
+     "meaning": "lying under, subject to"
+    },
+    {
+     "part": "sub- (Latin)",
+     "meaning": "under"
+    },
+    {
+     "part": "jacere (Latin)",
+     "meaning": "to throw"
+    }
+   ],
+   "context": {
+    "text": "Whether a painting is beautiful is a ______ judgment, because two thoughtful viewers can look at the same canvas and honestly disagree.",
+    "options": [
+     "accurate",
+     "subjective",
+     "conventional",
+     "temporary"
+    ],
+    "answer": 1,
+    "why": "Honest disagreement shows the judgment rests on personal taste."
    }
   },
   {
@@ -27985,11 +28053,29 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to make someone feel isolated or unfriendly"
+     "def": "to make someone feel isolated or unfriendly",
+     "synonyms": [
+      "isolate",
+      "distance",
+      "estrange"
+     ],
+     "antonyms": [
+      "befriend",
+      "welcome"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to cause someone to stop supporting you"
+     "def": "to cause someone to stop supporting you",
+     "synonyms": [
+      "disaffect",
+      "antagonize",
+      "offend"
+     ],
+     "antonyms": [
+      "rally",
+      "endear"
+     ]
     }
    ],
    "examples": [
@@ -28062,6 +28148,27 @@
     "zipf": 3.03,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "alienus (Latin)",
+     "meaning": "belonging to another"
+    },
+    {
+     "part": "alius (Latin)",
+     "meaning": "other"
+    }
+   ],
+   "context": {
+    "text": "The senator's constant insults toward voters began to ______ even his loyal supporters, many of whom stopped attending his rallies.",
+    "options": [
+     "amuse",
+     "convince",
+     "alienate",
+     "reward"
+    ],
+    "answer": 2,
+    "why": "Insults drive supporters away until they stop backing him."
    }
   },
   {
@@ -28077,7 +28184,15 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "an idea or feeling a word suggests beyond its literal meaning"
+     "def": "an idea or feeling a word suggests beyond its literal meaning",
+     "synonyms": [
+      "implication",
+      "undertone",
+      "association"
+     ],
+     "antonyms": [
+      "denotation"
+     ]
     }
    ],
    "examples": [
@@ -28150,6 +28265,31 @@
     "zipf": 2.94,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "connotatio (Medieval Latin)",
+     "meaning": "an additional meaning"
+    },
+    {
+     "part": "connotare (Medieval Latin)",
+     "meaning": "to mark along with"
+    },
+    {
+     "part": "notare (Latin)",
+     "meaning": "to mark"
+    }
+   ],
+   "context": {
+    "text": "Although cheap and inexpensive both describe a low price, the first word carries a negative ______ of poor quality, so advertisers usually choose the second.",
+    "options": [
+     "definition",
+     "function",
+     "origin",
+     "connotation"
+    ],
+    "answer": 3,
+    "why": "The suggested feeling of poor quality goes beyond literal meaning."
    }
   },
   {
@@ -28165,7 +28305,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "acting suddenly without thinking carefully"
+     "def": "acting suddenly without thinking carefully",
+     "synonyms": [
+      "rash",
+      "hasty",
+      "reckless"
+     ],
+     "antonyms": [
+      "cautious",
+      "deliberate"
+     ]
     }
    ],
    "examples": [
@@ -28238,6 +28387,27 @@
     "zipf": 3.27,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "impulsivus (Latin)",
+     "meaning": "driven by impulse"
+    },
+    {
+     "part": "impellere (Latin)",
+     "meaning": "to push against"
+    }
+   ],
+   "context": {
+    "text": "Without checking his bank balance, the ______ shopper bought an expensive jacket the moment he saw it, then regretted the purchase on the bus ride home.",
+    "options": [
+     "impulsive",
+     "skeptical",
+     "ambitious",
+     "generous"
+    ],
+    "answer": 0,
+    "why": "Buying instantly without thinking and regretting it shows acting on a sudden urge."
    }
   },
   {
@@ -28253,7 +28423,13 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "deeply moving; causing a strong feeling of sadness"
+     "def": "deeply moving; causing a strong feeling of sadness",
+     "synonyms": [
+      "touching",
+      "moving",
+      "affecting"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -28326,6 +28502,27 @@
     "zipf": 3.27,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "poignant (Old French)",
+     "meaning": "stinging, piercing"
+    },
+    {
+     "part": "pungere (Latin)",
+     "meaning": "to prick, to sting"
+    }
+   ],
+   "context": {
+    "text": "The documentary's final scene, in which an elderly veteran quietly folds the flag once draped over his brother's coffin, was so ______ that many viewers wept openly.",
+    "options": [
+     "humorous",
+     "puzzling",
+     "poignant",
+     "technical"
+    ],
+    "answer": 2,
+    "why": "Weeping viewers show a deeply moving, sad scene."
    }
   },
   {
@@ -28341,7 +28538,13 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "correctly predicting what will happen"
+     "def": "correctly predicting what will happen",
+     "synonyms": [
+      "prescient",
+      "predictive",
+      "foretelling"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -28414,6 +28617,31 @@
     "zipf": 3.19,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "prophetes (Greek)",
+     "meaning": "one who speaks for a god"
+    },
+    {
+     "part": "pro (Greek)",
+     "meaning": "before, forth"
+    },
+    {
+     "part": "phanai (Greek)",
+     "meaning": "to speak"
+    }
+   ],
+   "context": {
+    "text": "Her warning two years earlier that the bridge's cables were corroding proved ______ when a section collapsed during the spring floods.",
+    "options": [
+     "accidental",
+     "exaggerated",
+     "hasty",
+     "prophetic"
+    ],
+    "answer": 3,
+    "why": "The warning came true, so it correctly predicted the event."
    }
   },
   {
@@ -28429,7 +28657,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "quiet and deeply thoughtful"
+     "def": "quiet and deeply thoughtful",
+     "synonyms": [
+      "contemplative",
+      "reflective",
+      "pensive"
+     ],
+     "antonyms": [
+      "thoughtless",
+      "frivolous"
+     ]
     }
    ],
    "examples": [
@@ -28502,6 +28739,23 @@
     "zipf": 2.86,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "meditari (Latin)",
+     "meaning": "to think over, to reflect"
+    }
+   ],
+   "context": {
+    "text": "On Sunday mornings the old fisherman sat on the dock in a ______ mood, saying nothing for hours as he watched the water.",
+    "options": [
+     "nervous",
+     "meditative",
+     "sullen",
+     "impatient"
+    ],
+    "answer": 1,
+    "why": "Silent hours of quiet thought show a deeply thoughtful mood."
    }
   },
   {
@@ -28517,7 +28771,14 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "too extreme or unusual to be described"
+     "def": "too extreme or unusual to be described",
+     "synonyms": [
+      "ineffable",
+      "inexpressible"
+     ],
+     "antonyms": [
+      "describable"
+     ]
     }
    ],
    "examples": [
@@ -28590,6 +28851,27 @@
     "zipf": 2.9,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "describere (Latin)",
+     "meaning": "to write down, to copy"
+    }
+   ],
+   "context": {
+    "text": "Climbing out of the canyon at dawn, the hikers felt a joy so ______ that none of them could find words to share it, so they simply stood in silence.",
+    "options": [
+     "indescribable",
+     "embarrassing",
+     "fleeting",
+     "unfamiliar"
+    ],
+    "answer": 0,
+    "why": "No words could capture the feeling."
    }
   },
   {
@@ -28605,7 +28887,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "resisting authority or control"
+     "def": "resisting authority or control",
+     "synonyms": [
+      "defiant",
+      "insubordinate",
+      "disobedient"
+     ],
+     "antonyms": [
+      "obedient",
+      "compliant"
+     ]
     }
    ],
    "examples": [
@@ -28678,6 +28969,31 @@
     "zipf": 3.36,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "rebellis (Latin)",
+     "meaning": "insurgent, warlike"
+    },
+    {
+     "part": "rebellare (Latin)",
+     "meaning": "to renew war"
+    },
+    {
+     "part": "bellum (Latin)",
+     "meaning": "war"
+    }
+   ],
+   "context": {
+    "text": "The headmaster's strict dress code only made the students more ______, and by spring half of them were arriving in costumes designed to annoy him.",
+    "options": [
+     "superstitious",
+     "anxious",
+     "rebellious",
+     "ambitious"
+    ],
+    "answer": 2,
+    "why": "Deliberately annoying the headmaster shows resistance to authority."
    }
   },
   {
