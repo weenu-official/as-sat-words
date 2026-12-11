@@ -31451,7 +31451,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "generously helping others, especially by giving money to good causes"
+     "def": "generously helping others, especially by giving money to good causes",
+     "synonyms": [
+      "charitable",
+      "generous",
+      "benevolent"
+     ],
+     "antonyms": [
+      "selfish",
+      "stingy"
+     ]
     }
    ],
    "examples": [
@@ -31524,6 +31533,31 @@
     "zipf": 3.21,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "philanthropia (Greek)",
+     "meaning": "love of humanity"
+    },
+    {
+     "part": "philos (Greek)",
+     "meaning": "loving"
+    },
+    {
+     "part": "anthropos (Greek)",
+     "meaning": "human being"
+    }
+   ],
+   "context": {
+    "text": "After selling his software company, the founder gave most of his fortune to a fund for rural schools and hospitals, and even his closest friends were surprised by the ______ gesture.",
+    "options": [
+     "pragmatic",
+     "impulsive",
+     "eccentric",
+     "philanthropic"
+    ],
+    "answer": 3,
+    "why": "Giving a fortune to schools and hospitals is generous help for good causes."
    }
   },
   {
@@ -31539,7 +31573,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "extremely fierce, violent, or intense"
+     "def": "extremely fierce, violent, or intense",
+     "synonyms": [
+      "fierce",
+      "savage",
+      "vicious"
+     ],
+     "antonyms": [
+      "gentle",
+      "tame"
+     ]
     }
    ],
    "examples": [
@@ -31612,6 +31655,23 @@
     "zipf": 3.21,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ferox (Latin)",
+     "meaning": "wild, fierce"
+    }
+   ],
+   "context": {
+    "text": "The hikers froze when a ______ growl echoed from the thicket, and the wolf that burst out bared its teeth and lunged toward the trail.",
+    "options": [
+     "ferocious",
+     "plaintive",
+     "muffled",
+     "tentative"
+    ],
+    "answer": 0,
+    "why": "A violent, attacking animal growl is extremely fierce."
    }
   },
   {
@@ -31627,11 +31687,24 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to prevent a plan or effort from succeeding"
+     "def": "to prevent a plan or effort from succeeding",
+     "synonyms": [
+      "thwart",
+      "foil",
+      "block"
+     ],
+     "antonyms": [
+      "enable"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to make someone feel upset because they cannot achieve something"
+     "def": "to make someone feel upset because they cannot achieve something",
+     "synonyms": [
+      "irritate",
+      "exasperate"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -31704,6 +31777,27 @@
     "zipf": 2.99,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "frustrari (Latin)",
+     "meaning": "to deceive, to disappoint"
+    },
+    {
+     "part": "frustra (Latin)",
+     "meaning": "in vain"
+    }
+   ],
+   "context": {
+    "text": "A sudden snowstorm threatened to ______ the climbers' plan to reach the summit, and by the time the winds died down, the team had run out of food and had to turn back.",
+    "options": [
+     "review",
+     "expedite",
+     "frustrate",
+     "announce"
+    ],
+    "answer": 2,
+    "why": "A storm that makes the plan fail would frustrate it."
    }
   },
   {
@@ -31719,7 +31813,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "unwilling or unable to believe something"
+     "def": "unwilling or unable to believe something",
+     "synonyms": [
+      "skeptical",
+      "disbelieving"
+     ],
+     "antonyms": [
+      "credulous",
+      "gullible"
+     ]
     }
    ],
    "examples": [
@@ -31792,6 +31894,31 @@
     "zipf": 2.81,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "credulus (Latin)",
+     "meaning": "believing"
+    },
+    {
+     "part": "credere (Latin)",
+     "meaning": "to believe"
+    }
+   ],
+   "context": {
+    "text": "When the pilot claimed that she had flown a small propeller plane across the Pacific Ocean in a single afternoon, the passengers were ______ and demanded to see the flight records.",
+    "options": [
+     "eager",
+     "incredulous",
+     "grateful",
+     "envious"
+    ],
+    "answer": 1,
+    "why": "Demanding proof shows they could not believe her claim."
    }
   },
   {
@@ -31807,11 +31934,25 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "playfully unusual or fanciful"
+     "def": "playfully unusual or fanciful",
+     "synonyms": [
+      "playful",
+      "fanciful",
+      "quirky"
+     ],
+     "antonyms": []
     },
     {
      "pos": "adj",
-     "def": "acting on sudden impulse rather than reason"
+     "def": "acting on sudden impulse rather than reason",
+     "synonyms": [
+      "capricious",
+      "impulsive"
+     ],
+     "antonyms": [
+      "deliberate",
+      "methodical"
+     ]
     }
    ],
    "examples": [
@@ -31884,6 +32025,27 @@
     "zipf": 3.1,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "whim (English)",
+     "meaning": "a sudden fancy"
+    },
+    {
+     "part": "-ical (Greek)",
+     "meaning": "relating to"
+    }
+   ],
+   "context": {
+    "text": "The architect's ______ design for the children's library featured a slide that wound down from the second floor and a reading nook built inside a giant tree trunk.",
+    "options": [
+     "whimsical",
+     "functional",
+     "minimalist",
+     "neglected"
+    ],
+    "answer": 0,
+    "why": "A slide and a tree-trunk nook are playfully unusual features."
    }
   },
   {
@@ -31899,7 +32061,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "incorrect; based on a mistake"
+     "def": "incorrect; based on a mistake",
+     "synonyms": [
+      "incorrect",
+      "mistaken",
+      "faulty"
+     ],
+     "antonyms": [
+      "accurate",
+      "correct"
+     ]
     }
    ],
    "examples": [
@@ -31972,6 +32143,27 @@
     "zipf": 3.22,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "erroneus (Latin)",
+     "meaning": "wandering, straying"
+    },
+    {
+     "part": "errare (Latin)",
+     "meaning": "to wander"
+    }
+   ],
+   "context": {
+    "text": "The newspaper printed a correction the next morning, admitting that its earlier report on the mayor's travel budget was ______ and had listed figures from the wrong year.",
+    "options": [
+     "controversial",
+     "exhaustive",
+     "erroneous",
+     "premature"
+    ],
+    "answer": 2,
+    "why": "Figures from the wrong year make the report based on a mistake."
    }
   },
   {
@@ -31988,11 +32180,27 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "showing great skill; complete or perfect"
+     "def": "showing great skill; complete or perfect",
+     "synonyms": [
+      "accomplished",
+      "skilled",
+      "masterful"
+     ],
+     "antonyms": [
+      "inept",
+      "amateurish"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to complete or bring to perfection"
+     "def": "to complete or bring to perfection",
+     "synonyms": [
+      "complete",
+      "finalize"
+     ],
+     "antonyms": [
+      "begin"
+     ]
     }
    ],
    "examples": [
@@ -32065,6 +32273,31 @@
     "zipf": 3.04,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "consummatus (Latin)",
+     "meaning": "completed, perfected"
+    },
+    {
+     "part": "consummare (Latin)",
+     "meaning": "to complete"
+    },
+    {
+     "part": "summa (Latin)",
+     "meaning": "sum, total"
+    }
+   ],
+   "context": {
+    "text": "Audiences praised the pianist as a ______ performer whose flawless technique and emotional depth made even the most difficult pieces sound effortless.",
+    "options": [
+     "reluctant",
+     "renowned",
+     "fortunate",
+     "consummate"
+    ],
+    "answer": 3,
+    "why": "Flawless technique and effortless performance describe great skill."
    }
   },
   {
@@ -32081,11 +32314,28 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "not well known"
+     "def": "not well known",
+     "synonyms": [
+      "unknown",
+      "unheralded"
+     ],
+     "antonyms": [
+      "famous",
+      "renowned"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to hide or make unclear"
+     "def": "to hide or make unclear",
+     "synonyms": [
+      "conceal",
+      "cloud",
+      "blur"
+     ],
+     "antonyms": [
+      "reveal",
+      "clarify"
+     ]
     }
    ],
    "examples": [
@@ -32158,6 +32408,31 @@
     "zipf": 3.85,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "obscurus (Latin)",
+     "meaning": "dark, covered"
+    },
+    {
+     "part": "ob- (Latin)",
+     "meaning": "over"
+    },
+    {
+     "part": "*(s)keu- (Proto-Indo-European)",
+     "meaning": "to cover"
+    }
+   ],
+   "context": {
+    "text": "The poet's work was read by almost no one until a graduate student found her letters in an attic and brought her ______ poems to a wider audience.",
+    "options": [
+     "rhyming",
+     "obscure",
+     "lengthy",
+     "political"
+    ],
+    "answer": 1,
+    "why": "Nearly forgotten poems would be little known before being rediscovered."
    }
   },
   {
@@ -32173,7 +32448,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "permitted according to rules"
+     "def": "permitted according to rules",
+     "synonyms": [
+      "permitted",
+      "authorized",
+      "acceptable"
+     ],
+     "antonyms": [
+      "prohibited",
+      "forbidden"
+     ]
     }
    ],
    "examples": [
@@ -32246,6 +32530,31 @@
     "zipf": 2.97,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "allouer (Old French)",
+     "meaning": "to assign, to approve"
+    },
+    {
+     "part": "allocare (Latin)",
+     "meaning": "to allocate"
+    },
+    {
+     "part": "-able (Latin)",
+     "meaning": "capable of being"
+    }
+   ],
+   "context": {
+    "text": "Under the tournament rules, each team may bring a single substitute, so a second substitute on the bench is not ______ during official matches.",
+    "options": [
+     "required",
+     "recorded",
+     "allowable",
+     "insured"
+    ],
+    "answer": 2,
+    "why": "Rules permitting only one substitute make extra players not permitted."
    }
   },
   {
@@ -32261,7 +32570,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "not secure; dangerously likely to fall or fail"
+     "def": "not secure; dangerously likely to fall or fail",
+     "synonyms": [
+      "unstable",
+      "shaky",
+      "risky"
+     ],
+     "antonyms": [
+      "secure",
+      "stable"
+     ]
     }
    ],
    "examples": [
@@ -32334,6 +32652,27 @@
     "zipf": 3.27,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "precarius (Latin)",
+     "meaning": "obtained by asking, uncertain"
+    },
+    {
+     "part": "precari (Latin)",
+     "meaning": "to pray, to ask"
+    }
+   ],
+   "context": {
+    "text": "The climber's position on the narrow ledge was ______, since loose rocks beneath her boots could slip at any moment and send her tumbling down the cliff.",
+    "options": [
+     "precarious",
+     "secluded",
+     "elevated",
+     "familiar"
+    ],
+    "answer": 0,
+    "why": "Loose rocks that could slip make her position dangerously insecure."
    }
   },
   {

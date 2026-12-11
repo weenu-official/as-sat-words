@@ -1,0 +1,419 @@
+[
+ {
+  "id": "philanthropic",
+  "senses": [
+   {
+    "synonyms": [
+     "charitable",
+     "generous",
+     "benevolent"
+    ],
+    "antonyms": [
+     "selfish",
+     "stingy"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "philanthropia (Greek)",
+    "meaning": "love of humanity"
+   },
+   {
+    "part": "philos (Greek)",
+    "meaning": "loving"
+   },
+   {
+    "part": "anthropos (Greek)",
+    "meaning": "human being"
+   }
+  ],
+  "context": {
+   "text": "After selling his software company, the founder gave most of his fortune to a fund for rural schools and hospitals, and even his closest friends were surprised by the ______ gesture.",
+   "options": [
+    "pragmatic",
+    "impulsive",
+    "eccentric",
+    "philanthropic"
+   ],
+   "answer": 3,
+   "why": "Giving a fortune to schools and hospitals is generous help for good causes."
+  }
+ },
+ {
+  "id": "ferocious",
+  "senses": [
+   {
+    "synonyms": [
+     "fierce",
+     "savage",
+     "vicious"
+    ],
+    "antonyms": [
+     "gentle",
+     "tame"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "ferox (Latin)",
+    "meaning": "wild, fierce"
+   }
+  ],
+  "context": {
+   "text": "The hikers froze when a ______ growl echoed from the thicket, and the wolf that burst out bared its teeth and lunged toward the trail.",
+   "options": [
+    "ferocious",
+    "plaintive",
+    "muffled",
+    "tentative"
+   ],
+   "answer": 0,
+   "why": "A violent, attacking animal growl is extremely fierce."
+  }
+ },
+ {
+  "id": "frustrate",
+  "senses": [
+   {
+    "synonyms": [
+     "thwart",
+     "foil",
+     "block"
+    ],
+    "antonyms": [
+     "enable"
+    ]
+   },
+   {
+    "synonyms": [
+     "irritate",
+     "exasperate"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "frustrari (Latin)",
+    "meaning": "to deceive, to disappoint"
+   },
+   {
+    "part": "frustra (Latin)",
+    "meaning": "in vain"
+   }
+  ],
+  "context": {
+   "text": "A sudden snowstorm threatened to ______ the climbers' plan to reach the summit, and by the time the winds died down, the team had run out of food and had to turn back.",
+   "options": [
+    "review",
+    "expedite",
+    "frustrate",
+    "announce"
+   ],
+   "answer": 2,
+   "why": "A storm that makes the plan fail would frustrate it."
+  }
+ },
+ {
+  "id": "incredulous",
+  "senses": [
+   {
+    "synonyms": [
+     "skeptical",
+     "disbelieving"
+    ],
+    "antonyms": [
+     "credulous",
+     "gullible"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "credulus (Latin)",
+    "meaning": "believing"
+   },
+   {
+    "part": "credere (Latin)",
+    "meaning": "to believe"
+   }
+  ],
+  "context": {
+   "text": "When the pilot claimed that she had flown a small propeller plane across the Pacific Ocean in a single afternoon, the passengers were ______ and demanded to see the flight records.",
+   "options": [
+    "eager",
+    "incredulous",
+    "grateful",
+    "envious"
+   ],
+   "answer": 1,
+   "why": "Demanding proof shows they could not believe her claim."
+  }
+ },
+ {
+  "id": "whimsical",
+  "senses": [
+   {
+    "synonyms": [
+     "playful",
+     "fanciful",
+     "quirky"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "capricious",
+     "impulsive"
+    ],
+    "antonyms": [
+     "deliberate",
+     "methodical"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "whim (English)",
+    "meaning": "a sudden fancy"
+   },
+   {
+    "part": "-ical (Greek)",
+    "meaning": "relating to"
+   }
+  ],
+  "context": {
+   "text": "The architect's ______ design for the children's library featured a slide that wound down from the second floor and a reading nook built inside a giant tree trunk.",
+   "options": [
+    "whimsical",
+    "functional",
+    "minimalist",
+    "neglected"
+   ],
+   "answer": 0,
+   "why": "A slide and a tree-trunk nook are playfully unusual features."
+  }
+ },
+ {
+  "id": "erroneous",
+  "senses": [
+   {
+    "synonyms": [
+     "incorrect",
+     "mistaken",
+     "faulty"
+    ],
+    "antonyms": [
+     "accurate",
+     "correct"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "erroneus (Latin)",
+    "meaning": "wandering, straying"
+   },
+   {
+    "part": "errare (Latin)",
+    "meaning": "to wander"
+   }
+  ],
+  "context": {
+   "text": "The newspaper printed a correction the next morning, admitting that its earlier report on the mayor's travel budget was ______ and had listed figures from the wrong year.",
+   "options": [
+    "controversial",
+    "exhaustive",
+    "erroneous",
+    "premature"
+   ],
+   "answer": 2,
+   "why": "Figures from the wrong year make the report based on a mistake."
+  }
+ },
+ {
+  "id": "consummate",
+  "senses": [
+   {
+    "synonyms": [
+     "accomplished",
+     "skilled",
+     "masterful"
+    ],
+    "antonyms": [
+     "inept",
+     "amateurish"
+    ]
+   },
+   {
+    "synonyms": [
+     "complete",
+     "finalize"
+    ],
+    "antonyms": [
+     "begin"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "consummatus (Latin)",
+    "meaning": "completed, perfected"
+   },
+   {
+    "part": "consummare (Latin)",
+    "meaning": "to complete"
+   },
+   {
+    "part": "summa (Latin)",
+    "meaning": "sum, total"
+   }
+  ],
+  "context": {
+   "text": "Audiences praised the pianist as a ______ performer whose flawless technique and emotional depth made even the most difficult pieces sound effortless.",
+   "options": [
+    "reluctant",
+    "renowned",
+    "fortunate",
+    "consummate"
+   ],
+   "answer": 3,
+   "why": "Flawless technique and effortless performance describe great skill."
+  }
+ },
+ {
+  "id": "obscure",
+  "senses": [
+   {
+    "synonyms": [
+     "unknown",
+     "unheralded"
+    ],
+    "antonyms": [
+     "famous",
+     "renowned"
+    ]
+   },
+   {
+    "synonyms": [
+     "conceal",
+     "cloud",
+     "blur"
+    ],
+    "antonyms": [
+     "reveal",
+     "clarify"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "obscurus (Latin)",
+    "meaning": "dark, covered"
+   },
+   {
+    "part": "ob- (Latin)",
+    "meaning": "over"
+   },
+   {
+    "part": "*(s)keu- (Proto-Indo-European)",
+    "meaning": "to cover"
+   }
+  ],
+  "context": {
+   "text": "The poet's work was read by almost no one until a graduate student found her letters in an attic and brought her ______ poems to a wider audience.",
+   "options": [
+    "rhyming",
+    "obscure",
+    "lengthy",
+    "political"
+   ],
+   "answer": 1,
+   "why": "Nearly forgotten poems would be little known before being rediscovered."
+  }
+ },
+ {
+  "id": "allowable",
+  "senses": [
+   {
+    "synonyms": [
+     "permitted",
+     "authorized",
+     "acceptable"
+    ],
+    "antonyms": [
+     "prohibited",
+     "forbidden"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "allouer (Old French)",
+    "meaning": "to assign, to approve"
+   },
+   {
+    "part": "allocare (Latin)",
+    "meaning": "to allocate"
+   },
+   {
+    "part": "-able (Latin)",
+    "meaning": "capable of being"
+   }
+  ],
+  "context": {
+   "text": "Under the tournament rules, each team may bring a single substitute, so a second substitute on the bench is not ______ during official matches.",
+   "options": [
+    "required",
+    "recorded",
+    "allowable",
+    "insured"
+   ],
+   "answer": 2,
+   "why": "Rules permitting only one substitute make extra players not permitted."
+  }
+ },
+ {
+  "id": "precarious",
+  "senses": [
+   {
+    "synonyms": [
+     "unstable",
+     "shaky",
+     "risky"
+    ],
+    "antonyms": [
+     "secure",
+     "stable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "precarius (Latin)",
+    "meaning": "obtained by asking, uncertain"
+   },
+   {
+    "part": "precari (Latin)",
+    "meaning": "to pray, to ask"
+   }
+  ],
+  "context": {
+   "text": "The climber's position on the narrow ledge was ______, since loose rocks beneath her boots could slip at any moment and send her tumbling down the cliff.",
+   "options": [
+    "precarious",
+    "secluded",
+    "elevated",
+    "familiar"
+   ],
+   "answer": 0,
+   "why": "Loose rocks that could slip make her position dangerously insecure."
+  }
+ }
+]
