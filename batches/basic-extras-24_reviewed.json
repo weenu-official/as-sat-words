@@ -72,7 +72,7 @@
   "context": {
    "text": "Whether a painting is beautiful is a ______ judgment, because two thoughtful viewers can look at the same canvas and honestly disagree.",
    "options": [
-    "accurate",
+    "precise",
     "subjective",
     "conventional",
     "temporary"
@@ -305,7 +305,7 @@
     "nervous",
     "meditative",
     "sullen",
-    "impatient"
+    "restless"
    ],
    "answer": 1,
    "why": "Silent hours of quiet thought show a deeply thoughtful mood."

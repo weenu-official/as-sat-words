@@ -123,7 +123,7 @@
     "disturbance",
     "celebration",
     "rehearsal",
-    "inspection"
+    "ceremony"
    ],
    "answer": 0,
    "why": "Shouting and overturned stalls describe a noisy, disorderly outbreak."
@@ -386,7 +386,7 @@
    "text": "Because the old records were incomplete, historians could give only an ______ date for the building's construction, somewhere between 1820 and 1840.",
    "options": [
     "official",
-    "documented",
+    "accepted",
     "approximate",
     "obvious"
    ],

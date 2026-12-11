@@ -10204,7 +10204,7 @@
      "disturbance",
      "celebration",
      "rehearsal",
-     "inspection"
+     "ceremony"
     ],
     "answer": 0,
     "why": "Shouting and overturned stalls describe a noisy, disorderly outbreak."
@@ -11041,7 +11041,7 @@
     "text": "Because the old records were incomplete, historians could give only an ______ date for the building's construction, somewhere between 1820 and 1840.",
     "options": [
      "official",
-     "documented",
+     "accepted",
      "approximate",
      "obvious"
     ],
@@ -20424,7 +20424,7 @@
      "remote",
      "scenic",
      "perilous",
-     "expensive"
+     "lengthy"
     ],
     "answer": 2,
     "why": "Travelers being lost there shows the crossing was full of danger."
@@ -21988,7 +21988,7 @@
     "text": "The 1960s were a ______ decade in many countries, with wars, protest movements, and rapid shifts in laws and customs.",
     "options": [
      "prosperous",
-     "isolated",
+     "nostalgic",
      "tumultuous",
      "forgotten"
     ],
@@ -25080,7 +25080,7 @@
     "options": [
      "fragile",
      "luminous",
-     "ornate",
+     "rusty",
      "tangled"
     ],
     "answer": 1,
@@ -25462,7 +25462,7 @@
      "thrifty",
      "benevolent",
      "reclusive",
-     "eccentric"
+     "peculiar"
     ],
     "answer": 1,
     "why": "Quietly paying for others' needs shows kindness and generosity."
@@ -28031,7 +28031,7 @@
    "context": {
     "text": "Whether a painting is beautiful is a ______ judgment, because two thoughtful viewers can look at the same canvas and honestly disagree.",
     "options": [
-     "accurate",
+     "precise",
      "subjective",
      "conventional",
      "temporary"
@@ -28752,7 +28752,7 @@
      "nervous",
      "meditative",
      "sullen",
-     "impatient"
+     "restless"
     ],
     "answer": 1,
     "why": "Silent hours of quiet thought show a deeply thoughtful mood."
@@ -29722,7 +29722,7 @@
     "options": [
      "tropical",
      "continental",
-     "unpredictable",
+     "changeable",
      "temperate"
     ],
     "answer": 3,
