@@ -1,0 +1,389 @@
+[
+ {
+  "id": "triumphant",
+  "senses": [
+   {
+    "synonyms": [
+     "victorious",
+     "jubilant",
+     "exultant"
+    ],
+    "antonyms": [
+     "defeated",
+     "dejected"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "triumphans (Latin)",
+    "meaning": "celebrating a victory"
+   },
+   {
+    "part": "triumphus (Latin)",
+    "meaning": "victory procession"
+   }
+  ],
+  "context": {
+   "text": "After the final whistle, the winning team marched around the field with a ______ smile, waving the trophy at the cheering crowd.",
+   "options": [
+    "solemn",
+    "triumphant",
+    "anxious",
+    "weary"
+   ],
+   "answer": 1,
+   "why": "Waving a trophy after winning shows joy from victory."
+  }
+ },
+ {
+  "id": "originate",
+  "senses": [
+   {
+    "synonyms": [
+     "arise",
+     "stem",
+     "emerge"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "initiate",
+     "invent",
+     "create"
+    ],
+    "antonyms": [
+     "terminate"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "originare (Medieval Latin)",
+    "meaning": "to give rise to"
+   },
+   {
+    "part": "origo (Latin)",
+    "meaning": "beginning, source"
+   },
+   {
+    "part": "oriri (Latin)",
+    "meaning": "to rise"
+   }
+  ],
+  "context": {
+   "text": "Historians believe the game of chess may ______ in India, where an early version was played more than fourteen centuries ago.",
+   "options": [
+    "originate",
+    "decline",
+    "migrate",
+    "flourish"
+   ],
+   "answer": 0,
+   "why": "Chess is said to have begun in India."
+  }
+ },
+ {
+  "id": "tenacious",
+  "senses": [
+   {
+    "synonyms": [
+     "persistent",
+     "determined",
+     "resolute"
+    ],
+    "antonyms": [
+     "yielding",
+     "irresolute"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "tenax (Latin)",
+    "meaning": "holding fast"
+   },
+   {
+    "part": "tenere (Latin)",
+    "meaning": "to hold"
+   }
+  ],
+  "context": {
+   "text": "Despite three losses in court and pressure from colleagues, the ______ lawyer filed a fourth appeal on behalf of her client.",
+   "options": [
+    "ambitious",
+    "generous",
+    "tenacious",
+    "cautious"
+   ],
+   "answer": 2,
+   "why": "Appealing again after repeated losses shows she will not give up."
+  }
+ },
+ {
+  "id": "designation",
+  "senses": [
+   {
+    "synonyms": [
+     "title",
+     "label",
+     "name"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "appointment",
+     "nomination",
+     "selection"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "designatio (Latin)",
+    "meaning": "a marking out, an appointment"
+   },
+   {
+    "part": "designare (Latin)",
+    "meaning": "to mark out"
+   }
+  ],
+  "context": {
+   "text": "The museum earned the ______ of national landmark, which made it eligible for federal funds to pay for repairs.",
+   "options": [
+    "warning",
+    "rumor",
+    "discount",
+    "designation"
+   ],
+   "answer": 3,
+   "why": "An official name or status given to the museum is a designation."
+  }
+ },
+ {
+  "id": "intensify",
+  "senses": [
+   {
+    "synonyms": [
+     "heighten",
+     "escalate",
+     "strengthen"
+    ],
+    "antonyms": [
+     "weaken",
+     "diminish"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "intensus (Latin)",
+    "meaning": "stretched, strained"
+   },
+   {
+    "part": "tendere (Latin)",
+    "meaning": "to stretch"
+   }
+  ],
+  "context": {
+   "text": "As the hurricane moved over warmer water, meteorologists expected its winds to ______ and reach speeds of more than 150 miles per hour by morning.",
+   "options": [
+    "intensify",
+    "vanish",
+    "stabilize",
+    "rotate"
+   ],
+   "answer": 0,
+   "why": "Reaching far higher speeds means growing stronger."
+  }
+ },
+ {
+  "id": "conceivable",
+  "senses": [
+   {
+    "synonyms": [
+     "imaginable",
+     "possible",
+     "plausible"
+    ],
+    "antonyms": [
+     "inconceivable",
+     "implausible"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "concipere (Latin)",
+    "meaning": "to take in, to imagine"
+   },
+   {
+    "part": "capere (Latin)",
+    "meaning": "to take"
+   }
+  ],
+  "context": {
+   "text": "Before the video was released, it seemed barely ______ that a creature so large could leap completely out of the water, yet the footage shows the whale doing exactly that.",
+   "options": [
+    "affordable",
+    "reliable",
+    "conceivable",
+    "noticeable"
+   ],
+   "answer": 2,
+   "why": "It is hard to imagine or believe, yet it happened."
+  }
+ },
+ {
+  "id": "unsuitable",
+  "senses": [
+   {
+    "synonyms": [
+     "inappropriate",
+     "unfit",
+     "unsuited"
+    ],
+    "antonyms": [
+     "appropriate",
+     "fitting"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "un- (Old English)",
+    "meaning": "not"
+   },
+   {
+    "part": "suite (Old French)",
+    "meaning": "a following, a set of matching things"
+   }
+  ],
+  "context": {
+   "text": "The designer considered bright red paint ______ for a library reading room meant to feel calm, since the color seemed likely to distract students from quiet study.",
+   "options": [
+    "daring",
+    "costly",
+    "fashionable",
+    "unsuitable"
+   ],
+   "answer": 3,
+   "why": "It works against the room's purpose, so it is not appropriate."
+  }
+ },
+ {
+  "id": "impartial",
+  "senses": [
+   {
+    "synonyms": [
+     "unbiased",
+     "neutral",
+     "objective"
+    ],
+    "antonyms": [
+     "biased",
+     "partisan"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "partialis (Medieval Latin)",
+    "meaning": "favoring one side"
+   },
+   {
+    "part": "pars (Latin)",
+    "meaning": "part, side"
+   }
+  ],
+  "context": {
+   "text": "To avoid any appearance of favoritism, the committee chose a retired judge with no ties to either school to serve as a ______ referee.",
+   "options": [
+    "seasoned",
+    "impartial",
+    "lenient",
+    "decisive"
+   ],
+   "answer": 1,
+   "why": "No ties to either side means he will not favor one."
+  }
+ },
+ {
+  "id": "argumentative",
+  "senses": [
+   {
+    "synonyms": [
+     "quarrelsome",
+     "combative",
+     "contentious"
+    ],
+    "antonyms": [
+     "agreeable",
+     "conciliatory",
+     "peaceable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "argumentum (Latin)",
+    "meaning": "proof, evidence"
+   },
+   {
+    "part": "arguere (Latin)",
+    "meaning": "to make clear, to prove"
+   }
+  ],
+  "context": {
+   "text": "Dinner with my ______ uncle is exhausting, because he challenges every opinion at the table, whether the topic is politics, sports, or even the weather, and the evening often ends with raised voices.",
+   "options": [
+    "argumentative",
+    "generous",
+    "forgetful",
+    "talkative"
+   ],
+   "answer": 0,
+   "why": "Quarreling over everything shows a tendency to argue."
+  }
+ },
+ {
+  "id": "explanatory",
+  "senses": [
+   {
+    "synonyms": [
+     "clarifying",
+     "illustrative"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "explanare (Latin)",
+    "meaning": "to make plain, to flatten out"
+   },
+   {
+    "part": "planus (Latin)",
+    "meaning": "flat, clear"
+   }
+  ],
+  "context": {
+   "text": "The museum placed a short ______ note beside the ancient tool, telling visitors how it was made and what farmers once used it for.",
+   "options": [
+    "biographical",
+    "cautionary",
+    "explanatory",
+    "promotional"
+   ],
+   "answer": 2,
+   "why": "A note telling how it was made and used is meant to explain."
+  }
+ }
+]
