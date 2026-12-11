@@ -1,0 +1,396 @@
+[
+ {
+  "id": "insurmountable",
+  "senses": [
+   {
+    "synonyms": [
+     "overwhelming",
+     "impassable",
+     "unconquerable"
+    ],
+    "antonyms": [
+     "surmountable",
+     "conquerable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "sur- (Old French)",
+    "meaning": "over"
+   },
+   {
+    "part": "monter (Old French)",
+    "meaning": "to climb"
+   }
+  ],
+  "context": {
+   "text": "The engineers insisted that the obstacles were ______: the canyon was too wide, the budget too small, and the deadline too close for any workable bridge.",
+   "options": [
+    "costly",
+    "insurmountable",
+    "complicated",
+    "dangerous"
+   ],
+   "answer": 1,
+   "why": "Too wide, too small and too close show obstacles too great to overcome."
+  }
+ },
+ {
+  "id": "methodical",
+  "senses": [
+   {
+    "synonyms": [
+     "systematic",
+     "orderly",
+     "organized"
+    ],
+    "antonyms": [
+     "haphazard",
+     "disorganized"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "methodicus (Latin)",
+    "meaning": "according to method"
+   },
+   {
+    "part": "meta- (Greek)",
+    "meaning": "after, in pursuit of"
+   },
+   {
+    "part": "hodos (Greek)",
+    "meaning": "way"
+   }
+  ],
+  "context": {
+   "text": "The ______ detective photographed every corner of the room, labeled each object, and recorded each step in a notebook before touching anything.",
+   "options": [
+    "famous",
+    "observant",
+    "nervous",
+    "methodical"
+   ],
+   "answer": 3,
+   "why": "Careful photographing and recording in order shows a step-by-step approach."
+  }
+ },
+ {
+  "id": "liberate",
+  "senses": [
+   {
+    "synonyms": [
+     "free",
+     "release",
+     "emancipate"
+    ],
+    "antonyms": [
+     "imprison",
+     "confine",
+     "enslave"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "liberare (Latin)",
+    "meaning": "to set free"
+   },
+   {
+    "part": "liber (Latin)",
+    "meaning": "free"
+   }
+  ],
+  "context": {
+   "text": "Allied troops entered the occupied city at dawn, hoping to ______ its people from years of foreign control.",
+   "options": [
+    "liberate",
+    "survey",
+    "evacuate",
+    "rebuild"
+   ],
+   "answer": 0,
+   "why": "Ending foreign control over a city's people means setting them free."
+  }
+ },
+ {
+  "id": "likewise",
+  "senses": [
+   {
+    "synonyms": [
+     "similarly",
+     "equally"
+    ],
+    "antonyms": [
+     "differently"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "gelic (Old English)",
+    "meaning": "similar, alike"
+   },
+   {
+    "part": "wise (Old English)",
+    "meaning": "manner, way"
+   }
+  ],
+  "context": {
+   "text": "Ana greeted every visitor with a warm handshake, and her brother ______ welcomed each guest with a smile and a kind word.",
+   "options": [
+    "instead",
+    "separately",
+    "likewise",
+    "reluctantly"
+   ],
+   "answer": 2,
+   "why": "He greeted guests in the same warm way she did."
+  }
+ },
+ {
+  "id": "exemplary",
+  "senses": [
+   {
+    "synonyms": [
+     "ideal",
+     "model"
+    ],
+    "antonyms": [
+     "substandard"
+    ]
+   },
+   {
+    "synonyms": [
+     "cautionary",
+     "admonitory"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "exemplaris (Latin)",
+    "meaning": "serving as a pattern"
+   },
+   {
+    "part": "exemplum (Latin)",
+    "meaning": "sample, model"
+   }
+  ],
+  "context": {
+   "text": "The principal praised her ______ behavior throughout the year, noting that younger students often copied how she treated classmates and teachers.",
+   "options": [
+    "exemplary",
+    "conventional",
+    "ambitious",
+    "independent"
+   ],
+   "answer": 0,
+   "why": "Younger students copying her shows she was a model for others."
+  }
+ },
+ {
+  "id": "flagrant",
+  "senses": [
+   {
+    "synonyms": [
+     "blatant",
+     "glaring",
+     "egregious"
+    ],
+    "antonyms": [
+     "subtle",
+     "acceptable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "flagrans (Latin)",
+    "meaning": "burning, blazing"
+   },
+   {
+    "part": "flagrare (Latin)",
+    "meaning": "to blaze, to burn"
+   }
+  ],
+  "context": {
+   "text": "The referee ejected the player because his foul was ______, a shove that sent his opponent crashing into the scorer's table in front of every spectator and camera.",
+   "options": [
+    "routine",
+    "technical",
+    "casual",
+    "flagrant"
+   ],
+   "answer": 3,
+   "why": "A shocking, plainly visible shove is obviously wrong."
+  }
+ },
+ {
+  "id": "inexcusable",
+  "senses": [
+   {
+    "synonyms": [
+     "unforgivable",
+     "indefensible",
+     "unpardonable"
+    ],
+    "antonyms": [
+     "excusable",
+     "forgivable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "excusare (Latin)",
+    "meaning": "to free from blame"
+   },
+   {
+    "part": "causa (Latin)",
+    "meaning": "accusation, cause"
+   }
+  ],
+  "context": {
+   "text": "The mayor's absence was ______: the flood had destroyed hundreds of homes, and she had chosen to remain on vacation for the entire week.",
+   "options": [
+    "unfortunate",
+    "inexcusable",
+    "controversial",
+    "sudden"
+   ],
+   "answer": 1,
+   "why": "Staying on vacation during a disaster is too bad to forgive."
+  }
+ },
+ {
+  "id": "laborious",
+  "senses": [
+   {
+    "synonyms": [
+     "arduous",
+     "strenuous",
+     "toilsome"
+    ],
+    "antonyms": [
+     "easy",
+     "effortless"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "laboriosus (Latin)",
+    "meaning": "full of labor"
+   },
+   {
+    "part": "labor (Latin)",
+    "meaning": "toil, work"
+   }
+  ],
+  "context": {
+   "text": "Copying the entire manuscript by hand was a ______ task that took the monks nearly three years, working from dawn until dusk every day.",
+   "options": [
+    "sacred",
+    "dangerous",
+    "laborious",
+    "mysterious"
+   ],
+   "answer": 2,
+   "why": "Three years of daily handwork shows a task needing great time and effort."
+  }
+ },
+ {
+  "id": "expressive",
+  "senses": [
+   {
+    "synonyms": [
+     "vivid",
+     "demonstrative",
+     "animated"
+    ],
+    "antonyms": [
+     "impassive",
+     "expressionless"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "exprimere (Latin)",
+    "meaning": "to press out"
+   },
+   {
+    "part": "ex- (Latin)",
+    "meaning": "out"
+   },
+   {
+    "part": "premere (Latin)",
+    "meaning": "to press"
+   }
+  ],
+  "context": {
+   "text": "The dancer's ______ face and sweeping gestures let the audience follow every emotion of the story without a single word being spoken.",
+   "options": [
+    "expressive",
+    "graceful",
+    "concentrated",
+    "pale"
+   ],
+   "answer": 0,
+   "why": "A face and gestures that convey emotion are clearly showing feelings."
+  }
+ },
+ {
+  "id": "intelligible",
+  "senses": [
+   {
+    "synonyms": [
+     "comprehensible",
+     "understandable",
+     "clear"
+    ],
+    "antonyms": [
+     "unintelligible",
+     "incomprehensible"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "intelligere (Latin)",
+    "meaning": "to understand"
+   },
+   {
+    "part": "inter- (Latin)",
+    "meaning": "between"
+   },
+   {
+    "part": "legere (Latin)",
+    "meaning": "to choose, to read"
+   }
+  ],
+  "context": {
+   "text": "The recording was so scratchy that the speaker's words were barely ______, even after the technician cleaned up the sound with special software.",
+   "options": [
+    "accurate",
+    "visible",
+    "intelligible",
+    "valuable"
+   ],
+   "answer": 2,
+   "why": "Words buried in scratchy sound are hard to understand."
+  }
+ }
+]

@@ -36377,7 +36377,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "too great to be overcome"
+     "def": "too great to be overcome",
+     "synonyms": [
+      "overwhelming",
+      "impassable",
+      "unconquerable"
+     ],
+     "antonyms": [
+      "surmountable",
+      "conquerable"
+     ]
     }
    ],
    "examples": [
@@ -36450,6 +36459,31 @@
     "zipf": 3.03,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "sur- (Old French)",
+     "meaning": "over"
+    },
+    {
+     "part": "monter (Old French)",
+     "meaning": "to climb"
+    }
+   ],
+   "context": {
+    "text": "The engineers insisted that the obstacles were ______: the canyon was too wide, the budget too small, and the deadline too close for any workable bridge.",
+    "options": [
+     "costly",
+     "insurmountable",
+     "complicated",
+     "dangerous"
+    ],
+    "answer": 1,
+    "why": "Too wide, too small and too close show obstacles too great to overcome."
    }
   },
   {
@@ -36465,7 +36499,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "done in a careful, organized, step-by-step way"
+     "def": "done in a careful, organized, step-by-step way",
+     "synonyms": [
+      "systematic",
+      "orderly",
+      "organized"
+     ],
+     "antonyms": [
+      "haphazard",
+      "disorganized"
+     ]
     }
    ],
    "examples": [
@@ -36538,6 +36581,31 @@
     "zipf": 3.02,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "methodicus (Latin)",
+     "meaning": "according to method"
+    },
+    {
+     "part": "meta- (Greek)",
+     "meaning": "after, in pursuit of"
+    },
+    {
+     "part": "hodos (Greek)",
+     "meaning": "way"
+    }
+   ],
+   "context": {
+    "text": "The ______ detective photographed every corner of the room, labeled each object, and recorded each step in a notebook before touching anything.",
+    "options": [
+     "famous",
+     "observant",
+     "nervous",
+     "methodical"
+    ],
+    "answer": 3,
+    "why": "Careful photographing and recording in order shows a step-by-step approach."
    }
   },
   {
@@ -36553,7 +36621,17 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to set free from control or confinement"
+     "def": "to set free from control or confinement",
+     "synonyms": [
+      "free",
+      "release",
+      "emancipate"
+     ],
+     "antonyms": [
+      "imprison",
+      "confine",
+      "enslave"
+     ]
     }
    ],
    "examples": [
@@ -36626,6 +36704,27 @@
     "zipf": 3.24,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "liberare (Latin)",
+     "meaning": "to set free"
+    },
+    {
+     "part": "liber (Latin)",
+     "meaning": "free"
+    }
+   ],
+   "context": {
+    "text": "Allied troops entered the occupied city at dawn, hoping to ______ its people from years of foreign control.",
+    "options": [
+     "liberate",
+     "survey",
+     "evacuate",
+     "rebuild"
+    ],
+    "answer": 0,
+    "why": "Ending foreign control over a city's people means setting them free."
    }
   },
   {
@@ -36641,7 +36740,14 @@
    "senses": [
     {
      "pos": "adv",
-     "def": "in the same way; similarly"
+     "def": "in the same way; similarly",
+     "synonyms": [
+      "similarly",
+      "equally"
+     ],
+     "antonyms": [
+      "differently"
+     ]
     }
    ],
    "examples": [
@@ -36714,6 +36820,27 @@
     "zipf": 4.04,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "gelic (Old English)",
+     "meaning": "similar, alike"
+    },
+    {
+     "part": "wise (Old English)",
+     "meaning": "manner, way"
+    }
+   ],
+   "context": {
+    "text": "Ana greeted every visitor with a warm handshake, and her brother ______ welcomed each guest with a smile and a kind word.",
+    "options": [
+     "instead",
+     "separately",
+     "likewise",
+     "reluctantly"
+    ],
+    "answer": 2,
+    "why": "He greeted guests in the same warm way she did."
    }
   },
   {
@@ -36729,11 +36856,23 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "so good that it serves as a model for others"
+     "def": "so good that it serves as a model for others",
+     "synonyms": [
+      "ideal",
+      "model"
+     ],
+     "antonyms": [
+      "substandard"
+     ]
     },
     {
      "pos": "adj",
-     "def": "serving as a warning or example"
+     "def": "serving as a warning or example",
+     "synonyms": [
+      "cautionary",
+      "admonitory"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -36806,6 +36945,27 @@
     "zipf": 3.38,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "exemplaris (Latin)",
+     "meaning": "serving as a pattern"
+    },
+    {
+     "part": "exemplum (Latin)",
+     "meaning": "sample, model"
+    }
+   ],
+   "context": {
+    "text": "The principal praised her ______ behavior throughout the year, noting that younger students often copied how she treated classmates and teachers.",
+    "options": [
+     "exemplary",
+     "conventional",
+     "ambitious",
+     "independent"
+    ],
+    "answer": 0,
+    "why": "Younger students copying her shows she was a model for others."
    }
   },
   {
@@ -36821,7 +36981,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "obviously and shockingly wrong"
+     "def": "obviously and shockingly wrong",
+     "synonyms": [
+      "blatant",
+      "glaring",
+      "egregious"
+     ],
+     "antonyms": [
+      "subtle",
+      "acceptable"
+     ]
     }
    ],
    "examples": [
@@ -36894,6 +37063,27 @@
     "zipf": 3.01,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "flagrans (Latin)",
+     "meaning": "burning, blazing"
+    },
+    {
+     "part": "flagrare (Latin)",
+     "meaning": "to blaze, to burn"
+    }
+   ],
+   "context": {
+    "text": "The referee ejected the player because his foul was ______, a shove that sent his opponent crashing into the scorer's table in front of every spectator and camera.",
+    "options": [
+     "routine",
+     "technical",
+     "casual",
+     "flagrant"
+    ],
+    "answer": 3,
+    "why": "A shocking, plainly visible shove is obviously wrong."
    }
   },
   {
@@ -36909,7 +37099,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "too bad to be excused or forgiven"
+     "def": "too bad to be excused or forgiven",
+     "synonyms": [
+      "unforgivable",
+      "indefensible",
+      "unpardonable"
+     ],
+     "antonyms": [
+      "excusable",
+      "forgivable"
+     ]
     }
    ],
    "examples": [
@@ -36982,6 +37181,31 @@
     "zipf": 2.95,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "excusare (Latin)",
+     "meaning": "to free from blame"
+    },
+    {
+     "part": "causa (Latin)",
+     "meaning": "accusation, cause"
+    }
+   ],
+   "context": {
+    "text": "The mayor's absence was ______: the flood had destroyed hundreds of homes, and she had chosen to remain on vacation for the entire week.",
+    "options": [
+     "unfortunate",
+     "inexcusable",
+     "controversial",
+     "sudden"
+    ],
+    "answer": 1,
+    "why": "Staying on vacation during a disaster is too bad to forgive."
    }
   },
   {
@@ -36997,7 +37221,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "requiring great time and effort"
+     "def": "requiring great time and effort",
+     "synonyms": [
+      "arduous",
+      "strenuous",
+      "toilsome"
+     ],
+     "antonyms": [
+      "easy",
+      "effortless"
+     ]
     }
    ],
    "examples": [
@@ -37070,6 +37303,27 @@
     "zipf": 2.8,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "laboriosus (Latin)",
+     "meaning": "full of labor"
+    },
+    {
+     "part": "labor (Latin)",
+     "meaning": "toil, work"
+    }
+   ],
+   "context": {
+    "text": "Copying the entire manuscript by hand was a ______ task that took the monks nearly three years, working from dawn until dusk every day.",
+    "options": [
+     "sacred",
+     "dangerous",
+     "laborious",
+     "mysterious"
+    ],
+    "answer": 2,
+    "why": "Three years of daily handwork shows a task needing great time and effort."
    }
   },
   {
@@ -37085,7 +37339,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "clearly showing thoughts or feelings"
+     "def": "clearly showing thoughts or feelings",
+     "synonyms": [
+      "vivid",
+      "demonstrative",
+      "animated"
+     ],
+     "antonyms": [
+      "impassive",
+      "expressionless"
+     ]
     }
    ],
    "examples": [
@@ -37158,6 +37421,31 @@
     "zipf": 3.43,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "exprimere (Latin)",
+     "meaning": "to press out"
+    },
+    {
+     "part": "ex- (Latin)",
+     "meaning": "out"
+    },
+    {
+     "part": "premere (Latin)",
+     "meaning": "to press"
+    }
+   ],
+   "context": {
+    "text": "The dancer's ______ face and sweeping gestures let the audience follow every emotion of the story without a single word being spoken.",
+    "options": [
+     "expressive",
+     "graceful",
+     "concentrated",
+     "pale"
+    ],
+    "answer": 0,
+    "why": "A face and gestures that convey emotion are clearly showing feelings."
    }
   },
   {
@@ -37173,7 +37461,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "able to be understood"
+     "def": "able to be understood",
+     "synonyms": [
+      "comprehensible",
+      "understandable",
+      "clear"
+     ],
+     "antonyms": [
+      "unintelligible",
+      "incomprehensible"
+     ]
     }
    ],
    "examples": [
@@ -37246,6 +37543,31 @@
     "zipf": 2.77,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "intelligere (Latin)",
+     "meaning": "to understand"
+    },
+    {
+     "part": "inter- (Latin)",
+     "meaning": "between"
+    },
+    {
+     "part": "legere (Latin)",
+     "meaning": "to choose, to read"
+    }
+   ],
+   "context": {
+    "text": "The recording was so scratchy that the speaker's words were barely ______, even after the technician cleaned up the sound with special software.",
+    "options": [
+     "accurate",
+     "visible",
+     "intelligible",
+     "valuable"
+    ],
+    "answer": 2,
+    "why": "Words buried in scratchy sound are hard to understand."
    }
   },
   {
