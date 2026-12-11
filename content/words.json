@@ -33949,11 +33949,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "lasting for an unknown or unlimited time"
+     "def": "lasting for an unknown or unlimited time",
+     "synonyms": [
+      "unlimited",
+      "unending",
+      "unspecified"
+     ],
+     "antonyms": [
+      "limited",
+      "definite"
+     ]
     },
     {
      "pos": "adj",
-     "def": "not clearly defined; vague"
+     "def": "not clearly defined; vague",
+     "synonyms": [
+      "vague",
+      "unclear",
+      "imprecise"
+     ],
+     "antonyms": [
+      "specific",
+      "precise",
+      "clear"
+     ]
     }
    ],
    "examples": [
@@ -34026,6 +34045,31 @@
     "zipf": 3.41,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "indefinitus (Latin)",
+     "meaning": "unlimited, undefined"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "definire (Latin)",
+     "meaning": "to limit, to define"
+    }
+   ],
+   "context": {
+    "text": "The strike was ______, and the workers announced that they would stay home until the company met their demands, however long that might take.",
+    "options": [
+     "peaceful",
+     "indefinite",
+     "nationwide",
+     "symbolic"
+    ],
+    "answer": 1,
+    "why": "Staying out until demands are met, however long, means no set end."
    }
   },
   {
@@ -34041,7 +34085,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "having plenty of space"
+     "def": "having plenty of space",
+     "synonyms": [
+      "roomy",
+      "ample",
+      "capacious"
+     ],
+     "antonyms": [
+      "cramped",
+      "confined"
+     ]
     }
    ],
    "examples": [
@@ -34114,6 +34167,27 @@
     "zipf": 3.41,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "spatiosus (Latin)",
+     "meaning": "roomy, wide"
+    },
+    {
+     "part": "spatium (Latin)",
+     "meaning": "room, space"
+    }
+   ],
+   "context": {
+    "text": "Although the cottage looked small from the road, the main room felt surprisingly ______, with high ceilings and large windows that let in the sunlight.",
+    "options": [
+     "historic",
+     "dim",
+     "ornate",
+     "spacious"
+    ],
+    "answer": 3,
+    "why": "High ceilings and big windows make a room feel open and roomy."
    }
   },
   {
@@ -34129,7 +34203,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "changing mood or behavior suddenly and unpredictably"
+     "def": "changing mood or behavior suddenly and unpredictably",
+     "synonyms": [
+      "fickle",
+      "erratic",
+      "unpredictable"
+     ],
+     "antonyms": [
+      "steady",
+      "consistent"
+     ]
     }
    ],
    "examples": [
@@ -34202,6 +34285,23 @@
     "zipf": 2.79,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "capriccio (Italian)",
+     "meaning": "a whim, a fancy"
+    }
+   ],
+   "context": {
+    "text": "The old king was ______: one morning he would praise a minister with gifts, and by evening he would banish the same man without any explanation.",
+    "options": [
+     "capricious",
+     "cautious",
+     "ceremonial",
+     "ambitious"
+    ],
+    "answer": 0,
+    "why": "Sudden reversals with no reason show unpredictable behavior."
    }
   },
   {
@@ -34217,11 +34317,25 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to destroy completely so that nothing remains"
+     "def": "to destroy completely so that nothing remains",
+     "synonyms": [
+      "annihilate",
+      "eradicate"
+     ],
+     "antonyms": [
+      "restore"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to erase or cover up completely"
+     "def": "to erase or cover up completely",
+     "synonyms": [
+      "erase",
+      "efface"
+     ],
+     "antonyms": [
+      "preserve"
+     ]
     }
    ],
    "examples": [
@@ -34294,6 +34408,31 @@
     "zipf": 2.79,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "obliterare (Latin)",
+     "meaning": "to erase, to efface"
+    },
+    {
+     "part": "ob- (Latin)",
+     "meaning": "over, against"
+    },
+    {
+     "part": "littera (Latin)",
+     "meaning": "letter"
+    }
+   ],
+   "context": {
+    "text": "The volcanic eruption was powerful enough to ______ the entire village, and rescuers found no sign of the two hundred homes that had once stood there.",
+    "options": [
+     "threaten",
+     "evacuate",
+     "obliterate",
+     "survey"
+    ],
+    "answer": 2,
+    "why": "Only ash remaining shows the village was destroyed completely."
    }
   },
   {
@@ -34309,7 +34448,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "hardworking and diligent"
+     "def": "hardworking and diligent",
+     "synonyms": [
+      "assiduous",
+      "tireless"
+     ],
+     "antonyms": [
+      "lazy",
+      "indolent"
+     ]
     }
    ],
    "examples": [
@@ -34382,6 +34529,27 @@
     "zipf": 2.79,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "industriosus (Latin)",
+     "meaning": "diligent"
+    },
+    {
+     "part": "industria (Latin)",
+     "meaning": "diligence, activity"
+    }
+   ],
+   "context": {
+    "text": "The ______ student rose before dawn, finished every assignment ahead of schedule, and then spent her evenings helping classmates prepare for exams.",
+    "options": [
+     "industrious",
+     "ambitious",
+     "popular",
+     "curious"
+    ],
+    "answer": 0,
+    "why": "Early rising and finishing early show steady hard work."
    }
   },
   {
@@ -34397,7 +34565,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "good at convincing people to believe or do something"
+     "def": "good at convincing people to believe or do something",
+     "synonyms": [
+      "convincing",
+      "compelling"
+     ],
+     "antonyms": [
+      "unconvincing",
+      "ineffective"
+     ]
     }
    ],
    "examples": [
@@ -34470,6 +34646,31 @@
     "zipf": 3.41,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "persuasivus (Medieval Latin)",
+     "meaning": "able to persuade"
+    },
+    {
+     "part": "per- (Latin)",
+     "meaning": "thoroughly"
+    },
+    {
+     "part": "suadere (Latin)",
+     "meaning": "to urge, to advise"
+    }
+   ],
+   "context": {
+    "text": "The lawyer's closing argument was so ______ that several jurors who had arrived doubtful changed their minds before the verdict was read.",
+    "options": [
+     "lengthy",
+     "persuasive",
+     "scripted",
+     "technical"
+    ],
+    "answer": 1,
+    "why": "Doubtful jurors changing their minds shows the argument convinced them."
    }
   },
   {
@@ -34485,11 +34686,21 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to think deeply about something"
+     "def": "to think deeply about something",
+     "synonyms": [
+      "ponder",
+      "reflect"
+     ],
+     "antonyms": []
     },
     {
      "pos": "verb",
-     "def": "to consider doing something"
+     "def": "to consider doing something",
+     "synonyms": [
+      "consider",
+      "weigh"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -34562,6 +34773,27 @@
     "zipf": 3.41,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "contemplari (Latin)",
+     "meaning": "to observe, to consider"
+    },
+    {
+     "part": "templum (Latin)",
+     "meaning": "a space marked out for observation"
+    }
+   ],
+   "context": {
+    "text": "Before accepting the job offer in another city, she took several weeks to ______ what moving would mean for her family and her career.",
+    "options": [
+     "announce",
+     "negotiate",
+     "explain",
+     "contemplate"
+    ],
+    "answer": 3,
+    "why": "Quietly thinking over what a move would mean is contemplation."
    }
   },
   {
@@ -34577,7 +34809,15 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "principles about what is right and wrong"
+     "def": "principles about what is right and wrong",
+     "synonyms": [
+      "ethics",
+      "principles",
+      "values"
+     ],
+     "antonyms": [
+      "immorality"
+     ]
     }
    ],
    "examples": [
@@ -34650,6 +34890,31 @@
     "zipf": 3.86,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "moralitas (Latin)",
+     "meaning": "manner, character"
+    },
+    {
+     "part": "moralis (Latin)",
+     "meaning": "relating to customs"
+    },
+    {
+     "part": "mos (Latin)",
+     "meaning": "custom, habit"
+    }
+   ],
+   "context": {
+    "text": "Philosophers have long debated whether ______ comes from religion, from reason, or from the feelings that all human beings share.",
+    "options": [
+     "tradition",
+     "ambition",
+     "morality",
+     "fashion"
+    ],
+    "answer": 2,
+    "why": "Ideas about right and wrong are what religion and reason are said to supply."
    }
   },
   {
@@ -34665,11 +34930,25 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "dispose of: to get rid of"
+     "def": "dispose of: to get rid of",
+     "synonyms": [
+      "discard",
+      "scrap",
+      "eliminate"
+     ],
+     "antonyms": [
+      "keep",
+      "retain"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to make someone inclined to feel or act a certain way"
+     "def": "to make someone inclined to feel or act a certain way",
+     "synonyms": [
+      "incline",
+      "predispose"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -34742,6 +35021,31 @@
     "zipf": 3.53,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "disposer (Old French)",
+     "meaning": "to arrange"
+    },
+    {
+     "part": "disponere (Latin)",
+     "meaning": "to arrange, to set in order"
+    },
+    {
+     "part": "ponere (Latin)",
+     "meaning": "to put, to place"
+    }
+   ],
+   "context": {
+    "text": "Residents must ______ of old paint and batteries at the city's collection center rather than leaving them in ordinary trash bins.",
+    "options": [
+     "dispose",
+     "dream",
+     "boast",
+     "think"
+    ],
+    "answer": 0,
+    "why": "Dispose of means get rid of, which fits the collection center."
    }
   },
   {
@@ -34757,11 +35061,28 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to continue firmly despite difficulty"
+     "def": "to continue firmly despite difficulty",
+     "synonyms": [
+      "persevere",
+      "continue"
+     ],
+     "antonyms": [
+      "quit"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to continue to exist"
+     "def": "to continue to exist",
+     "synonyms": [
+      "last",
+      "remain",
+      "linger"
+     ],
+     "antonyms": [
+      "vanish",
+      "cease",
+      "disappear"
+     ]
     }
    ],
    "examples": [
@@ -34834,6 +35155,31 @@
     "zipf": 3.53,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "persistere (Latin)",
+     "meaning": "to continue, to stand firm"
+    },
+    {
+     "part": "per- (Latin)",
+     "meaning": "through"
+    },
+    {
+     "part": "sistere (Latin)",
+     "meaning": "to stand"
+    }
+   ],
+   "context": {
+    "text": "A cough that may ______ for weeks despite treatment should be checked by a doctor.",
+    "options": [
+     "relocate",
+     "echo",
+     "persist",
+     "recover"
+    ],
+    "answer": 2,
+    "why": "A cough that keeps going for weeks continues to exist."
    }
   },
   {
