@@ -1,0 +1,424 @@
+[
+ {
+  "id": "indifferent",
+  "senses": [
+   {
+    "synonyms": [
+     "apathetic",
+     "unconcerned",
+     "uninterested"
+    ],
+    "antonyms": [
+     "concerned",
+     "interested"
+    ]
+   },
+   {
+    "synonyms": [
+     "mediocre",
+     "middling",
+     "average"
+    ],
+    "antonyms": [
+     "outstanding"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "differre (Latin)",
+    "meaning": "to carry apart, to differ"
+   }
+  ],
+  "context": {
+   "text": "While the rest of the town argued bitterly over the new stadium, the mayor remained ______, saying that he would accept either outcome and had no wish to take sides.",
+   "options": [
+    "indifferent",
+    "skeptical",
+    "curious",
+    "grateful"
+   ],
+   "answer": 0,
+   "why": "Accepting either outcome with no wish to take sides shows no interest or concern."
+  }
+ },
+ {
+  "id": "indestructible",
+  "senses": [
+   {
+    "synonyms": [
+     "unbreakable",
+     "imperishable"
+    ],
+    "antonyms": [
+     "destructible",
+     "breakable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "destruere (Latin)",
+    "meaning": "to tear down"
+   },
+   {
+    "part": "struere (Latin)",
+    "meaning": "to build"
+   }
+  ],
+  "context": {
+   "text": "Engineers tested the new phone case by dropping it from a rooftop, driving a truck over it, and hitting it with a hammer for an hour, yet it emerged only scratched; the company then advertised it as ______.",
+   "options": [
+    "waterproof",
+    "indestructible",
+    "lightweight",
+    "affordable"
+   ],
+   "answer": 1,
+   "why": "Surviving a truck and a hammer supports a claim that it cannot be destroyed."
+  }
+ },
+ {
+  "id": "projection",
+  "senses": [
+   {
+    "synonyms": [
+     "forecast",
+     "prediction",
+     "outlook"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "image",
+     "display"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "projicere (Latin)",
+    "meaning": "to throw forward"
+   },
+   {
+    "part": "pro- (Latin)",
+    "meaning": "forward"
+   },
+   {
+    "part": "jacere (Latin)",
+    "meaning": "to throw"
+   }
+  ],
+  "context": {
+   "text": "The city's budget office released a ______ showing that the population will grow by about ten percent over the next decade if current birth and migration trends continue.",
+   "options": [
+    "survey",
+    "rumor",
+    "projection",
+    "census"
+   ],
+   "answer": 2,
+   "why": "An estimate of future numbers from current trends is a projection."
+  }
+ },
+ {
+  "id": "differentiation",
+  "senses": [
+   {
+    "synonyms": [
+     "distinction",
+     "contrast"
+    ],
+    "antonyms": [
+     "uniformity"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "differre (Latin)",
+    "meaning": "to set apart"
+   },
+   {
+    "part": "dis- (Latin)",
+    "meaning": "apart"
+   },
+   {
+    "part": "ferre (Latin)",
+    "meaning": "to carry"
+   }
+  ],
+  "context": {
+   "text": "As the young company grew, its founders realized that customers could not tell its apps from those of rivals, so they invested in ______: a unique design and features no competitor offered.",
+   "options": [
+    "expansion",
+    "advertising",
+    "consolidation",
+    "differentiation"
+   ],
+   "answer": 3,
+   "why": "Making the product clearly different from rivals is differentiation."
+  }
+ },
+ {
+  "id": "assimilate",
+  "senses": [
+   {
+    "synonyms": [
+     "absorb",
+     "digest"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "integrate",
+     "blend"
+    ],
+    "antonyms": [
+     "isolate"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "assimilare (Latin)",
+    "meaning": "to make similar"
+   },
+   {
+    "part": "ad- (Latin)",
+    "meaning": "to"
+   },
+   {
+    "part": "similis (Latin)",
+    "meaning": "like"
+   }
+  ],
+  "context": {
+   "text": "Students who try to ______ a whole chapter in one night often forget most of it, because the brain needs time to connect new facts with what it already knows.",
+   "options": [
+    "assimilate",
+    "publish",
+    "delay",
+    "classify"
+   ],
+   "answer": 0,
+   "why": "Fully taking in and understanding information needs time, which is what assimilate means."
+  }
+ },
+ {
+  "id": "fracture",
+  "senses": [
+   {
+    "synonyms": [
+     "crack",
+     "rupture",
+     "fissure"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "split",
+     "divide"
+    ],
+    "antonyms": [
+     "unite",
+     "merge"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "fractura (Latin)",
+    "meaning": "a breaking"
+   },
+   {
+    "part": "frangere (Latin)",
+    "meaning": "to break"
+   }
+  ],
+  "context": {
+   "text": "The disagreement over taxes threatened to ______ the coalition, and by the end of the week three parties had walked out to form their own group.",
+   "options": [
+    "dominate",
+    "reform",
+    "fracture",
+    "reward"
+   ],
+   "answer": 2,
+   "why": "Parties leaving to form their own group shows the coalition being broken apart."
+  }
+ },
+ {
+  "id": "vigilant",
+  "senses": [
+   {
+    "synonyms": [
+     "watchful",
+     "alert",
+     "observant"
+    ],
+    "antonyms": [
+     "unwary",
+     "complacent"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "vigilans (Latin)",
+    "meaning": "staying awake"
+   },
+   {
+    "part": "vigilare (Latin)",
+    "meaning": "to keep awake"
+   },
+   {
+    "part": "vigil (Latin)",
+    "meaning": "awake"
+   }
+  ],
+  "context": {
+   "text": "After the earlier break-ins, the night guard stayed ______ throughout his shift, checking every door and scanning the dark parking lot for any sign of movement.",
+   "options": [
+    "skeptical",
+    "vigilant",
+    "patient",
+    "cheerful"
+   ],
+   "answer": 1,
+   "why": "Checking doors and scanning for movement shows watchful alertness for danger."
+  }
+ },
+ {
+  "id": "boisterous",
+  "senses": [
+   {
+    "synonyms": [
+     "rowdy",
+     "noisy"
+    ],
+    "antonyms": [
+     "quiet",
+     "subdued"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "boistous (Middle English)",
+    "meaning": "rough, coarse; origin uncertain"
+   }
+  ],
+  "context": {
+   "text": "The audience at the school's football game was ______, cheering, stomping, and banging drums so loudly that the announcer could barely be heard.",
+   "options": [
+    "united",
+    "anxious",
+    "patient",
+    "boisterous"
+   ],
+   "answer": 3,
+   "why": "Loud cheering and drumming describes a noisy, energetic crowd."
+  }
+ },
+ {
+  "id": "predominant",
+  "senses": [
+   {
+    "synonyms": [
+     "prevailing",
+     "dominant"
+    ],
+    "antonyms": [
+     "uncommon",
+     "minor"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "praedominari (Latin)",
+    "meaning": "to prevail, to rule over"
+   },
+   {
+    "part": "prae- (Latin)",
+    "meaning": "over, before"
+   },
+   {
+    "part": "dominari (Latin)",
+    "meaning": "to rule"
+   }
+  ],
+  "context": {
+   "text": "Although several languages are spoken in the valley, one is ______ there: nearly nine out of ten residents use it at home, and all road signs are written in it.",
+   "options": [
+    "predominant",
+    "ancient",
+    "regional",
+    "complex"
+   ],
+   "answer": 0,
+   "why": "A language used by nearly nine in ten residents is the most common one."
+  }
+ },
+ {
+  "id": "appreciative",
+  "senses": [
+   {
+    "synonyms": [
+     "grateful",
+     "thankful"
+    ],
+    "antonyms": [
+     "ungrateful"
+    ]
+   },
+   {
+    "synonyms": [
+     "admiring",
+     "perceptive"
+    ],
+    "antonyms": [
+     "indifferent"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "appretiare (Medieval Latin)",
+    "meaning": "to value"
+   },
+   {
+    "part": "ad- (Latin)",
+    "meaning": "to"
+   },
+   {
+    "part": "pretium (Latin)",
+    "meaning": "price, value"
+   }
+  ],
+  "context": {
+   "text": "The musicians played an extra song for the ______ audience, which had listened in rapt silence and then stood to applaud for several minutes.",
+   "options": [
+    "critical",
+    "detached",
+    "appreciative",
+    "distracted"
+   ],
+   "answer": 2,
+   "why": "Rapt silence and long applause show an audience that enjoyed and valued the music."
+  }
+ }
+]
