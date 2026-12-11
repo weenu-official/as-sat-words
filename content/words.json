@@ -36492,7 +36492,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "impossible to satisfy fully"
+     "def": "impossible to satisfy fully",
+     "synonyms": [
+      "voracious",
+      "unquenchable",
+      "greedy"
+     ],
+     "antonyms": [
+      "moderate",
+      "contented"
+     ]
     }
    ],
    "examples": [
@@ -36565,6 +36574,31 @@
     "zipf": 3.04,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "satiare (Latin)",
+     "meaning": "to satisfy"
+    },
+    {
+     "part": "satis (Latin)",
+     "meaning": "enough"
+    }
+   ],
+   "context": {
+    "text": "The young scientist's curiosity was ______: no matter how many answers she found in a day, she immediately wanted to know even more about the next question.",
+    "options": [
+     "temporary",
+     "insatiable",
+     "selfish",
+     "polite"
+    ],
+    "answer": 1,
+    "why": "Wanting more no matter how many answers she finds means her curiosity cannot be satisfied."
    }
   },
   {
