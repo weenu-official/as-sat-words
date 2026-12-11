@@ -40053,7 +40053,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "strange and imaginative; unrealistic"
+     "def": "strange and imaginative; unrealistic",
+     "synonyms": [
+      "whimsical",
+      "fanciful",
+      "outlandish"
+     ],
+     "antonyms": [
+      "realistic",
+      "believable"
+     ]
     }
    ],
    "examples": [
@@ -40126,6 +40135,27 @@
     "zipf": 2.96,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "fantasticus (Medieval Latin)",
+     "meaning": "imaginary"
+    },
+    {
+     "part": "phantazein (Greek)",
+     "meaning": "to make visible"
+    }
+   ],
+   "context": {
+    "text": "The illustrator's ______ paintings showed floating castles, talking foxes, and rivers that flowed uphill, as if drawn from a dream rather than from the real world.",
+    "options": [
+     "fantastical",
+     "historical",
+     "symmetrical",
+     "enormous"
+    ],
+    "answer": 0,
+    "why": "Floating castles and talking foxes are strange and imaginative, not realistic."
    }
   },
   {
@@ -40141,7 +40171,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "developing gradually in a hidden but harmful way"
+     "def": "developing gradually in a hidden but harmful way",
+     "synonyms": [
+      "stealthy",
+      "pernicious",
+      "treacherous"
+     ],
+     "antonyms": [
+      "overt",
+      "benign"
+     ]
     }
    ],
    "examples": [
@@ -40214,6 +40253,31 @@
     "zipf": 3.24,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "insidiosus (Latin)",
+     "meaning": "deceitful"
+    },
+    {
+     "part": "insidiae (Latin)",
+     "meaning": "ambush, plot"
+    },
+    {
+     "part": "insidere (Latin)",
+     "meaning": "to sit in, to lie in wait"
+    }
+   ],
+   "context": {
+    "text": "Mold is especially ______ in old buildings: it spreads slowly behind the walls, showing no visible sign for months while it quietly harms the air residents breathe.",
+    "options": [
+     "temporary",
+     "insidious",
+     "cosmetic",
+     "familiar"
+    ],
+    "answer": 1,
+    "why": "Slow, hidden spread that quietly does harm is what insidious means."
    }
   },
   {
@@ -40229,7 +40293,16 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to make an action or process easier"
+     "def": "to make an action or process easier",
+     "synonyms": [
+      "ease",
+      "simplify",
+      "expedite"
+     ],
+     "antonyms": [
+      "hinder",
+      "impede"
+     ]
     }
    ],
    "examples": [
@@ -40302,6 +40375,27 @@
     "zipf": 3.99,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "facilis (Latin)",
+     "meaning": "easy"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to do, to make"
+    }
+   ],
+   "context": {
+    "text": "The new software was designed to ______ communication between departments by letting employees share files and messages in a single place instead of searching through endless emails.",
+    "options": [
+     "monitor",
+     "standardize",
+     "facilitate",
+     "replace"
+    ],
+    "answer": 2,
+    "why": "A single shared place makes communication between departments easier."
    }
   },
   {
@@ -40317,11 +40411,29 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "unjustly harsh and controlling"
+     "def": "unjustly harsh and controlling",
+     "synonyms": [
+      "tyrannical",
+      "repressive",
+      "harsh"
+     ],
+     "antonyms": [
+      "liberating",
+      "lenient"
+     ]
     },
     {
      "pos": "adj",
-     "def": "(of weather or atmosphere) heavy and uncomfortable"
+     "def": "(of weather or atmosphere) heavy and uncomfortable",
+     "synonyms": [
+      "stifling",
+      "muggy",
+      "suffocating"
+     ],
+     "antonyms": [
+      "refreshing",
+      "invigorating"
+     ]
     }
    ],
    "examples": [
@@ -40394,6 +40506,31 @@
     "zipf": 3.45,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "opprimere (Latin)",
+     "meaning": "to press down"
+    },
+    {
+     "part": "ob- (Latin)",
+     "meaning": "against"
+    },
+    {
+     "part": "premere (Latin)",
+     "meaning": "to press"
+    }
+   ],
+   "context": {
+    "text": "By mid-afternoon the heat in the valley had become ______, and even a short walk left everyone exhausted under the thick, motionless sky.",
+    "options": [
+     "seasonal",
+     "scenic",
+     "unpredictable",
+     "oppressive"
+    ],
+    "answer": 3,
+    "why": "Heavy, uncomfortable heat that leaves people gasping is oppressive."
    }
   },
   {
@@ -40409,7 +40546,14 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "done to get ready for something"
+     "def": "done to get ready for something",
+     "synonyms": [
+      "preliminary",
+      "introductory"
+     ],
+     "antonyms": [
+      "final"
+     ]
     }
    ],
    "examples": [
@@ -40482,6 +40626,31 @@
     "zipf": 3.44,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "praeparare (Latin)",
+     "meaning": "to make ready"
+    },
+    {
+     "part": "prae- (Latin)",
+     "meaning": "before"
+    },
+    {
+     "part": "parare (Latin)",
+     "meaning": "to make ready"
+    }
+   ],
+   "context": {
+    "text": "Before the expedition began, the team spent weeks on ______ work, such as testing equipment, studying maps, and training for the cold.",
+    "options": [
+     "preparatory",
+     "decorative",
+     "financial",
+     "public"
+    ],
+    "answer": 0,
+    "why": "Work done before the journey to get ready for it is preparatory."
    }
   },
   {
@@ -40497,7 +40666,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "having a large population"
+     "def": "having a large population",
+     "synonyms": [
+      "teeming",
+      "populated"
+     ],
+     "antonyms": [
+      "unpopulated",
+      "deserted"
+     ]
     }
    ],
    "examples": [
@@ -40570,6 +40747,27 @@
     "zipf": 3.41,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "populus (Latin)",
+     "meaning": "people"
+    },
+    {
+     "part": "populosus (Latin)",
+     "meaning": "full of people"
+    }
+   ],
+   "context": {
+    "text": "Of all the countries on the continent, this one is the most ______, home to more than a hundred million people while most of its neighbors have fewer than twenty million.",
+    "options": [
+     "wealthy",
+     "mountainous",
+     "populous",
+     "ancient"
+    ],
+    "answer": 2,
+    "why": "More than a hundred million people in a small area means a large population."
    }
   },
   {
@@ -40585,7 +40783,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "so good that others wish they had it"
+     "def": "so good that others wish they had it",
+     "synonyms": [
+      "desirable",
+      "coveted"
+     ],
+     "antonyms": [
+      "undesirable",
+      "unenviable"
+     ]
     }
    ],
    "examples": [
@@ -40658,6 +40864,31 @@
     "zipf": 2.87,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "invidia (Latin)",
+     "meaning": "envy, ill will"
+    },
+    {
+     "part": "invidere (Latin)",
+     "meaning": "to look at with ill will"
+    },
+    {
+     "part": "videre (Latin)",
+     "meaning": "to see"
+    }
+   ],
+   "context": {
+    "text": "At only twenty-five, she held an ______ position at the top firm in her field, and many of her former classmates would have gladly traded places with her.",
+    "options": [
+     "ambitious",
+     "enviable",
+     "uncertain",
+     "ancient"
+    ],
+    "answer": 1,
+    "why": "A position others would gladly trade for is one they wish they had."
    }
   },
   {
@@ -40673,11 +40904,26 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to follow accepted rules or behave like others"
+     "def": "to follow accepted rules or behave like others",
+     "synonyms": [
+      "comply",
+      "obey"
+     ],
+     "antonyms": [
+      "defy",
+      "deviate"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to match or agree with something"
+     "def": "to match or agree with something",
+     "synonyms": [
+      "correspond",
+      "accord"
+     ],
+     "antonyms": [
+      "differ"
+     ]
     }
    ],
    "examples": [
@@ -40750,6 +40996,31 @@
     "zipf": 3.53,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "conformare (Latin)",
+     "meaning": "to shape together"
+    },
+    {
+     "part": "con- (Latin)",
+     "meaning": "together"
+    },
+    {
+     "part": "forma (Latin)",
+     "meaning": "shape, form"
+    }
+   ],
+   "context": {
+    "text": "In some schools, students are expected to ______ to the dress code, and those who dress differently are quickly sent home.",
+    "options": [
+     "object",
+     "refer",
+     "respond",
+     "conform"
+    ],
+    "answer": 3,
+    "why": "Following the dress code and not dressing differently is conforming to the rule."
    }
   },
   {
@@ -40765,7 +41036,14 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "depending on a certain condition being met"
+     "def": "depending on a certain condition being met",
+     "synonyms": [
+      "contingent",
+      "dependent"
+     ],
+     "antonyms": [
+      "unconditional"
+     ]
     }
    ],
    "examples": [
@@ -40838,6 +41116,31 @@
     "zipf": 3.59,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "condicio (Latin)",
+     "meaning": "agreement, situation"
+    },
+    {
+     "part": "condicere (Latin)",
+     "meaning": "to agree upon"
+    },
+    {
+     "part": "dicere (Latin)",
+     "meaning": "to say"
+    }
+   ],
+   "context": {
+    "text": "The university sent her a ______ offer of admission: she would be accepted only if she raised her final math grade to a B and submitted her last transcript by June.",
+    "options": [
+     "conditional",
+     "generous",
+     "delayed",
+     "formal"
+    ],
+    "answer": 0,
+    "why": "Acceptance that depends on meeting stated requirements is conditional."
    }
   },
   {
@@ -40853,7 +41156,14 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "not happening often"
+     "def": "not happening often",
+     "synonyms": [
+      "rare",
+      "sporadic"
+     ],
+     "antonyms": [
+      "frequent"
+     ]
     }
    ],
    "examples": [
@@ -40926,6 +41236,27 @@
     "zipf": 2.99,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "frequens (Latin)",
+     "meaning": "often occurring, numerous"
+    }
+   ],
+   "context": {
+    "text": "Because the island is so remote, ferry visits are ______: the boat arrives only once every few months, so residents stock up on supplies whenever it docks.",
+    "options": [
+     "dangerous",
+     "popular",
+     "infrequent",
+     "noisy"
+    ],
+    "answer": 2,
+    "why": "A boat arriving once every few months does not come often."
    }
   },
   {
