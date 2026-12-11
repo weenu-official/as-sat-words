@@ -25,7 +25,7 @@
    }
   ],
   "context": {
-   "text": "After the final whistle, the winning team marched around the field with a ______ smile, waving the trophy at the cheering crowd.",
+   "text": "After the final whistle, the winning team marched around the field with ______ smiles, waving the trophy at the cheering crowd.",
    "options": [
     "solemn",
     "triumphant",
@@ -304,7 +304,7 @@
    }
   ],
   "context": {
-   "text": "To avoid any appearance of favoritism, the committee chose a retired judge with no ties to either school to serve as a ______ referee.",
+   "text": "To avoid any appearance of favoritism, the committee chose a retired judge with no ties to either school to serve as the ______ referee.",
    "options": [
     "seasoned",
     "impartial",
