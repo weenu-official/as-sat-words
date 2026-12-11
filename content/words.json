@@ -37583,7 +37583,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "impossible to understand fully"
+     "def": "impossible to understand fully",
+     "synonyms": [
+      "incomprehensible",
+      "impenetrable",
+      "inscrutable"
+     ],
+     "antonyms": [
+      "comprehensible",
+      "understandable"
+     ]
     }
    ],
    "examples": [
@@ -37656,6 +37665,27 @@
     "zipf": 2.91,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "fæðm (Old English)",
+     "meaning": "outstretched arms, a measure of depth"
+    }
+   ],
+   "context": {
+    "text": "Astronomers say the distances between galaxies are ______: the numbers can be written down, yet no human mind can picture them.",
+    "options": [
+     "measurable",
+     "unfathomable",
+     "visible",
+     "fragile"
+    ],
+    "answer": 1,
+    "why": "Numbers no mind can picture are beyond full understanding."
    }
   },
   {
@@ -37671,7 +37701,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "amazing, as if caused by a miracle"
+     "def": "amazing, as if caused by a miracle",
+     "synonyms": [
+      "extraordinary",
+      "astonishing",
+      "wondrous"
+     ],
+     "antonyms": [
+      "ordinary",
+      "commonplace"
+     ]
     }
    ],
    "examples": [
@@ -37744,6 +37783,31 @@
     "zipf": 3.43,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "miraculosus (Medieval Latin)",
+     "meaning": "full of wonders"
+    },
+    {
+     "part": "miraculum (Latin)",
+     "meaning": "wonder, marvel"
+    },
+    {
+     "part": "mirari (Latin)",
+     "meaning": "to wonder at"
+    }
+   ],
+   "context": {
+    "text": "The doctors could not explain the patient's ______ recovery: only a week after the accident, she walked out of the hospital without a single lasting injury.",
+    "options": [
+     "gradual",
+     "costly",
+     "public",
+     "miraculous"
+    ],
+    "answer": 3,
+    "why": "A complete, unexplained recovery seems caused by a wonder."
    }
   },
   {
@@ -37759,7 +37823,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "impossible to achieve or reach"
+     "def": "impossible to achieve or reach",
+     "synonyms": [
+      "unreachable",
+      "unobtainable",
+      "unachievable"
+     ],
+     "antonyms": [
+      "attainable",
+      "achievable"
+     ]
     }
    ],
    "examples": [
@@ -37832,6 +37905,31 @@
     "zipf": 2.88,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "atteindre (Old French)",
+     "meaning": "to reach, to touch"
+    },
+    {
+     "part": "attingere (Latin)",
+     "meaning": "to touch upon"
+    }
+   ],
+   "context": {
+    "text": "For most of the century, the dream of landing a person on the Moon seemed ______, because no rocket then existed that was powerful enough to get there.",
+    "options": [
+     "unattainable",
+     "ordinary",
+     "harmless",
+     "popular"
+    ],
+    "answer": 0,
+    "why": "No rocket powerful enough means the goal could not be achieved."
    }
   },
   {
@@ -37847,7 +37945,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "not making a profit or useful gain"
+     "def": "not making a profit or useful gain",
+     "synonyms": [
+      "fruitless",
+      "unrewarding",
+      "unproductive"
+     ],
+     "antonyms": [
+      "profitable",
+      "lucrative"
+     ]
     }
    ],
    "examples": [
@@ -37920,6 +38027,31 @@
     "zipf": 2.91,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "profectus (Latin)",
+     "meaning": "progress, advance"
+    },
+    {
+     "part": "proficere (Latin)",
+     "meaning": "to make progress"
+    }
+   ],
+   "context": {
+    "text": "After three years of rising costs and falling sales, the owner admitted that the shop was ______ and decided to close it.",
+    "options": [
+     "historic",
+     "crowded",
+     "unprofitable",
+     "charming"
+    ],
+    "answer": 2,
+    "why": "Costs rising and sales falling means it earned no gain."
    }
   },
   {
@@ -37935,7 +38067,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "not connected to or important for the matter at hand"
+     "def": "not connected to or important for the matter at hand",
+     "synonyms": [
+      "unrelated",
+      "immaterial",
+      "inapplicable"
+     ],
+     "antonyms": [
+      "relevant",
+      "pertinent",
+      "applicable"
+     ]
     }
    ],
    "examples": [
@@ -38008,6 +38150,31 @@
     "zipf": 3.98,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "relevans (Medieval Latin)",
+     "meaning": "raising up"
+    },
+    {
+     "part": "relevare (Latin)",
+     "meaning": "to lift up"
+    }
+   ],
+   "context": {
+    "text": "The lawyer objected that a question about the defendant's favorite sports team was ______ to the robbery being tried and should not be allowed.",
+    "options": [
+     "irrelevant",
+     "offensive",
+     "confusing",
+     "repetitive"
+    ],
+    "answer": 0,
+    "why": "A sports question has no bearing on a robbery trial."
    }
   },
   {
@@ -38023,7 +38190,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "able to be recognized as different"
+     "def": "able to be recognized as different",
+     "synonyms": [
+      "recognizable",
+      "discernible",
+      "identifiable"
+     ],
+     "antonyms": [
+      "indistinguishable",
+      "identical"
+     ]
     }
    ],
    "examples": [
@@ -38096,6 +38272,31 @@
     "zipf": 2.87,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "distinguere (Latin)",
+     "meaning": "to separate, to tell apart"
+    },
+    {
+     "part": "dis- (Latin)",
+     "meaning": "apart"
+    },
+    {
+     "part": "-abilis (Latin)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "Even from across the field, the two teams were ______ because one wore bright red jerseys and the other wore plain white.",
+    "options": [
+     "familiar",
+     "valuable",
+     "hostile",
+     "distinguishable"
+    ],
+    "answer": 3,
+    "why": "Different jersey colors let observers tell them apart."
    }
   },
   {
@@ -38111,7 +38312,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "possible to achieve or reach"
+     "def": "possible to achieve or reach",
+     "synonyms": [
+      "achievable",
+      "reachable",
+      "feasible"
+     ],
+     "antonyms": [
+      "unattainable",
+      "unobtainable"
+     ]
     }
    ],
    "examples": [
@@ -38184,6 +38394,31 @@
     "zipf": 3.1,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "atteindre (Old French)",
+     "meaning": "to reach, to touch"
+    },
+    {
+     "part": "attingere (Latin)",
+     "meaning": "to touch upon"
+    },
+    {
+     "part": "tangere (Latin)",
+     "meaning": "to touch"
+    }
+   ],
+   "context": {
+    "text": "The coach set goals that were ______: ambitious enough to push the team, but realistic enough that every player believed they could be met by the end of the season.",
+    "options": [
+     "expensive",
+     "temporary",
+     "attainable",
+     "secret"
+    ],
+    "answer": 2,
+    "why": "Realistic goals that can be met are possible to achieve."
    }
   },
   {
@@ -38199,7 +38434,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "giving enjoyment"
+     "def": "giving enjoyment",
+     "synonyms": [
+      "enjoyable",
+      "pleasant",
+      "delightful"
+     ],
+     "antonyms": [
+      "unpleasant",
+      "disagreeable"
+     ]
     }
    ],
    "examples": [
@@ -38272,6 +38516,31 @@
     "zipf": 3.09,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "plaisir (Old French)",
+     "meaning": "pleasure"
+    },
+    {
+     "part": "placere (Latin)",
+     "meaning": "to please"
+    },
+    {
+     "part": "-abilis (Latin)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "Walking through the quiet garden at sunset was a ______ way to end the day, and everyone in the group wished the evening could last longer.",
+    "options": [
+     "crowded",
+     "pleasurable",
+     "sudden",
+     "heavy"
+    ],
+    "answer": 1,
+    "why": "Wishing the evening would last shows the walk was enjoyable."
    }
   },
   {
@@ -38288,11 +38557,26 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "a magazine or journal published at regular intervals"
+     "def": "a magazine or journal published at regular intervals",
+     "synonyms": [
+      "magazine",
+      "journal",
+      "publication"
+     ],
+     "antonyms": []
     },
     {
      "pos": "adj",
-     "def": "happening at regular intervals"
+     "def": "happening at regular intervals",
+     "synonyms": [
+      "recurrent",
+      "regular",
+      "cyclical"
+     ],
+     "antonyms": [
+      "irregular",
+      "sporadic"
+     ]
     }
    ],
    "examples": [
@@ -38365,6 +38649,31 @@
     "zipf": 3.14,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "periodicus (Latin)",
+     "meaning": "recurring"
+    },
+    {
+     "part": "periodos (Greek)",
+     "meaning": "a going around"
+    },
+    {
+     "part": "peri- (Greek)",
+     "meaning": "around"
+    }
+   ],
+   "context": {
+    "text": "The library keeps back issues of every scientific ______ in a separate room, so researchers can find articles from any month of the past decade.",
+    "options": [
+     "periodical",
+     "manuscript",
+     "biography",
+     "dictionary"
+    ],
+    "answer": 0,
+    "why": "Back issues by month describe a regularly published journal."
    }
   },
   {
@@ -38380,7 +38689,15 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to treat people cruelly and unfairly, especially because of their beliefs or identity"
+     "def": "to treat people cruelly and unfairly, especially because of their beliefs or identity",
+     "synonyms": [
+      "oppress",
+      "harass",
+      "victimize"
+     ],
+     "antonyms": [
+      "protect"
+     ]
     }
    ],
    "examples": [
@@ -38453,6 +38770,31 @@
     "zipf": 2.79,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "persequi (Latin)",
+     "meaning": "to pursue, to follow persistently"
+    },
+    {
+     "part": "per- (Latin)",
+     "meaning": "thoroughly"
+    },
+    {
+     "part": "sequi (Latin)",
+     "meaning": "to follow"
+    }
+   ],
+   "context": {
+    "text": "For centuries, rulers in the region would ______ religious minorities, forcing them to hide their beliefs or flee to neighboring lands.",
+    "options": [
+     "monitor",
+     "educate",
+     "persecute",
+     "represent"
+    ],
+    "answer": 2,
+    "why": "Forcing groups to hide or flee shows cruel, unfair treatment."
    }
   },
   {
