@@ -29009,7 +29009,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "able to be done or put into practice"
+     "def": "able to be done or put into practice",
+     "synonyms": [
+      "feasible",
+      "workable",
+      "achievable"
+     ],
+     "antonyms": [
+      "impracticable",
+      "unworkable"
+     ]
     }
    ],
    "examples": [
@@ -29082,6 +29091,27 @@
     "zipf": 2.84,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "practicare (Medieval Latin)",
+     "meaning": "to practice"
+    },
+    {
+     "part": "praktikos (Greek)",
+     "meaning": "fit for doing"
+    }
+   ],
+   "context": {
+    "text": "The architect's tower design was beautiful, but engineers warned that it was not ______ with the materials available, since no steel beam could be made long enough.",
+    "options": [
+     "profitable",
+     "economical",
+     "practicable",
+     "legal"
+    ],
+    "answer": 2,
+    "why": "Engineers say it cannot actually be built, so it is not doable."
    }
   },
   {
@@ -29097,7 +29127,13 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "a good reason or explanation for something"
+     "def": "a good reason or explanation for something",
+     "synonyms": [
+      "rationale",
+      "grounds",
+      "basis"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -29170,6 +29206,27 @@
     "zipf": 3.83,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "iustificare (Late Latin)",
+     "meaning": "to make just"
+    },
+    {
+     "part": "iustus (Latin)",
+     "meaning": "just, right"
+    }
+   ],
+   "context": {
+    "text": "The manager demanded a clear ______ for the extra spending, since the department had asked for twice its normal budget without any explanation.",
+    "options": [
+     "justification",
+     "forecast",
+     "apology",
+     "estimate"
+    ],
+    "answer": 0,
+    "why": "She wants a good reason explaining the spending."
    }
   },
   {
@@ -29185,7 +29242,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "able to be seen or noticed"
+     "def": "able to be seen or noticed",
+     "synonyms": [
+      "noticeable",
+      "detectable",
+      "perceptible"
+     ],
+     "antonyms": [
+      "imperceptible",
+      "undetectable",
+      "invisible"
+     ]
     }
    ],
    "examples": [
@@ -29258,6 +29325,27 @@
     "zipf": 3.11,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "observabilis (Late Latin)",
+     "meaning": "that can be observed"
+    },
+    {
+     "part": "observare (Latin)",
+     "meaning": "to watch, to attend to"
+    }
+   ],
+   "context": {
+    "text": "Although the planet was too faint for the naked eye, its pull on a nearby star produced a small but ______ wobble that astronomers could measure with telescopes.",
+    "options": [
+     "harmless",
+     "distant",
+     "erratic",
+     "observable"
+    ],
+    "answer": 3,
+    "why": "Astronomers can measure it, so it can be noticed."
    }
   },
   {
@@ -29273,7 +29361,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "of great importance, especially for the future"
+     "def": "of great importance, especially for the future",
+     "synonyms": [
+      "significant",
+      "consequential",
+      "weighty"
+     ],
+     "antonyms": [
+      "insignificant",
+      "trivial"
+     ]
     }
    ],
    "examples": [
@@ -29346,6 +29443,27 @@
     "zipf": 3.11,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "momentum (Latin)",
+     "meaning": "movement, weight"
+    },
+    {
+     "part": "movere (Latin)",
+     "meaning": "to move"
+    }
+   ],
+   "context": {
+    "text": "The signing of the treaty was a ______ occasion, because it ended a decades-long war and reshaped the borders of three countries.",
+    "options": [
+     "ceremonial",
+     "momentous",
+     "private",
+     "lengthy"
+    ],
+    "answer": 1,
+    "why": "Ending a war and redrawing borders is of great importance for the future."
    }
   },
   {
@@ -29361,11 +29479,27 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "in a confused state caused by illness"
+     "def": "in a confused state caused by illness",
+     "synonyms": [
+      "disoriented",
+      "incoherent"
+     ],
+     "antonyms": [
+      "lucid",
+      "coherent"
+     ]
     },
     {
      "pos": "adj",
-     "def": "wildly excited or happy"
+     "def": "wildly excited or happy",
+     "synonyms": [
+      "ecstatic",
+      "elated"
+     ],
+     "antonyms": [
+      "calm",
+      "subdued"
+     ]
     }
    ],
    "examples": [
@@ -29438,6 +29572,31 @@
     "zipf": 2.95,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "delirare (Latin)",
+     "meaning": "to go off the furrow, to be crazy"
+    },
+    {
+     "part": "de- (Latin)",
+     "meaning": "away from"
+    },
+    {
+     "part": "lira (Latin)",
+     "meaning": "furrow"
+    }
+   ],
+   "context": {
+    "text": "After three days of high fever, the patient was so ______ that he mistook the nurse for his long-dead mother and spoke in confused fragments.",
+    "options": [
+     "delirious",
+     "lethargic",
+     "cheerful",
+     "stubborn"
+    ],
+    "answer": 0,
+    "why": "Fever-driven confusion and mistaken identity show delirium."
    }
   },
   {
@@ -29453,11 +29612,28 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "(of climate) mild, without extremes"
+     "def": "(of climate) mild, without extremes",
+     "synonyms": [
+      "mild",
+      "moderate"
+     ],
+     "antonyms": [
+      "extreme",
+      "harsh"
+     ]
     },
     {
      "pos": "adj",
-     "def": "showing moderation or self-control"
+     "def": "showing moderation or self-control",
+     "synonyms": [
+      "restrained",
+      "moderate",
+      "measured"
+     ],
+     "antonyms": [
+      "excessive",
+      "intemperate"
+     ]
     }
    ],
    "examples": [
@@ -29530,6 +29706,27 @@
     "zipf": 3.33,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "temperatus (Latin)",
+     "meaning": "restrained, moderate"
+    },
+    {
+     "part": "temperare (Latin)",
+     "meaning": "to moderate, to mix properly"
+    }
+   ],
+   "context": {
+    "text": "Farmers in the coastal valley enjoy a ______ climate, with cool, rainy winters and warm summers, and they rarely see frost or scorching heat.",
+    "options": [
+     "tropical",
+     "continental",
+     "unpredictable",
+     "temperate"
+    ],
+    "answer": 3,
+    "why": "Cool winters and warm summers without extremes make a mild climate."
    }
   },
   {
@@ -29545,11 +29742,27 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "(of a disease) dangerous and likely to spread"
+     "def": "(of a disease) dangerous and likely to spread",
+     "synonyms": [
+      "cancerous",
+      "invasive",
+      "lethal"
+     ],
+     "antonyms": [
+      "benign"
+     ]
     },
     {
      "pos": "adj",
-     "def": "wishing harm to others"
+     "def": "wishing harm to others",
+     "synonyms": [
+      "malevolent",
+      "spiteful",
+      "vicious"
+     ],
+     "antonyms": [
+      "benevolent"
+     ]
     }
    ],
    "examples": [
@@ -29622,6 +29835,27 @@
     "zipf": 3.33,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "malignus (Latin)",
+     "meaning": "evil-natured, harmful"
+    },
+    {
+     "part": "malus (Latin)",
+     "meaning": "bad"
+    }
+   ],
+   "context": {
+    "text": "The doctor explained that the tumor was ______ and had already begun invading nearby tissue, so surgery could not be delayed.",
+    "options": [
+     "dormant",
+     "tiny",
+     "malignant",
+     "localized"
+    ],
+    "answer": 2,
+    "why": "Invading nearby tissue marks a dangerous, spreading disease."
    }
   },
   {
@@ -29637,11 +29871,28 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "showing no activity, growth, or progress"
+     "def": "showing no activity, growth, or progress",
+     "synonyms": [
+      "inactive",
+      "static",
+      "stalled"
+     ],
+     "antonyms": [
+      "thriving",
+      "dynamic"
+     ]
     },
     {
      "pos": "adj",
-     "def": "(of water or air) not flowing"
+     "def": "(of water or air) not flowing",
+     "synonyms": [
+      "still",
+      "standing",
+      "motionless"
+     ],
+     "antonyms": [
+      "flowing"
+     ]
     }
    ],
    "examples": [
@@ -29714,6 +29965,23 @@
     "zipf": 3.31,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "stagnum (Latin)",
+     "meaning": "pool, standing water"
+    }
+   ],
+   "context": {
+    "text": "Mosquitoes bred in the ______ pond behind the factory, where a green film covered the surface and the water sat undisturbed for months.",
+    "options": [
+     "noisy",
+     "stagnant",
+     "ornamental",
+     "frozen"
+    ],
+    "answer": 1,
+    "why": "Water that has not moved for months is not flowing."
    }
   },
   {
@@ -29729,11 +29997,22 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "well known, as if from a proverb"
+     "def": "well known, as if from a proverb",
+     "synonyms": [
+      "legendary",
+      "famed",
+      "familiar"
+     ],
+     "antonyms": []
     },
     {
      "pos": "adj",
-     "def": "expressed in a proverb"
+     "def": "expressed in a proverb",
+     "synonyms": [
+      "aphoristic",
+      "sententious"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -29806,6 +30085,31 @@
     "zipf": 3.13,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "proverbialis (Latin)",
+     "meaning": "of a proverb"
+    },
+    {
+     "part": "pro- (Latin)",
+     "meaning": "forth"
+    },
+    {
+     "part": "verbum (Latin)",
+     "meaning": "word"
+    }
+   ],
+   "context": {
+    "text": "Having ignored every warning about the weather, the hikers found themselves in the ______ case of reaping what they had sown, soaked and stranded on the ridge.",
+    "options": [
+     "proverbial",
+     "accidental",
+     "partial",
+     "distant"
+    ],
+    "answer": 0,
+    "why": "The deer-in-headlights image is a well-known saying."
    }
   },
   {
@@ -29821,11 +30125,23 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to say a word or sound in a particular way"
+     "def": "to say a word or sound in a particular way",
+     "synonyms": [
+      "enunciate",
+      "articulate",
+      "voice"
+     ],
+     "antonyms": []
     },
     {
      "pos": "verb",
-     "def": "to declare officially or formally"
+     "def": "to declare officially or formally",
+     "synonyms": [
+      "declare",
+      "decree",
+      "proclaim"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -29898,6 +30214,27 @@
     "zipf": 3.66,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "pronuntiare (Latin)",
+     "meaning": "to announce, proclaim, declare"
+    },
+    {
+     "part": "nuntius (Latin)",
+     "meaning": "messenger"
+    }
+   ],
+   "context": {
+    "text": "The foreign student practiced every morning so she could ______ the difficult French vowel sounds correctly and be understood by her host family.",
+    "options": [
+     "translate",
+     "memorize",
+     "pronounce",
+     "discover"
+    ],
+    "answer": 2,
+    "why": "Saying vowel sounds correctly is pronouncing them."
    }
   },
   {
