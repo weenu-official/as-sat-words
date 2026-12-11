@@ -1,0 +1,412 @@
+[
+ {
+  "id": "apologetic",
+  "senses": [
+   {
+    "synonyms": [
+     "regretful",
+     "remorseful",
+     "contrite"
+    ],
+    "antonyms": [
+     "unrepentant"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "apologetikos (Greek)",
+    "meaning": "fit for defending"
+   },
+   {
+    "part": "apologia (Greek)",
+    "meaning": "a speech in defense"
+   }
+  ],
+  "context": {
+   "text": "After accidentally spilling soup on the customer's jacket, the waiter was deeply ______, offering to pay for the cleaning and promising to be more careful.",
+   "options": [
+    "apologetic",
+    "grateful",
+    "surprised",
+    "impatient"
+   ],
+   "answer": 0,
+   "why": "Offering to pay and promising to be careful shows regret for the mistake."
+  }
+ },
+ {
+  "id": "liable",
+  "senses": [
+   {
+    "synonyms": [
+     "prone",
+     "susceptible",
+     "apt"
+    ],
+    "antonyms": [
+     "unlikely"
+    ]
+   },
+   {
+    "synonyms": [
+     "responsible",
+     "accountable"
+    ],
+    "antonyms": [
+     "exempt"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "lier (Old French)",
+    "meaning": "to bind"
+   },
+   {
+    "part": "ligare (Latin)",
+    "meaning": "to bind"
+   }
+  ],
+  "context": {
+   "text": "Old wooden bridges in the mountain towns are ______ to collapse when spring floodwaters rise and push heavy logs against their supports, so inspectors check them carefully every year.",
+   "options": [
+    "designed",
+    "liable",
+    "accustomed",
+    "entitled"
+   ],
+   "answer": 1,
+   "why": "Rising floodwaters make collapse likely, which is the 'likely to experience' sense."
+  }
+ },
+ {
+  "id": "instability",
+  "senses": [
+   {
+    "synonyms": [
+     "unsteadiness",
+     "volatility",
+     "precariousness"
+    ],
+    "antonyms": [
+     "stability"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "stabilis (Latin)",
+    "meaning": "steady"
+   },
+   {
+    "part": "stare (Latin)",
+    "meaning": "to stand"
+   }
+  ],
+  "context": {
+   "text": "Months of strikes, sudden price jumps, and frequent changes of government created such ______ that foreign investors withdrew their money, fearing that the country's economy could collapse at any moment.",
+   "options": [
+    "competition",
+    "efficiency",
+    "instability",
+    "tradition"
+   ],
+   "answer": 2,
+   "why": "Constant upheaval made the country unsteady and unreliable."
+  }
+ },
+ {
+  "id": "insolent",
+  "senses": [
+   {
+    "synonyms": [
+     "impertinent",
+     "impudent",
+     "cheeky"
+    ],
+    "antonyms": [
+     "respectful",
+     "courteous"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "insolens (Latin)",
+    "meaning": "unusual, arrogant"
+   },
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "solere (Latin)",
+    "meaning": "to be accustomed"
+   }
+  ],
+  "context": {
+   "text": "The student's ______ reply, in which he rolled his eyes and told the teacher to mind her own business, earned him a week of detention.",
+   "options": [
+    "evasive",
+    "brief",
+    "hesitant",
+    "insolent"
+   ],
+   "answer": 3,
+   "why": "Rolling his eyes and telling the teacher off is rude and disrespectful."
+  }
+ },
+ {
+  "id": "authoritative",
+  "senses": [
+   {
+    "synonyms": [
+     "reliable",
+     "trustworthy",
+     "definitive"
+    ],
+    "antonyms": [
+     "unreliable"
+    ]
+   },
+   {
+    "synonyms": [
+     "commanding",
+     "imposing"
+    ],
+    "antonyms": [
+     "timid"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "autorite (Old French)",
+    "meaning": "authority"
+   },
+   {
+    "part": "auctoritas (Latin)",
+    "meaning": "authority, influence"
+   },
+   {
+    "part": "augere (Latin)",
+    "meaning": "to increase"
+   }
+  ],
+  "context": {
+   "text": "Researchers often turn to the encyclopedia as an ______ source because every article is written and checked by specialists in the field.",
+   "options": [
+    "authoritative",
+    "anecdotal",
+    "ambiguous",
+    "accessible"
+   ],
+   "answer": 0,
+   "why": "Articles written and checked by specialists make a source reliable."
+  }
+ },
+ {
+  "id": "instructive",
+  "senses": [
+   {
+    "synonyms": [
+     "informative",
+     "educational"
+    ],
+    "antonyms": [
+     "uninformative"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "instruere (Latin)",
+    "meaning": "to build, to teach"
+   },
+   {
+    "part": "in- (Latin)",
+    "meaning": "in, upon"
+   },
+   {
+    "part": "struere (Latin)",
+    "meaning": "to pile up, to build"
+   }
+  ],
+  "context": {
+   "text": "The museum's exhibit on the 1918 flu was highly ______ for visitors, showing how the disease spread, how cities responded, and what public health officials later learned.",
+   "options": [
+    "decorative",
+    "expensive",
+    "instructive",
+    "controversial"
+   ],
+   "answer": 2,
+   "why": "An exhibit that gives visitors useful knowledge is instructive."
+  }
+ },
+ {
+  "id": "oblivious",
+  "senses": [
+   {
+    "synonyms": [
+     "unaware",
+     "unconscious",
+     "unmindful"
+    ],
+    "antonyms": [
+     "aware",
+     "mindful"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "oblivio (Latin)",
+    "meaning": "forgetfulness"
+   },
+   {
+    "part": "oblivisci (Latin)",
+    "meaning": "to forget"
+   }
+  ],
+  "context": {
+   "text": "Wearing headphones and staring at his phone, the cyclist was ______ to the delivery truck backing out of the driveway until the driver honked and he swerved away.",
+   "options": [
+    "sensitive",
+    "oblivious",
+    "accustomed",
+    "opposed"
+   ],
+   "answer": 1,
+   "why": "He did not notice the truck until the horn sounded, so he was unaware of it."
+  }
+ },
+ {
+  "id": "prudential",
+  "senses": [
+   {
+    "synonyms": [
+     "judicious",
+     "cautious",
+     "circumspect"
+    ],
+    "antonyms": [
+     "reckless"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "prudentia (Latin)",
+    "meaning": "foresight, practical wisdom"
+   },
+   {
+    "part": "prudens (Latin)",
+    "meaning": "foreseeing, wise"
+   }
+  ],
+  "context": {
+   "text": "The bank rejected the risky loan for ______ reasons, noting that lending so much to a single new business could threaten its own survival if the venture failed.",
+   "options": [
+    "sentimental",
+    "regulatory",
+    "promotional",
+    "prudential"
+   ],
+   "answer": 3,
+   "why": "Guarding against future risk to the bank's survival is a prudential reason."
+  }
+ },
+ {
+  "id": "symbolic",
+  "senses": [
+   {
+    "synonyms": [
+     "emblematic",
+     "representative"
+    ],
+    "antonyms": []
+   },
+   {
+    "synonyms": [
+     "token",
+     "nominal"
+    ],
+    "antonyms": [
+     "substantive"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "symbolon (Greek)",
+    "meaning": "token, sign"
+   },
+   {
+    "part": "syn- (Greek)",
+    "meaning": "together"
+   },
+   {
+    "part": "ballein (Greek)",
+    "meaning": "to throw"
+   }
+  ],
+  "context": {
+   "text": "The new tax cut was largely ______: at only five dollars per household a year, it did little to change anyone's finances, but the president hoped it would show that he cared.",
+   "options": [
+    "symbolic",
+    "temporary",
+    "controversial",
+    "universal"
+   ],
+   "answer": 0,
+   "why": "A tiny cut meant to show concern matters as a sign, not in practical effect."
+  }
+ },
+ {
+  "id": "reinstate",
+  "senses": [
+   {
+    "synonyms": [
+     "restore",
+     "reappoint",
+     "reestablish"
+    ],
+    "antonyms": [
+     "dismiss",
+     "oust"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "re- (Latin)",
+    "meaning": "again"
+   },
+   {
+    "part": "in- (Latin)",
+    "meaning": "in"
+   },
+   {
+    "part": "status (Latin)",
+    "meaning": "position, condition"
+   }
+  ],
+  "context": {
+   "text": "After an investigation showed that she had been fired by mistake, the company decided to ______ the manager with full back pay and her old office.",
+   "options": [
+    "replace",
+    "transfer",
+    "reinstate",
+    "promote"
+   ],
+   "answer": 2,
+   "why": "Giving her back her old job and office restores her to a former position."
+  }
+ }
+]
