@@ -17149,7 +17149,17 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to make someone feel ashamed and foolish"
+     "def": "to make someone feel ashamed and foolish",
+     "synonyms": [
+      "embarrass",
+      "shame",
+      "degrade"
+     ],
+     "antonyms": [
+      "honor",
+      "praise",
+      "dignify"
+     ]
     }
    ],
    "examples": [
@@ -17222,6 +17232,27 @@
     "zipf": 3.08,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "humiliare (Latin)",
+     "meaning": "to humble, to make low"
+    },
+    {
+     "part": "humilis (Latin)",
+     "meaning": "low, humble"
+    }
+   ],
+   "context": {
+    "text": "Rather than ______ the nervous student with a public correction, the teacher waited until class ended and quietly explained the mistake in private.",
+    "options": [
+     "challenge",
+     "humiliate",
+     "dismiss",
+     "reassure"
+    ],
+    "answer": 1,
+    "why": "Correcting someone privately avoids making them feel ashamed in front of others."
    }
   },
   {
@@ -17237,7 +17268,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "offensive or unacceptable"
+     "def": "offensive or unacceptable",
+     "synonyms": [
+      "offensive",
+      "distasteful",
+      "unacceptable"
+     ],
+     "antonyms": [
+      "acceptable",
+      "inoffensive",
+      "commendable"
+     ]
     }
    ],
    "examples": [
@@ -17310,6 +17351,27 @@
     "zipf": 3.07,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "obicere (Latin)",
+     "meaning": "to throw against, to oppose"
+    },
+    {
+     "part": "jacere (Latin)",
+     "meaning": "to throw"
+    }
+   ],
+   "context": {
+    "text": "The network cut several jokes from the broadcast after viewers complained that the language was so ______ that many families switched channels.",
+    "options": [
+     "outdated",
+     "repetitive",
+     "confusing",
+     "objectionable"
+    ],
+    "answer": 3,
+    "why": "Families leaving over the language shows it was offensive."
    }
   },
   {
@@ -17325,11 +17387,31 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "impossible to get through or into"
+     "def": "impossible to get through or into",
+     "synonyms": [
+      "impassable",
+      "impermeable",
+      "inaccessible"
+     ],
+     "antonyms": [
+      "penetrable",
+      "permeable",
+      "accessible"
+     ]
     },
     {
      "pos": "adj",
-     "def": "impossible to understand"
+     "def": "impossible to understand or make sense of",
+     "synonyms": [
+      "incomprehensible",
+      "unfathomable",
+      "obscure"
+     ],
+     "antonyms": [
+      "clear",
+      "comprehensible",
+      "intelligible"
+     ]
     }
    ],
    "examples": [
@@ -17402,6 +17484,27 @@
     "zipf": 3.07,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "penetrare (Latin)",
+     "meaning": "to enter, to go into"
+    }
+   ],
+   "context": {
+    "text": "The legal contract was written in such ______ jargon that even the lawyers needed an hour to work out what a single clause meant.",
+    "options": [
+     "impenetrable",
+     "outdated",
+     "creative",
+     "concise"
+    ],
+    "answer": 0,
+    "why": "Needing an hour to decode one clause shows the language could not be understood."
    }
   },
   {
@@ -17417,7 +17520,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "impossible to imagine or believe"
+     "def": "impossible to imagine or believe",
+     "synonyms": [
+      "unimaginable",
+      "unthinkable",
+      "unbelievable"
+     ],
+     "antonyms": [
+      "conceivable",
+      "imaginable",
+      "thinkable"
+     ]
     }
    ],
    "examples": [
@@ -17490,6 +17603,27 @@
     "zipf": 3.07,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "concipere (Latin)",
+     "meaning": "to take in, to conceive"
+    }
+   ],
+   "context": {
+    "text": "Before the invention of the printing press, the idea that ordinary families might one day own several books seemed ______ to most people.",
+    "options": [
+     "unfamiliar",
+     "offensive",
+     "inconceivable",
+     "predictable"
+    ],
+    "answer": 2,
+    "why": "Owning books was beyond what most people could imagine."
    }
   },
   {
@@ -17505,7 +17639,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "more than is needed; unnecessary"
+     "def": "more than is needed; unnecessary",
+     "synonyms": [
+      "unnecessary",
+      "redundant",
+      "dispensable"
+     ],
+     "antonyms": [
+      "essential",
+      "necessary",
+      "needed"
+     ]
     }
    ],
    "examples": [
@@ -17578,6 +17722,27 @@
     "zipf": 3,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "super- (Latin)",
+     "meaning": "over, beyond"
+    },
+    {
+     "part": "fluere (Latin)",
+     "meaning": "to flow"
+    }
+   ],
+   "context": {
+    "text": "The editor deleted every ______ adjective from the draft, leaving a lean paragraph that said the same thing in half the words.",
+    "options": [
+     "superfluous",
+     "vivid",
+     "confusing",
+     "accurate"
+    ],
+    "answer": 0,
+    "why": "Cutting words without losing meaning means they were not needed."
    }
   },
   {
@@ -17593,11 +17758,31 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "the process of taking in a substance or energy"
+     "def": "the process of taking in a substance or energy",
+     "synonyms": [
+      "uptake",
+      "intake",
+      "assimilation"
+     ],
+     "antonyms": [
+      "release",
+      "emission",
+      "discharge"
+     ]
     },
     {
      "pos": "noun",
-     "def": "complete attention to something"
+     "def": "complete attention to something",
+     "synonyms": [
+      "engrossment",
+      "concentration",
+      "immersion"
+     ],
+     "antonyms": [
+      "distraction",
+      "indifference",
+      "inattention"
+     ]
     }
    ],
    "examples": [
@@ -17670,6 +17855,27 @@
     "zipf": 3.66,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "ab- (Latin)",
+     "meaning": "away from"
+    },
+    {
+     "part": "sorbere (Latin)",
+     "meaning": "to suck in"
+    }
+   ],
+   "context": {
+    "text": "The child's ______ in the puzzle was such that she did not hear her name called three times from the next room.",
+    "options": [
+     "suspicion",
+     "reluctance",
+     "absorption",
+     "disappointment"
+    ],
+    "answer": 2,
+    "why": "Not hearing her name shows her attention was fully taken by the puzzle."
    }
   },
   {
@@ -17685,7 +17891,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "quick to notice details"
+     "def": "quick to notice details",
+     "synonyms": [
+      "perceptive",
+      "watchful",
+      "attentive"
+     ],
+     "antonyms": [
+      "oblivious",
+      "inattentive",
+      "heedless"
+     ]
     }
    ],
    "examples": [
@@ -17758,6 +17974,27 @@
     "zipf": 3.05,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ob- (Latin)",
+     "meaning": "toward, against"
+    },
+    {
+     "part": "servare (Latin)",
+     "meaning": "to watch, to keep"
+    }
+   ],
+   "context": {
+    "text": "Only the most ______ visitors noticed the tiny signature hidden in the corner of the painting, which most people walked past without a glance.",
+    "options": [
+     "generous",
+     "famous",
+     "patient",
+     "observant"
+    ],
+    "answer": 3,
+    "why": "Spotting a tiny hidden detail shows quick noticing."
    }
   },
   {
@@ -17773,7 +18010,13 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "occurring as a result of something"
+     "def": "occurring as a result of something",
+     "synonyms": [
+      "ensuing",
+      "consequent",
+      "resulting"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -17846,6 +18089,27 @@
     "zipf": 3.13,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "resultare (Latin)",
+     "meaning": "to spring back, to rebound"
+    },
+    {
+     "part": "salire (Latin)",
+     "meaning": "to leap"
+    }
+   ],
+   "context": {
+    "text": "When the two currents collided at the river's mouth, the ______ turbulence tossed small boats around for hours.",
+    "options": [
+     "distant",
+     "resultant",
+     "former",
+     "seasonal"
+    ],
+    "answer": 1,
+    "why": "The turbulence came about because the currents met."
    }
   },
   {
@@ -17861,11 +18125,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "expressing ideas clearly, fluently, and persuasively"
+     "def": "expressing ideas clearly, fluently, and persuasively",
+     "synonyms": [
+      "articulate",
+      "fluent",
+      "persuasive"
+     ],
+     "antonyms": [
+      "inarticulate",
+      "halting",
+      "incoherent"
+     ]
     },
     {
      "pos": "adj",
-     "def": "clearly showing a feeling or meaning"
+     "def": "clearly showing a feeling or meaning",
+     "synonyms": [
+      "expressive",
+      "telling",
+      "revealing"
+     ],
+     "antonyms": [
+      "inexpressive",
+      "vague"
+     ]
     }
    ],
    "examples": [
@@ -17938,6 +18221,27 @@
     "zipf": 3.21,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "e- (Latin)",
+     "meaning": "out"
+    },
+    {
+     "part": "loqui (Latin)",
+     "meaning": "to speak"
+    }
+   ],
+   "context": {
+    "text": "The senator's ______ closing speech held the audience's attention for twenty minutes and left many listeners ready to support the bill.",
+    "options": [
+     "eloquent",
+     "repetitive",
+     "cautious",
+     "scripted"
+    ],
+    "answer": 0,
+    "why": "A speech that holds attention and wins support is clear and persuasive."
    }
   },
   {
@@ -17953,7 +18257,13 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "hinting at or bringing something to mind"
+     "def": "hinting at or bringing something to mind",
+     "synonyms": [
+      "evocative",
+      "indicative",
+      "reminiscent"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -18026,6 +18336,27 @@
     "zipf": 3.21,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "suggerere (Latin)",
+     "meaning": "to bring up, to supply"
+    },
+    {
+     "part": "gerere (Latin)",
+     "meaning": "to carry, to bring"
+    }
+   ],
+   "context": {
+    "text": "The scent of salt and tar was ______ of long summers on the docks, and the old sailor smiled as the memories returned.",
+    "options": [
+     "independent",
+     "capable",
+     "suggestive",
+     "worthy"
+    ],
+    "answer": 2,
+    "why": "The scent brought summers to mind, which made him smile."
    }
   },
   {
@@ -36161,7 +36492,7 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "impossible to satisfy"
+     "def": "impossible to satisfy fully"
     }
    ],
    "examples": [

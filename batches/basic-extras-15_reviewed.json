@@ -1,0 +1,409 @@
+[
+ {
+  "id": "humiliate",
+  "senses": [
+   {
+    "synonyms": [
+     "embarrass",
+     "shame",
+     "degrade"
+    ],
+    "antonyms": [
+     "honor",
+     "praise",
+     "dignify"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "humiliare (Latin)",
+    "meaning": "to humble, to make low"
+   },
+   {
+    "part": "humilis (Latin)",
+    "meaning": "low, humble"
+   }
+  ],
+  "context": {
+   "text": "Rather than ______ the nervous student with a public correction, the teacher waited until class ended and quietly explained the mistake in private.",
+   "options": [
+    "challenge",
+    "humiliate",
+    "dismiss",
+    "reassure"
+   ],
+   "answer": 1,
+   "why": "Correcting someone privately avoids making them feel ashamed in front of others."
+  }
+ },
+ {
+  "id": "objectionable",
+  "senses": [
+   {
+    "synonyms": [
+     "offensive",
+     "distasteful",
+     "unacceptable"
+    ],
+    "antonyms": [
+     "acceptable",
+     "inoffensive",
+     "commendable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "obicere (Latin)",
+    "meaning": "to throw against, to oppose"
+   },
+   {
+    "part": "jacere (Latin)",
+    "meaning": "to throw"
+   }
+  ],
+  "context": {
+   "text": "The network cut several jokes from the broadcast after viewers complained that the language was so ______ that many families switched channels.",
+   "options": [
+    "outdated",
+    "repetitive",
+    "confusing",
+    "objectionable"
+   ],
+   "answer": 3,
+   "why": "Families leaving over the language shows it was offensive."
+  }
+ },
+ {
+  "id": "impenetrable",
+  "senses": [
+   {
+    "synonyms": [
+     "impassable",
+     "impermeable",
+     "inaccessible"
+    ],
+    "antonyms": [
+     "penetrable",
+     "permeable",
+     "accessible"
+    ]
+   },
+   {
+    "synonyms": [
+     "incomprehensible",
+     "unfathomable",
+     "obscure"
+    ],
+    "antonyms": [
+     "clear",
+     "comprehensible",
+     "intelligible"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "penetrare (Latin)",
+    "meaning": "to enter, to go into"
+   }
+  ],
+  "context": {
+   "text": "The legal contract was written in such ______ jargon that even the lawyers needed an hour to work out what a single clause meant.",
+   "options": [
+    "impenetrable",
+    "outdated",
+    "creative",
+    "concise"
+   ],
+   "answer": 0,
+   "why": "Needing an hour to decode one clause shows the language could not be understood."
+  }
+ },
+ {
+  "id": "inconceivable",
+  "senses": [
+   {
+    "synonyms": [
+     "unimaginable",
+     "unthinkable",
+     "unbelievable"
+    ],
+    "antonyms": [
+     "conceivable",
+     "imaginable",
+     "thinkable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "in- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "concipere (Latin)",
+    "meaning": "to take in, to conceive"
+   }
+  ],
+  "context": {
+   "text": "Before the invention of the printing press, the idea that ordinary families might one day own several books seemed ______ to most people.",
+   "options": [
+    "unfamiliar",
+    "offensive",
+    "inconceivable",
+    "predictable"
+   ],
+   "answer": 2,
+   "why": "Owning books was beyond what most people could imagine."
+  }
+ },
+ {
+  "id": "superfluous",
+  "senses": [
+   {
+    "synonyms": [
+     "unnecessary",
+     "redundant",
+     "dispensable"
+    ],
+    "antonyms": [
+     "essential",
+     "necessary",
+     "needed"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "super- (Latin)",
+    "meaning": "over, beyond"
+   },
+   {
+    "part": "fluere (Latin)",
+    "meaning": "to flow"
+   }
+  ],
+  "context": {
+   "text": "The editor deleted every ______ adjective from the draft, leaving a lean paragraph that said the same thing in half the words.",
+   "options": [
+    "superfluous",
+    "vivid",
+    "confusing",
+    "accurate"
+   ],
+   "answer": 0,
+   "why": "Cutting words without losing meaning means they were not needed."
+  }
+ },
+ {
+  "id": "absorption",
+  "senses": [
+   {
+    "synonyms": [
+     "uptake",
+     "intake",
+     "assimilation"
+    ],
+    "antonyms": [
+     "release",
+     "emission",
+     "discharge"
+    ]
+   },
+   {
+    "synonyms": [
+     "engrossment",
+     "concentration",
+     "immersion"
+    ],
+    "antonyms": [
+     "distraction",
+     "indifference",
+     "inattention"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "ab- (Latin)",
+    "meaning": "away from"
+   },
+   {
+    "part": "sorbere (Latin)",
+    "meaning": "to suck in"
+   }
+  ],
+  "context": {
+   "text": "The child's ______ in the puzzle was such that she did not hear her name called three times from the next room.",
+   "options": [
+    "suspicion",
+    "reluctance",
+    "absorption",
+    "disappointment"
+   ],
+   "answer": 2,
+   "why": "Not hearing her name shows her attention was fully taken by the puzzle."
+  }
+ },
+ {
+  "id": "observant",
+  "senses": [
+   {
+    "synonyms": [
+     "perceptive",
+     "watchful",
+     "attentive"
+    ],
+    "antonyms": [
+     "oblivious",
+     "inattentive",
+     "heedless"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "ob- (Latin)",
+    "meaning": "toward, against"
+   },
+   {
+    "part": "servare (Latin)",
+    "meaning": "to watch, to keep"
+   }
+  ],
+  "context": {
+   "text": "Only the most ______ visitors noticed the tiny signature hidden in the corner of the painting, which most people walked past without a glance.",
+   "options": [
+    "generous",
+    "famous",
+    "patient",
+    "observant"
+   ],
+   "answer": 3,
+   "why": "Spotting a tiny hidden detail shows quick noticing."
+  }
+ },
+ {
+  "id": "resultant",
+  "senses": [
+   {
+    "synonyms": [
+     "ensuing",
+     "consequent",
+     "resulting"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "resultare (Latin)",
+    "meaning": "to spring back, to rebound"
+   },
+   {
+    "part": "salire (Latin)",
+    "meaning": "to leap"
+   }
+  ],
+  "context": {
+   "text": "When the two currents collided at the river's mouth, the ______ turbulence tossed small boats around for hours.",
+   "options": [
+    "distant",
+    "resultant",
+    "former",
+    "seasonal"
+   ],
+   "answer": 1,
+   "why": "The turbulence came about because the currents met."
+  }
+ },
+ {
+  "id": "eloquent",
+  "senses": [
+   {
+    "synonyms": [
+     "articulate",
+     "fluent",
+     "persuasive"
+    ],
+    "antonyms": [
+     "inarticulate",
+     "halting",
+     "incoherent"
+    ]
+   },
+   {
+    "synonyms": [
+     "expressive",
+     "telling",
+     "revealing"
+    ],
+    "antonyms": [
+     "inexpressive",
+     "vague"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "e- (Latin)",
+    "meaning": "out"
+   },
+   {
+    "part": "loqui (Latin)",
+    "meaning": "to speak"
+   }
+  ],
+  "context": {
+   "text": "The senator's ______ closing speech held the audience's attention for twenty minutes and left many listeners ready to support the bill.",
+   "options": [
+    "eloquent",
+    "repetitive",
+    "cautious",
+    "scripted"
+   ],
+   "answer": 0,
+   "why": "A speech that holds attention and wins support is clear and persuasive."
+  }
+ },
+ {
+  "id": "suggestive",
+  "senses": [
+   {
+    "synonyms": [
+     "evocative",
+     "indicative",
+     "reminiscent"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "suggerere (Latin)",
+    "meaning": "to bring up, to supply"
+   },
+   {
+    "part": "gerere (Latin)",
+    "meaning": "to carry, to bring"
+   }
+  ],
+  "context": {
+   "text": "The scent of salt and tar was ______ of long summers on the docks, and the old sailor smiled as the memories returned.",
+   "options": [
+    "independent",
+    "capable",
+    "suggestive",
+    "worthy"
+   ],
+   "answer": 2,
+   "why": "The scent brought summers to mind, which made him smile."
+  }
+ }
+]
