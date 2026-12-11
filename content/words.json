@@ -32688,7 +32688,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "possible to imagine"
+     "def": "possible to imagine",
+     "synonyms": [
+      "conceivable",
+      "thinkable"
+     ],
+     "antonyms": [
+      "inconceivable",
+      "unimaginable"
+     ]
     }
    ],
    "examples": [
@@ -32761,6 +32769,27 @@
     "zipf": 3.27,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "imaginabilis (Late Latin)",
+     "meaning": "that can be imagined"
+    },
+    {
+     "part": "imago (Latin)",
+     "meaning": "image, likeness"
+    }
+   ],
+   "context": {
+    "text": "Before the invention of the airplane, the idea of ordinary families flying across continents in a single day seemed hardly ______ to most people, although a few inventors had sketched flying machines.",
+    "options": [
+     "practical",
+     "predictable",
+     "imaginable",
+     "ordinary"
+    ],
+    "answer": 2,
+    "why": "Something people could barely picture was hardly possible to imagine."
    }
   },
   {
@@ -32776,11 +32805,22 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "a statement or idea offered for consideration"
+     "def": "a statement or idea offered for consideration",
+     "synonyms": [
+      "suggestion",
+      "proposal"
+     ],
+     "antonyms": []
     },
     {
      "pos": "noun",
-     "def": "a plan or offer, especially in business"
+     "def": "a plan or offer, especially in business",
+     "synonyms": [
+      "offer",
+      "proposal",
+      "scheme"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -32853,6 +32893,31 @@
     "zipf": 3.85,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "propositio (Latin)",
+     "meaning": "a setting forth"
+    },
+    {
+     "part": "pro- (Latin)",
+     "meaning": "forward"
+    },
+    {
+     "part": "ponere (Latin)",
+     "meaning": "to put, to place"
+    }
+   ],
+   "context": {
+    "text": "The consultant brought the board a bold ______ to merge the two departments and cut costs, and the members promised to vote on it the following week.",
+    "options": [
+     "proposition",
+     "objection",
+     "forecast",
+     "grievance"
+    ],
+    "answer": 0,
+    "why": "Something put forward for the board to vote on is a proposition."
    }
   },
   {
@@ -32868,11 +32933,23 @@
    "senses": [
     {
      "pos": "noun",
-     "def": "communication by letters or messages"
+     "def": "communication by letters or messages",
+     "synonyms": [
+      "communication",
+      "exchange",
+      "mail"
+     ],
+     "antonyms": []
     },
     {
      "pos": "noun",
-     "def": "a close similarity or connection"
+     "def": "a close similarity or connection",
+     "synonyms": [
+      "similarity",
+      "resemblance",
+      "match"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -32945,6 +33022,31 @@
     "zipf": 3.85,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "correspondre (Old French)",
+     "meaning": "to match, to answer"
+    },
+    {
+     "part": "com- (Latin)",
+     "meaning": "together"
+    },
+    {
+     "part": "respondere (Latin)",
+     "meaning": "to answer"
+    }
+   ],
+   "context": {
+    "text": "Because the two diplomats never met in person, nearly all of their ______ consisted of handwritten pages sealed in envelopes and carried across the border by trusted couriers.",
+    "options": [
+     "hospitality",
+     "schedule",
+     "rivalry",
+     "correspondence"
+    ],
+    "answer": 3,
+    "why": "Sealed envelopes carried by couriers describe written communication."
    }
   },
   {
@@ -32960,11 +33062,29 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "spending or using more than is necessary"
+     "def": "spending or using more than is necessary",
+     "synonyms": [
+      "lavish",
+      "wasteful",
+      "profligate"
+     ],
+     "antonyms": [
+      "thrifty",
+      "frugal"
+     ]
     },
     {
      "pos": "adj",
-     "def": "exceeding reasonable limits"
+     "def": "exceeding reasonable limits",
+     "synonyms": [
+      "excessive",
+      "outrageous",
+      "immoderate"
+     ],
+     "antonyms": [
+      "moderate",
+      "reasonable"
+     ]
     }
    ],
    "examples": [
@@ -33037,6 +33157,31 @@
     "zipf": 3.4,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "extravagans (Medieval Latin)",
+     "meaning": "wandering outside"
+    },
+    {
+     "part": "extra- (Latin)",
+     "meaning": "outside"
+    },
+    {
+     "part": "vagari (Latin)",
+     "meaning": "to wander"
+    }
+   ],
+   "context": {
+    "text": "The prince's ______ parties featured fountains of champagne, orchestras flown in from abroad, and gold-plated dinner plates that guests were allowed to take home.",
+    "options": [
+     "frequent",
+     "extravagant",
+     "private",
+     "noisy"
+    ],
+    "answer": 1,
+    "why": "Champagne fountains and gold plates show spending far beyond need."
    }
   },
   {
@@ -33052,11 +33197,27 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to make a problem or situation worse"
+     "def": "to make a problem or situation worse",
+     "synonyms": [
+      "worsen",
+      "exacerbate",
+      "inflame"
+     ],
+     "antonyms": [
+      "alleviate",
+      "relieve",
+      "ease"
+     ]
     },
     {
      "pos": "verb",
-     "def": "(informal) to annoy"
+     "def": "(informal) to annoy",
+     "synonyms": [
+      "annoy",
+      "irritate",
+      "provoke"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -33129,6 +33290,31 @@
     "zipf": 2.8,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "aggravare (Latin)",
+     "meaning": "to make heavier"
+    },
+    {
+     "part": "ad- (Latin)",
+     "meaning": "to"
+    },
+    {
+     "part": "gravis (Latin)",
+     "meaning": "heavy"
+    }
+   ],
+   "context": {
+    "text": "Scratching the rash only seemed to ______ it, and by evening the redness had spread across her entire arm.",
+    "options": [
+     "aggravate",
+     "diagnose",
+     "disinfect",
+     "bandage"
+    ],
+    "answer": 0,
+    "why": "A rash that spreads and itches more has been made worse."
    }
   },
   {
@@ -33144,7 +33330,17 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to hide something or keep it secret"
+     "def": "to hide something or keep it secret",
+     "synonyms": [
+      "hide",
+      "disguise",
+      "mask"
+     ],
+     "antonyms": [
+      "reveal",
+      "expose",
+      "disclose"
+     ]
     }
    ],
    "examples": [
@@ -33217,6 +33413,31 @@
     "zipf": 3.52,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "concelare (Latin)",
+     "meaning": "to hide away"
+    },
+    {
+     "part": "com- (Latin)",
+     "meaning": "completely"
+    },
+    {
+     "part": "celare (Latin)",
+     "meaning": "to hide"
+    }
+   ],
+   "context": {
+    "text": "The smuggler sewed the diamonds into the lining of his coat so that he could ______ them while the customs officers searched every suitcase at the border.",
+    "options": [
+     "value",
+     "retrieve",
+     "conceal",
+     "weigh"
+    ],
+    "answer": 2,
+    "why": "Sewing gems into a lining is a way to hide them from searchers."
    }
   },
   {
@@ -33232,7 +33453,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "splendid and expensive-looking"
+     "def": "splendid and expensive-looking",
+     "synonyms": [
+      "luxurious",
+      "lavish",
+      "opulent"
+     ],
+     "antonyms": [
+      "plain",
+      "modest"
+     ]
     }
    ],
    "examples": [
@@ -33305,6 +33535,31 @@
     "zipf": 3.02,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "sumptuosus (Latin)",
+     "meaning": "costly, expensive"
+    },
+    {
+     "part": "sumptus (Latin)",
+     "meaning": "expense, cost"
+    },
+    {
+     "part": "sumere (Latin)",
+     "meaning": "to take, to spend"
+    }
+   ],
+   "context": {
+    "text": "The wedding banquet was a ______ affair, with a dozen courses, a live orchestra, and waiters in white gloves who refilled every glass before it was empty.",
+    "options": [
+     "solemn",
+     "quiet",
+     "hurried",
+     "sumptuous"
+    ],
+    "answer": 3,
+    "why": "Gold platters and silk drapes describe a splendid, expensive-looking event."
    }
   },
   {
@@ -33320,7 +33575,14 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "far higher than is reasonable, especially of prices"
+     "def": "far higher than is reasonable, especially of prices",
+     "synonyms": [
+      "excessive",
+      "outrageous"
+     ],
+     "antonyms": [
+      "reasonable"
+     ]
     }
    ],
    "examples": [
@@ -33393,6 +33655,31 @@
     "zipf": 3.01,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "exorbitare (Late Latin)",
+     "meaning": "to go off the track"
+    },
+    {
+     "part": "ex- (Latin)",
+     "meaning": "out of"
+    },
+    {
+     "part": "orbita (Latin)",
+     "meaning": "track, wheel rut"
+    }
+   ],
+   "context": {
+    "text": "Tourists complained that the hotel charged ______ prices for a single bottle of water, which pushed most guests to walk several blocks to a shop instead.",
+    "options": [
+     "familiar",
+     "exorbitant",
+     "seasonal",
+     "refundable"
+    ],
+    "answer": 1,
+    "why": "Ten times the usual cost means prices far above what is reasonable."
    }
   },
   {
@@ -33408,11 +33695,30 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "unwilling to change or compromise"
+     "def": "unwilling to change or compromise",
+     "synonyms": [
+      "stubborn",
+      "obstinate",
+      "uncompromising"
+     ],
+     "antonyms": [
+      "adaptable",
+      "receptive"
+     ]
     },
     {
      "pos": "adj",
-     "def": "not able to bend"
+     "def": "not able to bend",
+     "synonyms": [
+      "rigid",
+      "stiff",
+      "unbending"
+     ],
+     "antonyms": [
+      "flexible",
+      "pliable",
+      "supple"
+     ]
     }
    ],
    "examples": [
@@ -33485,6 +33791,31 @@
     "zipf": 2.89,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "inflexibilis (Latin)",
+     "meaning": "that cannot be bent"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "flectere (Latin)",
+     "meaning": "to bend"
+    }
+   ],
+   "context": {
+    "text": "The manager was so ______ about the dress code that she refused every request for an exception, even from employees who had a medical reason.",
+    "options": [
+     "inflexible",
+     "methodical",
+     "sentimental",
+     "humorous"
+    ],
+    "answer": 0,
+    "why": "Refusing every exception shows she would not change or compromise."
    }
   },
   {
@@ -33500,7 +33831,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "so foolish or unreasonable that it is laughable"
+     "def": "so foolish or unreasonable that it is laughable",
+     "synonyms": [
+      "absurd",
+      "ridiculous",
+      "laughable"
+     ],
+     "antonyms": [
+      "sensible",
+      "reasonable"
+     ]
     }
    ],
    "examples": [
@@ -33573,6 +33913,27 @@
     "zipf": 3.34,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ludicrus (Latin)",
+     "meaning": "sportive, playful"
+    },
+    {
+     "part": "ludus (Latin)",
+     "meaning": "play, game"
+    }
+   ],
+   "context": {
+    "text": "Critics called the plan ______, pointing out that it would require the city to build a bridge across a river that had been dry for forty years.",
+    "options": [
+     "ambitious",
+     "secret",
+     "ludicrous",
+     "historic"
+    ],
+    "answer": 2,
+    "why": "A bridge over a dry riverbed is so foolish it is laughable."
    }
   },
   {
