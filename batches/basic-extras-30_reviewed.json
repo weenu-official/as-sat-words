@@ -1,0 +1,361 @@
+[
+ {
+  "id": "retaliate",
+  "senses": [
+   {
+    "synonyms": [
+     "counterattack",
+     "reciprocate"
+    ],
+    "antonyms": []
+   }
+  ],
+  "roots": [
+   {
+    "part": "retaliare (Latin)",
+    "meaning": "to repay in kind"
+   },
+   {
+    "part": "talio (Latin)",
+    "meaning": "punishment in kind"
+   }
+  ],
+  "context": {
+   "text": "After the neighboring country imposed a tax on its steel, the government chose to ______ with tariffs on the neighbor's farm goods.",
+   "options": [
+    "apologize",
+    "retaliate",
+    "compromise",
+    "withdraw"
+   ],
+   "answer": 1,
+   "why": "Answering a tax with a similar tax is a response in kind."
+  }
+ },
+ {
+  "id": "wondrous",
+  "senses": [
+   {
+    "synonyms": [
+     "marvelous",
+     "astonishing",
+     "miraculous"
+    ],
+    "antonyms": [
+     "ordinary",
+     "mundane",
+     "unremarkable"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "wundor (Old English)",
+    "meaning": "marvel, wonder"
+   }
+  ],
+  "context": {
+   "text": "On the mountaintop, the hikers watched a ______ sight as the whole valley glowed gold while sunrise spread across the clouds below them.",
+   "options": [
+    "familiar",
+    "distant",
+    "peaceful",
+    "wondrous"
+   ],
+   "answer": 3,
+   "why": "A golden valley at sunrise is a marvelous sight."
+  }
+ },
+ {
+  "id": "nonsensical",
+  "senses": [
+   {
+    "synonyms": [
+     "absurd",
+     "illogical",
+     "senseless"
+    ],
+    "antonyms": [
+     "sensible",
+     "logical",
+     "rational"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "non- (Latin)",
+    "meaning": "not"
+   },
+   {
+    "part": "sensus (Latin)",
+    "meaning": "feeling, sense"
+   },
+   {
+    "part": "sentire (Latin)",
+    "meaning": "to feel"
+   }
+  ],
+  "context": {
+   "text": "The instructions were completely ______: step four told readers to attach the shelf to a wall that, according to step two, they had not yet built.",
+   "options": [
+    "nonsensical",
+    "detailed",
+    "incomplete",
+    "ambiguous"
+   ],
+   "answer": 0,
+   "why": "Steps that contradict each other make no sense."
+  }
+ },
+ {
+  "id": "justifiable",
+  "senses": [
+   {
+    "synonyms": [
+     "defensible",
+     "warranted"
+    ],
+    "antonyms": [
+     "unjustified",
+     "indefensible"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "justificare (Latin)",
+    "meaning": "to make right"
+   },
+   {
+    "part": "iustus (Latin)",
+    "meaning": "just, rightful"
+   },
+   {
+    "part": "facere (Latin)",
+    "meaning": "to make"
+   }
+  ],
+  "context": {
+   "text": "The city's decision to close the bridge was ______, since inspectors had found cracks that could cause it to collapse under heavy traffic.",
+   "options": [
+    "controversial",
+    "costly",
+    "justifiable",
+    "inconvenient"
+   ],
+   "answer": 2,
+   "why": "Cracks that threaten collapse give a reasonable ground for closing it."
+  }
+ },
+ {
+  "id": "disperse",
+  "senses": [
+   {
+    "synonyms": [
+     "scatter",
+     "spread"
+    ],
+    "antonyms": [
+     "gather"
+    ]
+   },
+   {
+    "synonyms": [
+     "scatter",
+     "disband"
+    ],
+    "antonyms": [
+     "assemble",
+     "gather",
+     "unite"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "dispersus (Latin)",
+    "meaning": "scattered"
+   },
+   {
+    "part": "dis- (Latin)",
+    "meaning": "apart"
+   },
+   {
+    "part": "spargere (Latin)",
+    "meaning": "to scatter"
+   }
+  ],
+  "context": {
+   "text": "After the lecture ended, the crowd began to ______ across the campus, and within minutes the lawn in front of the hall was empty.",
+   "options": [
+    "linger",
+    "queue",
+    "disperse",
+    "reassemble"
+   ],
+   "answer": 2,
+   "why": "A crowd leaving in all directions until the lawn empties is scattering."
+  }
+ },
+ {
+  "id": "complimentary",
+  "senses": [
+   {
+    "synonyms": [
+     "flattering",
+     "laudatory"
+    ],
+    "antonyms": [
+     "disapproving",
+     "derogatory"
+    ]
+   },
+   {
+    "synonyms": [
+     "free",
+     "gratis"
+    ],
+    "antonyms": [
+     "paid",
+     "charged"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "complimento (Italian)",
+    "meaning": "courtesy, expression of respect"
+   }
+  ],
+  "context": {
+   "text": "The hotel offered ______ breakfast to every guest who stayed more than two nights, and the front desk never added the meal to anyone's bill.",
+   "options": [
+    "complimentary",
+    "nutritious",
+    "seasonal",
+    "popular"
+   ],
+   "answer": 0,
+   "why": "Not having to pay means the breakfast was free."
+  }
+ },
+ {
+  "id": "negligent",
+  "senses": [
+   {
+    "synonyms": [
+     "careless",
+     "neglectful"
+    ],
+    "antonyms": [
+     "careful",
+     "diligent",
+     "attentive"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "negligens (Latin)",
+    "meaning": "careless"
+   },
+   {
+    "part": "neglegere (Latin)",
+    "meaning": "to disregard"
+   }
+  ],
+  "context": {
+   "text": "A jury found the contractor ______ after investigators discovered that he had skipped safety inspections on the scaffolding that later collapsed.",
+   "options": [
+    "inexperienced",
+    "ambitious",
+    "secretive",
+    "negligent"
+   ],
+   "answer": 3,
+   "why": "Skipping safety checks shows a failure to take proper care."
+  }
+ },
+ {
+  "id": "pernicious",
+  "senses": [
+   {
+    "synonyms": [
+     "corrosive",
+     "damaging"
+    ],
+    "antonyms": [
+     "beneficial",
+     "harmless"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "perniciosus (Latin)",
+    "meaning": "destructive"
+   },
+   {
+    "part": "pernicies (Latin)",
+    "meaning": "ruin, destruction"
+   }
+  ],
+  "context": {
+   "text": "The rumor proved ______: no single lie seemed alarming at first, yet over several years the steady drip of gossip eroded residents' faith in their local institutions.",
+   "options": [
+    "popular",
+    "pernicious",
+    "mistaken",
+    "ancient"
+   ],
+   "answer": 1,
+   "why": "Slow poisoning of trust shows harm that builds gradually."
+  }
+ },
+ {
+  "id": "diversify",
+  "senses": [
+   {
+    "synonyms": [
+     "vary",
+     "broaden"
+    ],
+    "antonyms": [
+     "standardize",
+     "homogenize"
+    ]
+   },
+   {
+    "synonyms": [
+     "expand",
+     "widen"
+    ],
+    "antonyms": [
+     "concentrate"
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "part": "diversificare (Medieval Latin)",
+    "meaning": "to make different"
+   },
+   {
+    "part": "diversus (Latin)",
+    "meaning": "different, turned apart"
+   }
+  ],
+  "context": {
+   "text": "To protect itself from a downturn in any one market, the company decided to ______ its investments across several industries.",
+   "options": [
+    "liquidate",
+    "halve",
+    "diversify",
+    "audit"
+   ],
+   "answer": 2,
+   "why": "Spreading investments across industries reduces risk."
+  }
+ }
+]

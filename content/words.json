@@ -35195,7 +35195,12 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to respond to an attack or insult with a similar action"
+     "def": "to respond to an attack or insult with a similar action",
+     "synonyms": [
+      "counterattack",
+      "reciprocate"
+     ],
+     "antonyms": []
     }
    ],
    "examples": [
@@ -35268,6 +35273,27 @@
     "zipf": 3.1,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "retaliare (Latin)",
+     "meaning": "to repay in kind"
+    },
+    {
+     "part": "talio (Latin)",
+     "meaning": "punishment in kind"
+    }
+   ],
+   "context": {
+    "text": "After the neighboring country imposed a tax on its steel, the government chose to ______ with tariffs on the neighbor's farm goods.",
+    "options": [
+     "apologize",
+     "retaliate",
+     "compromise",
+     "withdraw"
+    ],
+    "answer": 1,
+    "why": "Answering a tax with a similar tax is a response in kind."
    }
   },
   {
@@ -35283,7 +35309,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "inspiring wonder; marvelous"
+     "def": "inspiring wonder; marvelous",
+     "synonyms": [
+      "marvelous",
+      "astonishing",
+      "miraculous"
+     ],
+     "antonyms": [
+      "ordinary",
+      "mundane",
+      "unremarkable"
+     ]
     }
    ],
    "examples": [
@@ -35356,6 +35392,23 @@
     "zipf": 3.12,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "wundor (Old English)",
+     "meaning": "marvel, wonder"
+    }
+   ],
+   "context": {
+    "text": "On the mountaintop, the hikers watched a ______ sight as the whole valley glowed gold while sunrise spread across the clouds below them.",
+    "options": [
+     "familiar",
+     "distant",
+     "peaceful",
+     "wondrous"
+    ],
+    "answer": 3,
+    "why": "A golden valley at sunrise is a marvelous sight."
    }
   },
   {
@@ -35371,7 +35424,17 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "making no sense; absurd"
+     "def": "making no sense; absurd",
+     "synonyms": [
+      "absurd",
+      "illogical",
+      "senseless"
+     ],
+     "antonyms": [
+      "sensible",
+      "logical",
+      "rational"
+     ]
     }
    ],
    "examples": [
@@ -35444,6 +35507,31 @@
     "zipf": 2.98,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "non- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "sensus (Latin)",
+     "meaning": "feeling, sense"
+    },
+    {
+     "part": "sentire (Latin)",
+     "meaning": "to feel"
+    }
+   ],
+   "context": {
+    "text": "The instructions were completely ______: step four told readers to attach the shelf to a wall that, according to step two, they had not yet built.",
+    "options": [
+     "nonsensical",
+     "detailed",
+     "incomplete",
+     "ambiguous"
+    ],
+    "answer": 0,
+    "why": "Steps that contradict each other make no sense."
    }
   },
   {
@@ -35459,7 +35547,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "able to be shown to be right or reasonable"
+     "def": "able to be shown to be right or reasonable",
+     "synonyms": [
+      "defensible",
+      "warranted"
+     ],
+     "antonyms": [
+      "unjustified",
+      "indefensible"
+     ]
     }
    ],
    "examples": [
@@ -35532,6 +35628,31 @@
     "zipf": 3.14,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "justificare (Latin)",
+     "meaning": "to make right"
+    },
+    {
+     "part": "iustus (Latin)",
+     "meaning": "just, rightful"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to make"
+    }
+   ],
+   "context": {
+    "text": "The city's decision to close the bridge was ______, since inspectors had found cracks that could cause it to collapse under heavy traffic.",
+    "options": [
+     "controversial",
+     "costly",
+     "justifiable",
+     "inconvenient"
+    ],
+    "answer": 2,
+    "why": "Cracks that threaten collapse give a reasonable ground for closing it."
    }
   },
   {
@@ -35547,11 +35668,27 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to spread out over a wide area"
+     "def": "to spread out over a wide area",
+     "synonyms": [
+      "scatter",
+      "spread"
+     ],
+     "antonyms": [
+      "gather"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to cause a group to break up and scatter"
+     "def": "to cause a group to break up and scatter",
+     "synonyms": [
+      "scatter",
+      "disband"
+     ],
+     "antonyms": [
+      "assemble",
+      "gather",
+      "unite"
+     ]
     }
    ],
    "examples": [
@@ -35624,6 +35761,31 @@
     "zipf": 3.3,
     "satSignal": "Other RW text",
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "dispersus (Latin)",
+     "meaning": "scattered"
+    },
+    {
+     "part": "dis- (Latin)",
+     "meaning": "apart"
+    },
+    {
+     "part": "spargere (Latin)",
+     "meaning": "to scatter"
+    }
+   ],
+   "context": {
+    "text": "After the lecture ended, the crowd began to ______ across the campus, and within minutes the lawn in front of the hall was empty.",
+    "options": [
+     "linger",
+     "queue",
+     "disperse",
+     "reassemble"
+    ],
+    "answer": 2,
+    "why": "A crowd leaving in all directions until the lawn empties is scattering."
    }
   },
   {
@@ -35639,11 +35801,27 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "expressing praise or admiration"
+     "def": "expressing praise or admiration",
+     "synonyms": [
+      "flattering",
+      "laudatory"
+     ],
+     "antonyms": [
+      "disapproving",
+      "derogatory"
+     ]
     },
     {
      "pos": "adj",
-     "def": "given free of charge"
+     "def": "given free of charge",
+     "synonyms": [
+      "free",
+      "gratis"
+     ],
+     "antonyms": [
+      "paid",
+      "charged"
+     ]
     }
    ],
    "examples": [
@@ -35716,6 +35894,23 @@
     "zipf": 3.35,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "complimento (Italian)",
+     "meaning": "courtesy, expression of respect"
+    }
+   ],
+   "context": {
+    "text": "The hotel offered ______ breakfast to every guest who stayed more than two nights, and the front desk never added the meal to anyone's bill.",
+    "options": [
+     "complimentary",
+     "nutritious",
+     "seasonal",
+     "popular"
+    ],
+    "answer": 0,
+    "why": "Not having to pay means the breakfast was free."
    }
   },
   {
@@ -35731,7 +35926,16 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "failing to take proper care"
+     "def": "failing to take proper care",
+     "synonyms": [
+      "careless",
+      "neglectful"
+     ],
+     "antonyms": [
+      "careful",
+      "diligent",
+      "attentive"
+     ]
     }
    ],
    "examples": [
@@ -35804,6 +36008,27 @@
     "zipf": 3.33,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "negligens (Latin)",
+     "meaning": "careless"
+    },
+    {
+     "part": "neglegere (Latin)",
+     "meaning": "to disregard"
+    }
+   ],
+   "context": {
+    "text": "A jury found the contractor ______ after investigators discovered that he had skipped safety inspections on the scaffolding that later collapsed.",
+    "options": [
+     "inexperienced",
+     "ambitious",
+     "secretive",
+     "negligent"
+    ],
+    "answer": 3,
+    "why": "Skipping safety checks shows a failure to take proper care."
    }
   },
   {
@@ -35819,7 +36044,15 @@
    "senses": [
     {
      "pos": "adj",
-     "def": "harmful, especially in a gradual or hidden way"
+     "def": "harmful, especially in a gradual or hidden way",
+     "synonyms": [
+      "corrosive",
+      "damaging"
+     ],
+     "antonyms": [
+      "beneficial",
+      "harmless"
+     ]
     }
    ],
    "examples": [
@@ -35892,6 +36125,27 @@
     "zipf": 2.87,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "perniciosus (Latin)",
+     "meaning": "destructive"
+    },
+    {
+     "part": "pernicies (Latin)",
+     "meaning": "ruin, destruction"
+    }
+   ],
+   "context": {
+    "text": "The rumor proved ______: no single lie seemed alarming at first, yet over several years the steady drip of gossip eroded residents' faith in their local institutions.",
+    "options": [
+     "popular",
+     "pernicious",
+     "mistaken",
+     "ancient"
+    ],
+    "answer": 1,
+    "why": "Slow poisoning of trust shows harm that builds gradually."
    }
   },
   {
@@ -35995,11 +36249,26 @@
    "senses": [
     {
      "pos": "verb",
-     "def": "to make or become more varied"
+     "def": "to make or become more varied",
+     "synonyms": [
+      "vary",
+      "broaden"
+     ],
+     "antonyms": [
+      "standardize",
+      "homogenize"
+     ]
     },
     {
      "pos": "verb",
-     "def": "to expand into new areas to reduce risk"
+     "def": "to expand into new areas to reduce risk",
+     "synonyms": [
+      "expand",
+      "widen"
+     ],
+     "antonyms": [
+      "concentrate"
+     ]
     }
    ],
    "examples": [
@@ -36072,6 +36341,27 @@
     "zipf": 3.16,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "diversificare (Medieval Latin)",
+     "meaning": "to make different"
+    },
+    {
+     "part": "diversus (Latin)",
+     "meaning": "different, turned apart"
+    }
+   ],
+   "context": {
+    "text": "To protect itself from a downturn in any one market, the company decided to ______ its investments across several industries.",
+    "options": [
+     "liquidate",
+     "halve",
+     "diversify",
+     "audit"
+    ],
+    "answer": 2,
+    "why": "Spreading investments across industries reduces risk."
    }
   },
   {
