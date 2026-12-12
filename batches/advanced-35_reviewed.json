@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "compassionate",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "feeling or showing deep sympathy and a wish to relieve suffering",
+        "synonyms": [
+          "sympathetic",
+          "caring",
+          "merciful"
+        ],
+        "antonyms": [
+          "callous",
+          "ruthless",
+          "heartless"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Florence Nightingale's compassionate care for wounded soldiers during the Crimean War in the 1850s changed public views of nursing and led to improved hospital standards.",
+        "form": "compassionate",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After the Second World War, many compassionate families in Britain and the United States opened their homes to refugee children who had lost their parents.",
+        "form": "compassionate",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Medical researchers have reported that patients treated by a compassionate doctor often feel less anxious and are more likely to follow treatment advice.",
+        "form": "compassionate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Psychologists studying compassionate behavior investigate how emotional regulation helps people respond to another person's suffering without becoming overwhelmed by distress themselves.",
+        "form": "compassionate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In Victor Hugo's novel, the bishop gives a compassionate welcome to the escaped prisoner, offering him a meal and a bed despite the town's fear.",
+        "form": "compassionate",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the compassionate old nurse sits beside the frightened boy all night, telling quiet tales until he finally falls asleep.",
+        "form": "compassionate",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that compassionate neighbors often organize meals and rides for families in crisis, creating networks of help that formal institutions rarely provide.",
+        "form": "compassionate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers who study social groups report that compassionate leaders earn deeper loyalty, since team members feel safe admitting mistakes and asking for help.",
+        "form": "compassionate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Volunteers praised the compassionate judge, who gave the young offender a program of counseling and community service in place of a long prison term.",
+        "form": "compassionate",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The mayor's compassionate response to the flood, including free shelter and hot meals for every displaced family, won praise from residents of all parties.",
+        "form": "compassionate",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "compassio (Late Latin)",
+        "meaning": "suffering together"
+      },
+      {
+        "part": "com- (Latin)",
+        "meaning": "with, together"
+      },
+      {
+        "part": "pati (Latin)",
+        "meaning": "to suffer"
+      }
+    ],
+    "context": {
+      "text": "When the child dropped her ice cream and began to cry, the ______ shopkeeper knelt beside her, wiped her tears, and quietly handed her a fresh cone.",
+      "options": [
+        "compassionate",
+        "cautious",
+        "efficient",
+        "stern"
+      ],
+      "answer": 0,
+      "why": "Kneeling, comforting her, and replacing the cone show sympathy for her distress."
+    }
+  },
+  {
+    "id": "impatient",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "unable to wait calmly or tolerate delay",
+        "synonyms": [
+          "restless",
+          "fretful",
+          "edgy"
+        ],
+        "antonyms": [
+          "patient",
+          "tolerant"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In 1800, an impatient Napoleon urged his army across the Great St. Bernard Pass quickly, so that it could surprise the Austrian forces in Italy.",
+        "form": "impatient",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Impatient crowds gathered along the Erie Canal in 1825, eager to see the first boat travel the entire route from Buffalo to New York City.",
+        "form": "Impatient",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Neuroscientists find that an impatient child often chooses a small reward right now over a larger one later, which shows how hard it is to delay pleasure.",
+        "form": "impatient",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Engineers testing the new battery grew impatient as the slow charging cycles dragged on for weeks, though skipping any stage would have ruined the data.",
+        "form": "impatient",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In Dickens's novel Great Expectations, the impatient young Pip longs to leave the forge and become a gentleman, scorning the humble life that raised him.",
+        "form": "impatient",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the impatient king taps his fingers against the throne while the messenger slowly describes the long journey home.",
+        "form": "impatient",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that commuters on crowded trains grow impatient quickly when delays are announced without explanation, and complaints rise sharply as the waiting time increases.",
+        "form": "impatient",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists note that impatient consumers often pay extra for same-day delivery, even when the goods will not be needed for days.",
+        "form": "impatient",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The impatient senator interrupted the witness twice, demanding a direct answer, until the committee chair reminded him to wait for his turn to speak.",
+        "form": "impatient",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Online shoppers who grow impatient with slow websites often leave within seconds, so companies invest heavily in faster pages.",
+        "form": "impatient",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "impatiens (Latin)",
+        "meaning": "unable to bear"
+      },
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "pati (Latin)",
+        "meaning": "to suffer, to endure"
+      }
+    ],
+    "context": {
+      "text": "After forty minutes in the slow line at the bank, the ______ customer sighed loudly, checked his watch every few seconds, and began tapping his foot on the floor.",
+      "options": [
+        "cheerful",
+        "hesitant",
+        "impatient",
+        "thoughtful"
+      ],
+      "answer": 2,
+      "why": "Sighing, watch checking, and foot tapping show an inability to wait calmly."
+    }
+  },
+  {
+    "id": "luxurious",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "extremely comfortable and rich in costly, high-quality features",
+        "synonyms": [
+          "lavish",
+          "opulent",
+          "sumptuous"
+        ],
+        "antonyms": [
+          "austere",
+          "spartan",
+          "plain"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The luxurious palace of Versailles, with its mirrored halls and gilded ceilings, was built by Louis XIV to display the wealth and power of the French monarchy.",
+        "form": "luxurious",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Luxurious ocean liners of the early 1900s offered first-class passengers private suites, grand staircases, and fine dining, while those in steerage lived in crowded cabins.",
+        "form": "Luxurious",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Materials scientists note that the luxurious sheen of silk comes from its fine, smooth protein fibers, which reflect light at slightly different angles.",
+        "form": "luxurious",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Chemists studying ancient dyes note that Tyrian purple, extracted from sea snails, gave cloth a luxurious color so costly that only rulers could afford it.",
+        "form": "luxurious",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In The Great Gatsby, the luxurious parties at Gatsby's mansion fill the house with music, champagne, and strangers, hiding the loneliness of the host.",
+        "form": "luxurious",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the luxurious carriage glides through the muddy village, its velvet cushions and silver lamps unnoticed by the passengers inside.",
+        "form": "luxurious",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists observe that luxurious goods often serve as signals of status, so people may buy expensive items to show social position rather than to meet needs.",
+        "form": "luxurious",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists note that demand for luxurious products tends to rise faster than income, as wealthier households spend a growing share on travel, jewelry, and fine dining.",
+        "form": "luxurious",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Travel writers praised the new hotel for its luxurious rooms, which include heated floors, private balconies, and bathtubs carved from marble.",
+        "form": "luxurious",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Critics argued that the luxurious stadium, built with public money, would benefit wealthy ticket holders while nearby schools lacked basic repairs.",
+        "form": "luxurious",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "luxuriosus (Latin)",
+        "meaning": "excessive, extravagant"
+      },
+      {
+        "part": "luxus (Latin)",
+        "meaning": "excess, soft living"
+      },
+      {
+        "part": "-osus (Latin suffix)",
+        "meaning": "full of"
+      }
+    ],
+    "context": {
+      "text": "The guests were amazed by the ______ suite, which featured a marble bathroom, silk curtains, a private terrace, and a bed covered with the softest linen.",
+      "options": [
+        "modern",
+        "luxurious",
+        "secluded",
+        "temporary"
+      ],
+      "answer": 1,
+      "why": "Marble, silk, a private terrace, and the softest linen show costly comfort."
+    }
+  },
+  {
+    "id": "intricate",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "having many small, closely connected parts that are hard to follow",
+        "synonyms": [
+          "elaborate",
+          "complex",
+          "detailed"
+        ],
+        "antonyms": [
+          "simple",
+          "straightforward"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Medieval Islamic artists developed intricate geometric patterns for religious buildings, combining mathematical symmetry with artistic traditions that varied across regions.",
+        "form": "intricate",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The intricate network of alliances before 1914 meant that a quarrel between two countries could quickly pull the great powers of Europe into war.",
+        "form": "intricate",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Biologists marvel at the intricate structure of the human inner ear, where fluid-filled canals and tiny hair cells turn vibrations into signals the brain can interpret.",
+        "form": "intricate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biochemists study the intricate reactions of the Calvin cycle, through which plants use chemical energy to turn carbon dioxide into sugars.",
+        "form": "intricate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the detective admires the intricate plot of the thief, who arranged each clue so that every path led away from him.",
+        "form": "intricate",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the weaver's intricate tapestry shows hundreds of tiny figures, and the king spends hours searching for the one hidden face.",
+        "form": "intricate",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists describe the intricate web of family ties in small villages, where almost everyone is related by marriage, friendship, or old debts.",
+        "form": "intricate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists find that the intricate rules of international trade make it hard for small firms to export, since each country has its own forms and taxes.",
+        "form": "intricate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Lawyers warned that the intricate tax code allowed wealthy clients to find loopholes that ordinary families could not use.",
+        "form": "intricate",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Technicians restoring the old clock said that its intricate mechanism contained hundreds of tiny gears, each of which had to be cleaned by hand.",
+        "form": "intricate",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "intricatus (Latin)",
+        "meaning": "entangled"
+      },
+      {
+        "part": "intricare (Latin)",
+        "meaning": "to entangle"
+      },
+      {
+        "part": "in- + tricae (Latin)",
+        "meaning": "in + perplexities, tricks"
+      }
+    ],
+    "context": {
+      "text": "The jeweler spent months making the ______ necklace, in which thousands of tiny silver links were woven into a delicate pattern of leaves and vines.",
+      "options": [
+        "intricate",
+        "massive",
+        "priceless",
+        "faded"
+      ],
+      "answer": 0,
+      "why": "Thousands of tiny links woven into a delicate pattern suggest many small, closely connected parts."
+    }
+  },
+  {
+    "id": "satisfactory",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "good enough to meet a standard or need, though not excellent",
+        "synonyms": [
+          "adequate",
+          "acceptable",
+          "sufficient"
+        ],
+        "antonyms": [
+          "inadequate",
+          "unacceptable"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "After the long debate of 1787, the delegates reached a satisfactory compromise on representation, giving each state equal votes in the Senate and population-based seats in the House.",
+        "form": "satisfactory",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Before germ theory gained acceptance in the nineteenth century, physicians struggled to give a satisfactory explanation for how many infectious diseases spread.",
+        "form": "satisfactory",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Chemists rate a purified sample as satisfactory when it meets the required level of purity, even if tiny traces of other substances remain.",
+        "form": "satisfactory",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Scientists said the early results were satisfactory but not impressive, so they repeated the experiment with a larger group before drawing firm conclusions.",
+        "form": "satisfactory",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the tenant considers the landlord's reply satisfactory only after a plumber arrives that afternoon to fix the leaking pipe.",
+        "form": "satisfactory",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old fisherman considers the catch satisfactory enough to feed his family, though it is smaller than he had hoped.",
+        "form": "satisfactory",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists report that many workers find a job satisfactory when it provides steady pay and decent hours, even if it offers little chance of advancement.",
+        "form": "satisfactory",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators note that a satisfactory grade shows basic understanding of the material, though it does not show the deeper mastery needed for advanced courses.",
+        "form": "satisfactory",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The city inspectors found the bridge's condition satisfactory, so it will stay open to traffic while a larger repair plan is prepared.",
+        "form": "satisfactory",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Customer surveys showed that most riders considered the new bus service satisfactory, though many asked for more frequent buses during evening hours.",
+        "form": "satisfactory",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "satisfactorius (Medieval Latin)",
+        "meaning": "giving satisfaction"
+      },
+      {
+        "part": "satis (Latin)",
+        "meaning": "enough"
+      },
+      {
+        "part": "facere (Latin)",
+        "meaning": "to do, to make"
+      }
+    ],
+    "context": {
+      "text": "The teacher marked the essay as ______: it met every requirement of the assignment, but it showed no special insight and contained nothing memorable.",
+      "options": [
+        "ambitious",
+        "careless",
+        "incomplete",
+        "satisfactory"
+      ],
+      "answer": 3,
+      "why": "Meeting every requirement without special insight describes work that is good enough."
+    }
+  },
+  {
+    "id": "commence",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to begin or start, often in a formal way",
+        "synonyms": [
+          "begin",
+          "start",
+          "initiate"
+        ],
+        "antonyms": [
+          "conclude",
+          "finish",
+          "cease"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In 1914, the German army commenced its march through Belgium, a decision that drew Britain into the First World War within days.",
+        "form": "commenced",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Allied forces commenced the invasion of Normandy on June 6, 1944, landing thousands of troops along five beaches in northern France.",
+        "form": "commenced",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In a typical animal cell, mitosis commences after the DNA has been copied and checked, and the duplicated chromosomes are then pulled into two daughter cells.",
+        "form": "commences",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Astronomers predict that the eclipse will commence shortly after midday, when the moon first begins to cover the edge of the sun.",
+        "form": "commence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the long-awaited trial commences on a gray morning, and the whole town crowds into the courtroom to hear the first witness.",
+        "form": "commences",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the ceremony commences when the oldest villager lifts the lamp, and the drums fall silent as the song begins.",
+        "form": "commences",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that adult life for many young people commences later than before, as education, housing costs, and unstable jobs delay marriage and independence.",
+        "form": "commences",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists said that a period of freer trade would commence once the two countries removed tariffs on most goods.",
+        "form": "commence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The festival organizers announced that the opening concert commences at seven, and gates will open two hours earlier for ticket holders.",
+        "form": "commences",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Officials said construction on the new subway line will commence in the spring, once the city completes the purchase of land along the route.",
+        "form": "commence",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "commencer (Old French)",
+        "meaning": "to begin"
+      },
+      {
+        "part": "com- (Latin)",
+        "meaning": "together, thoroughly"
+      },
+      {
+        "part": "initiare (Vulgar Latin)",
+        "meaning": "to begin"
+      }
+    ],
+    "context": {
+      "text": "The conductor raised her baton, the audience grew silent, and the concert was ready to ______ with a slow, quiet melody played by the violins.",
+      "options": [
+        "rehearse",
+        "commence",
+        "postpone",
+        "interrupt"
+      ],
+      "answer": 1,
+      "why": "A raised baton and silent audience signal the start of the concert."
+    }
+  },
+  {
+    "id": "congratulate",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to express pleasure and praise to someone for an achievement or good fortune",
+        "synonyms": [
+          "praise",
+          "applaud",
+          "salute"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "When Edmund Hillary and Tenzing Norgay descended from Everest in 1953, the world rushed to congratulate them, and Queen Elizabeth II later knighted Hillary.",
+        "form": "congratulate",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After the announcement of victory in Europe in 1945, crowds filled London's streets to celebrate, and many stopped soldiers and sailors to congratulate them.",
+        "form": "congratulate",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "When the team of physicists confirmed the discovery of the Higgs boson in 2012, colleagues around the world rushed to congratulate them on their years of patient work.",
+        "form": "congratulate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Educational psychologists report that teachers who congratulate students on strategic effort help learners persist longer on difficult science problems.",
+        "form": "congratulate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the headmaster congratulates the shy girl on her prize in front of the whole school, and she blushes deeply.",
+        "form": "congratulates",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the villagers congratulate the blacksmith on the birth of his daughter and leave small gifts of bread and honey at his door.",
+        "form": "congratulate",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that people in many cultures congratulate friends on weddings and promotions, a ritual that strengthens social bonds and shows shared pride in success.",
+        "form": "congratulate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that coworkers who congratulate each other on small successes build stronger teams, because recognition makes people feel valued and connected.",
+        "form": "congratulate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Leaders from several countries called the new president to congratulate her, and promised to work together on trade and security.",
+        "form": "congratulate",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Fans lined the streets to congratulate the national team as the bus carried the players through the capital with the championship trophy.",
+        "form": "congratulate",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "congratulari (Latin)",
+        "meaning": "to wish joy together"
+      },
+      {
+        "part": "com- (Latin)",
+        "meaning": "together, with"
+      },
+      {
+        "part": "gratulari (Latin)",
+        "meaning": "to show joy"
+      }
+    ],
+    "context": {
+      "text": "After the long race ended, the rival runners walked over to ______ the winner, shaking her hand and praising her steady pace in the final mile.",
+      "options": [
+        "interview",
+        "examine",
+        "evaluate",
+        "congratulate"
+      ],
+      "answer": 3,
+      "why": "Shaking her hand and praising her pace is how rivals show pleasure at her victory."
+    }
+  },
+  {
+    "id": "prosperous",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "successful and wealthy, especially because of steady economic growth",
+        "synonyms": [
+          "thriving",
+          "flourishing",
+          "affluent"
+        ],
+        "antonyms": [
+          "impoverished",
+          "struggling"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In the seventeenth century, the prosperous Dutch Republic grew rich from overseas trade, and its merchants in Amsterdam funded paintings, ships, and scientific instruments.",
+        "form": "prosperous",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The prosperous cities of Renaissance Italy, including Florence and Venice, gained wealth from banking and trade, which supported artists such as Leonardo and Michelangelo.",
+        "form": "prosperous",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Agricultural scientists note that prosperous farms often rely on healthy soil, since crop rotation and careful use of water keep the land productive for decades.",
+        "form": "prosperous",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Marine biologists note that a prosperous fishing town often depends on healthy coral reefs, which shelter young fish and sustain local catches for decades.",
+        "form": "prosperous",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the prosperous merchant lives in a grand house on the hill, yet his fortune cannot buy the respect of the old families in the town.",
+        "form": "prosperous",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the prosperous village celebrates its harvest with a feast, but the poor widow at the edge of the fields has nothing to bring.",
+        "form": "prosperous",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that prosperous neighborhoods often have better schools and parks, partly because higher property taxes provide more funding for public services.",
+        "form": "prosperous",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists note that a prosperous nation usually has strong institutions, such as fair courts and stable banks, that protect businesses and encourage long-term investment.",
+        "form": "prosperous",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Business leaders said that the prosperous coastal region attracts workers from across the country, which has pushed up housing prices and crowded the roads.",
+        "form": "prosperous",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Analysts expect the prosperous technology sector to keep growing, though they warn that rising interest rates may slow hiring in the coming year.",
+        "form": "prosperous",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "prosperus (Latin)",
+        "meaning": "fortunate, favorable"
+      },
+      {
+        "part": "pro- (Latin)",
+        "meaning": "forward, favorably"
+      },
+      {
+        "part": "spes (Latin)",
+        "meaning": "hope"
+      }
+    ],
+    "context": {
+      "text": "The once-poor fishing port became a ______ town after the discovery of oil, with new schools, busy markets, and well-kept homes along every street.",
+      "options": [
+        "isolated",
+        "crowded",
+        "prosperous",
+        "traditional"
+      ],
+      "answer": 2,
+      "why": "New schools, busy markets, and well-kept homes show growing wealth and success."
+    }
+  },
+  {
+    "id": "sarcastic",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "using irony or cutting remarks to mock, criticize, or show contempt",
+        "synonyms": [
+          "mocking",
+          "ironic",
+          "sardonic"
+        ],
+        "antonyms": [
+          "sincere",
+          "earnest"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Winston Churchill's sarcastic replies to political opponents became famous, as he often used sharp humor in the House of Commons to deflate their arguments.",
+        "form": "sarcastic",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Voltaire's sarcastic attacks on church officials and kings in eighteenth-century France earned him both a large audience and several periods of exile.",
+        "form": "sarcastic",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Linguists studying speech find that a sarcastic tone often involves exaggerated pitch or slower words, which signals to listeners that the speaker means the opposite of the words.",
+        "form": "sarcastic",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Psychologists report that people can detect a sarcastic remark more easily when they see the speaker's face, since expression and tone give clues that text lacks.",
+        "form": "sarcastic",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In Jane Austen's novel, the sarcastic Mr. Bennet mocks his foolish neighbors in private, though his wit does little to improve his family's troubles.",
+        "form": "sarcastic",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the sarcastic sailor greets the pompous captain with an overly polite bow, and the crew struggles not to laugh.",
+        "form": "sarcastic",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that sarcastic humor among teenagers can work as a way to test friendships, though it can also hurt feelings when the target does not share the joke.",
+        "form": "sarcastic",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Communication researchers find that sarcastic humor in workplace conversations can reinforce group hierarchies and keep junior employees from voicing disagreement.",
+        "form": "sarcastic",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The senator's sarcastic comment about the budget plan drew laughter from his allies, though critics said it showed contempt for voters who disagreed.",
+        "form": "sarcastic",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Viewers complained that the host's sarcastic tone toward the guest was rude, and the network received hundreds of messages by the next morning.",
+        "form": "sarcastic",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "sarkasmos (Greek)",
+        "meaning": "a sneer, bitter jest"
+      },
+      {
+        "part": "sarkazein (Greek)",
+        "meaning": "to tear flesh, to speak bitterly"
+      },
+      {
+        "part": "sarx (Greek)",
+        "meaning": "flesh"
+      }
+    ],
+    "context": {
+      "text": "When the waiter spilled soup on his shirt, the diner gave a ______ smile and said, \"Wonderful service, truly the finest meal of my life.\"",
+      "options": [
+        "grateful",
+        "apologetic",
+        "sarcastic",
+        "solemn"
+      ],
+      "answer": 2,
+      "why": "Praising terrible service while soup spills shows biting irony."
+    }
+  },
+  {
+    "id": "exquisite",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "extremely beautiful, refined, and finely made",
+        "synonyms": [
+          "refined",
+          "elegant",
+          "superb"
+        ],
+        "antonyms": [
+          "coarse",
+          "unrefined"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The exquisite porcelain of Ming dynasty China, painted in deep blue patterns, was traded across Asia and Europe and became prized by collectors for centuries.",
+        "form": "exquisite",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Craftsmen of ancient Egypt made exquisite jewelry from gold and lapis lazuli, and tombs such as that of Tutankhamun held pieces of astonishing delicacy.",
+        "form": "exquisite",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Museum conservators admired the exquisite gold inlay on an antique astrolabe, whose tiny engraved scales once helped astronomers track the stars.",
+        "form": "exquisite",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists admire the exquisite pattern of a butterfly's wing, in which thousands of tiny scales reflect light to produce shimmering color.",
+        "form": "exquisite",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine admires the exquisite lace on the old woman's collar, each tiny flower stitched with great patience.",
+        "form": "exquisite",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the exquisite song of the nightingale floats over the garden, and the weary travelers stop to listen in silence.",
+        "form": "exquisite",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that exquisite craftsmanship was once a sign of social rank, since only wealthy families could afford such delicate handmade clothing and furniture.",
+        "form": "exquisite",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists observe that exquisite handmade goods often fetch very high prices, because skilled artisans are few and each piece takes weeks to complete.",
+        "form": "exquisite",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Reviewers praised the film's exquisite cinematography, noting that every scene was framed like a painting and lit with great care.",
+        "form": "exquisite",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The museum announced the purchase of an exquisite sixteenth-century manuscript, whose delicate gold decoration had been preserved in a private library for generations.",
+        "form": "exquisite",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "exquisitus (Latin)",
+        "meaning": "carefully sought out"
+      },
+      {
+        "part": "exquirere (Latin)",
+        "meaning": "to search out"
+      },
+      {
+        "part": "ex- + quaerere (Latin)",
+        "meaning": "out + to seek"
+      }
+    ],
+    "context": {
+      "text": "The visitors gazed at the ______ carving, in which a single ivory tusk had been shaped into a tiny garden with leaves too fine to count.",
+      "options": [
+        "exquisite",
+        "imposing",
+        "symbolic",
+        "unconventional"
+      ],
+      "answer": 0,
+      "why": "A tiny garden with leaves too fine to count shows delicate, beautiful workmanship."
+    }
+  }
+]
