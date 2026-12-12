@@ -1,0 +1,1051 @@
+[
+  {
+    "id": "indecision",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the inability to make up one's mind",
+        "synonyms": [
+          "hesitation",
+          "vacillation",
+          "wavering"
+        ],
+        "antonyms": [
+          "resolve",
+          "decisiveness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians blame the indecision of King Louis XVI during the crisis of 1789 for worsening the revolution, since he often reversed his orders within days.",
+        "form": "indecision",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Many historians note that the indecision of Allied leaders in the 1930s, who hesitated to confront Hitler, gave Germany time to rebuild its armies.",
+        "form": "indecision",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Neuroscientists find that indecision can rise when choices carry similar rewards, since the brain struggles to weigh options that appear almost equally good.",
+        "form": "indecision",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Psychologists investigating choice overload suggest that indecision may increase when consumers face many alternatives without clear criteria for comparing them.",
+        "form": "indecision",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In Shakespeare's Hamlet, the prince's indecision becomes clear when he finds Claudius at prayer but postpones revenge, fearing that killing him then would send his soul to heaven.",
+        "form": "indecision",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the donkey starves between two haystacks in a fable of indecision, unable to choose which pile is closer and better.",
+        "form": "indecision",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that indecision among young adults often reflects an uncertain job market, where it is difficult to commit to a path that might vanish.",
+        "form": "indecision",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers on teamwork find that a leader's indecision can lower morale, as workers wait for orders and begin to doubt the plan.",
+        "form": "indecision",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Analysts said the central bank's indecision unsettled markets, since traders could not tell whether interest rates would rise or fall at the next meeting.",
+        "form": "indecision",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Voters' indecision swung the race into doubt, as polls showed that a large share of residents had not chosen a candidate only days before the election.",
+        "form": "indecision",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "decisio (Latin)",
+        "meaning": "a cutting off, a settlement"
+      },
+      {
+        "part": "caedere (Latin)",
+        "meaning": "to cut"
+      }
+    ],
+    "context": {
+      "text": "His ______ cost him the job offer, for he spent three weeks weighing the terms and finally called back after the company had hired someone else.",
+      "options": [
+        "indecision",
+        "generosity",
+        "honesty",
+        "ambition"
+      ],
+      "answer": 0,
+      "why": "Weeks of weighing without choosing show an inability to make up one's mind."
+    }
+  },
+  {
+    "id": "confinement",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the state of being shut in or kept within limits",
+        "synonyms": [
+          "imprisonment",
+          "detention",
+          "captivity"
+        ],
+        "antonyms": [
+          "freedom",
+          "liberty"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Mary, Queen of Scots, endured years of confinement in English castles after 1568, until her execution at Fotheringhay Castle in 1587.",
+        "form": "confinement",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Napoleon spent his last years in confinement on Saint Helena, a remote island in the South Atlantic, under the watch of British soldiers.",
+        "form": "confinement",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Zoologists note that long confinement in small cages can cause stress in wild animals, leading to pacing, loss of appetite, and repeated movements.",
+        "form": "confinement",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Physicists use magnetic confinement to hold hot plasma inside a doughnut-shaped chamber, since no solid wall could survive such extreme temperatures.",
+        "form": "confinement",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine endures confinement in the attic for years, hearing the world only through a small window and the sound of distant bells.",
+        "form": "confinement",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the dragon's confinement in the tower ends when the old key is found, and the creature slowly stretches its wings.",
+        "form": "confinement",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that solitary confinement in prisons can harm mental health, since people kept alone for long periods often become anxious and withdrawn.",
+        "form": "confinement",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers on public health found that confinement at home during lockdowns raised feelings of loneliness, especially among older adults who lived alone.",
+        "form": "confinement",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Human rights groups criticized the long confinement of migrants in crowded detention centers, saying that many had waited months without a hearing.",
+        "form": "confinement",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Passengers described the confinement aboard the delayed flight, where hundreds sat for hours on the runway without food or fresh air.",
+        "form": "confinement",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "confinis (Latin)",
+        "meaning": "bordering, sharing a boundary"
+      },
+      {
+        "part": "con- (Latin)",
+        "meaning": "together, with"
+      },
+      {
+        "part": "finis (Latin)",
+        "meaning": "boundary, end"
+      }
+    ],
+    "context": {
+      "text": "After months of ______ in the small cell, the prisoner could hardly walk across the courtyard without feeling dizzy in the open air.",
+      "options": [
+        "training",
+        "celebration",
+        "confinement",
+        "travel"
+      ],
+      "answer": 2,
+      "why": "Months in a small cell describe being shut in."
+    }
+  },
+  {
+    "id": "subsistence",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the minimum means needed to support life",
+        "synonyms": [
+          "survival",
+          "livelihood",
+          "sustenance"
+        ],
+        "antonyms": [
+          "abundance",
+          "luxury"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians note that most medieval peasants lived at the edge of subsistence, growing grain for their own tables, and a poor harvest could mean famine.",
+        "form": "subsistence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After the potato blight of the 1840s, many Irish families, who relied on one crop for subsistence, faced starvation and fled across the Atlantic.",
+        "form": "subsistence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Anthropologists study subsistence among hunter-gatherer peoples, whose food comes from foraging, fishing, and hunting with little surplus to store or trade.",
+        "form": "subsistence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Ecologists study subsistence fishing to understand how communities meet their food needs while managing the limited resources of local waters.",
+        "form": "subsistence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the widow earns a bare subsistence by sewing shirts through the night, and she never saves enough to pay the doctor.",
+        "form": "subsistence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the hermit's subsistence depends on a small garden and a mountain spring, and he rarely sees another soul from one season to the next.",
+        "form": "subsistence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that families living at subsistence level have little protection against shocks, since one illness or lost job can leave them without food.",
+        "form": "subsistence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists distinguish subsistence farming from commercial farming, since the first feeds the household while the second produces crops mainly to sell.",
+        "form": "subsistence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Aid agencies warned that millions of families in drought-hit regions were slipping below subsistence, with children eating one meal a day.",
+        "form": "subsistence",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Labor groups argued that the wage on offer barely covered subsistence, leaving rural families struggling to afford enough rice and clean water each week.",
+        "form": "subsistence",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "subsistentia (Late Latin)",
+        "meaning": "substance, existence"
+      },
+      {
+        "part": "sub- (Latin)",
+        "meaning": "under, up from below"
+      },
+      {
+        "part": "sistere (Latin)",
+        "meaning": "to stand, to take a position"
+      }
+    ],
+    "context": {
+      "text": "The family lived on the edge of ______, growing only enough beans and corn to eat, and had nothing to sell at the market.",
+      "options": [
+        "subsistence",
+        "prosperity",
+        "retirement",
+        "ambition"
+      ],
+      "answer": 0,
+      "why": "Growing only enough to eat describes living at the bare minimum."
+    }
+  },
+  {
+    "id": "immortality",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the ability to live forever, or lasting fame",
+        "synonyms": [
+          "deathlessness",
+          "eternity",
+          "undying fame"
+        ],
+        "antonyms": [
+          "mortality",
+          "transience"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The ancient Egyptians built pyramids and mummified their dead, hoping to secure immortality for kings who were believed to join the gods after death.",
+        "form": "immortality",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Epic of Gilgamesh, written in ancient Mesopotamia, tells of a king who seeks immortality after his friend's death but must finally accept human limits.",
+        "form": "immortality",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Biologists study a jellyfish called Turritopsis dohrnii, sometimes described as showing biological immortality because it can return to an earlier life stage.",
+        "form": "immortality",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Researchers in aging debate whether science could ever offer immortality, since cells collect damage over time and many body systems wear down together.",
+        "form": "immortality",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the vampire's immortality becomes a burden, for he must watch each friend grow old and die while he remains unchanged.",
+        "form": "immortality",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the poet hopes that her verses will win immortality, even if her name fades from the village where she was born.",
+        "form": "immortality",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that monuments, statues, and family names reflect a human wish for immortality, a hope that something of us will outlast our lives.",
+        "form": "immortality",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Social psychologists examine whether belief in symbolic immortality helps people manage anxiety about death by tying them to lasting traditions and institutions.",
+        "form": "immortality",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Tech entrepreneurs have invested heavily in the pursuit of immortality, funding research into therapies that might slow aging and extend human life.",
+        "form": "immortality",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Commentators described the athlete's final goal as immortality, saying that she wanted a record so extraordinary that fans would recall it for generations.",
+        "form": "immortality",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "immortalitas (Latin)",
+        "meaning": "deathlessness"
+      },
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "mors, mortis (Latin)",
+        "meaning": "death"
+      }
+    ],
+    "context": {
+      "text": "The old legend says that the spring's water grants ______, but those who drink it must watch everyone they love grow old and die.",
+      "options": [
+        "wisdom",
+        "immortality",
+        "sadness",
+        "honesty"
+      ],
+      "answer": 1,
+      "why": "Never dying while loved ones age describes living forever."
+    }
+  },
+  {
+    "id": "emulation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the effort to match or surpass another through imitation or rivalry",
+        "synonyms": [
+          "rivalry",
+          "competition",
+          "imitation"
+        ],
+        "antonyms": [
+          "indifference",
+          "apathy"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Renaissance artists often worked in emulation of the ancient Greeks and Romans, studying classical statues so that their own work might equal that beauty.",
+        "form": "emulation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During the reign of Louis XIV, European aristocrats showed emulation of the French court through elaborate clothing, formal ceremonies, and grand architecture.",
+        "form": "emulation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Robotics engineers pursue emulation of animal movement by studying how creatures keep their balance and adapting those methods to improve robots.",
+        "form": "emulation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Ethologists observe that young apes learn by emulation, watching adults crack nuts and then trying to reach the same result by their own methods.",
+        "form": "emulation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the young clerk's emulation of his rich employer leads him to spend beyond his means on coats, hats, and elaborate dinners.",
+        "form": "emulation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the village boys' emulation of the old champion fills the meadow each evening with wrestling, running, and loud contests.",
+        "form": "emulation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that emulation of the wealthy can drive consumer trends, as people buy items that signal status because they want to resemble leaders of fashion.",
+        "form": "emulation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators find that emulation of a respected mentor can inspire students, who often adopt the work habits of a teacher they admire.",
+        "form": "emulation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Business analysts said the rival's rapid rise had sparked emulation across the industry, with competitors copying its prices, store designs, and delivery methods.",
+        "form": "emulation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The youth sports program encourages healthy emulation among teammates, pairing beginners with older players so that they can try to match their skills.",
+        "form": "emulation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "aemulatio (Latin)",
+        "meaning": "rivalry, zealous striving"
+      },
+      {
+        "part": "aemulus (Latin)",
+        "meaning": "rivaling, striving to equal"
+      },
+      {
+        "part": "imitari (Latin)",
+        "meaning": "to copy (related root)"
+      }
+    ],
+    "context": {
+      "text": "The young painter's ______ of her teacher showed in every canvas, for she studied the old master's colors and tried to equal his skill.",
+      "options": [
+        "emulation",
+        "dislike",
+        "avoidance",
+        "forgetfulness"
+      ],
+      "answer": 0,
+      "why": "Studying a master and trying to equal his skill describes emulation."
+    }
+  },
+  {
+    "id": "imitation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the act of copying another, or a copy made to resemble the real thing",
+        "synonyms": [
+          "copy",
+          "mimicry",
+          "replica"
+        ],
+        "antonyms": [
+          "originality"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman sculptors often worked in imitation of Greek masterpieces, producing marble copies that now help scholars know statues whose bronze originals were lost.",
+        "form": "imitation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In nineteenth-century Japan, reformers studied Western schools and factories, and some of their early efforts were bold imitation before they developed their own methods.",
+        "form": "imitation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Some harmless butterflies rely on visual imitation of unpalatable species, showing similar wing patterns that discourage predators from attacking them.",
+        "form": "imitation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Ethologists find that mockingbirds are skilled at imitation, copying the songs of other birds, car alarms, and even the ring of a phone.",
+        "form": "imitation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine's imitation of her mother's laugh is so accurate that the housekeeper turns, expecting the late woman to enter the room.",
+        "form": "imitation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the fox's imitation of the rooster's crow fools the hens, who leave the coop to see what the noise could mean.",
+        "form": "imitation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that children learn many habits through imitation, copying the speech, gestures, and manners of the adults and siblings around them.",
+        "form": "imitation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that imitation builds rapport, since people tend to like those who subtly mirror their posture, tone, and speed of speech.",
+        "form": "imitation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Customs officers seized a shipment of handbags sold as designer goods but made as cheap imitation, warning that fakes cost legitimate companies millions each year.",
+        "form": "imitation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Critics dismissed the film as a weak imitation of a famous thriller, noting that it borrowed the plot, the music, and even the final twist.",
+        "form": "imitation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "imitatio (Latin)",
+        "meaning": "a copying"
+      },
+      {
+        "part": "imitari (Latin)",
+        "meaning": "to copy, to portray"
+      },
+      {
+        "part": "-tio (Latin suffix)",
+        "meaning": "act or result"
+      }
+    ],
+    "context": {
+      "text": "The shop sold an ______ of the famous painting, a copy so careful that only an expert could tell it from the real work.",
+      "options": [
+        "invention",
+        "inheritance",
+        "inspection",
+        "imitation"
+      ],
+      "answer": 3,
+      "why": "A careful copy that resembles the real work describes an imitation."
+    }
+  },
+  {
+    "id": "moderation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "avoidance of extremes, or restraint in action or amount",
+        "synonyms": [
+          "restraint",
+          "temperance",
+          "balance"
+        ],
+        "antonyms": [
+          "excess",
+          "extremism"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Greek thinkers prized moderation, and the maxim carved at Delphi, 'nothing in excess', urged citizens to avoid extremes in pleasure, anger, and ambition.",
+        "form": "moderation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Aristotle taught that virtue lies in the mean, a kind of moderation between too much and too little, as courage lies between cowardice and recklessness.",
+        "form": "moderation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Nutrition researchers find that moderation in portions often matters more than strict rules, since small, steady choices are easier to maintain over years.",
+        "form": "moderation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Medical researchers emphasize moderation in sodium intake, because excessive amounts can contribute to high blood pressure and a greater risk of heart disease.",
+        "form": "moderation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the old doctor lives by moderation, drinking one glass of wine at dinner and walking each morning, and he outlives all his friends.",
+        "form": "moderation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the king's moderation surprises the generals, who expected him to punish the rebels but instead offers them land and a pardon.",
+        "form": "moderation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that moderation in politics can fade when groups grow angry at one another, as compromise begins to look like betrayal.",
+        "form": "moderation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that moderation in screen use helps children sleep, since limits on evening viewing allow the mind to settle before bedtime.",
+        "form": "moderation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Health officials urge moderation in alcohol use, noting that even small daily amounts can raise the risk of certain cancers.",
+        "form": "moderation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The editor praised the senator's moderation during the debate, as she avoided insults and acknowledged that her opponents held reasonable concerns.",
+        "form": "moderation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "moderatio (Latin)",
+        "meaning": "a keeping within measure"
+      },
+      {
+        "part": "moderari (Latin)",
+        "meaning": "to keep within bounds"
+      },
+      {
+        "part": "modus (Latin)",
+        "meaning": "measure, limit"
+      }
+    ],
+    "context": {
+      "text": "The doctor advised ______ in his diet, saying that he did not need to give up sweets entirely, but should eat them only rarely.",
+      "options": [
+        "haste",
+        "secrecy",
+        "moderation",
+        "speculation"
+      ],
+      "answer": 2,
+      "why": "Eating sweets only rarely shows restraint and avoiding extremes."
+    }
+  },
+  {
+    "id": "continuance",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the act of lasting, or a period of remaining in existence",
+        "synonyms": [
+          "duration",
+          "persistence",
+          "survival"
+        ],
+        "antonyms": [
+          "cessation",
+          "termination"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman emperors sought the continuance of their dynasties by adopting capable heirs, since a clear successor could prevent a bloody struggle after a ruler's death.",
+        "form": "continuance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In 1648, the Peace of Westphalia secured the continuance of considerable political autonomy for the territories within the Holy Roman Empire.",
+        "form": "continuance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Ecologists link the continuance of a forest to its seed trees, since the loss of old trees can remove the source of future growth.",
+        "form": "continuance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists note that the continuance of a species depends on enough births to replace deaths, a balance that disease and hunting can easily upset.",
+        "form": "continuance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the old lord worries only about the continuance of his family name, and he presses his daughter to marry before he dies.",
+        "form": "continuance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the fantasy story, the continuance of the witch's reign depends on an enchanted mirror that protects her authority against rival kingdoms.",
+        "form": "continuance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the continuance of local customs often depends on young people, who must choose whether to learn the old songs and crafts.",
+        "form": "continuance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Legal scholars say that the continuance of a treaty may depend on its terms, since some agreements end on a set date while others remain in force.",
+        "form": "continuance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Local leaders called for the continuance of the school's funding, warning that closing the building would force children to travel an hour each way.",
+        "form": "continuance",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The tenants signed a letter asking for the continuance of the old rent rules, fearing that higher prices would force many families to leave.",
+        "form": "continuance",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "continuer (Old French)",
+        "meaning": "to go on, to last"
+      },
+      {
+        "part": "continuare (Latin)",
+        "meaning": "to join together, to make continuous"
+      },
+      {
+        "part": "tenere (Latin)",
+        "meaning": "to hold"
+      }
+    ],
+    "context": {
+      "text": "The treaty guaranteed the ______ of the old trading rights for another fifty years, so merchants could plan their voyages with confidence.",
+      "options": [
+        "revision",
+        "suspicion",
+        "absence",
+        "continuance"
+      ],
+      "answer": 3,
+      "why": "Guaranteeing that rights remain for fifty years describes their lasting."
+    }
+  },
+  {
+    "id": "nobility",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the high social class of titled aristocrats, or a quality of high moral character",
+        "synonyms": [
+          "aristocracy",
+          "peerage",
+          "honor"
+        ],
+        "antonyms": [
+          "commoners",
+          "baseness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In medieval Europe, the nobility held land from the king in return for military service, and they ruled the peasants who farmed their estates.",
+        "form": "nobility",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In 1215, the English nobility forced King John to seal Magna Carta, a charter that limited royal power and protected certain rights.",
+        "form": "nobility",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Genetic studies of European royal families show how marriage within the nobility sometimes raised the inheritance of harmful recessive conditions.",
+        "form": "nobility",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Archaeologists identify evidence of nobility through elaborate burial chambers, rare materials, and grave goods that suggest sharp differences in social status.",
+        "form": "nobility",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the stranger's nobility shows in small kindnesses, as he shares his bread and refuses payment from those who have little.",
+        "form": "nobility",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the knight's nobility lies not in his armor but in his refusal to harm a beaten enemy, even as the crowd cheers for blood.",
+        "form": "nobility",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that nobility often kept its status by marrying within a small circle, which kept wealth and land inside a few families.",
+        "form": "nobility",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Scholars of ethics say that nobility of character is seen in acts that cost something, such as telling the truth when a lie would be easier.",
+        "form": "nobility",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Newspaper critics praised the nobility of the firefighter's act, as he went back into the burning building to rescue a neighbor's child.",
+        "form": "nobility",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Tourists in Britain visit estates once owned by the nobility, where guides describe the daily routines of lords, ladies, and their household staff.",
+        "form": "nobility",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "nobilitas (Latin)",
+        "meaning": "fame, high rank"
+      },
+      {
+        "part": "nobilis (Latin)",
+        "meaning": "well known, of high rank"
+      },
+      {
+        "part": "noscere (Latin)",
+        "meaning": "to know"
+      }
+    ],
+    "context": {
+      "text": "Though he was born a poor farmer's son, the soldier showed true ______ when he shared his last meal with a wounded stranger.",
+      "options": [
+        "cunning",
+        "nobility",
+        "curiosity",
+        "stubbornness"
+      ],
+      "answer": 1,
+      "why": "Sharing his last meal shows high moral character."
+    }
+  },
+  {
+    "id": "congratulation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "an expression of joy or praise for someone's success",
+        "synonyms": [
+          "praise",
+          "compliment",
+          "felicitation"
+        ],
+        "antonyms": [
+          "condolence",
+          "criticism"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "After the victory at Trafalgar in 1805, messages of congratulation poured in to the British fleet, though the news of Nelson's death soon turned joy to grief.",
+        "form": "congratulation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "President Lincoln sent a note of congratulation to General Grant after the fall of Vicksburg in 1863, praising the campaign that split the Confederacy.",
+        "form": "congratulation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Astronomers received a message of congratulation from colleagues around the world after the first image of a black hole appeared in 2019, a result that took years of effort.",
+        "form": "congratulation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Marine biologists sent a word of congratulation to the team that photographed a giant squid in its deep-sea home, a creature rarely seen by humans.",
+        "form": "congratulation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine accepts her cousin's word of congratulation with a faint smile, unsure that the engagement is cause for joy.",
+        "form": "congratulation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the villagers gather in the square to raise a toast of congratulation to the young shepherd who saved the flock from the wolves.",
+        "form": "congratulation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that public congratulation after a birth, graduation, or wedding strengthens social bonds, since sharing joy shows that others care about one's life.",
+        "form": "congratulation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Etiquette writers advise that a written congratulation should be warm and brief, naming the achievement and avoiding comparisons to the writer's own life.",
+        "form": "congratulation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The coach offered a hearty word of congratulation to the team after the final whistle, praising their effort as the crowd chanted their names.",
+        "form": "congratulation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The mayor's office sent a letter of congratulation to the school after it won the national science prize, and a banner now hangs above its gate.",
+        "form": "congratulation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "congratulatio (Late Latin)",
+        "meaning": "an expression of joy"
+      },
+      {
+        "part": "con- (Latin)",
+        "meaning": "together, with"
+      },
+      {
+        "part": "gratulari (Latin)",
+        "meaning": "to show joy, to wish joy"
+      }
+    ],
+    "context": {
+      "text": "The principal sent a note of ______ to the winning team, praising their hard work and inviting them to a small celebration in the hall.",
+      "options": [
+        "complaint",
+        "warning",
+        "congratulation",
+        "apology"
+      ],
+      "answer": 2,
+      "why": "Praising hard work after a win is an expression of joy at their success."
+    }
+  }
+]
