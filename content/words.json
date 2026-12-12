@@ -112315,15 +112315,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a large number or great variety of things",
+     "synonyms": [
+      "abundance",
+      "variety",
+      "profusion"
+     ],
+     "antonyms": [
+      "singleness",
+      "scarcity"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians note the multiplicity of languages in the Habsburg Empire, where officials in Vienna governed peoples who spoke German, Czech, Hungarian, and many others.",
+     "form": "multiplicity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The multiplicity of city-states in ancient Greece, from Athens to Sparta to Corinth, produced rival laws, armies, and customs within a single culture.",
+     "form": "multiplicity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists marvel at the multiplicity of species in a tropical rainforest, where a single hectare can hold hundreds of kinds of trees and insects.",
+     "form": "multiplicity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers speak of a multiplicity of galaxies, since telescopes show hundreds of billions of them, each holding millions or billions of stars.",
+     "form": "multiplicity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the narrator is dizzy at the multiplicity of voices in the market, with sellers, children, and musicians all calling at once.",
+     "form": "multiplicity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the hero faces a multiplicity of doors in the castle, each carved differently and none revealing where it leads.",
+     "form": "multiplicity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note the multiplicity of identities in modern cities, where a person may belong to a family, a faith, a profession, and a neighborhood at once.",
+     "form": "multiplicity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists note that the multiplicity of tax rules can confuse small businesses, since owners must follow different forms, deadlines, and rates in each region.",
+     "form": "multiplicity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Consumer groups complained about the multiplicity of subscription plans, which made it hard for customers to compare prices or cancel a service.",
+     "form": "multiplicity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Officials said the multiplicity of rescue teams, from divers and medics to drone pilots, required clear coordination at the site.",
+     "form": "multiplicity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1019,
     "zipf": 2.8,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "multiplicitas (Late Latin)",
+     "meaning": "a great number"
+    },
+    {
+     "part": "multus (Latin)",
+     "meaning": "many, much"
+    },
+    {
+     "part": "plicare (Latin)",
+     "meaning": "to fold"
+    }
+   ],
+   "context": {
+    "text": "The visitors were overwhelmed by the ______ of shops in the old bazaar, where hundreds of stalls sold spices, rugs, lamps, and fabrics.",
+    "options": [
+     "arrangement",
+     "closure",
+     "multiplicity",
+     "location"
+    ],
+    "answer": 2,
+    "why": "Hundreds of stalls show a great variety and number of things."
    }
   },
   {
@@ -112336,15 +112436,114 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a mixed collection of different kinds of things",
+     "synonyms": [
+      "mixture",
+      "variety",
+      "selection"
+     ],
+     "antonyms": [
+      "uniformity"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Archaeologists found an assortment of coins, pottery, and jewelry in the Roman villa, suggesting that traders from many regions once passed through.",
+     "form": "assortment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval fairs offered an assortment of goods, from wool and wine to spices carried from the East, and merchants traveled hundreds of miles to attend.",
+     "form": "assortment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Geologists collected an assortment of rock samples from the canyon, including sandstone, limestone, and shale, to compare the layers of the region.",
+     "form": "assortment",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Botanists described an assortment of wildflowers on the mountain slope, with species that bloom at different times from early spring to late summer.",
+     "form": "assortment",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the pawnbroker's shop holds an assortment of odd treasures, from broken clocks to a violin missing three of its strings.",
+     "form": "assortment",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the witch's pot bubbles with an assortment of herbs, bones, and berries, and the apprentice dares not ask what they are for.",
+     "form": "assortment",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that an assortment of books and toys from different cultures in a classroom can broaden young children's views.",
+     "form": "assortment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists record an assortment of wedding customs across cultures, from dances and feasts to gifts of cattle and formal exchanges of rings.",
+     "form": "assortment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "During a campaign to reduce food waste, local bakeries offered an assortment of unsold products at discounted prices.",
+     "form": "assortment",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Following severe flooding, relief organizations distributed an assortment of emergency supplies, including blankets, portable lamps, and basic hygiene products.",
+     "form": "assortment",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1020,
     "zipf": 3.26,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "assortir (Old French)",
+     "meaning": "to arrange, to match"
+    },
+    {
+     "part": "a- (Old French)",
+     "meaning": "to"
+    },
+    {
+     "part": "sorte (Old French)",
+     "meaning": "kind, sort"
+    }
+   ],
+   "context": {
+    "text": "The shop window displayed an ______ of old toys, including wooden trains, tin soldiers, and dolls, none of which matched the others.",
+    "options": [
+     "assortment",
+     "absence",
+     "inspection",
+     "imitation"
+    ],
+    "answer": 0,
+    "why": "Different kinds of toys displayed together form a mixed collection."
    }
   },
   {
@@ -112357,15 +112556,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the quality of being truthful and accurate",
+     "synonyms": [
+      "truthfulness",
+      "accuracy",
+      "honesty"
+     ],
+     "antonyms": [
+      "falsehood",
+      "deceit"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians question the veracity of some ancient chronicles, since kings often paid scribes who praised victories and ignored defeats.",
+     "form": "veracity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The exposure of the Piltdown Man hoax in 1953 showed why scientists must independently establish the veracity of claims about ancient fossils.",
+     "form": "veracity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Researchers assess the veracity of published scientific claims by examining supporting evidence and attempting to reproduce the reported experimental results.",
+     "form": "veracity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Forensic scientists test the veracity of a suspect's account by comparing its details with physical evidence collected at the scene.",
+     "form": "veracity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the explorer doubts the veracity of the old map, suspecting that the cartographer invented islands to impress his patron.",
+     "form": "veracity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the king prizes the veracity of his young counselor, who alone dares to tell him that the army is not ready.",
+     "form": "veracity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that trust in the veracity of news depends on its source, since people accept claims more readily when they come from familiar voices.",
+     "form": "veracity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that people judge the veracity of a statement by how easily it is processed, so that familiar claims can seem true even when false.",
+     "form": "veracity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Fact-checkers examined the veracity of the viral video, tracing it to an older event that had nothing to do with the claims made online.",
+     "form": "veracity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The court questioned the veracity of the witness's account after records showed that she had been out of the country on the night in question.",
+     "form": "veracity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1021,
     "zipf": 2.94,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "veracitas (Latin)",
+     "meaning": "truthfulness"
+    },
+    {
+     "part": "verax, veracis (Latin)",
+     "meaning": "truthful"
+    },
+    {
+     "part": "verus (Latin)",
+     "meaning": "true"
+    }
+   ],
+   "context": {
+    "text": "The editor refused to print the story until a second source could confirm its ______, since the dates and quotations in the first account did not match public records.",
+    "options": [
+     "length",
+     "veracity",
+     "popularity",
+     "beauty"
+    ],
+    "answer": 1,
+    "why": "Checking whether dates and quotations are accurate concerns the truthfulness of a story."
    }
   },
   {
@@ -112378,15 +112677,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "serious hardship or misfortune",
+     "synonyms": [
+      "hardship",
+      "misfortune",
+      "affliction"
+     ],
+     "antonyms": [
+      "prosperity",
+      "success"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Travelers on the Oregon Trail faced considerable adversity, including infectious diseases, dangerous river crossings, food shortages, and severe weather.",
+     "form": "adversity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Historians note the adversity faced by Londoners during the Blitz of 1940 and 1941, when nightly bombing forced families to sleep in shelters and subway stations.",
+     "form": "adversity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Desert plants survive environmental adversity through adaptations such as water storage, extensive root systems, and reduced water loss through their leaves.",
+     "form": "adversity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Psychologists studying resilience find that early adversity can lead to strength or distress, depending on support from family and friends.",
+     "form": "adversity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the orphan faces adversity with a stubborn cheer, and each hardship seems to make him kinder rather than bitter.",
+     "form": "adversity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old fisherman's adversity begins when a storm sinks his boat, and the village watches him rebuild it plank by plank.",
+     "form": "adversity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that adversity in childhood, such as poverty or the loss of a parent, can shape later health and schooling in lasting ways.",
+     "form": "adversity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Educators find that a mentor's support can help students overcome adversity, since stable guidance can offset the stress of a troubled home.",
+     "form": "adversity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Aid groups said that families in the flood zone were facing adversity, with homes destroyed, crops ruined, and food prices rising sharply.",
+     "form": "adversity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Athletes interviewed after the final spoke of overcoming adversity, noting that the team had lost its star player and its coach during the season.",
+     "form": "adversity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1024,
     "zipf": 3.38,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "adversitas (Latin)",
+     "meaning": "opposition, misfortune"
+    },
+    {
+     "part": "adversus (Latin)",
+     "meaning": "turned against, hostile"
+    },
+    {
+     "part": "ad- + vertere (Latin)",
+     "meaning": "toward + to turn"
+    }
+   ],
+   "context": {
+    "text": "The family showed great courage in the face of ______, staying together through a fire, a lost job, and a long illness.",
+    "options": [
+     "celebration",
+     "indifference",
+     "ridicule",
+     "adversity"
+    ],
+    "answer": 3,
+    "why": "A fire, job loss, and illness are serious hardships."
    }
   },
   {
@@ -112399,15 +112798,114 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "an act of self-punishment or devotion to show sorrow for a wrong",
+     "synonyms": [
+      "atonement",
+      "expiation",
+      "amends"
+     ],
+     "antonyms": [
+      "impenitence"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1077, Emperor Henry IV stood in the snow outside Canossa as penance, begging Pope Gregory VII to lift his excommunication.",
+     "form": "penance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval pilgrims often walked to distant shrines as penance for their sins, and some wore rough cloth or went barefoot over stones.",
+     "form": "penance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Neuroscientists could investigate whether performing an act of penance changes activity in brain regions associated with guilt, emotional regulation, and reward.",
+     "form": "penance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Psychologists study penance as a way of repairing guilt, finding that acts of making amends can reduce shame more than silence or denial.",
+     "form": "penance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the sailor takes on penance by caring for the widow of the man he wronged, and he sends her half of his pay each month.",
+     "form": "penance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the knight carries a heavy stone up the mountain each year as penance, for he cannot forget the village that he failed to save.",
+     "form": "penance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that public penance can restore standing in a community, since people tend to forgive wrongdoers who accept punishment and seek reconciliation.",
+     "form": "penance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Scholars of ethics debate whether penance is needed for forgiveness, since some argue that sincere change matters more than suffering.",
+     "form": "penance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The disgraced official spent months volunteering in a remote clinic as penance, hoping the grueling work would atone for his fraud.",
+     "form": "penance",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The athlete sought penance for his outburst by spending his off-season coaching youth camps for free and apologizing to fans.",
+     "form": "penance",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1028,
     "zipf": 3.13,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "penitentia (Latin)",
+     "meaning": "repentance"
+    },
+    {
+     "part": "paenitere (Latin)",
+     "meaning": "to repent, to cause regret"
+    },
+    {
+     "part": "poena (Latin)",
+     "meaning": "punishment, penalty"
+    }
+   ],
+   "context": {
+    "text": "As ______ for the harm he had caused, the young man spent every weekend repairing the neighbor's fence and mowing her lawn without pay.",
+    "options": [
+     "reward",
+     "penance",
+     "revenge",
+     "inspiration"
+    ],
+    "answer": 1,
+    "why": "Voluntary work to make up for a wrong is penance."
    }
   },
   {
@@ -112420,15 +112918,113 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a form or expression showing the highest degree, or the highest praise",
+     "synonyms": [
+      "hyperbole",
+      "exaggeration"
+     ],
+     "antonyms": [
+      "understatement"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman orators often reached for superlatives, calling a victory the greatest in history, and their speeches were meant to impress the crowds.",
+     "form": "superlatives",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Victorian newspapers loved superlatives, advertising the biggest, the tallest, and the finest in everything from railways to circus shows.",
+     "form": "superlatives",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers often resort to superlatives when describing record-setting objects, such as the largest known star or the oldest light in the sky.",
+     "form": "superlatives",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Zoologists use superlatives in describing the blue whale, which is the largest animal known to have lived on Earth.",
+     "form": "superlatives",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the critic's review piles on superlatives, calling the play the greatest, the finest, and the most thrilling ever staged.",
+     "form": "superlatives",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the peddler's boasts are full of superlatives, for he swears that his cloth is the softest, brightest, and strongest in the world.",
+     "form": "superlatives",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Linguists note that English forms the superlative with the ending -est or the word most, so that tall becomes tallest and beautiful becomes most beautiful.",
+     "form": "superlative",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists note that online culture rewards superlatives, as headlines claiming the best or the worst win more clicks than careful, modest descriptions.",
+     "form": "superlatives",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Advertisers rely on superlatives to sell products, with slogans claiming the best coffee, the fastest phone, or the cleanest clothes in town.",
+     "form": "superlatives",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Fact-checkers warned that politicians' use of superlatives can mislead, since claims of the worst crisis ever are rarely backed by clear comparisons.",
+     "form": "superlatives",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1035,
     "zipf": 2.79,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "superlativus (Late Latin)",
+     "meaning": "exaggerated, carried above"
+    },
+    {
+     "part": "super- (Latin)",
+     "meaning": "above, beyond"
+    },
+    {
+     "part": "latus (Latin)",
+     "meaning": "carried, borne"
+    }
+   ],
+   "context": {
+    "text": "The editor marked each ______ in the review of the new film, noting that several adjectives, such as greatest and finest, expressed the highest degree of praise without any supporting evidence.",
+    "options": [
+     "metaphor",
+     "comparison",
+     "superlative",
+     "euphemism"
+    ],
+    "answer": 2,
+    "why": "Adjectives like greatest and finest express the highest degree, which is a superlative."
    }
   },
   {
@@ -112441,15 +113037,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "careful and persistent effort in work or duty",
+     "synonyms": [
+      "industry",
+      "perseverance",
+      "assiduity"
+     ],
+     "antonyms": [
+      "laziness",
+      "negligence"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians praise the diligence of Benedictine monks, who copied manuscripts by hand for centuries and thereby saved many classical works from loss.",
+     "form": "diligence",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The diligence of Florence Nightingale in the Crimean War, where she tracked deaths and improved sanitation, helped to reduce hospital deaths among soldiers.",
+     "form": "diligence",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists describe the diligence of leafcutter ants, which carry pieces of leaves for hours and tend fungus farms inside their nests.",
+     "form": "diligence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Marine scientists praise the diligence of coral researchers, who dive repeatedly to measure the growth of reefs year after year.",
+     "form": "diligence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the clerk's diligence is rewarded when his master finds that every ledger is accurate and every letter has been answered.",
+     "form": "diligence",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the little tailor's diligence turns a single needle and a bolt of cloth into the finest coat in the kingdom.",
+     "form": "diligence",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that diligence is often rewarded in stable workplaces, though people in insecure jobs may work hard without earning security.",
+     "form": "diligence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Educators find that diligence predicts success in school, since students who return to a problem day after day usually master it in time.",
+     "form": "diligence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Reporters praised the diligence of the investigators, who spent months checking records and interviewing witnesses before releasing their findings.",
+     "form": "diligence",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Employers say they value diligence over flashy talent, since reliable workers finish tasks and catch errors before they become costly.",
+     "form": "diligence",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1036,
     "zipf": 3.51,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "diligentia (Latin)",
+     "meaning": "carefulness, attentiveness"
+    },
+    {
+     "part": "diligere (Latin)",
+     "meaning": "to value highly, to choose"
+    },
+    {
+     "part": "dis- + legere (Latin)",
+     "meaning": "apart + to choose, to gather"
+    }
+   ],
+   "context": {
+    "text": "The student's ______ impressed the teacher, for she revised her essay five times and checked each source before handing it in.",
+    "options": [
+     "diligence",
+     "generosity",
+     "luck",
+     "impatience"
+    ],
+    "answer": 0,
+    "why": "Revising five times and checking sources shows careful, persistent effort."
    }
   },
   {
@@ -112462,15 +113158,114 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the habit of arriving or acting exactly on time",
+     "synonyms": [
+      "promptness",
+      "timeliness"
+     ],
+     "antonyms": [
+      "lateness",
+      "tardiness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Railway companies of the nineteenth century required strict punctuality, and the spread of train timetables led towns to adopt a shared standard time.",
+     "form": "punctuality",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Historians note that King Louis XVIII is said to have claimed that punctuality is the politeness of kings, a saying that was often repeated.",
+     "form": "punctuality",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Chronobiologists find that punctuality in sleeping and waking helps the body's inner clock, since regular hours keep hormones in a steady rhythm.",
+     "form": "punctuality",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Physicians note that punctuality in taking medicine matters for some drugs, because doses spread through the day keep their level in the blood steady.",
+     "form": "punctuality",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the butler's punctuality is legendary, and the household sets its clocks by the sound of his footsteps in the hall.",
+     "form": "punctuality",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old stationmaster prides himself on punctuality, and he is distressed when a storm delays the evening train.",
+     "form": "punctuality",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that punctuality is valued differently across cultures, with some seeing a late arrival as rude and others as relaxed.",
+     "form": "punctuality",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Management scholars find that punctuality signals respect, since being late wastes the time of others and may suggest that a task is unimportant.",
+     "form": "punctuality",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The airline boasted of its punctuality, saying that nearly every flight departed at the exact minute listed on the schedule.",
+     "form": "punctuality",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The new bus service was praised for punctuality, with commuters saying that they could finally rely on schedules posted at the stops.",
+     "form": "punctuality",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1044,
     "zipf": 2.73,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "punctualis (Medieval Latin)",
+     "meaning": "of a point"
+    },
+    {
+     "part": "punctum (Latin)",
+     "meaning": "a point, a dot"
+    },
+    {
+     "part": "-itas (Latin suffix)",
+     "meaning": "state or quality"
+    }
+   ],
+   "context": {
+    "text": "The manager valued ______ above all, so she thanked workers who arrived exactly at nine and reminded others about the start time.",
+    "options": [
+     "creativity",
+     "strength",
+     "generosity",
+     "punctuality"
+    ],
+    "answer": 3,
+    "why": "Arriving exactly at nine shows the habit of being on time."
    }
   },
   {
@@ -112483,15 +113278,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "comfort received or found after a loss or disappointment",
+     "synonyms": [
+      "comfort",
+      "solace",
+      "relief"
+     ],
+     "antonyms": [
+      "discouragement",
+      "aggravation"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After the death of her husband in 1861, Queen Victoria found consolation in letters from friends and in the memory of his life.",
+     "form": "consolation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Roman philosopher Boethius wrote The Consolation of Philosophy in prison around 524, seeking comfort in reason as he waited to be executed.",
+     "form": "Consolation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Neuroscientists find that consolation from a friend can lower a person's stress responses, as a gentle touch or kind voice calms the nervous system.",
+     "form": "consolation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Physicians note that a note of consolation from a caring doctor can ease a patient's fear, even when the medical news is difficult to bear.",
+     "form": "consolation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the widow takes consolation in her garden, and each spring the flowers her husband planted bring both sorrow and peace.",
+     "form": "consolation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the small boy finds consolation in the old dog's warm head resting on his knee after the storm destroys his kite.",
+     "form": "consolation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that religious ritual can offer consolation after a death, since shared prayers give mourners a structure for grief.",
+     "form": "consolation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists emphasize that effective consolation involves attentive listening, because premature advice can leave grieving individuals feeling misunderstood or dismissed.",
+     "form": "consolation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "After the cancellation of the community festival, residents found consolation in knowing that the funds raised would still support local charities.",
+     "form": "consolation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Neighbors offered consolation to the family after the fire, bringing food, clothing, and a spare room for the night.",
+     "form": "consolation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1054,
     "zipf": 3.54,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "consolatio (Latin)",
+     "meaning": "comfort, encouragement"
+    },
+    {
+     "part": "consolari (Latin)",
+     "meaning": "to comfort"
+    },
+    {
+     "part": "solari (Latin)",
+     "meaning": "to soothe, to comfort"
+    }
+   ],
+   "context": {
+    "text": "The only ______ for the losing team was the applause of the crowd, which cheered their effort even though they had missed the trophy.",
+    "options": [
+     "punishment",
+     "warning",
+     "consolation",
+     "surprise"
+    ],
+    "answer": 2,
+    "why": "Applause after a loss is a comfort for disappointment."
    }
   },
   {
@@ -112504,15 +113399,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the act of leaving one's country to settle elsewhere",
+     "synonyms": [
+      "exodus",
+      "expatriation",
+      "relocation"
+     ],
+     "antonyms": [
+      "immigration",
+      "return"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Irish famine of the 1840s sparked mass emigration, as more than a million people left for the United States, Canada, and Britain.",
+     "form": "emigration",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Between 1880 and 1914, emigration from Italy and Eastern Europe sent millions to the Americas, where they worked in mills, mines, and farms.",
+     "form": "emigration",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Geneticists studying human populations examine how historical emigration altered the distribution of inherited genetic variants across different geographical regions.",
+     "form": "emigration",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Epidemiologists investigate how large-scale emigration can influence disease transmission patterns when populations move between regions with different public health conditions.",
+     "form": "emigration",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the family's emigration across the ocean is described through a single winter, with its fears, its farewells, and its crowded ship.",
+     "form": "emigration",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old baker's emigration is regretted by the village, for no one else can make the dark rye bread they loved.",
+     "form": "emigration",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that emigration shapes communities left behind, since homes stand empty and grandparents raise children while parents work abroad.",
+     "form": "emigration",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Political scientists find that emigration may serve as a safety valve, as discontented citizens leave instead of pressing for change at home.",
+     "form": "emigration",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Officials said the rise in emigration of doctors and nurses was hurting hospitals, since many had left for better pay in other countries.",
+     "form": "emigration",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The government announced a plan to slow emigration among young graduates, offering housing support and jobs in fast-growing industries.",
+     "form": "emigration",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1074,
     "zipf": 3.25,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "emigratio (Latin)",
+     "meaning": "a moving out"
+    },
+    {
+     "part": "emigrare (Latin)",
+     "meaning": "to move out, to depart"
+    },
+    {
+     "part": "e- + migrare (Latin)",
+     "meaning": "out + to move"
+    }
+   ],
+   "context": {
+    "text": "Strict border laws sharply slowed ______, making it harder for citizens to leave their homeland and settle permanently in another country.",
+    "options": [
+     "emigration",
+     "celebration",
+     "taxation",
+     "conservation"
+    ],
+    "answer": 0,
+    "why": "Leaving one's homeland to settle abroad is emigration."
    }
   },
   {
