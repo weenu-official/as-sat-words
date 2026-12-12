@@ -1,0 +1,1045 @@
+[
+  {
+    "id": "dissatisfaction",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a feeling of unhappiness because expectations were not met",
+        "synonyms": [
+          "discontent",
+          "displeasure",
+          "unhappiness"
+        ],
+        "antonyms": [
+          "contentment",
+          "satisfaction"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Widespread dissatisfaction with royal taxes helped fuel the American colonists' protests in the 1760s and 1770s, as they objected to laws passed without their consent.",
+        "form": "dissatisfaction",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Dissatisfaction among French peasants over bread prices and unfair taxes grew in the late 1780s, and it helped set the stage for the Revolution of 1789.",
+        "form": "Dissatisfaction",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Ethologists studying captive primates observe signs of dissatisfaction, such as pacing and loud calls, when enclosures offer few chances to forage or climb.",
+        "form": "dissatisfaction",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Engineers analyzing early smartphone designs note that user dissatisfaction with short battery life pushed designers to develop more efficient chips and screens.",
+        "form": "dissatisfaction",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the young governess hides her dissatisfaction with village life, though her restless walks to the empty road betray her longing for a larger world.",
+        "form": "dissatisfaction",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the sailor's dissatisfaction with his poor wages grows every winter, until one morning he leaves the harbor without a word.",
+        "form": "dissatisfaction",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that dissatisfaction with local institutions can lead people to withdraw from civic life, leaving fewer volunteers for schools and clubs.",
+        "form": "dissatisfaction",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Surveys of residents often show that dissatisfaction with housing costs is strongest among young renters, who spend a large share of their income on rent.",
+        "form": "dissatisfaction",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Customer dissatisfaction with long waits prompted the airline to hire more staff, add self-service kiosks, and announce a clearer process for baggage claims.",
+        "form": "dissatisfaction",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Teachers' dissatisfaction with large classes and low pay led to a weeklong strike in the district, closing schools and forcing parents to arrange child care.",
+        "form": "dissatisfaction",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "dis- (Latin)",
+        "meaning": "not, opposite of"
+      },
+      {
+        "part": "satis (Latin)",
+        "meaning": "enough"
+      },
+      {
+        "part": "facere (Latin)",
+        "meaning": "to do, to make"
+      }
+    ],
+    "context": {
+      "text": "Growing ______ with the slow service led many diners to leave early, and several wrote letters asking the restaurant to hire more staff and improve its kitchen.",
+      "options": [
+        "dissatisfaction",
+        "admiration",
+        "generosity",
+        "curiosity"
+      ],
+      "answer": 0,
+      "why": "Leaving early and writing complaint letters shows unhappiness at unmet expectations."
+    }
+  },
+  {
+    "id": "temperament",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a person's or animal's characteristic emotional disposition, shaped by biology and experience",
+        "synonyms": [
+          "disposition",
+          "nature",
+          "character"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "Contemporaries praised the calm temperament of George Washington, who rarely lost control of his feelings even when his army suffered defeats and shortages.",
+        "form": "temperament",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Queen Elizabeth I's cautious temperament shaped her reign, as she delayed hard choices, such as marriage and war, for as long as she could.",
+        "form": "temperament",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Veterinary scientists note that a dog's temperament is shaped by both genes and early experience, so puppies handled gently tend to grow into calmer adults.",
+        "form": "temperament",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Developmental psychologists find that infants show differences in temperament within weeks of birth, with some babies calm and others easily upset by noise.",
+        "form": "temperament",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the captain's fiery temperament makes him a poor diplomat, and his crew learns to read his mood from the slam of a door.",
+        "form": "temperament",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the gentle temperament of the old shepherd soothes even the wildest dog, which follows him quietly down the mountain path.",
+        "form": "temperament",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that families often describe children by temperament, calling one shy and another bold, labels that can follow people into adulthood.",
+        "form": "temperament",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers on leadership find that an even temperament helps managers handle conflict, since staff are more willing to share bad news without fear of anger.",
+        "form": "temperament",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Commentators questioned whether the candidate's temperament suited high office, pointing to angry outbursts during debates and sharp replies to reporters.",
+        "form": "temperament",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Analysts debated whether the new central bank chair had the steady temperament needed to resist political pressure during a spike in inflation.",
+        "form": "temperament",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "temperamentum (Latin)",
+        "meaning": "a proper mixture"
+      },
+      {
+        "part": "temperare (Latin)",
+        "meaning": "to mix in due proportion"
+      },
+      {
+        "part": "-mentum (Latin)",
+        "meaning": "result or means"
+      }
+    ],
+    "context": {
+      "text": "Even as a child she had a calm ______, rarely crying or complaining, so her parents were surprised when she grew into a fierce competitor in sports.",
+      "options": [
+        "posture",
+        "temperament",
+        "reputation",
+        "ancestry"
+      ],
+      "answer": 1,
+      "why": "Rarely crying or complaining describes her inborn emotional character."
+    }
+  },
+  {
+    "id": "abstinence",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the act of deliberately refraining from something, especially a pleasure",
+        "synonyms": [
+          "restraint",
+          "self-denial",
+          "avoidance"
+        ],
+        "antonyms": [
+          "indulgence",
+          "overindulgence"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In the nineteenth century, temperance societies urged voluntary abstinence from alcohol, persuading members to sign pledges against drinking spirits.",
+        "form": "abstinence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Medieval monks practiced abstinence from meat on certain days, eating fish, bread, and vegetables as part of a disciplined religious life.",
+        "form": "abstinence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Nutrition scientists note that abstinence from sugary drinks can lower daily calorie intake, although long-term results depend on what people choose to eat instead.",
+        "form": "abstinence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Pharmacologists find that abstinence from caffeine can cause headaches in regular coffee drinkers, since the brain adapts to its constant presence.",
+        "form": "abstinence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the preacher urges abstinence from vanity, yet his own gold watch and velvet coat reveal how little he follows his sermons.",
+        "form": "abstinence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the knight's vow of abstinence forbids him from feasting, and he sits quietly with a crust of bread while the hall celebrates.",
+        "form": "abstinence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists examine how changing attitudes toward tobacco encourage abstinence from smoking among individuals seeking acceptance within health-conscious communities.",
+        "form": "abstinence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Public health researchers examine whether counseling and social support help individuals maintain abstinence from alcohol during long-term recovery.",
+        "form": "abstinence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Millions of people now try a month of abstinence from alcohol each year, citing health, savings, and the wish to test their own habits.",
+        "form": "abstinence",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Many athletes follow strict abstinence from sweets and late nights in the weeks before a championship, hoping to reach peak condition on the day of the race.",
+        "form": "abstinence",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "abstinentia (Latin)",
+        "meaning": "a holding back"
+      },
+      {
+        "part": "abstinere (Latin)",
+        "meaning": "to hold back, to keep away"
+      },
+      {
+        "part": "ab- + tenere (Latin)",
+        "meaning": "away + to hold"
+      }
+    ],
+    "context": {
+      "text": "The coach asked the team for strict ______ from late-night snacks during training, explaining that careful eating habits would improve their performance on race day.",
+      "options": [
+        "reward",
+        "boredom",
+        "abstinence",
+        "permission"
+      ],
+      "answer": 2,
+      "why": "Asking players to stay away from snacks calls for deliberate refraining."
+    }
+  },
+  {
+    "id": "impunity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "freedom from punishment or harmful consequences for wrongdoing",
+        "synonyms": [
+          "immunity",
+          "exemption",
+          "dispensation"
+        ],
+        "antonyms": [
+          "accountability",
+          "liability"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman governors in distant provinces sometimes acted with impunity, taxing and punishing local people because complaints had to travel hundreds of miles to reach the capital.",
+        "form": "impunity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Pirates of the Caribbean in the early 1700s often raided with near impunity until navies and local governments hunted them in a determined campaign.",
+        "form": "impunity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Biologists note that invasive predators can hunt island birds with impunity, since species that evolved without land hunters never learned to fear them.",
+        "form": "impunity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Marine ecologists study how introduced predators can multiply with impunity on isolated islands, where natural enemies are absent.",
+        "form": "impunity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the baron acts with impunity, for no magistrate in the valley dares to question a man who owns every field and mill.",
+        "form": "impunity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the bandit rides through the town with impunity, because the terrified sheriff refuses to enforce the king's warrant.",
+        "form": "impunity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that impunity for powerful people weakens trust in the law, since citizens see that ordinary offenders are punished while others escape.",
+        "form": "impunity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Legal scholars argue that impunity encourages repeated abuses, because offenders who expect no consequences have little reason to change their conduct.",
+        "form": "impunity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Rights groups accused the militia of operating with impunity, saying that no soldier had been tried for attacks on villages despite repeated reports.",
+        "form": "impunity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Online harassers often act with impunity, because anonymous accounts, weak enforcement, and cross-border platforms make it hard to identify and punish them.",
+        "form": "impunity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "impunitas (Latin)",
+        "meaning": "freedom from punishment"
+      },
+      {
+        "part": "impunis (Latin)",
+        "meaning": "unpunished"
+      },
+      {
+        "part": "in- + poena (Latin)",
+        "meaning": "not + penalty"
+      }
+    ],
+    "context": {
+      "text": "The smugglers crossed the border with ______ for years, since no guards patrolled that remote stretch of the river and no one ever arrested them.",
+      "options": [
+        "sympathy",
+        "ambition",
+        "nostalgia",
+        "impunity"
+      ],
+      "answer": 3,
+      "why": "Never being arrested shows freedom from punishment."
+    }
+  },
+  {
+    "id": "respectability",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the quality of being proper, reputable, and socially acceptable",
+        "synonyms": [
+          "propriety",
+          "decency",
+          "reputability"
+        ],
+        "antonyms": [
+          "disgrace",
+          "disrepute"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In Victorian Britain, middle-class families prized respectability, which meant proper dress, regular church attendance, and careful avoidance of debt or scandal.",
+        "form": "respectability",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Wealthy merchants in eighteenth-century towns often bought land and country houses to gain respectability, since landed estates marked social standing more than trade did.",
+        "form": "respectability",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Historians of medicine note that surgery gained respectability in the nineteenth century as antiseptic methods reduced deaths and surgeons trained in hospitals.",
+        "form": "respectability",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Victorian naturalists helped science gain social respectability, as collecting beetles and ferns became a polite pursuit for clergymen, doctors, and gentlewomen.",
+        "form": "respectability",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the banker's respectability is a mask, for behind his polished manners he hides forged accounts and a secret second household.",
+        "form": "respectability",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the widow guards her family's respectability so fiercely that she refuses to let neighbors see the leaking roof and empty pantry.",
+        "form": "respectability",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that respectability is often judged by clothing, speech, and neighborhood, so people from poorer areas may face unfair suspicion.",
+        "form": "respectability",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Scholars of class find that the pursuit of respectability can lead families to hide hardship, avoiding charity because they fear being judged by neighbors.",
+        "form": "respectability",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "After years of scandals over wild parties, the historic club regained respectability by enforcing strict rules of conduct and charitable service.",
+        "form": "respectability",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Former street entertainers sought middle-class respectability by opening formal dance academies that taught etiquette alongside ballroom steps.",
+        "form": "respectability",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "respectabilis (Late Latin)",
+        "meaning": "worthy of regard"
+      },
+      {
+        "part": "respicere (Latin)",
+        "meaning": "to look back at, regard"
+      },
+      {
+        "part": "re- + specere (Latin)",
+        "meaning": "back + to look"
+      }
+    ],
+    "context": {
+      "text": "The fashionable address and polished manners gave the family an air of ______, though neighbors later learned that the father had long been deeply in debt.",
+      "options": [
+        "respectability",
+        "hostility",
+        "disorder",
+        "shyness"
+      ],
+      "answer": 0,
+      "why": "Fashionable manners and address create the look of being proper and socially acceptable."
+    }
+  },
+  {
+    "id": "sanguine",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "cheerfully hopeful, especially when facing difficulty",
+        "synonyms": [
+          "optimistic",
+          "hopeful",
+          "upbeat"
+        ],
+        "antonyms": [
+          "pessimistic",
+          "gloomy"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Despite the hardships at Valley Forge, some officers felt sanguine once Baron von Steuben's drills began improving the army's discipline in 1778.",
+        "form": "sanguine",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Many Europeans in the summer of 1914 were sanguine that the war would end by Christmas, a hope that soon proved tragically wrong.",
+        "form": "sanguine",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Climate scientists are not sanguine about coral reefs, since warming oceans have already bleached large sections of the Great Barrier Reef in several recent years.",
+        "form": "sanguine",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Space engineers stayed sanguine after the failed first launch, noting that the data revealed the fault and that the next rocket would include new safeguards.",
+        "form": "sanguine",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the sanguine farmer plants his seeds despite the dry spring, cheerful in his hope that rain will still arrive.",
+        "form": "sanguine",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the sanguine clerk smiles through his dismissal, telling his wife that a better post is surely waiting somewhere in the city.",
+        "form": "sanguine",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that people who grow up with stable support often feel sanguine about their futures, expecting that effort will lead to reward.",
+        "form": "sanguine",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Surveys of young voters show that many are not sanguine about housing costs, expecting that prices will keep rising faster than their wages.",
+        "form": "sanguine",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists were sanguine about next year's growth, predicting that falling inflation and steady hiring would keep consumers spending through the holiday season.",
+        "form": "sanguine",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The coach remained sanguine despite three straight losses, telling reporters that his young players were improving and that the playoffs were still within reach.",
+        "form": "sanguine",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "sanguineus (Latin)",
+        "meaning": "of blood, bloody"
+      },
+      {
+        "part": "sanguis (Latin)",
+        "meaning": "blood"
+      }
+    ],
+    "context": {
+      "text": "Despite three straight rejections, the author remained ______ about her chances, convinced that the next publisher would see the value of her manuscript.",
+      "options": [
+        "envious",
+        "sanguine",
+        "careless",
+        "talkative"
+      ],
+      "answer": 1,
+      "why": "Staying convinced after rejections shows cheerful hope."
+    }
+  },
+  {
+    "id": "aptitude",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "natural ability or talent for learning a particular skill",
+        "synonyms": [
+          "talent",
+          "gift",
+          "flair"
+        ],
+        "antonyms": [
+          "inability",
+          "ineptitude"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Benjamin Franklin showed an aptitude for printing and writing as a boy, and he used those skills to build a business and educate himself.",
+        "form": "aptitude",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Wright brothers' aptitude for mechanics, developed in a bicycle shop, helped them build an engine and propellers for their first airplane in 1903.",
+        "form": "aptitude",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Animal behavior researchers examine whether inherited differences in scent detection contribute to a dog's aptitude for specialized search tasks.",
+        "form": "aptitude",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Psychologists who design aptitude tests try to measure potential for learning, not just facts that a student has already studied.",
+        "form": "aptitude",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the orphan shows such an aptitude for languages that the old translator takes him on as an apprentice and teaches him Latin.",
+        "form": "aptitude",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the princess has little aptitude for needlework but great skill at chess, and she defeats the court's best players.",
+        "form": "aptitude",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that aptitude alone does not decide success, since access to good schools, tutors, and supportive adults also shapes what talented students achieve.",
+        "form": "aptitude",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers on education find that aptitude is often discovered through opportunity, as children try music, sports, and coding before finding what suits them.",
+        "form": "aptitude",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Employers increasingly use aptitude tests to screen job candidates, though critics say that such tests can miss creativity and can favor people who practice them.",
+        "form": "aptitude",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Coding bootcamps advertise that no special aptitude is required, saying that determined students can learn programming through daily practice and feedback.",
+        "form": "aptitude",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "aptitudo (Late Latin)",
+        "meaning": "fitness, suitability"
+      },
+      {
+        "part": "aptus (Latin)",
+        "meaning": "fitted, suitable"
+      },
+      {
+        "part": "-tudo (Latin suffix)",
+        "meaning": "state or quality"
+      }
+    ],
+    "context": {
+      "text": "Her teachers noticed an early ______ for mathematics, since she solved puzzles that older students found difficult and asked for harder ones each week.",
+      "options": [
+        "opposition",
+        "allowance",
+        "aptitude",
+        "disguise"
+      ],
+      "answer": 2,
+      "why": "Solving hard puzzles early shows natural ability for a subject."
+    }
+  },
+  {
+    "id": "commendation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "formal praise or approval for good work",
+        "synonyms": [
+          "praise",
+          "tribute",
+          "citation"
+        ],
+        "antonyms": [
+          "criticism",
+          "condemnation"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Washington's general orders after the victory at Yorktown in 1781 offered warm commendation to the French and American troops who had besieged the British.",
+        "form": "commendation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Roman generals who won great victories could receive the commendation of the Senate and, in rare cases, a triumph, a grand parade through the city.",
+        "form": "commendation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "A scientist may receive commendation from an academic society for developing an innovative method that advances the study of infectious diseases.",
+        "form": "commendation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Laboratory directors issued a formal commendation to the technician whose careful calibration prevented contamination across a yearlong trial.",
+        "form": "commendation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the strict headmaster rarely issues a written commendation, so the boy frames the signed certificate above his desk.",
+        "form": "commendation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the captain's public commendation of the cabin boy embarrasses him, for he had always believed that his work went unnoticed.",
+        "form": "commendation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that public commendation, such as medals and honorary titles, reinforces the values a community cares about by showing which acts are admired.",
+        "form": "commendation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Organizational psychologists find that a formal commendation naming specific achievements motivates employees far more than an offhand remark.",
+        "form": "commendation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The mayor presented a commendation to the firefighters who rescued three families from the burning building, praising their quick thinking and calm teamwork.",
+        "form": "commendation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The city council issued a formal commendation to the neighborhood clinic after local volunteers organized free weekend vaccinations for seniors.",
+        "form": "commendation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "commendatio (Latin)",
+        "meaning": "a recommending, praise"
+      },
+      {
+        "part": "commendare (Latin)",
+        "meaning": "to entrust, to recommend"
+      },
+      {
+        "part": "com- + mandare (Latin)",
+        "meaning": "together, completely + to entrust"
+      }
+    ],
+    "context": {
+      "text": "The sergeant received a formal ______ for bravery after he carried an injured colleague out of the smoking building, and the citation was read aloud at the ceremony.",
+      "options": [
+        "permit",
+        "invoice",
+        "sentence",
+        "commendation"
+      ],
+      "answer": 3,
+      "why": "A citation read aloud for bravery is formal praise."
+    }
+  },
+  {
+    "id": "extravagance",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "excessive and wasteful spending or lavishness",
+        "synonyms": [
+          "lavishness",
+          "excess",
+          "profligacy"
+        ],
+        "antonyms": [
+          "thrift",
+          "frugality"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The extravagance of Louis XIV's court at Versailles, with its endless feasts and costly gardens, burdened the royal treasury and later fed public anger.",
+        "form": "extravagance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Roman emperors such as Nero were known for extravagance, building a vast palace, the Golden House, after a great fire destroyed much of the city in 64 CE.",
+        "form": "extravagance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Medical historians note that nineteenth-century spa resorts advertised opulent baths and imported remedies, an extravagance aimed at wealthy patients.",
+        "form": "extravagance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Astronomers who plan costly telescopes sometimes face accusations of extravagance, though supporters argue that the instruments return discoveries worth far more than their price.",
+        "form": "extravagance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heiress's extravagance astonishes her cousins, for she hires an orchestra to play at breakfast and burns candles all day.",
+        "form": "extravagance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the play, a struggling merchant's extravagance gradually destroys his business, leaving his family unable to pay its creditors.",
+        "form": "extravagance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that extravagance can serve as a status signal, with wealthy families spending lavishly on parties to show their place in society.",
+        "form": "extravagance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers on consumer behavior find that extravagance rises with easy credit, as people buy costly items that they would never afford with cash alone.",
+        "form": "extravagance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Voters criticized the extravagance of the governor's travel budget, which included private jets and luxury hotels while the state cut funds for schools.",
+        "form": "extravagance",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Wedding planners say that guests now object to extravagance, preferring small gatherings with thoughtful details over huge parties that leave couples in debt.",
+        "form": "extravagance",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "extravagantia (Medieval Latin)",
+        "meaning": "a wandering beyond limits"
+      },
+      {
+        "part": "extra (Latin)",
+        "meaning": "outside, beyond"
+      },
+      {
+        "part": "vagari (Latin)",
+        "meaning": "to wander"
+      }
+    ],
+    "context": {
+      "text": "The king's ______ shocked his advisers, who watched him order a new golden carriage every month while farmers in the kingdom went hungry.",
+      "options": [
+        "extravagance",
+        "honesty",
+        "curiosity",
+        "loyalty"
+      ],
+      "answer": 0,
+      "why": "Ordering a golden carriage monthly shows wasteful lavishness."
+    }
+  },
+  {
+    "id": "mediocrity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the state of being only average and not impressive",
+        "synonyms": [
+          "ordinariness",
+          "averageness",
+          "blandness"
+        ],
+        "antonyms": [
+          "excellence",
+          "brilliance"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Critics of the royal academy in Paris complained of mediocrity, saying that artists who followed official tastes were rewarded while bold painters were turned away.",
+        "form": "mediocrity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Education reformers in the early 1900s accused standardized city schools of mediocrity, arguing that rigid drills produced passable but uninspired work.",
+        "form": "mediocrity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Scientists warn that mediocrity can spread in research when funding rewards safe, quick results, since bold projects with uncertain payoffs may never be tried.",
+        "form": "mediocrity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Engineers note that mediocrity in design often comes from copying earlier products without testing, producing machines that work but offer no real improvement.",
+        "form": "mediocrity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the composer fears mediocrity more than poverty, and he burns each score that seems merely pleasant and not truly new.",
+        "form": "mediocrity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the village school's mediocrity lasts until a new teacher arrives and expects every child to read aloud, argue, and revise.",
+        "form": "mediocrity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that organizations can drift into mediocrity when promotions reward loyalty and not performance, discouraging talented workers from staying.",
+        "form": "mediocrity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators warn that low expectations breed mediocrity, since students who are never challenged rarely discover how far they can go.",
+        "form": "mediocrity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Critics dismissed the streaming series as a study in mediocrity, noting that its plot was predictable and its characters resembled those in dozens of earlier shows.",
+        "form": "mediocrity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Sports analysts warned that the club risked long-term mediocrity by drafting safe role players instead of developing bold, creative attackers.",
+        "form": "mediocrity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "mediocritas (Latin)",
+        "meaning": "a middle state, moderateness"
+      },
+      {
+        "part": "mediocris (Latin)",
+        "meaning": "middling, moderate"
+      },
+      {
+        "part": "medius (Latin)",
+        "meaning": "middle"
+      }
+    ],
+    "context": {
+      "text": "The reviewer called the novel a study in ______: competent sentences, familiar characters, and a plot that never rose above the ordinary or fell far below it.",
+      "options": [
+        "ambition",
+        "chaos",
+        "mediocrity",
+        "cruelty"
+      ],
+      "answer": 2,
+      "why": "Never rising above the ordinary describes being only average."
+    }
+  }
+]
