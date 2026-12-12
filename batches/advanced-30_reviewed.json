@@ -1,0 +1,1044 @@
+[
+  {
+    "id": "insolence",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "rude and disrespectful behavior, especially toward someone in authority",
+        "synonyms": [
+          "impudence",
+          "impertinence",
+          "cheek"
+        ],
+        "antonyms": [
+          "respect",
+          "deference"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Courtiers at Versailles feared that any insolence toward Louis XIV could end a career, since the king demanded absolute obedience from every noble.",
+        "form": "insolence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After the Boston Tea Party, British officials called the colonists' act pure insolence and passed harsh laws that further angered the colonies.",
+        "form": "insolence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Behavioral scientists studying human social hierarchies examine how perceived insolence toward authority can trigger anger, punishment, and changes in group relationships.",
+        "form": "insolence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Neuroscientists note that the adolescent brain's late-developing frontal regions may help explain why teenagers show insolence toward authority, despite knowing the rules.",
+        "form": "insolence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the stable boy's insolence amazes the household, for he answers the master's questions with a smirk and a shrug.",
+        "form": "insolence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the young prince's insolence at the banquet shocks the court, and the old queen orders him from the hall.",
+        "form": "insolence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that what counts as insolence toward elders varies by culture, since challenging a senior's opinion is welcomed in some societies and taboo in others.",
+        "form": "insolence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators find that harsh punishment for minor insolence can damage a student's trust, while calm conversation often resolves the conflict more quickly.",
+        "form": "insolence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "A school board apologized after a video showed a teacher's insolence toward the principal, and the district announced a review of how staff handle disputes.",
+        "form": "insolence",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Lawmakers criticized the minister's insolence toward the committee, noting that he refused to answer questions and mocked the chair during the hearing.",
+        "form": "insolence",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "insolentia (Latin)",
+        "meaning": "unusualness, arrogance"
+      },
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "solere (Latin)",
+        "meaning": "to be accustomed"
+      }
+    ],
+    "context": {
+      "text": "The teacher was shocked by the student's ______, for he laughed at her request and answered every question with a rude joke in front of the class.",
+      "options": [
+        "hesitation",
+        "insolence",
+        "weariness",
+        "kindness"
+      ],
+      "answer": 1,
+      "why": "Laughing at a request and answering with rude jokes shows disrespect toward a teacher."
+    }
+  },
+  {
+    "id": "transgression",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "an act that breaks a law, rule, or moral code",
+        "synonyms": [
+          "violation",
+          "offense",
+          "wrongdoing"
+        ],
+        "antonyms": [
+          "obedience",
+          "compliance"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In 1170, the murder of Thomas Becket was seen across Europe as a grave transgression, and King Henry II later performed public penance at Canterbury.",
+        "form": "transgression",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Roman law punished a transgression by a priestess of Vesta with great severity, for a Vestal who broke her vow of chastity faced burial alive.",
+        "form": "transgression",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Research ethicists define data fabrication as a serious transgression of scientific norms, since it betrays colleagues who rely on honest results.",
+        "form": "transgression",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Marine biologists warn that any transgression into protected whale breeding zones by fishing boats disrupts nursing calves and breaks conservation rules.",
+        "form": "transgression",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the bride conceals a serious transgression, having forged her husband's signature to obtain money from the family estate.",
+        "form": "transgression",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the monk's transgression is small, a stolen apple, yet the abbot treats it as a grave sin and orders a year of silence.",
+        "form": "transgression",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that every society defines transgression differently, so an act seen as harmless in one culture may bring shame or punishment in another.",
+        "form": "transgression",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Criminologists distinguish a minor transgression, such as littering, from a serious crime, noting that communities often respond to the first with warnings and the second with courts.",
+        "form": "transgression",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The league fined the club for a financial transgression, ruling that its owners had broken spending rules by hiding payments to players.",
+        "form": "transgression",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Online platforms now penalize each transgression of their community standards, such as hate speech, with a warning or suspension, and repeated offenders may lose their accounts.",
+        "form": "transgression",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "transgressio (Latin)",
+        "meaning": "a stepping over"
+      },
+      {
+        "part": "trans- (Latin)",
+        "meaning": "across, beyond"
+      },
+      {
+        "part": "gradi (Latin)",
+        "meaning": "to step, to walk"
+      }
+    ],
+    "context": {
+      "text": "The monk accepted his punishment humbly, for he knew that sneaking out of the walls after midnight was a serious ______ of the order's rules.",
+      "options": [
+        "revision",
+        "transgression",
+        "summary",
+        "explanation"
+      ],
+      "answer": 1,
+      "why": "Sneaking out after midnight breaks the order's rules, which makes it a transgression."
+    }
+  },
+  {
+    "id": "immorality",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "behavior that is wrong by accepted standards of right conduct",
+        "synonyms": [
+          "wickedness",
+          "vice",
+          "iniquity"
+        ],
+        "antonyms": [
+          "virtue",
+          "righteousness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Puritan leaders in colonial Massachusetts punished what they called immorality, including adultery and drunkenness, with fines, public shaming, or whipping.",
+        "form": "immorality",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Roman writers such as Juvenal complained of the immorality of the city, blaming wealth and luxury for what they saw as a decline in virtue.",
+        "form": "immorality",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Evolutionary biologists debate whether animals show anything like immorality, since sharing food and punishing cheaters in primates may reflect instinct rather than moral judgment.",
+        "form": "immorality",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Neuroscientists studying judgment find that brain regions linked to emotion become active when people consider acts of immorality, such as cruelty toward the helpless.",
+        "form": "immorality",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the preacher denounces the immorality of the town each Sunday, though his own secret life is far from pure.",
+        "form": "immorality",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old miser's immorality lies not in violence but in the quiet pleasure he takes in his neighbors' ruin.",
+        "form": "immorality",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that charges of immorality often target groups with less power, since dominant groups tend to define which habits count as acceptable.",
+        "form": "immorality",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Anthropologists debate whether immorality can be judged across cultures, or whether each society's customs set their own standard of right and wrong.",
+        "form": "immorality",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Critics accused the company of corporate immorality after it hid safety defects to protect profits, and regulators opened an investigation.",
+        "form": "immorality",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Campaigners described the practice as immorality on a large scale, saying that factories profiting from forced labor ignore basic human decency.",
+        "form": "immorality",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "im- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "moralis (Latin)",
+        "meaning": "relating to manners and conduct"
+      },
+      {
+        "part": "mos, moris (Latin)",
+        "meaning": "custom, manner"
+      }
+    ],
+    "context": {
+      "text": "Reformers of the era condemned the ______ of the court, where bribery, cruelty, and betrayal were openly tolerated by the king and his friends.",
+      "options": [
+        "prosperity",
+        "architecture",
+        "immorality",
+        "diplomacy"
+      ],
+      "answer": 2,
+      "why": "Bribery, cruelty, and betrayal are wrong by accepted standards, so they show immorality."
+    }
+  },
+  {
+    "id": "inquisition",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a harsh, relentless questioning or official investigation",
+        "synonyms": [
+          "interrogation",
+          "grilling",
+          "questioning"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "In 1478, Ferdinand and Isabella set up a royal inquisition that investigated converted Jews suspected of secretly practicing Judaism, and it later targeted other groups.",
+        "form": "inquisition",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Medieval church courts held an inquisition into suspected heresy, summoning witnesses and questioning them in secret, a process that spread across Europe in the thirteenth century.",
+        "form": "inquisition",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Forensic scientists testifying in court may face a hostile inquisition from lawyers, who press them for hours on their methods, their training, and every uncertainty in the results.",
+        "form": "inquisition",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "During the scientific misconduct hearing, the researcher faced an exhausting inquisition about missing laboratory records and unexplained changes to experimental results.",
+        "form": "inquisition",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the detective's inquisition of the servants lasts until midnight, and each answer only deepens the mystery in the house.",
+        "form": "inquisition",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the dreaded inquisition begins at dawn, when the prisoner is led before three silent judges who ask him the same question again and again.",
+        "form": "inquisition",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that a public inquisition on social media can punish people before any facts are known, as crowds demand answers and apologies.",
+        "form": "inquisition",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that a harsh inquisition by parents can make children hide the truth, whereas calm and open questions tend to produce honest answers.",
+        "form": "inquisition",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The senator complained that the hearing had become an inquisition, with committee members shouting questions at the witness and refusing to let him answer.",
+        "form": "inquisition",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Candidates for the job described the interview as an inquisition, noting that the panel interrupted them and asked trick questions for nearly two hours.",
+        "form": "inquisition",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "inquisitio (Latin)",
+        "meaning": "a searching into"
+      },
+      {
+        "part": "in- (Latin)",
+        "meaning": "into"
+      },
+      {
+        "part": "quaerere (Latin)",
+        "meaning": "to seek, to ask"
+      }
+    ],
+    "context": {
+      "text": "The suspect endured a long ______ by the police, who asked the same questions for hours and refused to let him rest or speak to a lawyer.",
+      "options": [
+        "consultation",
+        "rehearsal",
+        "mediation",
+        "inquisition"
+      ],
+      "answer": 3,
+      "why": "Hours of repeated, harsh questioning is an inquisition."
+    }
+  },
+  {
+    "id": "inactivity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a state of doing nothing or lacking movement",
+        "synonyms": [
+          "idleness",
+          "inertia",
+          "sluggishness"
+        ],
+        "antonyms": [
+          "activity",
+          "exertion"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "During the Irish famine, critics condemned government inactivity in addressing widespread starvation, arguing that the relief measures were too limited to prevent mass suffering.",
+        "form": "inactivity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The relative inactivity of Allied ground forces on the Western Front during the Phoney War allowed Germany additional time to prepare its offensive.",
+        "form": "inactivity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physicians warn that prolonged inactivity weakens muscles and bones, which is why astronauts exercise for hours each day during long stays in space.",
+        "form": "inactivity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists note that some animals survive harsh winters through long inactivity, as bears and ground squirrels slow their heart rates and live on stored fat.",
+        "form": "inactivity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the invalid's inactivity is broken only by the arrival of a stranger, who drags him from his chair and into the garden.",
+        "form": "inactivity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the sleepy village's inactivity ends when a circus arrives, and for one week the streets fill with noise and color.",
+        "form": "inactivity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists link long inactivity among unemployed workers to loneliness, since the loss of a daily routine can weaken ties to friends and neighbors.",
+        "form": "inactivity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Public-health researchers find that inactivity is more common in neighborhoods without parks or safe sidewalks, which makes exercise harder for children and the elderly.",
+        "form": "inactivity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Health officials concerned about physical inactivity among teenagers have encouraged schools to incorporate regular movement into both classroom lessons and daily routines.",
+        "form": "inactivity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Investors criticized the board's inactivity during the crisis, noting that no emergency meeting was called while the company's share price fell for three weeks.",
+        "form": "inactivity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "activus (Late Latin)",
+        "meaning": "active"
+      },
+      {
+        "part": "agere (Latin)",
+        "meaning": "to do, to drive"
+      }
+    ],
+    "context": {
+      "text": "After weeks of ______ in bed with a broken leg, the athlete found that his muscles had grown weak and his stamina had nearly vanished.",
+      "options": [
+        "inactivity",
+        "excitement",
+        "travel",
+        "competition"
+      ],
+      "answer": 0,
+      "why": "Lying in bed for weeks means doing nothing, which weakens the muscles."
+    }
+  },
+  {
+    "id": "remuneration",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "payment given for work or services",
+        "synonyms": [
+          "pay",
+          "compensation",
+          "wages"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "In 1914, Henry Ford raised factory pay to five dollars a day, a remuneration far above the usual rate that drew crowds of job seekers to Detroit.",
+        "form": "remuneration",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Medieval guild rules set the remuneration of apprentices, who usually received food and lodging instead of wages while they learned a craft from their masters.",
+        "form": "remuneration",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Laboratory technicians responsible for monitoring experimental samples receive remuneration reflecting their specialized training, irregular working hours, and responsibility for accurate measurements.",
+        "form": "remuneration",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Participants in clinical trials may receive remuneration for their time and inconvenience, but excessive payments can raise ethical concerns about voluntary consent.",
+        "form": "remuneration",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the poet accepts a meager remuneration for his verses, yet he refuses to write the flattering lines that the patron demands.",
+        "form": "remuneration",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the village scribe asks for a modest remuneration, a loaf of bread and a jug of wine, for each letter he writes.",
+        "form": "remuneration",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Economists note that remuneration includes bonuses, health insurance, and other benefits, not only the wages that appear in each month's paycheck.",
+        "form": "remuneration",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists find that the remuneration of caring jobs, such as nursing and child care, is often lower than that of fields requiring similar training.",
+        "form": "remuneration",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Shareholders voted against the chief executive's remuneration package, calling it excessive given that the company's profits had fallen for three years in a row.",
+        "form": "remuneration",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Unions argued that delivery drivers deserved fair remuneration, pointing to long hours, rising fuel costs, and pay that failed to keep up with inflation.",
+        "form": "remuneration",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "remuneratio (Latin)",
+        "meaning": "a repaying"
+      },
+      {
+        "part": "re- (Latin)",
+        "meaning": "back, again"
+      },
+      {
+        "part": "munus, muneris (Latin)",
+        "meaning": "gift, duty"
+      }
+    ],
+    "context": {
+      "text": "The volunteers received no ______ for their work, though the charity thanked them with a dinner and a certificate at the end of the year.",
+      "options": [
+        "recognition",
+        "gratitude",
+        "remuneration",
+        "supervision"
+      ],
+      "answer": 2,
+      "why": "Receiving no payment for work, only thanks, describes unpaid volunteering."
+    }
+  },
+  {
+    "id": "forfeiture",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the loss of something as a penalty for a wrong",
+        "synonyms": [
+          "confiscation",
+          "surrender",
+          "penalty"
+        ],
+        "antonyms": [
+          "retention"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "After the failed rebellion of 1745, many Scottish clans faced the forfeiture of their lands, which the crown seized and gave to loyal supporters.",
+        "form": "forfeiture",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Medieval law allowed the forfeiture of a traitor's property to the king, which left the family of a condemned noble without lands, income, or title.",
+        "form": "forfeiture",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Ecologists warn that the forfeiture of a logging permit is a strict penalty for timber companies that illegally clear protected old-growth forest.",
+        "form": "forfeiture",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Researchers who falsify data face the forfeiture of their grants, since funding agencies can demand repayment and ban the scientists from future awards.",
+        "form": "forfeiture",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the gambler's forfeiture of the family estate follows a single reckless bet, and he watches the lawyers seal the doors.",
+        "form": "forfeiture",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the contract demands the forfeiture of the merchant's ship if he fails to repay the debt before the harvest festival.",
+        "form": "forfeiture",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Legal historians note that the forfeiture of citizenship was sometimes used as a severe penalty for treason, stripping exiles of their legal rights.",
+        "form": "forfeiture",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Legal scholars debate civil asset forfeiture, in which police can seize property linked to a crime, sometimes before the owner has been convicted.",
+        "form": "forfeiture",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The court ordered the forfeiture of the fraudster's yacht and homes, and the proceeds were used to repay the investors he had deceived.",
+        "form": "forfeiture",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Organizers announced the forfeiture of the club's prize money after its players walked off the field and refused to finish the championship match.",
+        "form": "forfeiture",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "forfaiture (Old French)",
+        "meaning": "crime, penalty"
+      },
+      {
+        "part": "forfaire (Old French)",
+        "meaning": "to commit a crime, to transgress"
+      },
+      {
+        "part": "fors (Old French)",
+        "meaning": "outside, beyond"
+      }
+    ],
+    "context": {
+      "text": "Under the competition rules, submitting falsified documents resulted in the ______ of the winner's prize, regardless of how well he had performed in the final round.",
+      "options": [
+        "refund",
+        "forfeiture",
+        "inspection",
+        "renewal"
+      ],
+      "answer": 1,
+      "why": "Losing a prize as a penalty for cheating is forfeiture."
+    }
+  },
+  {
+    "id": "elevation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "height above sea level, the act of raising something, or advancement in rank or status",
+        "synonyms": [
+          "height",
+          "altitude",
+          "rise"
+        ],
+        "antonyms": [
+          "depression",
+          "descent"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The elevation of Charlemagne to emperor on Christmas Day in 800, performed by Pope Leo III in Rome, revived the idea of a Western empire.",
+        "form": "elevation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Inca engineers built terraces and roads at great elevation in the Andes, and the empire's capital of Cusco sat more than three thousand meters above sea level.",
+        "form": "elevation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Meteorologists note that temperature falls with elevation, dropping roughly six degrees Celsius for every thousand meters climbed, which explains snow on tropical mountaintops.",
+        "form": "elevation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Doctors advise patients heading to high elevation to rise slowly, since thin air can cause headaches and nausea until the body adapts over several days.",
+        "form": "elevation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the shy clerk's sudden elevation to the post of governor astonishes his old friends, who remember him sharpening pencils.",
+        "form": "elevation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the hermit's cabin stands at such elevation that clouds drift through the pines and the village below is hidden for weeks.",
+        "form": "elevation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists describe the elevation of a worker to management as upward mobility, though promotions often depend on connections as much as skill.",
+        "form": "elevation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators argue that the elevation of teachers' pay and status could attract more talented graduates to the classroom and keep them there longer.",
+        "form": "elevation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The mayor announced that the city's new reservoir would be built at higher elevation, away from flood zones, as storms grow stronger each year.",
+        "form": "elevation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The senator's elevation to the party leadership was greeted with applause by colleagues, though critics doubted that he could unite the divided caucus.",
+        "form": "elevation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "elevatio (Latin)",
+        "meaning": "a lifting up"
+      },
+      {
+        "part": "e- (Latin, from ex-)",
+        "meaning": "out, up"
+      },
+      {
+        "part": "levare (Latin)",
+        "meaning": "to raise, to lighten"
+      }
+    ],
+    "context": {
+      "text": "The small mountain town sits at an ______ of nearly three thousand meters above the sea, so visitors from the coast often feel breathless and dizzy on their first morning there.",
+      "options": [
+        "inclination",
+        "observation",
+        "organization",
+        "elevation"
+      ],
+      "answer": 3,
+      "why": "Three thousand meters above the sea describes the height of the town."
+    }
+  },
+  {
+    "id": "sensation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a physical feeling, or a widespread reaction of excited interest",
+        "synonyms": [
+          "feeling",
+          "perception",
+          "stir"
+        ],
+        "antonyms": [
+          "numbness",
+          "indifference"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Charles Lindbergh became an international sensation in 1927 after completing the first solo nonstop flight across the Atlantic Ocean.",
+        "form": "sensation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Newspapers of the 1890s competed to print each new sensation, and the rivalry between Pulitzer and Hearst fed an era of loud headlines.",
+        "form": "sensation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Neurologists explain that a sensation of pain begins when nerve endings send signals through the spinal cord to the brain, which then interprets them.",
+        "form": "sensation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Physiologists explain that the sensation of warmth arises when specialized receptors in the skin respond to temperatures within particular ranges.",
+        "form": "sensation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine feels a strange sensation of cold on her neck as she climbs the stairs of the empty manor.",
+        "form": "sensation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the young poet's first book causes a sensation in the capital, and strangers recite his lines in the streets.",
+        "form": "sensation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that a media sensation can make a minor event seem enormous, as repeated coverage draws public attention and shapes what people discuss.",
+        "form": "sensation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that people describe the same sensation, such as the taste of coffee, in very different words depending on culture and personal memory.",
+        "form": "sensation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The young singer became an internet sensation overnight after a short video of her performance was shared millions of times across social media.",
+        "form": "sensation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Passengers reported a strange sensation of vibration in the cabin before the pilot calmed them and announced that the plane would land safely.",
+        "form": "sensation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "sensatio (Late Latin)",
+        "meaning": "perception"
+      },
+      {
+        "part": "sentire (Latin)",
+        "meaning": "to feel"
+      },
+      {
+        "part": "sensus (Latin)",
+        "meaning": "feeling, sense"
+      }
+    ],
+    "context": {
+      "text": "After sitting cross-legged on the floor for hours, he felt a tingling ______ in his feet as the pressure on the compressed nerves eased, and he could hardly stand.",
+      "options": [
+        "sensation",
+        "decision",
+        "tradition",
+        "argument"
+      ],
+      "answer": 0,
+      "why": "A tingling in the legs is a physical feeling, which is a sensation."
+    }
+  },
+  {
+    "id": "displacement",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the forced removal of people or things from their usual place",
+        "synonyms": [
+          "relocation",
+          "dislocation",
+          "uprooting"
+        ],
+        "antonyms": [
+          "placement"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The Partition of India in 1947 caused one of the largest displacement events in history, as millions of Hindus, Muslims, and Sikhs crossed new borders.",
+        "form": "displacement",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Trail of Tears in the 1830s was marked by the forced displacement of Cherokee and other Native nations from their homelands in the southeastern United States.",
+        "form": "displacement",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Civil engineers warn that the displacement of coastal boulders by massive storm waves can undermine seawalls and flood low-lying harbor roads.",
+        "form": "displacement",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Ecologists note that the displacement of native birds from their nesting grounds by invasive species can sharply reduce local populations within a few years.",
+        "form": "displacement",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the family's displacement from their farm leaves the children lost in a crowded city, longing for the fields they once knew.",
+        "form": "displacement",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old woman's displacement from her village is told through a single trunk, which holds everything she could carry.",
+        "form": "displacement",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that displacement caused by rising rents can break up neighborhoods, as long-time residents are forced to move far from friends and schools.",
+        "form": "displacement",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Anthropologists studying refugee camps find that displacement disrupts family roles, since parents lose work and children lose schools and familiar routines.",
+        "form": "displacement",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The United Nations reported that conflict and floods have driven record displacement worldwide, leaving tens of millions of people without a permanent home.",
+        "form": "displacement",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Officials warned that the dam project would cause displacement of thousands of villagers, and the government promised new homes and land.",
+        "form": "displacement",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "desplacier (Old French)",
+        "meaning": "to remove from a place"
+      },
+      {
+        "part": "des- (Old French)",
+        "meaning": "away, apart"
+      },
+      {
+        "part": "platea (Latin)",
+        "meaning": "broad street, open space"
+      }
+    ],
+    "context": {
+      "text": "The flood caused the ______ of thousands of families, who left their homes and took shelter in schools and temporary camps.",
+      "options": [
+        "recovery",
+        "inspection",
+        "displacement",
+        "election"
+      ],
+      "answer": 2,
+      "why": "Families forced to leave their homes and live in camps experience displacement."
+    }
+  }
+]
