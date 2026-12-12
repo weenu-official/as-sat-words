@@ -1,0 +1,1049 @@
+[
+  {
+    "id": "clerical",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "relating to routine office work such as filing and record keeping",
+        "synonyms": [
+          "administrative",
+          "secretarial",
+          "office"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "In nineteenth-century London, thousands of men took clerical jobs in banks and shipping firms, copying letters by hand and recording accounts in thick ledgers.",
+        "form": "clerical",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After the Civil War, the expanding federal government hired many women for clerical posts in Washington, where they copied records and handled correspondence.",
+        "form": "clerical",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Computer scientists note that early punch-card systems replaced much clerical labor, since machines could sort and count records faster than rows of office workers.",
+        "form": "clerical",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Astronomers at nineteenth-century observatories relied on clerical assistants to copy telescope measurements into bound ledgers for later catalog analysis.",
+        "form": "clerical",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the shy narrator spends his days at a clerical desk, copying figures into a book and dreaming of a life at sea.",
+        "form": "clerical",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, a clerical error sends the heroine's letter to the wrong address, and the misunderstanding changes the course of two families' lives.",
+        "form": "clerical",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that clerical work has long been shaped by gender, since employers in many countries came to treat typing and filing as women's jobs.",
+        "form": "clerical",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Labor researchers note that clerical tasks such as data entry and scheduling are among those most easily handled by automated software.",
+        "form": "clerical",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The hospital blamed a clerical mistake for the wrong appointment date, and administrators promised to double-check every record before sending reminders.",
+        "form": "clerical",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Public agencies are retraining clerical employees to handle digital records and automated filing systems as traditional paperwork becomes less common.",
+        "form": "clerical",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "clericus (Late Latin)",
+        "meaning": "priest, scholar, one who could write"
+      },
+      {
+        "part": "klerikos (Greek)",
+        "meaning": "belonging to the clergy"
+      },
+      {
+        "part": "-al (Latin suffix)",
+        "meaning": "relating to"
+      }
+    ],
+    "context": {
+      "text": "The payment was late because of a ______ error in the accounting office, where a worker had typed the wrong number into a long list of records.",
+      "options": [
+        "clerical",
+        "deliberate",
+        "structural",
+        "mechanical"
+      ],
+      "answer": 0,
+      "why": "A typing mistake in an office record is a routine office-work error."
+    }
+  },
+  {
+    "id": "obnoxious",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "extremely unpleasant, offensive, or objectionable",
+        "synonyms": [
+          "offensive",
+          "repulsive",
+          "insufferable"
+        ],
+        "antonyms": [
+          "charming",
+          "agreeable"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman writers described the emperor Caligula as an obnoxious ruler who insulted senators in public and demanded that they treat him as a god.",
+        "form": "obnoxious",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Visitors to eighteenth-century coffeehouses sometimes complained about obnoxious patrons who shouted over the conversation and spilled drinks on the newspapers.",
+        "form": "obnoxious",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Biologists note that urban gulls can seem obnoxious to beachgoers, since the aggressive birds swoop down and steal food from startled people.",
+        "form": "obnoxious",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Chemists note that hydrogen sulfide has an obnoxious odor of rotten eggs at low levels, though prolonged exposure can dull the sense of smell.",
+        "form": "obnoxious",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the obnoxious cousin boasts loudly at dinner, interrupts every guest, and mocks the servants, until the host finally asks him to leave.",
+        "form": "obnoxious",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the obnoxious neighbor plays loud music at night and laughs at the heroine's complaints, and she begins to plot her revenge.",
+        "form": "obnoxious",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that obnoxious behavior in public spaces, such as loud phone calls on trains, often leads strangers to avoid one another and withdraw into their own worlds.",
+        "form": "obnoxious",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists note that people are more likely to act in an obnoxious way online when they feel anonymous and expect no consequences for their words.",
+        "form": "obnoxious",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Airline staff said the obnoxious passenger shouted at the crew and kicked the seat ahead of him, and he was removed from the flight before departure.",
+        "form": "obnoxious",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The senator apologized for his obnoxious remarks at the town meeting, saying that he had lost his temper after hours of heated questions.",
+        "form": "obnoxious",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "obnoxius (Latin)",
+        "meaning": "exposed to harm, submissive"
+      },
+      {
+        "part": "ob- (Latin)",
+        "meaning": "toward, against"
+      },
+      {
+        "part": "noxa (Latin)",
+        "meaning": "harm, injury"
+      }
+    ],
+    "context": {
+      "text": "Everyone at the table grew tired of his ______ jokes, which mocked the waiter, insulted the cook, and made the guests wish they had stayed home.",
+      "options": [
+        "solemn",
+        "obnoxious",
+        "verbose",
+        "modest"
+      ],
+      "answer": 1,
+      "why": "Jokes that mock and insult people are rude and offensive."
+    }
+  },
+  {
+    "id": "customary",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "established by long practice, or usual in a given setting",
+        "synonyms": [
+          "traditional",
+          "habitual",
+          "conventional"
+        ],
+        "antonyms": [
+          "unusual",
+          "unconventional"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In medieval Europe, it was customary for a young man to serve as a squire before he could be named a knight, learning to ride, fight, and follow the code of honor.",
+        "form": "customary",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In ancient Greece, it was customary for athletes to compete without clothing at the Olympic Games, a practice that startled foreign visitors.",
+        "form": "customary",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Although some comets now bear the names of survey programs, it is customary to name a comet after its discoverers, a convention followed for centuries.",
+        "form": "customary",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Chemists follow the customary practice of recording every experiment in a bound notebook, so that others can check the steps and repeat the results.",
+        "form": "customary",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, it is customary for the village to gather at the well on the first day of spring, and the heroine breaks the tradition by staying home.",
+        "form": "customary",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the king rises at dawn and offers his customary greeting to the guards, a ritual that has remained unchanged for forty years.",
+        "form": "customary",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Anthropologists find that it is customary in many cultures to offer a guest food on arrival, a practice that shows respect and builds trust.",
+        "form": "customary",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists note that gift exchange at weddings is customary in many societies, and the expected amounts often differ by region and by family.",
+        "form": "customary",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The president delivered the customary speech to the nation on the evening before the holiday, thanking citizens for their work through a difficult year.",
+        "form": "customary",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Tourists in the region are advised that it is customary to remove shoes before entering a home, and that guests usually bring a small gift for the host.",
+        "form": "customary",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "consuetudo (Latin)",
+        "meaning": "habit, usage"
+      },
+      {
+        "part": "consuescere (Latin)",
+        "meaning": "to become accustomed"
+      },
+      {
+        "part": "-ary (Latin suffix)",
+        "meaning": "relating to"
+      }
+    ],
+    "context": {
+      "text": "At the festival, it is ______ for the oldest villager to light the first lantern, a ritual that families have repeated each year for generations.",
+      "options": [
+        "accidental",
+        "improvised",
+        "temporary",
+        "customary"
+      ],
+      "answer": 3,
+      "why": "A ritual repeated each year for generations is established by long practice."
+    }
+  },
+  {
+    "id": "insignificant",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "too small or unimportant to matter",
+        "synonyms": [
+          "trivial",
+          "negligible",
+          "minor"
+        ],
+        "antonyms": [
+          "crucial",
+          "momentous"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "What initially seemed an insignificant religious movement in Roman Judea eventually became the official faith of the Roman Empire.",
+        "form": "insignificant",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "European diplomats who dismissed Balkan disputes as insignificant underestimated the tensions that helped bring about the First World War.",
+        "form": "insignificant",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Astronomers note that Earth is an insignificant speck compared with the galaxy, which holds hundreds of billions of stars.",
+        "form": "insignificant",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Researchers call a result statistically insignificant when it fails to meet a chosen threshold, meaning the data do not clearly rule out chance.",
+        "form": "insignificant",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the orphan feels insignificant among the grand guests at the ball, and he hides near the curtains hoping that no one will speak to him.",
+        "form": "insignificant",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the king ignores the insignificant servant who carries his message, though the boy's quick thinking later saves the kingdom.",
+        "form": "insignificant",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that workers who feel insignificant in large firms are more likely to leave, since they doubt that anyone notices their efforts.",
+        "form": "insignificant",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists note that an insignificant tariff change rarely alters trade flows, whereas steep duties can quickly reshape global supply chains.",
+        "form": "insignificant",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The company dismissed the report as insignificant, but regulators later found that the small errors it listed pointed to a larger problem.",
+        "form": "insignificant",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Many voters called the early poll insignificant, since the election was still months away and few people had made up their minds.",
+        "form": "insignificant",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "significare (Latin)",
+        "meaning": "to make a sign, to mean"
+      },
+      {
+        "part": "signum (Latin)",
+        "meaning": "sign, mark"
+      }
+    ],
+    "context": {
+      "text": "The crack in the paint seemed ______ at first, so the owner ignored it, though months later it revealed a serious leak behind the wall.",
+      "options": [
+        "dramatic",
+        "accidental",
+        "insignificant",
+        "decorative"
+      ],
+      "answer": 2,
+      "why": "Ignoring the crack shows it seemed too small to matter."
+    }
+  },
+  {
+    "id": "simultaneous",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "happening or done at exactly the same time",
+        "synonyms": [
+          "concurrent",
+          "coincident",
+          "synchronous"
+        ],
+        "antonyms": [
+          "consecutive",
+          "successive"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "During the First World War, commanders sometimes planned simultaneous attacks along different sections of the front, hoping to stop the enemy from moving reserves to a single point.",
+        "form": "simultaneous",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In 1969, simultaneous broadcasts carried the Moon landing to hundreds of millions of viewers, who watched the first steps almost as they happened.",
+        "form": "simultaneous",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physicists note that two events can seem simultaneous to one observer but not to another, a result of Einstein's theory of relativity.",
+        "form": "simultaneous",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Neuroscientists find that the brain handles simultaneous sounds by separating them into streams, which helps a listener follow one voice in a noisy room.",
+        "form": "simultaneous",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the two sisters make a simultaneous decision to leave the house, and each believes that the other has not noticed her plan.",
+        "form": "simultaneous",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the knights give a simultaneous shout as the drawbridge falls, and the sound echoes across the valley.",
+        "form": "simultaneous",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that simultaneous demands from family and work can leave parents exhausted, especially when neither employer nor household offers flexibility.",
+        "form": "simultaneous",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Developmental psychologists study how children respond to simultaneous instructions from different adults, especially when the instructions compete for their attention.",
+        "form": "simultaneous",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Officials reported simultaneous explosions at two power stations, and engineers worked through the night to restore electricity to the nearby towns.",
+        "form": "simultaneous",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Streaming companies prepared for the simultaneous release of the series in dozens of countries, expecting heavy traffic on the opening night.",
+        "form": "simultaneous",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "simul (Latin)",
+        "meaning": "at the same time"
+      },
+      {
+        "part": "simultaneus (Medieval Latin)",
+        "meaning": "occurring together"
+      },
+      {
+        "part": "-ous (Latin suffix)",
+        "meaning": "full of, having"
+      }
+    ],
+    "context": {
+      "text": "The two fireworks launched at the same instant, and the ______ bursts lit the harbor in a double flash of red and gold.",
+      "options": [
+        "simultaneous",
+        "isolated",
+        "muffled",
+        "fading"
+      ],
+      "answer": 0,
+      "why": "Fireworks launched at the same instant burst at exactly the same time."
+    }
+  },
+  {
+    "id": "evaporate",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to change from liquid into vapor, or to fade away completely",
+        "synonyms": [
+          "vaporize",
+          "dry up",
+          "vanish"
+        ],
+        "antonyms": [
+          "condense",
+          "liquefy"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Salt makers in ancient China let seawater evaporate in shallow pans under the sun, leaving behind crystals that could be gathered and sold.",
+        "form": "evaporate",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During the Dust Bowl of the 1930s, many ponds evaporated in the long drought, and farmers watched their livestock weaken as the water vanished.",
+        "form": "evaporated",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physicists explain that a liquid begins to evaporate when its fastest molecules escape from the surface, which is why a puddle dries even on a cool day.",
+        "form": "evaporate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Meteorologists note that water evaporates from oceans and lakes, rises as vapor, and eventually condenses into clouds that return it as rain.",
+        "form": "evaporates",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine's anger evaporates when she sees her brother at the door, and she forgets the hard words she had planned to say.",
+        "form": "evaporates",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the morning mist evaporates under the rising sun, revealing the ruined castle that the travelers had searched for all night.",
+        "form": "evaporates",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that public support for a new policy can evaporate quickly when its costs become visible to ordinary households.",
+        "form": "evaporate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists warn that gains from a temporary tax cut may evaporate if prices rise, leaving families no better off than before.",
+        "form": "evaporate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Residents feared that the lake would evaporate completely during the heat wave, since the water level had already dropped by several meters.",
+        "form": "evaporate",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Investors watched customer demand evaporate within weeks after a recall revealed defects in the battery packs sold across several regional markets.",
+        "form": "evaporate",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "evaporare (Latin)",
+        "meaning": "to disperse in vapor"
+      },
+      {
+        "part": "e- (Latin)",
+        "meaning": "out, away"
+      },
+      {
+        "part": "vapor (Latin)",
+        "meaning": "steam, vapor"
+      }
+    ],
+    "context": {
+      "text": "After the rain stopped, the hot sun made the puddles ______ within an hour, leaving only dry, cracked mud on the road.",
+      "options": [
+        "overflow",
+        "stagnate",
+        "evaporate",
+        "deepen"
+      ],
+      "answer": 2,
+      "why": "Hot sun changes the water in puddles into vapor, leaving dry mud."
+    }
+  },
+  {
+    "id": "inaudible",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "impossible to hear because of low volume or other conditions",
+        "synonyms": [
+          "unheard",
+          "imperceptible",
+          "muffled"
+        ],
+        "antonyms": [
+          "audible",
+          "perceptible"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Early sound recordings of the nineteenth century were often so poor that parts of the speech are inaudible, and scholars rely on written transcripts to fill the gaps.",
+        "form": "inaudible",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "At the Nuremberg trials, interpreters worked with headphones so that no one in the courtroom was left straining to hear words that would otherwise be inaudible.",
+        "form": "inaudible",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Acousticians explain that sounds above about twenty thousand hertz are inaudible to humans, though some animals, such as dogs and bats, hear them well.",
+        "form": "inaudible",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Zoologists note that elephants communicate with low rumbles that are inaudible to people, and the signals can travel for kilometers across open grassland.",
+        "form": "inaudible",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the dying sailor whispers a few inaudible words, and the heroine spends the rest of the book trying to guess what he said.",
+        "form": "inaudible",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the princess murmurs an inaudible prayer in the dark chapel, hoping that no guard will hear her plans for escape.",
+        "form": "inaudible",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that the concerns of marginal groups can remain inaudible in public debate, since the loudest voices tend to belong to those with more power.",
+        "form": "inaudible",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Teachers report that some students speak in an inaudible whisper in class, often out of fear of being laughed at by their classmates.",
+        "form": "inaudible",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The speech was nearly inaudible at the back of the hall because the microphone failed, and organizers apologized to the audience for the poor sound.",
+        "form": "inaudible",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Airline passengers complained that the pilot's announcement was inaudible over the engine noise, and the crew had to repeat it in person.",
+        "form": "inaudible",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "audibilis (Late Latin)",
+        "meaning": "that can be heard"
+      },
+      {
+        "part": "audire (Latin)",
+        "meaning": "to hear"
+      }
+    ],
+    "context": {
+      "text": "The speaker's voice was ______ over the roar of the crowd, so the people in the back rows could only guess at what he was saying.",
+      "options": [
+        "monotonous",
+        "inaudible",
+        "familiar",
+        "urgent"
+      ],
+      "answer": 1,
+      "why": "A voice drowned by a roaring crowd cannot be heard."
+    }
+  },
+  {
+    "id": "supplementary",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "added to something to complete or improve it",
+        "synonyms": [
+          "additional",
+          "extra",
+          "auxiliary"
+        ],
+        "antonyms": [
+          "primary",
+          "main"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "After the Great Depression, the government passed supplementary budgets to fund new public works, adding to the money already approved by Congress.",
+        "form": "supplementary",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During the Second World War, Britain relied on supplementary food shipments carried by overseas convoys to feed civilians when domestic harvests fell short.",
+        "form": "supplementary",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Chemists often use a supplementary test to confirm a result, since a second method can reveal errors that the first one missed.",
+        "form": "supplementary",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists note that supplementary lighting can help greenhouse plants grow during the short days of winter, when natural sunlight is too weak.",
+        "form": "supplementary",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the narrator adds a supplementary chapter at the end of her diary, describing events that took place after she thought the story was over.",
+        "form": "supplementary",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old tailor sews supplementary pockets into the traveler's coat, since the long road will require more space for food and tools.",
+        "form": "supplementary",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Educators find that supplementary classes after school help struggling students catch up, especially when teachers coordinate the lessons with the main curriculum.",
+        "form": "supplementary",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists note that supplementary income from a second job can help families cope with rising prices, though it may leave less time for rest.",
+        "form": "supplementary",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The city council approved a supplementary grant for the library, adding to its yearly budget so that it could stay open longer on weekends.",
+        "form": "supplementary",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The airline offers supplementary insurance for travelers, covering lost bags and canceled flights beyond the protection included in the ticket price.",
+        "form": "supplementary",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "supplementum (Latin)",
+        "meaning": "something added to fill up"
+      },
+      {
+        "part": "supplere (Latin)",
+        "meaning": "to fill up, to make complete"
+      },
+      {
+        "part": "-ary (Latin suffix)",
+        "meaning": "relating to"
+      }
+    ],
+    "context": {
+      "text": "The teacher handed out ______ reading, such as short articles and extra exercises, to students who wanted to go beyond the main textbook.",
+      "options": [
+        "abridged",
+        "mandatory",
+        "preliminary",
+        "supplementary"
+      ],
+      "answer": 3,
+      "why": "Extra articles and exercises are added to the main textbook."
+    }
+  },
+  {
+    "id": "indecent",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "offensive to accepted standards of modesty or good taste",
+        "synonyms": [
+          "improper",
+          "vulgar",
+          "obscene"
+        ],
+        "antonyms": [
+          "decent",
+          "proper"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Victorian authorities banned several novels as indecent, and publishers sometimes cut passages or changed titles to avoid trials and fines.",
+        "form": "indecent",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In 1920s Boston, officials often banned plays they judged indecent, and theater owners sometimes cut scenes to avoid losing their licenses.",
+        "form": "indecent",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Medical educators note that detailed anatomical illustrations are sometimes called indecent, though they are essential for teaching how the human body works.",
+        "form": "indecent",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Early pamphlets on human reproduction were condemned as indecent by some nineteenth-century critics, even though they presented basic biology.",
+        "form": "indecent",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the aunt calls the dancers' costumes indecent and refuses to let her nieces attend the festival, to the girls' bitter disappointment.",
+        "form": "indecent",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the vicar condemns the traveling players' jokes as indecent, and he urges the villagers to stay away from the show.",
+        "form": "indecent",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that ideas of what is indecent shift between generations, so clothing once considered shocking may later seem ordinary.",
+        "form": "indecent",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Legal scholars note that laws against indecent behavior in public vary widely between countries, and courts often disagree on what the term covers.",
+        "form": "indecent",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The festival organizers removed the poster after viewers complained that it was indecent, and the artist replaced it with a milder design.",
+        "form": "indecent",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The network apologized for an indecent joke aired during a live broadcast, and it promised to introduce a short delay to catch such remarks.",
+        "form": "indecent",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "decens (Latin)",
+        "meaning": "fitting, proper"
+      },
+      {
+        "part": "decere (Latin)",
+        "meaning": "to be fitting"
+      }
+    ],
+    "context": {
+      "text": "The manager asked the customer to leave after he shouted an ______ remark at the waitress, shocking everyone in the quiet dining room.",
+      "options": [
+        "indecent",
+        "earnest",
+        "ambiguous",
+        "insincere"
+      ],
+      "answer": 0,
+      "why": "A shocking remark shouted at a waitress offends accepted standards of manners."
+    }
+  },
+  {
+    "id": "designate",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to officially choose or name someone or something for a purpose",
+        "synonyms": [
+          "appoint",
+          "assign",
+          "select"
+        ],
+        "antonyms": [
+          "exclude",
+          "disqualify"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In 1790, Congress agreed to designate a site along the Potomac River as the permanent capital, which later became Washington, D.C.",
+        "form": "designate",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Roman emperors would designate an heir, often a trusted general or relative, to ensure that the throne passed smoothly after their death.",
+        "form": "designate",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Astronomers voted in 2006 to designate Pluto a dwarf planet, after discovering several similar objects in the outer solar system.",
+        "form": "designate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists designate a newly found species with a two-part Latin name, a system created by Carl Linnaeus in the eighteenth century.",
+        "form": "designate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the dying duke designates his youngest daughter as the keeper of the estate, to the shock of her scheming older brothers.",
+        "form": "designates",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old queen designates a single oak tree as the meeting place, and every messenger must arrive there at dawn.",
+        "form": "designates",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that families often designate one member as the household record-keeper, who tracks bills, appointments, and important papers.",
+        "form": "designate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Legal scholars explain that governments can designate certain areas as protected, limiting construction and mining to preserve the land.",
+        "form": "designate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The mayor will designate a day of remembrance each year, and local schools will hold ceremonies for students and their families.",
+        "form": "designate",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The federal agency designated the river valley as a national wildlife refuge, a decision that campers and conservation groups welcomed warmly.",
+        "form": "designated",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "designare (Latin)",
+        "meaning": "to mark out, to point out"
+      },
+      {
+        "part": "de- (Latin)",
+        "meaning": "out, completely"
+      },
+      {
+        "part": "signare (Latin)",
+        "meaning": "to mark"
+      }
+    ],
+    "context": {
+      "text": "The committee will ______ a spokesperson to speak for the group, choosing someone who can explain the plan clearly to reporters.",
+      "options": [
+        "consult",
+        "replace",
+        "designate",
+        "overrule"
+      ],
+      "answer": 2,
+      "why": "A committee officially chooses a person to speak for it."
+    }
+  }
+]
