@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "despise",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to feel strong dislike and disrespect for someone or something",
+        "synonyms": [
+          "loathe",
+          "scorn",
+          "detest"
+        ],
+        "antonyms": [
+          "admire",
+          "respect"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Some Roman patricians despised the plebeians in the early Republic, a contempt that fed protests until the plebeians won their own officials, called tribunes, to defend them.",
+        "form": "despised",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Colonists in 1770 despised the Townshend duties on imported goods such as tea and glass, and many joined boycotts to pressure Parliament into repealing most of them.",
+        "form": "despised",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Many people despise bitter flavors, a reaction that may have helped animals avoid plants with harmful compounds, since bitterness can signal that something is toxic.",
+        "form": "despise",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Cats are often said to despise water, yet some breeds, such as the Turkish Van, are known to swim willingly, so the habit is not universal among them.",
+        "form": "despise",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In Jane Austen's Pride and Prejudice, Elizabeth Bennet at first despises Mr. Darcy because of his cold manner, a judgment she later learns to revise.",
+        "form": "despises",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the fairy tale, the cruel stepmother despised Cinderella for her kindness, forcing her to scrub floors while her own daughters prepared for the royal ball.",
+        "form": "despised",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Research on intergroup contact suggests that people sometimes despise outsiders they know little about, and that friendly contact under fair conditions can reduce such hostility.",
+        "form": "despise",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Social scientists caution that a person bullied for a harmless trait, such as a stutter, may come to despise that part of himself or herself.",
+        "form": "despise",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Many voters say they despise negative advertising, yet campaign strategists keep running attack ads because they believe the messages stay in people's minds.",
+        "form": "despise",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Online reviewers often despise hidden fees, complaining that a low advertised price turns out to be much higher once extra charges appear at checkout.",
+        "form": "despise",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "despicere (Latin)",
+        "meaning": "to look down on"
+      },
+      {
+        "part": "de- (Latin)",
+        "meaning": "down"
+      },
+      {
+        "part": "specere (Latin)",
+        "meaning": "to look"
+      }
+    ],
+    "context": {
+      "text": "The coach praised every player who tried hard in a loss, yet he openly ______ careless play, and anyone who skipped drills or joked during practice soon found a seat on the bench.",
+      "options": [
+        "excused",
+        "imitated",
+        "despised",
+        "studied"
+      ],
+      "answer": 2,
+      "why": "Benching careless players shows strong dislike for carelessness, so he despised it."
+    }
+  },
+  {
+    "id": "invulnerable",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "impossible to harm, damage, or defeat",
+        "synonyms": [
+          "invincible",
+          "unbeatable"
+        ],
+        "antonyms": [
+          "vulnerable",
+          "defenseless"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Medieval lords built thick stone castles on hills, hoping to make their homes invulnerable, though the arrival of gunpowder cannons eventually let attackers break through such walls.",
+        "form": "invulnerable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Spartan army was widely regarded as formidable, yet its defeat by Thebes at Leuctra in 371 BCE showed that it was not invulnerable.",
+        "form": "invulnerable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Tardigrades tolerate radiation doses that would kill many animals, yet no living organism is truly invulnerable, which makes them a favorite subject for researchers who study survival.",
+        "form": "invulnerable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Diamond is very hard, but it is not invulnerable, because a sharp blow in the right direction can split it cleanly along planes where its atoms are bonded more weakly.",
+        "form": "invulnerable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In later Greek legend, Achilles became nearly invulnerable when his mother dipped him in the river Styx, though the heel she held remained exposed to harm.",
+        "form": "invulnerable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the superhero story, the villain believes his armor makes him invulnerable, only to learn in the final chapter that a hidden flaw lets the hero's last blow through.",
+        "form": "invulnerable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Psychologists describe a common teenage illusion of being invulnerable, in which young people take risks because they believe accidents and illness happen only to other people.",
+        "form": "invulnerable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists note that a powerful institution can seem invulnerable for decades, until a scandal exposes its failures and public trust quickly collapses.",
+        "form": "invulnerable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Cybersecurity analysts warn that even large banks are never truly invulnerable to ransomware, because attackers keep exploiting newly discovered flaws in everyday software.",
+        "form": "invulnerable",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "After three straight titles, the champion team seemed invulnerable, but a late injury to its star player proved that even dominant teams can lose.",
+        "form": "invulnerable",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "vulnerare (Latin)",
+        "meaning": "to wound"
+      },
+      {
+        "part": "vulnus (Latin)",
+        "meaning": "a wound"
+      }
+    ],
+    "context": {
+      "text": "The knight trusted his new armor so completely that he felt ______ and rode into battle without a shield, yet a single arrow slipped through a gap near his shoulder.",
+      "options": [
+        "invulnerable",
+        "nervous",
+        "curious",
+        "grateful"
+      ],
+      "answer": 0,
+      "why": "Trusting armor enough to skip a shield means he felt impossible to harm."
+    }
+  },
+  {
+    "id": "tiresome",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "causing weariness or annoyance because it is dull or repeated",
+        "synonyms": [
+          "tedious",
+          "wearisome",
+          "irksome"
+        ],
+        "antonyms": [
+          "engaging",
+          "fascinating",
+          "stimulating"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Many soldiers in the trenches of World War I found the long waiting between attacks tiresome, since days of damp boredom were broken only by shelling and sudden orders.",
+        "form": "tiresome",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Travel by stagecoach in eighteenth-century Britain was slow and tiresome, with rutted roads, crowded seats, and frequent stops at roadside inns along the way.",
+        "form": "tiresome",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Counting thousands of tiny cells under a microscope by hand is a tiresome task, which is why many laboratories now use automatic counters that finish in seconds.",
+        "form": "tiresome",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Repeating the same measurement dozens of times can feel tiresome, yet it lets scientists detect errors and be confident that an unusual result was not a fluke.",
+        "form": "tiresome",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the narrator finds his aunt's endless stories about distant cousins tiresome, and he pretends to listen while counting the ticks of the clock.",
+        "form": "tiresome",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the fable of the boy who cried wolf, the villagers grow weary of his tiresome pranks, so no one comes when the wolf finally appears.",
+        "form": "tiresome",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists studying workplaces note that tiresome routines, such as filling out the same forms every day, can lower morale and make employees less engaged with their jobs.",
+        "form": "tiresome",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers who study attention find that audiences often judge a speaker tiresome when a talk repeats the same point without adding anything new to the discussion.",
+        "form": "tiresome",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Many commuters find long security lines and repeated identity checks tiresome, and some airports now test faster scanners to shorten the wait for travelers.",
+        "form": "tiresome",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The senator's habit of repeating the same talking points in every interview grew tiresome to reporters, who began asking for new details instead.",
+        "form": "tiresome",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "tire (Old English)",
+        "meaning": "to grow weary"
+      },
+      {
+        "part": "-some (Old English)",
+        "meaning": "causing or tending to"
+      }
+    ],
+    "context": {
+      "text": "After the fourth hour of sorting identical receipts by hand, Priya sighed that the job was ______ and asked whether a program could do it for her.",
+      "options": [
+        "urgent",
+        "tiresome",
+        "profitable",
+        "delicate"
+      ],
+      "answer": 1,
+      "why": "Hours of repeating the same sorting makes a job dull and wearying."
+    }
+  },
+  {
+    "id": "farthest",
+    "senses": [
+      {
+        "pos": "adv",
+        "def": "at the greatest distance from a particular point",
+        "synonyms": [
+          "furthest",
+          "remotest"
+        ],
+        "antonyms": [
+          "nearest",
+          "closest"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Hadrian's Wall, begun around 122 CE, marked the northernmost frontier of Roman Britain, where soldiers guarded the part of the empire that lay farthest from Rome against raids.",
+        "form": "farthest",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Inca Empire stretched along the Andes, and its engineers built roads that carried messengers to the provinces that lay farthest from the capital at Cusco.",
+        "form": "farthest",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Of the eight planets, Neptune orbits farthest from the Sun, so it receives only a tiny fraction of the sunlight that reaches Earth.",
+        "form": "farthest",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Astronomers measuring distant galaxies can tell which ones lie farthest from Earth by how strongly the expansion of space has stretched their light toward red wavelengths.",
+        "form": "farthest",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the young orphan runs farthest from the manor on the night of the storm, hoping to reach the road before the servants discover that she is gone.",
+        "form": "farthest",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, of the three brothers who set out to seek their fortunes, the youngest travels farthest, crossing mountains and deserts before he finds the hidden city.",
+        "form": "farthest",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Surveys of commuting patterns show that workers who live farthest from city centers often spend the most time and money traveling to their jobs each week.",
+        "form": "farthest",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists studying migration note that those who moved farthest from their hometowns often kept in touch through letters or calls, building networks that helped later newcomers settle.",
+        "form": "farthest",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Voters who live farthest from a polling place sometimes need extra time or transportation to cast a ballot, so some officials expand early voting to help them.",
+        "form": "farthest",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Delivery companies often charge extra to reach customers who live farthest from a warehouse, since longer trips use more fuel and take up more of a driver's day.",
+        "form": "farthest",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "feor (Old English)",
+        "meaning": "far, distant"
+      },
+      {
+        "part": "-est (Old English)",
+        "meaning": "most"
+      }
+    ],
+    "context": {
+      "text": "Of the four hikers, Marcus walked ______ from camp before turning back, so when the rain began his trip home was longer than anyone else's.",
+      "options": [
+        "quickest",
+        "earliest",
+        "steepest",
+        "farthest"
+      ],
+      "answer": 3,
+      "why": "A trip home longer than anyone's means he went the greatest distance from camp."
+    }
+  },
+  {
+    "id": "boundless",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "having no limits or end; seemingly endless",
+        "synonyms": [
+          "limitless",
+          "unlimited"
+        ],
+        "antonyms": [
+          "limited",
+          "finite"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The explorers of the Age of Discovery described the Atlantic as a boundless sea, though later voyages gradually mapped its edges and the lands that lay beyond them.",
+        "form": "boundless",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Many Americans of the nineteenth century believed the western frontier offered boundless land and opportunity, overlooking the Native peoples who already lived there and the limits of its water.",
+        "form": "boundless",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "To early astronomers the night sky seemed boundless, but modern cosmologists say the observable universe has a horizon set by how far light has traveled since the Big Bang.",
+        "form": "boundless",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Although the ocean once seemed to hold boundless fish stocks, marine biologists have shown that industrial overfishing can deplete even vast populations.",
+        "form": "boundless",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In Mary Shelley's Frankenstein, Victor's boundless ambition to conquer death drives him to build a living creature in his secret laboratory.",
+        "form": "boundless",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the novel, the young sailor speaks of his boundless love for the sea, which seems to him as wide and endless as the horizon at dawn.",
+        "form": "boundless",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Economists remind readers that human wants may seem boundless, while resources such as land, time, and money are limited, which is why every society must make choices.",
+        "form": "boundless",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers who study childhood development often note the boundless curiosity of young children, who ask question after question as they try to understand how the world works.",
+        "form": "boundless",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Following advances in nuclear fusion research, some energy advocates hope the technology could one day supply nearly boundless clean electricity for growing cities.",
+        "form": "boundless",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Some technology companies promise boundless storage in the cloud, but the data still sits on physical servers that cost money and have limited capacity.",
+        "form": "boundless",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "bodne (Old French)",
+        "meaning": "boundary, limit"
+      },
+      {
+        "part": "-less (Old English)",
+        "meaning": "without"
+      }
+    ],
+    "context": {
+      "text": "Nothing could dampen the toddler's ______ energy; she ran through the park, climbed every slide, and then begged her father to start the whole game over again.",
+      "options": [
+        "boundless",
+        "borrowed",
+        "fading",
+        "nervous"
+      ],
+      "answer": 0,
+      "why": "Running, climbing, and asking to repeat everything shows energy that never seems to run out."
+    }
+  },
+  {
+    "id": "extinguish",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to put out a fire or light, or to end something completely",
+        "synonyms": [
+          "quench",
+          "douse",
+          "smother"
+        ],
+        "antonyms": [
+          "ignite",
+          "kindle",
+          "revive"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "According to Roman tradition, the Vestal Virgins kept a sacred flame burning, since to let it be extinguished was believed to threaten the safety of the city.",
+        "form": "extinguished",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After the Great Fire of London began in 1666, firefighters struggled to extinguish the blaze, which spread across narrow streets of wooden houses for several days.",
+        "form": "extinguish",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "A fire needs fuel, heat, and oxygen, so a firefighter can extinguish it by removing one of them, for example by smothering the flames to cut off the air.",
+        "form": "extinguish",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "A carbon dioxide cylinder can extinguish an electrical fire without leaving water behind, because the gas pushes oxygen away from the flames.",
+        "form": "extinguish",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the tale, a sudden gust of wind extinguished the candle, leaving the children alone in the dark attic as the floorboards creaked above them.",
+        "form": "extinguished",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old lighthouse keeper refuses to extinguish the lamp, even in the fiercest storm, because he believes someone at sea may still need its light.",
+        "form": "extinguish",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that harsh punishments do not always extinguish a long-standing custom, since people often continue practices in private that officials have publicly banned.",
+        "form": "extinguish",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists say that constant criticism can extinguish a child's enthusiasm for a hobby, which is why teachers are encouraged to praise effort alongside pointing out mistakes.",
+        "form": "extinguish",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Firefighters worked through the night to extinguish a wildfire near the town, using aircraft that dropped water and crews that cut firebreaks through the dry brush.",
+        "form": "extinguish",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The city installed new sensors that alert the fire department when smoke is detected, hoping that crews can extinguish small fires before they spread to nearby buildings.",
+        "form": "extinguish",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "exstinguere (Latin)",
+        "meaning": "to quench, to put out"
+      },
+      {
+        "part": "ex- (Latin)",
+        "meaning": "out"
+      },
+      {
+        "part": "stinguere (Latin)",
+        "meaning": "to quench"
+      }
+    ],
+    "context": {
+      "text": "When the smoke alarm sounded, the cook grabbed a lid and slid it over the burning pan, hoping to ______ the flames before they climbed the wall and reached the curtains.",
+      "options": [
+        "fan",
+        "relocate",
+        "extinguish",
+        "ventilate"
+      ],
+      "answer": 2,
+      "why": "Covering a burning pan with a lid is meant to put the flames out."
+    }
+  },
+  {
+    "id": "delectable",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "very pleasing, especially to taste; delicious",
+        "synonyms": [
+          "delicious",
+          "scrumptious",
+          "mouthwatering"
+        ],
+        "antonyms": [
+          "unappetizing",
+          "distasteful",
+          "repulsive"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Medieval feasts for nobles in Europe often ended with delectable sweets made from honey, almonds, and spices that most ordinary families could rarely afford.",
+        "form": "delectable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Dutch painters of the seventeenth century often showed tables laden with delectable fruit, cheeses, and pastries, which displayed both the artist's skill and the buyer's wealth.",
+        "form": "delectable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Food scientists explain that the delectable smell of baking bread comes partly from chemical reactions between sugars and proteins, known as the Maillard reaction, as the crust browns.",
+        "form": "delectable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Many fruits become delectable as they ripen, because enzymes break down starch into sugars and soften the cell walls, which makes them more attractive to animals that eat them and spread their seeds.",
+        "form": "delectable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the story, the hungry children discover a cottage whose walls are made of delectable gingerbread, and they begin eating before noticing who might live inside.",
+        "form": "delectable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "The narrator of the novel describes the delectable aroma drifting from the kitchen, where his grandmother was stirring a pot of stew that had simmered all afternoon.",
+        "form": "delectable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists studying food culture note that immigrants often preserve traditional recipes for delectable holiday dishes as a way to keep their community identity alive in a new country.",
+        "form": "delectable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Some marketing studies suggest that descriptive menu words like delectable can make dishes seem more appealing to customers, even before they take a first bite.",
+        "form": "delectable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Food critics praised the new bakery's delectable pastries, especially a flaky almond croissant that sold out each morning within an hour of opening.",
+        "form": "delectable",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Social media influencers often post photos of delectable desserts, and restaurants report that a single viral picture can fill their tables for weeks.",
+        "form": "delectable",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "delectabilis (Latin)",
+        "meaning": "delightful"
+      },
+      {
+        "part": "delectare (Latin)",
+        "meaning": "to delight, to charm"
+      }
+    ],
+    "context": {
+      "text": "The reviewer wrote that the chocolate cake was so ______ that she asked for a second slice and then asked the chef how he made the cream.",
+      "options": [
+        "expensive",
+        "delectable",
+        "unusual",
+        "famous"
+      ],
+      "answer": 1,
+      "why": "Asking for more and for the recipe shows the cake tasted delicious."
+    }
+  },
+  {
+    "id": "unsympathetic",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "not showing care or understanding for another person's troubles",
+        "synonyms": [
+          "uncaring",
+          "callous",
+          "unfeeling"
+        ],
+        "antonyms": [
+          "compassionate",
+          "caring"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Charles Dickens portrayed many Victorian officials as unsympathetic toward the poor, and his stories helped persuade readers that the workhouse system needed reform.",
+        "form": "unsympathetic",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After the potato blight began in Ireland in 1845, critics accused British leaders of being unsympathetic to the starving, since relief efforts were slow and limited.",
+        "form": "unsympathetic",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "A physician's unsympathetic tone can leave patients feeling ignored and may make them less willing to follow treatment advice.",
+        "form": "unsympathetic",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "An unsympathetic handler who shouts at a frightened horse often makes it more anxious and harder to guide.",
+        "form": "unsympathetic",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In Charlotte Bronte's Jane Eyre, Mrs. Reed is unsympathetic toward the orphaned girl, punishing her harshly and refusing to show her any warmth.",
+        "form": "unsympathetic",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the tale, the unsympathetic innkeeper turns the weary travelers away into the snow, and only a poor shepherd offers them shelter for the night.",
+        "form": "unsympathetic",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Social psychologists note that people may seem unsympathetic to strangers' troubles in crowded cities, not because they are cruel but because they feel unsure how to help.",
+        "form": "unsympathetic",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Social scientists studying public services warn that unsympathetic treatment at government offices can discourage poor families from applying for benefits they are entitled to receive.",
+        "form": "unsympathetic",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Customers criticized the airline's unsympathetic response to stranded passengers, saying that employees offered no apology, no food vouchers, and no help finding new flights.",
+        "form": "unsympathetic",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Many readers found the columnist's unsympathetic remarks about the flood victims hurtful, and the newspaper later published an apology.",
+        "form": "unsympathetic",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "un- (Old English)",
+        "meaning": "not"
+      },
+      {
+        "part": "syn- (Greek)",
+        "meaning": "together"
+      },
+      {
+        "part": "pathos (Greek)",
+        "meaning": "feeling, suffering"
+      }
+    ],
+    "context": {
+      "text": "When Maya explained that her grandfather was in the hospital, the manager only shrugged, looking ______, and said that the report was still due on Friday.",
+      "options": [
+        "amused",
+        "nervous",
+        "sleepy",
+        "unsympathetic"
+      ],
+      "answer": 3,
+      "why": "Insisting on the deadline despite her news shows he did not care about her trouble."
+    }
+  },
+  {
+    "id": "indistinct",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "not clear or sharp; hard to see, hear, or tell apart",
+        "synonyms": [
+          "blurred",
+          "vague",
+          "muffled"
+        ],
+        "antonyms": [
+          "clear",
+          "distinct"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Many ancient inscriptions on weathered stone have become indistinct over the centuries, so historians must study them with special lighting to read the faded letters.",
+        "form": "indistinct",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The photographs of the nineteenth-century battlefield are indistinct, because early cameras needed long exposures that blurred anything in motion, including soldiers on the move.",
+        "form": "indistinct",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Without glasses, a nearsighted person sees distant signs as indistinct blurs, because light from far away focuses in front of the retina instead of on it.",
+        "form": "indistinct",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Astronomers sometimes see a faint galaxy only as an indistinct smudge, because its light is so dim that a telescope cannot resolve individual stars.",
+        "form": "indistinct",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the ghost story, an indistinct figure appears at the end of the foggy lane, and the narrator cannot tell whether it is a person or a shadow.",
+        "form": "indistinct",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Through the thick curtain of rain, the hero heard indistinct voices from the cottage and crept closer, straining to catch even a single word.",
+        "form": "indistinct",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Researchers who study memory find that some recollections of early childhood are indistinct, fragmentary images that are difficult to place in a clear sequence.",
+        "form": "indistinct",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Scholars of modern work note that the boundary between job and home has grown indistinct for people who answer email at night, since the two spheres now overlap.",
+        "form": "indistinct",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Callers said the audio on the live stream was indistinct, with echoes and static that made it hard to follow what the speaker was saying.",
+        "form": "indistinct",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The security camera captured only an indistinct image of the car, so police asked drivers in the area to share any dashboard footage from that night.",
+        "form": "indistinct",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "distinctus (Latin)",
+        "meaning": "separated, clearly marked"
+      },
+      {
+        "part": "distinguere (Latin)",
+        "meaning": "to separate, to mark off"
+      }
+    ],
+    "context": {
+      "text": "From the back of the crowded hall, the speaker's words were ______, and the listeners leaned forward and cupped their ears trying to catch what she was saying.",
+      "options": [
+        "indistinct",
+        "monotonous",
+        "abrupt",
+        "polite"
+      ],
+      "answer": 0,
+      "why": "Listeners straining to catch words means the speech was hard to hear clearly."
+    }
+  },
+  {
+    "id": "apprehend",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to arrest or capture someone suspected of a crime",
+        "synonyms": [
+          "capture",
+          "seize"
+        ],
+        "antonyms": [
+          "release",
+          "free"
+        ]
+      },
+      {
+        "pos": "verb",
+        "def": "to grasp the meaning of something; to understand",
+        "synonyms": [
+          "grasp",
+          "comprehend",
+          "perceive"
+        ],
+        "antonyms": [
+          "misunderstand"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "After the assassination of Abraham Lincoln in 1865, soldiers tracked John Wilkes Booth for twelve days to a barn in Virginia, where he was killed when they tried to apprehend him.",
+        "form": "apprehend",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In ancient Rome, the vigiles served as firefighters and night watchmen, and they could apprehend thieves and arsonists found prowling the city's crowded streets after dark.",
+        "form": "apprehend",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Forensic scientists help police apprehend suspects by matching fingerprints, DNA, and fibers from a crime scene to the people who may have been there.",
+        "form": "apprehend",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Cognitive scientists study how infants come to apprehend that objects continue to exist when hidden, a milestone called object permanence that appears in the first year of life.",
+        "form": "apprehend",
+        "sense": 1,
+        "field": "Science"
+      },
+      {
+        "text": "In Les Miserables, Inspector Javert spends years trying to apprehend Jean Valjean, convinced that the law must punish a man who broke his parole.",
+        "form": "apprehend",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the detective story, the clever investigator finally apprehends the thief at the train station, where the man was trying to slip aboard the last carriage.",
+        "form": "apprehends",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Research on deterrence suggests that the perceived certainty of being apprehended can matter more than the severity of the punishment, because people weigh the chance of getting caught.",
+        "form": "apprehended",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists who study community policing say residents are more willing to help officers apprehend suspects when they trust the police and feel respected in their neighborhoods.",
+        "form": "apprehend",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Police announced that officers had apprehended a suspect in the string of burglaries after neighbors shared doorbell video showing a man entering several yards.",
+        "form": "apprehended",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Many voters struggle to apprehend the details of a long tax bill, so reporters and analysts try to explain its main effects in plain language.",
+        "form": "apprehend",
+        "sense": 1,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "apprehendere (Latin)",
+        "meaning": "to seize, to grasp"
+      },
+      {
+        "part": "ad- (Latin)",
+        "meaning": "toward"
+      },
+      {
+        "part": "prehendere (Latin)",
+        "meaning": "to grasp, to take hold of"
+      }
+    ],
+    "context": {
+      "text": "After the museum robbery, the detective promised that her team would ______ the thieves as soon as the security footage revealed which road they had taken.",
+      "options": [
+        "photograph",
+        "forgive",
+        "apprehend",
+        "employ"
+      ],
+      "answer": 2,
+      "why": "Tracking down thieves after a robbery means catching and arresting them."
+    }
+  }
+]
