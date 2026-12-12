@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "contemplation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "deep, quiet thought about something",
+        "synonyms": [
+          "reflection",
+          "meditation",
+          "deliberation"
+        ],
+        "antonyms": [
+          "distraction"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Marcus Aurelius wrote his private Meditations in the second century CE during army campaigns, and the book records a ruler's quiet contemplation of duty and death.",
+        "form": "contemplation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Buddhist monks in medieval Japan practiced contemplation in silent gardens of raked gravel, where the arrangement of stones invited long and patient thought.",
+        "form": "contemplation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Neuroscientists who scan the brain during contemplation find that certain regions remain active when people think quietly about themselves or about the past.",
+        "form": "contemplation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Astronomers often describe the contemplation of the night sky as humbling, since the stars they study are so distant that their light is thousands of years old.",
+        "form": "contemplation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the old priest spends each evening in contemplation by the river, and the villagers refuse to disturb him until the last light fades.",
+        "form": "contemplation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the play, the general sits in grim contemplation of the battle map, weighing the lives that a dawn assault will cost.",
+        "form": "contemplation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that societies set aside places for contemplation, such as chapels, libraries, and parks, where people can step away from the pace of daily life.",
+        "form": "contemplation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that a few minutes of quiet contemplation each morning can help people sort their worries and decide what matters most that day.",
+        "form": "contemplation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The city plans to build a small garden near the memorial as a place for contemplation, with benches and a fountain set apart from the busy road.",
+        "form": "contemplation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The retreat center offers a weekend of silent contemplation for stressed workers, who surrender their phones at the door and spend the days walking and thinking.",
+        "form": "contemplation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "contemplatio (Latin)",
+        "meaning": "a looking at, careful observation"
+      },
+      {
+        "part": "contemplari (Latin)",
+        "meaning": "to observe, to gaze at"
+      },
+      {
+        "part": "templum (Latin)",
+        "meaning": "a space marked off for observation"
+      }
+    ],
+    "context": {
+      "text": "After the funeral, he sat alone on the hillside in quiet ______, thinking about his father's life and about the choices that had shaped his own.",
+      "options": [
+        "contemplation",
+        "celebration",
+        "competition",
+        "negotiation"
+      ],
+      "answer": 0,
+      "why": "Sitting alone and thinking about his father's life describes deep, quiet thought."
+    }
+  },
+  {
+    "id": "formality",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "strict observance of accepted rules, manners, or procedures",
+        "synonyms": [
+          "protocol",
+          "decorum",
+          "propriety"
+        ],
+        "antonyms": [
+          "informality",
+          "casualness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "At the French court of Louis XIV, formality governed every hour of the day, and nobles studied rules of bowing, seating, and speech as carefully as lessons.",
+        "form": "formality",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The signing of the Treaty of Versailles in 1919 was carried out with great formality in the Hall of Mirrors, where each delegate moved to the table in turn.",
+        "form": "formality",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The formality of scientific papers, including their standardized sections and precise language, helps researchers communicate methods and findings consistently.",
+        "form": "formality",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "The strict formality of a scientific defense requires candidates to address the committee by title and to follow set rules of order.",
+        "form": "formality",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the butler greets the stranger with perfect formality, though his tight smile suggests that he has not forgiven the late arrival.",
+        "form": "formality",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the duke insists on formality at dinner, and the children must stand until he has taken his seat and lifted his glass.",
+        "form": "formality",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that formality in speech often signals respect, as speakers choose titles and careful phrases when they meet someone of higher rank.",
+        "form": "formality",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers on workplace culture find that excessive formality can slow decisions, since employees wait for permission before sharing ideas that might help.",
+        "form": "formality",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The diplomatic summit opened with stiff formality, as officials exchanged scripted greetings before moving behind closed doors to negotiate.",
+        "form": "formality",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The ceremony was conducted with solemn formality, as officials in dark suits stood at attention while the flag was lowered.",
+        "form": "formality",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "formalitas (Medieval Latin)",
+        "meaning": "conformity to rules"
+      },
+      {
+        "part": "forma (Latin)",
+        "meaning": "shape, form, mold"
+      },
+      {
+        "part": "-ity (Latin)",
+        "meaning": "state of"
+      }
+    ],
+    "context": {
+      "text": "The wedding was marked by a certain ______, with printed place cards, a strict order of speeches, and guests who rose together to greet the bride.",
+      "options": [
+        "clumsiness",
+        "formality",
+        "secrecy",
+        "intimacy"
+      ],
+      "answer": 1,
+      "why": "Place cards, a strict order, and guests rising together show strict observance of manners."
+    }
+  },
+  {
+    "id": "fortitude",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "courage and strength of mind in facing pain or hardship",
+        "synonyms": [
+          "courage",
+          "resilience",
+          "endurance"
+        ],
+        "antonyms": [
+          "cowardice",
+          "weakness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The Pilgrims faced their first winter in Plymouth in 1620 with great fortitude, and about half of them died before spring but the colony survived.",
+        "form": "fortitude",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Harriet Tubman showed remarkable fortitude on her journeys along the Underground Railroad, returning to the South many times to lead others to freedom.",
+        "form": "fortitude",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Polar explorers need extraordinary fortitude, since weeks of cold, hunger, and exhaustion test the body and the will long before the journey ends.",
+        "form": "fortitude",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Marathon runners rely on fortitude as well as training, because the last few miles are as much a test of mind as of muscle.",
+        "form": "fortitude",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the old sailor bears his illness with quiet fortitude, never complaining as the voyage drags on through storm and calm.",
+        "form": "fortitude",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the little tailor shows unexpected fortitude when the giant roars, standing his ground while the bolder knights flee.",
+        "form": "fortitude",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that communities hit by disaster often show collective fortitude, as neighbors share food and shelter until help arrives.",
+        "form": "fortitude",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Repeatedly overcoming small setbacks may help people develop greater fortitude when they face more serious hardships.",
+        "form": "fortitude",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Small business owners showed quiet fortitude during the long power cuts, shortening their hours to keep every employee on the payroll.",
+        "form": "fortitude",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Rescue workers showed fortitude after the earthquake, searching through rubble for days with little sleep and almost no food.",
+        "form": "fortitude",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "fortitudo (Latin)",
+        "meaning": "strength, courage"
+      },
+      {
+        "part": "fortis (Latin)",
+        "meaning": "strong, brave"
+      }
+    ],
+    "context": {
+      "text": "The villagers faced the long drought with remarkable ______, rationing their water carefully and refusing to abandon the fields their families had farmed for generations.",
+      "options": [
+        "indifference",
+        "amusement",
+        "fortitude",
+        "impatience"
+      ],
+      "answer": 2,
+      "why": "Rationing water and staying through a drought shows courage and strength in hardship."
+    }
+  },
+  {
+    "id": "grievance",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a real or imagined cause for complaint about unfair treatment",
+        "synonyms": [
+          "complaint",
+          "objection",
+          "protest"
+        ],
+        "antonyms": [
+          "acceptance",
+          "approval"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The colonists listed their grievances against King George III in the Declaration of Independence in 1776, accusing him of taxing them without consent.",
+        "form": "grievances",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Medieval English peasants had a long list of grievances in 1381, including a new poll tax, and thousands marched on London to present them to the king.",
+        "form": "grievances",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "A patient's grievance against a hospital can lead to an official review, and investigators check records to learn whether the care followed accepted medical standards.",
+        "form": "grievance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Researchers who study scientific misconduct note that a junior scientist's grievance about unfair credit can start formal inquiries into a laboratory's practices.",
+        "form": "grievance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the steward nurses a deep grievance against the family, for the old lord once dismissed his father without payment.",
+        "form": "grievance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the farmer brings his grievance to the king, complaining that the miller has been cheating him with false weights.",
+        "form": "grievance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that unresolved grievances can fuel protest movements, as groups that feel ignored by officials look for ways to be heard.",
+        "form": "grievances",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Workplace researchers find that clear procedures for handling a grievance help employees speak up early, before small problems turn into lasting conflicts.",
+        "form": "grievance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The union filed a grievance over the changed schedules, saying the company had broken the terms of its contract with workers.",
+        "form": "grievance",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Residents aired their grievances at the town hall meeting, complaining about unfixed potholes and the slow response to flooding in their neighborhood.",
+        "form": "grievances",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "grever (Old French)",
+        "meaning": "to burden, to oppress"
+      },
+      {
+        "part": "gravare (Latin)",
+        "meaning": "to weigh down"
+      },
+      {
+        "part": "gravis (Latin)",
+        "meaning": "heavy"
+      }
+    ],
+    "context": {
+      "text": "Each worker brought a written ______ to the meeting, describing how the company had denied overtime pay that the contract clearly promised.",
+      "options": [
+        "recipe",
+        "tradition",
+        "souvenir",
+        "grievance"
+      ],
+      "answer": 3,
+      "why": "A written complaint about denied overtime pay describes a cause for protest over unfair treatment."
+    }
+  },
+  {
+    "id": "contentment",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a state of quiet satisfaction with things as they are",
+        "synonyms": [
+          "satisfaction",
+          "ease",
+          "serenity"
+        ],
+        "antonyms": [
+          "discontent",
+          "restlessness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The Greek philosopher Epicurus taught that contentment came from simple pleasures, such as friendship and modest food, rather than from wealth or fame.",
+        "form": "contentment",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Many memoirs of the Dutch Golden Age show families at home in quiet contentment, gathered around tables with bread, cheese, and glowing lamps.",
+        "form": "contentment",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Researchers who study happiness note that contentment tends to feel calmer than excitement, and brain studies link both states to reward-related activity.",
+        "form": "contentment",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists studying animal welfare note that primates show signs of contentment, such as relaxed grooming, when they live in stable groups with plenty of food.",
+        "form": "contentment",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the shepherd lives in perfect contentment on the hillside, asking for nothing beyond his flock and a warm fire.",
+        "form": "contentment",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the king envies the cobbler's contentment, for the humble man sings while he works and sleeps without fear.",
+        "form": "contentment",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that contentment can differ from happiness, since people living in modest circumstances may feel quietly satisfied without seeking more.",
+        "form": "contentment",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Studies of retirement suggest that contentment often depends on strong friendships and meaningful routines more than on how much money a person has saved.",
+        "form": "contentment",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Survey results released on Tuesday show that contentment with local services rose in the city, especially among residents who use the new bus routes.",
+        "form": "contentment",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The author's latest book argues that contentment is a skill, and it offers daily exercises for noticing what is already good in life.",
+        "form": "contentment",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "contentement (Old French)",
+        "meaning": "satisfaction"
+      },
+      {
+        "part": "continere (Latin)",
+        "meaning": "to hold together, to restrain"
+      },
+      {
+        "part": "con- (Latin)",
+        "meaning": "together"
+      },
+      {
+        "part": "tenere (Latin)",
+        "meaning": "to hold"
+      }
+    ],
+    "context": {
+      "text": "The old couple sat on the porch each evening in quiet ______, wanting nothing more than the sunset, a pot of tea, and each other's company.",
+      "options": [
+        "contentment",
+        "confusion",
+        "rivalry",
+        "alarm"
+      ],
+      "answer": 0,
+      "why": "Wanting nothing more than sunset, tea, and company shows quiet satisfaction."
+    }
+  },
+  {
+    "id": "propensity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a natural tendency to behave in a particular way",
+        "synonyms": [
+          "tendency",
+          "inclination",
+          "proclivity"
+        ],
+        "antonyms": [
+          "disinclination"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman writers noted the propensity of the emperor Nero for theatrical display, and he often performed on stage before large crowds.",
+        "form": "propensity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Alexander the Great had a propensity for bold action, and his willingness to charge into battle at the head of his troops helped him win the loyalty of his soldiers.",
+        "form": "propensity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Geneticists study the propensity of certain families to develop particular illnesses, comparing inherited genes with lifestyle factors such as diet and exercise.",
+        "form": "propensity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Crows have a propensity to solve puzzles, and researchers have watched them bend wire into hooks to pull food from narrow tubes.",
+        "form": "propensity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine's propensity for daydreaming gets her into trouble at school, where her teachers find her gazing out of the window during lessons.",
+        "form": "propensity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the fox's propensity for mischief leads him to steal the bells from the village goats, and the whole hillside jingles with his flight.",
+        "form": "propensity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that people have a propensity to trust those who resemble them, a bias that can shape who gets hired, promoted, or helped.",
+        "form": "propensity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists find that households with low savings have a propensity to spend any extra income at once, since pressing needs wait for money.",
+        "form": "propensity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Investigators noted the suspect's propensity for lying, as he gave different answers about his whereabouts each time police questioned him.",
+        "form": "propensity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Doctors warn that teenagers have a propensity for risk-taking, and they urge families to talk openly about driving, drinking, and peer pressure.",
+        "form": "propensity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "propensus (Latin)",
+        "meaning": "inclined, leaning forward"
+      },
+      {
+        "part": "pro- (Latin)",
+        "meaning": "forward"
+      },
+      {
+        "part": "pendere (Latin)",
+        "meaning": "to hang, to weigh"
+      }
+    ],
+    "context": {
+      "text": "The old dog had a ______ for wandering off whenever the gate was left open, so the family learned to check the latch before leaving home.",
+      "options": [
+        "reputation",
+        "propensity",
+        "warning",
+        "reward"
+      ],
+      "answer": 1,
+      "why": "Wandering off whenever the gate is open shows a natural tendency to behave in that way."
+    }
+  },
+  {
+    "id": "impossibility",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the fact of being unable to exist or to be done",
+        "synonyms": [
+          "unattainability",
+          "infeasibility",
+          "unfeasibility"
+        ],
+        "antonyms": [
+          "possibility",
+          "feasibility"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "For centuries mathematicians tried to square the circle, and in 1882 Ferdinand von Lindemann proved its impossibility, ending a puzzle that had lasted since ancient Greece.",
+        "form": "impossibility",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Hannibal's crossing of the Alps with war elephants in 218 BCE challenged assumptions about the impossibility of moving an army across such difficult terrain.",
+        "form": "impossibility",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physicists note that the impossibility of traveling faster than light is built into relativity, which shows that an object with mass would need endless energy.",
+        "form": "impossibility",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Engineers have proved the impossibility of a perpetual motion machine, since any device that gave out more energy than it took in would violate basic laws.",
+        "form": "impossibility",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the prisoner accepts the impossibility of escape from the island fortress, and he begins to pass the long years by teaching himself languages.",
+        "form": "impossibility",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the king sets an impossibility before each suitor, such as filling a bottomless well, and sends the failed men home.",
+        "form": "impossibility",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note the impossibility of observing every interaction in a large community, so researchers rely on samples, interviews, and long periods of fieldwork.",
+        "form": "impossibility",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists describe the impossibility of satisfying every want with limited resources, which is the reason societies must make choices about how to share goods.",
+        "form": "impossibility",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Officials admitted the impossibility of repairing the old dam in time for the rainy season, and they promised temporary barriers and evacuation plans.",
+        "form": "impossibility",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Hikers accepted the impossibility of reaching the summit that day after fog covered the trail and rangers closed the path for safety.",
+        "form": "impossibility",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "impossibilitas (Late Latin)",
+        "meaning": "the state of being impossible"
+      },
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "posse (Latin)",
+        "meaning": "to be able"
+      }
+    ],
+    "context": {
+      "text": "The engineers explained the ______ of building the tunnel through solid rock with the tools they had, and they asked the city to wait for new machines.",
+      "options": [
+        "advantage",
+        "cost",
+        "impossibility",
+        "history"
+      ],
+      "answer": 2,
+      "why": "Explaining that they cannot build it with the tools they have describes the fact of being unable to do it."
+    }
+  },
+  {
+    "id": "civility",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "polite and courteous behavior toward others",
+        "synonyms": [
+          "politeness",
+          "courtesy",
+          "graciousness"
+        ],
+        "antonyms": [
+          "rudeness",
+          "incivility"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Cicero praised civility in public debate, arguing that Roman citizens could disagree strongly without forgetting that they shared the same city.",
+        "form": "civility",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During the Enlightenment, French salons encouraged civility among guests of different ranks, and conversation was meant to be lively but respectful.",
+        "form": "civility",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Researchers who study online behavior find that civility in comment sections falls when users are anonymous, and moderators can restore order with clear rules.",
+        "form": "civility",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Behavioral scientists note that small acts of civility, such as holding a door or saying thanks, can ease tension between strangers in crowded places.",
+        "form": "civility",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the innkeeper greets even the rudest guest with perfect civility, and his calm manner shames the traveler into apologizing.",
+        "form": "civility",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the prince is known for civility, bowing to servants and thanking the cook, and the kingdom grows fond of him.",
+        "form": "civility",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that civility holds public life together, as small courtesies such as waiting in line and saying thanks make it easier for strangers to cooperate.",
+        "form": "civility",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Teachers find that civility is learned by example, so classrooms where adults listen carefully tend to have students who listen to each other.",
+        "form": "civility",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Both candidates promised to restore civility to the campaign, and they agreed to stop personal attacks in the weeks before the vote.",
+        "form": "civility",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The council meeting ended in civility despite a long argument, as residents thanked each other for listening and shook hands at the door.",
+        "form": "civility",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "civilitas (Latin)",
+        "meaning": "courtesy, good citizenship"
+      },
+      {
+        "part": "civis (Latin)",
+        "meaning": "citizen"
+      },
+      {
+        "part": "-ity (Latin)",
+        "meaning": "state of"
+      }
+    ],
+    "context": {
+      "text": "Even during the bitter dispute, the two neighbors treated each other with ______, greeting one another politely and offering to share the cost of the fence.",
+      "options": [
+        "suspicion",
+        "arrogance",
+        "jealousy",
+        "civility"
+      ],
+      "answer": 3,
+      "why": "Greeting each other politely and offering to share costs shows courteous behavior."
+    }
+  },
+  {
+    "id": "regularity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the quality of happening at even intervals or in a fixed pattern",
+        "synonyms": [
+          "consistency",
+          "uniformity",
+          "rhythm"
+        ],
+        "antonyms": [
+          "irregularity",
+          "randomness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Ancient Babylonian astronomers recorded the regularity of the planets' movements, and their careful tables allowed them to predict eclipses years in advance.",
+        "form": "regularity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Roman armies marched with remarkable regularity, covering a measured distance each day and halting at fixed hours to fortify camp.",
+        "form": "regularity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Scientists look for regularities in nature, such as the steady orbit of a planet, because patterns allow them to build laws and test predictions.",
+        "form": "regularities",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "The regularity of a heartbeat tells doctors much about a patient's health, since sudden changes in rhythm may signal trouble in the heart's electrical system.",
+        "form": "regularity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "The lighthouse keeper relies on the regularity of the tides, checking the water level at each predicted high tide before opening the harbor gates.",
+        "form": "regularity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old clockmaker takes comfort in the regularity of his workshop, where hundreds of ticking clocks keep a steady beat.",
+        "form": "regularity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the regularity of daily routines, such as shared meals and fixed work hours, gives communities a sense of stability and trust.",
+        "form": "regularity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers who study sleep find that regularity matters, since going to bed at the same hour each night helps the body keep a steady internal clock.",
+        "form": "regularity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Transit officials praised the regularity of the new bus service, which now runs every ten minutes from early morning until midnight.",
+        "form": "regularity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The courier company improved the regularity of its rural routes, scheduling pickups every Tuesday and Friday regardless of package volume.",
+        "form": "regularity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "regularis (Latin)",
+        "meaning": "according to rule"
+      },
+      {
+        "part": "regula (Latin)",
+        "meaning": "rule, straight stick"
+      }
+    ],
+    "context": {
+      "text": "Commuters depend on the ______ of the morning trains, which leave exactly every fifteen minutes so that they can plan their day without checking a timetable.",
+      "options": [
+        "regularity",
+        "decoration",
+        "comfort",
+        "speed"
+      ],
+      "answer": 0,
+      "why": "Trains leaving exactly every fifteen minutes are an example of events at even intervals."
+    }
+  },
+  {
+    "id": "desolation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a state of bleak emptiness, ruin, or lonely misery",
+        "synonyms": [
+          "devastation",
+          "bleakness",
+          "emptiness"
+        ],
+        "antonyms": [
+          "prosperity",
+          "flourishing"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The destruction of Carthage in 146 BCE left a scene of desolation, as Roman soldiers burned the city and the survivors were sold into slavery.",
+        "form": "desolation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The battlefields of the Western Front in 1917 were a landscape of desolation, with shell craters, broken trees, and mud stretching to the horizon.",
+        "form": "desolation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Satellite images of the Aral Sea show the desolation left behind when its waters shrank, with rusting ships stranded in a vast dry desert.",
+        "form": "desolation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Ecologists describe the desolation that follows a volcanic eruption, when ash buries the soil and plants must slowly return to the barren slopes.",
+        "form": "desolation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the traveler gazes across the moor in despair, for the desolation of the empty hills mirrors the loneliness he feels inside.",
+        "form": "desolation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the ruined village lies in desolation, its doors swinging in the wind and its wells filled with dust.",
+        "form": "desolation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that long unemployment can bring a feeling of desolation to a town, as shuttered shops and empty streets make people believe the future has gone.",
+        "form": "desolation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that grief can bring a feeling of desolation, as the world seems empty after the death of someone close.",
+        "form": "desolation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Aid workers described the desolation of the flooded valley, where entire farms had vanished beneath mud and only rooftops remained above the water.",
+        "form": "desolation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Photographs of the abandoned mining town capture its desolation, with empty streets, broken windows, and dust blowing across the silent square.",
+        "form": "desolation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "desolatio (Latin)",
+        "meaning": "a making lonely or waste"
+      },
+      {
+        "part": "de- (Latin)",
+        "meaning": "completely"
+      },
+      {
+        "part": "solus (Latin)",
+        "meaning": "alone, solitary"
+      }
+    ],
+    "context": {
+      "text": "After the wildfire, the hillside was a scene of complete ______, with blackened trunks, drifting ash, and not a single living thing in sight.",
+      "options": [
+        "enthusiasm",
+        "celebration",
+        "desolation",
+        "discovery"
+      ],
+      "answer": 2,
+      "why": "Blackened trunks and no living thing in sight show bleak emptiness and ruin."
+    }
+  }
+]
