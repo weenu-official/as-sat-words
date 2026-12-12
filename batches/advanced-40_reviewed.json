@@ -1,0 +1,1115 @@
+[
+  {
+    "id": "scatter",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to throw or spread things widely in different directions",
+        "synonyms": [
+          "sprinkle",
+          "strew",
+          "spread"
+        ],
+        "antonyms": [
+          "gather",
+          "collect"
+        ]
+      },
+      {
+        "pos": "verb",
+        "def": "to cause a group to separate and flee in different directions",
+        "synonyms": [
+          "disperse",
+          "break up",
+          "rout"
+        ],
+        "antonyms": [
+          "assemble",
+          "unite"
+        ]
+      },
+      {
+        "pos": "verb",
+        "def": "to move apart and spread in different directions",
+        "synonyms": [
+          "disperse",
+          "spread",
+          "separate"
+        ],
+        "antonyms": [
+          "gather"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "During the Mongol invasions of medieval Europe, frightened villagers often scattered into nearby forests to escape the approaching armies.",
+        "form": "scattered",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "At the Battle of Hastings in 1066, the Norman cavalry feigned retreat and then turned to scatter the English line, according to some accounts of the fighting.",
+        "form": "scatter",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Botanists note that dandelion seeds scatter on the wind, riding tiny parachutes of fluff that can carry them hundreds of meters from the parent plant.",
+        "form": "scatter",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Astronomers explain that tiny particles in the atmosphere scatter blue light more strongly than red, which is why the sky appears blue during the day.",
+        "form": "scatter",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the wind scatters the heroine's letters across the garden, and she runs among the roses to gather them before the servants see.",
+        "form": "scatters",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the villagers scatter when the bull breaks from its pen, and only the old farmer stands calmly at the gate.",
+        "form": "scatter",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that families scattered by migration often keep in touch through phone calls and holiday visits, preserving bonds across great distances.",
+        "form": "scattered",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers who study crowds find that people scatter in different directions during sudden alarms, though many in the group follow the nearest leader.",
+        "form": "scatter",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Police fired tear gas to scatter the protesters, and the crowd split into small groups that fled through side streets.",
+        "form": "scatter",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Relief workers used helicopters to scatter emergency seed packets over the burned hillsides, hoping new grass would prevent mudslides before the winter storms.",
+        "form": "scatter",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "scateren (Middle English)",
+        "meaning": "to disperse"
+      },
+      {
+        "part": "schatter (Germanic)",
+        "meaning": "to splash, to scatter"
+      }
+    ],
+    "context": {
+      "text": "The farmer walked across the freshly plowed field at dawn, reaching into his bag and starting to ______ the grain in wide arcs across the soil.",
+      "options": [
+        "scatter",
+        "polish",
+        "measure",
+        "hide"
+      ],
+      "answer": 0,
+      "why": "Reaching into a bag and tossing grain in arcs describes spreading it widely."
+    }
+  },
+  {
+    "id": "degrade",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to lower the dignity, quality, or condition of something",
+        "synonyms": [
+          "debase",
+          "demean",
+          "cheapen"
+        ],
+        "antonyms": [
+          "elevate",
+          "improve"
+        ]
+      },
+      {
+        "pos": "verb",
+        "def": "to break down into simpler parts over time",
+        "synonyms": [
+          "decompose",
+          "erode",
+          "break down"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman writers complained that gladiator shows could degrade citizens, turning them into spectators who cheered for killing rather than citizens who cared about justice.",
+        "form": "degrade",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Many nineteenth-century reformers argued that harsh factory conditions degraded adult laborers, treating human beings like interchangeable parts of machines.",
+        "form": "degraded",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Chemists explain that food waste can degrade quickly in warm compost, breaking down into simpler nutrients that enrich garden soil.",
+        "form": "degrade",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists explain that enzymes degrade chlorophyll in autumn leaves, revealing yellow and orange pigments that green had masked.",
+        "form": "degrade",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the cruel overseer degrades the servants with insults and punishments, until even the proudest of them loses hope.",
+        "form": "degrades",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old king refuses to degrade himself by begging, and he walks to the scaffold with his head held high.",
+        "form": "degrade",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that long unemployment can degrade a person's sense of worth, as the loss of a role in the community weakens confidence.",
+        "form": "degrade",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Ethicists argue that prison conditions that degrade inmates, such as overcrowding and filth, defeat the goal of preparing them to return to society.",
+        "form": "degrade",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Officials said that heavy truck traffic would degrade the old bridge faster than expected, so weight limits were introduced for the coming year.",
+        "form": "degrade",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Media critics warn that constant online insults degrade public debate, making it harder for people with different views to listen to one another.",
+        "form": "degrade",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "degradare (Late Latin)",
+        "meaning": "to reduce in rank"
+      },
+      {
+        "part": "de- (Latin)",
+        "meaning": "down"
+      },
+      {
+        "part": "gradus (Latin)",
+        "meaning": "step, rank"
+      }
+    ],
+    "context": {
+      "text": "Environmental groups warned that dumping chemicals into the river would slowly ______ the water, leaving it unsafe for fish and for the families who drink from it.",
+      "options": [
+        "warm",
+        "degrade",
+        "measure",
+        "decorate"
+      ],
+      "answer": 1,
+      "why": "Chemical dumping lowers the quality and condition of the water."
+    }
+  },
+  {
+    "id": "contour",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the outline or shape of something, especially its curved edges",
+        "synonyms": [
+          "outline",
+          "shape",
+          "profile"
+        ],
+        "antonyms": []
+      },
+      {
+        "pos": "noun",
+        "def": "a line on a map joining points of equal height",
+        "synonyms": [
+          "isohypse",
+          "height line"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "Renaissance sculptors such as Michelangelo studied the contours of the human body so closely that their marble figures seem to breathe, with muscles and veins carved in fine detail.",
+        "form": "contours",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In the eighteenth century, Dutch and French surveyors drew lines of equal depth on maps of river and sea beds, an idea that later led to the contour maps of land.",
+        "form": "contour",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Geologists use contour lines on maps to show the height of land, and tightly packed lines reveal steep cliffs while widely spaced lines mark gentle plains.",
+        "form": "contour",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists note that the smooth contour of a dolphin's body reduces drag, allowing the animal to swim quickly with little effort through the water.",
+        "form": "contour",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the narrator traces the contour of the distant hills against the twilight sky, and the soft curve reminds him of his childhood home.",
+        "form": "contour",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the blind sculptor feels the contours of the girl's face with his fingertips and carves the same lines into the clay.",
+        "form": "contours",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Anthropologists note that the contour of ancient pottery vessels often reveals how they were used, since wide mouths suit storage and narrow necks suit pouring.",
+        "form": "contour",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Urban planners study the contours of the city to decide where to place drainage pipes, since water naturally flows toward the lowest ground.",
+        "form": "contours",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Car designers said the new model's smooth contour would improve fuel efficiency, because air passes over its curved body with less resistance.",
+        "form": "contour",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Photographers praised the portrait for the way soft light revealed the contour of the singer's cheek and shoulder against the dark background.",
+        "form": "contour",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "contorno (Italian)",
+        "meaning": "outline"
+      },
+      {
+        "part": "con- (Latin)",
+        "meaning": "together, with"
+      },
+      {
+        "part": "tornare (Latin)",
+        "meaning": "to turn, to round off"
+      }
+    ],
+    "context": {
+      "text": "Looking across the bay at sunset, she traced the ______ of the island with her finger, following the long curve of its dark ridge against the glowing sky.",
+      "options": [
+        "distance",
+        "shadow",
+        "contour",
+        "reflection"
+      ],
+      "answer": 2,
+      "why": "Tracing the curve of the ridge against the sky means following the island's outline."
+    }
+  },
+  {
+    "id": "serpentine",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "winding and twisting like a snake",
+        "synonyms": [
+          "winding",
+          "twisting",
+          "sinuous"
+        ],
+        "antonyms": [
+          "straight",
+          "direct"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The serpentine walls of the garden of Thomas Jefferson's University of Virginia, built in the 1820s, curve in a wave pattern that saved bricks and added beauty.",
+        "form": "serpentine",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The serpentine route of the old Silk Road wound through deserts and mountains, forcing merchants to spend months crossing dangerous and unpredictable terrain.",
+        "form": "serpentine",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Geologists describe the serpentine course of a mature river, in which the stream bends again and again across a flat plain, leaving curved lakes behind.",
+        "form": "serpentine",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists note that some fish use a serpentine motion to swim, moving the body in waves from head to tail to push the water backward.",
+        "form": "serpentine",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the serpentine path up the hillside tests the heroine's patience, and she stops at each turn to catch her breath.",
+        "form": "serpentine",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the serpentine tunnel beneath the castle twists so many times that the prisoners lose all sense of direction.",
+        "form": "serpentine",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Urban sociologists note that the serpentine layout of old neighborhoods, with winding alleys and hidden courtyards, can make navigation difficult but encourage neighbors to meet.",
+        "form": "serpentine",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Anthropologists describe how the serpentine procession of dancers wound through the village streets, drawing every household into the festival.",
+        "form": "serpentine",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Drivers on the serpentine mountain road were warned to slow down, since sharp curves and steep drops made the route dangerous in rain.",
+        "form": "serpentine",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Reporters said that the serpentine line of customers wound back and forth through metal barriers outside the arena for hours before the doors opened.",
+        "form": "serpentine",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "serpentinus (Late Latin)",
+        "meaning": "of a serpent"
+      },
+      {
+        "part": "serpens (Latin)",
+        "meaning": "snake, creeping thing"
+      },
+      {
+        "part": "serpere (Latin)",
+        "meaning": "to creep"
+      }
+    ],
+    "context": {
+      "text": "The hikers followed the ______ trail up the cliff, turning back and forth in tight curves until the valley below looked like a tiny green map.",
+      "options": [
+        "hesitant",
+        "crowded",
+        "forgotten",
+        "serpentine"
+      ],
+      "answer": 3,
+      "why": "A trail turning back and forth in tight curves winds like a snake."
+    }
+  },
+  {
+    "id": "impotent",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "powerless or unable to take effective action",
+        "synonyms": [
+          "powerless",
+          "helpless",
+          "ineffective"
+        ],
+        "antonyms": [
+          "powerful",
+          "potent"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians describe the last Western Roman emperors as impotent figures, since barbarian generals controlled the army and the emperors could only sign what the generals demanded.",
+        "form": "impotent",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During the Great Famine of the 1840s, many Irish landlords and officials seemed impotent, or simply unwilling, to stop the hunger that spread through the countryside.",
+        "form": "impotent",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physicians explain that an antibiotic is impotent against a virus, because these drugs act on bacteria and do not stop viral reproduction.",
+        "form": "impotent",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Engineers say that an impotent braking system, starved of hydraulic pressure, cannot slow a loaded truck descending a steep mountain road.",
+        "form": "impotent",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the impotent king watches from his tower as rebels burn the fields, and he can do nothing but wring his hands.",
+        "form": "impotent",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the impotent rage of the old sailor grows as the storm tears his ship apart and he cannot steer it away from the rocks.",
+        "form": "impotent",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that citizens who feel impotent in the face of distant institutions often stop voting, since they believe their opinions will change nothing.",
+        "form": "impotent",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists note that feeling impotent in a crisis, such as watching a relative suffer, can lead to sadness and a strong urge to find any way to help.",
+        "form": "impotent",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Critics said the United Nations was impotent when the great powers split, since the Security Council could not agree on any action to stop the war.",
+        "form": "impotent",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Many voters called the legislature impotent after another year passed without a vote on the budget, and polls showed record low trust in lawmakers.",
+        "form": "impotent",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "impotens, impotentis (Latin)",
+        "meaning": "powerless"
+      },
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "potens (Latin)",
+        "meaning": "powerful, able"
+      }
+    ],
+    "context": {
+      "text": "Standing at the edge of the flood with no boat and no rope, the villagers felt ______ as the water carried the farmer's house slowly downstream.",
+      "options": [
+        "impotent",
+        "reckless",
+        "guilty",
+        "jealous"
+      ],
+      "answer": 0,
+      "why": "Having no boat or rope while watching the house float away shows helplessness."
+    }
+  },
+  {
+    "id": "disagreeable",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "unpleasant, unfriendly, or hard to get along with",
+        "synonyms": [
+          "unpleasant",
+          "sour",
+          "irritable"
+        ],
+        "antonyms": [
+          "pleasant",
+          "agreeable"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Contemporaries described the aging Henry VIII as increasingly disagreeable, since painful leg ulcers left him quick-tempered with his advisers.",
+        "form": "disagreeable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During the nineteenth century, travelers crossing the North Atlantic often complained of disagreeable conditions aboard ships, including damp cabins and constant seasickness.",
+        "form": "disagreeable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Chemists warn that hydrogen sulfide has a disagreeable smell of rotten eggs, though the gas becomes dangerous at levels that the nose can no longer detect.",
+        "form": "disagreeable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists note that wild zebras are far more disagreeable than domestic horses, biting and kicking fiercely when handlers try to harness them.",
+        "form": "disagreeable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the disagreeable landlord grumbles at every tenant and never replies to a greeting, so the whole building avoids him.",
+        "form": "disagreeable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the disagreeable old fisherman snaps at the children who play near his boat, though he secretly leaves fish on their doorsteps.",
+        "form": "disagreeable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that a disagreeable coworker can lower the mood of an entire office, since negative attitudes spread through small daily conversations.",
+        "form": "disagreeable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists note that people who score low on agreeableness tend to be seen as disagreeable, though they may also be honest and direct in difficult talks.",
+        "form": "disagreeable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Residents complained of the disagreeable smell from the nearby waste plant, which grew worse each summer and drifted across several neighborhoods.",
+        "form": "disagreeable",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Reviewers called the host disagreeable and rude, noting that he interrupted guests and made sarcastic remarks about their answers.",
+        "form": "disagreeable",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "desagreable (Old French)",
+        "meaning": "not pleasing"
+      },
+      {
+        "part": "des- (Old French)",
+        "meaning": "not, opposite of"
+      },
+      {
+        "part": "agreer (Old French)",
+        "meaning": "to please"
+      }
+    ],
+    "context": {
+      "text": "Nobody liked working with the ______ supervisor, who complained about everything, never smiled, and answered even a simple question with an impatient grunt.",
+      "options": [
+        "talkative",
+        "nervous",
+        "disagreeable",
+        "reserved"
+      ],
+      "answer": 2,
+      "why": "Constant complaining and a lack of friendliness describe an unpleasant person."
+    }
+  },
+  {
+    "id": "inconvenient",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "causing trouble or difficulty, especially through poor timing, placement, or conflict with plans",
+        "synonyms": [
+          "awkward",
+          "troublesome",
+          "untimely"
+        ],
+        "antonyms": [
+          "convenient",
+          "handy"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In seventeenth-century Europe, scientists with inconvenient discoveries, such as Galileo, often faced pressure from authorities who preferred the older views.",
+        "form": "inconvenient",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The inconvenient timing of winter storms in the Mediterranean kept ancient Roman grain ships in port for months.",
+        "form": "inconvenient",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physicists note that the heavy glass in early cameras was inconvenient to carry, which led inventors to search for lighter materials for the lens.",
+        "form": "inconvenient",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "For researchers monitoring nocturnal animals, the inconvenient timing of field observations can disrupt sleep and complicate the collection of reliable data.",
+        "form": "inconvenient",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the lawyer arrives at the most inconvenient moment, just as the family is hiding the evidence of their quarrel.",
+        "form": "inconvenient",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the inconvenient rain falls on the day of the wedding, and guests crowd under the narrow porch of the chapel.",
+        "form": "inconvenient",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that inconvenient work schedules, such as night shifts and split days, make it hard for parents to attend school events and join neighborhood groups.",
+        "form": "inconvenient",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Transport researchers say that an inconvenient bus route discourages riders, who will choose cars if the stop is far or the wait is long.",
+        "form": "inconvenient",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The senator described the report as inconvenient, since it showed that the program she supported had failed to meet most of its goals.",
+        "form": "inconvenient",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Shoppers complained that the store's new layout was inconvenient, with popular items hidden in far corners and long lines at a single checkout.",
+        "form": "inconvenient",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "inconveniens, inconvenientis (Latin)",
+        "meaning": "unsuitable"
+      },
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "convenire (Latin)",
+        "meaning": "to come together, to suit"
+      }
+    ],
+    "context": {
+      "text": "The meeting was set for six in the morning, an ______ hour for parents who had to prepare their children for school and could not leave home early.",
+      "options": [
+        "ordinary",
+        "auspicious",
+        "inconvenient",
+        "brief"
+      ],
+      "answer": 2,
+      "why": "A very early hour that clashes with parents' morning duties is badly timed."
+    }
+  },
+  {
+    "id": "hysterical",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "overcome by wild, uncontrolled emotion",
+        "synonyms": [
+          "frenzied",
+          "overwrought",
+          "distraught"
+        ],
+        "antonyms": [
+          "calm",
+          "composed"
+        ]
+      },
+      {
+        "pos": "adj",
+        "def": "extremely funny",
+        "synonyms": [
+          "hilarious",
+          "uproarious",
+          "riotous"
+        ],
+        "antonyms": [
+          "solemn",
+          "humorless"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Newspapers of the 1930s described the hysterical crowds who gathered around the radio during Orson Welles's famous broadcast about a Martian invasion, though later research suggests the panic was exaggerated.",
+        "form": "hysterical",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During the French Revolution, hysterical mobs sometimes attacked prisons, fueled by rumors that nobles were plotting against the people.",
+        "form": "hysterical",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Medical historians note that nineteenth-century doctors often dismissed patients with unexplained fainting as hysterical, overlooking genuine neurological conditions.",
+        "form": "hysterical",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Neurologists observe that damage to certain brain regions can trigger hysterical laughter, causing patients to laugh uncontrollably without feeling amused.",
+        "form": "hysterical",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the hysterical maid runs through the hall screaming that she has seen a ghost, and the household rushes from the kitchen.",
+        "form": "hysterical",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the audience is hysterical with laughter as the clown slips on the stage and tumbles into the orchestra pit.",
+        "form": "hysterical",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that hysterical reactions to rumors can spread quickly in crowds, especially when people are frightened and uncertain about the facts.",
+        "form": "hysterical",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Comedians say that the most hysterical jokes often come from everyday life, because audiences laugh when they recognize their own embarrassing moments.",
+        "form": "hysterical",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Reporters described the hysterical scene outside the stadium as thousands of fans screamed, cried, and pushed against the barriers to see the band.",
+        "form": "hysterical",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Viewers called the new sitcom hysterical, and the show's first season has been watched by millions of people streaming it online.",
+        "form": "hysterical",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "hysterikos (Greek)",
+        "meaning": "of the womb"
+      },
+      {
+        "part": "hystera (Greek)",
+        "meaning": "womb"
+      },
+      {
+        "part": "-ikos (Greek suffix)",
+        "meaning": "of the nature of"
+      }
+    ],
+    "context": {
+      "text": "The child became ______ when she lost her mother in the crowded market, sobbing loudly and screaming while strangers tried in vain to calm her down.",
+      "options": [
+        "bewildered",
+        "withdrawn",
+        "stubborn",
+        "hysterical"
+      ],
+      "answer": 3,
+      "why": "Sobbing and screaming without control shows overwhelming emotion."
+    }
+  },
+  {
+    "id": "forcible",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "done by physical force or violence against resistance",
+        "synonyms": [
+          "violent",
+          "coercive",
+          "forced"
+        ],
+        "antonyms": [
+          "voluntary",
+          "peaceful"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians describe the forcible removal of the Cherokee from their homelands in the 1830s, a march known as the Trail of Tears that killed thousands.",
+        "form": "forcible",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The forcible conversion of conquered peoples was practiced by some medieval rulers, though many scholars note that rulers also allowed religious minorities to survive under special rules.",
+        "form": "forcible",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Materials scientists note that the forcible separation of bonded metal layers requires great hydraulic pressure during stress testing.",
+        "form": "forcible",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists observe that the forcible eviction of young males by a dominant lion often drives the outcasts to form roaming groups.",
+        "form": "forcible",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the forcible entry of the soldiers through the cottage door sends the family scrambling for the cellar.",
+        "form": "forcible",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the king's forcible seizure of the farmers' lands leaves the village hungry, and the people plot a quiet revolt.",
+        "form": "forcible",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that forcible removal of families from their neighborhoods, such as in unfair urban clearance programs, can destroy trust in public authorities for generations.",
+        "form": "forcible",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Emergency rules allowing the forcible removal of residents from unsafe buildings prompted debate over property rights and the limits of government authority.",
+        "form": "forcible",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Police said that there was no sign of forcible entry at the museum, which suggested that the thief had used a key or been let in.",
+        "form": "forcible",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Human rights groups condemned the forcible expulsion of thousands of residents from the disputed region, calling it a violation of international law.",
+        "form": "forcible",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "force (Old French)",
+        "meaning": "strength, power"
+      },
+      {
+        "part": "fortia (Vulgar Latin)",
+        "meaning": "strength"
+      },
+      {
+        "part": "-ible (Latin suffix)",
+        "meaning": "able to be, characterized by"
+      }
+    ],
+    "context": {
+      "text": "Detectives found scratches and a broken lock on the door, signs of ______ entry, which suggested that someone had pushed their way into the shop at night.",
+      "options": [
+        "forcible",
+        "repeated",
+        "accidental",
+        "daytime"
+      ],
+      "answer": 0,
+      "why": "A broken lock and scratches show that someone entered by physical force."
+    }
+  },
+  {
+    "id": "insistent",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "demanding firmly and refusing to accept refusal",
+        "synonyms": [
+          "persistent",
+          "adamant",
+          "demanding"
+        ],
+        "antonyms": [
+          "yielding",
+          "unassertive"
+        ]
+      },
+      {
+        "pos": "adj",
+        "def": "persistent and hard to ignore, especially of a sound or feeling",
+        "synonyms": [
+          "persistent",
+          "repeated",
+          "nagging"
+        ],
+        "antonyms": [
+          "faint",
+          "fleeting"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Susan B. Anthony was insistent that women deserved the vote, and she traveled across the United States for decades giving speeches and organizing petitions.",
+        "form": "insistent",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In 1789, representatives of the Third Estate grew insistent that votes be counted by head rather than by the traditional order of society.",
+        "form": "insistent",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Neuroscientists note that an insistent alarm sound, one that repeats loudly, can wake sleepers faster than a soft tone because the brain responds strongly to repeated signals.",
+        "form": "insistent",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Physicians report that an insistent cough lasting more than three weeks should be checked by a doctor, since it may signal an infection or chronic illness.",
+        "form": "insistent",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the insistent knocking at the door continues through the night, and the household finally gives in and lets the stranger enter.",
+        "form": "insistent",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the insistent wind pushes against the shutters until they burst open and send the candle flames dancing.",
+        "form": "insistent",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that insistent parents can raise confident children, though they may cause stress if they ignore the child's own wishes.",
+        "form": "insistent",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators note that an insistent teacher who sets high standards can help students rise to challenging goals, provided the teacher also offers support.",
+        "form": "insistent",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The union leader was insistent that wages be raised before talks resumed, and management finally agreed to consider the proposal.",
+        "form": "insistent",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Voters are insistent on lower prices, according to polls, and candidates have responded with promises to cut costs for food and housing.",
+        "form": "insistent",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "insistens, insistentis (Latin)",
+        "meaning": "standing upon, pressing"
+      },
+      {
+        "part": "insistere (Latin)",
+        "meaning": "to stand on, to persist"
+      },
+      {
+        "part": "in- + sistere (Latin)",
+        "meaning": "on + to stand"
+      }
+    ],
+    "context": {
+      "text": "Despite repeated refusals, the customer remained ______, demanding that the manager reconsider the decision and refusing to leave until his request was granted.",
+      "options": [
+        "indecisive",
+        "insistent",
+        "apologetic",
+        "distracted"
+      ],
+      "answer": 1,
+      "why": "Tapping on the glass despite repeated refusals shows firm, persistent demanding."
+    }
+  }
+]
