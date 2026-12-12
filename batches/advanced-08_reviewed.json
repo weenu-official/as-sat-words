@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "maternal",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "relating to a mother or to being a mother",
+        "synonyms": [
+          "motherly",
+          "nurturing"
+        ],
+        "antonyms": [
+          "paternal"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Plutarch recorded a saying attributed to Spartan mothers, who supposedly told their sons to return with the shield or on it, showing how highly maternal duty was honored.",
+        "form": "maternal",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Queen Victoria's maternal uncle Leopold, king of the Belgians, advised her closely in her youth and helped arrange her marriage to Prince Albert in 1840.",
+        "form": "maternal",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Maternal antibodies pass from a mother to her baby through the placenta and in milk, giving the newborn some protection against illnesses during the first months.",
+        "form": "Maternal",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Scientists trace maternal lineage through mitochondrial DNA, which is almost always inherited from the mother, allowing researchers to follow family lines across thousands of years.",
+        "form": "maternal",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine's maternal grandmother lives in a stone farmhouse, where she bakes bread and tells stories of the family's long journey from the old country.",
+        "form": "maternal",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the village midwife shows a maternal tenderness toward every orphan, wrapping each child in her own shawl on cold nights.",
+        "form": "maternal",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that maternal employment has risen in many countries, and families have changed how they share work at home and care for young children.",
+        "form": "maternal",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers on child development find that maternal warmth in the first years of life is linked to stronger emotional security as children grow older.",
+        "form": "maternal",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Hospitals in the region are working to reduce maternal deaths by training more midwives and sending mobile clinics to villages far from any city.",
+        "form": "maternal",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Health ministers announced new funding for maternal care, including free checkups for pregnant women and support for those recovering after childbirth.",
+        "form": "maternal",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "maternus (Latin)",
+        "meaning": "of a mother"
+      },
+      {
+        "part": "mater (Latin)",
+        "meaning": "mother"
+      },
+      {
+        "part": "-al (Latin)",
+        "meaning": "relating to"
+      }
+    ],
+    "context": {
+      "text": "The nurse showed a ______ gentleness toward the frightened newborn, holding the baby close and humming softly until the crying stopped.",
+      "options": [
+        "maternal",
+        "military",
+        "scholarly",
+        "distant"
+      ],
+      "answer": 0,
+      "why": "Holding and soothing a baby with gentle care is the way a mother would act."
+    }
+  },
+  {
+    "id": "execute",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to carry out a plan, task, or order fully",
+        "synonyms": [
+          "implement",
+          "accomplish",
+          "perform"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "Julius Caesar planned his rapid crossing of the Rubicon in 49 BCE and executed the move so quickly that his rivals in Rome had little time to prepare.",
+        "form": "executed",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "General Eisenhower's team executed the D-Day landings in June 1944, moving thousands of ships and aircraft across the Channel according to a plan years in the making.",
+        "form": "executed",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Engineers executed a precise sequence of rocket burns to guide the spacecraft into orbit, and each firing had to begin within a few seconds of its scheduled time.",
+        "form": "executed",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "A computer processor executes millions of instructions every second, following each step of a program in order until the task is finished.",
+        "form": "executes",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the thief executes his plan flawlessly, slipping through the garden, opening the study window, and vanishing before the clock strikes midnight.",
+        "form": "executes",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the play, the young general executes a daring flanking maneuver at dawn, surprising the opposing army before its scouts can sound the alarm.",
+        "form": "executes",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that large organizations succeed when employees can execute shared plans, since clear roles help thousands of people work toward one goal.",
+        "form": "execute",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Business researchers find that teams with good ideas often fail because they cannot execute them, lacking steady habits and clear lines of responsibility.",
+        "form": "execute",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The new mayor promised to execute the city's transit plan by 2030, building three train lines and replacing the oldest buses.",
+        "form": "execute",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The company says it will execute its recall in stages, first replacing faulty batteries in newer models and then contacting owners of older ones.",
+        "form": "execute",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "exsequi (Latin)",
+        "meaning": "to follow out, to carry out"
+      },
+      {
+        "part": "ex- (Latin)",
+        "meaning": "out"
+      },
+      {
+        "part": "sequi (Latin)",
+        "meaning": "to follow"
+      }
+    ],
+    "context": {
+      "text": "The engineering team worked for months so that it could ______ the complex satellite launch without a single error on mission day.",
+      "options": [
+        "postpone",
+        "execute",
+        "discuss",
+        "abandon"
+      ],
+      "answer": 1,
+      "why": "Preparing for months so a launch goes without error means carrying out the plan."
+    }
+  },
+  {
+    "id": "invade",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to enter a place by force in order to take control or cause harm",
+        "synonyms": [
+          "attack",
+          "overrun",
+          "storm"
+        ],
+        "antonyms": [
+          "retreat",
+          "withdraw"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The Mongol armies of Genghis Khan invaded Khwarazm in 1219, sweeping across Central Asia and overwhelming cities that had refused to submit.",
+        "form": "invaded",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Germany invaded Poland on September 1, 1939, an attack that led Britain and France to declare war and began the Second World War in Europe.",
+        "form": "invaded",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Harmful bacteria invade the body through cuts or through the nose and mouth, and the immune system sends white blood cells to destroy them.",
+        "form": "invade",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Some plants invade new regions after seeds travel on ships or in soil, and these newcomers can crowd out the native plants that grew there.",
+        "form": "invade",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the barbarian army invades the valley at dawn, and the villagers can see its torches glowing along every ridge.",
+        "form": "invades",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, a flock of crows invades the farmer's orchard each autumn, and no scarecrow can frighten them away from the ripe pears.",
+        "form": "invades",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that powerful states have often justified invading weaker neighbors by claiming to protect their own borders or citizens.",
+        "form": "invading",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Historians of war observe that countries are less likely to invade when they expect a long and costly fight against a determined population.",
+        "form": "invade",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The government warned that foreign troops had invaded the northern province overnight, and citizens were urged to stay home while diplomats met in emergency session.",
+        "form": "invaded",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The country's leaders told the United Nations that they would defend the border if any neighbor tried to invade, and they asked for support from allies.",
+        "form": "invade",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "invadere (Latin)",
+        "meaning": "to go into, to attack"
+      },
+      {
+        "part": "in- (Latin)",
+        "meaning": "into"
+      },
+      {
+        "part": "vadere (Latin)",
+        "meaning": "to go, to walk"
+      }
+    ],
+    "context": {
+      "text": "The general warned that the enemy would ______ at dawn, so every soldier was told to man the walls before the first light of morning.",
+      "options": [
+        "regroup",
+        "negotiate",
+        "invade",
+        "celebrate"
+      ],
+      "answer": 2,
+      "why": "Manning the walls before dawn shows an attack was expected."
+    }
+  },
+  {
+    "id": "reproduce",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to produce offspring or young",
+        "synonyms": [
+          "breed",
+          "multiply",
+          "propagate"
+        ],
+        "antonyms": []
+      },
+      {
+        "pos": "verb",
+        "def": "to make a copy or duplicate of something",
+        "synonyms": [
+          "copy",
+          "duplicate",
+          "replicate"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "After a settler released rabbits in Victoria, Australia, in 1859, they reproduced so quickly that within decades the animals had spread across much of the continent.",
+        "form": "reproduced",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Monastery scribes reproduced precious manuscripts by hand, copying each page slowly so that books could be shared with other abbeys across Europe.",
+        "form": "reproduced",
+        "sense": 1,
+        "field": "History"
+      },
+      {
+        "text": "Bacteria reproduce by dividing in two, so a single cell can become millions within a day if it has enough food and warmth.",
+        "form": "reproduce",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Scientists tested whether the experiment's results could be reproduced in other laboratories, since a true finding should appear each time the method is followed.",
+        "form": "reproduced",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the painter reproduced the old master's landscape so exactly that visitors to the gallery could not tell his copy from the original.",
+        "form": "reproduced",
+        "sense": 1,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the enchanted pear tree reproduces itself every spring, sending up a new sapling beside each fallen fruit until the garden becomes a forest.",
+        "form": "reproduces",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists observe that societies reproduce social habits, such as manners and traditions, as each generation teaches the next how to behave.",
+        "form": "reproduce",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers in education note that schools can reproduce inequality when children from wealthy neighborhoods receive better teachers and resources than others.",
+        "form": "reproduce",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The museum said that visitors may not reproduce photographs from the collection without written permission, since the images are protected by copyright.",
+        "form": "reproduce",
+        "sense": 1,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Wildlife officials said the endangered cranes had reproduced successfully in the wetland for the first time in decades, and several chicks were seen near the shore.",
+        "form": "reproduced",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "re- (Latin)",
+        "meaning": "again"
+      },
+      {
+        "part": "producere (Latin)",
+        "meaning": "to bring forth, to produce"
+      }
+    ],
+    "context": {
+      "text": "Rabbits can ______ at a remarkable pace, and a few pairs released on the island soon grew into a population that was eating every crop.",
+      "options": [
+        "relocate",
+        "hibernate",
+        "wander",
+        "reproduce"
+      ],
+      "answer": 3,
+      "why": "A few pairs growing into a large population means they produced many young."
+    }
+  },
+  {
+    "id": "problematic",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "causing difficulty or raising doubts",
+        "synonyms": [
+          "troublesome",
+          "questionable"
+        ],
+        "antonyms": [
+          "unproblematic"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman officials found the northern frontier problematic, since the long border was hard to defend and the tribes beyond it often changed their alliances.",
+        "form": "problematic",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Treaty of Versailles proved problematic for lasting peace, as many Germans resented its terms and many in the victorious countries doubted they could be enforced.",
+        "form": "problematic",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Researchers found the data problematic because the sensors had stopped working for two weeks, leaving gaps that could change the final conclusions.",
+        "form": "problematic",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Toxicologists found certain plasticizers problematic because they mimic human hormones in cell cultures, disrupting normal signaling even at low doses.",
+        "form": "problematic",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heir's problematic marriage to a woman from a rival family troubles the court and starts whispers about a plot against the king.",
+        "form": "problematic",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the captain finds the new recruit problematic, for the boy argues with every order and yet saves the ship in the final storm.",
+        "form": "problematic",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that surveys can be problematic when people hesitate to answer honestly, which means the results may not match real behavior.",
+        "form": "problematic",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators find homework problematic when it takes hours each night, since students may lose time for sleep, exercise, and family.",
+        "form": "problematic",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Lawmakers said the proposed rule was problematic because it was unclear, and companies would not know which actions were allowed.",
+        "form": "problematic",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Engineers called the bridge's design problematic after tests showed that strong winds could make the deck sway, and they asked for new calculations.",
+        "form": "problematic",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "problema (Greek)",
+        "meaning": "a thing put forward, a question"
+      },
+      {
+        "part": "pro- (Greek)",
+        "meaning": "forward"
+      },
+      {
+        "part": "ballein (Greek)",
+        "meaning": "to throw"
+      },
+      {
+        "part": "-ic (Greek)",
+        "meaning": "relating to"
+      }
+    ],
+    "context": {
+      "text": "Because the old wiring was ______, the inspector refused to approve the building until the electrician had replaced several damaged sections.",
+      "options": [
+        "problematic",
+        "decorative",
+        "spacious",
+        "ancient"
+      ],
+      "answer": 0,
+      "why": "An inspector refusing approval shows the wiring raised safety difficulties."
+    }
+  },
+  {
+    "id": "adjacent",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "next to or very near something else",
+        "synonyms": [
+          "neighboring",
+          "adjoining",
+          "bordering"
+        ],
+        "antonyms": [
+          "distant",
+          "remote"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The Forum in Rome was adjacent to the Capitoline Hill, and the proximity of temples and government buildings made the area the heart of public life.",
+        "form": "adjacent",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The kingdoms of France and Spain were adjacent along the Pyrenees, and their frequent contact led to both trade and long disputes over the border.",
+        "form": "adjacent",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Adjacent cells in a leaf pass water and nutrients to one another through tiny channels in their thin walls.",
+        "form": "Adjacent",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "The planet Venus is adjacent to Earth in orbit, yet its thick clouds make its surface far hotter and harder to observe than ours.",
+        "form": "adjacent",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the detective hears whispering from the adjacent room, and he presses his ear to the thin wall to catch the words.",
+        "form": "adjacent",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the narrator lives in a cottage adjacent to the cemetery, and the night wind carries the sound of the old bell through the window.",
+        "form": "adjacent",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that adjacent neighborhoods can have very different incomes, even when only a single road separates families who attend the same school.",
+        "form": "adjacent",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Urban planners find that shops adjacent to train stations tend to do well, since commuters stop in on their way to and from work.",
+        "form": "adjacent",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Authorities closed two lanes adjacent to the construction site after a crane tipped and rubble spilled across the roadway during the morning rush hour.",
+        "form": "adjacent",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The new library sits adjacent to the city hall, so residents can pick up books and renew their permits during the same trip.",
+        "form": "adjacent",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "adjacere (Latin)",
+        "meaning": "to lie near"
+      },
+      {
+        "part": "ad- (Latin)",
+        "meaning": "toward, near"
+      },
+      {
+        "part": "jacere (Latin)",
+        "meaning": "to lie, to throw"
+      }
+    ],
+    "context": {
+      "text": "The cafe is ______ to the train station, so many commuters stop there for a cup of coffee while they wait for the morning express.",
+      "options": [
+        "hostile",
+        "adjacent",
+        "allergic",
+        "equal"
+      ],
+      "answer": 1,
+      "why": "A cafe where commuters stop while waiting for a train must be right next to the station."
+    }
+  },
+  {
+    "id": "retrieve",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to get something back from a place or from loss",
+        "synonyms": [
+          "recover",
+          "reclaim",
+          "fetch"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "During the Renaissance, humanist scholars worked to retrieve forgotten Roman manuscripts from neglected monastery shelves, copying them before the parchment decayed.",
+        "form": "retrieve",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In 1971 the Apollo 15 astronauts retrieved a lunar rock sample that was later dated to more than three billion years old, helping to explain the Moon's early history.",
+        "form": "retrieved",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Divers retrieved the black box from the ocean floor after the crash, and investigators used its recordings to study the final minutes of the flight.",
+        "form": "retrieved",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Some dogs are trained to retrieve objects that have fallen into water, and their strong sense of smell helps them locate items that people have lost.",
+        "form": "retrieve",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the sailor swims back into the burning ship to retrieve his father's sword, though the heat nearly drives him from the deck.",
+        "form": "retrieve",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the knight retrieves the stolen crown from the dragon's cave, and the king rewards him with a castle on the river.",
+        "form": "retrieves",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that families sometimes retrieve old photographs after a loss, and the pictures help relatives share memories that might otherwise fade.",
+        "form": "retrieve",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that students can retrieve facts more easily after practicing with short quizzes, since recalling information strengthens memory better than rereading it.",
+        "form": "retrieve",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Firefighters retrieved the downed weather drone from the steep ravine just before dark, carrying the damaged equipment back to the trailhead.",
+        "form": "retrieved",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The company says users can retrieve deleted files from a backup folder for thirty days, after which the data will be erased permanently.",
+        "form": "retrieve",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "retrouver (Old French)",
+        "meaning": "to find again"
+      },
+      {
+        "part": "re- (Latin)",
+        "meaning": "again"
+      },
+      {
+        "part": "trouver (Old French)",
+        "meaning": "to find"
+      }
+    ],
+    "context": {
+      "text": "After the storm passed, the family walked along the beach hoping to ______ the small boat that had floated away during the night.",
+      "options": [
+        "inspect",
+        "forget",
+        "retrieve",
+        "insure"
+      ],
+      "answer": 2,
+      "why": "Looking along the beach for a boat that drifted off means trying to get it back."
+    }
+  },
+  {
+    "id": "parental",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "relating to a mother or father or to raising children",
+        "synonyms": [
+          "motherly",
+          "fatherly"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "In the Roman household, the father held legal authority called patria potestas, a parental power so broad that it governed his children's marriages and property.",
+        "form": "parental",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Under Britain's Factory Act of 1833, lawmakers limited the parental power to send children under nine into textile mills.",
+        "form": "parental",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Parental genes combine in the embryo, and each child receives half of its chromosomes from the mother and half from the father.",
+        "form": "Parental",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In many bird species, parental care is shared, with mothers and fathers taking turns to warm the eggs and bring food to the chicks.",
+        "form": "parental",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the headmaster writes a stern letter demanding parental approval for the school trip, and the boy hides it in his coat.",
+        "form": "parental",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the princess grows up under strict parental rules, forbidden to leave the tower without her mother or father beside her.",
+        "form": "parental",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that parental involvement in school life, such as attending meetings and reading with children, is linked to better results in many communities.",
+        "form": "parental",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers find that parental expectations strongly influence how teenagers think about college, careers, and the kind of person they hope to become.",
+        "form": "parental",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Several large employers have expanded parental leave so that mothers and fathers can both spend several weeks at home with a newborn.",
+        "form": "parental",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The new app lets families set parental controls on a child's tablet, such as limits on screen time and filters for websites.",
+        "form": "parental",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "parens (Latin)",
+        "meaning": "one who brings forth, a mother or father"
+      },
+      {
+        "part": "parere (Latin)",
+        "meaning": "to bring forth, to give birth"
+      },
+      {
+        "part": "-al (Latin)",
+        "meaning": "relating to"
+      }
+    ],
+    "context": {
+      "text": "The company now offers ______ leave to both mothers and fathers who want time at home with a newborn, and many employees have already signed up.",
+      "options": [
+        "seasonal",
+        "academic",
+        "military",
+        "parental"
+      ],
+      "answer": 3,
+      "why": "Leave for mothers and fathers caring for a newborn is leave connected to raising children."
+    }
+  },
+  {
+    "id": "conscious",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "awake and aware, or aware of a particular fact or feeling",
+        "synonyms": [
+          "aware",
+          "alert",
+          "awake"
+        ],
+        "antonyms": [
+          "unconscious",
+          "oblivious"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman soldiers who were wounded but still conscious were often carried from the line to the tents, where army doctors cleaned their injuries with vinegar and wine.",
+        "form": "conscious",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Florence Nightingale stayed conscious of the dangers of infection in the Crimean War hospitals, and her insistence on clean wards saved many lives.",
+        "form": "conscious",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Doctors measure how conscious a patient is by asking simple questions and checking whether the eyes follow a moving light.",
+        "form": "conscious",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Neuroscientists are still trying to explain how the brain produces conscious experience, such as the feeling of seeing a color or hearing a voice.",
+        "form": "conscious",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine stays conscious through the entire operation, listening to the surgeon's quiet orders and counting the ceiling tiles.",
+        "form": "conscious",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old soldier is conscious that the sentries have stopped speaking, and he reaches for his sword before the door creaks open.",
+        "form": "conscious",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that people become conscious of their own customs only when they meet strangers who behave differently, and then the habits suddenly seem strange.",
+        "form": "conscious",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that travelers who are conscious of the local greetings and customs are usually welcomed more warmly than those who are not.",
+        "form": "conscious",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Paramedics said the driver was conscious and speaking when they reached the wreck, and they kept him calm until the ambulance arrived.",
+        "form": "conscious",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Officials said the witness was conscious enough to describe the getaway car to police before entering the emergency room for treatment.",
+        "form": "conscious",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "conscius (Latin)",
+        "meaning": "knowing with others, aware"
+      },
+      {
+        "part": "con- (Latin)",
+        "meaning": "together, with"
+      },
+      {
+        "part": "scire (Latin)",
+        "meaning": "to know"
+      }
+    ],
+    "context": {
+      "text": "The boxer was ______ after the fall, and the doctor asked him to name the day and follow a pen with his eyes before letting him leave.",
+      "options": [
+        "conscious",
+        "forgetful",
+        "indifferent",
+        "cheerful"
+      ],
+      "answer": 0,
+      "why": "A doctor asking him to name the day and follow a pen checks that he is awake and aware."
+    }
+  },
+  {
+    "id": "finite",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "having limits in size, number, or amount",
+        "synonyms": [
+          "limited",
+          "bounded",
+          "restricted"
+        ],
+        "antonyms": [
+          "infinite",
+          "unlimited",
+          "boundless"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman engineers knew that the supply of water in the aqueducts was finite, so they divided it among public fountains, baths, and wealthy homes by careful rules.",
+        "form": "finite",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The known world seemed finite to European mapmakers before 1492, since their maps stopped at the Atlantic Ocean and showed no sign of the Americas.",
+        "form": "finite",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physicists note that the speed of light is finite, so the light from distant stars shows how those stars looked many thousands of years ago.",
+        "form": "finite",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Earth's supply of fresh water is finite, and scientists warn that melting ice and growing cities can make clean water scarce in many regions.",
+        "form": "finite",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the lonely scientist counts the finite days left in her contract and wonders whether her research will ever be finished.",
+        "form": "finite",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the traveler realizes that the king's patience is finite, and he cuts his request short before the great man loses his temper.",
+        "form": "finite",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that every community has finite resources, such as housing and jobs, so questions about fair sharing arise in nearly every society.",
+        "form": "finite",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists argue that a person's time and attention are finite, so every hour spent on one task is an hour taken from something else.",
+        "form": "finite",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "City officials said the budget is finite and that new parks must be balanced against repairs to roads, schools, and water pipes.",
+        "form": "finite",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Conservationists warn that the land available for wild tigers is finite and shrinking, and they are asking governments for stronger laws to protect their forests.",
+        "form": "finite",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "finitus (Latin)",
+        "meaning": "limited, ended"
+      },
+      {
+        "part": "finire (Latin)",
+        "meaning": "to limit, to end"
+      },
+      {
+        "part": "finis (Latin)",
+        "meaning": "end, boundary"
+      }
+    ],
+    "context": {
+      "text": "The team reminded everyone that the budget was ______, so each new request had to be weighed against the money that was already promised to other projects.",
+      "options": [
+        "generous",
+        "careless",
+        "finite",
+        "secret"
+      ],
+      "answer": 2,
+      "why": "A budget that must be shared among projects has a limited amount."
+    }
+  }
+]
