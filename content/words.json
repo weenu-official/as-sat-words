@@ -82152,15 +82152,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "inclined to examine one's own thoughts and feelings",
+     "synonyms": [
+      "reflective",
+      "contemplative",
+      "thoughtful"
+     ],
+     "antonyms": [
+      "unreflective",
+      "superficial"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Marcus Aurelius, Roman emperor and Stoic thinker, wrote private notes in an introspective spirit, reminding himself to stay calm, fair, and humble despite his great power.",
+     "form": "introspective",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Saint Augustine's Confessions, written around 400 CE, is an introspective account in which he examines his own mistakes, desires, and spiritual search.",
+     "form": "introspective",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Psychologists in the nineteenth century trained subjects to use an introspective method, asking them to report their own sensations in detail, though later researchers doubted that such reports were reliable.",
+     "form": "introspective",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Neuroscientists studying the brain's default mode network note that it becomes active during introspective moments, such as when people daydream or think about their own future.",
+     "form": "introspective",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In Charlotte Bronte's Jane Eyre, Jane's introspective narration lets readers follow her private doubts, hopes, and moral struggles from childhood to adulthood.",
+     "form": "introspective",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The poet in the novel takes long, introspective walks along the shore, questioning whether the praise of others has ever truly satisfied him.",
+     "form": "introspective",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that adolescence is often an introspective period, as teenagers question who they are and which groups they belong to.",
+     "form": "introspective",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that an introspective person may notice mood changes early, but too much brooding can also make worries seem larger than they are.",
+     "form": "introspective",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "After losing the championship, the coach gave an introspective interview, admitting his own mistakes instead of blaming the referees or the players.",
+     "form": "introspective",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many readers praised the memoir as an introspective work, since the author examined her own choices honestly and did not try to appear flawless.",
+     "form": "introspective",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1010,
     "zipf": 2.9,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "introspicere (Latin)",
+     "meaning": "to look into"
+    },
+    {
+     "part": "intro- (Latin)",
+     "meaning": "within, inside"
+    },
+    {
+     "part": "specere (Latin)",
+     "meaning": "to look"
+    }
+   ],
+   "context": {
+    "text": "Unlike his talkative brothers, Daniel was a quiet and ______ boy who spent hours alone with a notebook, asking himself why he felt restless and what he truly wanted.",
+    "options": [
+     "impulsive",
+     "introspective",
+     "boastful",
+     "careless"
+    ],
+    "answer": 1,
+    "why": "Hours spent examining his own feelings in a notebook show he looked inward."
    }
   },
   {
@@ -82173,15 +82273,113 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "owing thanks or money to someone",
+     "synonyms": [
+      "obliged",
+      "beholden"
+     ],
+     "antonyms": [
+      "debt-free"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After the American Revolution, the new United States was deeply indebted to France and to Dutch bankers, who had lent money to fund the war.",
+     "form": "indebted",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Renaissance scholars were indebted to Arab translators and Byzantine scholars, whose preservation and study of ancient Greek texts helped transmit classical knowledge to Europe.",
+     "form": "indebted",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Modern chemists are indebted to Dmitri Mendeleev, whose periodic table of 1869 organized the elements and even predicted the properties of those not yet discovered.",
+     "form": "indebted",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers are indebted to early telescope makers, whose improvements in lens grinding in the seventeenth century let researchers see moons, rings, and distant stars.",
+     "form": "indebted",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the young farmhand feels indebted to the widow who took him in as a boy, and he works every harvest to repay her kindness.",
+     "form": "indebted",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the folk tale, the fox is indebted to the woodcutter who freed him from a trap, so he leads the man's lost children safely out of the forest.",
+     "form": "indebted",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that immigrant families often feel indebted to relatives who sponsored their move, and this sense of obligation can shape career and marriage choices.",
+     "form": "indebted",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Political scientists note that elected officials often feel indebted to major campaign donors, which can influence how they vote on key bills.",
+     "form": "indebted",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The country remains heavily indebted, spending a large share of its yearly budget on interest payments, which leaves less money for schools and hospitals.",
+     "form": "indebted",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "After the severe earthquake, local officials said the town remained deeply indebted to neighboring communities that sent rescue crews and supplies.",
+     "form": "indebted",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1013,
     "zipf": 3.21,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "endetter (Old French)",
+     "meaning": "to bring into debt"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "into"
+    },
+    {
+     "part": "debere (Latin)",
+     "meaning": "to owe"
+    }
+   ],
+   "context": {
+    "text": "After the neighbors rebuilt her fence, repaired the roof, and brought meals for a month, Mrs. Alvarez felt deeply ______ to them and promised to repay the kindness someday.",
+    "options": [
+     "annoyed",
+     "superior",
+     "curious",
+     "indebted"
+    ],
+    "answer": 3,
+    "why": "Promising to repay their kindness shows she felt she owed them."
    }
   },
   {
@@ -82194,15 +82392,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "clear, sharp, and direct in thought or expression",
+     "synonyms": [
+      "penetrating",
+      "perceptive",
+      "astute"
+     ],
+     "antonyms": [
+      "vague",
+      "muddled"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Alexis de Tocqueville's incisive observations of American life in the 1830s, published in Democracy in America, still shape how scholars think about equality and freedom.",
+     "form": "incisive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Abraham Lincoln's Gettysburg Address, delivered in 1863 and only about ten sentences long, is an incisive statement of the nation's purpose in remarkably few words.",
+     "form": "incisive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A good scientist asks incisive questions, such as which single experiment could prove an idea wrong, rather than gathering data without a clear purpose.",
+     "form": "incisive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Reviewers praised the incisive analysis in the study, which pinpointed the one measurement error that had distorted the results of earlier experiments.",
+     "form": "incisive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Oscar Wilde's incisive wit, on display in The Importance of Being Earnest, exposes the pretensions of Victorian society with brief and clever lines.",
+     "form": "incisive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the detective story, the inspector's incisive questions cut through the suspects' excuses until only one explanation fits the facts.",
+     "form": "incisive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists often admire incisive studies that identify a single factor, such as neighborhood segregation, which explains much of a larger pattern of inequality.",
+     "form": "incisive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Behavioral economists praise incisive experiments that isolate a single cognitive bias, such as loss aversion, to explain why investors hold on to losing stocks.",
+     "form": "incisive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The newspaper's incisive editorial reduced a complicated budget debate to three clear questions that readers could ask their representatives.",
+     "form": "incisive",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Viewers praised the journalist's incisive interview, in which a few direct questions revealed that the official had no answer for the recent shortages.",
+     "form": "incisive",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1017,
     "zipf": 2.76,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "incisivus (Latin)",
+     "meaning": "cutting"
+    },
+    {
+     "part": "incidere (Latin)",
+     "meaning": "to cut into"
+    },
+    {
+     "part": "caedere (Latin)",
+     "meaning": "to cut"
+    }
+   ],
+   "context": {
+    "text": "The judge was known for her ______ questions, which quickly exposed weak arguments and forced the lawyers to address the heart of the case.",
+    "options": [
+     "incisive",
+     "routine",
+     "sympathetic",
+     "repetitive"
+    ],
+    "answer": 0,
+    "why": "Questions that quickly cut to the heart of a case are sharp and direct."
    }
   },
   {
@@ -82215,15 +82513,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to give someone knowledge or understanding",
+     "synonyms": [
+      "inform",
+      "educate",
+      "illuminate"
+     ],
+     "antonyms": [
+      "mislead",
+      "confuse"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Eighteenth-century writers such as Denis Diderot worked to enlighten ordinary readers by gathering knowledge about science, trades, and philosophy into a massive Encyclopedia.",
+     "form": "enlighten",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Benjamin Franklin founded a library and a debating club in Philadelphia to enlighten citizens, believing that an informed public would govern itself more wisely.",
+     "form": "enlighten",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Telescope images can enlighten astronomers about how galaxies formed, since distant light reveals what the universe looked like billions of years ago.",
+     "form": "enlighten",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Fossils discovered in rock layers enlighten paleontologists about extinct animals, showing how their bodies changed over millions of years.",
+     "form": "enlighten",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the wise old teacher tries to enlighten the proud prince by showing him the poverty beyond the palace walls.",
+     "form": "enlighten",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fable, a surprising conversation with a humble farmer enlightened the arrogant king, who finally understood how much his people suffered.",
+     "form": "enlightened",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Anthropologists argue that ethnographic fieldwork can enlighten outsiders about unfamiliar kinship systems by showing how communities organize trust and obligation.",
+     "form": "enlighten",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Political scientists find that nonpartisan voter guides may enlighten citizens about ballot measures, helping them make more consistent choices at the polls.",
+     "form": "enlighten",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The documentary aims to enlighten viewers about the hidden costs of fast fashion, from water use to the working conditions of garment makers.",
+     "form": "enlighten",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Public health officials launched a campaign to enlighten parents about the dangers of secondhand smoke, using short videos and posters in clinics.",
+     "form": "enlighten",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1022,
     "zipf": 3.22,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "en- (Old English)",
+     "meaning": "to make, to put into"
+    },
+    {
+     "part": "leoht (Old English)",
+     "meaning": "light"
+    }
+   ],
+   "context": {
+    "text": "The museum's new exhibit is designed to ______ visitors, using models, maps, and short films to show how ancient Egyptians built the pyramids.",
+    "options": [
+     "tempt",
+     "scold",
+     "enlighten",
+     "excuse"
+    ],
+    "answer": 2,
+    "why": "Models, maps, and films that explain how the pyramids were built are meant to give understanding."
    }
   },
   {
@@ -82236,15 +82630,116 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "imaginative and unrealistic, based on fancy rather than fact",
+     "synonyms": [
+      "whimsical",
+      "imaginary",
+      "unrealistic"
+     ],
+     "antonyms": [
+      "realistic",
+      "practical",
+      "sensible"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval mapmakers often drew fanciful sea monsters in the empty oceans, filling blank spaces with creatures that no sailor had actually seen.",
+     "form": "fanciful",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Early explorers pursued fanciful legends of El Dorado, a land said to overflow with gold, which inspired expeditions across South America though no such kingdom was found.",
+     "form": "fanciful",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Before modern astronomy, some fanciful theories claimed that the Moon was inhabited by people, though telescope observations showed a barren, cratered surface.",
+     "form": "fanciful",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Scientists dismiss fanciful claims about perpetual motion machines, because such devices would break the laws of physics that govern energy.",
+     "form": "fanciful",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Lewis Carroll's Alice's Adventures in Wonderland is full of fanciful creatures, such as a grinning cat and a talking rabbit, that make little sense in the real world.",
+     "form": "fanciful",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the child's fanciful drawings of flying ships and talking trees fill the margins of her schoolbooks and annoy her stern teacher.",
+     "form": "fanciful",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that children's fanciful play, such as pretending to run a shop, helps them practice adult roles and social rules.",
+     "form": "fanciful",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists find that fanciful stories about the origins of a village often tell listeners more about local values than about actual events.",
+     "form": "fanciful",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The architect's fanciful design for the new library, with towers like storybook castles, drew both admiration and complaints about its cost.",
+     "form": "fanciful",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Tech analysts dismissed the startup's fanciful claim that pocket-sized flying taxis would replace city buses within two years.",
+     "form": "fanciful",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1025,
     "zipf": 2.97,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "fantasia (Greek)",
+     "meaning": "imagination, appearance"
+    },
+    {
+     "part": "phantazesthai (Greek)",
+     "meaning": "to imagine"
+    },
+    {
+     "part": "-ful (Old English)",
+     "meaning": "full of"
+    }
+   ],
+   "context": {
+    "text": "The author's ______ description of a city in the clouds delighted young readers, though no one believed that such a place could really exist.",
+    "options": [
+     "accurate",
+     "fanciful",
+     "technical",
+     "historical"
+    ],
+    "answer": 1,
+    "why": "A cloud city nobody believes in is an imaginative, unrealistic invention."
    }
   },
   {
@@ -82257,15 +82752,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "not likely to upset or offend anyone",
+     "synonyms": [
+      "harmless",
+      "mild",
+      "unobjectionable"
+     ],
+     "antonyms": [
+      "offensive",
+      "insulting"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In the early twentieth century, many popular songs were deliberately inoffensive, avoiding politics and controversy so that they could be played in any home or theater.",
+     "form": "inoffensive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "To keep the peace in the empire, Roman officials often treated local gods as inoffensive and allowed provincial peoples to keep their traditional worship.",
+     "form": "inoffensive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Chemists designed the new cleaning solution to have a faint, inoffensive scent, so that people in classrooms and offices would not complain about odors.",
+     "form": "inoffensive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Garter snakes are generally inoffensive to hikers, rarely approaching people and usually slipping away when disturbed.",
+     "form": "inoffensive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the new neighbor is so quiet and inoffensive that the village barely notices him, until a mysterious package arrives at his door.",
+     "form": "inoffensive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The old general's speech was polite and inoffensive, offering nothing that could upset the delicate guests at the king's banquet.",
+     "form": "inoffensive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that small talk about the weather is inoffensive, which is why strangers use it to start conversations without risking an argument.",
+     "form": "inoffensive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers studying advertising note that brands often choose inoffensive slogans to avoid angering potential customers, even if that makes the message less memorable.",
+     "form": "inoffensive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The museum replaced the controversial mural with an inoffensive landscape painting so that visitors would stop complaining at the front desk.",
+     "form": "inoffensive",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The comedian's inoffensive jokes about traffic and weekend plans kept the whole audience laughing without upsetting anyone.",
+     "form": "inoffensive",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1029,
     "zipf": 2.56,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "offendere (Latin)",
+     "meaning": "to strike against, to displease"
+    },
+    {
+     "part": "fendere (Latin)",
+     "meaning": "to strike"
+    }
+   ],
+   "context": {
+    "text": "The host kept her remarks ______ by sticking to food and travel, and she avoided politics so that guests with different views would stay comfortable.",
+    "options": [
+     "inoffensive",
+     "candid",
+     "pointed",
+     "elaborate"
+    ],
+    "answer": 0,
+    "why": "Avoiding politics so no one is upset keeps the talk free of offense."
    }
   },
   {
@@ -82278,15 +82873,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "willing to listen to and consider new ideas",
+     "synonyms": [
+      "open-minded",
+      "responsive",
+      "amenable"
+     ],
+     "antonyms": [
+      "resistant",
+      "closed-minded"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Many Japanese leaders in the 1870s were receptive to Western technology, sending delegations abroad to study railways, factories, and schools.",
+     "form": "receptive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Elizabeth I was receptive to advice from councilors such as William Cecil, who helped her manage England's finances and foreign policy.",
+     "form": "receptive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A scientist who is receptive to new evidence changes her views when experiments contradict her hypothesis, rather than defending an old idea at all costs.",
+     "form": "receptive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Physicists in the early twentieth century were often slow to accept quantum theory, though younger researchers proved more receptive to its strange predictions.",
+     "form": "receptive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the king's daughter is receptive to the stranger's unusual ideas and begins to question the old customs of the court.",
+     "form": "receptive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old woman is receptive to the wandering storyteller's tales, and she invites him to stay by her fire all winter.",
+     "form": "receptive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Organizational psychologists find that teams are more receptive to feedback when managers ask questions before offering criticism.",
+     "form": "receptive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers on persuasion note that audiences are more receptive to a message when it comes from a speaker they trust and respect.",
+     "form": "receptive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The city council was receptive to residents' complaints about speeding and agreed to install new crosswalks and lower the limit near the school.",
+     "form": "receptive",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Customers were receptive to the new subscription plan after the company added a free trial and promised that cancelling would be simple.",
+     "form": "receptive",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1030,
     "zipf": 3.32,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "receptivus (Late Latin)",
+     "meaning": "able to receive"
+    },
+    {
+     "part": "recipere (Latin)",
+     "meaning": "to take back, to receive"
+    },
+    {
+     "part": "capere (Latin)",
+     "meaning": "to take"
+    }
+   ],
+   "context": {
+    "text": "Because the principal was ______ to new ideas, she invited teachers to share their suggestions and quickly tried several of them.",
+    "options": [
+     "loyal",
+     "obedient",
+     "receptive",
+     "grateful"
+    ],
+    "answer": 2,
+    "why": "Inviting suggestions and trying them shows she was willing to consider new ideas."
    }
   },
   {
@@ -82299,15 +82994,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "causing severe harm or financial destruction",
+     "synonyms": [
+      "disastrous",
+      "devastating",
+      "catastrophic"
+     ],
+     "antonyms": [
+      "beneficial",
+      "constructive"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Thirty Years' War in the seventeenth century was ruinous for many German towns, which lost much of their population to battles, famine, and disease.",
+     "form": "ruinous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Louis XIV's costly wars proved ruinous for French finances, leaving the government deeply in debt by the time of his death in 1715.",
+     "form": "ruinous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A single large asteroid impact can have ruinous effects on life, as the one about 66 million years ago helped end the age of the dinosaurs.",
+     "form": "ruinous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Overgrazing can be ruinous for dry grasslands, since once the plants are gone the soil blows away and herders lose the pasture their animals need.",
+     "form": "ruinous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the gambler's ruinous habit of betting his wages every Friday leaves his family without food or heat by the end of winter.",
+     "form": "ruinous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the king's ruinous pride leads him to reject sensible advice, and his kingdom falls to an enemy he had called weak.",
+     "form": "ruinous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Economists warn that ruinous interest rates on payday loans can trap low-income families in a cycle of debt that is difficult to escape.",
+     "form": "ruinous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists note that war can have ruinous effects on communities, tearing apart families and destroying the trust that neighbors once shared.",
+     "form": "ruinous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Small farmers fear that a ruinous drought could wipe out their harvest and force them to sell land that has been in their families for generations.",
+     "form": "ruinous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Business owners said the ruinous cost of the new regulations could force several family restaurants to close within a year.",
+     "form": "ruinous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1033,
     "zipf": 2.69,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ruinosus (Latin)",
+     "meaning": "falling down, destructive"
+    },
+    {
+     "part": "ruina (Latin)",
+     "meaning": "a collapse"
+    },
+    {
+     "part": "ruere (Latin)",
+     "meaning": "to rush down, to fall"
+    }
+   ],
+   "context": {
+    "text": "The merchant's ______ decision to borrow heavily and invest everything in one ship left him bankrupt when the vessel sank in a storm.",
+    "options": [
+     "cautious",
+     "generous",
+     "popular",
+     "ruinous"
+    ],
+    "answer": 3,
+    "why": "A choice that left him bankrupt caused severe financial destruction."
    }
   },
   {
@@ -82320,15 +83115,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to hold someone's attention completely by being charming or interesting",
+     "synonyms": [
+      "enchant",
+      "fascinate",
+      "charm"
+     ],
+     "antonyms": [
+      "bore",
+      "repel"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Cleopatra's wit and diplomatic skill captivated powerful Roman leaders, helping her protect Egypt's independence for many years.",
+     "form": "captivated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Actors at the Globe Theatre could captivate noisy London crowds, holding merchants and nobles silent through long tragic speeches.",
+     "form": "captivate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers say a total solar eclipse can captivate viewers, as the sky darkens at midday and the Sun's glowing outer atmosphere becomes visible.",
+     "form": "captivate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Bioluminescent waves captivate beachgoers at night, when tiny glowing organisms flash blue light each time the water is disturbed.",
+     "form": "captivate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the traveling storyteller captivates the village children with tales of dragons, and they gather at his feet each evening.",
+     "form": "captivates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fairy tale, the mermaid's song captivated the sailors so completely that they forgot the rocks ahead.",
+     "form": "captivated",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists observe that charismatic leaders can captivate followers, who may trust such leaders because of personal appeal rather than careful evidence.",
+     "form": "captivate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Developmental psychologists observe that rhythmic music and moving lights captivate infants long before they understand spoken words.",
+     "form": "captivate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The young violinist captivated the concert hall, and the audience sat silent for several seconds after the final note before applauding.",
+     "form": "captivated",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "A new documentary series about the deep ocean has captivated viewers, with stunning footage of creatures that live miles below the surface.",
+     "form": "captivated",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1037,
     "zipf": 2.52,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "captivare (Latin)",
+     "meaning": "to take captive"
+    },
+    {
+     "part": "captivus (Latin)",
+     "meaning": "taken prisoner"
+    },
+    {
+     "part": "capere (Latin)",
+     "meaning": "to take"
+    }
+   ],
+   "context": {
+    "text": "Every evening the street magician would ______ passersby with card tricks so surprising that crowds stopped walking to watch.",
+    "options": [
+     "punish",
+     "measure",
+     "captivate",
+     "interview"
+    ],
+    "answer": 2,
+    "why": "Tricks so surprising that crowds stop to watch hold attention completely."
    }
   },
   {
@@ -82341,15 +83236,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "outstandingly bad in a shocking way",
+     "synonyms": [
+      "flagrant",
+      "glaring",
+      "blatant"
+     ],
+     "antonyms": [
+      "minor",
+      "trivial"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians consider the massacre at Amritsar in 1919, when troops fired on an unarmed crowd, an egregious abuse of power that shocked both Britain and India.",
+     "form": "egregious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Legal historians point to the Dred Scott ruling of 1857 as an egregious misreading of the Constitution, since it denied that Black Americans could ever be citizens.",
+     "form": "egregious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Reviewers condemned the study's egregious misconduct, noting that the authors had deleted data points that contradicted their dramatic conclusion.",
+     "form": "egregious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Marine biologists condemned the lab's egregious breach of protocol, which released invasive specimens into coastal waters and damaged local ecosystems.",
+     "form": "egregious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the headmaster's egregious cruelty toward the orphans shocks even the hardened inspector who visits the school.",
+     "form": "egregious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The narrator confesses his most egregious betrayal, selling his brother's land while the boy was away at war, and spends decades seeking forgiveness.",
+     "form": "egregious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that egregious injustices, such as segregation laws, can provoke widespread protest when ordinary people finally see how unfair the system is.",
+     "form": "egregious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Legal scholars say that courts reserve the harshest penalties for egregious offenses, in which the harm is severe and the wrongdoer showed no regard for others.",
+     "form": "egregious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Fact-checkers called the claim an egregious falsehood, since official records directly contradicted every number that the speaker cited.",
+     "form": "egregious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Passengers were outraged by the airline's egregious mistake of selling the same seats to hundreds of people, and many demanded refunds.",
+     "form": "egregious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1038,
     "zipf": 3.1,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "egregius (Latin)",
+     "meaning": "standing out from the herd"
+    },
+    {
+     "part": "e- (Latin)",
+     "meaning": "out"
+    },
+    {
+     "part": "grex (Latin)",
+     "meaning": "herd, flock"
+    }
+   ],
+   "context": {
+    "text": "The teacher said that copying an entire essay from the internet was an ______ violation of the honor code, not a simple slip that deserved a warning.",
+    "options": [
+     "egregious",
+     "technical",
+     "ordinary",
+     "unnoticed"
+    ],
+    "answer": 0,
+    "why": "A shocking, serious violation rather than a small slip is egregious."
    }
   },
   {
