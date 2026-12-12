@@ -1,0 +1,1084 @@
+[
+  {
+    "id": "majestic",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "impressively grand and dignified in appearance or manner",
+        "synonyms": [
+          "stately",
+          "grand",
+          "imposing"
+        ],
+        "antonyms": [
+          "modest",
+          "ordinary"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Visitors to ancient Thebes still marvel at the majestic columns of the Karnak temple, which rise above the sands as monuments to the power of the pharaohs.",
+        "form": "majestic",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During Queen Victoria's Diamond Jubilee in 1897, a majestic procession accompanied the monarch through London, past cheering crowds from across the empire.",
+        "form": "majestic",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Geologists describe the majestic walls of the Grand Canyon as a record of millions of years, with each colored layer marking a different age of rock.",
+        "form": "majestic",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists admire the majestic flight of the albatross, which can glide over the ocean for hours with barely a flap of its enormous wings.",
+        "form": "majestic",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the majestic old oak dominates the estate, and the family gathers beneath its wide branches at the end of every summer.",
+        "form": "majestic",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the majestic stranger enters the dusty tavern in a long, dark cloak, and every conversation stops at once.",
+        "form": "majestic",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that majestic public buildings, such as courthouses with tall columns, are often designed to inspire respect for the institutions inside.",
+        "form": "majestic",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Anthropologists record how a village chief's majestic headdress and slow, dignified walk signal his rank during ceremonies and festivals.",
+        "form": "majestic",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Tourists lined up at dawn to see the majestic cathedral, whose towers glowed pink in the early light above the old city.",
+        "form": "majestic",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Travel magazines highlighted the majestic mountain range, whose towering granite peaks and sweeping glaciers draw climbers from around the world.",
+        "form": "majestic",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "majestas (Latin)",
+        "meaning": "greatness, dignity"
+      },
+      {
+        "part": "maior (Latin)",
+        "meaning": "greater"
+      },
+      {
+        "part": "-icus (Latin suffix)",
+        "meaning": "having the quality of"
+      }
+    ],
+    "context": {
+      "text": "As the sun rose behind the snow-covered peaks, the travelers stopped to gaze at the ______ mountains, whose towering summits seemed to command the entire landscape.",
+      "options": [
+        "majestic",
+        "barren",
+        "treacherous",
+        "crowded"
+      ],
+      "answer": 0,
+      "why": "Vast peaks stretching across the horizon inspire awe, which is the quality of being grand."
+    }
+  },
+  {
+    "id": "incapable",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "lacking the ability or power to do something",
+        "synonyms": [
+          "unable",
+          "unqualified",
+          "powerless"
+        ],
+        "antonyms": [
+          "capable",
+          "able"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Many of the rulers who followed Charlemagne proved incapable of holding his empire together, and it split into separate kingdoms within a few decades.",
+        "form": "incapable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Under the Articles of Confederation, Congress was incapable of taxing citizens directly, leaving the national government dependent on contributions from the states.",
+        "form": "incapable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physicists note that an ordinary battery is incapable of powering a city, since the amount of energy stored in it is tiny compared with what a city uses.",
+        "form": "incapable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists explain that a mule is usually incapable of producing offspring, because its chromosomes from a horse and a donkey do not pair properly.",
+        "form": "incapable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the weary hero feels incapable of lifting the sword, and his companions must carry him from the battlefield.",
+        "form": "incapable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the king is incapable of telling a lie, and the courtiers must plan carefully before asking him any question.",
+        "form": "incapable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Researchers caution that long isolation can leave people feeling incapable of trusting others, even when supportive relationships become available.",
+        "form": "incapable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Developmental psychologists caution against assuming that young children are incapable of understanding fairness just because they cannot explain abstract moral principles.",
+        "form": "incapable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Critics said the government was incapable of responding to the crisis, pointing to months of delays and conflicting orders from different offices.",
+        "form": "incapable",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The company's old computer system proved incapable of handling the surge of orders, and the website crashed within an hour of the sale.",
+        "form": "incapable",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "incapabilis (Late Latin)",
+        "meaning": "not able to take or hold"
+      },
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "capere (Latin)",
+        "meaning": "to take, to hold"
+      }
+    ],
+    "context": {
+      "text": "Because the old bridge was too weak to hold heavy trucks, engineers declared it ______ of supporting modern traffic and closed it to everything but pedestrians.",
+      "options": [
+        "independent",
+        "incapable",
+        "worthy",
+        "aware"
+      ],
+      "answer": 1,
+      "why": "A weak bridge lacks the ability to bear heavy loads."
+    }
+  },
+  {
+    "id": "disastrous",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "causing great damage, loss, or failure",
+        "synonyms": [
+          "catastrophic",
+          "ruinous",
+          "calamitous"
+        ],
+        "antonyms": [
+          "beneficial",
+          "successful"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Napoleon's invasion of Russia in 1812 proved disastrous, as hunger, cold, and long marches destroyed most of his army before it could reach home.",
+        "form": "disastrous",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The disastrous stock market crash of 1929 destroyed vast amounts of investment wealth and deepened the economic instability that led to the Great Depression.",
+        "form": "disastrous",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Chemists warn that mixing certain household cleaners can have disastrous results, since the reaction may release toxic gases in a closed room.",
+        "form": "disastrous",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Ecologists report that the introduction of rabbits to Australia had disastrous effects, as the animals multiplied rapidly and stripped vast areas of vegetation.",
+        "form": "disastrous",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the disastrous dinner party ends in ruin when a candle ignites the curtains and drives the guests into the street.",
+        "form": "disastrous",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the king's disastrous decision to burn his own fleet leaves the kingdom open to attack from the sea.",
+        "form": "disastrous",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that closing a major factory can have disastrous effects on a small town, as shops, schools, and families all lose income.",
+        "form": "disastrous",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists note that a disastrous harvest in one region can raise food prices around the world, since many countries depend on imported grain.",
+        "form": "disastrous",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Analysts called the product launch disastrous, since the new phone overheated, sold poorly, and forced the company to recall thousands of units.",
+        "form": "disastrous",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Officials warned that a disastrous flood could follow if the aging dam failed, and thousands of residents downstream were told to prepare to leave.",
+        "form": "disastrous",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "desastre (Italian)",
+        "meaning": "ill-starred event"
+      },
+      {
+        "part": "dis- (Latin)",
+        "meaning": "apart, ill"
+      },
+      {
+        "part": "astro (Italian)",
+        "meaning": "star"
+      }
+    ],
+    "context": {
+      "text": "The coach called the season ______ after the team lost every game, the star players were injured, and the stadium was left half empty each week.",
+      "options": [
+        "controversial",
+        "predictable",
+        "disastrous",
+        "exhausting"
+      ],
+      "answer": 2,
+      "why": "Losing every game and losing injured stars shows a season of great failure."
+    }
+  },
+  {
+    "id": "humiliation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the painful feeling of being made to look foolish or lose dignity",
+        "synonyms": [
+          "shame",
+          "embarrassment",
+          "disgrace"
+        ],
+        "antonyms": [
+          "pride",
+          "honor"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "After the Treaty of Versailles in 1919, many Germans felt national humiliation at the terms, which blamed their country for the war and demanded large payments.",
+        "form": "humiliation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The surrender of Cornwallis at Yorktown in 1781 brought humiliation to Britain, as an entire army laid down its arms before American and French forces.",
+        "form": "humiliation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Psychologists who study stress report that public humiliation can trigger strong physical reactions, such as a racing heart and flushed skin, similar to responses to danger.",
+        "form": "humiliation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Researchers studying human hierarchies have examined how public humiliation can affect a person's willingness to join later group activities.",
+        "form": "humiliation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the proud heiress suffers deep humiliation when her fiance abandons her at the altar before the whole town.",
+        "form": "humiliation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the boy's humiliation burns when his classmates laugh at his torn coat, and he hides behind the school door.",
+        "form": "humiliation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that public punishments in earlier centuries, such as the stocks, relied on humiliation to enforce rules, though modern courts rarely use them.",
+        "form": "humiliation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators warn that humiliation in the classroom, such as mocking a student's wrong answer, can discourage children from speaking up for years.",
+        "form": "humiliation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The minister resigned in humiliation after a leaked video showed him lying to the press, and his party apologized to voters.",
+        "form": "humiliation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Players described the humiliation of losing the final by ten goals at home, and the coach apologized to the fans after the match.",
+        "form": "humiliation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "humiliatio (Late Latin)",
+        "meaning": "a lowering"
+      },
+      {
+        "part": "humiliare (Late Latin)",
+        "meaning": "to make humble"
+      },
+      {
+        "part": "humilis (Latin)",
+        "meaning": "low, humble"
+      }
+    ],
+    "context": {
+      "text": "His face turned red with ______ when the teacher read his poor test score aloud, and the whole class turned to stare at him.",
+      "options": [
+        "envy",
+        "excitement",
+        "curiosity",
+        "humiliation"
+      ],
+      "answer": 3,
+      "why": "Having a poor score read aloud before the class causes painful loss of dignity."
+    }
+  },
+  {
+    "id": "hesitation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a pause or delay caused by doubt or reluctance",
+        "synonyms": [
+          "reluctance",
+          "wavering",
+          "faltering"
+        ],
+        "antonyms": [
+          "eagerness",
+          "decisiveness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Without hesitation, Rosa Parks refused to give up her bus seat in Montgomery in 1955, an act that helped spark the civil rights movement.",
+        "form": "hesitation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Ancient writers describe Julius Caesar's hesitation before he crossed the Rubicon in 49 BCE, a step that defied the Senate and began a civil war.",
+        "form": "hesitation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Neuroscientists find that a moment of hesitation before a decision can improve accuracy, because the brain uses the delay to weigh the options.",
+        "form": "hesitation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Physicians note that a patient's hesitation before answering a question may suggest uncertainty, fear, or difficulty remembering the information.",
+        "form": "hesitation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the hero's hesitation at the cliff's edge lasts only a heartbeat, but it gives his pursuers time to close the distance.",
+        "form": "hesitation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the knight notices a flicker of hesitation in the dragon's eyes and uses the moment to strike.",
+        "form": "hesitation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that hesitation in conversation, such as long pauses or filler words, can lead listeners to think that a speaker lacks confidence.",
+        "form": "hesitation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists report that hesitation before taking a risk is common among teenagers, who often weigh the opinions of friends alongside the possible dangers.",
+        "form": "hesitation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Investors showed hesitation after the central bank's announcement, and trading slowed as many waited for clearer signs about interest rates.",
+        "form": "hesitation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The senator voted without hesitation against the bill, telling reporters that she had made up her mind weeks earlier.",
+        "form": "hesitation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "haesitatio (Latin)",
+        "meaning": "a stammering, uncertainty"
+      },
+      {
+        "part": "haesitare (Latin)",
+        "meaning": "to stick fast, to be undecided"
+      },
+      {
+        "part": "haerere (Latin)",
+        "meaning": "to stick, to cling"
+      }
+    ],
+    "context": {
+      "text": "When the waiter asked if she wanted dessert, she answered after only a moment's ______, then smiled and ordered the largest chocolate cake on the menu.",
+      "options": [
+        "hesitation",
+        "exhaustion",
+        "indifference",
+        "anticipation"
+      ],
+      "answer": 0,
+      "why": "A brief pause before answering shows a moment of doubt."
+    }
+  },
+  {
+    "id": "desperation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "extreme distress arising from a hopeless situation, often prompting drastic action",
+        "synonyms": [
+          "despair",
+          "hopelessness",
+          "urgency"
+        ],
+        "antonyms": [
+          "hope",
+          "contentment"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In the winter of 1846, the Donner Party's desperation grew as snow trapped them in the Sierra Nevada, and starving survivors turned to terrible measures to stay alive.",
+        "form": "desperation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During the Irish famine of the 1840s, desperation drove thousands of families to board crowded ships bound for North America in search of food and work.",
+        "form": "desperation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Psychologists find that desperation narrows attention, causing people to focus on immediate relief and to overlook the long-term cost of their choices.",
+        "form": "desperation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Zoologists note that animals driven by hunger and desperation will sometimes take risks they normally avoid, such as raiding villages for food.",
+        "form": "desperation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the widow's growing desperation leads her to pawn the last of her jewels, though she knows it will only delay her ruin.",
+        "form": "desperation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the stranded sailor's desperation grows each day, until he begins to scratch messages into driftwood and send them out to sea.",
+        "form": "desperation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that economic desperation can push people into dangerous work, as those with no savings accept jobs that carry serious risks.",
+        "form": "desperation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Criminologists report that some thefts are driven by desperation rather than greed, especially in places where wages are low and rents are high.",
+        "form": "desperation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Aid agencies said that desperation in the refugee camp was rising, as food supplies dwindled and winter approached without enough blankets.",
+        "form": "desperation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Voters in the struggling town voiced desperation over the closed factory, and many said that they would back any candidate who promised new jobs.",
+        "form": "desperation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "desperatio (Latin)",
+        "meaning": "loss of hope"
+      },
+      {
+        "part": "desperare (Latin)",
+        "meaning": "to lose hope"
+      },
+      {
+        "part": "de- + sperare (Latin)",
+        "meaning": "without + to hope"
+      }
+    ],
+    "context": {
+      "text": "With the rent overdue and no money left for food, the family's ______ grew by the day, and the father began taking risky jobs that he had once refused.",
+      "options": [
+        "stubbornness",
+        "desperation",
+        "ambition",
+        "resentment"
+      ],
+      "answer": 1,
+      "why": "Unpaid rent, no food, and risky jobs show hopelessness driving extreme action."
+    }
+  },
+  {
+    "id": "acquaintance",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a person one knows slightly but not closely",
+        "synonyms": [
+          "contact",
+          "connection",
+          "associate"
+        ],
+        "antonyms": [
+          "stranger",
+          "intimate"
+        ]
+      },
+      {
+        "pos": "noun",
+        "def": "slight knowledge or familiarity gained through experience",
+        "synonyms": [
+          "familiarity",
+          "awareness",
+          "knowledge"
+        ],
+        "antonyms": [
+          "ignorance"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Benjamin Franklin built a wide circle of acquaintances in Philadelphia, and many of these contacts later helped him found a library, a hospital, and a university.",
+        "form": "acquaintances",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Among fashionable circles in nineteenth-century England, formal introductions were often considered necessary before a gentleman could begin an acquaintance with an unfamiliar lady.",
+        "form": "acquaintance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Astronomers with only a slight acquaintance with a new telescope often misread its images, which is why training is required before the first observations.",
+        "form": "acquaintance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Chemistry students gain acquaintance with laboratory safety rules during the first week of class, long before they handle any dangerous materials.",
+        "form": "acquaintance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the narrator's casual acquaintance with the banker becomes important when the man offers him a job in the capital.",
+        "form": "acquaintance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old fisherman has acquaintances in every port, and sailors from distant ships stop to greet him on the quay.",
+        "form": "acquaintances",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that acquaintances often help people find jobs more effectively than close friends, since they connect individuals to groups beyond their own circle.",
+        "form": "acquaintances",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers who study neighborhoods note that casual acquaintances, such as shopkeepers and fellow commuters, shape daily life by creating familiar routines.",
+        "form": "acquaintances",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The senator said that her acquaintance with the dead man was slight, and that they had met only once at a charity dinner.",
+        "form": "acquaintance",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Recruiters report that even a brief acquaintance made at an industry conference can lead to a job referral if the candidate makes a strong impression.",
+        "form": "acquaintance",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "acointance (Old French)",
+        "meaning": "knowledge, familiarity"
+      },
+      {
+        "part": "accognoscere (Latin)",
+        "meaning": "to know well"
+      },
+      {
+        "part": "ad- + cognoscere (Latin)",
+        "meaning": "to + to get to know"
+      }
+    ],
+    "context": {
+      "text": "He was not a close friend but merely an ______ from work, someone she greeted in the hallway and sometimes shared an elevator ride with.",
+      "options": [
+        "confidant",
+        "mentor",
+        "acquaintance",
+        "companion"
+      ],
+      "answer": 2,
+      "why": "Greeting someone in the hallway describes a person known only slightly."
+    }
+  },
+  {
+    "id": "tempt",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to attract or persuade someone to want or do something unwise",
+        "synonyms": [
+          "lure",
+          "entice",
+          "seduce"
+        ],
+        "antonyms": [
+          "repel",
+          "deter"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "According to the Bible, the serpent tried to tempt Eve with the fruit of the forbidden tree, an episode that has shaped Western ideas about temptation for centuries.",
+        "form": "tempt",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The promise of gold tempted thousands of Americans to leave their homes in 1849 and travel to California, where few of them found great wealth.",
+        "form": "tempted",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Food-related sensory cues can activate brain reward pathways and tempt people to eat even when they are not hungry.",
+        "form": "tempt",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Botanists note that the sweet nectar of pitcher plants can tempt insects into slippery traps from which they cannot escape.",
+        "form": "tempt",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the villain offers the young clerk a purse of gold to tempt him into betraying his master, and the boy's hands tremble.",
+        "form": "tempt",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the witch tempts the children with a house of candy, and they are too hungry to think about danger.",
+        "form": "tempts",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that advertisers try to tempt shoppers with limited-time offers, because a sense of urgency can lead people to spend more than planned.",
+        "form": "tempt",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that people who keep sweets out of sight are less often tempted to snack, showing that the environment shapes behavior.",
+        "form": "tempted",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Banks warned customers that scammers tempt victims with promises of easy profits, and urged them to check the offer before sending any money.",
+        "form": "tempt",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Critics warned that payday loans tempt struggling borrowers with fast cash that leads to deeper debt.",
+        "form": "tempt",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "temptare (Latin)",
+        "meaning": "to test, to try"
+      },
+      {
+        "part": "tentare (Latin)",
+        "meaning": "to feel, to try"
+      }
+    ],
+    "context": {
+      "text": "The smell of fresh pastries from the bakery window was enough to ______ even those who had promised themselves to stay on a strict diet.",
+      "options": [
+        "educate",
+        "warn",
+        "release",
+        "tempt"
+      ],
+      "answer": 3,
+      "why": "Delicious smells can lure people toward something they had vowed to avoid."
+    }
+  },
+  {
+    "id": "longitudinal",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "involving repeated observation of the same subjects over time",
+        "synonyms": [
+          "repeated",
+          "ongoing",
+          "extended"
+        ],
+        "antonyms": [
+          "momentary",
+          "static"
+        ]
+      },
+      {
+        "pos": "adj",
+        "def": "running lengthwise rather than across",
+        "synonyms": [
+          "lengthwise",
+          "extended"
+        ],
+        "antonyms": [
+          "transverse",
+          "crosswise"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians build longitudinal datasets from parish registers by tracking the same households across successive records to study changes in work and residence.",
+        "form": "longitudinal",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Archaeologists have used records of Nile flood levels kept over centuries, a longitudinal source that shows how ancient Egyptians adapted to years of drought.",
+        "form": "longitudinal",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Biologists carry out longitudinal studies of wild chimpanzees, following the same individuals for decades to learn how they raise young and form alliances.",
+        "form": "longitudinal",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Engineers use longitudinal cuts in a steel beam to examine the grain of the metal, which shows how the material will bend under heavy loads.",
+        "form": "longitudinal",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the detective makes a longitudinal reading of the family's letters, uncovering gradual changes in their relationships over several decades.",
+        "form": "longitudinal",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the longitudinal crack running down the old ship's hull grows wider each winter, until the sailors fear it will split in two.",
+        "form": "longitudinal",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists favor longitudinal research because following the same people over many years shows how childhood experiences shape later income and health.",
+        "form": "longitudinal",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists note that longitudinal data on workers' pay can reveal how earnings change over a career, which a single-year snapshot cannot show.",
+        "form": "longitudinal",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Health agencies launched a longitudinal study of thousands of children to see how screen time affects sleep and learning over the next fifteen years.",
+        "form": "longitudinal",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The newspaper published a longitudinal analysis of the city's housing costs, comparing the same neighborhoods across thirty years of public records.",
+        "form": "longitudinal",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "longitudo (Latin)",
+        "meaning": "length"
+      },
+      {
+        "part": "longus (Latin)",
+        "meaning": "long"
+      },
+      {
+        "part": "-alis (Latin suffix)",
+        "meaning": "relating to"
+      }
+    ],
+    "context": {
+      "text": "The researchers designed a ______ study that would follow the same five hundred children from kindergarten to adulthood, measuring their health every year.",
+      "options": [
+        "retrospective",
+        "anonymous",
+        "longitudinal",
+        "sudden"
+      ],
+      "answer": 2,
+      "why": "Following the same children across many years is a long-term repeated-observation study."
+    }
+  },
+  {
+    "id": "socialize",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to mix with other people in a friendly way",
+        "synonyms": [
+          "mingle",
+          "mix",
+          "converse"
+        ],
+        "antonyms": [
+          "isolate",
+          "withdraw"
+        ]
+      },
+      {
+        "pos": "verb",
+        "def": "to train a person or animal to behave acceptably within a group",
+        "synonyms": [
+          "train",
+          "condition",
+          "educate"
+        ],
+        "antonyms": [
+          "neglect"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In eighteenth-century Paris, salon hostesses invited writers and nobles to socialize over conversation and tea, and many ideas of the Enlightenment spread there.",
+        "form": "socialize",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During the Gilded Age, wealthy families in New York spent summers in Newport, where they could socialize with others of their own rank at balls and dinners.",
+        "form": "socialize",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Marine biologists observe that young dolphins socialize within nursery pods, learning calls and feeding skills from older females.",
+        "form": "socialize",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Ethologists find that dogs that are not socialized with other animals as puppies may react with fear or aggression when they meet unfamiliar dogs.",
+        "form": "socialized",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the shy heroine dreads the ball, where she is expected to socialize with strangers and make polite conversation for hours.",
+        "form": "socialize",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the lonely lighthouse keeper rarely socializes, and he is startled when a fisherman knocks at his door on a stormy night.",
+        "form": "socializes",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists explain that families and schools socialize children, teaching them the customs, language, and rules of the society they will join.",
+        "form": "socialize",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Organizational psychologists find that workers who socialize with colleagues after hours often feel more connected to their jobs and are less likely to quit.",
+        "form": "socialize",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Public health officials urged residents to avoid crowds, though many people said they missed the chance to socialize with friends at cafes and clubs.",
+        "form": "socialize",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "University officials said the new student center was designed to help freshmen socialize, with cafes, game rooms, and open lounges on every floor.",
+        "form": "socialize",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "socialis (Latin)",
+        "meaning": "of companions, social"
+      },
+      {
+        "part": "socius (Latin)",
+        "meaning": "companion, ally"
+      },
+      {
+        "part": "-ize (Greek suffix)",
+        "meaning": "to make or to act like"
+      }
+    ],
+    "context": {
+      "text": "At the reception, guests were encouraged to ______ and form friendly connections rather than pursue professional opportunities or discuss shared memories.",
+      "options": [
+        "socialize",
+        "reminisce",
+        "collaborate",
+        "network"
+      ],
+      "answer": 0,
+      "why": "Chatting and laughing together over lemonade describes mixing in a friendly way."
+    }
+  }
+]
