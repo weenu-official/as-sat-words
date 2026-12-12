@@ -80972,15 +80972,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "impossible to hold back or control, especially in cheerfulness",
+     "synonyms": [
+      "uncontainable",
+      "exuberant",
+      "unstoppable"
+     ],
+     "antonyms": [
+      "subdued",
+      "restrained"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The irrepressible spirit of Londoners during the Blitz showed in their jokes and daily routines, as shopkeepers hung signs announcing business as usual above shattered windows.",
+     "form": "irrepressible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Benjamin Franklin's irrepressible curiosity led him from printing to experiments with electricity, and he never stopped inventing, from bifocal glasses to a more efficient stove.",
+     "form": "irrepressible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Puppies show an irrepressible urge to chew while their teeth are growing in, which is why trainers give them safe toys instead of trying to stop the habit.",
+     "form": "irrepressible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Naturalists notice the irrepressible chorus of male birds in spring, when lengthening daylight triggers hormones that push them to sing for hours at dawn.",
+     "form": "irrepressible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In Louisa May Alcott's Little Women, Jo's irrepressible energy leads her to climb trees, write plays, and speak her mind, even when proper society expects restraint.",
+     "form": "irrepressible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the irrepressible jester jokes so cheerfully that even the grumpy king, who has banned laughter at court, cannot stop himself from smiling.",
+     "form": "irrepressible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists observe that irrepressible humor often helps groups survive hardship, because shared laughter strengthens the bonds among people facing hard times together.",
+     "form": "irrepressible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists who study childhood note that an irrepressible class clown can both lift the mood and disrupt lessons, so teachers often channel such energy into drama or debate.",
+     "form": "irrepressible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Viewers loved the actress's irrepressible laughter during the live interview, which spread across social media in clips that people shared and replayed all week.",
+     "form": "irrepressible",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The marching band's irrepressible enthusiasm filled the stadium after the team's win, as drummers kept playing long after most of the crowd began to leave.",
+     "form": "irrepressible",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 984,
     "zipf": 2.56,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "reprimere (Latin)",
+     "meaning": "to press back, to hold in check"
+    },
+    {
+     "part": "premere (Latin)",
+     "meaning": "to press"
+    }
+   ],
+   "context": {
+    "text": "Even after the long bus ride, the children's ______ excitement spilled into laughter and songs, and no teacher could quiet them before the museum doors opened.",
+    "options": [
+     "mild",
+     "secret",
+     "polite",
+     "irrepressible"
+    ],
+    "answer": 3,
+    "why": "Excitement that no teacher could quiet is too strong to hold back."
    }
   },
   {
@@ -80993,15 +81093,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "expressing praise and good wishes for someone's success",
+     "synonyms": [
+      "laudatory",
+      "complimentary"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "In August 1858, Queen Victoria and President James Buchanan exchanged congratulatory messages across the first transatlantic telegraph cable, celebrating the new link between Britain and the United States.",
+     "form": "congratulatory",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After the Allied victory in 1945, leaders around the world exchanged congratulatory messages, and crowds in cities such as London and New York filled the streets to celebrate.",
+     "form": "congratulatory",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After chemists published evidence of a superheavy element, colleagues sent congratulatory emails praising the team's persistence through years of difficult experiments, though the claim still needed formal verification.",
+     "form": "congratulatory",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "After the successful landing of the rover, engineers shared hugs and congratulatory handshakes in mission control, then returned to their screens to check the first data.",
+     "form": "congratulatory",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the village gathers for a congratulatory feast after the young farmer's harvest wins the county prize, and the neighbors toast him one by one.",
+     "form": "congratulatory",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old queen delivers a congratulatory speech to the returning knights, praising their courage while secretly worrying about the cost of the war.",
+     "form": "congratulatory",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that congratulatory rituals, such as cards, toasts, and public announcements, help communities recognize milestones like graduations and weddings.",
+     "form": "congratulatory",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers studying workplace culture find that a congratulatory note from a manager can raise employees' sense of being valued, especially when it mentions specific accomplishments.",
+     "form": "congratulatory",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The mayor sent a congratulatory message to the local robotics team after it won the state championship, praising the students' hard work and teamwork.",
+     "form": "congratulatory",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Hundreds of congratulatory comments poured in under the author's post announcing her first published novel, with readers sharing stories of how her short stories had inspired them.",
+     "form": "congratulatory",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 985,
     "zipf": 2.73,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "congratulari (Latin)",
+     "meaning": "to wish joy"
+    },
+    {
+     "part": "con- (Latin)",
+     "meaning": "together, with"
+    },
+    {
+     "part": "gratulari (Latin)",
+     "meaning": "to rejoice, to show joy"
+    }
+   ],
+   "context": {
+    "text": "After the choir won first prize at the regional competition, the director received ______ notes from the principal and several parents, praising the singers for months of hard practice.",
+    "options": [
+     "congratulatory",
+     "apologetic",
+     "confidential",
+     "anonymous"
+    ],
+    "answer": 0,
+    "why": "Notes praising the singers for their success are congratulatory."
    }
   },
   {
@@ -81014,15 +81210,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "harmful or poisonous to health; very unpleasant",
+     "synonyms": [
+      "toxic",
+      "harmful",
+      "poisonous"
+     ],
+     "antonyms": [
+      "harmless",
+      "beneficial"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1858, the noxious smell of untreated sewage rising from the Thames, known as the Great Stink, pushed Parliament to approve a new sewer system for London.",
+     "form": "noxious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Soldiers in World War I feared noxious gas clouds, which burned the lungs and eyes and pushed armies to develop gas masks and issue them to troops at the front.",
+     "form": "noxious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Volcanoes release noxious gases such as sulfur dioxide, which can irritate the lungs and combine with water in the air to form acid rain.",
+     "form": "noxious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A faulty gas heater can fill a closed room with noxious carbon monoxide, an odorless gas that prevents blood from carrying oxygen to the body.",
+     "form": "noxious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In Charles Dickens's Bleak House, the noxious filth of London's poorest slums spreads sickness among the people who have no choice but to live there.",
+     "form": "noxious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the wizard brews a noxious potion that bubbles and stinks so badly that even the cat flees from the tower.",
+     "form": "noxious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists studying environmental justice find that noxious facilities, such as waste dumps and chemical plants, are often built near low-income neighborhoods with little political power.",
+     "form": "noxious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Urban planners note that residents tend to oppose noxious land uses, such as incinerators, near their homes, even when they agree that a city needs them somewhere.",
+     "form": "noxious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Residents near the landfill complained of noxious odors drifting across their yards and causing headaches, and officials ordered the company to install filters and cover the waste more often.",
+     "form": "noxious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Health officials warned drivers to avoid the highway after a chemical spill sent noxious fumes drifting toward nearby neighborhoods, and schools kept students indoors.",
+     "form": "noxious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 986,
     "zipf": 2.91,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "noxius (Latin)",
+     "meaning": "harmful"
+    },
+    {
+     "part": "nocere (Latin)",
+     "meaning": "to harm, to hurt"
+    }
+   ],
+   "context": {
+    "text": "Workers who cleaned the old storage tank wore masks and gloves because the ______ fumes inside could burn their throats and make them dizzy.",
+    "options": [
+     "seasonal",
+     "distant",
+     "noxious",
+     "silent"
+    ],
+    "answer": 2,
+    "why": "Fumes that burn throats and cause dizziness are harmful and poisonous."
    }
   },
   {
@@ -81035,15 +81327,109 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "eating or wanting something in very large amounts",
+     "synonyms": [
+      "ravenous",
+      "insatiable"
+     ],
+     "antonyms": [
+      "moderate"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Mongol Empire's voracious appetite for territory and tribute in the thirteenth century carried its armies from the steppes of Asia to the edge of Europe within a few decades.",
+     "form": "voracious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Voracious demand for sugar in eighteenth-century Europe drove planters to expand plantations in the Caribbean, a trade built on the forced labor of enslaved Africans.",
+     "form": "Voracious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Caterpillars are voracious eaters, and a single tomato hornworm can strip a whole plant of its leaves in a few days as it grows rapidly.",
+     "form": "voracious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Shrews have such a fast metabolism that they are voracious, eating close to their own body weight in insects each day to avoid starving.",
+     "form": "voracious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the fable, the voracious wolf swallows everything he finds on the farm, only to discover that he is still hungry when the sun sets.",
+     "form": "voracious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the young detective is a voracious reader who devours every mystery in the library and applies what she learns to a real case.",
+     "form": "voracious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists describe the voracious appetite of consumer culture for new products, which encourages people to replace goods that still work perfectly well.",
+     "form": "voracious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Educators note that voracious readers in childhood often build larger vocabularies, because each new book exposes them to words they rarely hear in conversation.",
+     "form": "voracious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The fast-growing company's voracious appetite for data has raised privacy concerns, as it collects information from users in ways they may not fully understand.",
+     "form": "voracious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Analysts say the city's voracious demand for electricity is rising as more data centers open, forcing utilities to plan new power plants and grid upgrades.",
+     "form": "voracious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 988,
     "zipf": 2.77,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "vorax (Latin)",
+     "meaning": "greedy in eating"
+    },
+    {
+     "part": "vorare (Latin)",
+     "meaning": "to devour, to swallow"
+    }
+   ],
+   "context": {
+    "text": "The teenager was a ______ reader who finished three novels each week and constantly asked the librarian for suggestions about what to read next.",
+    "options": [
+     "selective",
+     "voracious",
+     "forgetful",
+     "nervous"
+    ],
+    "answer": 1,
+    "why": "Finishing three novels a week shows she read in very large amounts."
    }
   },
   {
@@ -81056,15 +81442,114 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "not allowed to take part or receive something because of rules",
+     "synonyms": [
+      "disqualified",
+      "barred"
+     ],
+     "antonyms": [
+      "eligible",
+      "qualified"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Before 1920, women in most of the United States were ineligible to vote in national elections, until the Nineteenth Amendment guaranteed that right after decades of campaigning.",
+     "form": "ineligible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In ancient Athens, women, enslaved people, and foreign residents were ineligible for citizenship, so only a small share of the population could vote in the assembly.",
+     "form": "ineligible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Blood donors with certain infections are ineligible to give blood, since the disease could pass to the patients who receive the transfusion.",
+     "form": "ineligible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronaut candidates who fail strict vision or heart-health standards are ineligible for spaceflight, even when they hold advanced degrees in engineering or science.",
+     "form": "ineligible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the poor sailor's son is ineligible to marry the merchant's daughter under the village's strict rules, so the two meet in secret.",
+     "form": "ineligible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fairy tale, the king declares any suitor who fails the three riddles ineligible for the princess's hand, sending each one away from the palace.",
+     "form": "ineligible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that strict rules for public benefits can leave some needy families ineligible, even though their income is only slightly above the official limit.",
+     "form": "ineligible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers studying college access find that some students are ineligible for scholarships because of rules about residency, test scores, or enrollment status.",
+     "form": "ineligible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The league declared the player ineligible for the final game after he missed too many required practices, and the team had to change its lineup.",
+     "form": "ineligible",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Voters who miss the registration deadline in states that require advance registration are ineligible to cast ballots in the election, which is why officials remind residents weeks ahead of time.",
+     "form": "ineligible",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 989,
     "zipf": 3.29,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "eligere (Latin)",
+     "meaning": "to choose out"
+    },
+    {
+     "part": "legere (Latin)",
+     "meaning": "to choose, to gather"
+    }
+   ],
+   "context": {
+    "text": "Because he had not lived in the district for the required six months, the candidate was ______ to run for the city council, and his name was removed from the ballot.",
+    "options": [
+     "ineligible",
+     "impatient",
+     "unwilling",
+     "famous"
+    ],
+    "answer": 0,
+    "why": "Failing the residency rule meant he was not allowed to run."
    }
   },
   {
@@ -81077,15 +81562,114 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "not allowed to be accepted, especially as evidence in a court",
+     "synonyms": [
+      "disallowed",
+      "barred",
+      "excluded"
+     ],
+     "antonyms": [
+      "admissible"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In the Salem witch trials of 1692, courts accepted spectral evidence, testimony about visions that only the witness claimed to see, which modern judges would likely find inadmissible because it cannot be tested.",
+     "form": "inadmissible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1966, the Supreme Court's Miranda decision held that statements made during police questioning in custody could be inadmissible if suspects had not first been told their rights.",
+     "form": "inadmissible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Judges may rule DNA evidence inadmissible if serious contamination or chain-of-custody problems cast doubt on what the laboratory results truly show.",
+     "form": "inadmissible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Many courts exclude lie detector results as inadmissible, because scientists question whether such tests can consistently tell truthful answers from false ones.",
+     "form": "inadmissible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the courtroom novel, the defense lawyer argues that the letter is inadmissible because police seized it from the defendant's desk without a warrant, and the judge reluctantly agrees.",
+     "form": "inadmissible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the gossip's testimony is declared inadmissible as hearsay, since she only repeats a story she heard from someone else, and the crowd groans as the trial turns against the accuser.",
+     "form": "inadmissible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Legal scholars note that evidence gathered through illegal searches is often inadmissible, a rule meant to discourage police from breaking the law to win convictions.",
+     "form": "inadmissible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Legal psychologists note that jurors may struggle to ignore inadmissible information after they have heard it, even when a judge instructs them to disregard it.",
+     "form": "inadmissible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The defense asked the judge to rule the recorded phone call inadmissible, arguing that investigators had made it without the consent that state law requires from every person on the call.",
+     "form": "inadmissible",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "A federal judge declared the leaked document inadmissible, saying prosecutors could not prove who wrote it or whether it had been altered before it reached the press.",
+     "form": "inadmissible",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 990,
     "zipf": 2.77,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "admittere (Latin)",
+     "meaning": "to let in, to allow"
+    },
+    {
+     "part": "mittere (Latin)",
+     "meaning": "to send"
+    }
+   ],
+   "context": {
+    "text": "The lawyer objected, and the judge agreed that the rumor repeated by the witness was ______ in court, so the jury was told to ignore it.",
+    "options": [
+     "persuasive",
+     "lengthy",
+     "inadmissible",
+     "harmless"
+    ],
+    "answer": 2,
+    "why": "A judge telling the jury to ignore it means the rumor could not be accepted as evidence."
    }
   },
   {
@@ -81098,15 +81682,114 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "contrary to what is reasonable or expected, often on purpose",
+     "synonyms": [
+      "contrary",
+      "obstinate"
+     ],
+     "antonyms": [
+      "reasonable",
+      "agreeable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Some historians call King John's decision to refusal to compromise with either the pope or the barons perverse, since he seemed determined to alienate every ally before the crisis of 1215.",
+     "form": "perverse",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Prohibition in the United States had a perverse result: by banning alcohol in the 1920s, it helped fuel the growth of organized crime networks that profited from illegal sales.",
+     "form": "perverse",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some medicines meant to calm patients can cause a perverse reaction in a few people, making them more restless instead, which is why doctors monitor new prescriptions closely.",
+     "form": "perverse",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Ecologists have documented perverse outcomes when predators are removed to protect livestock, since prey populations can explode and then destroy the grazing land that farmers depend on.",
+     "form": "perverse",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In Edgar Allan Poe's story The Imp of the Perverse, the narrator confesses that a strange urge to do wrong, simply because it is forbidden, drove him to reveal his own crime.",
+     "form": "Perverse",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the folk tale, the perverse old miller refuses every offer of help, and the more his neighbors insist, the harder he works to do the opposite.",
+     "form": "perverse",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that some well-meant welfare rules have perverse effects, such as sharp benefit cutoffs that may discourage recipients from earning more.",
+     "form": "perverse",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists describe a perverse incentive as a reward that encourages the very behavior a rule was meant to prevent, such as paying officials by the number of fines issued.",
+     "form": "perverse",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics argued that the new parking fee had a perverse effect, since drivers avoided it by circling nearby streets for longer and made traffic worse for everyone.",
+     "form": "perverse",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Commentators called it perverse that the company cut its safety staff right after a series of accidents, a decision that seemed to invite even more problems.",
+     "form": "perverse",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 991,
     "zipf": 3.19,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "perversus (Latin)",
+     "meaning": "turned the wrong way"
+    },
+    {
+     "part": "per- (Latin)",
+     "meaning": "away, wrongly"
+    },
+    {
+     "part": "vertere (Latin)",
+     "meaning": "to turn"
+    }
+   ],
+   "context": {
+    "text": "Told that the bridge was closed, the ______ driver steered straight toward the barrier anyway, just to prove that no sign could tell him what to do.",
+    "options": [
+     "patient",
+     "perverse",
+     "careful",
+     "confused"
+    ],
+    "answer": 1,
+    "why": "Doing the opposite of a warning just to defy it is stubbornly contrary."
    }
   },
   {
@@ -81119,15 +81802,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to reduce or cancel the effect of something by acting against it",
+     "synonyms": [
+      "neutralize",
+      "offset",
+      "counterbalance"
+     ],
+     "antonyms": [
+      "reinforce",
+      "amplify"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the 1918 influenza pandemic, some cities tried to counteract the spread of disease by closing schools and banning public gatherings, with varying success.",
+     "form": "counteract",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicians in the Middle Ages sometimes applied cold cloths to counteract a patient's dangerous fever, hoping to lower body temperature before the illness grew worse.",
+     "form": "counteract",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Antacids counteract stomach acid by chemically neutralizing it, which relieves the burning feeling that heartburn can cause in the chest.",
+     "form": "counteract",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Plants in dry climates often have thick, waxy leaves that counteract water loss, helping them survive for long periods without rain.",
+     "form": "counteract",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the tale, the apprentice hurries to counteract the sorcerer's spell before the village is buried in snow.",
+     "form": "counteract",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the captain orders extra sails raised so that a strengthening wind will counteract the current that keeps pushing the ship toward the rocks.",
+     "form": "counteract",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that community programs can counteract the isolation felt by newcomers to a city by creating places where neighbors meet and share meals.",
+     "form": "counteract",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Public health campaigns try to counteract vaccine misinformation by sharing clear data from local doctors that answers parents' most common fears.",
+     "form": "counteract",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The city planted trees along its busiest streets to counteract the heat that pavement and buildings trap, lowering summer temperatures in crowded neighborhoods.",
+     "form": "counteract",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Airlines offer tips to help passengers counteract jet lag, such as adjusting sleep schedules before long flights and getting daylight at the destination.",
+     "form": "counteract",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 993,
     "zipf": 3.19,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "contra (Latin)",
+     "meaning": "against"
+    },
+    {
+     "part": "agere (Latin)",
+     "meaning": "to do, to act"
+    }
+   ],
+   "context": {
+    "text": "Farmers sometimes add lime to the soil to ______ its acidity, since crops such as wheat grow poorly when the ground is too sour.",
+    "options": [
+     "predict",
+     "inherit",
+     "measure",
+     "counteract"
+    ],
+    "answer": 3,
+    "why": "Lime is added to cancel out the soil's acidity."
    }
   },
   {
@@ -81140,15 +81919,110 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "able to speak or write a language smoothly and easily",
+     "synonyms": [
+      "proficient",
+      "smooth"
+     ],
+     "antonyms": [
+      "halting",
+      "hesitant"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Many merchants along the ancient Silk Road became fluent in several languages, since trading with distant partners required them to bargain in tongues far from home.",
+     "form": "fluent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After the Norman Conquest of 1066, many English nobles became fluent in French, the language of the new rulers, while ordinary people kept speaking English.",
+     "form": "fluent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Research on bilingual brains suggests that people who are fluent in two languages must constantly manage competition between them, though whether this sharpens attention remains debated.",
+     "form": "fluent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Linguists note that children can become fluent in a new language more easily when they hear it daily, because frequent, meaningful exposure and interaction support learning.",
+     "form": "fluent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the governess is fluent in French, and she delights the children by reading them fairy tales from Paris in the original language.",
+     "form": "fluent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The narrator of the story admires the traveling scholar, who is fluent in six languages and can argue philosophy with strangers in any marketplace.",
+     "form": "fluent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that immigrants who become fluent in the local language often find it easier to get jobs, make friends, and take part in civic life.",
+     "form": "fluent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Education researchers find that students become fluent in a foreign language faster when they practice speaking and writing in real conversations every day.",
+     "form": "fluent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The interpreter, fluent in Mandarin and English, translated each speech at the international summit so that the delegates could follow every point.",
+     "form": "fluent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many employers now prefer job candidates who are fluent in a second language, because global customers expect service in their own language.",
+     "form": "fluent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 996,
     "zipf": 3.52,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "fluens (Latin)",
+     "meaning": "flowing"
+    },
+    {
+     "part": "fluere (Latin)",
+     "meaning": "to flow"
+    }
+   ],
+   "context": {
+    "text": "After two years of living in Madrid, Lena had become ______ in Spanish and could joke with her neighbors without stopping to search for words.",
+    "options": [
+     "fluent",
+     "famous",
+     "tired",
+     "generous"
+    ],
+    "answer": 0,
+    "why": "Joking without searching for words shows she speaks the language smoothly."
    }
   },
   {
@@ -81161,15 +82035,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "deserving a penalty, especially under the law",
+     "synonyms": [
+      "penalizable",
+      "sanctionable"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "In medieval Europe, theft was punishable by public penalties such as fines, whipping, or even hanging, depending on the value of what was stolen.",
+     "form": "punishable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Under Hammurabi's Code, written in Babylon about 1754 BCE, offenses such as kidnapping and certain thefts were punishable by death, and penalties often depended on the social rank of the victim.",
+     "form": "punishable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Falsifying data in a government-funded study can be punishable under fraud laws, and it can also lead to retraction of the paper or the end of a scientific career.",
+     "form": "punishable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Dumping toxic chemicals into a river is punishable under environmental laws in many countries, because the poison can harm fish, plants, and people downstream.",
+     "form": "punishable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In Charles Dickens's Great Expectations, helping a convict escape was a crime punishable by harsh penalties, which is why young Pip lives in fear after bringing him food.",
+     "form": "punishable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fairy tale, the king announces that entering the enchanted garden is punishable by exile, yet the curious youngest prince slips through the gate at night.",
+     "form": "punishable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Legal sociologists note that acts punishable by law differ from place to place, so behavior that is a crime in one society may be ordinary in another.",
+     "form": "punishable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists find that people are more likely to obey rules when they believe breaking them is punishable and when they see that the rules are applied fairly.",
+     "form": "punishable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Officials reminded residents that in many states using a phone while driving is punishable by a fine, and police announced extra patrols along the busiest highways.",
+     "form": "punishable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The company warned employees that sharing customer data without permission may lead to dismissal and, where it breaks privacy law, is also punishable by legal penalties.",
+     "form": "punishable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1009,
     "zipf": 3.3,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "punire (Latin)",
+     "meaning": "to penalize"
+    },
+    {
+     "part": "poena (Latin)",
+     "meaning": "penalty"
+    },
+    {
+     "part": "-able (Latin)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "A sign at the park entrance warned visitors that feeding the wildlife was ______ by a fine of one hundred dollars.",
+    "options": [
+     "recommended",
+     "measured",
+     "punishable",
+     "celebrated"
+    ],
+    "answer": 2,
+    "why": "A warning that feeding wildlife brings a fine means it is deserving of a penalty."
    }
   },
   {
