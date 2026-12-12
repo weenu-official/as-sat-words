@@ -95453,15 +95453,114 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "music played to support a singer or instrument, or something added",
+     "synonyms": [
+      "backing",
+      "support",
+      "supplement"
+     ],
+     "antonyms": [
+      "solo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Greek tragedies were performed with the accompaniment of the aulos, a double-piped reed instrument whose music shaped the mood of each choral song.",
+     "form": "accompaniment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Silent films of the early 1900s were shown with live piano accompaniment, and a skilled player could change the mood of a scene in seconds.",
+     "form": "accompaniment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Acousticians note that a violin sounds fuller with piano accompaniment in a hall with a wooden stage, because the floor reflects and strengthens the low notes.",
+     "form": "accompaniment",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Food scientists explain that lemon juice is a useful accompaniment to fish because its acid reacts with smelly amine compounds and makes them less volatile.",
+     "form": "accompaniment",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the singer's voice trembles when the harp accompaniment stops, and the silent hall seems to lean forward to hear her.",
+     "form": "accompaniment",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the minstrel plays a gentle accompaniment on his lute while the princess tells the court about her long voyage.",
+     "form": "accompaniment",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that background music is often chosen as an accompaniment to shopping, since slow tunes may keep customers in the store longer.",
+     "form": "accompaniment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that quiet instrumental accompaniment can help some students concentrate, though lyrics may distract people who are reading difficult texts.",
+     "form": "accompaniment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Local arts festivals increasingly offer musical accompaniment at poetry readings, hoping to attract audiences who might otherwise avoid literary events.",
+     "form": "accompaniment",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many restaurants now offer a small salad as a free accompaniment to the main dish, hoping to please diners who want a lighter meal.",
+     "form": "accompaniment",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 536,
     "zipf": 3.22,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "accompagner (French)",
+     "meaning": "to go along with"
+    },
+    {
+     "part": "ad- (Latin)",
+     "meaning": "to, toward"
+    },
+    {
+     "part": "panis (Latin)",
+     "meaning": "bread (companion = one who shares bread)"
+    }
+   ],
+   "context": {
+    "text": "The pianist's gentle ______ allowed the young singer's voice to remain the center of attention, supporting each phrase without ever covering it.",
+    "options": [
+     "accompaniment",
+     "improvisation",
+     "rehearsal",
+     "intermission"
+    ],
+    "answer": 0,
+    "why": "Music that supports a singer without covering her is an accompaniment."
    }
   },
   {
@@ -95474,15 +95573,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the act of hiding something from view or knowledge",
+     "synonyms": [
+      "hiding",
+      "secrecy",
+      "camouflage"
+     ],
+     "antonyms": [
+      "disclosure",
+      "revelation"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The concealment of treasure by pirates became a favorite subject of legend, though few real pirates buried loot and most spent their gains quickly.",
+     "form": "concealment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During the Second World War, families in Europe risked their lives in the concealment of Jewish neighbors in attics, cellars, and false walls.",
+     "form": "concealment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists note that the concealment of a nest is a key to survival, as eggs hidden among leaves are far less likely to be found by predators.",
+     "form": "concealment",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Many insects rely on concealment, with colors and shapes that blend into bark or leaves so that hungry birds pass them by.",
+     "form": "concealment",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heir's concealment of the letter in a hollow book keeps the family secret safe for ten more years.",
+     "form": "concealment",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the thief's concealment behind the heavy curtain ends when his boots peek out below and the guard clears his throat.",
+     "form": "concealment",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that the concealment of poverty can be a source of shame, as families hide worn clothing and unpaid bills from visiting neighbors.",
+     "form": "concealment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that the concealment of a painful secret can create stress, since people must constantly watch what they say.",
+     "form": "concealment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The investigators charged the director with the concealment of safety reports, saying he had kept the damaging results from regulators for two years.",
+     "form": "concealment",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Environmental groups accused the factory of the concealment of toxic waste, after divers found barrels hidden beneath the harbor's muddy floor.",
+     "form": "concealment",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 545,
     "zipf": 2.92,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "concelare (Latin, via Old French conceler)",
+     "meaning": "to hide"
+    },
+    {
+     "part": "con- (Latin)",
+     "meaning": "thoroughly"
+    },
+    {
+     "part": "celare (Latin)",
+     "meaning": "to hide"
+    }
+   ],
+   "context": {
+    "text": "The contractor's ______ of structural cracks behind fresh drywall delayed repairs until the ceiling finally sagged, and by then the damage had spread across several rooms of the old house.",
+    "options": [
+     "inspection",
+     "concealment",
+     "reinforcement",
+     "exposure"
+    ],
+    "answer": 1,
+    "why": "Hiding cracks behind drywall is the act of keeping them from view."
    }
   },
   {
@@ -95495,15 +95694,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the state of being private and away from others",
+     "synonyms": [
+      "isolation",
+      "solitude",
+      "privacy"
+     ],
+     "antonyms": [
+      "company",
+      "publicity"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval monks sought seclusion in remote monasteries, where silence and a simple routine were meant to leave their minds free for prayer.",
+     "form": "seclusion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Emily Dickinson lived in near seclusion in her family's home in Amherst, writing nearly two thousand poems that few people saw before her death.",
+     "form": "seclusion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Naturalists note that many forest owls live in seclusion, resting in tree holes by day and hunting alone by night.",
+     "form": "seclusion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Field biologists note that snow leopards live in extreme seclusion across high Asian ridges, so direct observation of their hunting is rare.",
+     "form": "seclusion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the widow retreats into seclusion after the funeral, closing the shutters and refusing every visitor for a month.",
+     "form": "seclusion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the hermit's seclusion is broken when a lost child knocks at his door in the middle of a snowstorm.",
+     "form": "seclusion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that celebrities sometimes seek seclusion, buying remote homes with high walls to protect themselves from constant attention.",
+     "form": "seclusion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that periods of seclusion can refresh some people, though long isolation may harm others and lead to loneliness.",
+     "form": "seclusion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The authors rented a cabin in the mountains for a week of seclusion, hoping to finish their manuscript without phone calls or email.",
+     "form": "seclusion",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many hotels now market seclusion as a luxury, offering private beaches and villas hidden from the main road for guests who want quiet.",
+     "form": "seclusion",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 546,
     "zipf": 2.92,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "seclusio (Latin)",
+     "meaning": "a shutting off"
+    },
+    {
+     "part": "secludere (Latin)",
+     "meaning": "to shut off, to confine apart"
+    },
+    {
+     "part": "claudere (Latin)",
+     "meaning": "to shut"
+    }
+   ],
+   "context": {
+    "text": "After the long campaign, the senator spent a month in ______ at her mountain cabin, answering no calls and seeing only her closest friends.",
+    "options": [
+     "office",
+     "triumph",
+     "seclusion",
+     "debate"
+    ],
+    "answer": 2,
+    "why": "Answering no calls and seeing few people describes a state of privacy and separation."
    }
   },
   {
@@ -95516,15 +95815,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a memory of something from the past",
+     "synonyms": [
+      "memory",
+      "remembrance",
+      "reminiscence"
+     ],
+     "antonyms": [
+      "forgetfulness",
+      "oblivion"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In the early Roman Republic, oral recollection passed down within aristocratic families preserved traditions of ancestral service alongside formal priestly records.",
+     "form": "recollection",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many soldiers' recollections of the trenches in World War I were published as diaries, helping later readers understand life at the front.",
+     "form": "recollections",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Neuroscientists find that each recollection of an event is partly rebuilt by the brain, so details can change slightly every time a memory is recalled.",
+     "form": "recollection",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists find that Clark's nutcrackers can locate thousands of hidden seeds months later, a feat of recollection that scientists call spatial memory.",
+     "form": "recollection",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the old sailor's recollection of the storm grows more detailed each time he tells it, until even his sons doubt the story.",
+     "form": "recollection",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the princess has no recollection of her childhood, and only a faded ribbon hints at the happy years she has forgotten.",
+     "form": "recollection",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that families keep shared recollections alive through photographs and stories told at holiday meals.",
+     "form": "recollections",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that a strong smell can trigger a sudden recollection, bringing back scenes from childhood that people had not thought about in years.",
+     "form": "recollection",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The witness's recollection of the abandoned building was unusually detailed, including the broken windows, the rusted gate, and the faded sign above the entrance.",
+     "form": "recollection",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Former colleagues shared their recollections of the retired editor at a memorial dinner, laughing over stories from the old newsroom.",
+     "form": "recollections",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 547,
     "zipf": 3.28,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "recollectio (Latin)",
+     "meaning": "a gathering again"
+    },
+    {
+     "part": "recolligere (Latin)",
+     "meaning": "to gather again"
+    },
+    {
+     "part": "legere (Latin)",
+     "meaning": "to gather, to read"
+    }
+   ],
+   "context": {
+    "text": "The old man's ______ of the village was so clear that he could name every family on the street, though he had left sixty years earlier.",
+    "options": [
+     "dislike",
+     "fear",
+     "plan",
+     "recollection"
+    ],
+    "answer": 3,
+    "why": "Naming every family after sixty years shows a clear memory of the past."
    }
   },
   {
@@ -95537,15 +95936,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the natural color and look of a person's facial skin, or the general character of something",
+     "synonyms": [
+      "skin tone",
+      "coloring",
+      "character"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "Elizabethan women sometimes used white lead paste to lighten their complexion, a fashion that slowly poisoned them and left their skin damaged and gray.",
+     "form": "complexion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Victorian writers often judged health by complexion, describing a rosy face as a sign of vigor and a pale one as a sign of illness.",
+     "form": "complexion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Dermatologists note that complexion changes with age, as skin makes less collagen and loses some of the firmness that gives young faces their smoothness.",
+     "form": "complexion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists explain that melanin gives skin its pigment and helps protect darker complexions against ultraviolet radiation, which reduces some kinds of sun damage.",
+     "form": "complexions",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine's pale complexion contrasts with the sunburned faces of the farm hands, marking her as a visitor from the city.",
+     "form": "complexion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the sailor's weathered complexion tells the villagers that he has spent many years at sea in the wind and sun.",
+     "form": "complexion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that the political complexion of a neighborhood can change after new residents arrive, as voting patterns shift from one election to another.",
+     "form": "complexion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Analysts said the court's new complexion, after three appointments in two years, would likely change how it treats many long-standing cases.",
+     "form": "complexion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Skin care companies often promise a clearer complexion, though doctors warn that few creams can change the color or texture of skin.",
+     "form": "complexion",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Photographers use soft lighting to flatter a model's complexion, since harsh lamps can exaggerate small blemishes and uneven color.",
+     "form": "complexion",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 555,
     "zipf": 3.29,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "complexio (Latin)",
+     "meaning": "combination, bodily constitution"
+    },
+    {
+     "part": "complecti (Latin)",
+     "meaning": "to embrace, to encompass"
+    },
+    {
+     "part": "plectere (Latin)",
+     "meaning": "to weave, to braid"
+    }
+   ],
+   "context": {
+    "text": "The doctor noted her patient's pale ______ and asked whether he had been sleeping, for his skin looked grayer than it had a month earlier.",
+    "options": [
+     "complexion",
+     "posture",
+     "handwriting",
+     "schedule"
+    ],
+    "answer": 0,
+    "why": "The color of a person's facial skin is the complexion."
    }
   },
   {
@@ -95558,15 +96054,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a person's face or its expression",
+     "synonyms": [
+      "face",
+      "expression",
+      "visage"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman sculptors prized realistic portraits, and busts of senators show stern countenances with deep lines that suggest age, experience, and seriousness.",
+     "form": "countenances",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Nineteenth-century portrait painters studied the human countenance closely, believing that subtle shifts around the eyes and mouth revealed a sitter's moral character.",
+     "form": "countenance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Anatomists note that a human countenance is moved by dozens of tiny facial muscles, which together create the wide range of expressions people can show.",
+     "form": "countenance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Researchers find that people read emotions from a countenance within a fraction of a second, long before they can explain what they have seen.",
+     "form": "countenance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the stern countenance of the headmaster softens when he reads the boy's letter, and the children see a gentler man.",
+     "form": "countenance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the traitor's cheerful countenance betrays no hint of guilt as he raises his glass to toast the king.",
+     "form": "countenance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that a cheerful countenance is often expected from service workers, who may be asked to smile at customers all day.",
+     "form": "countenance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that a calm countenance can reassure frightened patients, since people look at a doctor's face for signs of hope or danger.",
+     "form": "countenance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The prime minister's grim countenance as he left the meeting told reporters that the talks had failed before a word was spoken.",
+     "form": "countenance",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Visitors to the museum paused before the portrait, struck by the sad countenance of a young woman painted nearly four centuries ago.",
+     "form": "countenance",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 556,
     "zipf": 2.91,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "contenance (Old French)",
+     "meaning": "bearing, demeanor"
+    },
+    {
+     "part": "continere (Latin)",
+     "meaning": "to hold together"
+    },
+    {
+     "part": "tenere (Latin)",
+     "meaning": "to hold"
+    }
+   ],
+   "context": {
+    "text": "The teacher's friendly ______ put the nervous students at ease, and by the end of the first lesson they were laughing and raising their hands.",
+    "options": [
+     "punishment",
+     "countenance",
+     "handwriting",
+     "accent"
+    ],
+    "answer": 1,
+    "why": "A friendly face and expression is what calms nervous students."
    }
   },
   {
@@ -95579,15 +96172,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "skill in using the hands or mind quickly and neatly",
+     "synonyms": [
+      "skill",
+      "nimbleness",
+      "adroitness"
+     ],
+     "antonyms": [
+      "clumsiness",
+      "awkwardness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman gladiators trained to develop dexterity with sword and shield, for a quick wrist could decide a fight as surely as raw strength.",
+     "form": "dexterity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Leonardo da Vinci's dexterity as a draftsman let him sketch the folds of cloth and the muscles of the hand with astonishing precision.",
+     "form": "dexterity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Neurologists note that manual dexterity depends on fine control by the brain, and that damage to certain regions can make buttoning a shirt a difficult task.",
+     "form": "dexterity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Surgeons train for years to develop dexterity, practicing on models until their hands can tie tiny knots inside the body without hesitation.",
+     "form": "dexterity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the pickpocket's dexterity is so great that the victim never feels the watch leave his pocket.",
+     "form": "dexterity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the juggler's dexterity astonishes the court, as seven glass spheres spin in the air without a single one falling.",
+     "form": "dexterity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that crafts such as weaving and woodcarving depend on dexterity passed down through years of watching and imitation.",
+     "form": "dexterity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that playing a musical instrument can improve a child's dexterity, since finger exercises strengthen the link between eye and hand.",
+     "form": "dexterity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The goalkeeper's dexterity saved the match, as he twisted in mid-air to push a fast shot over the crossbar with his fingertips.",
+     "form": "dexterity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Employers in electronics factories look for dexterity in applicants, since assembling tiny parts requires steady hands and sharp eyes.",
+     "form": "dexterity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 562,
     "zipf": 3.07,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "dexteritas (Latin)",
+     "meaning": "skill, readiness"
+    },
+    {
+     "part": "dexter (Latin)",
+     "meaning": "right (hand), skillful"
+    },
+    {
+     "part": "dex- (Proto-Indo-European)",
+     "meaning": "right, on the right side"
+    }
+   ],
+   "context": {
+    "text": "The jeweler's ______ was remarkable, for she could set a diamond the size of a grain of rice without once touching the stone with her fingers.",
+    "options": [
+     "patience",
+     "generosity",
+     "dexterity",
+     "strength"
+    ],
+    "answer": 2,
+    "why": "Setting a tiny stone with such care shows quick, neat skill of the hands."
    }
   },
   {
@@ -95600,15 +96293,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "physical or mental effort, especially strenuous effort",
+     "synonyms": [
+      "effort",
+      "labor",
+      "strain"
+     ],
+     "antonyms": [
+      "rest",
+      "ease"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Building the transcontinental railroad demanded relentless physical exertion from crews who laid iron track across steep mountain passes with hand tools.",
+     "form": "exertion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Mountaineers on Everest need extreme exertion at high altitude, where thin air forces climbers to rest for several breaths after nearly every step.",
+     "form": "exertion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physiologists note that heavy exertion raises the heart rate and breathing, and that muscles need more oxygen than the body can supply at once.",
+     "form": "exertion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Doctors warn that sudden exertion in hot weather can cause heat stroke, particularly for older people who have not exercised in months.",
+     "form": "exertion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the miller's exertion at harvest leaves him too tired to eat, and he falls asleep at the table with the spoon in his hand.",
+     "form": "exertion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the young climber's exertion shows in his shaking legs as he hauls himself up the last meter of the icy cliff.",
+     "form": "exertion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that physical exertion in farm and factory work has often been poorly paid, though the jobs wear out the body.",
+     "form": "exertion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that mental exertion, such as solving hard problems for hours, can leave people as tired as physical work does.",
+     "form": "exertion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Hikers rested at the summit after the exertion of the steep climb, sharing water and watching the clouds drift below them.",
+     "form": "exertion",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Health officials warned outdoor laborers against heavy exertion during the heat wave, since high temperatures raise the risk of heat stroke.",
+     "form": "exertion",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 572,
     "zipf": 2.9,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "exsertus (Latin)",
+     "meaning": "thrust out"
+    },
+    {
+     "part": "exserere (Latin)",
+     "meaning": "to thrust out, to stretch forth"
+    },
+    {
+     "part": "serere (Latin)",
+     "meaning": "to join, to bind"
+    }
+   ],
+   "context": {
+    "text": "After the ______ of carrying the heavy supplies up the mountain, the porters slept for ten hours without moving.",
+    "options": [
+     "comfort",
+     "delay",
+     "boredom",
+     "exertion"
+    ],
+    "answer": 3,
+    "why": "Carrying heavy loads uphill is strenuous physical effort."
    }
   },
   {
@@ -95621,15 +96414,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a strong hope or ambition to achieve something",
+     "synonyms": [
+      "ambition",
+      "wish",
+      "yearning"
+     ],
+     "antonyms": [
+      "apathy",
+      "indifference"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The aspiration of nineteenth-century suffragists to win voting rights for women drove decades of petitions, marches, and legislative lobbying.",
+     "form": "aspiration",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Martin Luther King Jr. gave voice to the aspirations of millions in 1963, describing a country where all people would be judged by their character.",
+     "form": "aspirations",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astrobiologists pursue the long-term aspiration of detecting signs of life on distant planets, designing telescopes that can analyze the gases in their atmospheres.",
+     "form": "aspiration",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Medical researchers describe the aspiration to cure diseases such as cancer as a driving force that keeps laboratories working through many failed experiments.",
+     "form": "aspiration",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the shepherd's aspiration to become a scholar is mocked by his neighbors, who think books are not meant for the poor.",
+     "form": "aspiration",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the young dancer's aspiration burns brightly, and she practices through the night to win a place in the royal ballet.",
+     "form": "aspiration",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that the aspirations of immigrant families often center on education, as parents work long hours so that their children can attend college.",
+     "form": "aspirations",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that high aspirations can motivate effort, though goals that are too distant may discourage people if they see no steps toward them.",
+     "form": "aspirations",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The mayor said the new library reflects the city's aspiration to give every child a chance to read, learn, and succeed.",
+     "form": "aspiration",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many graduates share the aspiration to start a company, and universities now offer courses and funding for young founders.",
+     "form": "aspiration",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 573,
     "zipf": 3.3,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "aspiratio (Latin)",
+     "meaning": "a breathing upon, a striving"
+    },
+    {
+     "part": "aspirare (Latin)",
+     "meaning": "to breathe upon, to strive for"
+    },
+    {
+     "part": "spirare (Latin)",
+     "meaning": "to breathe"
+    }
+   ],
+   "context": {
+    "text": "Her lifelong ______ was to become a surgeon, and she studied late into the night, even when her friends were out enjoying the summer.",
+    "options": [
+     "aspiration",
+     "memory",
+     "habit",
+     "excuse"
+    ],
+    "answer": 0,
+    "why": "A lifelong hope of becoming a surgeon is a strong ambition."
    }
   },
   {
@@ -95642,15 +96535,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "an intense but short-lived passion or admiration",
+     "synonyms": [
+      "crush",
+      "passion",
+      "craze"
+     ],
+     "antonyms": [
+      "indifference",
+      "disenchantment"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman poets often wrote about infatuation, describing a love so consuming that the lover forgets duty, sleep, and even the good opinion of friends.",
+     "form": "infatuation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Roman propaganda used Mark Antony's infatuation with Cleopatra against him, as Octavian portrayed their alliance as a threat to Roman independence.",
+     "form": "infatuation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists note that early romantic infatuation involves changes in dopamine and other chemical messengers, which may help explain why new love can feel so intense.",
+     "form": "infatuation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Neuroscientists have found that infatuation can activate brain regions linked to reward and motivation, which may help explain constant thoughts about another person.",
+     "form": "infatuation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the young poet's infatuation with the actress fades within a month, once he discovers that she cares little for poetry.",
+     "form": "infatuation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the knight's infatuation with the queen blinds him to the warnings of his friends, and he rides straight into the trap.",
+     "form": "infatuation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that teenage infatuations are often dismissed by adults, though they can be powerful experiences that shape later ideas about love.",
+     "form": "infatuations",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that infatuation usually fades as people get to know the object of their passion and notice the flaws that fantasy had hidden.",
+     "form": "infatuation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The reporter wrote that the nation's infatuation with the young singer lasted only one summer, and by autumn few could name her second song.",
+     "form": "infatuation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Marketers worry that consumers' infatuation with a new gadget may fade quickly, so companies spend heavily to keep customers loyal after launch.",
+     "form": "infatuation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 574,
     "zipf": 2.9,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "infatuare (Latin)",
+     "meaning": "to make foolish"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "into, make"
+    },
+    {
+     "part": "fatuus (Latin)",
+     "meaning": "foolish, silly"
+    }
+   ],
+   "context": {
+    "text": "His ______ with the singer lasted only a few weeks, though at the time he was sure that no one had ever loved so deeply.",
+    "options": [
+     "bargain",
+     "dispute",
+     "infatuation",
+     "agreement"
+    ],
+    "answer": 2,
+    "why": "A passion that feels deep but lasts only weeks is an infatuation."
    }
   },
   {
