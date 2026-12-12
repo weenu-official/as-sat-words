@@ -1,0 +1,1045 @@
+[
+  {
+    "id": "injunction",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a court order requiring someone to do or stop doing something",
+        "synonyms": [
+          "order",
+          "ban",
+          "mandate"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "In 1895, the Supreme Court upheld Eugene Debs's contempt conviction for defying a federal injunction that had ordered railway workers to end their strike.",
+        "form": "injunction",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After the Pentagon Papers appeared in 1971, the government sought an injunction to stop newspapers from printing them, but the Supreme Court refused.",
+        "form": "injunction",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Environmental scientists note that an injunction against dumping in a river can allow fish to recover, since pollution levels often fall within a few seasons.",
+        "form": "injunction",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Marine biologists reported that a court injunction halting seismic testing near a whale breeding ground allowed the animals to feed and calve undisturbed.",
+        "form": "injunction",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the lawyer rushes to court for an injunction, hoping to stop the sale of the family estate before the buyer can tear down the manor.",
+        "form": "injunction",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the wizard's guild obtains an injunction forbidding the apprentice from casting spells, and she must give her wand to the magistrate.",
+        "form": "injunction",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that an injunction against a protest may increase attention to a cause, as people ask why officials wished to silence it.",
+        "form": "injunction",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Legal scholars explain that an injunction may prevent threatened harm when financial compensation alone would not provide an adequate remedy.",
+        "form": "injunction",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "A federal judge issued an injunction blocking the new rule from taking effect, ruling that the agency had skipped required steps before adopting it.",
+        "form": "injunction",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The tech company asked a court for an injunction to stop a rival from using its stolen designs, warning that damage to its business could not be undone.",
+        "form": "injunction",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "iniunctio (Late Latin)",
+        "meaning": "a command, an enjoining"
+      },
+      {
+        "part": "iniungere (Latin)",
+        "meaning": "to join to, to impose"
+      },
+      {
+        "part": "in- + iungere (Latin)",
+        "meaning": "upon + to join"
+      }
+    ],
+    "context": {
+      "text": "The judge granted a temporary ______ forbidding the factory from releasing waste into the river until the court could hear the full case.",
+      "options": [
+        "injunction",
+        "indictment",
+        "summons",
+        "affidavit"
+      ],
+      "answer": 0,
+      "why": "A court order forbidding an action describes an injunction."
+    }
+  },
+  {
+    "id": "vindication",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "clearance from blame, or proof that someone was right",
+        "synonyms": [
+          "exoneration",
+          "justification",
+          "confirmation"
+        ],
+        "antonyms": [
+          "condemnation",
+          "blame"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Alfred Dreyfus achieved vindication in 1906 when France's highest court annulled his conviction and he was reinstated in the army.",
+        "form": "vindication",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In 1992, the Catholic Church formally acknowledged that Galileo had been wronged, a vindication that came more than three centuries after his trial.",
+        "form": "vindication",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Astronomers saw vindication of Einstein's theory in 1919, when measurements of starlight during a solar eclipse matched the bending of light that he predicted.",
+        "form": "vindication",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Doctors count the discovery that bacteria cause stomach ulcers as vindication for researchers whose claim was once widely rejected.",
+        "form": "vindication",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the exiled count's vindication comes when the forged letter is exposed, and the court restores his name, his land, and his title.",
+        "form": "vindication",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the young inventor feels vindication when her flying machine rises above the crowd that had mocked her for years.",
+        "form": "vindication",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that families of the wrongly convicted often speak of vindication as more than freedom, since it restores a person's good name.",
+        "form": "vindication",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Legal scholars say that vindication in court, through a finding of innocence, can restore a person's reputation even after years of public suspicion.",
+        "form": "vindication",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The lead scientist felt vindication when the independent review confirmed her team's results, which critics had said were the product of a faulty experiment.",
+        "form": "vindication",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The independent investigation brought vindication to residents whose warnings about unsafe housing had earlier been dismissed by city officials.",
+        "form": "vindication",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "vindicatio (Latin)",
+        "meaning": "a claiming, a defense"
+      },
+      {
+        "part": "vindicare (Latin)",
+        "meaning": "to claim, to set free, to avenge"
+      },
+      {
+        "part": "vim dicere (Latin)",
+        "meaning": "to show authority"
+      }
+    ],
+    "context": {
+      "text": "After the new evidence proved his innocence, the engineer felt a deep sense of ______, for the town that had shunned him now apologized.",
+      "options": [
+        "regret",
+        "boredom",
+        "vindication",
+        "nostalgia"
+      ],
+      "answer": 2,
+      "why": "Being cleared and publicly proven right describes vindication."
+    }
+  },
+  {
+    "id": "dissipation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the gradual scattering, wasteful use of resources, or excessive indulgence in pleasure",
+        "synonyms": [
+          "dispersal",
+          "squandering",
+          "waste"
+        ],
+        "antonyms": [
+          "gathering",
+          "conservation"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman writers described the dissipation of the late empire's elite, who spent fortunes on feasts and entertainments while the treasury ran short.",
+        "form": "dissipation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Historians point to the dissipation of the royal fortune under Louis XV, whose lavish spending on palaces and wars left France deep in debt.",
+        "form": "dissipation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Meteorologists observe the dissipation of fog by midmorning, as the sun warms the ground and the water droplets evaporate into the air.",
+        "form": "dissipation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Physicists describe the dissipation of energy as heat, since friction in a machine turns useful motion into warmth that cannot easily be recovered.",
+        "form": "dissipation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the young heir's dissipation in the taverns of London drains his inheritance, until he sells his last horse to pay a debt.",
+        "form": "dissipation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the final chapter, the gradual dissipation of the family's hostility lets the estranged siblings discuss their inheritance without bitterness.",
+        "form": "dissipation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the dissipation of protest movements can follow victories, as supporters feel their goals are met and return to daily routines.",
+        "form": "dissipation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists use dissipation to describe wasted value, as when firms compete so fiercely over a prize that the effort costs nearly as much as the prize.",
+        "form": "dissipation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Planners worry about the dissipation of the city's savings on prestige projects, since money spent on stadiums cannot go to schools and roads.",
+        "form": "dissipation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The sudden dissipation of public interest in the scandal surprised reporters, who had expected the story to dominate the news for weeks.",
+        "form": "dissipation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "dissipatio (Latin)",
+        "meaning": "a scattering"
+      },
+      {
+        "part": "dissipare (Latin)",
+        "meaning": "to scatter, to squander"
+      },
+      {
+        "part": "dis- + supare (Latin)",
+        "meaning": "apart + to throw"
+      }
+    ],
+    "context": {
+      "text": "His reckless ______ of the family's wealth shocked the lawyers, who found that most of the savings had vanished on parties and gambling.",
+      "options": [
+        "dissipation",
+        "donation",
+        "investment",
+        "inspection"
+      ],
+      "answer": 0,
+      "why": "Wasting wealth on parties and gambling is wasteful use of resources."
+    }
+  },
+  {
+    "id": "misconception",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a mistaken belief or idea resulting from faulty understanding",
+        "synonyms": [
+          "fallacy",
+          "misunderstanding",
+          "error"
+        ],
+        "antonyms": [
+          "accuracy"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "A common misconception holds that Marie Antoinette said 'Let them eat cake', though no record shows that she ever spoke the phrase.",
+        "form": "misconception",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Many historians correct the misconception that medieval people believed the Earth was flat, since educated Europeans knew that it was round.",
+        "form": "misconception",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physicists note a common misconception that heavier objects fall faster, though in a vacuum a feather and a hammer drop at the same rate.",
+        "form": "misconception",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists point out the misconception that bats are blind, since most species see well and also use echoes to find prey in darkness.",
+        "form": "misconception",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the narrator's misconception about her neighbor causes years of distance, until a letter shows that the man had been loyal all along.",
+        "form": "misconception",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the knight's misconception that the dragon is cruel leads him to attack, and only afterward does he learn that it guarded an orphan egg.",
+        "form": "misconception",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that a persistent misconception about poverty, that it comes from laziness, can shape policies that ignore changes in wages and rents.",
+        "form": "misconception",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Anthropologists often challenge the misconception that isolated hunter-gatherer societies live in constant, desperate scarcity, noting that many groups enjoyed ample leisure time.",
+        "form": "misconception",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Health officials urged the public to correct the misconception that antibiotics cure colds, since colds are caused by viruses and antibiotics treat bacteria.",
+        "form": "misconception",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Many drivers share the misconception that idling a car for several minutes is better than turning it off, though modern engines restart easily.",
+        "form": "misconception",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "mis- (Old English)",
+        "meaning": "wrongly, badly"
+      },
+      {
+        "part": "conceptio (Latin)",
+        "meaning": "a taking in, a conceiving"
+      },
+      {
+        "part": "concipere (Latin)",
+        "meaning": "to take in, to conceive"
+      }
+    ],
+    "context": {
+      "text": "It is a widespread ______ that people use only ten percent of their brains, though scans show that nearly every region is active.",
+      "options": [
+        "discovery",
+        "misconception",
+        "tradition",
+        "ambition"
+      ],
+      "answer": 1,
+      "why": "A widely held but mistaken belief is a misconception."
+    }
+  },
+  {
+    "id": "stipulation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a condition or requirement set out in an agreement",
+        "synonyms": [
+          "condition",
+          "provision",
+          "requirement"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "The Treaty of Paris in 1783 included the stipulation that British troops leave American soil, though the withdrawal from some forts dragged on for years.",
+        "form": "stipulation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Under the Marshall Plan, American aid to Europe carried the stipulation that countries cooperate in rebuilding, which encouraged new economic ties.",
+        "form": "stipulation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Chemists working with the manufacturer found a stipulation in the contract that testing be repeated, so that the lab verified the purity of each batch.",
+        "form": "stipulation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Medical researchers face a stipulation from ethics boards that participants give informed consent, since patients must understand the risks of a trial.",
+        "form": "stipulation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the dying uncle's will includes a strange stipulation that his niece live in the manor for a year before she can claim the money.",
+        "form": "stipulation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the sorcerer's bargain carries a single stipulation: the hero may keep the magic sword only if he never uses it in anger.",
+        "form": "stipulation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that scholarship donors sometimes attach a stipulation, such as a requirement to study a given field, that shapes who can accept the funds.",
+        "form": "stipulation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists note that marriage contracts in some societies include a formal stipulation governing the division of property if the couple separates.",
+        "form": "stipulation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The league added a stipulation that players must stay with a team for two seasons, hoping to discourage constant moves among clubs.",
+        "form": "stipulation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Landlords included a stipulation in the lease that tenants could not keep pets, and several renters questioned the rule at the signing.",
+        "form": "stipulation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "stipulatio (Latin)",
+        "meaning": "a demand for a formal promise"
+      },
+      {
+        "part": "stipulari (Latin)",
+        "meaning": "to demand a formal promise"
+      },
+      {
+        "part": "stipula (Latin)",
+        "meaning": "a straw (folk root of a pledge)"
+      }
+    ],
+    "context": {
+      "text": "The contract included a ______ that payment would be made only after the building passed inspection, and the builder agreed to the term.",
+      "options": [
+        "complaint",
+        "celebration",
+        "stipulation",
+        "memory"
+      ],
+      "answer": 2,
+      "why": "A required condition in a contract is a stipulation."
+    }
+  },
+  {
+    "id": "exhaustion",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "extreme tiredness, or the complete using up of a supply",
+        "synonyms": [
+          "fatigue",
+          "weariness",
+          "depletion"
+        ],
+        "antonyms": [
+          "vigor",
+          "replenishment"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Napoleon's army suffered exhaustion in the retreat from Moscow in 1812, as freezing cold, hunger, and endless marching destroyed most of its strength.",
+        "form": "exhaustion",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "By the nineteenth century, the exhaustion of Spain's richest silver veins at Potosí had ended the mining boom that once funded the empire.",
+        "form": "exhaustion",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physiologists find that exhaustion during intense exercise may come from the depletion of stored sugar in muscles, so athletes eat before long races.",
+        "form": "exhaustion",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Geologists warn of the exhaustion of groundwater in dry regions, where wells run dry when pumping exceeds the slow natural refill of aquifers.",
+        "form": "exhaustion",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the courier collapses from exhaustion at the palace gate, clutching the letter that he has carried for three days without rest.",
+        "form": "exhaustion",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the little fox falls asleep from exhaustion beside the fire, and the shepherd covers it gently with his coat.",
+        "form": "exhaustion",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that exhaustion among caregivers is common, since long hours of unpaid work for relatives can leave little time for rest.",
+        "form": "exhaustion",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that emotional exhaustion at work can follow months of heavy demands, leaving employees detached, irritable, and unable to focus.",
+        "form": "exhaustion",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Hospital leaders warned that staff exhaustion was rising, as nurses worked double shifts to cover shortages after many colleagues left.",
+        "form": "exhaustion",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Aid workers described the exhaustion of rescuers who had searched through rubble for days, napping in shifts between hours of digging.",
+        "form": "exhaustion",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "exhaustio (Latin)",
+        "meaning": "a draining"
+      },
+      {
+        "part": "exhaurire (Latin)",
+        "meaning": "to draw out, to drain"
+      },
+      {
+        "part": "ex- + haurire (Latin)",
+        "meaning": "out + to draw (water)"
+      }
+    ],
+    "context": {
+      "text": "After the long climb, the hikers fell asleep at once from sheer ______, and nobody woke until the sun was high above the camp.",
+      "options": [
+        "hunger",
+        "excitement",
+        "generosity",
+        "exhaustion"
+      ],
+      "answer": 3,
+      "why": "Falling asleep at once after a long climb shows extreme tiredness."
+    }
+  },
+  {
+    "id": "condescension",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a patronizing attitude that treats others as inferior",
+        "synonyms": [
+          "haughtiness",
+          "disdain",
+          "arrogance"
+        ],
+        "antonyms": [
+          "humility",
+          "respect"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians note the condescension that colonial officials often showed toward local rulers, treating them as children who needed guidance from distant governors.",
+        "form": "condescension",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Contemporaries remarked on the condescension of some nobles of the Old Regime toward peasants, whose complaints they dismissed as ignorant grumbling.",
+        "form": "condescension",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Science writers find that expert condescension can damage public trust, since people who feel lectured may reject accurate advice from the very scientists who offer it.",
+        "form": "condescension",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Linguists note that condescension can shape tone, as speakers who slow their speech and use childish words may seem to talk down to adult listeners.",
+        "form": "condescension",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the duchess reveals her condescension by praising the governess for reading a difficult book, as though such an achievement were unexpected from servants.",
+        "form": "condescension",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the king's condescension angers the village elders, who recognize it when he pats their heads and thanks them for 'trying so hard'.",
+        "form": "condescension",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that condescension toward workers in low-paid jobs can deepen social divides, as customers who talk down to staff signal a ranking of worth.",
+        "form": "condescension",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Etiquette writers advise that condescension ruins a compliment, since praise that comes with a tone of surprise tells the listener that little was expected.",
+        "form": "condescension",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Viewers criticized the host's condescension toward the guest, who was interrupted, corrected, and called 'dear' while explaining her research.",
+        "form": "condescension",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Many customers complained about the condescension of the support agent, who sighed, repeated himself, and called a simple question silly.",
+        "form": "condescension",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "condescensio (Late Latin)",
+        "meaning": "a stooping, voluntary descent"
+      },
+      {
+        "part": "condescendere (Late Latin)",
+        "meaning": "to let oneself down"
+      },
+      {
+        "part": "com- + descendere (Latin)",
+        "meaning": "together + to descend"
+      }
+    ],
+    "context": {
+      "text": "Her ______ was unmistakable when she patted the veteran engineer on the shoulder and praised him for mastering basic spreadsheet formulas.",
+      "options": [
+        "admiration",
+        "nervousness",
+        "condescension",
+        "generosity"
+      ],
+      "answer": 2,
+      "why": "Talking down as to a child shows a patronizing attitude."
+    }
+  },
+  {
+    "id": "testimonial",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a statement praising a person or product, or a tribute of thanks",
+        "synonyms": [
+          "endorsement",
+          "tribute",
+          "recommendation"
+        ],
+        "antonyms": [
+          "criticism",
+          "denunciation"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Nineteenth-century communities sometimes presented a silver testimonial to a ship captain who had risked his life in a rescue at sea.",
+        "form": "testimonial",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In the nineteenth century, a written testimonial from a former employer could help a worker establish credibility when seeking a job elsewhere.",
+        "form": "testimonial",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Pharmaceutical researchers caution against a patient testimonial as proof, since one person's recovery does not show that a drug works for others.",
+        "form": "testimonial",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Statisticians caution that a testimonial may reflect selection bias, since the experiences chosen for publication need not represent all customers.",
+        "form": "testimonial",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the clerk's testimonial from his old master secures him a place at the bank, though the praise is somewhat exaggerated.",
+        "form": "testimonial",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the village presents the old miller with a framed testimonial signed by every neighbor, thanking him for decades of fair prices.",
+        "form": "testimonial",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that a customer testimonial works by social proof, as people trust the stories of other buyers more than the claims of a seller.",
+        "form": "testimonial",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Media scholars note that the celebrity testimonial became a staple of patent medicine advertising in the nineteenth century, despite offering no medical proof.",
+        "form": "testimonial",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The new gym posted a testimonial from a runner who had lost weight, and regulators later asked whether the photos and results were accurate.",
+        "form": "testimonial",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The senator's campaign released a video testimonial from a nurse, who said that the proposed law had helped her family afford health care.",
+        "form": "testimonial",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "testimonialis (Late Latin)",
+        "meaning": "bearing witness"
+      },
+      {
+        "part": "testis (Latin)",
+        "meaning": "a witness"
+      },
+      {
+        "part": "testari (Latin)",
+        "meaning": "to bear witness"
+      }
+    ],
+    "context": {
+      "text": "The new bakery printed a ______ from a local chef on its window, praising the bread as the best in the neighborhood.",
+      "options": [
+        "warning",
+        "receipt",
+        "budget",
+        "testimonial"
+      ],
+      "answer": 3,
+      "why": "A statement praising the bread is a testimonial."
+    }
+  },
+  {
+    "id": "accession",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "assuming office, formally joining an agreement, or adding an item to a collection",
+        "synonyms": [
+          "inauguration",
+          "succession",
+          "acquisition"
+        ],
+        "antonyms": [
+          "abdication",
+          "renunciation"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Queen Elizabeth I's accession in 1558 ended the turmoil of her half-sister's reign and opened a long period of religious compromise in England.",
+        "form": "accession",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The accession of Poland and other nations to the European Union in 2004 widened the bloc to include countries once behind the Iron Curtain.",
+        "form": "accession",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Museum curators documented the accession of a rare fossil collection, formally adding the specimens to the institution's permanent holdings after a decade of negotiation.",
+        "form": "accession",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Botanists celebrated the institute's accession of a historic herbarium, which brought thousands of preserved nineteenth-century plant specimens under public care.",
+        "form": "accession",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the young prince's accession to the throne is marked by silence, for the court mourns the old king and fears the new one.",
+        "form": "accession",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the accession of the cruel regent plunges the kingdom into winter, and the villagers hide their grain beneath the barn floor.",
+        "form": "accession",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the accession of a new leader can change the mood of a community, as fresh hopes and old fears both rise to the surface.",
+        "form": "accession",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Political scientists find that accession to a treaty can bind a nation to rules about trade, borders, and human rights that its voters never debated.",
+        "form": "accession",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Upon her accession to the presidency of the national academy, the physicist pledged to expand funding for young researchers across the country.",
+        "form": "accession",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Observers expect the accession of the crown prince to bring modest reforms, though analysts doubt that the royal family will give up real power.",
+        "form": "accession",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "accessio (Latin)",
+        "meaning": "a coming to, an addition"
+      },
+      {
+        "part": "accedere (Latin)",
+        "meaning": "to approach, to come to"
+      },
+      {
+        "part": "ad- + cedere (Latin)",
+        "meaning": "to + to go"
+      }
+    ],
+    "context": {
+      "text": "The festival celebrated the ______ of the young queen to the throne, with banners in every street and church bells ringing across the city.",
+      "options": [
+        "accession",
+        "funeral",
+        "retirement",
+        "exile"
+      ],
+      "answer": 0,
+      "why": "Taking the throne is the act of coming into office."
+    }
+  },
+  {
+    "id": "impotence",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "lack of power or ability to act effectively",
+        "synonyms": [
+          "powerlessness",
+          "helplessness",
+          "weakness"
+        ],
+        "antonyms": [
+          "potency",
+          "strength"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians describe the impotence of the Roman Senate in the late republic, when generals with loyal armies ignored its orders and seized power.",
+        "form": "impotence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The League of Nations' impotence in the 1930s was clear when it could not stop Japan in Manchuria or Italy in Ethiopia.",
+        "form": "impotence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Behavioral biologists study how apparent impotence in the face of a predator may trigger defensive freezing when an animal cannot escape.",
+        "form": "impotence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Engineers studying the flood noted the regulatory agency's impotence, as outdated laws prevented inspectors from forcing owners to reinforce weak levees.",
+        "form": "impotence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the general's impotence in the face of the plague wears on him, as no army and no order can protect the city.",
+        "form": "impotence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the king's impotence becomes clear when the dragon ignores his command, and the knights quietly lower their swords.",
+        "form": "impotence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that feelings of impotence can spread among citizens who see their votes ignored, leading some to withdraw from public life.",
+        "form": "impotence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that impotence in the face of chronic stress, the sense that nothing helps, can lead people to stop trying even when change is possible.",
+        "form": "impotence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Aid workers spoke of their impotence in the face of famine, as roads blocked by fighting kept food trucks from reaching starving villages.",
+        "form": "impotence",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Critics called the committee's impotence a scandal, noting that it had no power to compel witnesses or to enforce its own findings.",
+        "form": "impotence",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "impotentia (Latin)",
+        "meaning": "lack of power, weakness"
+      },
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "potens (Latin)",
+        "meaning": "powerful, able"
+      }
+    ],
+    "context": {
+      "text": "The mayor admitted his ______ in the crisis, saying that without funds or authority he could do nothing to stop the rising water.",
+      "options": [
+        "pride",
+        "impotence",
+        "generosity",
+        "curiosity"
+      ],
+      "answer": 1,
+      "why": "Having no funds or authority to act shows powerlessness."
+    }
+  }
+]
