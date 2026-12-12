@@ -130603,15 +130603,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "coming first, meant to prepare for what follows",
+     "synonyms": [
+      "preliminary",
+      "opening",
+      "initial"
+     ],
+     "antonyms": [
+      "concluding",
+      "final"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Cicero's early speeches often begin with an introductory passage that wins the goodwill of the audience before he turns to the facts of the case.",
+     "form": "introductory",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval universities required students to attend introductory lectures on grammar and logic before they could study law, medicine, or theology.",
+     "form": "introductory",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biology teachers often begin with an introductory lesson on the cell, since nearly every later topic builds on that basic idea.",
+     "form": "introductory",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Geologists often begin field courses with an introductory exercise on rock identification, which prepares students to map complex formations later in the term.",
+     "form": "introductory",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, an introductory chapter describes the foggy harbor town in slow, quiet detail, and only later does the story reach its first mystery.",
+     "form": "introductory",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the narrator's introductory remarks warn the reader that the tale is strange, but they promise that every word is true.",
+     "form": "introductory",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists often assign an introductory survey of family, class, and race, since later courses assume that students know these basic terms.",
+     "form": "introductory",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Political scientists note that an introductory overview of constitutional law helps citizens understand how courts limit executive power during national crises.",
+     "form": "introductory",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The company offers an introductory price of five dollars for the first month, after which the monthly fee rises to ten.",
+     "form": "introductory",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The museum has added an introductory video to the start of each tour, giving visitors a short overview before they enter the main halls.",
+     "form": "introductory",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 679,
     "zipf": 3.51,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "introductorius (Late Latin)",
+     "meaning": "serving as a beginning"
+    },
+    {
+     "part": "intro- (Latin)",
+     "meaning": "inward, to the inside"
+    },
+    {
+     "part": "ducere (Latin)",
+     "meaning": "to lead"
+    }
+   ],
+   "context": {
+    "text": "The professor spent the first week on ______ material, such as basic terms and simple examples, so that every student could follow the harder lessons later.",
+    "options": [
+     "introductory",
+     "specialized",
+     "theoretical",
+     "comparative"
+    ],
+    "answer": 0,
+    "why": "Basic terms and simple examples placed first prepare students for later lessons."
    }
   },
   {
@@ -130624,15 +130724,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "easily stirred into strong emotion or agitation",
+     "synonyms": [
+      "volatile",
+      "jumpy",
+      "temperamental"
+     ],
+     "antonyms": [
+      "calm",
+      "placid"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Contemporaries described the young emperor Nero as excitable and vain, quick to anger when criticized and just as quick to celebrate his own talents.",
+     "form": "excitable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During periods of revolutionary unrest, excitable crowds could react intensely to rumors of approaching troops or sudden changes in political leadership.",
+     "form": "excitable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Animal scientists note that some horse breeds are more excitable than others, reacting sharply to sudden noises and needing patient handling.",
+     "form": "excitable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Marine biologists observe that young dolphins can be highly excitable, leaping repeatedly out of the water whenever research boats approach.",
+     "form": "excitable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the excitable young clerk leaps up at every knock at the door, convinced that each visitor brings news of his fortune.",
+     "form": "excitable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the excitable cook drops her spoon whenever thunder rumbles, and the other servants have learned to hide the china.",
+     "form": "excitable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Psychologists find that excitable temperaments often appear early in childhood, though patient parenting and practice can teach children to calm themselves.",
+     "form": "excitable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists note that online communities can grow excitable during sudden news events, since rapid sharing amplifies emotional reactions within minutes.",
+     "form": "excitable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The coach described the young striker as excitable, noting that he sometimes lost focus after scoring and had to be reminded to follow the game plan.",
+     "form": "excitable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Teachers say that excitable students tend to speak out of turn, though many of them also bring a welcome spark of energy to the class.",
+     "form": "excitable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 697,
     "zipf": 2.74,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "excitabilis (Late Latin)",
+     "meaning": "easily stirred"
+    },
+    {
+     "part": "excitare (Latin)",
+     "meaning": "to rouse, to call forth"
+    },
+    {
+     "part": "ex- + ciere (Latin)",
+     "meaning": "out + to set in motion"
+    }
+   ],
+   "context": {
+    "text": "The ______ puppy barked at every passing car, leaped at every visitor, and spun in circles whenever someone picked up the leash.",
+    "options": [
+     "stubborn",
+     "excitable",
+     "possessive",
+     "obedient"
+    ],
+    "answer": 1,
+    "why": "Barking, leaping, and spinning at every small event show a creature easily stirred up."
    }
   },
   {
@@ -130645,15 +130845,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "childish, immature, or suited only to a baby",
+     "synonyms": [
+      "childish",
+      "immature",
+      "puerile"
+     ],
+     "antonyms": [
+      "mature",
+      "adult"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Political cartoonists in the nineteenth century mocked leaders who waged infantile border disputes, depicting grown statesmen as toddlers fighting over wooden blocks.",
+     "form": "infantile",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Political disagreements can appear infantile in historical accounts when powerful rulers place personal rivalries above the welfare of their subjects.",
+     "form": "infantile",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Pediatric researchers note that certain infantile reflexes, such as grasping a finger, fade by the first year as the nervous system matures.",
+     "form": "infantile",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Psychologists explain that some adults fall back on infantile behavior under stress, such as sulking or throwing tantrums when they do not get their way.",
+     "form": "infantile",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine grows tired of her husband's infantile jokes, which he repeats at every dinner party as though no one had ever heard them.",
+     "form": "infantile",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the spoiled prince refuses to eat his dinner until the musicians play his favorite tune, an infantile display that appalls the visiting ambassadors.",
+     "form": "infantile",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that online arguments often turn infantile, with name-calling and mocking that adults would rarely use in face-to-face meetings.",
+     "form": "infantile",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Educators say that infantile humor, such as jokes about bodily functions, can disrupt a classroom, though children usually outgrow it by adolescence.",
+     "form": "infantile",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Commentators called the senators' shouting match infantile, and many viewers said that it did little to address the serious issues before the country.",
+     "form": "infantile",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Reviewers dismissed the comedy as infantile, noting that its plot depended on food fights and puns that might amuse only very young children.",
+     "form": "infantile",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 719,
     "zipf": 2.82,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "infantilis (Latin)",
+     "meaning": "of a baby or child"
+    },
+    {
+     "part": "infans (Latin)",
+     "meaning": "unable to speak, a young child"
+    },
+    {
+     "part": "fari (Latin)",
+     "meaning": "to speak"
+    }
+   ],
+   "context": {
+    "text": "The grown man's ______ behavior, including stamping his feet and refusing to share, embarrassed his colleagues during the quiet afternoon meeting.",
+    "options": [
+     "stoic",
+     "diplomatic",
+     "infantile",
+     "composed"
+    ],
+    "answer": 2,
+    "why": "Stamping feet and refusing to share is childish behavior unsuited to an adult."
    }
   },
   {
@@ -130666,15 +130966,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to make longer, or to grow longer",
+     "synonyms": [
+      "lengthen",
+      "extend",
+      "stretch"
+     ],
+     "antonyms": [
+      "shorten",
+      "compress"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Fashionable Europeans of the fifteenth century wore shoes with elongated toes called poulaines, and some points grew so long that laws limited their length.",
+     "form": "elongated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Egyptian artists elongated the limbs of figures in the reign of Akhenaten, creating a style that looks strikingly different from earlier royal portraits.",
+     "form": "elongated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists note that a spring will elongate in proportion to the applied force, provided that the force remains within its proportional limit.",
+     "form": "elongate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Over evolutionary time, the giraffe's neck elongated through inherited variation and natural selection, although scientists continue to investigate the contributing pressures.",
+     "form": "elongated",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, evening shadows elongate across the courtyard as the heroine waits by the gate, and the cold air makes her shiver.",
+     "form": "elongate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the sorcerer's body elongates into a thin shadow that slides beneath the locked door of the treasury.",
+     "form": "elongates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Researchers studying body image examine why some fashion advertisements digitally elongate human figures and how these altered proportions influence viewers.",
+     "form": "elongate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers studying consumer behavior examine how designers elongate product shapes to influence perceptions of elegance, size, and value.",
+     "form": "elongate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Engineers plan to elongate the aircraft's fuselage to accommodate additional passengers while preserving its aerodynamic stability on long international flights.",
+     "form": "elongate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Technicians had to elongate the fiber-optic cable during repairs, splicing in a new section so the signal could reach the distant tower.",
+     "form": "elongate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 730,
     "zipf": 2.78,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "elongare (Late Latin)",
+     "meaning": "to make long, to remove"
+    },
+    {
+     "part": "e- (Latin)",
+     "meaning": "out, away"
+    },
+    {
+     "part": "longus (Latin)",
+     "meaning": "long"
+    }
+   ],
+   "context": {
+    "text": "The sculptor chose to ______ the figure's arms and neck, giving the statue a graceful, stretched look that no earlier work in the gallery shared.",
+    "options": [
+     "soften",
+     "shatter",
+     "polish",
+     "elongate"
+    ],
+    "answer": 3,
+    "why": "A stretched look comes from making the arms and neck longer."
    }
   },
   {
@@ -130687,15 +131087,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "relating to the traditional stories of gods and heroes",
+     "synonyms": [
+      "legendary",
+      "fabled",
+      "mythical"
+     ],
+     "antonyms": [
+      "historical",
+      "factual"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Greek temples often carried carvings of mythological scenes, such as the battles of gods and giants, which told stories that every visitor already knew.",
+     "form": "mythological",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Renaissance painters frequently chose mythological subjects, such as Venus and Apollo, to explore beauty and the human body at a time when religious themes dominated art.",
+     "form": "mythological",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers still use mythological names for many constellations, such as Orion and Andromeda, which come from ancient Greek and Roman stories.",
+     "form": "mythological",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists often give animals names drawn from mythological figures, such as Hydra, a freshwater animal named after a many-headed monster from Greek stories.",
+     "form": "mythological",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine compares her cruel stepmother to a mythological monster, a creature said to turn travelers to stone with a single glance.",
+     "form": "mythological",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the chorus recounts a mythological tale of a king who challenged the sun god, warning the audience against unchecked pride.",
+     "form": "mythological",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Anthropologists find that mythological tales in many societies explain the origin of the world, the seasons, and the rules by which people live.",
+     "form": "mythological",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists note that mythological stories can help children think about courage and fear, since heroes face dangers that are exaggerated but still understandable.",
+     "form": "mythological",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The festival will include mythological costumes, with local children dressing as heroes and gods from stories they have read in school.",
+     "form": "mythological",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The new film draws on mythological themes, with a modern hero who must pass trials to save a village, and critics praised its visual style.",
+     "form": "mythological",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 736,
     "zipf": 3.06,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "mythologicus (Late Latin)",
+     "meaning": "relating to the telling of myths"
+    },
+    {
+     "part": "mythos (Greek)",
+     "meaning": "story, tale"
+    },
+    {
+     "part": "logos (Greek)",
+     "meaning": "word, account"
+    }
+   ],
+   "context": {
+    "text": "The museum's new hall displays vases painted with ______ scenes, including heroes battling beasts and gods feasting on a cloud-capped peak.",
+    "options": [
+     "mythological",
+     "scientific",
+     "military",
+     "domestic"
+    ],
+    "answer": 0,
+    "why": "Heroes battling beasts and gods feasting are scenes from traditional tales of gods."
    }
   },
   {
@@ -130708,15 +131208,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to restore an old building or room to good condition",
+     "synonyms": [
+      "restore",
+      "refurbish",
+      "overhaul"
+     ],
+     "antonyms": [
+      "demolish",
+      "raze"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After the Great Fire of 1666, the Londoners who survived began to renovate damaged churches, though many were rebuilt entirely from the ashes.",
+     "form": "renovate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Following the devastating Venice flood of 1966, efforts to renovate damaged historic buildings became increasingly important to the city's preservation.",
+     "form": "renovate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Architects say that it can be better to renovate an old building than to tear it down, since the existing walls already hold much of the energy used to make them.",
+     "form": "renovate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Engineers explain that to renovate an old bridge, crews often replace rusted steel beams and strengthen the supports before reopening it to traffic.",
+     "form": "renovate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine uses her inheritance to renovate the old inn, and the villagers watch in wonder as dusty rooms turn bright.",
+     "form": "renovate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the retired captain renovates the lighthouse by himself, painting the tower white and polishing the great lamp that has been dark for years.",
+     "form": "renovates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that when investors renovate older neighborhoods, rents often rise, and longtime residents may be forced to leave the homes they have known for decades.",
+     "form": "renovate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Urban planners note that renovating abandoned factories as apartments can bring new life to a district, though it requires careful planning of traffic and services.",
+     "form": "renovating",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The city plans to renovate the public library over the summer, adding new reading rooms, faster internet, and ramps for wheelchairs.",
+     "form": "renovate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Homeowners across the region are choosing to renovate rather than move, since high mortgage rates have made buying a new house less attractive.",
+     "form": "renovate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 737,
     "zipf": 3.05,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "renovare (Latin)",
+     "meaning": "to make new again"
+    },
+    {
+     "part": "re- (Latin)",
+     "meaning": "again"
+    },
+    {
+     "part": "novus (Latin)",
+     "meaning": "new"
+    }
+   ],
+   "context": {
+    "text": "The couple bought the crumbling farmhouse and plan to ______ it, repairing the roof, replacing the windows, and painting every wall.",
+    "options": [
+     "inspect",
+     "renovate",
+     "appraise",
+     "document"
+    ],
+    "answer": 1,
+    "why": "Repairing the roof, replacing windows, and painting walls restores an old house."
    }
   },
   {
@@ -130729,15 +131329,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to make or pass laws",
+     "synonyms": [
+      "enact",
+      "decree",
+      "ordain"
+     ],
+     "antonyms": [
+      "repeal",
+      "revoke"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the Roman Republic, popular assemblies could legislate on public matters, while the Senate exercised considerable influence over government policy.",
+     "form": "legislate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Following the Glorious Revolution, Parliament strengthened its authority to legislate, while the monarch's power to suspend existing laws was restricted.",
+     "form": "legislate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Public health researchers urge governments to legislate stricter standards for drinking water when evidence reveals previously underestimated contamination risks.",
+     "form": "legislate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Environmental researchers argue that governments should legislate emission limits for power plants, since voluntary targets have rarely cut pollution quickly.",
+     "form": "legislate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the tyrant claims the right to legislate on everything from marriage to music, and the villagers quietly find ways to ignore his orders.",
+     "form": "legislate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the council of animals meets under an oak to legislate the sharing of water, and the fox argues that he should rule on every dispute.",
+     "form": "legislate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that it is hard to legislate attitudes, since laws can change behavior long before they change what people privately believe.",
+     "form": "legislate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Political scientists note that a parliament may legislate more slowly when several parties must agree, though the resulting laws can be more stable.",
+     "form": "legislate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Lawmakers promised to legislate stricter privacy protections after the data breach, and a draft bill is expected before the summer recess.",
+     "form": "legislate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The council voted to legislate against single-use plastic bags, and local shops have until the end of the year to switch to paper alternatives.",
+     "form": "legislate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 759,
     "zipf": 3.01,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "legem ferre (Latin)",
+     "meaning": "to propose a law"
+    },
+    {
+     "part": "lex, legis (Latin)",
+     "meaning": "law"
+    },
+    {
+     "part": "latio (Latin)",
+     "meaning": "a bringing, a proposing"
+    }
+   ],
+   "context": {
+    "text": "The parliament has the power to ______ on taxes and trade, passing laws that the courts and the army must then follow.",
+    "options": [
+     "negotiate",
+     "retreat",
+     "legislate",
+     "confess"
+    ],
+    "answer": 2,
+    "why": "Passing laws that others must follow is the work of lawmakers."
    }
   },
   {
@@ -130750,15 +131450,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to lead a ceremony or oversee a game or event",
+     "synonyms": [
+      "preside",
+      "oversee",
+      "conduct"
+     ],
+     "antonyms": [
+      "compete",
+      "spectate"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "An archbishop would often officiate at a medieval royal coronation, leading religious ceremonies that publicly affirmed the new monarch's authority.",
+     "form": "officiate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "At the first modern Olympic Games in 1896, judges officiated at each event, timing the runners and measuring the jumps by hand.",
+     "form": "officiated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Sports scientists note that soccer referees who officiate at high-level matches run about ten kilometers, and training is needed to keep up with the play.",
+     "form": "officiate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Physiologists say that umpires who officiate on hot afternoons must watch their fluid intake, since dehydration can cloud their judgment on close calls.",
+     "form": "officiate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the village priest officiates at the wedding in a driving rain, shouting the vows over the sound of thunder on the roof.",
+     "form": "officiates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old judge officiates at the archery contest, and every contestant bows to him before taking a shot.",
+     "form": "officiates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that the person who officiates at a funeral often shapes how a community remembers the dead, setting the tone with the first words.",
+     "form": "officiates",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists note that in many cultures the elder who officiates at a coming-of-age ritual is chosen for wisdom as well as age.",
+     "form": "officiates",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The league has hired a retired referee to officiate at the championship final, and both teams praised the decision to bring in an experienced arbiter.",
+     "form": "officiate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "A famous author will officiate at the wedding, having been ordained online, and guests expect a ceremony full of humor and stories.",
+     "form": "officiate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 761,
     "zipf": 2.64,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "officium (Latin)",
+     "meaning": "service, duty"
+    },
+    {
+     "part": "opus (Latin)",
+     "meaning": "work"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to do"
+    }
+   ],
+   "context": {
+    "text": "The retired umpire agreed to ______ at the charity game, calling every pitch and settling every argument between the two enthusiastic teams.",
+    "options": [
+     "sponsor",
+     "compete",
+     "applaud",
+     "officiate"
+    ],
+    "answer": 3,
+    "why": "Calling pitches and settling arguments means overseeing the game as umpire."
    }
   },
   {
@@ -130771,15 +131571,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "allowed under the rules or laws",
+     "synonyms": [
+      "allowable",
+      "lawful",
+      "acceptable"
+     ],
+     "antonyms": [
+      "forbidden",
+      "prohibited"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Under the laws of ancient Athens, it was permissible for citizens to speak in the assembly, though women, slaves, and foreigners were excluded.",
+     "form": "permissible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Treaty of Versailles set permissible limits on the size of the German army, and Germany was required to keep to those numbers.",
+     "form": "permissible",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Public health researchers emphasize that even lead concentrations below legally permissible limits may pose health risks, particularly to young children.",
+     "form": "permissible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Physicists point out that a quantum system may occupy only certain permissible energy levels, and electrons jump between them by absorbing or releasing light.",
+     "form": "permissible",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the strict headmistress decides that only one kind of laughter is permissible in the dining hall, and the girls invent a silent code.",
+     "form": "permissible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the king declares that it is permissible to cross the river only at dawn, and the travelers gather in the cold mist to wait.",
+     "form": "permissible",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that norms about what is permissible in public vary widely, so a gesture that seems friendly in one country may offend in another.",
+     "form": "permissible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists note that a larger budget deficit is sometimes permissible during a severe recession, when government spending helps prevent deeper job losses.",
+     "form": "permissible",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Officials said the new rules make it permissible for shops to open on Sundays, and many owners are still deciding whether it will pay off.",
+     "form": "permissible",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The league announced that it is permissible for players to wear small tributes on their jerseys, as long as the designs are approved in advance.",
+     "form": "permissible",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 764,
     "zipf": 3.2,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "permissibilis (Medieval Latin)",
+     "meaning": "that may be allowed"
+    },
+    {
+     "part": "permittere (Latin)",
+     "meaning": "to let go, to allow"
+    },
+    {
+     "part": "-ibilis (Latin suffix)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "The rules state that it is ______ to use a calculator for the second section of the exam, though not for the first.",
+    "options": [
+     "permissible",
+     "tedious",
+     "unethical",
+     "suspicious"
+    ],
+    "answer": 0,
+    "why": "The rules allow a calculator in one section, so using it is allowed."
    }
   },
   {
@@ -130792,15 +131692,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "too painful or unpleasant to endure",
+     "synonyms": [
+      "intolerable",
+      "excruciating",
+      "insufferable"
+     ],
+     "antonyms": [
+      "tolerable",
+      "bearable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "For early polar explorers, the endless darkness of the Arctic winter often proved unbearable, testing the crew's morale far more than the freezing cold.",
+     "form": "unbearable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "For the soldiers at Valley Forge, the winter cold was nearly unbearable, as ragged coats and thin blankets offered little protection against the snow.",
+     "form": "unbearable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicians explain that some kinds of pain become unbearable when they last for months, since the nervous system can grow more sensitive over time.",
+     "form": "unbearable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Meteorologists warn that when heat and humidity combine, the air can feel unbearable, and prolonged exposure can quickly lead to illness.",
+     "form": "unbearable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the exiled violinist finds the noisy, crowded boardinghouse unbearable, longing for the quiet hills where he composed his earliest works.",
+     "form": "unbearable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the king's grief grows unbearable as the days pass, until he finally orders the palace bells to ring once more.",
+     "form": "unbearable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that long periods of isolation can feel unbearable, especially for people who have few friends or family nearby.",
+     "form": "unbearable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists note that guilt can become unbearable when a person keeps a secret for years, and confession often brings sudden relief.",
+     "form": "unbearable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Residents said the noise from the new construction site was unbearable, and the council promised to limit work to daytime hours.",
+     "form": "unbearable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Fans said the wait for tickets was unbearable, as the website crashed repeatedly and many gave up after hours in the online queue.",
+     "form": "unbearable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 777,
     "zipf": 3.47,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "beran (Old English)",
+     "meaning": "to carry, to endure"
+    },
+    {
+     "part": "-able (Latin suffix)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "By the third day without water, the thirst had become ______, and the stranded hikers could think of nothing else but finding a stream.",
+    "options": [
+     "intermittent",
+     "unexpected",
+     "unbearable",
+     "unfamiliar"
+    ],
+    "answer": 2,
+    "why": "Thirst that fills every thought is too painful to endure."
    }
   },
   {
