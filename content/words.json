@@ -117131,15 +117131,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a thing made up of several different parts or materials",
+     "synonyms": [
+      "compound",
+      "blend",
+      "amalgam"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Roman imperial army was a composite of citizen legions and auxiliary forces recruited from different regions of the empire.",
+     "form": "composite",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Persian army under Xerxes was a composite of many peoples, with each contingent wearing its own dress and carrying weapons from its own homeland.",
+     "form": "composite",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Engineers use a composite made of carbon fibers embedded in a polymer matrix to produce lightweight materials with exceptional strength.",
+     "form": "composite",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Geologists note that granite is a composite of several minerals, mainly quartz, feldspar, and mica, whose crystals interlock to form a hard rock.",
+     "form": "composite",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the narrator describes his memory of the village as a composite of many places, none of which he can name with certainty.",
+     "form": "composite",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the detective sketches a composite of the thief from three witnesses, though no two of them agree about the nose.",
+     "form": "composite",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that national identity is a composite of language, history, religion, and shared habits, no single one of which defines a people.",
+     "form": "composite",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists describe the cuisine of the coast as a composite of local fish, imported spices, and techniques brought by traders from many lands.",
+     "form": "composite",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Trade analysts track a composite of regional shipping, energy, and manufacturing indexes to gauge whether the global supply chain is slowing.",
+     "form": "composite",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The city's skyline is a composite of old brick factories and new glass towers, a mix that planners say reflects both its history and its ambitions.",
+     "form": "composite",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 692,
     "zipf": 3.94,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "compositus (Latin)",
+     "meaning": "put together"
+    },
+    {
+     "part": "componere (Latin)",
+     "meaning": "to put together"
+    },
+    {
+     "part": "com- + ponere (Latin)",
+     "meaning": "together + to put"
+    }
+   ],
+   "context": {
+    "text": "The new stadium roof is a ______ of steel beams, glass panels, and plastic fabric, each chosen to handle a different load from wind, snow, and sun.",
+    "options": [
+     "composite",
+     "replacement",
+     "hesitation",
+     "measurement"
+    ],
+    "answer": 0,
+    "why": "A roof built from several different materials is made up of different parts."
    }
   },
   {
@@ -117152,15 +117249,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a complex, organized society with cities, government, and shared culture",
+     "synonyms": [
+      "society",
+      "culture",
+      "polity"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Indus Valley civilization built planned cities such as Mohenjo-daro, with straight streets, brick houses, and drains that carried waste away from homes.",
+     "form": "civilization",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Maya civilization developed a writing system, a detailed calendar, and tall stone temples in the forests of southern Mexico and Central America.",
+     "form": "civilization",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers who search for extraterrestrial life ask how long a technological civilization might survive, since a society that destroys itself would soon fall silent.",
+     "form": "civilization",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Archaeologists use radiocarbon dating to estimate when a civilization built its first cities, measuring the decay of carbon in charred wood and bones.",
+     "form": "civilization",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the explorer is amazed to find a lost civilization in the jungle, with marble stairways and gardens that still bloom after centuries.",
+     "form": "civilization",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old poet mourns for the civilization that is passing away, with its slow letters and long conversations beside the fire.",
+     "form": "civilization",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that every civilization depends on cooperation among strangers, supported by laws, markets, and shared beliefs that let people trust one another.",
+     "form": "civilization",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Historians debate why a civilization declines, pointing to drought, war, disease, or the loss of public trust in rulers and institutions.",
+     "form": "civilization",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Museum officials announced that the exhibit on an ancient civilization would travel to three more cities, after drawing record crowds in its first month.",
+     "form": "civilization",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Environmental groups warn that a civilization built on fossil fuels faces a choice between rapid change and costly damage to climate and coasts.",
+     "form": "civilization",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 1,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 714,
     "zipf": 4.01,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "civilisation (French)",
+     "meaning": "the state of being civilized"
+    },
+    {
+     "part": "civilis (Latin)",
+     "meaning": "relating to citizens"
+    },
+    {
+     "part": "civis (Latin)",
+     "meaning": "citizen"
+    }
+   ],
+   "context": {
+    "text": "Visitors to the museum learned that the ______ along the river had built canals, kept written records, and organized large cities long before the first kingdoms of northern Europe.",
+    "options": [
+     "monastery",
+     "civilization",
+     "expedition",
+     "caravan"
+    ],
+    "answer": 1,
+    "why": "Canals, written records, and large cities describe an advanced society."
    }
   },
   {
@@ -117173,15 +117367,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a meeting or discussion held to get advice or exchange views",
+     "synonyms": [
+      "conference",
+      "discussion",
+      "deliberation"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "Before issuing the Edict of Nantes in 1598, Henry IV held a consultation with Catholic and Protestant leaders, trying to end decades of religious wars.",
+     "form": "consultation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Before declaring war, Roman political leaders often engaged in consultation with senators over military resources, diplomatic consequences, and strategic objectives.",
+     "form": "consultation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Doctors recommend consultation with a specialist when symptoms persist, since a trained expert can order tests that a general physician may not.",
+     "form": "consultation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Environmental scientists held a consultation with local fishermen about changes in the river, since people who work on the water often notice shifts before instruments do.",
+     "form": "consultation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the king's long consultation with the oracle ends in silence, and the court waits while the old priestess studies the smoke.",
+     "form": "consultation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the village elders hold a consultation under the oak tree, passing a wooden staff so that only one person speaks at a time.",
+     "form": "consultation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that public consultation can strengthen trust in government, since residents feel heard when officials ask for their views before decisions are made.",
+     "form": "consultation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Management scholars find that consultation with workers before a change improves cooperation, because people are more willing to accept plans that they helped to shape.",
+     "form": "consultation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The ministry opened a consultation on the new school rules, inviting parents and teachers to submit comments online for the next six weeks.",
+     "form": "consultation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "After a brief consultation, the two parties agreed to form a coalition government and to share the main ministries.",
+     "form": "consultation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 1,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 717,
     "zipf": 4.02,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "consultatio (Latin)",
+     "meaning": "deliberation"
+    },
+    {
+     "part": "consultare (Latin)",
+     "meaning": "to deliberate, to ask advice"
+    },
+    {
+     "part": "consulere (Latin)",
+     "meaning": "to take counsel"
+    }
+   ],
+   "context": {
+    "text": "Before changing the bus routes, the city held a public ______, inviting residents to attend meetings and share their opinions about which stops should stay.",
+    "options": [
+     "demonstration",
+     "announcement",
+     "consultation",
+     "celebration"
+    ],
+    "answer": 2,
+    "why": "Meetings that invite residents to give opinions are a consultation."
    }
   },
   {
@@ -117194,15 +117485,127 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "extraordinary or remarkable in a way that stands out",
+     "synonyms": [
+      "exceptional",
+      "unique",
+      "striking"
+     ],
+     "antonyms": [
+      "ordinary",
+      "common"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "being one in number, or referring to just one",
+     "synonyms": [
+      "single",
+      "solitary",
+      "individual"
+     ],
+     "antonyms": [
+      "plural"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians describe Joan of Arc as a figure of singular courage, since a teenage peasant girl led French armies to victory at Orleans in 1429.",
+     "form": "singular",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Leonardo da Vinci's mind was of singular range, for he painted masterpieces, designed machines, and studied anatomy and water flow in the same notebooks.",
+     "form": "singular",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists regard the platypus as a singular animal, a mammal that lays eggs, has a duck-like bill, and hunts by sensing electric fields in the water.",
+     "form": "singular",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Chemists find water singular among common liquids, because its solid form, ice, floats on its liquid instead of sinking.",
+     "form": "singular",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the stranger has a singular way of speaking, pausing before every word as if weighing it on a tiny scale.",
+     "form": "singular",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the child shows singular talent for the violin, and the old teacher refuses payment because he wants to hear her play.",
+     "form": "singular",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists warn against seeking a singular cause for crime, since poverty, family life, schooling, and neighborhood all interact.",
+     "form": "singular",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Linguists note that English nouns usually add an s to form the plural, so the singular form of cats is cat.",
+     "form": "singular",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics called the pianist's performance a singular event in the festival's history, as the audience stood in silence for a full minute after the final note.",
+     "form": "singular",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Regulators warned that the firm was a singular example of market concentration, controlling nearly every step of battery production from mining to assembly.",
+     "form": "singular",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 747,
     "zipf": 3.74,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "singularis (Latin)",
+     "meaning": "single, unique"
+    },
+    {
+     "part": "singulus (Latin)",
+     "meaning": "one by one"
+    },
+    {
+     "part": "-aris (Latin suffix)",
+     "meaning": "relating to"
+    }
+   ],
+   "context": {
+    "text": "The little girl showed a ______ talent for numbers, solving puzzles that stumped adults and astonishing teachers who had never seen anything like her gift.",
+    "options": [
+     "borrowed",
+     "recent",
+     "neglected",
+     "singular"
+    ],
+    "answer": 3,
+    "why": "A gift unlike anything teachers had seen is extraordinary."
    }
   },
   {
@@ -117215,15 +117618,123 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "continuous movement through a system, such as blood in the body",
+     "synonyms": [
+      "flow",
+      "movement",
+      "motion"
+     ],
+     "antonyms": [
+      "stagnation"
+     ]
+    },
+    {
+     "pos": "noun",
+     "def": "the number of copies of a publication sold, or the spread of something through a community",
+     "synonyms": [
+      "distribution",
+      "spread"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "William Harvey explained the circulation of the blood in 1628, showing that the heart pumps it in a closed loop through the body.",
+     "form": "circulation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The circulation of newspapers in the 1830s rose sharply after the penny press made papers cheap, so that ordinary workers could read daily news.",
+     "form": "circulation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Doctors note that poor circulation in the legs can cause numbness and cold feet, since narrowed vessels carry less blood to the skin.",
+     "form": "circulation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Oceanographers study the circulation of the ocean, in which warm surface water flows toward the poles and cold deep water returns toward the equator.",
+     "form": "circulation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the poet's wicked verses have a wide circulation among the students, who copy them out by hand and pass them around at night.",
+     "form": "circulation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the cold in the cellar is so deep that the old man thinks his blood has stopped its circulation, and he rubs his hands by the fire.",
+     "form": "circulation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that the circulation of rumors in a small town can be faster than the news, as neighbors repeat stories at shops and churches.",
+     "form": "circulation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists study the circulation of money, since coins and bills that pass quickly from hand to hand can support more trade than those kept in jars.",
+     "form": "circulation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The magazine announced that its print circulation had fallen by half in ten years, while its online readership continued to grow.",
+     "form": "circulation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Health officials urged older passengers on long flights to stretch their legs, since sitting still for hours can slow circulation and raise the risk of blood clots.",
+     "form": "circulation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 771,
     "zipf": 3.96,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "circulatio (Latin)",
+     "meaning": "a going around"
+    },
+    {
+     "part": "circulare (Latin)",
+     "meaning": "to make circular"
+    },
+    {
+     "part": "circulus (Latin)",
+     "meaning": "ring, circle"
+    }
+   ],
+   "context": {
+    "text": "The doctor told the patient that walking each morning would improve ______ in his legs, helping the blood to flow freely through the narrowed vessels.",
+    "options": [
+     "circulation",
+     "digestion",
+     "respiration",
+     "inflammation"
+    ],
+    "answer": 0,
+    "why": "Blood flowing through vessels describes circulation."
    }
   },
   {
@@ -117236,15 +117747,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a statement about what will happen in the future",
+     "synonyms": [
+      "forecast",
+      "prophecy",
+      "projection"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "In the 1930s, many politicians made the prediction that new treaties would keep Europe at peace, but a devastating war began in 1939.",
+     "form": "prediction",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The astronomer Edmond Halley made a bold prediction that a comet seen in 1682 would return in 1758, and it appeared on schedule after his death.",
+     "form": "prediction",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Scientists value a theory that makes a precise prediction, since an experiment can then show whether the idea holds or must be given up.",
+     "form": "prediction",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Meteorologists improve each weather prediction by feeding satellite and radar data into computer models that simulate how the atmosphere will move.",
+     "form": "prediction",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the old fortune-teller's prediction that the youngest son would leave the village weighs on the family for years.",
+     "form": "prediction",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the witch's prediction of a storm is mocked by the sailors, who sail at dawn under a perfectly clear sky.",
+     "form": "prediction",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that a prediction can change behavior, as when a rumor that a bank will fail leads customers to withdraw money and cause the failure.",
+     "form": "prediction",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists admit that prediction is difficult, since small shifts in consumer confidence or oil prices can overturn forecasts made only a few months earlier.",
+     "form": "prediction",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Pollsters said that their prediction of a close election was based on surveys of thousands of voters, though small errors could change the result.",
+     "form": "prediction",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Climate scientists made the prediction that coastal flooding would grow more frequent as sea levels rise, and cities have begun building higher seawalls.",
+     "form": "prediction",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 772,
     "zipf": 3.96,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "praedictio (Latin)",
+     "meaning": "a foretelling"
+    },
+    {
+     "part": "praedicere (Latin)",
+     "meaning": "to foretell"
+    },
+    {
+     "part": "prae- + dicere (Latin)",
+     "meaning": "before + to say"
+    }
+   ],
+   "context": {
+    "text": "The coach's ______ that his team would win the title by twenty points proved wrong, for they lost the opening match and never recovered.",
+    "options": [
+     "hesitation",
+     "prediction",
+     "memory",
+     "complaint"
+    ],
+    "answer": 1,
+    "why": "A claim about what will happen in the future is a prediction."
    }
   },
   {
@@ -117257,15 +117865,124 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "great size or importance",
+     "synonyms": [
+      "scale",
+      "extent",
+      "immensity"
+     ],
+     "antonyms": [
+      "insignificance"
+     ]
+    },
+    {
+     "pos": "noun",
+     "def": "a number measuring the strength of an earthquake or the brightness of a star",
+     "synonyms": [
+      "measure",
+      "rating",
+      "gauge"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "The magnitude of the Great Depression shocked contemporaries, as nearly a quarter of American workers lost their jobs by 1933.",
+     "form": "magnitude",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Historians struggle to grasp the magnitude of the Black Death, which may have killed a third or more of Europe's people between 1347 and 1351.",
+     "form": "magnitude",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Seismologists report the magnitude of an earthquake on a logarithmic scale, so a quake rated 7 releases about thirty times more energy than one rated 6.",
+     "form": "magnitude",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers describe a star's brightness by its magnitude, where lower numbers mean brighter stars, so Sirius has a much lower value than faint stars.",
+     "form": "magnitude",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the hero cannot yet grasp the magnitude of his loss, and he moves through the empty house as though nothing had changed.",
+     "form": "magnitude",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the knight finally realizes the magnitude of the peril when he sees the dragon's shadow darken the entire valley below.",
+     "form": "magnitude",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists measure the magnitude of inequality by comparing the incomes of the richest and poorest households, which shows how far apart the two groups are.",
+     "form": "magnitude",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists estimate the magnitude of a recession by tracking how far output and employment fall, since a mild slowdown and a deep crisis require very different responses.",
+     "form": "magnitude",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Officials said that the magnitude of the flood damage would not be known for weeks, because many roads were still under water and inspectors could not reach the villages.",
+     "form": "magnitude",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Officials underestimated the magnitude of the housing shortage until emergency shelters began turning away families who had nowhere else to stay.",
+     "form": "magnitude",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 1,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 807,
     "zipf": 4,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "magnitudo (Latin)",
+     "meaning": "greatness"
+    },
+    {
+     "part": "magnus (Latin)",
+     "meaning": "great, large"
+    },
+    {
+     "part": "-tudo (Latin suffix)",
+     "meaning": "state or quality"
+    }
+   ],
+   "context": {
+    "text": "Rescue workers were stunned by the ______ of the disaster, since thousands of homes had been destroyed and whole villages had disappeared under the mud.",
+    "options": [
+     "rhythm",
+     "calendar",
+     "magnitude",
+     "texture"
+    ],
+    "answer": 2,
+    "why": "Thousands of homes destroyed shows the great size of the disaster."
    }
   },
   {
@@ -117278,15 +117995,124 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "relating to time or the order of events",
+     "synonyms": [
+      "chronological",
+      "sequential"
+     ],
+     "antonyms": []
+    },
+    {
+     "pos": "adj",
+     "def": "concerned with worldly affairs rather than spiritual ones",
+     "synonyms": [
+      "secular",
+      "worldly",
+      "earthly"
+     ],
+     "antonyms": [
+      "spiritual",
+      "sacred"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval popes claimed both spiritual and temporal authority, and kings often resisted their attempts to direct worldly affairs such as taxes and armies.",
+     "form": "temporal",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Historians use temporal markers such as reign dates and battles to place events in order, though ancient writers often disagree about exact years.",
+     "form": "temporal",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists treat time as the fourth dimension, so that every event has a place in space and a temporal position, which together fix when and where it happens.",
+     "form": "temporal",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists studying migration note a temporal pattern, with birds leaving at nearly the same dates each autumn, guided by changes in the length of daylight.",
+     "form": "temporal",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the bishop's temporal ambitions trouble his conscience, for he dreams of palaces and banquets while preaching about humility.",
+     "form": "temporal",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old clock stops, and the villagers feel a strange temporal drift, as if morning and evening had begun to blur together.",
+     "form": "temporal",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists describe the temporal rhythm of modern work, in which the weekly schedule of shifts and weekends shapes family life and public routines.",
+     "form": "temporal",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists note that in many early societies the temporal and spiritual roles of rulers were combined, so a chief led armies and also acted as a priest.",
+     "form": "temporal",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The study found a temporal link between the rise in screen time and a decline in sleep, though the authors said that it could not prove cause.",
+     "form": "temporal",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The new law separates religious and temporal authority, so that leaders of faith groups cannot take part in setting taxes or running public schools.",
+     "form": "temporal",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 839,
     "zipf": 3.63,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "temporalis (Latin)",
+     "meaning": "of time, lasting for a time"
+    },
+    {
+     "part": "tempus, temporis (Latin)",
+     "meaning": "time"
+    },
+    {
+     "part": "-alis (Latin suffix)",
+     "meaning": "relating to"
+    }
+   ],
+   "context": {
+    "text": "The king insisted that his rule covered only ______ affairs, such as taxes, roads, and armies, while spiritual matters belonged to the church alone.",
+    "options": [
+     "eternal",
+     "celestial",
+     "doctrinal",
+     "temporal"
+    ],
+    "answer": 3,
+    "why": "Taxes, roads, and armies are worldly matters set against spiritual ones."
    }
   },
   {
@@ -117299,15 +118125,114 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the release or discharge of gas, light, heat, or other matter or energy",
+     "synonyms": [
+      "discharge",
+      "release",
+      "output"
+     ],
+     "antonyms": [
+      "absorption"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The heavy emission of smoke from coal fires in London combined with fog in December 1952 to create a deadly smog that killed thousands of people.",
+     "form": "emission",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The eruption of Krakatoa in 1883 caused an emission of ash and gas so large that sunsets turned red around the world for months.",
+     "form": "emission",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists explain that the emission of light by an atom occurs when an electron falls from a higher energy level to a lower one.",
+     "form": "emission",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Chemists measure the emission of carbon dioxide from engines using infrared instruments that determine gas concentrations alongside exhaust flow rates.",
+     "form": "emission",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, a faint emission of blue light from the sealed laboratory door warns the night guard that an experiment is still running.",
+     "form": "emission",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the dragon's slow emission of smoke from its nostrils warns the knight that its temper is rising.",
+     "form": "emission",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that emissions of greenhouse gases rise with wealth, since richer households tend to travel more and consume more goods and energy.",
+     "form": "emissions",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists argue that a tax on emissions makes polluters pay for the damage they cause, which encourages firms to find cleaner ways of producing goods.",
+     "form": "emissions",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Many cities announced new limits on vehicle emissions, requiring older diesel cars to pay a fee to enter the center during busy hours.",
+     "form": "emissions",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The company promised to cut factory emissions by half within ten years, switching its furnaces to electricity from wind and solar farms.",
+     "form": "emissions",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 842,
     "zipf": 3.7,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "emissio (Latin)",
+     "meaning": "a sending out"
+    },
+    {
+     "part": "emittere (Latin)",
+     "meaning": "to send out"
+    },
+    {
+     "part": "e- + mittere (Latin)",
+     "meaning": "out + to send"
+    }
+   ],
+   "context": {
+    "text": "Inspectors measured the ______ of smoke from the factory chimney and warned the owner that the amount of soot released each hour exceeded the legal limit.",
+    "options": [
+     "emission",
+     "reflection",
+     "collection",
+     "decoration"
+    ],
+    "answer": 0,
+    "why": "Smoke and soot released from a chimney is an emission."
    }
   },
   {
@@ -117320,15 +118245,127 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "existing or stated in name only, not in actual fact",
+     "synonyms": [
+      "titular",
+      "ostensible",
+      "professed"
+     ],
+     "antonyms": [
+      "actual",
+      "real"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "so small as to be merely a token amount",
+     "synonyms": [
+      "trivial",
+      "minimal",
+      "symbolic"
+     ],
+     "antonyms": [
+      "substantial"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the final decades of the Western Roman Empire, several emperors exercised nominal authority while powerful military commanders dominated political affairs.",
+     "form": "nominal",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Colonial charters often granted land for a nominal fee, such as a few shillings a year, since the crown wanted settlers more than income.",
+     "form": "nominal",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists at the university let students use the telescope for a nominal fee, a small charge that covers maintenance rather than making a profit.",
+     "form": "nominal",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Researchers paid volunteers a nominal amount for providing saliva samples during the preliminary stage of the laboratory study.",
+     "form": "nominal",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the count is the nominal ruler of the estate, but his steward controls the money, the servants, and every key in the house.",
+     "form": "nominal",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the innkeeper charges only a nominal sum for a bed, a copper coin, because the old woman reminds him of his mother.",
+     "form": "nominal",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that a nominal member of a club may never attend meetings, so the official list of members can overstate how active the group really is.",
+     "form": "nominal",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists note that a nominal tax, such as a small fee for parking, may raise little money but still discourages people from leaving cars all day.",
+     "form": "nominal",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics said that the president was only the nominal leader of the party, while a small circle of donors and advisers made the real decisions.",
+     "form": "nominal",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The museum charges only a nominal entry fee on Sundays, hoping that families with limited budgets will visit and enjoy the exhibits.",
+     "form": "nominal",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 851,
     "zipf": 3.6,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "nominalis (Latin)",
+     "meaning": "relating to a name"
+    },
+    {
+     "part": "nomen, nominis (Latin)",
+     "meaning": "name"
+    },
+    {
+     "part": "-alis (Latin suffix)",
+     "meaning": "relating to"
+    }
+   ],
+   "context": {
+    "text": "The library charged only a ______ fee of one dollar a year, so that students from poor families could still borrow as many books as they liked.",
+    "options": [
+     "crucial",
+     "strict",
+     "nominal",
+     "hidden"
+    ],
+    "answer": 2,
+    "why": "A one-dollar yearly fee is a token amount."
    }
   },
   {
