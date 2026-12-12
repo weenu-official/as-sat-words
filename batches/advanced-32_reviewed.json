@@ -1,0 +1,1057 @@
+[
+  {
+    "id": "illusion",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a false impression of reality or a mistaken belief",
+        "synonyms": [
+          "delusion",
+          "fantasy",
+          "misconception"
+        ],
+        "antonyms": [
+          "reality",
+          "truth"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Many Europeans in 1914 clung to the illusion that the war would be short, expecting soldiers to return home by Christmas.",
+        "form": "illusion",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Maginot Line gave France an illusion of security in the 1930s, though German forces simply went around its northern end in 1940.",
+        "form": "illusion",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Vision scientists explain that a famous illusion makes two lines of equal length look different because of the arrowheads at their ends.",
+        "form": "illusion",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "On hot roads, the bending of light through layers of air at different temperatures creates an illusion of water shimmering on the pavement.",
+        "form": "illusion",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine lives under the illusion that her wealthy cousin will rescue her, until a cold letter ends her hope.",
+        "form": "illusion",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the villain fosters the illusion that he is frail and harmless, hiding his strength until the night of the coup.",
+        "form": "illusion",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the illusion of fairness in some societies, where success is credited to effort alone, can hide advantages inherited at birth.",
+        "form": "illusion",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that the illusion of control leads gamblers to believe that rolling dice gently can change the number that appears.",
+        "form": "illusion",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Many experts warned that cheap online loans gave young borrowers an illusion of wealth, since the repayments were hidden in small monthly charges.",
+        "form": "illusion",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Media critics argue that social media feeds create an illusion of consensus, as users mostly see opinions that match their own.",
+        "form": "illusion",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "illusio (Latin)",
+        "meaning": "a mocking, a deception"
+      },
+      {
+        "part": "illudere (Latin)",
+        "meaning": "to mock, to deceive"
+      },
+      {
+        "part": "in- + ludere (Latin)",
+        "meaning": "at + to play"
+      }
+    ],
+    "context": {
+      "text": "Many young workers fall for the ______ that high starting pay guarantees wealth, overlooking how steep city rent and taxes erase their savings within a few short years.",
+      "options": [
+        "observation",
+        "illusion",
+        "reflection",
+        "invitation"
+      ],
+      "answer": 1,
+      "why": "Believing that high pay guarantees wealth is a false impression of reality."
+    }
+  },
+  {
+    "id": "fertility",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the ability of living things to reproduce, or of land to support abundant crops",
+        "synonyms": [
+          "fecundity",
+          "productivity",
+          "richness"
+        ],
+        "antonyms": [
+          "sterility",
+          "barrenness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The fertility of the Nile floodplain made Egypt a granary of the ancient world, as yearly floods left a rich layer of silt on the fields.",
+        "form": "fertility",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Mesopotamian farmers in the land between the Tigris and Euphrates prized its fertility, but poor irrigation later raised the salt in the soil and cut harvests.",
+        "form": "fertility",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Botanists note that fertility in flowering plants depends on pollination, since seeds form only after pollen reaches the ovule inside the flower.",
+        "form": "fertility",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists studying a species with few predators note that fertility often falls as populations grow crowded, so fewer young are born when food becomes scarce.",
+        "form": "fertility",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the old farmer speaks of the fertility of his land with such pride that visitors imagine the soil itself can sing.",
+        "form": "fertility",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the festival of spring celebrates the fertility of the fields, and girls carry baskets of seeds through the village.",
+        "form": "fertility",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Demographers note that fertility rates fall as women gain access to education and employment, a pattern seen in countries across Asia and Europe.",
+        "form": "fertility",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists find that declining fertility in rich countries is linked to the cost of housing and child care, which leads many couples to postpone having children.",
+        "form": "fertility",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Government officials worried that falling fertility would shrink the workforce, and they offered cash payments to families who had a second child.",
+        "form": "fertility",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Agricultural researchers warned that declining soil fertility caused by erosion and nutrient depletion threatened harvests, prompting farmers to adopt more sustainable practices.",
+        "form": "fertility",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "fertilitas (Latin)",
+        "meaning": "fruitfulness"
+      },
+      {
+        "part": "fertilis (Latin)",
+        "meaning": "fruitful, productive"
+      },
+      {
+        "part": "ferre (Latin)",
+        "meaning": "to bear, to carry"
+      }
+    ],
+    "context": {
+      "text": "The valley's reputation for ______ attracted settlers from distant towns, who hoped that its rich dark soil would yield bumper crops year after year.",
+      "options": [
+        "erosion",
+        "distance",
+        "safety",
+        "fertility"
+      ],
+      "answer": 3,
+      "why": "Rich soil that yields bumper crops shows the ability to produce abundant harvests."
+    }
+  },
+  {
+    "id": "emergence",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the process of coming into view, developing, or becoming known",
+        "synonyms": [
+          "appearance",
+          "arrival",
+          "rise"
+        ],
+        "antonyms": [
+          "disappearance",
+          "withdrawal"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The emergence of the printing press in fifteenth-century Europe made books cheaper and helped ideas of the Reformation spread rapidly.",
+        "form": "emergence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Historians connect the emergence of cities in Mesopotamia around 3500 BC to farming surpluses, which allowed some people to leave the fields and become artisans or priests.",
+        "form": "emergence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Biologists point to the emergence of flowering plants about 130 million years ago as a turning point, since they supported new kinds of insects and birds.",
+        "form": "emergence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Physicians monitor the emergence of antibiotic-resistant bacteria because mutations, gene transfer, and selective pressure can make previously effective treatments less reliable.",
+        "form": "emergence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the sudden emergence of a stranger from the fog startles the guard, who raises his lantern but cannot see the man's face.",
+        "form": "emergence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the emergence of the first green shoots in spring fills the widow with a quiet hope for the farm.",
+        "form": "emergence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists link the emergence of a middle class in industrial cities to new jobs in offices and shops, which offered steady pay and social status.",
+        "form": "emergence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists note that the emergence of online shopping changed how people buy goods, forcing many small stores to close or move their business onto the internet.",
+        "form": "emergence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Analysts say the emergence of artificial intelligence tools in offices has changed daily work, as employees use them to draft reports and sort data.",
+        "form": "emergence",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Health officials warned about the emergence of a new virus variant, and they asked travelers to follow testing rules before entering the country.",
+        "form": "emergence",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "emergere (Latin)",
+        "meaning": "to rise out, to come forth"
+      },
+      {
+        "part": "e- (Latin, from ex-)",
+        "meaning": "out"
+      },
+      {
+        "part": "mergere (Latin)",
+        "meaning": "to dip, to plunge"
+      }
+    ],
+    "context": {
+      "text": "The sudden ______ of deep cracks along the dam wall forced engineers to evacuate the valley and warn the downstream villages before the heavy rains arrived that night.",
+      "options": [
+        "emergence",
+        "repair",
+        "sealing",
+        "collapse"
+      ],
+      "answer": 0,
+      "why": "Cracks suddenly coming into view forced the evacuation."
+    }
+  },
+  {
+    "id": "complement",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "something that adds what another thing lacks, making it whole",
+        "synonyms": [
+          "supplement",
+          "accompaniment",
+          "addition"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians note that the Allied air campaign was a complement to the ground invasion in 1944, since bombers weakened German supply lines before the troops advanced.",
+        "form": "complement",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The telegraph served as a complement to the railroad in the 1800s, since stationmasters could signal ahead and keep trains from colliding on single tracks.",
+        "form": "complement",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Geneticists explain that each strand of DNA is a complement to the other, with adenine always paired to thymine and cytosine to guanine.",
+        "form": "complement",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Nutritionists explain that rice serves as a complement to beans because their combined amino acid profiles can better meet the body's nutritional needs.",
+        "form": "complement",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the quiet sister is a perfect complement to the bold one, steadying her plans and softening her harsh words.",
+        "form": "complement",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old violinist's soft tune is a complement to the singer's voice, making the song fuller and more tender.",
+        "form": "complement",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that marriage partners often seek a complement rather than a copy, choosing someone whose strengths balance their own weaknesses.",
+        "form": "complement",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists describe ink as a complement to printers, since a rise in the price of ink tends to lower demand for printers.",
+        "form": "complement",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Many hospitals use telehealth as a complement to in-person visits, allowing patients to check in by video between appointments.",
+        "form": "complement",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Officials described the new bike lanes as a complement to the subway system, noting that riders could cycle to stations that buses did not reach.",
+        "form": "complement",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "complementum (Latin)",
+        "meaning": "that which fills up"
+      },
+      {
+        "part": "complere (Latin)",
+        "meaning": "to fill up"
+      },
+      {
+        "part": "com- + plere (Latin)",
+        "meaning": "thoroughly + to fill"
+      }
+    ],
+    "context": {
+      "text": "The chef served a tangy lemon sauce as a perfect ______ to the rich fish, since its sharp taste balanced the oil and made the whole meal more pleasing.",
+      "options": [
+        "substitute",
+        "obstacle",
+        "complement",
+        "imitation"
+      ],
+      "answer": 2,
+      "why": "The sauce adds the sharpness that the rich fish lacks."
+    }
+  },
+  {
+    "id": "induction",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the formal admission or introduction of a person into a group, office, or job",
+        "synonyms": [
+          "initiation",
+          "installation",
+          "admission"
+        ],
+        "antonyms": [
+          "expulsion",
+          "dismissal"
+        ]
+      },
+      {
+        "pos": "noun",
+        "def": "reasoning from specific cases to a general rule",
+        "synonyms": [
+          "generalization",
+          "extrapolation"
+        ],
+        "antonyms": [
+          "deduction"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "During the Civil War, the induction of volunteers into the Union army often took place in public squares, where recruits swore an oath before cheering crowds.",
+        "form": "induction",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Francis Bacon championed induction in the early 1600s, urging scholars to gather many observations before stating a general law of nature.",
+        "form": "induction",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Scientists rely on induction when they conclude from repeated experiments that a drug works, although a new result could always overturn the general rule.",
+        "form": "induction",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Chemists such as Mendeleev used induction to propose that elements repeat in patterns, drawing a general law from the properties of the known elements.",
+        "form": "induction",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the young soldier's induction into the regiment begins with a haircut, a rough coat, and a sergeant who never smiles.",
+        "form": "induction",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the apprentice's induction into the guild includes a secret oath and a feast that lasts until dawn.",
+        "form": "induction",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists describe induction into a profession as a process of learning unwritten rules, as new workers watch colleagues and gradually adopt their habits.",
+        "form": "induction",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers in education find that induction programs for new teachers reduce turnover, since mentors help beginners handle classrooms in their first year.",
+        "form": "induction",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The league announced the induction of five players into its Hall of Fame, and fans cheered as each name was read at the ceremony.",
+        "form": "induction",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Science reporters noted that researchers used induction to link the rare illness to contaminated well water after interviewing dozens of affected families.",
+        "form": "induction",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "inductio (Latin)",
+        "meaning": "a leading in"
+      },
+      {
+        "part": "inducere (Latin)",
+        "meaning": "to lead in"
+      },
+      {
+        "part": "in- + ducere (Latin)",
+        "meaning": "in + to lead"
+      }
+    ],
+    "context": {
+      "text": "The university scheduled a formal ______ ceremony at the end of the spring term, during which newly elected scholars would take an oath and officially join the academic society.",
+      "options": [
+        "induction",
+        "retirement",
+        "audition",
+        "rehearsal"
+      ],
+      "answer": 0,
+      "why": "Scholars taking an oath to join a society are being formally admitted."
+    }
+  },
+  {
+    "id": "correction",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a change that fixes a mistake, or the act of fixing it",
+        "synonyms": [
+          "amendment",
+          "revision",
+          "rectification"
+        ],
+        "antonyms": [
+          "mistake",
+          "error"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In 1752, Britain made a calendar correction by dropping eleven days from September, so that its dates finally matched those used in most of Europe.",
+        "form": "correction",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After the Treaty of Versailles was signed in 1919, economist John Maynard Keynes argued for a major correction of its harsh reparations, warning that the burden would ruin Germany and unsettle Europe.",
+        "form": "correction",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Astronomers apply a correction for atmospheric distortion when they measure the position of stars, since air bends light and shifts each star slightly from its true place.",
+        "form": "correction",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Laboratory scientists add a correction to their results to account for temperature, since the volume of a gas changes as it warms or cools.",
+        "form": "correction",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the teacher's gentle correction of the boy's grammar embarrasses him, but he thanks her years later in a letter.",
+        "form": "correction",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the editor's correction of a single date in the manuscript saves the author from a mistake that all his readers would have noticed.",
+        "form": "correction",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that public correction of a child's mistakes can harm self-esteem, while private guidance tends to encourage learning.",
+        "form": "correction",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Linguists find that adults offer correction to young children less often than people assume, yet the children still learn the rules of grammar.",
+        "form": "correction",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The newspaper published a correction on its front page after readers pointed out that the article had given the wrong date for the election.",
+        "form": "correction",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Regulators demanded correction of the misleading advertisement, ordering the company to state clearly that the price excluded shipping fees.",
+        "form": "correction",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "correctio (Latin)",
+        "meaning": "a making straight, an amendment"
+      },
+      {
+        "part": "corrigere (Latin)",
+        "meaning": "to make straight, to set right"
+      },
+      {
+        "part": "com- + regere (Latin)",
+        "meaning": "thoroughly + to guide, to rule"
+      }
+    ],
+    "context": {
+      "text": "After the student handed in his math test, the teacher marked each wrong answer and wrote the ______ beside it so that he could learn from his errors.",
+      "options": [
+        "prediction",
+        "estimation",
+        "invitation",
+        "correction"
+      ],
+      "answer": 3,
+      "why": "Writing the right answer next to a wrong one fixes the mistake."
+    }
+  },
+  {
+    "id": "epidemic",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a widespread outbreak of disease, or a harmful trend that spreads quickly",
+        "synonyms": [
+          "outbreak",
+          "plague",
+          "scourge"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "During the 1854 cholera epidemic in London, John Snow identified contaminated water from the Broad Street pump as a major source of infection.",
+        "form": "epidemic",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "An epidemic of influenza swept the world in 1918, killing more people than the fighting of the First World War.",
+        "form": "epidemic",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Public-health scientists track the spread of an epidemic by counting new cases each day and by tracing the contacts of infected people.",
+        "form": "epidemic",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists note that an epidemic can slow when enough people become immune, because the germ meets fewer new hosts to infect.",
+        "form": "epidemic",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, an epidemic empties the city streets, and the narrator watches from his window as the funeral carts pass each morning.",
+        "form": "epidemic",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the fever epidemic spares the old doctor but kills his three apprentices, leaving him to care for the village alone.",
+        "form": "epidemic",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that during an epidemic, fear can spread faster than the disease itself, leading neighbors to avoid one another and to blame outsiders.",
+        "form": "epidemic",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Public-policy scholars note that poor housing worsens an epidemic, since crowded rooms and shared water let germs pass quickly among families.",
+        "form": "epidemic",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Doctors described the rise in obesity as an epidemic, noting that rates have climbed steeply in many countries over recent decades.",
+        "form": "epidemic",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Officials called loneliness among older adults an epidemic, and they funded community centers to bring isolated residents together for meals and activities.",
+        "form": "epidemic",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "epidemia (Greek)",
+        "meaning": "prevalence of disease"
+      },
+      {
+        "part": "epi- (Greek)",
+        "meaning": "upon, among"
+      },
+      {
+        "part": "demos (Greek)",
+        "meaning": "people"
+      }
+    ],
+    "context": {
+      "text": "As the fever spread from village to village, the doctor warned that the ______ would soon reach the capital unless travelers were stopped at the border.",
+      "options": [
+        "quarantine",
+        "treatment",
+        "epidemic",
+        "recovery"
+      ],
+      "answer": 2,
+      "why": "A fever spreading from village to village is a rapid spread of disease."
+    }
+  },
+  {
+    "id": "deficiency",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a shortage of something needed, or a flaw",
+        "synonyms": [
+          "shortage",
+          "lack",
+          "inadequacy"
+        ],
+        "antonyms": [
+          "surplus",
+          "abundance"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "During long eighteenth-century voyages, sailors frequently developed scurvy because of vitamin C deficiency, which could be prevented by consuming sufficient fresh citrus fruit.",
+        "form": "deficiency",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Historians note that a deficiency of food in the besieged city forced residents to eat horses, dogs, and rats before the surrender in 1871.",
+        "form": "deficiency",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Doctors explain that iron deficiency can cause tiredness, because the blood cannot carry enough oxygen without iron in its red cells.",
+        "form": "deficiency",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Botanists find that a nitrogen deficiency turns the leaves of crops yellow, because the plants cannot build enough chlorophyll to stay green.",
+        "form": "deficiency",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the hero admits a deficiency in his education, for he reads fluently but cannot do the simplest sums.",
+        "form": "deficiency",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the king's deficiency of courage becomes obvious when the enemy approaches, and he hides behind his guards.",
+        "form": "deficiency",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that a deficiency of affordable housing forces many families to live with relatives, which strains relationships and crowds small apartments.",
+        "form": "deficiency",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Education researchers identify a deficiency in early reading skills as a strong warning sign, since children who fall behind in first grade often remain behind.",
+        "form": "deficiency",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Health officials reported a deficiency of vitamin D among many city residents, and they urged people to spend time outdoors and eat fortified foods.",
+        "form": "deficiency",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Business analysts blamed the deficiency of skilled workers for slow growth, saying that factories could not fill jobs even after raising wages.",
+        "form": "deficiency",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "deficientia (Late Latin)",
+        "meaning": "a lack, a failing"
+      },
+      {
+        "part": "deficere (Latin)",
+        "meaning": "to fail, to lack"
+      },
+      {
+        "part": "de- + facere (Latin)",
+        "meaning": "away + to do"
+      }
+    ],
+    "context": {
+      "text": "The bridge inspection uncovered a serious ______ in the steel support beams, forcing officials to close the highway and reroute thousands of drivers until engineers could strengthen the structure.",
+      "options": [
+        "reinforcement",
+        "deficiency",
+        "alignment",
+        "invitation"
+      ],
+      "answer": 1,
+      "why": "A flaw in the steel beams that forces a highway closure is a serious deficiency."
+    }
+  },
+  {
+    "id": "mortality",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the condition of being certain to die, or the rate of death in a group",
+        "synonyms": [
+          "fatality",
+          "lethality",
+          "impermanence"
+        ],
+        "antonyms": [
+          "immortality",
+          "survival"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Infant mortality in nineteenth-century Europe was shockingly high, often exceeding one death in five births in crowded industrial cities.",
+        "form": "mortality",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Black Death caused exceptionally high mortality across medieval Europe, devastating communities and transforming economic relationships between surviving workers and wealthy landowners.",
+        "form": "mortality",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Biologists studying aging observe that mortality increases with age in many animal species as their ability to repair cellular damage gradually deteriorates.",
+        "form": "mortality",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Public-health scientists found that handwashing lowered maternal mortality in hospitals after Ignaz Semmelweis required doctors to clean their hands in 1847.",
+        "form": "mortality",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the aging queen is haunted by thoughts of her own mortality, and she begins to count the seasons she may still see.",
+        "form": "mortality",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the novel, discovering a dead bird beneath the garden tree forces the young protagonist to confront mortality for the first time.",
+        "form": "mortality",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that mortality rates differ sharply by income, since poorer households often face worse housing, more stress, and less access to medical care.",
+        "form": "mortality",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Demographers note that falling child mortality often precedes a drop in birth rates, since parents who expect their children to survive choose to have fewer of them.",
+        "form": "mortality",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Health agencies reported that maternal mortality had risen in some regions as clinics closed, and they urged governments to restore funding for midwives.",
+        "form": "mortality",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Researchers said that a new heart treatment could reduce mortality among patients, but they stressed that larger trials were needed before doctors recommend it widely.",
+        "form": "mortality",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "mortalitas (Latin)",
+        "meaning": "condition of being subject to death"
+      },
+      {
+        "part": "mortalis (Latin)",
+        "meaning": "subject to death"
+      },
+      {
+        "part": "mors, mortis (Latin)",
+        "meaning": "death"
+      }
+    ],
+    "context": {
+      "text": "After a severe winter freeze wiped out nearly half the deer herd, wildlife biologists warned that high ______ could threaten the survival of the local population for several more seasons.",
+      "options": [
+        "mortality",
+        "fertility",
+        "generosity",
+        "rainfall"
+      ],
+      "answer": 0,
+      "why": "A freeze that kills many deer shows a high rate of death in the herd."
+    }
+  },
+  {
+    "id": "disadvantage",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "an unfavorable condition that makes success or progress harder",
+        "synonyms": [
+          "drawback",
+          "handicap",
+          "impediment"
+        ],
+        "antonyms": [
+          "advantage",
+          "benefit"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The Confederacy faced a serious disadvantage in factories and railroads, since the North produced most of the nation's iron and weapons during the Civil War.",
+        "form": "disadvantage",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Medieval castles had one disadvantage: a long siege could cut off food and water, and the defenders inside could be starved into surrender.",
+        "form": "disadvantage",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Engineers recognize a disadvantage of solar panels: their electricity production depends on sunlight, requiring energy storage or alternative power sources after sunset.",
+        "form": "disadvantage",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Ecologists note that bright colors can be a disadvantage for a bird, since predators spot it easily, though the same colors help attract mates.",
+        "form": "disadvantage",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the orphan's poverty is a constant disadvantage at the school, where wealthier boys have tutors, books, and warm coats.",
+        "form": "disadvantage",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the blind swordsman turns his apparent disadvantage into strength by listening for the whisper of each blade in the dark.",
+        "form": "disadvantage",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that children from low-income families often start school at a disadvantage, since they may have fewer books at home and less early tutoring.",
+        "form": "disadvantage",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists note that a small farm is at a disadvantage against large producers, who can buy supplies in bulk and sell their crops at lower prices.",
+        "form": "disadvantage",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Critics said the new law put small businesses at a disadvantage, since large chains could afford the lawyers needed to meet the complicated rules.",
+        "form": "disadvantage",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "At the mountain championships, athletes from low-lying countries were at a clear disadvantage, since thinner air reduced the oxygen reaching their muscles.",
+        "form": "disadvantage",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "desavantage (Old French)",
+        "meaning": "an unfavorable situation"
+      },
+      {
+        "part": "des- (Old French)",
+        "meaning": "not, opposite of"
+      },
+      {
+        "part": "avantage (Old French)",
+        "meaning": "advantage, benefit"
+      }
+    ],
+    "context": {
+      "text": "Working a night shift has one clear ______ for parents, who see their children less often and must sleep while the rest of the family is awake.",
+      "options": [
+        "promotion",
+        "tradition",
+        "disadvantage",
+        "discovery"
+      ],
+      "answer": 2,
+      "why": "Seeing children less often is an unfavorable condition of the job."
+    }
+  }
+]
