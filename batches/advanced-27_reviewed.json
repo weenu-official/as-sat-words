@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "bereavement",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the state of grieving after the death of a loved one",
+        "synonyms": [
+          "grief",
+          "mourning",
+          "sorrow"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "Queen Victoria's bereavement after the death of Prince Albert in 1861 shaped the rest of her life, for she wore black for forty years.",
+        "form": "bereavement",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Historians note that widespread bereavement followed the First World War, as nearly every British village mourned sons named on its memorial.",
+        "form": "bereavement",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Primatologists observe signs of bereavement in chimpanzees, whose mothers sometimes carry a dead infant for days and refuse to leave the body.",
+        "form": "bereavement",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Physicians note that the first year of bereavement carries higher health risks for older adults, who may neglect meals and medical visits.",
+        "form": "bereavement",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the widow's bereavement is shown by small details, such as the untouched chair at the table and the second cup left on its shelf.",
+        "form": "bereavement",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old shepherd bears his bereavement in silence, though each evening he sets a candle in the window for his lost wife.",
+        "form": "bereavement",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that funeral rites help communities share bereavement, giving mourners a structure for grief and a way to support each other.",
+        "form": "bereavement",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers on workplace policy find that paid leave after bereavement helps employees recover, whereas rushing back to work can prolong their distress.",
+        "form": "bereavement",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The hospital offers a support group for families coping with bereavement, where neighbors meet weekly to speak about their loss and share memories.",
+        "form": "bereavement",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Schools in the district created a plan for pupils experiencing bereavement, training teachers to listen and arranging quiet spaces for overwhelmed students.",
+        "form": "bereavement",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "bereave (Old English)",
+        "meaning": "to deprive, to rob"
+      },
+      {
+        "part": "be- (Old English)",
+        "meaning": "thoroughly, completely"
+      },
+      {
+        "part": "reafian (Old English)",
+        "meaning": "to rob, to plunder"
+      }
+    ],
+    "context": {
+      "text": "Following her father's death, the company granted her two weeks of leave to help her cope with her ______ and to arrange the funeral.",
+      "options": [
+        "promotion",
+        "relocation",
+        "bereavement",
+        "vacation"
+      ],
+      "answer": 2,
+      "why": "Coping with grief after a father's death describes bereavement."
+    }
+  },
+  {
+    "id": "eccentricity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "unconventional or odd behavior that departs from what is normal",
+        "synonyms": [
+          "quirk",
+          "oddity",
+          "idiosyncrasy"
+        ],
+        "antonyms": [
+          "conformity",
+          "normality"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The Roman emperor Caligula was famous for eccentricity, and ancient writers claimed that he planned to make his horse a consul.",
+        "form": "eccentricity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Victorian Britain tolerated eccentricity among the wealthy, such as lords who kept bears at their country houses or dressed in robes of silk.",
+        "form": "eccentricity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The eccentricity of the researcher amused his colleagues, particularly his habit of naming laboratory instruments after characters from ancient mythology.",
+        "form": "eccentricity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Naturalists of the nineteenth century were often known for eccentricity, such as keeping tame owls in their studies and dining beside caged monkeys.",
+        "form": "eccentricity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the old professor's eccentricity amuses the village, for he wears two watches and speaks to his plants in the evenings.",
+        "form": "eccentricity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the baker's eccentricity is famous, since he insists on baking only at midnight and sells bread to anyone who knocks in rhyme.",
+        "form": "eccentricity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that eccentricity is judged by social norms, so that a habit seen as charming in one society may seem strange in another.",
+        "form": "eccentricity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that eccentricity can be linked to creativity, though people who stand apart may also feel lonely or misunderstood.",
+        "form": "eccentricity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Neighbors described the retired judge's eccentricity with affection, noting that he mowed his lawn in a top hat and greeted the mail carrier in Latin.",
+        "form": "eccentricity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Fans of the author enjoyed her eccentricity, since she arrived at interviews in a feathered hat and answered questions with riddles.",
+        "form": "eccentricity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "eccentricitas (Medieval Latin)",
+        "meaning": "quality of being off-center"
+      },
+      {
+        "part": "ek- (Greek)",
+        "meaning": "out of"
+      },
+      {
+        "part": "kentron (Greek)",
+        "meaning": "center, point"
+      }
+    ],
+    "context": {
+      "text": "The town accepted the old man's ______, even when he walked his goat on a leash and wore a bright green coat in the summer heat.",
+      "options": [
+        "eccentricity",
+        "ambition",
+        "obedience",
+        "honesty"
+      ],
+      "answer": 0,
+      "why": "Walking a goat on a leash is odd behavior outside the norm."
+    }
+  },
+  {
+    "id": "discernment",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the ability to judge well and perceive fine differences",
+        "synonyms": [
+          "judgment",
+          "insight",
+          "acuity"
+        ],
+        "antonyms": [
+          "naivety",
+          "obtuseness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians praise the discernment of Queen Elizabeth I in choosing advisers such as William Cecil, whose steady counsel helped her rule for decades.",
+        "form": "discernment",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Contemporaries admired the discernment of the Duke of Wellington in judging terrain, as at Waterloo, where he placed troops behind a ridge that sheltered them from cannon fire.",
+        "form": "discernment",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Neuroscientists find that visual discernment relies on specialized brain pathways that distinguish subtle differences in shape and shading.",
+        "form": "discernment",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Botanists studying mushrooms stress discernment, since poisonous species can look nearly identical to edible ones and a careless mistake can be fatal.",
+        "form": "discernment",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the detective's discernment helps him see that the polite stranger's story contains a small flaw that exposes the whole lie.",
+        "form": "discernment",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old queen shows discernment when she chooses the quiet shepherd as heir, ignoring the flattery of louder rivals.",
+        "form": "discernment",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that discernment is needed in an age of constant news, when people must separate reliable reports from rumor and propaganda.",
+        "form": "discernment",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators find that discernment grows through practice, as students who compare sources learn to notice bias and weak evidence.",
+        "form": "discernment",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Investors prize discernment in a market full of hype, as the ability to tell sound companies from empty promises can save a lifetime of savings.",
+        "form": "discernment",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The editor's discernment was praised by publishers, who said that she spotted promising writers long before their books became popular.",
+        "form": "discernment",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "discernement (Old French)",
+        "meaning": "distinguishing, judgment"
+      },
+      {
+        "part": "discernere (Latin)",
+        "meaning": "to separate, to distinguish"
+      },
+      {
+        "part": "dis- + cernere (Latin)",
+        "meaning": "apart + to sift, to decide"
+      }
+    ],
+    "context": {
+      "text": "Her ______ in choosing employees was remarkable, for she could sense in a short interview who would work hard and who would not.",
+      "options": [
+        "luck",
+        "discernment",
+        "stubbornness",
+        "generosity"
+      ],
+      "answer": 1,
+      "why": "Judging character quickly and well shows discernment."
+    }
+  },
+  {
+    "id": "incitement",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the act of urging others to violence or unlawful action",
+        "synonyms": [
+          "provocation",
+          "instigation",
+          "agitation"
+        ],
+        "antonyms": [
+          "pacification",
+          "discouragement"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The Roman orator Cicero accused Catiline of incitement in 63 BCE, claiming that he urged desperate men to seize the state by force.",
+        "form": "incitement",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The incitement of mobs by the newspapers of the 1790s worried French leaders, who feared that rumor could turn crowds against the government.",
+        "form": "incitement",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Social psychologists note that incitement works best when crowds are angry, since people in a heated group may follow a loud speaker without reflection.",
+        "form": "incitement",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Researchers examined how repeated incitement to attack rival groups influenced individual decisions and increased aggression within already hostile crowds.",
+        "form": "incitement",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the stranger's incitement of the dockworkers begins with whispers, and by evening the harbor is a roar of angry voices.",
+        "form": "incitement",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the fox's incitement of the wolves against the shepherd ends only when the old dog stands before the flock and barks.",
+        "form": "incitement",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that incitement of hatred against minorities has often come before violence, as propaganda teaches people to fear their neighbors.",
+        "form": "incitement",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Under American constitutional law, incitement may lose protection when speech is intended and likely to produce imminent unlawful action.",
+        "form": "incitement",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Prosecutors charged the organizer with incitement after videos showed him urging the crowd to storm the building and attack the guards.",
+        "form": "incitement",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The platform removed the post for incitement, saying that it urged readers to attack a group and posted the address of a local clinic.",
+        "form": "incitement",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "incitamentum (Latin)",
+        "meaning": "a stimulus, an incentive"
+      },
+      {
+        "part": "incitare (Latin)",
+        "meaning": "to urge, to rouse"
+      },
+      {
+        "part": "in- + citare (Latin)",
+        "meaning": "on + to set in motion"
+      }
+    ],
+    "context": {
+      "text": "The speaker was arrested for ______, since he had urged the crowd to burn the building and had even pointed to the door.",
+      "options": [
+        "hospitality",
+        "incitement",
+        "charity",
+        "navigation"
+      ],
+      "answer": 1,
+      "why": "Urging a crowd to commit arson is incitement to unlawful action."
+    }
+  },
+  {
+    "id": "admittance",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "permission or the right to enter a place",
+        "synonyms": [
+          "entry",
+          "admission",
+          "access"
+        ],
+        "antonyms": [
+          "exclusion",
+          "refusal"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In medieval Europe, admittance to the walled city was strictly controlled, and guards at the gate demanded a toll from merchants before they could enter.",
+        "form": "admittance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In ancient Greece, admittance to the Olympic Games was restricted to freeborn Greek men, and women were barred from the stadium.",
+        "form": "admittance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physicists note that admittance to a laboratory with radioactive material is limited to trained staff, who wear badges that measure exposure.",
+        "form": "admittance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Zoologists report that admittance to a bee colony is guarded by workers at the entrance, which sniff visitors and attack those with the wrong scent.",
+        "form": "admittance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the porter refuses admittance to the stranger, though he sees that the visitor is shivering in the rain.",
+        "form": "admittance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the gatekeeper grants admittance only to those who can answer his riddle, and the hero spends a night solving it.",
+        "form": "admittance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that admittance to elite clubs has often depended on family ties, which kept newcomers from joining the circles of power.",
+        "form": "admittance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators note that admittance to a selective university can turn on factors such as grades, essays, and the opportunities a student has had.",
+        "form": "admittance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Officials said admittance to the stadium would require a valid ticket, and security staff will check bags at every gate before fans can enter.",
+        "form": "admittance",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The museum announced free admittance on the first Sunday of each month, hoping to attract families who could not afford regular fees.",
+        "form": "admittance",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "admittere (Latin)",
+        "meaning": "to let in, to allow"
+      },
+      {
+        "part": "ad- (Latin)",
+        "meaning": "to, toward"
+      },
+      {
+        "part": "mittere (Latin)",
+        "meaning": "to send, to let go"
+      }
+    ],
+    "context": {
+      "text": "The guard denied ______ to the stranger, who had neither a ticket nor an invitation, and told him to wait at the gate.",
+      "options": [
+        "assistance",
+        "instruction",
+        "payment",
+        "admittance"
+      ],
+      "answer": 3,
+      "why": "Being kept at the gate without a ticket is being refused permission to enter."
+    }
+  },
+  {
+    "id": "dispensation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "special permission or exemption from a rule or obligation",
+        "synonyms": [
+          "exemption",
+          "waiver",
+          "allowance"
+        ],
+        "antonyms": [
+          "obligation",
+          "restriction"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Medieval bishops granted dispensation from the rules of fasting to the sick, and the church could also permit marriages that would otherwise break its laws.",
+        "form": "dispensation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Medieval merchants often obtained a royal dispensation from local tolls, which allowed them to move goods between towns without paying at each gate.",
+        "form": "dispensation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Public health officials granted a temporary dispensation allowing pharmacists to refill vital prescriptions without a new doctor's signature during the flood.",
+        "form": "dispensation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Wildlife researchers requested a special dispensation from hunting restrictions to collect specimens for a closely supervised conservation study.",
+        "form": "dispensation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the abbess grants a dispensation from the vow of silence, so that the young nun can speak to her dying mother.",
+        "form": "dispensation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the king grants the knight a dispensation from the ban on swords, and he enters the city armed while others wait outside.",
+        "form": "dispensation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that a dispensation from military service for students may feel fair to some and unfair to others, depending on their view of duty.",
+        "form": "dispensation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Legal scholars say that a dispensation is an exception to a general rule, so authorities must explain why a particular person deserves it.",
+        "form": "dispensation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The city council granted a dispensation allowing the bakery to open before dawn, though the neighborhood rule normally bars noisy work at night.",
+        "form": "dispensation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The airline received a temporary dispensation from the safety authority to fly the older planes, provided that extra inspections took place each week.",
+        "form": "dispensation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "dispensatio (Latin)",
+        "meaning": "a management, a distribution"
+      },
+      {
+        "part": "dispensare (Latin)",
+        "meaning": "to weigh out, to distribute"
+      },
+      {
+        "part": "dis- + pendere (Latin)",
+        "meaning": "apart + to weigh"
+      }
+    ],
+    "context": {
+      "text": "The principal gave the student a special ______ from the dress code, since her religious clothing was not allowed by the school's usual rules.",
+      "options": [
+        "dispensation",
+        "punishment",
+        "calendar",
+        "vacation"
+      ],
+      "answer": 0,
+      "why": "An exemption from a rule is a dispensation."
+    }
+  },
+  {
+    "id": "diversion",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a turning aside from a course, or an amusing activity",
+        "synonyms": [
+          "detour",
+          "distraction",
+          "pastime"
+        ],
+        "antonyms": [
+          "concentration"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The diversion of sections of the Rhine in nineteenth-century engineering projects reclaimed land but also altered habitats and downstream flood patterns.",
+        "form": "diversion",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Roman aqueducts enabled the diversion of water from distant springs into cities, supplying public fountains, baths, and private households.",
+        "form": "diversion",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Hydrologists note that the diversion of rivers for irrigation can leave downstream wetlands dry, as less water reaches the sea.",
+        "form": "diversion",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Engineers studied the diversion of excess rainwater into artificial reservoirs to test whether the system could reduce seasonal flooding.",
+        "form": "diversion",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, a sudden diversion of the road leads the heroine to a village she did not know, and she meets her future husband there.",
+        "form": "diversion",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the children's favorite diversion is chasing fireflies, and they race through the meadow until their mother calls them home.",
+        "form": "diversion",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that popular diversion, such as theatre and sport, helps people relax, but it can also be used to turn attention from social problems.",
+        "form": "diversion",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that a short diversion, such as a walk or music, can relieve stress, whereas endless scrolling often leaves people more tired.",
+        "form": "diversion",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Police announced the diversion of traffic around the parade route, and drivers were urged to take the ring road or use public transport.",
+        "form": "diversion",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Critics charged that the minister's remarks were a diversion from the budget scandal, designed to move reporters onto a less embarrassing topic.",
+        "form": "diversion",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "diversio (Late Latin)",
+        "meaning": "a turning aside"
+      },
+      {
+        "part": "divertere (Latin)",
+        "meaning": "to turn in different directions"
+      },
+      {
+        "part": "di- + vertere (Latin)",
+        "meaning": "apart + to turn"
+      }
+    ],
+    "context": {
+      "text": "The road crew announced a ______ of traffic onto a side street while workers repaired the bridge, and drivers were told to expect delays.",
+      "options": [
+        "donation",
+        "collection",
+        "diversion",
+        "prediction"
+      ],
+      "answer": 2,
+      "why": "Sending traffic onto another route is a turning aside from the course."
+    }
+  },
+  {
+    "id": "misrepresentation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a false or misleading account of the facts",
+        "synonyms": [
+          "distortion",
+          "falsification",
+          "misstatement"
+        ],
+        "antonyms": [
+          "accuracy"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians note that the misrepresentation of Native peoples in many nineteenth-century books, which called them savages, helped to justify the seizure of their land.",
+        "form": "misrepresentation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The misrepresentation of evidence in the Dreyfus affair led to a wrongful conviction that was not fully overturned until 1906.",
+        "form": "misrepresentation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Science educators point to the misrepresentation of evolution as a ladder of progress, since species do not climb toward a final form.",
+        "form": "misrepresentation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Statisticians warn that the misrepresentation of data through a truncated graph can make small differences look dramatic and mislead readers.",
+        "form": "misrepresentation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the lawyer's misrepresentation of the contract ruins the old widow, who signs away her land after he presents it as a simple loan.",
+        "form": "misrepresentation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the fox's misrepresentation of the river as shallow leads the hare to cross, and the traveler narrowly escapes the current.",
+        "form": "misrepresentation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that media misrepresentation of minority groups can reinforce stereotypes, since viewers who rarely meet them learn about them from screens.",
+        "form": "misrepresentation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Consumer scholars find that the misrepresentation of a product's benefits harms trust, even when the seller later corrects the claim.",
+        "form": "misrepresentation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Regulators fined the company for misrepresentation in its advertising, after it claimed that its juice was fresh when it was made from concentrate.",
+        "form": "misrepresentation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The candidate accused her opponent of misrepresentation of her record, saying that the ad had left out the votes that did not suit its story.",
+        "form": "misrepresentation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "mis- (Old English)",
+        "meaning": "wrongly, badly"
+      },
+      {
+        "part": "repraesentare (Latin)",
+        "meaning": "to show, to bring back"
+      },
+      {
+        "part": "re- + praesentare (Latin)",
+        "meaning": "again + to present"
+      }
+    ],
+    "context": {
+      "text": "The buyer sued for ______ after learning that the seller had claimed the car was never in an accident, when it had been badly damaged.",
+      "options": [
+        "inspection",
+        "reduction",
+        "ownership",
+        "misrepresentation"
+      ],
+      "answer": 3,
+      "why": "Giving a false account of the car's history is a misrepresentation of facts."
+    }
+  },
+  {
+    "id": "rapture",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a state of intense joy or delight",
+        "synonyms": [
+          "ecstasy",
+          "bliss",
+          "elation"
+        ],
+        "antonyms": [
+          "misery",
+          "despair"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Contemporaries reported that crowds gathered in rapture on VE Day in 1945, singing and dancing in the streets of London after years of war.",
+        "form": "rapture",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Renaissance painter Raphael captured rapture in his saints, whose upturned faces glow with a joy meant to draw viewers toward heaven.",
+        "form": "rapture",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Neuroscientists find that rapture at beautiful music activates brain regions linked to reward, the same areas that respond to food and friendship.",
+        "form": "rapture",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Neurologists note that religious rapture during deep meditation can produce feelings of boundless unity and intense peace.",
+        "form": "rapture",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the girl listens in rapture as the violinist plays, her eyes closed, and she hardly breathes until the final note.",
+        "form": "rapture",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the sailors gaze in rapture at the northern lights, which shimmer green and violet above the frozen sea.",
+        "form": "rapture",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that collective rapture at concerts and festivals can bond strangers, who feel a shared joy as they sing together.",
+        "form": "rapture",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that rapture is hard to sustain, since intense joy rises and fades, whereas contentment can last through ordinary days.",
+        "form": "rapture",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Fans screamed in rapture when the band took the stage, and many wept as the first chords of the famous song filled the stadium.",
+        "form": "rapture",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The couple greeted the birth of their daughter with rapture, calling relatives all night to share the news.",
+        "form": "rapture",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "rapt (Latin root)",
+        "meaning": "carried away"
+      },
+      {
+        "part": "raptus (Latin)",
+        "meaning": "a seizing, a carrying off"
+      },
+      {
+        "part": "rapere (Latin)",
+        "meaning": "to seize, to carry off"
+      }
+    ],
+    "context": {
+      "text": "The children stared in ______ at the fireworks, their faces glowing as each burst of color lit the night sky above the harbor.",
+      "options": [
+        "confusion",
+        "suspicion",
+        "rapture",
+        "envy"
+      ],
+      "answer": 2,
+      "why": "Glowing faces and wide-eyed staring show intense delight."
+    }
+  },
+  {
+    "id": "negation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the act of denying, or the opposite or absence of something",
+        "synonyms": [
+          "denial",
+          "contradiction",
+          "repudiation"
+        ],
+        "antonyms": [
+          "affirmation",
+          "assertion"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians note that the Reformation was partly a negation of papal authority, as Luther and others rejected the claim that the pope held final power.",
+        "form": "negation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Augustus's concentration of political power was a negation of republican principles, even though many traditional Roman offices continued to exist.",
+        "form": "negation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Logicians define negation as the operation that reverses a statement's truth, so that 'it is raining' becomes 'it is not raining'.",
+        "form": "negation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Computer scientists use negation in code, flipping a true condition to false, so that a program can act only when something has not happened.",
+        "form": "negation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine's silence is a negation of her father's authority, for she refuses to say the vows that he had written for her.",
+        "form": "negation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the villain's cruel laugh is a negation of mercy, and the village learns that he will spare no one.",
+        "form": "negation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that some youth subcultures define themselves by negation, rejecting the music, dress, and values of the mainstream.",
+        "form": "negation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Linguists note that negation is expressed differently across languages, with some using a small word and others changing the verb itself.",
+        "form": "negation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Critics described the film as a negation of the superhero genre, since its hero fails, loses his powers, and ends up forgotten.",
+        "form": "negation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The prime minister's reply was a complete negation of her party's earlier platform, as she abandoned every promise made during the campaign.",
+        "form": "negation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "negatio (Latin)",
+        "meaning": "a denial"
+      },
+      {
+        "part": "negare (Latin)",
+        "meaning": "to deny, to say no"
+      },
+      {
+        "part": "nec (Latin)",
+        "meaning": "not, nor"
+      }
+    ],
+    "context": {
+      "text": "In logic, the ______ of a true statement is always false, so turning 'the door is open' into 'the door is not open' reverses its truth.",
+      "options": [
+        "negation",
+        "confirmation",
+        "invention",
+        "repetition"
+      ],
+      "answer": 0,
+      "why": "Turning a statement into its opposite is negation."
+    }
+  }
+]
