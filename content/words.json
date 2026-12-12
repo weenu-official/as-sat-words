@@ -103878,15 +103878,111 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a condition of forced labor or lack of personal freedom",
+     "synonyms": [
+      "bondage",
+      "subjection",
+      "slavery"
+     ],
+     "antonyms": [
+      "freedom",
+      "liberty"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman law recognized servitude for people captured in war or born to enslaved parents, and many spent their lives working on farms, in mines, or in households.",
+     "form": "servitude",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Under colonial indenture contracts, many European migrants entered servitude for several years in exchange for passage across the Atlantic to North America.",
+     "form": "servitude",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Anthropologists studying ancient Egypt note that peasants owed seasonal labor to the state, a form of servitude that built canals, temples, and royal tombs.",
+     "form": "servitude",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Historians of science examine how servitude restricted the intellectual freedom of scholars who were legally bound to powerful royal households.",
+     "form": "servitude",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the orphan accepts years of servitude in the tavern, hoping that the owner will one day release him and pay him his wages.",
+     "form": "servitude",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old fisherman refuses a life of servitude and rows away from the lord's estate under cover of night.",
+     "form": "servitude",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists distinguish servitude from ordinary employment, noting that such workers cannot leave, bargain over pay, or refuse tasks without punishment.",
+     "form": "servitude",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers on labor rights find that debt can trap workers in servitude, as employers add fees until the original loan can never be repaid.",
+     "form": "servitude",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "International agencies report that modern servitude persists in fishing and farming, where recruiters take workers' documents and force them to labor without pay.",
+     "form": "servitude",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Human rights groups urged the government to investigate claims of servitude at the factory, where workers said that managers locked the gates at night.",
+     "form": "servitude",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 773,
     "zipf": 3.03,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "servitudo (Latin)",
+     "meaning": "slavery, bondage"
+    },
+    {
+     "part": "servus (Latin)",
+     "meaning": "slave"
+    }
+   ],
+   "context": {
+    "text": "The treaty banned the practice of ______, declaring that no person could be forced to labor for another without pay or the freedom to leave.",
+    "options": [
+     "hospitality",
+     "diplomacy",
+     "servitude",
+     "ceremony"
+    ],
+    "answer": 2,
+    "why": "Forced labor without freedom to leave describes servitude."
    }
   },
   {
@@ -103899,15 +103995,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "an irregular rise and fall in level or amount",
+     "synonyms": [
+      "variation",
+      "oscillation",
+      "swing"
+     ],
+     "antonyms": [
+      "stability",
+      "constancy"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians of economics note that the fluctuation of grain prices in medieval Europe often depended on harvests, so that a single wet summer could double the cost of bread.",
+     "form": "fluctuation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Historians point to the fluctuation of the Nile's yearly flood, which determined whether Egyptian farmers would enjoy a rich harvest or a season of hunger.",
+     "form": "fluctuation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers measure the fluctuation in a star's brightness to find planets, since a passing planet briefly dims the light that reaches telescopes on Earth.",
+     "form": "fluctuation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Climatologists record the fluctuation of ocean temperatures across years, linking warm and cool phases in the Pacific to changes in rainfall far away.",
+     "form": "fluctuation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine's mood is shaped by the fluctuation of her fortunes, rising with each lucky letter and sinking with every unpaid bill.",
+     "form": "fluctuation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the lamp's flickering mirrors the fluctuation of the hero's strength, flaring when he rests and fading as he climbs.",
+     "form": "fluctuation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that the fluctuation of birth rates can strain schools, as a sudden rise in births creates crowded classrooms a few years later.",
+     "form": "fluctuation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists find that seasonal fluctuation in tourism leaves many coastal towns busy in summer and nearly empty in winter, which makes steady jobs hard to keep.",
+     "form": "fluctuation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Investors worried about the fluctuation of currency values, since a sudden swing in exchange rates could erase the profit on an overseas sale.",
+     "form": "fluctuation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Utility companies warned that fluctuation in solar output on cloudy days could strain the grid unless batteries stored extra power for the evening.",
+     "form": "fluctuation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 775,
     "zipf": 2.89,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "fluctuatio (Latin)",
+     "meaning": "a wave-like motion"
+    },
+    {
+     "part": "fluctus (Latin)",
+     "meaning": "a wave, a flow"
+    },
+    {
+     "part": "fluere (Latin)",
+     "meaning": "to flow"
+    }
+   ],
+   "context": {
+    "text": "The farmer could not plan ahead because of the constant ______ in the price of milk, which rose sharply one week and dropped just as sharply the next.",
+    "options": [
+     "fluctuation",
+     "guarantee",
+     "shortage",
+     "agreement"
+    ],
+    "answer": 0,
+    "why": "Prices that rise and fall irregularly show a fluctuation."
    }
   },
   {
@@ -103920,15 +104116,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a vehicle, the act of transporting something, or the legal transfer of property",
+     "synonyms": [
+      "transport",
+      "vehicle",
+      "transfer"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "In seventeenth-century Paris, the sedan chair was a common conveyance for wealthy citizens, carried through crowded streets by two hired porters.",
+     "form": "conveyance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Pony Express of 1860 and 1861 relied on swift relay riders for the conveyance of mail across the American West in about ten days.",
+     "form": "conveyance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists note that the wheel reduces friction and so makes a cart an efficient conveyance, since a small force can move a heavy load over level ground.",
+     "form": "conveyance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Engineers describe the conveyance of water through aqueducts and pipes as a matter of gravity, since a steady downward slope moves the flow without pumps.",
+     "form": "conveyance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the countess waits for a conveyance outside the station, but only a farm cart arrives, piled with sacks and drawn by a tired mule.",
+     "form": "conveyance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the king's golden conveyance rolls through the village, and children run alongside it to catch a glimpse of the passengers.",
+     "form": "conveyance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that access to a reliable conveyance shapes job choices, since workers without cars or buses often cannot reach distant employers.",
+     "form": "conveyance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Urban planners find that a cheap conveyance for commuters, such as a tram, can reduce traffic and give poorer neighborhoods access to better jobs.",
+     "form": "conveyance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Disaster officials arranged a conveyance for stranded residents, sending buses and boats to carry them from the flooded streets to shelters on higher ground.",
+     "form": "conveyance",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The lawyer explained that the conveyance of the house from seller to buyer required a signed deed and the payment of fees at the land registry.",
+     "form": "conveyance",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 778,
     "zipf": 2.79,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "convoyer (Old French)",
+     "meaning": "to accompany on the way"
+    },
+    {
+     "part": "con- (Latin)",
+     "meaning": "together, with"
+    },
+    {
+     "part": "via (Latin)",
+     "meaning": "road, way"
+    }
+   ],
+   "context": {
+    "text": "With the bridge washed out, the villagers had no ______ to the hospital, so neighbors carried the injured man across the field on a wooden door.",
+    "options": [
+     "permission",
+     "invitation",
+     "explanation",
+     "conveyance"
+    ],
+    "answer": 3,
+    "why": "No means of carrying a person to the hospital shows a missing conveyance."
    }
   },
   {
@@ -103941,15 +104234,119 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "release from legal, social, or political bondage or restriction",
+     "synonyms": [
+      "liberation",
+      "release",
+      "deliverance"
+     ],
+     "antonyms": [
+      "enslavement",
+      "subjection"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Emancipation Proclamation of 1863 declared enslaved people in designated rebellious territories free and authorized their recruitment into Union military service.",
+     "form": "Emancipation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The emancipation of Russian serfs in 1861 under Alexander II ended their legal bondage to landowners, though many remained poor and heavily in debt.",
+     "form": "emancipation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Historians of science note that the gradual emancipation of scientific inquiry from institutional restrictions allowed researchers greater freedom to challenge established medical theories.",
+     "form": "emancipation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Geneticists in the Soviet Union urged the emancipation of biology from state ideology after 1964, wanting freedom to test inheritance by experiment.",
+     "form": "emancipation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine's emancipation comes when she inherits a small fortune, which lets her leave her cruel guardian and live on her own terms.",
+     "form": "emancipation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old servant dreams of emancipation, saving every coin in a jar so that he might buy his freedom before he dies.",
+     "form": "emancipation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists link the emancipation of women to access to schooling, paid work, and the right to own property, which together widened their choices.",
+     "form": "emancipation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Scholars of political movements note that emancipation often needs both law and public pressure, since freedom on paper means little without the means to use it.",
+     "form": "emancipation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Activists marked the anniversary of emancipation with parades and speeches, urging the nation to complete the work of equal rights for every citizen.",
+     "form": "emancipation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Advocates called for the emancipation of child laborers from debt bondage in brick kilns, arguing that forced work robbed them of schooling.",
+     "form": "emancipation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 779,
     "zipf": 3.28,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "emancipatio (Latin)",
+     "meaning": "release from authority"
+    },
+    {
+     "part": "e- (ex-) (Latin)",
+     "meaning": "out of, away"
+    },
+    {
+     "part": "manus (Latin)",
+     "meaning": "hand"
+    },
+    {
+     "part": "capere (Latin)",
+     "meaning": "to take"
+    }
+   ],
+   "context": {
+    "text": "The law that granted ______ to the enslaved workers was celebrated across the country, for it ended their legal bondage and gave them the right to leave.",
+    "options": [
+     "promotion",
+     "emancipation",
+     "compensation",
+     "supervision"
+    ],
+    "answer": 1,
+    "why": "Ending legal bondage and giving freedom to leave describes emancipation."
    }
   },
   {
@@ -103962,15 +104359,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the quality of being useless or having no hope of success",
+     "synonyms": [
+      "uselessness",
+      "pointlessness",
+      "fruitlessness"
+     ],
+     "antonyms": [
+      "success",
+      "fruitfulness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians describe the futility of the charge at Balaclava in 1854, when a cavalry brigade rode into a valley covered by Russian guns on three sides.",
+     "form": "futility",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After the failures of earlier offensives on the Western Front, many soldiers came to feel the futility of attacks that cost thousands of lives for a few yards of mud.",
+     "form": "futility",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists note the futility of building a perpetual motion machine, since the laws of thermodynamics show that no device can produce more energy than it takes in.",
+     "form": "futility",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Medieval alchemists failed to recognize the futility of attempting to transform lead into gold through ordinary chemical processes.",
+     "form": "futility",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the exhausted crew begins to recognize the futility of pursuing a legendary whale across an apparently endless ocean.",
+     "form": "futility",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the villagers feel the futility of bailing out the boat with cups, since the hole in its hull lets in more water than they can scoop.",
+     "form": "futility",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that people who feel the futility of voting may stay home, believing that no choice on the ballot will change their daily lives.",
+     "form": "futility",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that a sense of futility can lead people to give up early, even when a small change in method might have brought success.",
+     "form": "futility",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Diplomats admitted the futility of another round of talks, since neither side would move from its demands and the deadline had already passed.",
+     "form": "futility",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many commuters sensed the futility of widening the highway once more, as new lanes filled with traffic within a year of opening.",
+     "form": "futility",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 780,
     "zipf": 2.96,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "futilitas (Latin)",
+     "meaning": "worthlessness, emptiness"
+    },
+    {
+     "part": "futilis (Latin)",
+     "meaning": "leaky, useless"
+    },
+    {
+     "part": "fundere (Latin)",
+     "meaning": "to pour"
+    }
+   ],
+   "context": {
+    "text": "After the third failed rescue attempt, the crew felt the ______ of their efforts, for the storm was too strong for any small boat to survive.",
+    "options": [
+     "futility",
+     "importance",
+     "novelty",
+     "reward"
+    ],
+    "answer": 0,
+    "why": "Repeated failure against an overwhelming storm shows efforts that cannot succeed."
    }
   },
   {
@@ -103983,15 +104480,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "deserved punishment given in return for a wrong",
+     "synonyms": [
+      "requital",
+      "penalty",
+      "vengeance"
+     ],
+     "antonyms": [
+      "forgiveness",
+      "reward"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In Greek tradition, the Furies pursued murderers as agents of retribution, and the plays of Aeschylus show how a cycle of vengeance can break a family.",
+     "form": "retribution",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After the Boston Massacre of 1770, colonists demanded retribution against the soldiers, though John Adams defended them in court and most were acquitted.",
+     "form": "retribution",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Anthropologists note that some societies relied on blood feuds as retribution, so that an injury to one family could lead to generations of revenge.",
+     "form": "retribution",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Behavioral scientists find that people will sometimes pay a personal cost to seek retribution against cheaters, even when they gain nothing themselves.",
+     "form": "retribution",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the count plans his retribution for years, building a new life and fortune so that he can repay those who betrayed him.",
+     "form": "retribution",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the villagers fear the witch's retribution after the farmer insults her, and they leave bread at her door to avoid trouble.",
+     "form": "retribution",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists distinguish retribution from rehabilitation, since the first aims to punish wrongdoers while the second aims to change their behavior and return them to society.",
+     "form": "retribution",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Legal scholars debate whether retribution justifies long sentences, noting that some argue punishment should match the harm done and not only prevent future crime.",
+     "form": "retribution",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Leaders warned that any attack on civilians would bring swift retribution, though critics feared that such threats might trigger a wider and bloodier conflict.",
+     "form": "retribution",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Online critics demanded retribution against the company after its data leak, calling for fines large enough to teach other firms to protect customers.",
+     "form": "retribution",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 784,
     "zipf": 3.38,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "retributio (Latin)",
+     "meaning": "a repaying"
+    },
+    {
+     "part": "re- (Latin)",
+     "meaning": "back"
+    },
+    {
+     "part": "tribuere (Latin)",
+     "meaning": "to pay, to assign"
+    }
+   ],
+   "context": {
+    "text": "The king saw the rebels' defeat not as cruelty but as ______, a fair price for the villages they had burned and the lives they had taken.",
+    "options": [
+     "gratitude",
+     "retribution",
+     "hospitality",
+     "coincidence"
+    ],
+    "answer": 1,
+    "why": "A fair price for wrongs done describes deserved punishment."
    }
   },
   {
@@ -104004,15 +104601,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a visit, especially an official one, or a ghostly appearance",
+     "synonyms": [
+      "inspection",
+      "call",
+      "appearance"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval bishops made a regular visitation of their parishes, checking church buildings, questioning priests, and hearing complaints from local people.",
+     "form": "visitation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1535, Thomas Cromwell sent officials on a visitation of English monasteries, and their reports helped the king justify closing many of them.",
+     "form": "visitation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ecologists describe pollinator visitation as the number of times that bees or birds visit a flower, a measure used to judge how well plants will set seed.",
+     "form": "visitation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Marine biologists record the visitation of seals to a rocky beach, noting how often they arrive, how long they rest, and what disturbs them.",
+     "form": "visitation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the old house is troubled by a visitation each winter, when a pale figure walks the stairs and vanishes before the family wakes.",
+     "form": "visitation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the queen's visitation to the hospital brings joy to the patients, who line the corridor with flowers and handwritten cards.",
+     "form": "visitation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that the right of visitation matters for children after a divorce, since regular time with both parents supports stable family bonds.",
+     "form": "visitation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers find that prison visitation lowers the chance that inmates reoffend, as contact with family gives them support and a reason to behave well.",
+     "form": "visitation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The court granted the father weekend visitation, ordering that exchanges take place at a public library so both parents would feel comfortable.",
+     "form": "visitation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The school board announced a surprise visitation by state inspectors, who would observe classes, review records, and interview teachers about the new curriculum.",
+     "form": "visitation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 785,
     "zipf": 3.34,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "visitatio (Latin)",
+     "meaning": "a going to see"
+    },
+    {
+     "part": "visitare (Latin)",
+     "meaning": "to go to see, to visit often"
+    },
+    {
+     "part": "videre (Latin)",
+     "meaning": "to see"
+    }
+   ],
+   "context": {
+    "text": "The agency arranged a formal ______ to the nursing home, sending officers to inspect the kitchens, review records, and speak with residents.",
+    "options": [
+     "celebration",
+     "donation",
+     "visitation",
+     "relocation"
+    ],
+    "answer": 2,
+    "why": "Officers going to inspect and review describes an official visit."
    }
   },
   {
@@ -104025,15 +104719,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the quality of being new, fresh, and not copied",
+     "synonyms": [
+      "creativity",
+      "novelty",
+      "inventiveness"
+     ],
+     "antonyms": [
+      "imitation",
+      "derivativeness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Critics of the Renaissance praised the originality of Leonardo da Vinci, whose notebooks joined anatomical observation, artistic experiment, and mechanical invention in remarkable sketches.",
+     "form": "originality",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The poet Walt Whitman shocked readers in 1855 with the originality of Leaves of Grass, which broke from rhyme and set meter in favor of a free, flowing line.",
+     "form": "originality",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Science prizes reward originality, such as Barbara McClintock's finding in maize that genes can move, a claim that surprised many geneticists of her day.",
+     "form": "originality",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists praised the originality of the researcher's field experiment, which tested camouflage using painted clay models that no team had tried before.",
+     "form": "originality",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the young painter's originality unsettles her teacher, who prefers careful copies of old masters to bold colors and strange angles.",
+     "form": "originality",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the tailor wins fame for the originality of his coats, each cut in a way that no customer has seen in any shop window.",
+     "form": "originality",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that societies with strong norms of conformity may punish originality, since new ideas can threaten customs that give people comfort.",
+     "form": "originality",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Educators find that students show more originality when teachers reward questions and experiments, rather than only the repetition of facts from a textbook.",
+     "form": "originality",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Judges at the film festival awarded first prize for originality, praising a director who told a familiar story through an unusual, wordless point of view.",
+     "form": "originality",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Software critics praised the new app for its originality, noting that it solved a daily problem in a way that rival products had never tried.",
+     "form": "originality",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 786,
     "zipf": 3.34,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "originalis (Late Latin)",
+     "meaning": "of the beginning"
+    },
+    {
+     "part": "origo (Latin)",
+     "meaning": "beginning, source"
+    },
+    {
+     "part": "oriri (Latin)",
+     "meaning": "to rise, to arise"
+    }
+   ],
+   "context": {
+    "text": "The judges admired the young architect's ______, for her design used a shape that none of them had seen in any earlier building.",
+    "options": [
+     "punctuality",
+     "popularity",
+     "modesty",
+     "originality"
+    ],
+    "answer": 3,
+    "why": "A shape no one had seen before shows freshness and newness."
    }
   },
   {
@@ -104046,15 +104840,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "light, a clearing up of confusion, or decoration of manuscripts with gold",
+     "synonyms": [
+      "lighting",
+      "enlightenment",
+      "clarification"
+     ],
+     "antonyms": [
+      "darkness",
+      "confusion"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Before electric power, the illumination of European streets relied on oil lamps and later gas lamps, which made nighttime travel safer in cities such as London.",
+     "form": "illumination",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval monks made illumination in manuscripts by painting gold leaf and bright colors around letters, turning the pages of prayer books into works of art.",
+     "form": "illumination",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists measure the brightness produced by illumination in lux, a unit showing how much light from a lamp falls on a surface.",
+     "form": "illumination",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers note that the visible illumination of the Moon changes through the month because observers on Earth see different portions of its sunlit half.",
+     "form": "illumination",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, a sudden illumination comes to the detective as lightning flashes, and he realizes at once who had left the muddy footprints.",
+     "form": "illumination",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the lantern's soft illumination reveals the cave's painted walls, and the children gasp at the horses and deer drawn long ago.",
+     "form": "illumination",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that better street illumination can change how safe residents feel at night, though evidence on crime is mixed and depends on local conditions.",
+     "form": "illumination",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Teachers hope that a good example will bring illumination to students, helping them see why a rule works and not only how to use it.",
+     "form": "illumination",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "City officials approved new illumination for the park's footpaths, using low-energy lamps that shine downward to protect the night sky from glare.",
+     "form": "illumination",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The museum's low-level illumination of the old paintings protects them, since dim, filtered light slows the fading of pigments over many years.",
+     "form": "illumination",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 797,
     "zipf": 3.35,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "illuminatio (Latin)",
+     "meaning": "a lighting up"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "in, upon"
+    },
+    {
+     "part": "lumen (Latin)",
+     "meaning": "light"
+    }
+   ],
+   "context": {
+    "text": "The tunnel had no ______ at all, so the workers carried lanterns and felt their way along the wall to keep from stumbling in the dark.",
+    "options": [
+     "illumination",
+     "ventilation",
+     "supervision",
+     "insulation"
+    ],
+    "answer": 0,
+    "why": "Needing lanterns in the dark shows a lack of light."
    }
   },
   {
@@ -104067,15 +104961,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a flaw or defect, or a falling short of perfection",
+     "synonyms": [
+      "flaw",
+      "defect",
+      "blemish"
+     ],
+     "antonyms": [
+      "perfection",
+      "flawlessness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Greek sculptors of the fifth century BCE sought ideal beauty, yet even their marble statues show a small imperfection in the stone.",
+     "form": "imperfection",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Japanese tradition of kintsugi repairs broken pottery with gold, treating each imperfection as part of the object's history and not something to hide.",
+     "form": "imperfection",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Materials scientists study imperfection in crystals, since tiny gaps or misplaced atoms change how a metal bends, conducts heat, or carries electricity.",
+     "form": "imperfection",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers had to correct the imperfection in the Hubble Space Telescope's mirror, which in 1990 had been ground slightly too flat and produced blurry images.",
+     "form": "imperfection",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine learns to love her own imperfection, realizing that her limp and her quick temper make her more human than any porcelain doll.",
+     "form": "imperfection",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the carpenter's chair has a single imperfection, a crooked leg, which the family treasure as proof that his own hands made it.",
+     "form": "imperfection",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that social media can hide imperfection, since users share only their best photos and so create standards that few real lives can match.",
+     "form": "imperfection",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that accepting imperfection can reduce stress, because people who forgive small mistakes in themselves tend to recover faster after setbacks.",
+     "form": "imperfection",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The jeweler offered a discount on the ring because of a tiny imperfection, a small cloudy spot that only a magnifying glass could reveal.",
+     "form": "imperfection",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Inspectors rejected the shipment of tiles after finding an imperfection in the glaze, a pattern of tiny bubbles that would trap dirt on kitchen floors.",
+     "form": "imperfection",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 798,
     "zipf": 2.81,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "imperfectio (Late Latin)",
+     "meaning": "incompleteness"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "perfectus (Latin)",
+     "meaning": "completed, finished"
+    }
+   ],
+   "context": {
+    "text": "The potter could not sell the vase at full price because of a small ______ near the base, where the glaze had pulled away and left a rough patch.",
+    "options": [
+     "inheritance",
+     "ornament",
+     "imperfection",
+     "explanation"
+    ],
+    "answer": 2,
+    "why": "A rough patch where glaze pulled away is a small flaw."
    }
   },
   {
