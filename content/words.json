@@ -96656,15 +96656,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a strong calling to a particular career or life work",
+     "synonyms": [
+      "calling",
+      "mission",
+      "purpose"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval monasteries welcomed novices who felt a vocation for religious life, and young men often entered at an early age to study, pray, and copy manuscripts.",
+     "form": "vocation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Florence Nightingale described nursing as her vocation, and after the Crimean War she used her fame to reform hospitals and found a school for nurses.",
+     "form": "vocation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists note that a naturalist's vocation often begins in childhood, when long hours spent turning over rocks and watching birds turn curiosity into a lifelong career.",
+     "form": "vocation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers sometimes speak of their vocation as a calling, because the work demands years of patient observation and offers few rewards beyond discovery itself.",
+     "form": "vocation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the young woman senses a vocation for teaching, and she refuses a wealthy suitor so that she can open a school in the village.",
+     "form": "vocation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old blacksmith insists that his vocation is not merely a trade, for he believes that iron itself answers to his hands.",
+     "form": "vocation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that many people now seek work with meaning, treating a job as a vocation and not only as a source of income.",
+     "form": "vocation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that workers who see their job as a vocation often report greater satisfaction, even when their pay is modest.",
+     "form": "vocation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The retired engineer found a second vocation in teaching, and she spent her afternoons helping local teenagers build robots in the library.",
+     "form": "vocation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Surveys of young graduates show that many hope to find a vocation, not simply a salary, and they often choose public service over higher-paying offers.",
+     "form": "vocation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 585,
     "zipf": 3.2,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "vocatio (Latin)",
+     "meaning": "a calling, summons"
+    },
+    {
+     "part": "vocare (Latin)",
+     "meaning": "to call"
+    },
+    {
+     "part": "vox (Latin)",
+     "meaning": "voice"
+    }
+   ],
+   "context": {
+    "text": "Though her parents wanted her to become a banker, she felt a deep ______ for nursing and spent every weekend volunteering at the local clinic.",
+    "options": [
+     "vocation",
+     "suspicion",
+     "allowance",
+     "reluctance"
+    ],
+    "answer": 0,
+    "why": "Spending weekends at a clinic shows a strong calling to a particular kind of work."
    }
   },
   {
@@ -96677,15 +96774,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a statement that makes something seem larger or greater than it is",
+     "synonyms": [
+      "overstatement",
+      "embellishment",
+      "hyperbole"
+     ],
+     "antonyms": [
+      "understatement",
+      "restraint"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman historians sometimes repeated the exaggeration that Hannibal's army had crossed the Alps with fifty thousand men, a figure modern scholars regard as far too high.",
+     "form": "exaggeration",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Newspapers of the 1890s thrived on exaggeration, and stories about distant wars were sometimes inflated to sell more copies to eager readers.",
+     "form": "exaggeration",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Scientists warn that the exaggeration of early test results can mislead the public, since small studies often shrink in size when repeated with larger groups.",
+     "form": "exaggeration",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists note that a naturalist's exaggeration of a puffer fish's size can mislead students, since the inflated body shown in photographs is much larger than its usual shape.",
+     "form": "exaggeration",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the sailor's exaggeration grows with each telling, until a small fish becomes a creature as long as the ship's mast.",
+     "form": "exaggeration",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the king's advisers fill the court with flattery and exaggeration, and he never hears an honest report about the failing harvest.",
+     "form": "exaggeration",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that rumor often spreads through exaggeration, as each person who repeats a story adds a detail that makes it more dramatic.",
+     "form": "exaggeration",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that people use exaggeration in everyday speech, saying that they waited forever when they waited ten minutes.",
+     "form": "exaggeration",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Fact-checkers rated the senator's claim as an exaggeration, since the new law cut taxes by two percent rather than the twenty percent he had stated.",
+     "form": "exaggeration",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Advertisements often rely on exaggeration, promising that a single shampoo will transform hair overnight, a claim regulators sometimes ask companies to correct.",
+     "form": "exaggeration",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 592,
     "zipf": 3.3,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "exaggeratio (Latin)",
+     "meaning": "a heaping up, elevation"
+    },
+    {
+     "part": "exaggerare (Latin)",
+     "meaning": "to heap up, to magnify"
+    },
+    {
+     "part": "agger (Latin)",
+     "meaning": "a mound, a heap"
+    }
+   ],
+   "context": {
+    "text": "Saying that the movie lasted a hundred hours was clearly an ______, though the audience laughed because it had felt that long.",
+    "options": [
+     "inheritance",
+     "exaggeration",
+     "invitation",
+     "estimate"
+    ],
+    "answer": 1,
+    "why": "Claiming a movie lasted a hundred hours is a statement that makes it seem greater than it is."
    }
   },
   {
@@ -96698,15 +96895,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the state of being completely forgotten or unaware",
+     "synonyms": [
+      "obscurity",
+      "forgetfulness",
+      "unawareness"
+     ],
+     "antonyms": [
+      "fame",
+      "remembrance"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Many ancient cities sank into oblivion after their fall, and Troy was thought by some to be only a legend until excavations began in the 1870s.",
+     "form": "oblivion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After the fall of the Roman Empire, much classical writing slid toward oblivion, and only the work of copyists in monasteries saved many texts for later ages.",
+     "form": "oblivion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists debate whether information falling into a black hole is lost to oblivion forever or somehow preserved in the faint radiation that the hole slowly emits.",
+     "form": "oblivion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Geologists note that countless ancient plants and animals have vanished into oblivion without fossils, since only rare conditions preserve living things in stone.",
+     "form": "oblivion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the exiled poet fears oblivion more than death, and he writes each night so that his name will not be forgotten.",
+     "form": "oblivion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old lighthouse keeper drinks himself into oblivion each winter, hoping to forget the ship that he failed to save.",
+     "form": "oblivion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that folk customs can fade into oblivion within a generation, when young people move to cities and no one teaches the old songs.",
+     "form": "oblivion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that deep sleep can feel like oblivion, since people usually have no awareness of time passing until they wake.",
+     "form": "oblivion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The small theater, once a center of city life, faces oblivion now that a developer has proposed to tear it down and build a parking lot.",
+     "form": "oblivion",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Several once-famous brands have slipped into oblivion, and younger shoppers cannot recall the names that filled the stores a generation earlier.",
+     "form": "oblivion",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 593,
     "zipf": 3.32,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "oblivio (Latin)",
+     "meaning": "forgetfulness"
+    },
+    {
+     "part": "oblivisci (Latin)",
+     "meaning": "to forget"
+    },
+    {
+     "part": "ob- + levis (Latin)",
+     "meaning": "to smooth over, wipe out"
+    }
+   ],
+   "context": {
+    "text": "The once-famous singer faded into ______ after the scandal, and within a decade few people could remember a single one of her songs.",
+    "options": [
+     "stardom",
+     "memory",
+     "oblivion",
+     "politics"
+    ],
+    "answer": 2,
+    "why": "Becoming unremembered after a decade describes being completely forgotten."
    }
   },
   {
@@ -96719,15 +97016,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "extremely small in size",
+     "synonyms": [
+      "tiny",
+      "miniature",
+      "petite"
+     ],
+     "antonyms": [
+      "huge",
+      "enormous"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "British cartoons often mocked Napoleon as a diminutive general, even though his actual height of about five feet six inches was average for a Frenchman of his era.",
+     "form": "diminutive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Despite her diminutive stature, Marie Curie hauled heavy radiographic equipment into mobile X-ray vans during World War I and drove them to front-line hospitals.",
+     "form": "diminutive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists note that the bee hummingbird, a diminutive bird smaller than a human thumb, beats its wings about eighty times each second.",
+     "form": "diminutive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers call Pluto a diminutive world, since its width is less than half that of Mercury and its mass is far smaller than that of the Moon.",
+     "form": "diminutive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the diminutive clerk disappears behind the towering desk, and visitors must lean forward to see his small face over the papers.",
+     "form": "diminutive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the diminutive fairy rides on a beetle's back, and her wings are no larger than rose petals.",
+     "form": "diminutive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that diminutive homes are drawing new interest, as city residents trade space for lower rent and shorter commutes.",
+     "form": "diminutive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that children often treat diminutive toys with great care, as if tiny objects were more precious than full-sized ones.",
+     "form": "diminutive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The diminutive tennis star surprised the crowd by beating a rival nearly a foot taller, winning with speed and clever placement rather than power.",
+     "form": "diminutive",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The city's diminutive park, barely larger than a parking space, has become a popular lunch spot for office workers during the summer.",
+     "form": "diminutive",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 595,
     "zipf": 3.09,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "diminutivus (Latin)",
+     "meaning": "small, lessened"
+    },
+    {
+     "part": "deminuere (Latin)",
+     "meaning": "to lessen"
+    },
+    {
+     "part": "minuere (Latin)",
+     "meaning": "to make smaller"
+    }
+   ],
+   "context": {
+    "text": "The ______ cottage had a doorway so low that every visitor had to bow, and its single room barely held a bed and a stove.",
+    "options": [
+     "ornate",
+     "ancient",
+     "remote",
+     "diminutive"
+    ],
+    "answer": 3,
+    "why": "A low door and a single room show extremely small size."
    }
   },
   {
@@ -96740,15 +97137,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the act of reaching a goal, or something achieved",
+     "synonyms": [
+      "achievement",
+      "accomplishment",
+      "fulfillment"
+     ],
+     "antonyms": [
+      "failure",
+      "forfeiture"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The attainment of independence by India in 1947 followed decades of protest, and Gandhi's campaigns of nonviolent resistance had drawn millions into the struggle.",
+     "form": "attainment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The attainment of the South Pole by Roald Amundsen in 1911 came after careful planning, with sled dogs and skis proving better suited to the ice.",
+     "form": "attainment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Scientists celebrated the attainment of nuclear fusion ignition in 2022, when an experiment released more fusion energy than the laser energy delivered to its fuel target.",
+     "form": "attainment",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists note that the attainment of adult size in many reptiles takes years, as growth slows when food is scarce and the weather is cold.",
+     "form": "attainment",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the old man's greatest attainment is not wealth but a quiet reputation for honesty among the merchants of the port.",
+     "form": "attainment",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the princess's attainment of the golden crown requires three trials, and each one tests a different kind of courage.",
+     "form": "attainment",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that educational attainment strongly shapes later income, though parents' wealth and the quality of local schools also play large roles.",
+     "form": "attainment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that goal attainment depends on clear plans, since people who decide in advance when and where to act are more likely to succeed.",
+     "form": "attainment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The mayor celebrated the attainment of a balanced budget, saying that years of careful spending had finally produced a small surplus.",
+     "form": "attainment",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The team's attainment of the national title surprised experts, who had ranked them near the bottom of the league at the start of the season.",
+     "form": "attainment",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 596,
     "zipf": 3.15,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "atteindre (Old French)",
+     "meaning": "to reach, to touch"
+    },
+    {
+     "part": "attingere (Latin)",
+     "meaning": "to touch upon, to reach"
+    },
+    {
+     "part": "tangere (Latin)",
+     "meaning": "to touch"
+    }
+   ],
+   "context": {
+    "text": "The scientists celebrated the ______ of their long-sought goal, a fusion experiment that released more energy than the laser energy delivered to its fuel target.",
+    "options": [
+     "attainment",
+     "rejection",
+     "delay",
+     "cancellation"
+    ],
+    "answer": 0,
+    "why": "Celebrating a long-sought goal shows the act of reaching it."
    }
   },
   {
@@ -96761,15 +97258,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a change or modification made to something",
+     "synonyms": [
+      "modification",
+      "adjustment",
+      "revision"
+     ],
+     "antonyms": [
+      "preservation",
+      "constancy"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The alteration of the calendar by Julius Caesar in 46 BCE added extra days to the year and created the basis for the modern calendar.",
+     "form": "alteration",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The English Reformation brought a sweeping alteration of religious life, as Henry VIII broke from Rome and set up a national church in the 1530s.",
+     "form": "alteration",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Chemists note that a small alteration in a molecule can change its behavior greatly, so a single added atom may turn a harmless compound into a poison.",
+     "form": "alteration",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Geneticists find that an alteration in a single gene can change how a protein folds, sometimes causing disease and sometimes giving no visible effect.",
+     "form": "alteration",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the tailor makes a quick alteration to the bride's dress, taking in the waist an hour before the ceremony.",
+     "form": "alteration",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the village sees no alteration in the old wizard's habits, for he rises at dawn and waters the same crooked tree each day.",
+     "form": "alteration",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that the alteration of work patterns after the pandemic has reshaped city life, as many offices now stand half empty on weekdays.",
+     "form": "alteration",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that a small alteration in routine, such as taking a new route to work, can make days feel longer and more memorable.",
+     "form": "alteration",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The council approved an alteration to the zoning rules, allowing taller buildings near the train station to ease the housing shortage.",
+     "form": "alteration",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Engineers approved an alteration to the bridge design, adding a wider pedestrian lane after cyclists complained that the original path was unsafe.",
+     "form": "alteration",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 605,
     "zipf": 3.33,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "alteratio (Latin)",
+     "meaning": "a change"
+    },
+    {
+     "part": "alterare (Latin)",
+     "meaning": "to change, to make different"
+    },
+    {
+     "part": "alter (Latin)",
+     "meaning": "other (of two)"
+    }
+   ],
+   "context": {
+    "text": "The architect proposed a minor ______ to the blueprints, widening the hallway by two feet so that wheelchair users could pass through easily.",
+    "options": [
+     "complaint",
+     "alteration",
+     "donation",
+     "comparison"
+    ],
+    "answer": 1,
+    "why": "Widening the hallway on the blueprints is a modification made to the plans."
    }
   },
   {
@@ -96782,15 +97379,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the act of convincing someone to do or believe something",
+     "synonyms": [
+      "sway",
+      "inducement",
+      "influence"
+     ],
+     "antonyms": [
+      "dissuasion",
+      "deterrence"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Cicero's powers of persuasion were famous in Rome, and his speeches against Catiline in 63 BCE convinced the Senate to act against a conspiracy.",
+     "form": "persuasion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Abraham Lincoln relied on persuasion in his debates with Stephen Douglas in 1858, building his arguments step by step before huge crowds.",
+     "form": "persuasion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Psychologists who study persuasion find that people are more easily convinced by a speaker they trust, even when the facts of the argument are equal.",
+     "form": "persuasion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Researchers find that the power of persuasion in a message depends partly on timing, since people are often more open to new ideas when they are relaxed.",
+     "form": "persuasion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine's quiet persuasion softens her father's anger, and by evening he has agreed to let her marry the poor sailor.",
+     "form": "persuasion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the merchant uses gentle persuasion to talk the guard into opening the gate, though he has no pass and carries no gold.",
+     "form": "persuasion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that social networks give new force to persuasion, since people trust the opinions of friends more than those of advertisements.",
+     "form": "persuasion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Scholars of rhetoric note that persuasion often combines logic, emotion, and the speaker's character, as Aristotle taught more than two thousand years ago.",
+     "form": "persuasion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Charities depend on persuasion when asking for donations, telling a single moving story that moves donors more than long lists of statistics.",
+     "form": "persuasion",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Political campaigns spend vast sums on persuasion, hoping to win over undecided voters with advertisements, speeches, and visits to local communities.",
+     "form": "persuasion",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 607,
     "zipf": 3.33,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "persuasio (Latin)",
+     "meaning": "a convincing"
+    },
+    {
+     "part": "persuadere (Latin)",
+     "meaning": "to convince thoroughly"
+    },
+    {
+     "part": "suadere (Latin)",
+     "meaning": "to advise, to urge"
+    }
+   ],
+   "context": {
+    "text": "The lawyer won the case through quiet ______ rather than force, patiently guiding the jury to see the facts as she did.",
+    "options": [
+     "threats",
+     "delay",
+     "persuasion",
+     "deception"
+    ],
+    "answer": 2,
+    "why": "Patiently guiding the jury to agree describes convincing them by argument."
    }
   },
   {
@@ -96803,15 +97500,114 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a pause between parts of a performance or activity",
+     "synonyms": [
+      "interval",
+      "recess",
+      "break"
+     ],
+     "antonyms": [
+      "continuation"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "At the Globe Theatre in Shakespeare's day, plays were usually performed without a formal intermission, and audiences watched the entire drama in one long afternoon.",
+     "form": "intermission",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In Victorian music halls, an intermission allowed audiences to buy refreshments, and theater owners often earned as much from the bar as from tickets.",
+     "form": "intermission",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Neuroscientists note that a brief intermission during prolonged cognitive testing allows mental fatigue to subside, helping subjects keep their accuracy on later tasks.",
+     "form": "intermission",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Meteorologists describe a brief intermission in the rain, when clouds part for an hour before the next band of storms arrives from the west.",
+     "form": "intermission",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the narrator slips out into the cold during the intermission, and there he meets the stranger who will change his life.",
+     "form": "intermission",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the puppet show pauses for an intermission, and the children rush to the cart to buy sweet buns and cups of tea.",
+     "form": "intermission",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that the theater intermission is a social ritual, when audience members greet friends, discuss the first act, and display their clothes.",
+     "form": "intermission",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that a short intermission in a long lecture helps students stay alert, since attention drops sharply after about twenty minutes.",
+     "form": "intermission",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The opera announced a twenty-minute intermission after the second act, and the audience filed into the lobby to stretch and buy drinks.",
+     "form": "intermission",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Modern sports broadcasts rarely include a true intermission between halves, filling the break instead with rapid studio commentary and advertisements.",
+     "form": "intermission",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 612,
     "zipf": 3.01,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "intermissio (Latin)",
+     "meaning": "an interruption"
+    },
+    {
+     "part": "intermittere (Latin)",
+     "meaning": "to leave off, to interrupt"
+    },
+    {
+     "part": "mittere (Latin)",
+     "meaning": "to send, to let go"
+    }
+   ],
+   "context": {
+    "text": "During the ______, the audience filed into the lobby for coffee, and the musicians used the time to retune their instruments for the second half.",
+    "options": [
+     "finale",
+     "intermission",
+     "overture",
+     "encore"
+    ],
+    "answer": 1,
+    "why": "A pause between the two halves of a performance is an intermission."
    }
   },
   {
@@ -96824,15 +97620,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "bold daring, or shameless willingness to take risks",
+     "synonyms": [
+      "boldness",
+      "nerve",
+      "daring"
+     ],
+     "antonyms": [
+      "timidity",
+      "diffidence"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The audacity of Alexander the Great shocked his rivals, who watched him cross the Hellespont in 334 BCE with an army far smaller than the Persian forces.",
+     "form": "audacity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The audacity of the Apollo 8 mission in 1968 stunned the world, when three astronauts were sent around the Moon on the first crewed flight to leave Earth's orbit.",
+     "form": "audacity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists note that the audacity of young crows can be astonishing, as they swoop within inches of cats and dogs to steal food from their bowls.",
+     "form": "audacity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Researchers who study animal behavior find that the boldest crows, those with the most audacity, approach unfamiliar objects sooner, though their willingness to investigate sometimes exposes them to dangers.",
+     "form": "audacity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the stable boy's audacity astonishes the court when he asks the king's daughter to dance in front of all the nobles.",
+     "form": "audacity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the thief's audacity carries him straight through the front gate, dressed as a guard and whistling a cheerful tune.",
+     "form": "audacity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that small groups of protesters can show great audacity, occupying public squares to draw attention to causes that governments might otherwise ignore.",
+     "form": "audacity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that audacity can help leaders launch new ventures, though it may also lead them to ignore risks that more careful colleagues would notice.",
+     "form": "audacity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics were amazed by the audacity of the young director, who spent his entire budget on a single, uninterrupted scene lasting twenty minutes.",
+     "form": "audacity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Investors admired the audacity of the start-up's plan to compete with giant rivals, though many privately doubted that the company could survive another year.",
+     "form": "audacity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 613,
     "zipf": 3.27,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "audacitas (Latin)",
+     "meaning": "boldness"
+    },
+    {
+     "part": "audax (Latin)",
+     "meaning": "bold, daring"
+    },
+    {
+     "part": "audere (Latin)",
+     "meaning": "to dare"
+    }
+   ],
+   "context": {
+    "text": "The young reporter had the ______ to walk into the president's office and demand an interview, though he had no appointment and no press pass.",
+    "options": [
+     "audacity",
+     "patience",
+     "permission",
+     "weakness"
+    ],
+    "answer": 0,
+    "why": "Walking in without an appointment to demand an interview shows bold daring."
    }
   },
   {
@@ -96845,15 +97741,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "behavior that follows accepted rules or the habits of a group",
+     "synonyms": [
+      "compliance",
+      "obedience",
+      "adherence"
+     ],
+     "antonyms": [
+      "nonconformity",
+      "individualism"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Spartan society demanded conformity, and boys were trained from age seven to follow the same discipline, wear the same simple cloak, and eat the same plain food.",
+     "form": "conformity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Puritan communities of seventeenth-century New England enforced conformity in religious practice, and people who held different beliefs were sometimes fined or banished.",
+     "form": "conformity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Psychologists find that conformity is strong even among strangers, as shown in the 1951 Asch experiments, where participants gave obviously wrong answers to match a group.",
+     "form": "conformity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists observed conformity among captive primates when several individuals adopted the same feeding technique after watching the dominant members of their group.",
+     "form": "conformity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the school's strict conformity wears on the young poet, who is forced to wear the same gray uniform and recite the same verses as everyone.",
+     "form": "conformity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the village prizes conformity so highly that when one child paints her door green, the neighbors gather to demand she change it.",
+     "form": "conformity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that pressure toward conformity is often strongest in small towns, where everyone knows everyone and unusual choices are widely noticed.",
+     "form": "conformity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers who study workplaces find that conformity to dress codes varies widely, from banks that demand suits to technology firms that tolerate sandals.",
+     "form": "conformity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics said that the festival's conformity had hurt its appeal, since nearly every band on the schedule played the same kind of music in the same style.",
+     "form": "conformity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many teenagers feel pressure toward conformity online, adopting the same slang, clothing, and opinions as their friends to avoid being left out.",
+     "form": "conformity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 616,
     "zipf": 3.2,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "conformitas (Latin)",
+     "meaning": "likeness in form"
+    },
+    {
+     "part": "conformare (Latin)",
+     "meaning": "to shape together"
+    },
+    {
+     "part": "forma (Latin)",
+     "meaning": "shape, form"
+    }
+   ],
+   "context": {
+    "text": "Critics argued that the neighborhood's rigid ______ stifled creativity, since every homeowner had to paint the house beige and plant identical hedges.",
+    "options": [
+     "humor",
+     "generosity",
+     "conformity",
+     "optimism"
+    ],
+    "answer": 2,
+    "why": "Required identical houses and hedges show strict adherence to the neighborhood's norms."
    }
   },
   {
