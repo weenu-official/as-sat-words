@@ -101473,15 +101473,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "sudden alarm and dismay that leaves one confused",
+     "synonyms": [
+      "dismay",
+      "alarm",
+      "shock"
+     ],
+     "antonyms": [
+      "calm",
+      "composure"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "News that the king had fled Paris in June 1791 caused consternation across France, as citizens feared that the revolution might collapse into foreign invasion.",
+     "form": "consternation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Orson Welles's 1938 radio drama about a Martian invasion reportedly caused consternation among some listeners, though historians now think that the panic was exaggerated.",
+     "form": "consternation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ecologists felt consternation on discovering that an invasive fungus had wiped out most of the island's amphibians in just two years.",
+     "form": "consternation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Doctors reacted with consternation to early reports of antibiotic-resistant bacteria, fearing that medicines once expected to cure common infections might soon fail.",
+     "form": "consternation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the discovery of the empty safe throws the household into consternation, and the butler drops a tray of glasses in the hall.",
+     "form": "consternation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the villagers watch in consternation as the river rises over the bridge, and the mill wheel begins to turn without any miller.",
+     "form": "consternation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that sudden layoffs can spread consternation through a small town, since many households depend on a single employer.",
+     "form": "consternation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Political analysts report that unexpected election results often trigger consternation among party leaders who had assumed an easy victory.",
+     "form": "consternation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Airline passengers expressed consternation when a software failure grounded flights for two days, leaving thousands stranded without clear information about rebooking.",
+     "form": "consternation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "News of the data leak caused consternation at the university, where students worried that private grades and addresses might now be available to strangers.",
+     "form": "consternation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 708,
     "zipf": 2.81,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "consternatio (Latin)",
+     "meaning": "confusion, dismay"
+    },
+    {
+     "part": "consternare (Latin)",
+     "meaning": "to confuse, to alarm"
+    },
+    {
+     "part": "con- + sternere (Latin)",
+     "meaning": "thoroughly + to throw down"
+    }
+   ],
+   "context": {
+    "text": "The unexpected announcement that the factory would close filled the workers with ______, and several stood silent while others hurried to call their relatives.",
+    "options": [
+     "consternation",
+     "ambition",
+     "nostalgia",
+     "pride"
+    ],
+    "answer": 0,
+    "why": "Standing silent and rushing to call relatives shows sudden alarm and dismay."
    }
   },
   {
@@ -101494,15 +101594,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the state of being holy or deserving of deep respect",
+     "synonyms": [
+      "holiness",
+      "sacredness",
+      "inviolability"
+     ],
+     "antonyms": [
+      "sacrilege",
+      "unholiness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval pilgrims traveled to Santiago de Compostela because of the sanctity attributed to the shrine of Saint James, believed by many to hold his remains.",
+     "form": "sanctity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The sanctity of the temple at Delphi was so widely accepted that Greek city-states sent gifts and consulted its oracle before founding colonies.",
+     "form": "sanctity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Bioethicists debate how scientists should balance research freedom with the sanctity of human life, especially when experiments involve embryos or genetic changes.",
+     "form": "sanctity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Ecologists note that many Indigenous communities describe the sanctity of old forests, which are protected by custom and have often preserved rare plants and animals.",
+     "form": "sanctity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the monk defends the sanctity of the chapel by blocking the soldiers' entrance, even though he has no weapon and little hope of winning.",
+     "form": "sanctity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the hermit's belief in the sanctity of the spring keeps him from ever drawing water for any purpose but drinking.",
+     "form": "sanctity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that many societies treat the sanctity of marriage, graves, or national flags as a shared value that binds people together.",
+     "form": "sanctity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists find that rituals often reinforce the sanctity of certain places, such as burial grounds, by teaching children to walk and speak there with care.",
+     "form": "sanctity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Legal debates over the sanctity of attorney-client conversations reflect the belief that people need to speak freely with their lawyers without fear of exposure.",
+     "form": "sanctity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Protesters at the proposed mine argued that the sanctity of the mountain, long visited for prayer, should outweigh the promised jobs and profits.",
+     "form": "sanctity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 720,
     "zipf": 3.04,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "sanctitas (Latin)",
+     "meaning": "holiness, sacredness"
+    },
+    {
+     "part": "sanctus (Latin)",
+     "meaning": "holy, consecrated"
+    },
+    {
+     "part": "sancire (Latin)",
+     "meaning": "to make sacred, to ordain"
+    }
+   ],
+   "context": {
+    "text": "Villagers have always treated the old spring with great reverence, insisting that its ______ forbids anyone from washing clothes or leading animals to drink there.",
+    "options": [
+     "antiquity",
+     "sanctity",
+     "scarcity",
+     "visibility"
+    ],
+    "answer": 1,
+    "why": "Reverence and bans on everyday use point to the spring's holiness."
    }
   },
   {
@@ -101515,15 +101715,114 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the spread of a disease or harmful influence from one to another",
+     "synonyms": [
+      "infection",
+      "transmission",
+      "spread"
+     ],
+     "antonyms": [
+      "containment"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Fear of contagion led Ragusa in 1377 to require travelers from plague-affected regions to remain isolated for thirty days before entering the city.",
+     "form": "contagion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During the 1918 influenza pandemic, many cities closed schools and theaters to limit contagion, though the virus still spread quickly in crowded wartime conditions.",
+     "form": "contagion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Epidemiologists study how contagion moves through a population, tracking how many new infections each sick person causes and how contact patterns change over time.",
+     "form": "contagion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists note that contagion among bees can be rapid, since a mite-borne virus may pass from one hive to the next when workers wander or rob honey.",
+     "form": "contagion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, panic over the rumor becomes a contagion of its own, sweeping from house to house faster than any fever.",
+     "form": "contagion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old physician fears contagion and wears a long cloak, gloves, and a mask when he visits the quarantined ship.",
+     "form": "contagion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists describe emotional contagion in crowds, where laughter, panic, or anger can spread quickly from a few people to hundreds of strangers.",
+     "form": "contagion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists use the word contagion for the way a financial crisis in one country can spread to others through banks, trade, and investor fears.",
+     "form": "contagion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Hospitals tightened visitor rules to prevent contagion during the winter flu season, asking sick relatives to wear masks or stay home.",
+     "form": "contagion",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Platform managers worry about the contagion of false rumors online, where a single misleading post can be shared thousands of times within hours.",
+     "form": "contagion",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 722,
     "zipf": 3.03,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "contagio (Latin)",
+     "meaning": "a touching, infection"
+    },
+    {
+     "part": "contingere (Latin)",
+     "meaning": "to touch, to reach"
+    },
+    {
+     "part": "con- + tangere (Latin)",
+     "meaning": "together + to touch"
+    }
+   ],
+   "context": {
+    "text": "To prevent ______, the school asked students with fevers to stay home, and nurses wiped doorknobs and desks several times each day.",
+    "options": [
+     "fatigue",
+     "isolation",
+     "contagion",
+     "congestion"
+    ],
+    "answer": 2,
+    "why": "Keeping sick students home and cleaning surfaces aims to stop disease from spreading."
    }
   },
   {
@@ -101536,15 +101835,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a particular point in time, especially a critical one",
+     "synonyms": [
+      "moment",
+      "point",
+      "stage"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "At a critical juncture in 1776, the Continental Congress voted to declare independence, a decision that committed the colonies to a long and uncertain war.",
+     "form": "juncture",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Historians often call 1989 a juncture in European history, because the fall of the Berlin Wall began a rapid end to Communist rule in the region.",
+     "form": "juncture",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Climate scientists warn that the world has reached a critical juncture, where choices about emissions in this decade will shape warming for centuries.",
+     "form": "juncture",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Developmental biologists study a critical juncture in early embryos when stem cells commit to becoming either nerve or skin tissue.",
+     "form": "juncture",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine reaches a juncture where she must choose between her family's expectations and the quiet life she secretly desires.",
+     "form": "juncture",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the knight arrives at a juncture, with the castle on fire behind him and the enemy army marching ahead, and he must decide at once.",
+     "form": "juncture",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that adolescence is a juncture in life when young people begin to question inherited beliefs and form their own identities.",
+     "form": "juncture",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Political scientists describe a critical juncture as a moment when old rules weaken and new institutions can take shape, as after a war or crisis.",
+     "form": "juncture",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Trade negotiators warned that talks had reached a perilous juncture, with new tariffs threatening to undo months of quiet progress.",
+     "form": "juncture",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Investors say that the economy has reached a delicate juncture, with inflation falling slowly but interest rates still high enough to slow hiring.",
+     "form": "juncture",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 723,
     "zipf": 3.03,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "junctura (Latin)",
+     "meaning": "a joining"
+    },
+    {
+     "part": "jungere (Latin)",
+     "meaning": "to join"
+    },
+    {
+     "part": "-ura (Latin suffix)",
+     "meaning": "result of an action"
+    }
+   ],
+   "context": {
+    "text": "At this ______ in her career, she had to choose between a secure job in her hometown and a risky offer from a company abroad.",
+    "options": [
+     "routine",
+     "tradition",
+     "distance",
+     "juncture"
+    ],
+    "answer": 3,
+    "why": "A turning point that demands a decision is a critical moment."
    }
   },
   {
@@ -101557,15 +101953,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "close knowledge of something, or ease that comes from experience",
+     "synonyms": [
+      "acquaintance",
+      "knowledge",
+      "experience"
+     ],
+     "antonyms": [
+      "ignorance",
+      "inexperience"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Prince Henry the Navigator's captains gained familiarity with the African coast through repeated voyages in the 1400s, building maps that guided later explorers.",
+     "form": "familiarity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During the Peninsular War, Wellington's familiarity with the rugged Portuguese terrain helped him position troops behind hidden ridges.",
+     "form": "familiarity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Neuroscientists study how familiarity with previously encountered faces affects recognition speed and patterns of activity across different regions of the brain.",
+     "form": "familiarity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists studying birds find that familiarity with a nesting area helps adults find food and avoid predators, giving experienced pairs an advantage over newcomers.",
+     "form": "familiarity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine's familiarity with the old house lets her walk its dark corridors without a candle, while the intruder stumbles into furniture.",
+     "form": "familiarity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the apprentice's familiarity with the old forge lets him judge the iron's heat by color alone.",
+     "form": "familiarity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that familiarity breeds trust in neighborhoods, where people who greet each other daily are more willing to lend tools or watch each other's homes.",
+     "form": "familiarity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that familiarity increases liking, a pattern known as the mere exposure effect, which explains why people often prefer songs they have heard before.",
+     "form": "familiarity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Customers often choose familiarity when shopping online, returning to brands they know even when lesser-known sellers offer lower prices.",
+     "form": "familiarity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Pilots train with simulators to build familiarity with emergency procedures, so that they can respond calmly when real alarms sound at high altitude.",
+     "form": "familiarity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 725,
     "zipf": 3.4,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "familiaritas (Latin)",
+     "meaning": "close acquaintance"
+    },
+    {
+     "part": "familiaris (Latin)",
+     "meaning": "of a household, intimate"
+    },
+    {
+     "part": "familia (Latin)",
+     "meaning": "household"
+    }
+   ],
+   "context": {
+    "text": "After years of working in the kitchen, he moved among the hot pans with such ______ that he could find any spice in the dark.",
+    "options": [
+     "familiarity",
+     "suspicion",
+     "jealousy",
+     "generosity"
+    ],
+    "answer": 0,
+    "why": "Finding spices in the dark shows ease that comes from long experience."
    }
   },
   {
@@ -101578,15 +102074,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "an action taken in advance to prevent harm",
+     "synonyms": [
+      "safeguard",
+      "protection",
+      "preventive measure"
+     ],
+     "antonyms": [
+      "carelessness",
+      "negligence"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "As a precaution against smallpox, George Washington ordered the inoculation of the Continental Army in 1777, a risky step that reduced deaths from the disease.",
+     "form": "precaution",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Venetian officials took the precaution of isolating arriving sailors on islands in the lagoon, hoping to stop plague before it entered the city.",
+     "form": "precaution",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Chemists wear goggles and gloves as a precaution, since a single splash of acid or a hidden crack in a flask can injure eyes and skin.",
+     "form": "precaution",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Space agencies take every precaution before launches, testing engines and software repeatedly because technical failures during flight can be extremely difficult to correct.",
+     "form": "precaution",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the spy takes the precaution of burning each letter after reading it, though one scrap survives in the fireplace.",
+     "form": "precaution",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old sailor ties a rope around his waist as a precaution before he climbs the rocks, and it saves him when the stone breaks.",
+     "form": "precaution",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that new parents often take every precaution with a first child, checking safety details far more closely than with later ones.",
+     "form": "precaution",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers on risk find that people accept a small precaution, such as a seat belt, more easily when it becomes a habit and a legal rule.",
+     "form": "precaution",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "City officials closed the beaches as a precaution after high waves and strong currents were forecast, citing the danger to swimmers.",
+     "form": "precaution",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Airlines now check bags for dangerous items as a standard precaution, using scanners and trained staff to reduce the risk of fires on board.",
+     "form": "precaution",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 726,
     "zipf": 3.4,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "praecautio (Latin)",
+     "meaning": "a guarding against"
+    },
+    {
+     "part": "praecavere (Latin)",
+     "meaning": "to guard against beforehand"
+    },
+    {
+     "part": "prae- + cavere (Latin)",
+     "meaning": "before + to beware"
+    }
+   ],
+   "context": {
+    "text": "The hikers carried an extra flashlight as a ______ in case the sun set before they reached the trail's end, and they were glad of it later.",
+    "options": [
+     "trophy",
+     "precaution",
+     "souvenir",
+     "burden"
+    ],
+    "answer": 1,
+    "why": "Carrying a spare light in advance is an action to prevent trouble."
    }
   },
   {
@@ -101599,15 +102195,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "impossible to move, or firmly fixed in purpose",
+     "synonyms": [
+      "fixed",
+      "unyielding",
+      "steadfast"
+     ],
+     "antonyms": [
+      "movable",
+      "flexible"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "French planners envisioned the Maginot Line as an immovable defensive barrier, but German forces bypassed its strongest fortifications through the Ardennes in 1940.",
+     "form": "immovable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "At the Battle of Hastings in 1066, Harold's Anglo-Saxon troops locked their shields into an immovable wall along the ridge, repelling repeated Norman charges for much of the day.",
+     "form": "immovable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists use the idea of an immovable object, one that no force can shift, to explore paradoxes about forces, though no such object exists.",
+     "form": "immovable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Geologists note that mountains seem immovable, yet plate motion slowly lifts and wears them down over millions of years, changing their shape and height.",
+     "form": "immovable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the old judge sits immovable in his chair, ignoring the shouts of the crowd until the room finally falls silent.",
+     "form": "immovable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the stubborn mule stands immovable in the road, and neither carrots nor shouts can persuade it to step aside.",
+     "form": "immovable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that traditions can seem immovable, yet they change over time as new generations challenge old customs and adopt different practices.",
+     "form": "immovable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Negotiation experts find that an immovable stance rarely leads to agreement, since each side must give up something for a compromise to take shape.",
+     "form": "immovable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The senator remained immovable in his opposition to the bill, telling reporters that no amendment or phone call would change his vote.",
+     "form": "immovable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Rescue workers faced an immovable concrete slab that blocked access to the damaged building, forcing them to search for an alternative entrance.",
+     "form": "immovable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 732,
     "zipf": 2.78,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "movere (Latin)",
+     "meaning": "to move"
+    },
+    {
+     "part": "-able (Latin suffix)",
+     "meaning": "capable of being"
+    }
+   ],
+   "context": {
+    "text": "Despite the crowd's pleas, the guard stood ______ at the gate, folding his arms and refusing to let anyone pass without the proper papers.",
+    "options": [
+     "sympathetic",
+     "generous",
+     "immovable",
+     "talkative"
+    ],
+    "answer": 2,
+    "why": "Folding his arms and refusing to budge shows he was firmly fixed."
    }
   },
   {
@@ -101620,15 +102316,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the act of making something bigger, or a bigger version",
+     "synonyms": [
+      "expansion",
+      "growth",
+      "extension"
+     ],
+     "antonyms": [
+      "reduction",
+      "shrinkage"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The enlargement of the Roman Empire under Trajan reached its greatest extent in 117 CE, when its borders stretched from Britain to the Persian Gulf.",
+     "form": "enlargement",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Louisiana Purchase of 1803 caused a huge enlargement of the United States, roughly doubling its territory for about fifteen million dollars.",
+     "form": "enlargement",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Doctors use chest X-rays to identify possible enlargement of the heart, which may warrant further investigation through echocardiography or other diagnostic tests.",
+     "form": "enlargement",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers explain that the apparent enlargement of the Moon near the horizon is primarily a perceptual illusion rather than a physical change.",
+     "form": "enlargement",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the architect plans an enlargement of the family mansion, adding wings and towers that soon swallow the garden he once loved.",
+     "form": "enlargement",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the wizard's enlargement of the tiny ring lets it fit the giant's finger without losing its golden shine.",
+     "form": "enlargement",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Political scientists debate whether the enlargement of the European Union has strengthened democracy, since many new members gained trade and rights but also faced economic strain.",
+     "form": "enlargement",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists note that the enlargement of cities in the twentieth century changed family life, as workers left farms for factories and apartments.",
+     "form": "enlargement",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Residents opposed the enlargement of the airport, saying that more flights would bring noise, traffic, and pollution to nearby neighborhoods.",
+     "form": "enlargement",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The photography studio offers a poster-sized enlargement of any wedding portrait, printed on archival paper that resists fading for decades.",
+     "form": "enlargement",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 739,
     "zipf": 3.2,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "en- (Old French)",
+     "meaning": "to make, to cause to be"
+    },
+    {
+     "part": "large (Old French)",
+     "meaning": "broad, wide"
+    },
+    {
+     "part": "largus (Latin)",
+     "meaning": "abundant, generous"
+    }
+   ],
+   "context": {
+    "text": "The museum approved the ______ of its main hall, adding two new wings so that more visitors could see its growing collection.",
+    "options": [
+     "concealment",
+     "replacement",
+     "abolition",
+     "enlargement"
+    ],
+    "answer": 3,
+    "why": "Adding wings to hold more visitors means making the hall bigger."
    }
   },
   {
@@ -101641,15 +102437,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "energy, liveliness, and the strength to keep living or growing",
+     "synonyms": [
+      "vigor",
+      "energy",
+      "liveliness"
+     ],
+     "antonyms": [
+      "lethargy",
+      "weakness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Contemporaries admired the vitality of Renaissance Florence, where banking, art, and learning flourished side by side in a city much smaller than modern towns.",
+     "form": "vitality",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Theodore Roosevelt, who built his strength after a sickly childhood, became known for his vitality, hiking, boxing, and riding well into middle age.",
+     "form": "vitality",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Botanists judge a tree's vitality by leaf color, new growth, and bark condition, since pale leaves and bare branches can signal disease or drought.",
+     "form": "vitality",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists study how genetic diversity contributes to the vitality of populations by improving their capacity to adapt to environmental changes and disease.",
+     "form": "vitality",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the old woman's vitality surprises the young doctor, for she climbs the hill each morning and outpaces him on the steep path.",
+     "form": "vitality",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the festival fills the dull town with vitality, and by noon even the sleepy innkeeper is dancing in the street.",
+     "form": "vitality",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists link the vitality of a neighborhood to its shops, parks, and public gatherings, which give residents reasons to meet and to care for the area.",
+     "form": "vitality",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Public health experts find that regular exercise and sleep improve vitality in older adults, helping them keep independence and enjoy daily activities.",
+     "form": "vitality",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Business leaders praised the vitality of the city's start-up scene, noting that new companies, cafes, and workspaces had opened in the old warehouse district.",
+     "form": "vitality",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Economists warn that short-term stimulus payments can mask structural flaws without restoring long-term vitality to an aging manufacturing sector.",
+     "form": "vitality",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 746,
     "zipf": 3.41,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "vitalitas (Latin)",
+     "meaning": "life force"
+    },
+    {
+     "part": "vitalis (Latin)",
+     "meaning": "of life"
+    },
+    {
+     "part": "vita (Latin)",
+     "meaning": "life"
+    }
+   ],
+   "context": {
+    "text": "Even at ninety, the gardener had such ______ that she dug the beds herself every spring and laughed at offers of help from younger neighbors.",
+    "options": [
+     "vitality",
+     "sorrow",
+     "caution",
+     "neglect"
+    ],
+    "answer": 0,
+    "why": "Digging beds herself at ninety shows energy and strength."
    }
   },
   {
@@ -101662,15 +102558,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the telling of a story or account of events",
+     "synonyms": [
+      "storytelling",
+      "recounting",
+      "account"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "Herodotus is called the father of history, and his narration of the Persian Wars mixes battles, travel stories, and local customs into one long account.",
+     "form": "narration",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Autobiographies by formerly enslaved people, such as Frederick Douglass's of 1845, used first-person narration to expose the cruelty of slavery to Northern readers.",
+     "form": "narration",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Behavioral ecologists note that clear narration of field observations helps peers distinguish instinctive rituals from learned animal behaviors.",
+     "form": "narration",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Science writers say that clear narration of an experiment, step by step, helps readers follow what was tested, what happened, and why the result mattered.",
+     "form": "narration",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the narration shifts between a child's simple voice and an old man's memory, so readers slowly learn that both belong to one person.",
+     "form": "narration",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the sailor's narration of the storm is so vivid that the listeners at the inn forget their drinks and lean toward the fire.",
+     "form": "narration",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that family narration of the past, through stories told at holidays, helps children build a sense of identity and belonging.",
+     "form": "narration",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that narration of a painful event in writing can help people organize their thoughts, though the benefits vary from person to person.",
+     "form": "narration",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "As publishers experiment with synthetic audiobook voices, critics debate whether automated narration can reproduce the emotional subtlety of human performers.",
+     "form": "narration",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Podcast producers found that investigative narration, paired with primary court recordings, kept listeners engaged through complex financial scandals.",
+     "form": "narration",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 752,
     "zipf": 3.32,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "narratio (Latin)",
+     "meaning": "a telling, a story"
+    },
+    {
+     "part": "narrare (Latin)",
+     "meaning": "to tell, to relate"
+    },
+    {
+     "part": "gnarus (Latin)",
+     "meaning": "knowing, skilled"
+    }
+   ],
+   "context": {
+    "text": "The audiobook was a success largely because of the actor's ______, whose warm voice and careful timing made every character seem alive.",
+    "options": [
+     "translation",
+     "inspection",
+     "narration",
+     "criticism"
+    ],
+    "answer": 2,
+    "why": "A warm voice bringing characters to life describes the telling of a story."
    }
   },
   {
