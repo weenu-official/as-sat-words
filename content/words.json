@@ -120791,15 +120791,128 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "thinking deeply and carefully about experiences or ideas",
+     "synonyms": [
+      "thoughtful",
+      "contemplative",
+      "pensive"
+     ],
+     "antonyms": [
+      "thoughtless",
+      "shallow"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "able to send back light or heat from a surface",
+     "synonyms": [
+      "shiny",
+      "mirrorlike",
+      "gleaming"
+     ],
+     "antonyms": [
+      "dull",
+      "matte"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Marcus Aurelius wrote his Meditations as a private, reflective journal, using quiet evenings during military campaigns to examine his own duties and weaknesses as emperor.",
+     "form": "reflective",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After the First World War, many veterans wrote reflective memoirs that examined how trench combat had changed their view of duty.",
+     "form": "reflective",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Engineers coat the walls of spacecraft with reflective foil, because the shiny surface sends back sunlight and keeps the interior from heating up in the vacuum of space.",
+     "form": "reflective",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Cyclists wear reflective strips on their jackets because the special material sends car headlights straight back toward the driver, making riders visible from a long distance at night.",
+     "form": "reflective",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the reflective narrator spends a quiet evening on the porch, recalling the mistakes of his youth and slowly forgiving himself.",
+     "form": "reflective",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the reflective old teacher pauses at the window before answering, and the students sense that every word has been weighed.",
+     "form": "reflective",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that people often become more reflective about their life choices after retirement, reviewing careers, friendships, and regrets with new honesty.",
+     "form": "reflective",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Educators note that reflective students, who pause to ask what they learned from each assignment, tend to remember material longer than those who simply finish tasks.",
+     "form": "reflective",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Climate researchers note that reflective sea ice sends much of the sun's light back into space, which helps limit ocean warming in polar regions.",
+     "form": "reflective",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Commentators described the senator's farewell speech as reflective rather than angry, since she spent most of it considering what she had learned in thirty years of office.",
+     "form": "reflective",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 704,
     "zipf": 3.58,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "reflectere (Latin)",
+     "meaning": "to bend back"
+    },
+    {
+     "part": "re- (Latin)",
+     "meaning": "back, again"
+    },
+    {
+     "part": "flectere (Latin)",
+     "meaning": "to bend"
+    }
+   ],
+   "context": {
+    "text": "After the funeral, he sat alone by the lake in a ______ mood, quietly turning over memories of his father and wondering what he had learned from him.",
+    "options": [
+     "reflective",
+     "hostile",
+     "playful",
+     "careless"
+    ],
+    "answer": 0,
+    "why": "Quietly turning over memories shows deep, careful thought about experience."
    }
   },
   {
@@ -120812,15 +120925,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "having a fault that prevents correct working",
+     "synonyms": [
+      "faulty",
+      "flawed",
+      "imperfect"
+     ],
+     "antonyms": [
+      "flawless",
+      "sound"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In the 1970s, a defective fuel-tank design in a popular American car led to lawsuits after several fires, and the maker eventually recalled the vehicles.",
+     "form": "defective",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The defective O-ring seals on the space shuttle Challenger failed in the cold weather of January 1986, and the shuttle broke apart shortly after launch.",
+     "form": "defective",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Geneticists explain that a defective gene can produce a protein that does not work properly, which may cause disease if the body cannot compensate.",
+     "form": "defective",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Engineers testing the new bridge cables discovered a defective batch of steel, so the whole shipment was rejected before any part was installed.",
+     "form": "defective",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the defective clock in the hall always runs ten minutes slow, and the family arranges its whole day around the error.",
+     "form": "defective",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the defective lantern flickers out halfway down the mine shaft, leaving the miners in total darkness.",
+     "form": "defective",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists studying disasters note that defective communication systems, such as broken sirens or outdated phone lists, can leave residents without warning when danger approaches.",
+     "form": "defective",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Lawyers explain that manufacturers can be held responsible when a defective product injures a customer, even if the company did not intend any harm.",
+     "form": "defective",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The company recalled thousands of defective car seats after reports that the straps could come loose, and customers were offered free replacements.",
+     "form": "defective",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Safety inspectors grounded the aircraft after finding a defective valve in its fuel system, and flights resumed only after the part was replaced.",
+     "form": "defective",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 713,
     "zipf": 3.57,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "defectivus (Late Latin)",
+     "meaning": "incomplete, faulty"
+    },
+    {
+     "part": "deficere (Latin)",
+     "meaning": "to fail, to be lacking"
+    },
+    {
+     "part": "de- + facere (Latin)",
+     "meaning": "away, down + to do, to make"
+    }
+   ],
+   "context": {
+    "text": "The shopper returned the toaster to the store because it was ______: the lever would not stay down, and the bread never browned no matter how long she waited.",
+    "options": [
+     "obsolete",
+     "defective",
+     "expensive",
+     "fragile"
+    ],
+    "answer": 1,
+    "why": "A lever that will not stay down shows a fault that stops the toaster from working."
    }
   },
   {
@@ -120833,15 +121046,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "not moving or not changing position",
+     "synonyms": [
+      "motionless",
+      "fixed",
+      "static"
+     ],
+     "antonyms": [
+      "mobile",
+      "moving"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1632, Galileo defended the idea that Earth moves around the sun, rejecting the old belief that our planet is a stationary center around which all else turns.",
+     "form": "stationary",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During the trench warfare of the First World War, armies remained largely stationary for months, as machine guns and barbed wire made advances extremely costly.",
+     "form": "stationary",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists explain that a stationary object stays at rest unless a net outside force acts on it, a principle first described clearly by Isaac Newton in 1687.",
+     "form": "stationary",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers note that the North Star appears almost stationary in the night sky, while the other stars seem to circle around it through the hours.",
+     "form": "stationary",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the stationary figure at the end of the platform never moves, and the commuters walk around him as if he were a statue.",
+     "form": "stationary",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the ship lies stationary in the calm sea for days, and the sailors grow restless as the sails hang limp.",
+     "form": "stationary",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that societies once viewed as stationary, with little change over centuries, often experience rapid transformation when new technology or trade arrives.",
+     "form": "stationary",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Traffic researchers examine how stationary vehicles with idling engines add to wasted fuel and local air pollution near busy intersections.",
+     "form": "stationary",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Police reported that the car, stationary at a red light, was struck from behind by a truck whose driver had fallen asleep.",
+     "form": "stationary",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Wind-farm technicians lock a turbine so that its blades stay stationary before they climb the tower, since moving blades make maintenance dangerous.",
+     "form": "stationary",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 756,
     "zipf": 3.63,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "stationarius (Latin)",
+     "meaning": "of a standing place"
+    },
+    {
+     "part": "statio (Latin)",
+     "meaning": "a standing still"
+    },
+    {
+     "part": "stare (Latin)",
+     "meaning": "to stand"
+    }
+   ],
+   "context": {
+    "text": "The sentry stayed perfectly ______ at the gate, and even when the wind blew sharply across the courtyard, he did not shift his feet or turn his head.",
+    "options": [
+     "restless",
+     "nervous",
+     "stationary",
+     "talkative"
+    ],
+    "answer": 2,
+    "why": "Not shifting his feet or turning his head shows that he did not move."
    }
   },
   {
@@ -120854,15 +121167,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "inspiring fear or respect because of great strength or difficulty",
+     "synonyms": [
+      "daunting",
+      "imposing",
+      "intimidating"
+     ],
+     "antonyms": [
+      "feeble",
+      "manageable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 480 BCE, a formidable Persian invasion force advanced into Greece, meeting stubborn resistance at Thermopylae and Salamis.",
+     "form": "formidable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The formidable defenses of Constantinople, including triple walls and a deep moat, protected the city for nearly a thousand years before the Ottomans captured it in 1453.",
+     "form": "formidable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists describe the polar bear as a formidable predator, since its size, strength, and sharp senses allow it to hunt seals across hundreds of miles of ice.",
+     "form": "formidable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Microbiologists face a formidable challenge in developing treatments for bacteria that have become resistant to several classes of antibiotics.",
+     "form": "formidable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the formidable headmistress silences the noisy dining hall with a single glance, and even the bravest boys lower their eyes.",
+     "form": "formidable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the formidable dragon guards the mountain pass, and no knight in the kingdom dares to challenge it.",
+     "form": "formidable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that a formidable social barrier, such as a strict class system, can keep talented people from rising, no matter how hard they work.",
+     "form": "formidable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Political scientists describe the incumbent as a formidable candidate, with large campaign funds, wide name recognition, and a loyal group of volunteers.",
+     "form": "formidable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Emergency planners face a formidable logistical challenge when damaged roads keep essential supplies from reaching isolated towns after severe flooding.",
+     "form": "formidable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Analysts said that the company faces formidable obstacles in the new market, including strict regulation, strong local rivals, and customers who rarely change brands.",
+     "form": "formidable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 808,
     "zipf": 3.65,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "formidabilis (Latin)",
+     "meaning": "causing fear"
+    },
+    {
+     "part": "formidare (Latin)",
+     "meaning": "to fear"
+    },
+    {
+     "part": "formido (Latin)",
+     "meaning": "terror, dread"
+    }
+   ],
+   "context": {
+    "text": "Facing a ______ opponent who had won every match that season, the young player knew that she would need her best serve and perfect focus to survive.",
+    "options": [
+     "inexperienced",
+     "distant",
+     "boastful",
+     "formidable"
+    ],
+    "answer": 3,
+    "why": "An opponent unbeaten all season inspires respect and requires her best effort."
    }
   },
   {
@@ -120875,15 +121288,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "using money, time, or resources carefully and without waste",
+     "synonyms": [
+      "thrifty",
+      "frugal",
+      "efficient"
+     ],
+     "antonyms": [
+      "wasteful",
+      "extravagant"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the Great Depression, many American families became economical out of necessity, mending clothes, growing vegetables, and saving every scrap of string and paper.",
+     "form": "economical",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Wartime posters in Britain urged households to be economical with fuel and food, reminding people that every saved loaf helped the troops at the front.",
+     "form": "economical",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Engineers praise the new hybrid engine as economical, since it burns far less fuel per mile than older designs and so lowers the cost of every trip.",
+     "form": "economical",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Engineers developed an economical water filter that needs little electricity and uses cheap materials that can be replaced locally.",
+     "form": "economical",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the economical widow reuses tea leaves and candle stubs, and the neighbors whisper that she is richer than she pretends.",
+     "form": "economical",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the economical baker saves every crumb for tomorrow's pudding, and his wife laughs that nothing in the shop is ever wasted.",
+     "form": "economical",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that economical habits, such as cooking at home and sharing cars, can help young families save for a house despite modest incomes.",
+     "form": "economical",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Consumer experts advise buyers to choose economical appliances, since a cheap machine that uses a lot of power can cost more over its lifetime.",
+     "form": "economical",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The city chose an economical plan for the new library, reusing the old stone walls and cutting costs without reducing the number of books.",
+     "form": "economical",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Transport officials described the new electric bus fleet as economical, after calculating projected fuel savings, maintenance costs, and long-term operating expenses.",
+     "form": "economical",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 828,
     "zipf": 3.59,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "oikonomikos (Greek)",
+     "meaning": "skilled in household management"
+    },
+    {
+     "part": "oikos (Greek)",
+     "meaning": "house"
+    },
+    {
+     "part": "nemein (Greek)",
+     "meaning": "to manage, to distribute"
+    }
+   ],
+   "context": {
+    "text": "The family stayed within their small budget by choosing an ______ car that used very little fuel and needed few repairs during the long years they owned it.",
+    "options": [
+     "economical",
+     "antique",
+     "luxurious",
+     "imposing"
+    ],
+    "answer": 0,
+    "why": "Using little fuel and needing few repairs saves money, which is what economical means."
    }
   },
   {
@@ -120896,15 +121409,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to bring something to an end, or to come to an end",
+     "synonyms": [
+      "end",
+      "conclude",
+      "cease"
+     ],
+     "antonyms": [
+      "begin",
+      "start"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1865, the surrender at Appomattox helped terminate the American Civil War, bringing four years of bloody conflict to a close.",
+     "form": "terminate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Treaty of Versailles in 1919 was meant to terminate the First World War, though many historians believe its harsh terms helped lead to later conflict.",
+     "form": "terminate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In free-radical polymerization, a growing molecular chain can terminate when two reactive chain ends combine and form a stable bond.",
+     "form": "terminate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers note that a star's life terminates in different ways, depending on its mass, with small stars fading slowly and giant stars exploding as supernovae.",
+     "form": "terminates",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the long engagement terminates abruptly when the bride-to-be learns that her fiance has hidden his debts.",
+     "form": "terminates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the magistrate terminates the trial abruptly when the key witness confesses to forging the deed.",
+     "form": "terminates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that many marriages terminate within the first decade, often after periods of financial stress or a lack of communication between spouses.",
+     "form": "terminate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Labor lawyers explain that an employer may not terminate a worker for reporting unsafe conditions, since such a firing would break the law.",
+     "form": "terminate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The company announced it would terminate production of the older model, and customers were told that spare parts would remain available for ten years.",
+     "form": "terminate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "After the scandal, the university terminated its contract with the sports coach, and the athletic director promised a full review of the program.",
+     "form": "terminated",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 833,
     "zipf": 3.65,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "terminare (Latin)",
+     "meaning": "to limit, to end"
+    },
+    {
+     "part": "terminus (Latin)",
+     "meaning": "boundary, end"
+    }
+   ],
+   "context": {
+    "text": "The landlord warned the tenant that he would ______ the lease if the rent was not paid by Friday, and the family would have to move out.",
+    "options": [
+     "renegotiate",
+     "terminate",
+     "transfer",
+     "amend"
+    ],
+    "answer": 1,
+    "why": "Ending the lease is the consequence of unpaid rent, forcing the family to leave."
    }
   },
   {
@@ -120917,15 +121526,128 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "known or understood by instinct without conscious reasoning",
+     "synonyms": [
+      "instinctive",
+      "instinctual",
+      "natural"
+     ],
+     "antonyms": [
+      "analytical",
+      "reasoned"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "easy to understand or use without instruction",
+     "synonyms": [
+      "user-friendly",
+      "simple",
+      "natural"
+     ],
+     "antonyms": [
+      "confusing",
+      "baffling"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Before modern navigation instruments, Polynesian wayfinders showed an intuitive sense of ocean swells, reading subtle wave patterns without charts.",
+     "form": "intuitive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Einstein often said that imagination and intuitive leaps, not logic alone, guided his search for the laws of physics.",
+     "form": "intuitive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Psychologists find that an intuitive judgment can be surprisingly accurate in familiar fields, as expert chess players often sense the best move within seconds.",
+     "form": "intuitive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Neuroscientists note that infants have an intuitive sense of number, since even very young babies stare longer when the count of objects changes unexpectedly.",
+     "form": "intuitive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the intuitive detective feels that the butler is lying long before she can name a single piece of evidence.",
+     "form": "intuitive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the intuitive old midwife senses that the storm will arrive before dawn, and she warns the village to gather the animals.",
+     "form": "intuitive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that parents often rely on intuitive judgments when raising children, drawing on family habits rather than on books or studies.",
+     "form": "intuitive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Behavioral scientists distinguish intuitive decisions from deliberate calculations, studying how experience and mental shortcuts shape choices under uncertainty.",
+     "form": "intuitive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Reviewers praised the new phone's intuitive controls, noting that even first-time users could take photos and send messages without reading any instructions.",
+     "form": "intuitive",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Business coaches say that an intuitive leader can sense low morale in a team, though they still recommend checking such feelings against data.",
+     "form": "intuitive",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 854,
     "zipf": 3.57,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "intuitivus (Medieval Latin)",
+     "meaning": "perceived directly"
+    },
+    {
+     "part": "intueri (Latin)",
+     "meaning": "to look at, to consider"
+    },
+    {
+     "part": "in- + tueri (Latin)",
+     "meaning": "at, upon + to look"
+    }
+   ],
+   "context": {
+    "text": "Even without a map, the guide made an ______ choice at the fork in the trail, trusting a feeling she could not explain, and it led them to the river.",
+    "options": [
+     "accidental",
+     "hesitant",
+     "intuitive",
+     "official"
+    ],
+    "answer": 2,
+    "why": "Trusting a feeling she could not explain describes instinctive understanding."
    }
   },
   {
@@ -120938,15 +121660,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "intended to harm or hurt other people",
+     "synonyms": [
+      "spiteful",
+      "vindictive",
+      "malevolent"
+     ],
+     "antonyms": [
+      "kind",
+      "benevolent"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the witch trials of seventeenth-century Salem, malicious accusations spread through the village as neighbors used the panic to settle old quarrels.",
+     "form": "malicious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In the Roman Republic, malicious accusations of conspiracy could ruin a political rival's reputation and weaken his place in public life.",
+     "form": "malicious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Chemists warn that malicious tampering with medicine bottles can poison consumers, which is why modern packages use sealed caps and visible safety seals.",
+     "form": "malicious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Computer scientists warn that malicious software can steal passwords or lock files, so users are told to install updates and avoid unknown attachments.",
+     "form": "malicious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In Shakespeare's Othello, the malicious Iago whispers false suggestions into the general's ear until jealousy destroys the marriage.",
+     "form": "malicious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the malicious stepmother hides the girl's shoes before the festival, hoping that she will be left behind in the cold.",
+     "form": "malicious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that malicious gossip can split a workplace into rival groups, because rumors spread quickly and are hard to correct once believed.",
+     "form": "malicious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists report that malicious pranks online, such as spreading false stories about classmates, can leave teenagers anxious and unwilling to attend school.",
+     "form": "malicious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The company sued a former employee for malicious statements that damaged its reputation, claiming that the false reports caused customers to leave.",
+     "form": "malicious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Cybersecurity officials said a malicious email campaign had targeted hospitals, using fake invoices to trick staff into opening infected files.",
+     "form": "malicious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 859,
     "zipf": 3.67,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "malitiosus (Latin)",
+     "meaning": "full of malice"
+    },
+    {
+     "part": "malus (Latin)",
+     "meaning": "bad, evil"
+    },
+    {
+     "part": "-osus (Latin suffix)",
+     "meaning": "full of"
+    }
+   ],
+   "context": {
+    "text": "Police said the fire was no accident but a ______ act, set by someone who wanted to ruin the shopkeeper and enjoyed watching his business burn.",
+    "options": [
+     "careless",
+     "reckless",
+     "impulsive",
+     "malicious"
+    ],
+    "answer": 3,
+    "why": "Setting a fire to ruin someone and enjoying it shows intent to harm."
    }
   },
   {
@@ -120959,15 +121781,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "about to happen very soon",
+     "synonyms": [
+      "impending",
+      "looming",
+      "approaching"
+     ],
+     "antonyms": [
+      "distant",
+      "remote"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In late July 1914, European governments grew alarmed as diplomatic talks failed, and a major military clash seemed imminent.",
+     "form": "imminent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "By 1939, many British citizens felt that war was imminent, and families practiced blackouts and received gas masks as the government prepared for air raids.",
+     "form": "imminent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Meteorologists issued a warning that a hurricane landfall was imminent, and coastal residents were ordered to leave before the storm surge reached the shore.",
+     "form": "imminent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Geologists monitoring the volcano reported that an eruption might be imminent, as swarms of small earthquakes and rising gas levels suggested moving magma.",
+     "form": "imminent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the imminent arrival of the tax collector throws the household into panic, and the servants hide the silver in the cellar.",
+     "form": "imminent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the imminent collapse of the old bridge is clear to everyone but the stubborn miller, who continues to cross it each morning.",
+     "form": "imminent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that a sense of imminent change, such as an approaching election, can raise public attention and encourage more people to talk about politics.",
+     "form": "imminent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that an imminent deadline often boosts focus in the short term, though constant pressure can reduce the quality of work over time.",
+     "form": "imminent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Officials said that a ceasefire was imminent, and negotiators expected to announce an agreement within hours after weeks of tense talks.",
+     "form": "imminent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The airline warned that a strike was imminent, urging passengers to check their flights and consider other travel plans for the coming week.",
+     "form": "imminent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 860,
     "zipf": 3.67,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "imminens, imminentis (Latin)",
+     "meaning": "overhanging, threatening"
+    },
+    {
+     "part": "imminere (Latin)",
+     "meaning": "to overhang, to threaten"
+    },
+    {
+     "part": "in- + minere (Latin)",
+     "meaning": "upon + to jut out"
+    }
+   ],
+   "context": {
+    "text": "Dark clouds gathered, thunder rumbled across the valley, and the hikers hurried toward shelter, knowing that a downpour was ______ and would break within minutes.",
+    "options": [
+     "imminent",
+     "unlikely",
+     "brief",
+     "historic"
+    ],
+    "answer": 0,
+    "why": "Dark clouds and thunder show that the rain is about to arrive."
    }
   },
   {
@@ -120980,15 +121902,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "happening or done too early, before the right time",
+     "synonyms": [
+      "untimely",
+      "hasty",
+      "rash"
+     ],
+     "antonyms": [
+      "overdue",
+      "timely"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1866, President Andrew Johnson's premature declaration that the insurrection was over clashed with congressional efforts to protect the rights of formerly enslaved people.",
+     "form": "premature",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some historians argue that the hasty British withdrawal from India in 1947 was premature, since it left too little time to prepare for the violence of Partition.",
+     "form": "premature",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Doctors explain that a premature baby, born before thirty-seven completed weeks of pregnancy, may need special care because the lungs and other organs are not yet fully developed.",
+     "form": "premature",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Botanists note that a premature frost in early autumn can destroy fruit that has not yet ripened, leaving farmers with heavy losses.",
+     "form": "premature",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the premature celebration at the harbor ends in embarrassment when the supposed victory turns out to be a rumor.",
+     "form": "premature",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the premature death of the old king leaves his young son to rule before he has learned anything about government.",
+     "form": "premature",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that premature decisions about a child's future, such as sorting students into fixed tracks at an early age, can limit later opportunities.",
+     "form": "premature",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists warn that a premature cut in public spending during a downturn can slow a recovery, since it removes support before the economy is strong enough.",
+     "form": "premature",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Health officials called the lifting of the quarantine premature, warning that active cases were still rising across several districts.",
+     "form": "premature",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Safety officials said that the premature failure of the new batteries, after only a few months of use, led to a recall of thousands of devices.",
+     "form": "premature",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 953,
     "zipf": 3.7,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "praematurus (Latin)",
+     "meaning": "too early, ripe before time"
+    },
+    {
+     "part": "prae- (Latin)",
+     "meaning": "before"
+    },
+    {
+     "part": "maturus (Latin)",
+     "meaning": "ripe, timely"
+    }
+   ],
+   "context": {
+    "text": "The coach said it was ______ to call the season a failure after just two losses, since the team still had twenty games left to improve.",
+    "options": [
+     "necessary",
+     "accurate",
+     "premature",
+     "helpful"
+    ],
+    "answer": 2,
+    "why": "Judging the season after only two games is doing so too early."
    }
   },
   {
