@@ -88167,15 +88167,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to pass or send something from one person or place to another",
+     "synonyms": [
+      "convey",
+      "relay",
+      "send"
+     ],
+     "antonyms": [
+      "withhold",
+      "suppress"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman roads and relay riders let the empire transmit orders from the capital to distant provinces, so that a message could cross hundreds of miles in a few days.",
+     "form": "transmit",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Samuel Morse's telegraph, first demonstrated in 1844, could transmit messages along a wire in seconds, and it changed how news and business moved across the United States.",
+     "form": "transmit",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Mosquitoes can transmit malaria from one person to another when they bite, carrying the parasite in their saliva.",
+     "form": "transmit",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Nerves transmit electrical signals from the skin to the brain, so a hand that touches a hot pan can pull back before the pain is even felt.",
+     "form": "transmit",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the lighthouse keeper transmits a coded warning to the harbor by flashing his lamp, and the fishing boats turn toward shore.",
+     "form": "transmits",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old queen transmits her wisdom to the young princess through riddles, each one hiding a lesson about courage or patience.",
+     "form": "transmits",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists observe that families transmit values to children, such as honesty and generosity, mostly through daily habits rather than lectures.",
+     "form": "transmit",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists note that cultures transmit traditions through stories and songs, so that knowledge survives even where no written records are kept.",
+     "form": "transmit",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The satellite will transmit weather data to forecasters every few minutes, helping them track storms that form far out over the ocean.",
+     "form": "transmit",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Health officials said infected patients can transmit the virus through close contact, and they urged anyone with symptoms to stay home and call a doctor.",
+     "form": "transmit",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 727,
     "zipf": 3.67,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "transmittere (Latin)",
+     "meaning": "to send across, to pass on"
+    },
+    {
+     "part": "trans- (Latin)",
+     "meaning": "across"
+    },
+    {
+     "part": "mittere (Latin)",
+     "meaning": "to send"
+    }
+   ],
+   "context": {
+    "text": "The radio tower can ______ a signal across the entire valley, so that listeners in even the most remote villages can hear the evening broadcast.",
+    "options": [
+     "transmit",
+     "forbid",
+     "interrupt",
+     "measure"
+    ],
+    "answer": 0,
+    "why": "Sending a signal across the valley to remote listeners means passing it from the tower to them."
    }
   },
   {
@@ -88188,15 +88288,116 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "lawful, genuine, or reasonable and accepted as valid",
+     "synonyms": [
+      "lawful",
+      "valid",
+      "authentic"
+     ],
+     "antonyms": [
+      "illegal",
+      "illegitimate",
+      "bogus"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After the Glorious Revolution of 1688, Parliament recognized William and Mary as the legitimate rulers of England once they accepted limits on royal power.",
+     "form": "legitimate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Congress of Vienna in 1815 aimed to restore legitimate monarchs to the thrones that Napoleon had overturned, in the belief that tradition would bring stability.",
+     "form": "legitimate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A legitimate scientific claim must be testable, so researchers design experiments that could show the idea to be false if it is wrong.",
+     "form": "legitimate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Doctors insist that legitimate medical studies must follow ethical rules, including informed consent from every participant who takes part in the research.",
+     "form": "legitimate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the stranger claims to be the legitimate heir to the estate, but the lawyer notices that his papers carry the wrong date.",
+     "form": "legitimate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the beggar proves to be the legitimate king, and the crowd gasps as he produces the old royal seal from his ragged coat.",
+     "form": "legitimate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that people obey laws more willingly when they believe the authorities are legitimate, meaning that people accept those leaders as having a rightful claim to govern.",
+     "form": "legitimate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists distinguish legitimate businesses from scams by checking whether the sellers deliver real goods and keep honest records of their sales.",
+     "form": "legitimate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Election observers declared the vote legitimate after finding that ballots had been counted openly and that all parties had been allowed to watch.",
+     "form": "legitimate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The bank warned customers to check that any website asking for a password is legitimate, since criminals often copy the look of real sites.",
+     "form": "legitimate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 1,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 742,
     "zipf": 4.22,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "legitimus (Latin)",
+     "meaning": "lawful, in accordance with law"
+    },
+    {
+     "part": "lex (Latin)",
+     "meaning": "law"
+    },
+    {
+     "part": "legis (Latin)",
+     "meaning": "of the law"
+    }
+   ],
+   "context": {
+    "text": "The shop owner showed the officer the ______ proof of purchase, bearing the store's stamp and date, to establish that the jacket had been bought there.",
+    "options": [
+     "forged",
+     "legitimate",
+     "expired",
+     "unsigned"
+    ],
+    "answer": 1,
+    "why": "A proof of purchase with the store's stamp and date shows the purchase was genuine."
    }
   },
   {
@@ -88209,15 +88410,114 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "made by people rather than occurring naturally",
+     "synonyms": [
+      "synthetic",
+      "manufactured",
+      "man-made"
+     ],
+     "antonyms": [
+      "natural"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ancient Egyptians built an artificial lake near the Nile to store floodwater, and its stored water helped farmers through dry seasons.",
+     "form": "artificial",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The first artificial satellite, Sputnik 1, was launched by the Soviet Union in October 1957, and its beeping signal startled people around the world.",
+     "form": "artificial",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Artificial fertilizers add nitrogen to soil, which helps crops grow quickly but can wash into rivers and harm the plants and animals living there.",
+     "form": "Artificial",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Scientists created an artificial reef from old concrete blocks, and within a few years fish, corals, and crabs had made it their home.",
+     "form": "artificial",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine pins an artificial flower to her coat, and its silk petals stay bright long after the real bouquet has wilted.",
+     "form": "artificial",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the inventor builds an artificial bird of silver wire that sings so sweetly that the emperor forgets the real nightingale outside.",
+     "form": "artificial",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists observe that artificial borders drawn by outside powers can split communities, forcing neighbors who share a language into different countries.",
+     "form": "artificial",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists observe that artificial communities, such as planned towns built from nothing, must work hard to create the shared traditions that older towns developed naturally.",
+     "form": "artificial",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Food makers are removing artificial colors from snacks after customers asked for simpler ingredient lists on the packages.",
+     "form": "artificial",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many cities now install artificial turf on school fields because it can be used in all weather without the need for watering or mowing.",
+     "form": "artificial",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 1,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 796,
     "zipf": 4.24,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "artificialis (Latin)",
+     "meaning": "made by art or skill"
+    },
+    {
+     "part": "ars (Latin)",
+     "meaning": "skill, craft"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to make"
+    }
+   ],
+   "context": {
+    "text": "The lake was completely ______, dug by workers a century ago to supply water to the nearby mills and protect the town from floods.",
+    "options": [
+     "stagnant",
+     "ancient",
+     "artificial",
+     "shallow"
+    ],
+    "answer": 2,
+    "why": "A lake dug by workers was made by people rather than formed by nature."
    }
   },
   {
@@ -88230,15 +88530,112 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "clear, honest, and easy to understand or do",
+     "synonyms": [
+      "simple",
+      "direct",
+      "uncomplicated"
+     ],
+     "antonyms": [
+      "complicated",
+      "confusing",
+      "evasive"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Hammurabi's Code was carved on a stone pillar in straightforward language, so that subjects across Babylon could read the penalty for each offense.",
+     "form": "straightforward",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Abraham Lincoln's Gettysburg Address was straightforward, lasting only a few minutes and using plain words that ordinary listeners could follow.",
+     "form": "straightforward",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Mendel's pea experiments were straightforward in design, since he crossed plants with clearly different traits and counted how many offspring showed each one.",
+     "form": "straightforward",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A straightforward chemical test, such as touching litmus paper to a damp soil sample, can show quickly whether the soil is acidic.",
+     "form": "straightforward",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the sheriff gives a straightforward answer to every question, which makes the crooked mayor uneasy at the town meeting.",
+     "form": "straightforward",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the bargain seems straightforward at first, but the old fisherman soon finds hidden clauses in the contract he has signed.",
+     "form": "straightforward",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that survey questions should be straightforward, since confusing wording can lead people to answer something other than what was intended.",
+     "form": "straightforward",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Employment experts advise job seekers to give straightforward answers in interviews, describing their skills and experience without exaggeration.",
+     "form": "straightforward",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Officials promised a straightforward process for renewing licenses, with a single online form and a clear list of the documents applicants need.",
+     "form": "straightforward",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The instructions for the new device are straightforward, and most buyers can set it up in a few minutes without calling for help.",
+     "form": "straightforward",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 811,
     "zipf": 3.83,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "straight (Old English)",
+     "meaning": "not curved, direct"
+    },
+    {
+     "part": "forward (Old English)",
+     "meaning": "toward the front"
+    }
+   ],
+   "context": {
+    "text": "The recipe was ______, with only four ingredients and three steps, so even a beginner could make the dish without help.",
+    "options": [
+     "mysterious",
+     "costly",
+     "outdated",
+     "straightforward"
+    ],
+    "answer": 3,
+    "why": "Four ingredients and three steps make the recipe simple and easy to follow."
    }
   },
   {
@@ -88251,15 +88648,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to get in the way of something or involve oneself unwelcomely",
+     "synonyms": [
+      "meddle",
+      "intrude",
+      "obstruct"
+     ],
+     "antonyms": [
+      "assist",
+      "help"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Rome's generals feared that the Senate would interfere in their campaigns, sending orders that did not fit the situation on the battlefield.",
+     "form": "interfere",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In the nineteenth century, European powers repeatedly tried to interfere in Chinese trade policy, and imperial officials resisted the pressure.",
+     "form": "interfere",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Strong magnetic fields can interfere with compasses, causing needles to swing away from north when a magnet is placed near them.",
+     "form": "interfere",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Some chemicals interfere with the way cells make proteins, which is why certain medicines can stop harmful bacteria from growing.",
+     "form": "interfere",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the meddling aunt interferes in every courtship in the village, and her matches rarely end happily.",
+     "form": "interferes",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the stranger warns the king not to interfere with the river spirit, but the king wants the bridge built by dawn.",
+     "form": "interfere",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that families sometimes interfere in the choices of adult children, and conflicts can arise when advice is mistaken for control.",
+     "form": "interfere",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that stress can interfere with sleep, which in turn makes it harder for people to concentrate during the day.",
+     "form": "interfere",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Telecom engineers said that nearby towers can interfere with each other's signals, and customers may notice dropped calls near the border of two coverage areas.",
+     "form": "interfere",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Officials warned that drones flying near airports could interfere with aircraft, and they announced strict fines for anyone who ignores the new rules.",
+     "form": "interfere",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 817,
     "zipf": 3.88,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "interferire (Medieval Latin)",
+     "meaning": "to strike between, to clash"
+    },
+    {
+     "part": "inter- (Latin)",
+     "meaning": "between"
+    },
+    {
+     "part": "ferire (Latin)",
+     "meaning": "to strike"
+    }
+   ],
+   "context": {
+    "text": "Loud construction work next door can ______ with her ability to study, so she moved her desk to the quietest room at the back of the house.",
+    "options": [
+     "interfere",
+     "agree",
+     "compete",
+     "travel"
+    ],
+    "answer": 0,
+    "why": "Noise that gets in the way of studying disrupts her concentration."
    }
   },
   {
@@ -88272,15 +88769,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to make stronger by adding support",
+     "synonyms": [
+      "strengthen",
+      "bolster",
+      "fortify"
+     ],
+     "antonyms": [
+      "weaken",
+      "undermine"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman engineers reinforced the walls of their forts with extra layers of stone and timber, so that the garrisons could hold out against longer sieges.",
+     "form": "reinforced",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During the Battle of Britain in 1940, fresh pilots and new aircraft reinforced the Royal Air Force as it struggled to keep enough trained pilots in the air.",
+     "form": "reinforced",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Engineers reinforce concrete with steel bars, since concrete resists crushing well but cracks easily when it is stretched or bent.",
+     "form": "reinforce",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Repeated practice reinforces the connections between brain cells, which is why a song or a poem becomes easier to recall each time it is rehearsed.",
+     "form": "reinforces",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the commander reinforces the gate with every cart in the village, and the invaders pause at the sight of the towering barricade.",
+     "form": "reinforces",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the stranded sailors reinforce their timber shelter with salvaged planks before the hurricane strikes the island.",
+     "form": "reinforce",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that shared rituals reinforce group identity, as people repeat the same songs and gestures and feel more closely tied to one another.",
+     "form": "reinforce",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Teachers find that praise reinforces good habits, especially when it describes exactly what the student did well instead of offering a general compliment.",
+     "form": "reinforces",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The city will reinforce the old bridge with steel beams before the summer, and traffic will be limited to one lane while workers finish.",
+     "form": "reinforce",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "News reports that repeat the same claim can reinforce public belief in it, even when the claim has not been checked or has been proven false.",
+     "form": "reinforce",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 824,
     "zipf": 3.68,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "re- (Latin)",
+     "meaning": "again"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "into"
+    },
+    {
+     "part": "fortis (Latin)",
+     "meaning": "strong"
+    }
+   ],
+   "context": {
+    "text": "Before the hurricane arrived, the owners nailed extra boards across the windows to ______ them, hoping the glass would hold against the strong wind.",
+    "options": [
+     "decorate",
+     "reinforce",
+     "measure",
+     "replace"
+    ],
+    "answer": 1,
+    "why": "Adding extra boards to help the windows resist the wind means making them stronger."
    }
   },
   {
@@ -88293,15 +88890,116 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "exactly the same in every detail",
+     "synonyms": [
+      "alike",
+      "matching",
+      "indistinguishable"
+     ],
+     "antonyms": [
+      "different",
+      "distinct",
+      "dissimilar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The two Roman copies of the lost Greek statue were identical in design, and only a tiny crack on one marble shoulder allowed experts to tell them apart.",
+     "form": "identical",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In August 1914, the soldiers of each French regiment wore identical uniforms and marched in tight columns, which made them easy targets for machine guns.",
+     "form": "identical",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Identical twins develop from a single fertilized egg that splits in two, so each twin begins with nearly the same genes.",
+     "form": "Identical",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Atoms of one element have an identical atomic number, even though differing numbers of neutrons make some of them heavier isotopes.",
+     "form": "identical",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the two sisters are identical in face and voice, and the detective cannot tell which one stood by the window that night.",
+     "form": "identical",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, every house on the long street is identical, and the sleepwalking boy knocks on the wrong door each night.",
+     "form": "identical",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists observe that no two communities are truly identical, even when they share a language and history, because each develops its own local habits.",
+     "form": "identical",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers in education find that students given identical tests under different conditions can perform very differently, depending on noise, sleep, and stress.",
+     "form": "identical",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Police said the two stolen cars were identical in color and model, which made it hard for witnesses to describe exactly what they saw.",
+     "form": "identical",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The company recalled thousands of identical phones after several of them overheated, and it asked owners to stop charging them immediately.",
+     "form": "identical",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 1,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 830,
     "zipf": 4.21,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "idem (Latin)",
+     "meaning": "the same"
+    },
+    {
+     "part": "identitas (Medieval Latin)",
+     "meaning": "sameness"
+    },
+    {
+     "part": "-al (Latin)",
+     "meaning": "relating to"
+    }
+   ],
+   "context": {
+    "text": "From across the gallery the two paintings looked ______, and the museum's experts needed a microscope to find the tiny brushstroke that showed which was the forgery.",
+    "options": [
+     "unfinished",
+     "valuable",
+     "identical",
+     "faded"
+    ],
+    "answer": 2,
+    "why": "Paintings that need a microscope to tell apart look exactly the same."
    }
   },
   {
@@ -88314,15 +89012,116 @@
    "pos": [
     "adv"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adv",
+     "def": "in a clear and certain way, or to an extreme degree",
+     "synonyms": [
+      "definitely",
+      "absolutely",
+      "certainly"
+     ],
+     "antonyms": [
+      "doubtfully",
+      "uncertainly",
+      "mildly"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After a long investigation, scholars positively identified the manuscript as a work of the twelfth century by comparing its ink and handwriting with documents of known age.",
+     "form": "positively",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Winston Churchill's wartime speeches in 1940 had a positively electrifying effect on British listeners, who gathered around radios to hear him.",
+     "form": "positively",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Scientists positively confirmed water ice on the Moon in 2009 after analyzing debris kicked up when a spacecraft struck a crater.",
+     "form": "positively",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The botanist positively identified the plant by its leaf, whose rare shape appears in no other species in the region.",
+     "form": "positively",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the detective is positively convinced of the butler's guilt after discovering the missing watch inside his coat.",
+     "form": "positively",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the rain fell relentlessly for forty days, leaving the village positively submerged beneath a brown and silent lake.",
+     "form": "positively",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that crowds at national celebrations can feel positively electric, as strangers sing, embrace, and share food like old friends.",
+     "form": "positively",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Surveys show that many customers were positively thrilled by the quick service, and they said they would recommend the store to their neighbors.",
+     "form": "positively",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The mayor was positively furious at the decision, according to aides, and she demanded an explanation from the board before the end of the week.",
+     "form": "positively",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The forensic team positively identified the suspect from his fingerprints, and prosecutors said the evidence left no room for reasonable doubt.",
+     "form": "positively",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 836,
     "zipf": 3.89,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "positivus (Latin)",
+     "meaning": "settled, certain"
+    },
+    {
+     "part": "ponere (Latin)",
+     "meaning": "to place, to set"
+    },
+    {
+     "part": "-ly (Old English)",
+     "meaning": "in a manner"
+    }
+   ],
+   "context": {
+    "text": "The old woman was ______ delighted by the surprise party, laughing, hugging every guest, and insisting that she had never been so happy.",
+    "options": [
+     "barely",
+     "rarely",
+     "nearly",
+     "positively"
+    ],
+    "answer": 3,
+    "why": "Laughing and hugging everyone shows she was extremely delighted."
    }
   },
   {
@@ -88335,15 +89134,114 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "achieving or producing a great deal",
+     "synonyms": [
+      "fruitful",
+      "prolific",
+      "fertile"
+     ],
+     "antonyms": [
+      "unproductive"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Nile valley was among the most productive farmlands of the ancient world, since yearly floods left behind rich soil for growing wheat and barley.",
+     "form": "productive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Thomas Edison's laboratory at Menlo Park was highly productive, giving the world the practical electric light and dozens of other patented devices.",
+     "form": "productive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Healthy forests are productive ecosystems, absorbing sunlight and carbon dioxide while supporting thousands of species of insects, birds, and mammals.",
+     "form": "productive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A productive chemical reaction yields large amounts of the desired substance, which saves time and money in factories that make medicines.",
+     "form": "productive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the writer has a productive winter, filling three notebooks with poems before the first thaw and the return of the visitors.",
+     "form": "productive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the exiled scholar spends a productive decade translating ancient manuscripts in the quiet monastery library.",
+     "form": "productive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists describe a community as productive when its members work together to create useful goods, services, or shared resources.",
+     "form": "productive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Workplace researchers find that short breaks can make employees more productive, as brief rest helps people return to a task with fresh attention.",
+     "form": "productive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Diplomats described the meeting as productive, saying that both sides had agreed on a timetable and would exchange draft proposals next week.",
+     "form": "productive",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The new fertilizer made the region's farms far more productive, and the harvest was larger than any the villages had seen in years.",
+     "form": "productive",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 1,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 890,
     "zipf": 4.22,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "productivus (Late Latin)",
+     "meaning": "fit for producing"
+    },
+    {
+     "part": "producere (Latin)",
+     "meaning": "to bring forth"
+    },
+    {
+     "part": "-ive (Latin)",
+     "meaning": "tending to"
+    }
+   ],
+   "context": {
+    "text": "After a ______ morning in which she answered every email and finished the report, the manager treated her team to an early lunch.",
+    "options": [
+     "productive",
+     "sleepy",
+     "confusing",
+     "careless"
+    ],
+    "answer": 0,
+    "why": "Answering every email and finishing the report shows she achieved a great deal."
    }
   },
   {
@@ -88356,15 +89254,120 @@
    "pos": [
     "adv"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adv",
+     "def": "one at a time and separately from others",
+     "synonyms": [
+      "separately",
+      "singly",
+      "independently"
+     ],
+     "antonyms": [
+      "collectively",
+      "jointly",
+      "together"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman soldiers were paid individually by the army, and each man received his own wages instead of sharing a payment with his unit.",
+     "form": "individually",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In ancient Athens, citizens voted individually in the Assembly, usually by a show of hands, while jurors used ballots in court.",
+     "form": "individually",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Researchers tested the seedlings individually, measuring each plant's height every week and recording how its growth responded to light.",
+     "form": "individually",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Sea turtles hatch together but travel to the ocean individually, since each hatchling follows its own path across the sand toward the surf.",
+     "form": "individually",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the headmaster calls the boys individually into his study, and each emerges quiet and pale after a few minutes inside.",
+     "form": "individually",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the king questions his advisers individually, hoping that none will be able to copy the answers of the others.",
+     "form": "individually",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that people who act individually may behave very differently from the same people in a crowd, where the group's mood can sweep them along.",
+     "form": "individually",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Education researchers find that students who are praised individually often gain confidence, while those praised only as a class may not feel noticed.",
+     "form": "individually",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The tour company said guests would be greeted individually at the airport, with a driver holding a sign that shows each traveler's name.",
+     "form": "individually",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Each juror was questioned individually by the lawyers, who wanted to learn whether anyone had formed an opinion about the case in advance.",
+     "form": "individually",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 965,
     "zipf": 3.9,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "individuus (Latin)",
+     "meaning": "indivisible, single"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "dividere (Latin)",
+     "meaning": "to divide"
+    },
+    {
+     "part": "-ly (Old English)",
+     "meaning": "in a manner"
+    }
+   ],
+   "context": {
+    "text": "The teacher met with the students ______ in the hallway, giving each of them a private chance to talk about the grade before the class resumed.",
+    "options": [
+     "hurriedly",
+     "noisily",
+     "individually",
+     "publicly"
+    ],
+    "answer": 2,
+    "why": "Giving each student a private chance to talk means meeting them one at a time."
    }
   },
   {
