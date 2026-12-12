@@ -1,0 +1,1076 @@
+[
+  {
+    "id": "composure",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "calm self-control, especially under pressure",
+        "synonyms": [
+          "calmness",
+          "poise",
+          "self-possession"
+        ],
+        "antonyms": [
+          "panic",
+          "agitation"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Abraham Lincoln kept his composure during the darkest months of the Civil War, speaking in a steady voice even when news from the front was terrible.",
+        "form": "composure",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Winston Churchill projected steady composure during the Blitz, touring bombed London neighborhoods to reassure residents after heavy air raids.",
+        "form": "composure",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Pilots train to keep their composure during emergencies, since panic can distort judgment and slow the response to a failing engine.",
+        "form": "composure",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Experiments show that people who practice slow breathing recover their composure faster after a shock, as the heart rate and blood pressure return to normal.",
+        "form": "composure",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the young widow keeps her composure as the creditors list her husband's debts, though her fingers whiten around her handkerchief.",
+        "form": "composure",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the play, the ambassador keeps icy composure even as the rival envoy tears up the treaty in front of the whole court.",
+        "form": "composure",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that people expect public officials to show composure in a crisis, and leaders who stay calm often win greater trust from the public.",
+        "form": "composure",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that athletes with strong composure recover from repeated failures in competition, since they can set aside a missed shot and focus on the next one.",
+        "form": "composure",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The surgeon kept her composure when the lights flickered during the operation, and she calmly asked the nurses to switch to the backup generator.",
+        "form": "composure",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The president lost his composure at the press conference, snapping at a reporter, and the clip spread quickly across the internet.",
+        "form": "composure",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "compositus (Latin)",
+        "meaning": "put together, arranged"
+      },
+      {
+        "part": "componere (Latin)",
+        "meaning": "to put together, to settle"
+      },
+      {
+        "part": "ponere (Latin)",
+        "meaning": "to place, to set"
+      }
+    ],
+    "context": {
+      "text": "Though the plane shook violently, the captain spoke to the passengers with perfect ______, and his steady voice helped everyone stay calm until landing.",
+      "options": [
+        "composure",
+        "hesitation",
+        "arrogance",
+        "confusion"
+      ],
+      "answer": 0,
+      "why": "A steady voice during a violent shaking shows calm self-control under pressure."
+    }
+  },
+  {
+    "id": "caricature",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to portray in a grossly exaggerated and often mocking way",
+        "synonyms": [
+          "mock",
+          "lampoon",
+          "parody"
+        ],
+        "antonyms": [
+          "flatter",
+          "idealize"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "English artists in the 1700s caricatured politicians in printed cartoons, drawing swollen heads and tiny bodies that made the powerful seem ridiculous.",
+        "form": "caricatured",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "French newspapers caricatured Napoleon III in the 1850s and 1860s, and the government fined or closed papers that mocked the emperor too openly.",
+        "form": "caricatured",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Evolutionary biologists warn that critics caricature the theory when they claim it says humans evolved directly from modern apes rather than from shared ancestors.",
+        "form": "caricature",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Some science writers caricature the ancient belief in four humors, ignoring that physicians of the time tried honestly to explain disease by careful reasoning.",
+        "form": "caricature",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the satirist caricatures the vain duke as a peacock, giving him a feathered hat, a strutting walk, and a high, shrill laugh.",
+        "form": "caricatures",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the puppet master caricatures the greedy mayor with a huge nose and a belly like a barrel, and the audience howls with laughter.",
+        "form": "caricatures",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that comedians sometimes caricature social groups, and critics argue that exaggerated portrayals can harden stereotypes instead of challenging them.",
+        "form": "caricature",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Historians of political cartoons find that caricature shaped public images of leaders, since a single exaggerated feature, such as a large nose, could stay in memory for decades.",
+        "form": "caricature",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Cartoonists caricatured the long-winded senator during the debate, drawing him as a grandfather clock whose hands had stopped while he spoke.",
+        "form": "caricatured",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Critics said the film caricatured small-town life, showing every resident as either a gossip or a fool, and local viewers protested.",
+        "form": "caricatured",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "caricare (Italian)",
+        "meaning": "to load, to exaggerate"
+      },
+      {
+        "part": "caricatura (Italian)",
+        "meaning": "an exaggerated portrait"
+      },
+      {
+        "part": "carricare (Late Latin)",
+        "meaning": "to load a cart"
+      }
+    ],
+    "context": {
+      "text": "Cartoonists often ______ politicians, enlarging their ears and shrinking their chins until the faces look more like jokes than portraits.",
+      "options": [
+        "photograph",
+        "caricature",
+        "imitate",
+        "flatter"
+      ],
+      "answer": 1,
+      "why": "Enlarging ears and shrinking chins is a grossly exaggerated, mocking portrayal."
+    }
+  },
+  {
+    "id": "indulgence",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "giving in to desires, or kindly leniency toward another's wishes",
+        "synonyms": [
+          "leniency",
+          "self-gratification",
+          "tolerance"
+        ],
+        "antonyms": [
+          "restraint",
+          "strictness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Medieval moralists warned that indulgence in food and drink weakened the soul, and monasteries set strict fasting rules to teach restraint.",
+        "form": "indulgence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Roman emperors such as Nero were known for extravagant indulgence, and historians describe feasts at which guests were offered more food than they could eat.",
+        "form": "indulgence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Doctors warn that frequent indulgence in rich, fatty food can raise cholesterol, since the body must handle large amounts of fat again and again.",
+        "form": "indulgence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Neuroscientists find that indulgence in favorite foods activates the brain's reward system, which helps explain why people crave more of them.",
+        "form": "indulgence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the aunt's indulgence of her nephew spoils him completely, and he grows up expecting every wish to be granted at once.",
+        "form": "indulgence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old king's indulgence toward his youngest daughter lets her roam the palace gardens freely while her sisters study.",
+        "form": "indulgence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that societies often view the occasional indulgence, such as a festival meal, as acceptable, yet they criticize constant excess as a sign of weak character.",
+        "form": "indulgence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that parents' indulgence can undermine children's self-control, since children who always receive what they want may struggle to wait.",
+        "form": "indulgence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The mayor said the new sugar tax aims to curb daily indulgence in sweet drinks rather than to penalize basic grocery purchases.",
+        "form": "indulgence",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Many shoppers treat a holiday sale as a chance for guilt-free indulgence, buying gifts for themselves along with those for their families.",
+        "form": "indulgence",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "indulgentia (Latin)",
+        "meaning": "kindness, leniency"
+      },
+      {
+        "part": "indulgere (Latin)",
+        "meaning": "to be kind, to give way"
+      }
+    ],
+    "context": {
+      "text": "The grandmother's ______ toward the children was famous, for she never refused them a second dessert or an extra hour before bedtime.",
+      "options": [
+        "disapproval",
+        "strictness",
+        "indulgence",
+        "suspicion"
+      ],
+      "answer": 2,
+      "why": "Never refusing the children shows kindly leniency toward their wishes."
+    }
+  },
+  {
+    "id": "agitation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a state of anxious, troubled restlessness",
+        "synonyms": [
+          "unrest",
+          "turmoil",
+          "disquiet"
+        ],
+        "antonyms": [
+          "calm",
+          "tranquility"
+        ]
+      },
+      {
+        "pos": "noun",
+        "def": "the vigorous stirring or shaking of something",
+        "synonyms": [
+          "stirring",
+          "churning",
+          "shaking"
+        ],
+        "antonyms": [
+          "stillness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "News of the Sicilian disaster in 413 BCE caused agitation in Athens, where citizens feared that allied cities might revolt after the destruction of the fleet.",
+        "form": "agitation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Rising prices and long hours caused agitation among workers in 1905, and strikes soon spread across the Russian Empire, forcing the tsar to promise a parliament.",
+        "form": "agitation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Chemists often speed up reactions with constant agitation of the liquid, since stirring brings reacting particles into contact more often.",
+        "form": "agitation",
+        "sense": 1,
+        "field": "Science"
+      },
+      {
+        "text": "In the washing machine, agitation of the clothes in water helps lift dirt from the fabric, a process scientists study to design better detergents.",
+        "form": "agitation",
+        "sense": 1,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine's agitation grows as the clock strikes nine, for her brother has not yet returned from the dark forest.",
+        "form": "agitation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old fisherman cannot hide his agitation when the stranger asks about the cave, and he fumbles with his nets.",
+        "form": "agitation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that periods of rapid change often bring public agitation, as people worry about jobs, housing, and the loss of familiar customs.",
+        "form": "agitation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that agitation can disrupt sleep, since an anxious mind may replay worries long after the body is tired.",
+        "form": "agitation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Nurses reported agitation among patients during the power cut, and they moved the frightened people to a quiet room until the lights returned.",
+        "form": "agitation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The brewery uses machines for gentle agitation of the mixture, which blends the ingredients evenly without damaging the delicate yeast.",
+        "form": "agitation",
+        "sense": 1,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "agitatio (Latin)",
+        "meaning": "a shaking, a driving"
+      },
+      {
+        "part": "agitare (Latin)",
+        "meaning": "to drive, to set in motion"
+      },
+      {
+        "part": "agere (Latin)",
+        "meaning": "to drive, to do"
+      }
+    ],
+    "context": {
+      "text": "The doctor noticed the patient's ______ at once, for he could not sit still, kept glancing at the door, and twisted his hat in his hands.",
+      "options": [
+        "gratitude",
+        "confidence",
+        "amusement",
+        "agitation"
+      ],
+      "answer": 3,
+      "why": "Being unable to sit still and twisting a hat show anxious restlessness."
+    }
+  },
+  {
+    "id": "adoration",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "deep love and admiration",
+        "synonyms": [
+          "devotion",
+          "reverence",
+          "worship"
+        ],
+        "antonyms": [
+          "contempt",
+          "loathing"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Medieval pilgrims traveled to Santiago de Compostela in adoration of the apostle James, walking for weeks along roads that led to his shrine.",
+        "form": "adoration",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Teenage fans showed such adoration for pop singers in the 1960s that crowds followed performers through airports and hotels and screamed outside their hotel windows.",
+        "form": "adoration",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Animal behaviorists observe that young primates cling to attentive mothers, a devotion that people sometimes compare with human adoration.",
+        "form": "adoration",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Neuroscientists find that looking at a loved one's face activates reward areas of the brain, which may help explain the feelings of adoration people describe.",
+        "form": "adoration",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the young poet's adoration of the actress is so complete that he sends her a poem every morning without hope of a reply.",
+        "form": "adoration",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the little prince looks at his rose with quiet adoration, forgetting for a moment that she is only a single flower.",
+        "form": "adoration",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that celebrities often receive adoration from strangers, a one-sided bond that scholars call a parasocial relationship.",
+        "form": "adoration",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that children show open adoration for older siblings, copying their words and games and following them from room to room.",
+        "form": "adoration",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "After a decade of service, the village nurse received the quiet adoration of her patients, who wrote to her for years after she retired.",
+        "form": "adoration",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Fans wrote letters of adoration to the author, saying her novels had carried them through illness and loss.",
+        "form": "adoration",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "adoratio (Latin)",
+        "meaning": "worship, reverence"
+      },
+      {
+        "part": "adorare (Latin)",
+        "meaning": "to worship, to pray to"
+      },
+      {
+        "part": "orare (Latin)",
+        "meaning": "to speak, to pray"
+      }
+    ],
+    "context": {
+      "text": "The young soldier looked at the general with silent ______, memorizing every word of the speech and hoping that someday he might serve him.",
+      "options": [
+        "adoration",
+        "suspicion",
+        "boredom",
+        "envy"
+      ],
+      "answer": 0,
+      "why": "Memorizing every word and hoping to serve shows deep admiration and devotion."
+    }
+  },
+  {
+    "id": "provocation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "an action or remark meant to make someone angry or to react",
+        "synonyms": [
+          "incitement",
+          "taunt",
+          "instigation"
+        ],
+        "antonyms": [
+          "conciliation",
+          "reassurance"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman historians said the attack on Rome's ambassadors was a provocation, and the Senate used it to justify a war that its leaders had already decided to fight.",
+        "form": "provocation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The assassination of Archduke Franz Ferdinand in 1914 was seen in Vienna as a deadly provocation, and the Austrian government answered with an ultimatum to Serbia.",
+        "form": "provocation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Biologists note that a rival's intrusion into a nesting territory acts as a provocation, and the owner often answers with loud threat displays.",
+        "form": "provocation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Ethologists found that a male stickleback attacks a red-bellied dummy, because the red color acts as a provocation that triggers defense of its territory.",
+        "form": "provocation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the duelist ignores the first provocation, a sneer across the room, but the second insult, spoken aloud, leaves him no choice.",
+        "form": "provocation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the stranger's provocation is clear when he steps on the knight's cloak and smiles, daring the old man to fight.",
+        "form": "provocation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that small provocations, such as mocking a group's customs, can spark large conflicts when tension between communities is already high.",
+        "form": "provocations",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that people respond more calmly to provocation when they pause to name their anger, rather than answering in the heat of the moment.",
+        "form": "provocation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Officials called the military exercise a provocation, arguing that its organizers had deliberately staged it near the border to intimidate the neighboring country.",
+        "form": "provocation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Referees warned the team that any further provocation of the crowd would lead to a penalty, after players gestured toward the stands during play.",
+        "form": "provocation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "provocatio (Latin)",
+        "meaning": "a calling forth, a challenge"
+      },
+      {
+        "part": "provocare (Latin)",
+        "meaning": "to call forth, to challenge"
+      },
+      {
+        "part": "vocare (Latin)",
+        "meaning": "to call"
+      }
+    ],
+    "context": {
+      "text": "The soldier refused to answer the ______, though the crowd jeered at him and threw stones, because he knew the insults were meant to start a fight.",
+      "options": [
+        "apology",
+        "provocation",
+        "distraction",
+        "request"
+      ],
+      "answer": 1,
+      "why": "Insults meant to start a fight are an action intended to make someone react in anger."
+    }
+  },
+  {
+    "id": "repentance",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "deep regret for wrongdoing and a wish to change",
+        "synonyms": [
+          "remorse",
+          "contrition",
+          "penitence"
+        ],
+        "antonyms": [
+          "defiance",
+          "impenitence"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Early Christian writers urged repentance, and some communities required public acts of sorrow from members who had committed serious offenses.",
+        "form": "repentance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "King Ashoka, after the bloody conquest of Kalinga around 261 BCE, is said to have felt deep repentance, and he turned toward peace and the teachings of the Buddha.",
+        "form": "repentance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Neuroscientists studying moral emotions find that feelings of repentance activate brain regions linked to empathy and social decision-making.",
+        "form": "repentance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Researchers studying guilt note that repentance often leads people to repair the harm they caused, for example by returning stolen goods or offering an apology.",
+        "form": "repentance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the miser's repentance comes too late, and he sits alone in his cold house, wishing he had shared his gold when it could have helped.",
+        "form": "repentance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the thief's repentance is complete when he returns the jewels to the widow and kneels before her, begging forgiveness.",
+        "form": "repentance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that many communities have rituals for repentance, such as public apologies, which help people rejoin the group after breaking its rules.",
+        "form": "repentance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that genuine repentance involves more than words, since it usually includes a clear plan to change one's behavior and make amends.",
+        "form": "repentance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The former executive expressed repentance in court, telling the judge that he deeply regretted misleading investors and would repay what he could.",
+        "form": "repentance",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The politician's tearful apology struck many viewers as insincere, and critics said real repentance would require resignation and public service.",
+        "form": "repentance",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "repentance (Old French)",
+        "meaning": "regret, sorrow for sin"
+      },
+      {
+        "part": "repentir (Old French)",
+        "meaning": "to feel regret"
+      },
+      {
+        "part": "paenitere (Latin)",
+        "meaning": "to cause regret"
+      }
+    ],
+    "context": {
+      "text": "The captain's tears and his promise to repay the stolen funds convinced the court that his ______ was sincere and not merely an attempt to avoid prison.",
+      "options": [
+        "resentment",
+        "rebellion",
+        "repentance",
+        "confusion"
+      ],
+      "answer": 2,
+      "why": "Tears and a promise to repay show deep regret and a wish to change."
+    }
+  },
+  {
+    "id": "refinement",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "elegance and good taste in manners, style, or speech",
+        "synonyms": [
+          "elegance",
+          "polish",
+          "sophistication"
+        ],
+        "antonyms": [
+          "crudeness",
+          "vulgarity"
+        ]
+      },
+      {
+        "pos": "noun",
+        "def": "the improvement of something through small changes",
+        "synonyms": [
+          "improvement",
+          "enhancement",
+          "fine-tuning"
+        ],
+        "antonyms": [
+          "deterioration"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The court of Heian Japan prized refinement, and nobles judged one another by the beauty of their handwriting, poetry, and choice of robes.",
+        "form": "refinement",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Eighteenth-century French salons were admired for their refinement, where conversation was expected to be witty, graceful, and free of vulgarity.",
+        "form": "refinement",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Engineers made small refinements to the Wright brothers' design after each test flight, adjusting the wings and the propeller until the aircraft flew reliably.",
+        "form": "refinements",
+        "sense": 1,
+        "field": "Science"
+      },
+      {
+        "text": "Medical scientists continue the refinement of vaccines, making careful changes that improve their safety and effectiveness for different age groups.",
+        "form": "refinement",
+        "sense": 1,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the stranger's refinement impresses the village, for he speaks softly, bows gracefully, and eats with delicate care.",
+        "form": "refinement",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old tutor teaches the shepherd's son refinement, correcting his speech and showing him how to bow to a duchess.",
+        "form": "refinement",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that markers of refinement, such as table manners and a certain accent, can signal social class and affect how people are judged.",
+        "form": "refinement",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Developmental psychologists find that early refinement in speech often reflects a child's home environment and frequent reading with adults.",
+        "form": "refinement",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Software developers released further refinements to the app after users reported errors, adding small fixes that make the program more reliable and easier to use.",
+        "form": "refinements",
+        "sense": 1,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The hotel is known for its quiet refinement, with polished wood, soft lighting, and staff who speak gently and never raise their voices.",
+        "form": "refinement",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "raffiner (French)",
+        "meaning": "to make finer, to purify"
+      },
+      {
+        "part": "re- (Latin)",
+        "meaning": "again, thoroughly"
+      },
+      {
+        "part": "finis (Latin)",
+        "meaning": "end, limit, fine quality"
+      },
+      {
+        "part": "-ment (Latin)",
+        "meaning": "result of"
+      }
+    ],
+    "context": {
+      "text": "The tea room was known for its ______, with linen tablecloths, a string quartet, and waiters who bowed slightly as they set down each cup.",
+      "options": [
+        "simplicity",
+        "speed",
+        "thrift",
+        "refinement"
+      ],
+      "answer": 3,
+      "why": "Linen cloths, music, and graceful waiters show elegance and good taste."
+    }
+  },
+  {
+    "id": "obscurity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the state of being unknown or hard to understand",
+        "synonyms": [
+          "anonymity",
+          "vagueness",
+          "unfamiliarity"
+        ],
+        "antonyms": [
+          "fame",
+          "clarity"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Many Roman poets lived in obscurity during their lifetimes, and some of their works survived only because a few monks copied them centuries later.",
+        "form": "obscurity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Gregor Mendel's pea experiments of the 1860s languished in obscurity until researchers rediscovered them around 1900 and recognized their importance for genetics.",
+        "form": "obscurity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Many deep-sea species lived in obscurity until submarines and cameras reached the dark water, revealing creatures that glow and drift far below.",
+        "form": "obscurity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "The galaxy remained in obscurity for decades because its faint light was overlooked in early photographic surveys of the night sky.",
+        "form": "obscurity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the young clerk dreams of escaping obscurity, hoping that his first poem will bring him recognition in the capital.",
+        "form": "obscurity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old hermit lives in obscurity in the mountains, and no one in the village remembers that he was once a famous general.",
+        "form": "obscurity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that obscurity can be a form of protection, as people who live quietly may avoid the scrutiny that comes with public attention.",
+        "form": "obscurity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers on fame find that many artists who died in obscurity were celebrated only decades later, when tastes changed and critics rediscovered their work.",
+        "form": "obscurity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "After years of obscurity, the small-town band rose to fame when a video of their song went viral, and they were invited to appear on national television.",
+        "form": "obscurity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Critics complained about the obscurity of the contract's language, saying that ordinary customers could not understand the terms they were agreeing to.",
+        "form": "obscurity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "obscuritas (Latin)",
+        "meaning": "darkness, indistinctness"
+      },
+      {
+        "part": "obscurus (Latin)",
+        "meaning": "dark, covered"
+      },
+      {
+        "part": "scu- (Proto-Indo-European)",
+        "meaning": "to cover"
+      }
+    ],
+    "context": {
+      "text": "After spending decades in ______, the painter was suddenly celebrated by critics, and collectors rushed to buy canvases that no one had wanted before.",
+      "options": [
+        "obscurity",
+        "luxury",
+        "anger",
+        "debt"
+      ],
+      "answer": 0,
+      "why": "Being suddenly celebrated after decades implies she had been unknown."
+    }
+  },
+  {
+    "id": "sensibility",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the ability to appreciate and respond to subtle feelings or beauty",
+        "synonyms": [
+          "sensitivity",
+          "taste",
+          "awareness"
+        ],
+        "antonyms": [
+          "insensitivity",
+          "indifference"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Greek tragedians shaped the sensibility of Athenian audiences, teaching citizens to feel pity and fear while watching the suffering of kings and heroes on stage.",
+        "form": "sensibility",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Romantic poets of the early 1800s expressed a new sensibility, valuing intense emotion and wild nature over the order praised by earlier writers.",
+        "form": "sensibility",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "A naturalist's sensibility lets her appreciate the quiet beauty of a meadow at dawn, where color, scent, and birdsong blend into a single mood.",
+        "form": "sensibility",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Cognitive scientists study how musical sensibility develops, finding that even young children respond emotionally to mood in melody and can tell gentle songs from tense ones.",
+        "form": "sensibility",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine's refined sensibility makes her wince at the crude jokes of the dinner guests, and she quietly leaves the room.",
+        "form": "sensibility",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the young cellist's delicate sensibility moves listeners to tears, as every phrase carries the quiet grief of her homeland.",
+        "form": "sensibility",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that popular culture shapes a generation's sensibility, as shared films and songs teach people what to find funny, sad, or beautiful.",
+        "form": "sensibility",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Anthropologists find that each culture has its own sensibility about humor, so a joke that delights one audience may puzzle or offend another.",
+        "form": "sensibility",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The museum's new director, known for her artistic sensibility, plans to arrange the paintings by mood rather than by date.",
+        "form": "sensibility",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The museum's sculpture garden appeals to a modern sensibility, blending raw steel forms with native grasses and open sky.",
+        "form": "sensibility",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "sensibilité (French)",
+        "meaning": "capacity to feel"
+      },
+      {
+        "part": "sensibilis (Late Latin)",
+        "meaning": "capable of feeling"
+      },
+      {
+        "part": "sentire (Latin)",
+        "meaning": "to feel, to perceive"
+      }
+    ],
+    "context": {
+      "text": "The poet's delicate ______ allowed her to notice shades of feeling in a single glance, and her short verses captured moods that others overlooked.",
+      "options": [
+        "ambition",
+        "memory",
+        "sensibility",
+        "wealth"
+      ],
+      "answer": 2,
+      "why": "Noticing shades of feeling in a glance shows the ability to respond to subtle emotions."
+    }
+  }
+]
