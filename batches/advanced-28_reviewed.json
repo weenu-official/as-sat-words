@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "incapacity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "lack of the ability or power to do something",
+        "synonyms": [
+          "inability",
+          "powerlessness",
+          "incapability"
+        ],
+        "antonyms": [
+          "capacity",
+          "competence"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians note that King Charles VI of France suffered periods of mental illness, and the incapacity of the king allowed rival dukes to fight for control.",
+        "form": "incapacity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After the stroke of 1919, President Woodrow Wilson's incapacity was hidden from the public for months, and his wife and aides managed access to him.",
+        "form": "incapacity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Neuroscientists study how damage to the frontal lobes can cause incapacity in planning, leaving patients unable to sequence the steps of a simple task.",
+        "form": "incapacity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Physiologists measure the incapacity of the lungs to transfer oxygen after severe smoke inhalation, when swollen tissue blocks the exchange of gases.",
+        "form": "incapacity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the old banker's incapacity to say no to his children bankrupts the family, since each request is granted before it is fully spoken.",
+        "form": "incapacity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the king's incapacity to sleep is blamed on a curse, and he wanders the castle corridors each night with a candle.",
+        "form": "incapacity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that long-term incapacity from illness can strain a household, as unpaid relatives take on the work of care and lose income.",
+        "form": "incapacity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Legal scholars explain that mental incapacity may make a contract voidable when a person lacks the ability to understand its essential terms.",
+        "form": "incapacity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Disability advocates criticized the benefits rule, saying that it defined incapacity too narrowly and left many people who could not work without support.",
+        "form": "incapacity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The company announced the temporary incapacity of its chief executive after surgery, and the board named an interim leader for several months.",
+        "form": "incapacity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "incapacitas (Late Latin)",
+        "meaning": "unfitness, inability"
+      },
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "capax (Latin)",
+        "meaning": "able to hold, capable"
+      }
+    ],
+    "context": {
+      "text": "The board voted to appoint a deputy because of the director's ______, since illness prevented him from making decisions or attending meetings.",
+      "options": [
+        "incapacity",
+        "ambition",
+        "promotion",
+        "generosity"
+      ],
+      "answer": 0,
+      "why": "Illness preventing decisions shows a lack of ability to act."
+    }
+  },
+  {
+    "id": "prerogative",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "an exclusive right or privilege belonging to a person or group",
+        "synonyms": [
+          "privilege",
+          "right",
+          "entitlement"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "English monarchs claimed the royal prerogative to make war and peace, a power that Parliament challenged in the seventeenth century.",
+        "form": "prerogative",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During the Civil War, Abraham Lincoln used presidential prerogative in suspending habeas corpus, a step that critics said belonged to Congress.",
+        "form": "prerogative",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Neuroscientists note that abstract reasoning is largely the prerogative of the prefrontal cortex, which coordinates complex planning and impulse control.",
+        "form": "prerogative",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Under animal research regulations, the designated veterinarian retains the prerogative to halt an experiment that causes unexpected suffering among laboratory animals.",
+        "form": "prerogative",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the duke treats the first dance as his prerogative, and no young man dares to ask the lady until the duke has chosen.",
+        "form": "prerogative",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the queen reminds the council that mercy is the prerogative of the crown and that she alone will decide the prisoner's fate.",
+        "form": "prerogative",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that seniority gives some workers the prerogative of choosing shifts, a privilege that younger staff sometimes resent.",
+        "form": "prerogative",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Political scientists examine executive prerogative as discretionary authority exercised by leaders within constitutional, legal, or customary limits.",
+        "form": "prerogative",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The prime minister said that calling a snap election was her prerogative, rejecting opposition demands to wait until the autumn session.",
+        "form": "prerogative",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The editor defended her prerogative to cut the article, saying that final decisions about length and tone rested with her alone.",
+        "form": "prerogative",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "praerogativa (Latin)",
+        "meaning": "a privilege, a first vote"
+      },
+      {
+        "part": "prae- (Latin)",
+        "meaning": "before"
+      },
+      {
+        "part": "rogare (Latin)",
+        "meaning": "to ask, to propose"
+      }
+    ],
+    "context": {
+      "text": "The manager told the staff that hiring decisions were her ______, so the committee could offer advice but could not overrule her choice.",
+      "options": [
+        "mistake",
+        "burden",
+        "prerogative",
+        "suggestion"
+      ],
+      "answer": 2,
+      "why": "A decision belonging exclusively to her is her prerogative."
+    }
+  },
+  {
+    "id": "condemnation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "strong public disapproval, or an official sentence of punishment",
+        "synonyms": [
+          "censure",
+          "denunciation",
+          "disapproval"
+        ],
+        "antonyms": [
+          "praise",
+          "approval"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The condemnation of Socrates in 399 BCE by an Athenian jury led to his death, for he refused to flee and drank the poison hemlock.",
+        "form": "condemnation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The condemnation of Galileo by the Roman Inquisition in 1633 forced him to recant his support for a Sun-centered universe and live under house arrest.",
+        "form": "condemnation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physicists issued a strong condemnation of the fabricated data, warning that fraudulent claims undermine public trust in peer-reviewed research.",
+        "form": "condemnation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Public health researchers observed that widespread condemnation of smoking, together with higher taxes, helped cut the number of smokers over decades.",
+        "form": "condemnation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the villagers' condemnation of the young widow is swift, and she walks to church under a storm of whispers and cold stares.",
+        "form": "condemnation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the wizard's condemnation of the thief is read aloud in the square, and the crowd falls silent as the sentence is heard.",
+        "form": "condemnation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that public condemnation can enforce norms, since people avoid behavior that may bring shame in front of their neighbors.",
+        "form": "condemnation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Scholars of ethics say that condemnation of a wrong is not enough, because moral outrage must be joined with action to change a situation.",
+        "form": "condemnation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "World leaders issued a joint condemnation of the attack, calling it a violation of international law and promising to support the victims.",
+        "form": "condemnation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The newspaper's editorial voiced condemnation of the council's plan, calling it wasteful and warning that residents would pay for it for decades.",
+        "form": "condemnation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "condemnatio (Latin)",
+        "meaning": "a sentence of guilt"
+      },
+      {
+        "part": "condemnare (Latin)",
+        "meaning": "to find guilty, to sentence"
+      },
+      {
+        "part": "damnare (Latin)",
+        "meaning": "to doom, to condemn"
+      }
+    ],
+    "context": {
+      "text": "The leaders' joint ______ of the violence was clear, for they called it unacceptable and demanded that the attackers be brought to justice.",
+      "options": [
+        "reward",
+        "permission",
+        "condemnation",
+        "invitation"
+      ],
+      "answer": 2,
+      "why": "Calling violence unacceptable shows strong public disapproval."
+    }
+  },
+  {
+    "id": "fidelity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "faithfulness to a person, cause, or duty, or accuracy of reproduction",
+        "synonyms": [
+          "loyalty",
+          "allegiance",
+          "accuracy"
+        ],
+        "antonyms": [
+          "betrayal",
+          "inaccuracy"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Knights of medieval Europe swore fidelity to their lords, promising loyalty and service in return for protection and land.",
+        "form": "fidelity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The fidelity of the soldiers to Napoleon during the Hundred Days of 1815 stunned the king, for entire regiments joined the emperor he had sent them to arrest.",
+        "form": "fidelity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Audio engineers prize fidelity, meaning how closely a recording reproduces the original sound, and good sound systems are built to reduce noise and distortion.",
+        "form": "fidelity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Geneticists note that the fidelity of DNA copying is very high, since proofreading enzymes correct most errors during cell division.",
+        "form": "fidelity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the housekeeper's fidelity to the family lasts through bankruptcy, and she stays on for years without being paid.",
+        "form": "fidelity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the play, the chronicler's fidelity to the truth puts him at odds with the ruler, who demands a flattering version of the war.",
+        "form": "fidelity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that fidelity to one's group can clash with honesty, as members may hide a friend's wrongdoing out of loyalty.",
+        "form": "fidelity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Anthropologists study how oral historians maintain fidelity to ancestral stories, passing down genealogies across centuries with minimal alteration.",
+        "form": "fidelity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The company praised the fidelity of its staff during the crisis, since employees stayed at their posts when rivals tried to hire them away.",
+        "form": "fidelity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Cybersecurity officials stressed the fidelity of digital voting backups, confirming that paper ballots matched electronic tallies across every district.",
+        "form": "fidelity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "fidelitas (Latin)",
+        "meaning": "faithfulness"
+      },
+      {
+        "part": "fidelis (Latin)",
+        "meaning": "faithful, trustworthy"
+      },
+      {
+        "part": "fides (Latin)",
+        "meaning": "faith, trust"
+      }
+    ],
+    "context": {
+      "text": "The old servant's ______ to the family was beyond question, for he stayed with them through poverty and illness without ever thinking of leaving.",
+      "options": [
+        "fidelity",
+        "curiosity",
+        "suspicion",
+        "anger"
+      ],
+      "answer": 0,
+      "why": "Staying through hardship shows faithfulness."
+    }
+  },
+  {
+    "id": "cynicism",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a distrustful belief that people act only from selfish motives",
+        "synonyms": [
+          "distrust",
+          "mistrust",
+          "suspicion"
+        ],
+        "antonyms": [
+          "idealism",
+          "optimism"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians note that deep cynicism marked Roman politics in the late Republic, as citizens assumed that every senator sought only personal wealth and power.",
+        "form": "cynicism",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Historians note that cynicism toward government grew in the United States after Watergate in 1974, when many citizens lost faith in their leaders.",
+        "form": "cynicism",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Health psychologists have linked chronic cynicism to poorer cardiovascular outcomes, although the reasons for this relationship are still under study.",
+        "form": "cynicism",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Behavioral researchers measure cynicism by testing whether participants consistently credit generous actions to hidden personal interests rather than real concern.",
+        "form": "cynicism",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the editor's cynicism hides an old wound, for he once believed in the cause that had cost his brother his life.",
+        "form": "cynicism",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the novel, the detective's cynicism deepens with every bribe he uncovers, until he doubts that an honest official exists anywhere in the city.",
+        "form": "cynicism",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that cynicism about politics can lower voter turnout, as people who believe that all candidates are corrupt may stay home.",
+        "form": "cynicism",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers on workplaces find that cynicism spreads when managers break promises, because workers learn to expect that words will not match actions.",
+        "form": "cynicism",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Pollsters reported rising cynicism among young voters, many of whom said that no party would address the cost of housing or tuition.",
+        "form": "cynicism",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Critics accused the studio of cynicism in releasing yet another sequel, saying that it cared only about profits and not about telling a story.",
+        "form": "cynicism",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "kynikos (Greek)",
+        "meaning": "dog-like, a follower of Diogenes"
+      },
+      {
+        "part": "kyon, kynos (Greek)",
+        "meaning": "dog"
+      },
+      {
+        "part": "-ismos (Greek suffix)",
+        "meaning": "practice, doctrine"
+      }
+    ],
+    "context": {
+      "text": "His ______ showed when he laughed at the charity drive and said that every donor was only seeking attention and praise.",
+      "options": [
+        "optimism",
+        "cynicism",
+        "humility",
+        "gratitude"
+      ],
+      "answer": 1,
+      "why": "Believing donors act only from selfish motives shows cynicism."
+    }
+  },
+  {
+    "id": "inaction",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "failure to take action when action is called for",
+        "synonyms": [
+          "passivity",
+          "inertia",
+          "idleness"
+        ],
+        "antonyms": [
+          "action",
+          "intervention"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians blame the inaction of British officials during the Irish famine, since slow relief and continued food exports worsened the suffering.",
+        "form": "inaction",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The inaction of the League of Nations in the 1930s encouraged aggression, as Japan, Italy, and Germany saw that their violations went unpunished.",
+        "form": "inaction",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Climatologists warn that prolonged inaction on methane emissions will speed Arctic warming and thaw permafrost across northern latitudes.",
+        "form": "inaction",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Ecologists argue that inaction on climate change will cost more than early steps, since damage to coasts, crops, and cities increases with each decade.",
+        "form": "inaction",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the general's inaction on the eve of battle puzzles his officers, who find him staring at a map and refusing to give orders.",
+        "form": "inaction",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the villagers' inaction as the river rises is blamed on fear, since no one wishes to be the first to leave.",
+        "form": "inaction",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the bystander effect can lead to inaction, since people in a crowd assume that someone else will help.",
+        "form": "inaction",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that fear of failure can lead to inaction, as people postpone choices until it is too late to make any.",
+        "form": "inaction",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Activists criticized the government's inaction on housing, saying that rents had soared while promised reforms remained stuck in committee.",
+        "form": "inaction",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Fans criticized the club's inaction in the transfer window, since the team failed to sign a single player despite an injury crisis.",
+        "form": "inaction",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "actio (Latin)",
+        "meaning": "a doing, an act"
+      },
+      {
+        "part": "agere (Latin)",
+        "meaning": "to do, to drive"
+      }
+    ],
+    "context": {
+      "text": "Critics blamed the city's ______ for the worsening crisis, noting that officials had received warnings for months but had not taken any steps.",
+      "options": [
+        "haste",
+        "generosity",
+        "cleverness",
+        "inaction"
+      ],
+      "answer": 3,
+      "why": "Receiving warnings but taking no steps is failure to act."
+    }
+  },
+  {
+    "id": "depravity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "extreme moral corruption or wickedness",
+        "synonyms": [
+          "corruption",
+          "wickedness",
+          "vice"
+        ],
+        "antonyms": [
+          "virtue",
+          "integrity"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Ancient accounts portrayed Nero's depravity through allegations of political murders and persecution, although historians question the reliability of some accusations.",
+        "form": "depravity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Nuremberg trials of 1945 and 1946 revealed the depravity of Nazi leaders, whose documents showed a cold, systematic plan of murder.",
+        "form": "depravity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Toxicologists exposed the depravity of the factory owners, who secretly dumped poisonous waste into the town's drinking water for years.",
+        "form": "depravity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Medical ethicists reviewing historical experiments have condemned the depravity of researchers who deliberately exposed uninformed participants to serious and preventable harm.",
+        "form": "depravity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the narrator's depravity grows with each chapter, until he can no longer pretend that his crimes are anything but cruel.",
+        "form": "depravity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the sorcerer's depravity is shown by his delight in the suffering of villagers, who pay him in fear and silence.",
+        "form": "depravity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that societies often use the word depravity to label behavior that offends their norms, though definitions change from age to age.",
+        "form": "depravity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Philosophers debate whether human depravity is innate or learned, with some arguing that cruelty grows from circumstances rather than from nature.",
+        "form": "depravity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Prosecutors described the depravity of the fraud, saying that the defendants had sold fake medicine to desperate patients and spent the profits on luxuries.",
+        "form": "depravity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Editorials condemned the depravity of the attack on the village, which targeted a school and caused deaths among children and teachers.",
+        "form": "depravity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "depravatio (Latin)",
+        "meaning": "a distortion, corruption"
+      },
+      {
+        "part": "depravare (Latin)",
+        "meaning": "to distort, to corrupt"
+      },
+      {
+        "part": "pravus (Latin)",
+        "meaning": "crooked, bad"
+      }
+    ],
+    "context": {
+      "text": "The judge spoke of the ______ of the crime, in which the defendants had cruelly cheated elderly people and shown no remorse.",
+      "options": [
+        "humor",
+        "depravity",
+        "simplicity",
+        "brevity"
+      ],
+      "answer": 1,
+      "why": "Cruel cheating without remorse shows extreme moral corruption."
+    }
+  },
+  {
+    "id": "importation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the act of bringing goods into a country from abroad",
+        "synonyms": [
+          "importing",
+          "shipment"
+        ],
+        "antonyms": [
+          "exportation"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The Navigation Acts restricted the importation of goods through rules about ship ownership, cargo origins, and trade routes across the English empire.",
+        "form": "importation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In the early 1800s, Britain banned the importation of enslaved Africans into its colonies, and the United States did so in 1808.",
+        "form": "importation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Botanists note that the importation of exotic plants can bring pests, since insects and fungi may travel hidden in soil, seeds, or stems.",
+        "form": "importation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Agricultural scientists warn that the importation of infected plant material can introduce destructive pathogens into regions where local crops lack resistance.",
+        "form": "importation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the merchant grows rich from the importation of silk and spices, and his warehouses on the quay hold crates from three continents.",
+        "form": "importation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the royal decree forbids the importation of foreign silver, yet smugglers still slip chests ashore beneath the cliffs at midnight.",
+        "form": "importation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the importation of foreign foods has changed eating habits, as cities offer cuisines that were rare a generation ago.",
+        "form": "importation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists find that tariffs can reduce the importation of cheap goods, though they may also raise prices for consumers and invite retaliation.",
+        "form": "importation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Customs officers banned the importation of the product after tests found harmful chemicals in samples that had arrived from overseas.",
+        "form": "importation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The government eased rules on the importation of medicines, hoping that lower prices would help patients who struggled with local costs.",
+        "form": "importation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "importatio (Medieval Latin)",
+        "meaning": "a bringing in"
+      },
+      {
+        "part": "portare (Latin)",
+        "meaning": "to carry"
+      },
+      {
+        "part": "in- + portare (Latin)",
+        "meaning": "in + to carry"
+      }
+    ],
+    "context": {
+      "text": "The new law restricted the ______ of cheap steel, since officials believed that foreign producers were selling below cost and harming local mills.",
+      "options": [
+        "inspection",
+        "creation",
+        "celebration",
+        "importation"
+      ],
+      "answer": 3,
+      "why": "Restricting steel coming from foreign producers concerns bringing goods into the country."
+    }
+  },
+  {
+    "id": "banishment",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the punishment of being sent away from one's country or community",
+        "synonyms": [
+          "exile",
+          "expulsion",
+          "deportation"
+        ],
+        "antonyms": [
+          "return",
+          "repatriation"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The banishment of Ovid by Emperor Augustus in 8 CE sent the poet to the Black Sea, where he wrote sad letters to friends in Rome.",
+        "form": "banishment",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Napoleon's banishment to Elba in 1814 did not last, for he escaped within a year and returned to France to rally his supporters.",
+        "form": "banishment",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Behavioral biologists use banishment metaphorically to describe persistent exclusion from animal groups, distinguishing it from ordinary migration or voluntary dispersal.",
+        "form": "banishment",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Archaeologists studying ancient Greek ostracism note that banishment for ten years was decided by public vote, and thousands of inscribed pottery votes survive.",
+        "form": "banishment",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the count's banishment to the mountains is a living death, for he is cut off from his estate, his friends, and his name.",
+        "form": "banishment",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the princess accepts banishment from the kingdom and walks into the forest with only a cloak and her father's ring.",
+        "form": "banishment",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that banishment can take a social form, as when a community refuses to speak to a member who has broken its code.",
+        "form": "banishment",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Legal scholars say that banishment as a punishment raises questions of justice, since expelling a person may merely send a problem to another place.",
+        "form": "banishment",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Human rights groups protested the banishment of the activists, who had been forced to leave the country after criticizing the regime.",
+        "form": "banishment",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Diplomats condemned the junta's banishment of opposition lawmakers, who were stripped of citizenship and forced to flee into neighboring countries.",
+        "form": "banishment",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "banir (Old French)",
+        "meaning": "to proclaim, to outlaw"
+      },
+      {
+        "part": "bannjan (Germanic)",
+        "meaning": "to command, to proclaim"
+      },
+      {
+        "part": "-ment (Latin suffix)",
+        "meaning": "result or means"
+      }
+    ],
+    "context": {
+      "text": "The king's order of ______ forced the rebel leader to leave the country at once, and he was warned that he would be arrested if he returned.",
+      "options": [
+        "banishment",
+        "promotion",
+        "pardon",
+        "coronation"
+      ],
+      "answer": 0,
+      "why": "Being forced to leave the country as punishment is banishment."
+    }
+  },
+  {
+    "id": "allure",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a powerful attractiveness that draws people in",
+        "synonyms": [
+          "charm",
+          "appeal",
+          "enticement"
+        ],
+        "antonyms": [
+          "repulsion",
+          "repugnance"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The allure of gold drew thousands to California in 1849, as stories of easy fortunes led farmers, clerks, and sailors to leave home.",
+        "form": "allure",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Historians describe the allure of the Silk Road, whose caravans carried luxuries from distant lands and filled the imaginations of European merchants.",
+        "form": "allure",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Biologists note the allure of flowers to pollinators, whose bright colors and sweet scents guide bees and butterflies toward nectar.",
+        "form": "allure",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Marine biologists study the allure of bioluminescent signals, which draw deep-sea predators toward light-producing prey in the dark water.",
+        "form": "allure",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the stranger's allure is hard to explain, for he says little, yet everyone in the village finds a reason to be near him.",
+        "form": "allure",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the Odyssey, the Sirens' allure threatens passing sailors, so Odysseus has himself bound to the mast while his crew blocks their ears.",
+        "form": "allure",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the allure of city life draws young people from rural areas, who expect better jobs, wider friendships, and entertainment.",
+        "form": "allure",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that the allure of the new can lead people to abandon sound choices, as a fresh offer often seems better than it is.",
+        "form": "allure",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists warned that the allure of unregulated cryptocurrency apps has drawn thousands of retail investors into risky speculative schemes.",
+        "form": "allure",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Marketers spoke of the allure of the new phone, whose sleek design and rumored features had long lines forming outside stores before dawn.",
+        "form": "allure",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "alurer (Old French)",
+        "meaning": "to attract, to lure"
+      },
+      {
+        "part": "a- (Old French)",
+        "meaning": "to, toward"
+      },
+      {
+        "part": "loirre (Old French)",
+        "meaning": "a lure, bait"
+      }
+    ],
+    "context": {
+      "text": "Many young people left their villages for the city, drawn by its ______, with bright lights, new jobs, and the promise of a different life.",
+      "options": [
+        "danger",
+        "silence",
+        "allure",
+        "poverty"
+      ],
+      "answer": 2,
+      "why": "Bright lights and promised opportunities describe a powerful attractiveness."
+    }
+  }
+]
