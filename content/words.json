@@ -129402,15 +129402,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "feeling overwhelming joy and excitement",
+     "synonyms": [
+      "elated",
+      "overjoyed",
+      "rapturous"
+     ],
+     "antonyms": [
+      "miserable",
+      "despondent"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "When news of the armistice reached Paris on November 11, 1918, ecstatic crowds filled the streets, singing and embracing strangers after four years of war.",
+     "form": "ecstatic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ecstatic spectators welcomed Spyridon Louis into the stadium after he won the marathon at the first modern Olympic Games in 1896.",
+     "form": "Ecstatic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Psychologists find that ecstatic moods can alter judgment, since people in a state of euphoria often take risks they would avoid when calm.",
+     "form": "ecstatic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Neuroscientists note that an ecstatic reaction to music can release dopamine, the brain chemical linked to pleasure and reward.",
+     "form": "ecstatic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the ecstatic bride dances through the village at dawn, and even the stern old priest cannot help smiling at her happiness.",
+     "form": "ecstatic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the ecstatic prince leaps from his horse when he sees the lost kingdom's towers rising from the mist.",
+     "form": "ecstatic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that ecstatic celebrations after a national victory can unite strangers, since shared joy lowers the barriers between social groups.",
+     "form": "ecstatic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists study ecstatic celebrations in which communal singing and dancing express intense happiness after successful harvests or important religious festivals.",
+     "form": "ecstatic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The ecstatic fans stormed the field when the home team won the championship, and the police needed hours to clear the stadium.",
+     "form": "ecstatic",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The young author was ecstatic when her first novel reached the bestseller list, and she celebrated with her family at a small restaurant.",
+     "form": "ecstatic",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 521,
     "zipf": 3.37,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ekstatikos (Greek)",
+     "meaning": "unsettled, standing outside oneself"
+    },
+    {
+     "part": "ek- (Greek)",
+     "meaning": "out"
+    },
+    {
+     "part": "histanai (Greek)",
+     "meaning": "to place, to stand"
+    }
+   ],
+   "context": {
+    "text": "When she opened the letter and saw that she had won the scholarship, she was ______, laughing and jumping around the kitchen with tears of joy.",
+    "options": [
+     "ecstatic",
+     "apprehensive",
+     "nostalgic",
+     "bewildered"
+    ],
+    "answer": 0,
+    "why": "Laughing, jumping, and crying with joy show overwhelming happiness."
    }
   },
   {
@@ -129423,15 +129523,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "able to inject poison through a bite or sting",
+     "synonyms": [
+      "toxic",
+      "deadly",
+      "lethal"
+     ],
+     "antonyms": [
+      "harmless",
+      "nontoxic"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Cleopatra is said to have died from the bite of a venomous snake, though historians still debate exactly how she took her own life.",
+     "form": "venomous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Egyptian healers carved spells against venomous scorpions and snakes on stone slabs such as the Metternich Stela, and patients drank water poured over the writing.",
+     "form": "venomous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Zoologists note that the box jellyfish is among the most venomous creatures in the sea, with stings that can stop a human heart within minutes.",
+     "form": "venomous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists explain that a venomous snake injects toxins through specialized fangs, whereas a poisonous animal harms only when touched or eaten.",
+     "form": "venomous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine fears the venomous spider in the cellar, and she holds her breath each time she must fetch a jar of preserves.",
+     "form": "venomous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the venomous serpent coils around the sleeping prince's boot, and only the quick thinking of the servant saves his life.",
+     "form": "venomous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that fear of venomous animals shapes how communities build homes, with many families in snake-prone regions raising their beds off the ground.",
+     "form": "venomous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Public health researchers note that venomous snakebites remain a serious problem in rural parts of Asia and Africa, where antivenom is often hard to obtain.",
+     "form": "venomous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Hikers in the region were warned about venomous snakes after two people were bitten near the trail, and the park distributed leaflets with first-aid advice.",
+     "form": "venomous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Marine biologists warned divers about venomous lionfish spreading through the Caribbean, where the invasive fish threaten native reef species.",
+     "form": "venomous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 539,
     "zipf": 3.08,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "venenum (Latin)",
+     "meaning": "poison"
+    },
+    {
+     "part": "-osus (Latin suffix)",
+     "meaning": "full of"
+    }
+   ],
+   "context": {
+    "text": "The hiker froze when she saw the coiled ______ snake beside the path, because a single bite could send a person to the hospital within hours.",
+    "options": [
+     "elusive",
+     "venomous",
+     "sluggish",
+     "spotted"
+    ],
+    "answer": 1,
+    "why": "Only a snake that injects poison makes a single bite so dangerous."
    }
   },
   {
@@ -129444,15 +129640,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "extremely useful or precious, beyond ordinary worth",
+     "synonyms": [
+      "indispensable",
+      "priceless",
+      "vital"
+     ],
+     "antonyms": [
+      "worthless",
+      "useless"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Rosetta Stone proved invaluable to scholars, since its three scripts allowed Jean-François Champollion to decode Egyptian hieroglyphs in the 1820s.",
+     "form": "invaluable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Native guides such as Sacagawea proved invaluable to the Lewis and Clark expedition, helping the explorers find food, cross rivers, and meet peaceful neighbors.",
+     "form": "invaluable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers say that old photographic plates are invaluable, since they preserve records of stars over more than a century and reveal slow changes in brightness.",
+     "form": "invaluable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Medical researchers find that long-term health records are invaluable, since they let scientists follow thousands of patients over decades to find patterns in disease.",
+     "form": "invaluable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the old housekeeper proves invaluable to the family, quietly managing the accounts, the servants, and the secrets of the great house.",
+     "form": "invaluable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the weathered map is invaluable to the travelers, since it marks the only safe path through the marshes.",
+     "form": "invaluable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that strong local friendships are invaluable in times of crisis, since neighbors often provide food, shelter, and comfort before official help arrives.",
+     "form": "invaluable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Educators say that a good mentor can be invaluable to a new teacher, offering advice on classroom problems that no textbook explains.",
+     "form": "invaluable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Rescue workers called the volunteers invaluable during the flood, noting that they filled sandbags and delivered supplies when official crews were stretched thin.",
+     "form": "invaluable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Diplomats said the translator's cultural insight was invaluable during the trade talks, helping both delegations avoid misunderstandings.",
+     "form": "invaluable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 551,
     "zipf": 3.54,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not, beyond"
+    },
+    {
+     "part": "valere (Latin)",
+     "meaning": "to be strong, to be worth"
+    },
+    {
+     "part": "-abilis (Latin)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "The old farmer's knowledge of the river was ______ to the rescue team, who could not have found the stranded boat without his guidance.",
+    "options": [
+     "unfamiliar",
+     "limited",
+     "invaluable",
+     "temporary"
+    ],
+    "answer": 2,
+    "why": "The team could not have succeeded without his guidance, so it was extremely useful."
    }
   },
   {
@@ -129465,15 +129761,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "too extreme or strange to picture or believe",
+     "synonyms": [
+      "inconceivable",
+      "unthinkable",
+      "beyond conception"
+     ],
+     "antonyms": [
+      "imaginable",
+      "conceivable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The suffering of soldiers at Verdun in 1916 was almost unimaginable, as months of shelling turned the battlefield into a field of mud and craters.",
+     "form": "unimaginable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "For people in the fourteenth century, the scale of the Black Death was unimaginable, since it killed roughly a third of the population of Europe.",
+     "form": "unimaginable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers point out that the distances between galaxies are almost unimaginable, since light takes millions of years to cross the gaps between them.",
+     "form": "unimaginable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Physicists explain that the heat inside a star is unimaginable by everyday standards, reaching millions of degrees at the core.",
+     "form": "unimaginable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the narrator discovers that her trusted brother has committed an unimaginable betrayal that destroys their family's reputation forever.",
+     "form": "unimaginable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the explorers find unimaginable riches in the hidden cave, from golden statues to chests of jewels that glitter in the torchlight.",
+     "form": "unimaginable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that survivors of disasters often struggle to describe their losses, since the scale of the damage seems unimaginable to those who were not there.",
+     "form": "unimaginable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that people struggle to grasp unimaginable quantities, such as a billion dollars, and tend to treat very large numbers as roughly equal.",
+     "form": "unimaginable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Aid workers described the scenes after the earthquake as unimaginable, with whole neighborhoods reduced to rubble in less than a minute.",
+     "form": "unimaginable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Experts say that the amount of data produced each day is unimaginable, and companies are racing to find ways to store and sort it.",
+     "form": "unimaginable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 553,
     "zipf": 3.15,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "imaginari (Latin)",
+     "meaning": "to picture to oneself"
+    },
+    {
+     "part": "-abilis (Latin)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "The size of the ancient forest was ______ to the visitors, who walked for days without seeing a road, a house, or even a clearing.",
+    "options": [
+     "accessible",
+     "tolerable",
+     "documented",
+     "unimaginable"
+    ],
+    "answer": 3,
+    "why": "Walking for days without seeing a clearing shows a size too vast to picture."
    }
   },
   {
@@ -129486,15 +129882,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to copy the behavior, speech, or style of another",
+     "synonyms": [
+      "mimic",
+      "emulate",
+      "copy"
+     ],
+     "antonyms": [
+      "originate",
+      "invent"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman sculptors often tried to imitate Greek masterpieces, and many surviving copies of famous Greek statues were actually made in Roman workshops.",
+     "form": "imitate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval monks imitated the lives of early Christian saints, adopting simple clothing and vows of poverty in the hope of following their example.",
+     "form": "imitated",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The viceroy butterfly imitates the monarch's distinctive wing pattern, a resemblance that helps warn predators away from both species.",
+     "form": "imitates",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Roboticists try to imitate the way a gecko walks up walls, studying its feet to design new adhesives and climbing machines.",
+     "form": "imitate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the young heroine imitates her aunt's graceful walk in front of the mirror, hoping to appear as elegant as the ladies at the ball.",
+     "form": "imitates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the clever parrot imitates the captain's voice and orders the crew to lower the sails, sending the ship into confusion.",
+     "form": "imitates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Psychologists find that toddlers learn language by imitating the sounds and gestures of adults, even before they understand what the words mean.",
+     "form": "imitating",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists note that teenagers often imitate the clothing and slang of their peers, since fitting in can matter more than standing out.",
+     "form": "imitate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Many young musicians imitate the guitar style of their favorite stars, copying each note before they begin to develop their own sound.",
+     "form": "imitate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The company was accused of imitating a rival's design, and a court ordered it to stop selling the product until a decision was made.",
+     "form": "imitating",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 557,
     "zipf": 3.29,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "imitari (Latin)",
+     "meaning": "to copy, to portray"
+    },
+    {
+     "part": "imago (Latin)",
+     "meaning": "likeness, image"
+    }
+   ],
+   "context": {
+    "text": "The young chef tried to ______ his teacher's careful movements, watching every cut of the knife and copying the way she folded the dough.",
+    "options": [
+     "imitate",
+     "simplify",
+     "alter",
+     "outpace"
+    ],
+    "answer": 0,
+    "why": "Watching and copying the teacher's movements means following her example."
    }
   },
   {
@@ -129507,15 +129999,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to remove harmful substances, or to cleanse of moral or spiritual taint",
+     "synonyms": [
+      "cleanse",
+      "filter",
+      "refine"
+     ],
+     "antonyms": [
+      "contaminate",
+      "pollute"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman engineers used settling tanks to purify water by letting suspended sediment sink before the water entered the city's supply pipes.",
+     "form": "purify",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval metalworkers learned to purify silver by heating it with lead in a process called cupellation, which removed other metals from the ore.",
+     "form": "purify",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Chemists purify a substance by distillation, heating a liquid until it turns to vapor and then cooling the vapor to collect a cleaner product.",
+     "form": "purify",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Environmental scientists explain that wetlands purify water naturally, since plants and soil trap pollutants before the water reaches rivers and lakes.",
+     "form": "purify",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the pilgrims bathe in the sacred spring in order to purify their bodies and spirits before they enter the temple.",
+     "form": "purify",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old healer burns bundles of herbs in the sickroom, hoping that the smoke will purify the air and drive away the fever.",
+     "form": "purify",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Anthropologists note that many cultures use rituals of washing or fasting to purify a person after a death, marking the return to everyday life.",
+     "form": "purify",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Public health experts say that boiling can purify water that may carry disease-causing microorganisms, though it does not remove chemical pollutants.",
+     "form": "purify",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Engineers at the plant said that new filters would purify the city's water supply, removing lead and other metals before the water reaches homes.",
+     "form": "purify",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Recycling plants are investing in furnaces that purify scrap aluminum, removing coatings and other metals so that the material can be reused.",
+     "form": "purify",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 569,
     "zipf": 3.06,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "purificare (Latin)",
+     "meaning": "to make pure"
+    },
+    {
+     "part": "purus (Latin)",
+     "meaning": "clean, pure"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to make"
+    }
+   ],
+   "context": {
+    "text": "The campers boiled the stream water and passed it through a cloth in order to ______ it before drinking, since cattle grazed upstream.",
+    "options": [
+     "store",
+     "purify",
+     "transport",
+     "ration"
+    ],
+    "answer": 1,
+    "why": "Boiling and filtering removes harmful substances before the water is drunk."
    }
   },
   {
@@ -129528,15 +130120,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "marked by numerous high peaks and steep ridges",
+     "synonyms": [
+      "rugged",
+      "alpine",
+      "craggy"
+     ],
+     "antonyms": [
+      "flat",
+      "level"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Inca built roads and rope bridges across the mountainous spine of western South America, linking an empire that stretched for thousands of kilometers.",
+     "form": "mountainous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Hannibal's army crossed the mountainous passes of the Alps in 218 BCE, losing many men and animals to cold, hunger, and falling rocks.",
+     "form": "mountainous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Geologists explain that mountainous regions often lie along the edges of tectonic plates, where the collision of rock slowly lifts the crust upward.",
+     "form": "mountainous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Meteorologists note that mountainous areas often get heavy rain on one side and little on the other, since rising air cools and drops its moisture on the windward slope.",
+     "form": "mountainous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine travels through mountainous country on a mule, and every turn of the narrow path reveals a deeper valley below.",
+     "form": "mountainous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the hermit lives in a mountainous region so remote that no traveler has found his hut in thirty winters.",
+     "form": "mountainous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that families in mountainous villages often rely on seasonal herding, since steep slopes make large-scale farming difficult.",
+     "form": "mountainous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists note that mountainous countries often face high costs for roads and railways, since tunnels and bridges are needed across steep ground.",
+     "form": "mountainous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Rescue teams searched the mountainous region for the missing hikers, but heavy snow and steep cliffs slowed their progress.",
+     "form": "mountainous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Officials in the mountainous region announced new tunnel projects to shorten travel times between isolated villages and the capital.",
+     "form": "mountainous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 648,
     "zipf": 3.38,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "montanus (Latin)",
+     "meaning": "of the mountains"
+    },
+    {
+     "part": "mons (Latin)",
+     "meaning": "mountain, hill"
+    },
+    {
+     "part": "-osus (Latin suffix)",
+     "meaning": "full of"
+    }
+   ],
+   "context": {
+    "text": "The train slowed as it climbed through ______ country, where steep ridges rose on both sides and the tracks twisted around sharp curves.",
+    "options": [
+     "arid",
+     "coastal",
+     "mountainous",
+     "barren"
+    ],
+    "answer": 2,
+    "why": "Steep ridges and twisting tracks describe land full of high peaks."
    }
   },
   {
@@ -129549,15 +130241,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "likely to vary or shift often",
+     "synonyms": [
+      "variable",
+      "unstable",
+      "fickle"
+     ],
+     "antonyms": [
+      "constant",
+      "steady"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Sailors in the age of sail feared the changeable weather of the North Atlantic, where calm mornings could turn to storms before the afternoon watch.",
+     "form": "changeable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Historians describe Henry VIII's moods as changeable, noting that favorites at his court could fall from grace within weeks.",
+     "form": "changeable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Meteorologists say that spring weather in the mid-latitudes is highly changeable, because warm and cold air masses often collide over the same region.",
+     "form": "changeable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists observe that the coloration of certain chameleons is remarkably changeable, shifting quickly during social encounters, especially in contests between rival males.",
+     "form": "changeable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine's changeable mood puzzles her suitors, who never know whether she will greet them with warmth or cold silence.",
+     "form": "changeable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the wizard's changeable temper makes the apprentices nervous, since a joke that amuses him one day may anger him the next.",
+     "form": "changeable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that public opinion can be changeable in times of crisis, shifting as new events and rumors reach the public.",
+     "form": "changeable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists note that teenagers often have changeable interests, trying many hobbies before they settle on the ones they truly enjoy.",
+     "form": "changeable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Farmers in the region said the changeable weather this summer made planting difficult, with warm days often followed by sudden frost.",
+     "form": "changeable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Analysts described the market as changeable, since prices swung up and down by several percent from one day to the next.",
+     "form": "changeable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 625,
     "zipf": 2.75,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "cambire (Late Latin)",
+     "meaning": "to exchange"
+    },
+    {
+     "part": "cambiare (Latin)",
+     "meaning": "to barter"
+    },
+    {
+     "part": "-able (Latin suffix)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "The weather that day was ______, with sunshine in the morning, hail by noon, and a rainbow over the hills before supper, so nobody planned a picnic.",
+    "options": [
+     "seasonal",
+     "humid",
+     "mild",
+     "changeable"
+    ],
+    "answer": 3,
+    "why": "Sunshine, hail, and a rainbow within one day show shifting conditions."
    }
   },
   {
@@ -129570,15 +130362,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to leave one's own country to live in another",
+     "synonyms": [
+      "move abroad",
+      "settle overseas",
+      "leave home"
+     ],
+     "antonyms": [
+      "remain",
+      "return"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After the potato famine of the 1840s, more than a million Irish people were driven to emigrate, most of them sailing for North America in crowded ships.",
+     "form": "emigrate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In the 1930s, many scientists and artists from Germany were forced to emigrate, and Albert Einstein settled in the United States.",
+     "form": "emigrate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Epidemiologists study how unfamiliar environments affect the long-term health of people who emigrate, comparing them with relatives who stayed behind.",
+     "form": "emigrate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Population geneticists note that when people emigrate, they carry gene variants from their homeland into a new population, shaping its health patterns for generations.",
+     "form": "emigrate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the young widow decides to emigrate with her two children, carrying only a trunk of clothes and a sealed letter.",
+     "form": "emigrate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the cobbler emigrates across the sea to a land he has only heard of in songs, hoping to start a new life.",
+     "form": "emigrates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that families who emigrate often keep strong ties to their home villages, sending money and returning for holidays.",
+     "form": "emigrate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists note that when highly trained workers emigrate, their home countries may lose valuable skills, though payments sent back can offset some of the cost.",
+     "form": "emigrate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The number of young doctors planning to emigrate has risen sharply, officials said, since hospitals abroad offer higher salaries and better working hours.",
+     "form": "emigrate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Several families have chosen to emigrate from the war-torn region, and aid agencies are helping them apply for visas in neighboring countries.",
+     "form": "emigrate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 611,
     "zipf": 2.89,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "emigrare (Latin)",
+     "meaning": "to move away"
+    },
+    {
+     "part": "e- (Latin)",
+     "meaning": "out"
+    },
+    {
+     "part": "migrare (Latin)",
+     "meaning": "to move, to wander"
+    }
+   ],
+   "context": {
+    "text": "Unable to find work at home, the young engineer decided to ______ to another country, where she hoped to build a new career and a new life.",
+    "options": [
+     "emigrate",
+     "retire",
+     "graduate",
+     "negotiate"
+    ],
+    "answer": 0,
+    "why": "Leaving home to live and work in another country is what the word names."
    }
   },
   {
@@ -129591,15 +130483,114 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to say aloud from memory, often before an audience",
+     "synonyms": [
+      "declaim",
+      "repeat",
+      "deliver"
+     ],
+     "antonyms": [
+      "improvise"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In ancient Greece, rhapsodes would recite the poems of Homer from memory at festivals, holding audiences for hours with tales of war and travel.",
+     "form": "recite",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After the American Revolution, schoolchildren were taught to recite the Declaration of Independence on holidays, and many learned passages by heart.",
+     "form": "recite",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Cognitive scientists find that people who recite a list aloud remember it better than those who only read it silently, since speaking adds a second memory cue.",
+     "form": "recite",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Neuroscientists explain that when people recite a rhyme, brain regions linked to rhythm and speech become active, which may be why songs are easier to remember.",
+     "form": "recite",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the shy boy rises in the crowded hall to recite a poem, and his voice grows steadier with each line.",
+     "form": "recite",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old bard recites the names of forgotten kings by the fire, and the children listen until their eyes close.",
+     "form": "recites",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Anthropologists note that in many oral cultures, elders recite long genealogical chants at gatherings, keeping the memory of ancestors alive without writing.",
+     "form": "recite",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Teachers find that asking students to recite key facts aloud can help in early grades, though it works best when paired with questions that require thought.",
+     "form": "recite",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "At the ceremony, the new citizens recited the oath together, and families filmed the moment on their phones.",
+     "form": "recited",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The young poet recited her work at the city festival, and a recording of the performance spread quickly across social media.",
+     "form": "recited",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 665,
     "zipf": 3.28,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "recitare (Latin)",
+     "meaning": "to read aloud"
+    },
+    {
+     "part": "re- (Latin)",
+     "meaning": "again"
+    },
+    {
+     "part": "citare (Latin)",
+     "meaning": "to summon, to call"
+    }
+   ],
+   "context": {
+    "text": "At the school assembly, each student had to ______ a short poem from memory, standing alone at the front of the crowded hall.",
+    "options": [
+     "compose",
+     "translate",
+     "recite",
+     "summarize"
+    ],
+    "answer": 2,
+    "why": "Saying a poem aloud from memory before an audience is the action described."
    }
   },
   {
