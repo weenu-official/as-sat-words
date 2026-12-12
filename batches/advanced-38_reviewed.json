@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "astonishment",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "overwhelming surprise that leaves a person almost speechless",
+        "synonyms": [
+          "shock",
+          "amazement",
+          "wonder"
+        ],
+        "antonyms": [
+          "indifference",
+          "unconcern"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "When Columbus's ships returned to Spain in 1493 carrying gold ornaments and unfamiliar plants, courtiers reacted with astonishment to the news of lands beyond the Atlantic.",
+        "form": "astonishment",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Londoners gazed in astonishment at the Crystal Palace in 1851, a vast structure of iron and glass that had been built in only a few months.",
+        "form": "astonishment",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physicists felt astonishment when experiments showed that light behaves both like a wave and like a stream of particles, a result that defied common sense.",
+        "form": "astonishment",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Marine biologists expressed astonishment at footage of a giant squid in its natural habitat, since the animal had rarely been observed alive in deep water.",
+        "form": "astonishment",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the clerk reads the lawyer's letter twice in silent astonishment, hardly believing that a stranger has left him an entire estate.",
+        "form": "astonishment",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the play, the detective pauses in astonishment when the witness produces a dated photograph that overturns the whole timeline.",
+        "form": "astonishment",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists study the astonishment people feel when long-standing customs disappear within a surprisingly short period.",
+        "form": "astonishment",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers who study facial expressions find that astonishment raises the eyebrows and opens the mouth, a pattern recognized by people in many cultures.",
+        "form": "astonishment",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Fans reacted with astonishment when the retired champion returned to the court at forty and won the tournament without losing a single set.",
+        "form": "astonishment",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Investors expressed astonishment at the company's overnight collapse, since its quarterly reports had shown steady profits only weeks earlier.",
+        "form": "astonishment",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "astonier (Old French)",
+        "meaning": "to stun"
+      },
+      {
+        "part": "extonare (Vulgar Latin)",
+        "meaning": "to thunder at, to stun"
+      },
+      {
+        "part": "-ment (Latin suffix)",
+        "meaning": "result or state"
+      }
+    ],
+    "context": {
+      "text": "The old man's face froze in ______ when his long-lost brother walked through the door, and for a full minute he could only stare without saying a word.",
+      "options": [
+        "astonishment",
+        "contempt",
+        "fatigue",
+        "suspicion"
+      ],
+      "answer": 0,
+      "why": "Staring speechlessly at an unexpected arrival shows overwhelming surprise."
+    }
+  },
+  {
+    "id": "ferocity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "fierce, violent force or savage intensity in behavior or action",
+        "synonyms": [
+          "savagery",
+          "fury",
+          "violence"
+        ],
+        "antonyms": [
+          "gentleness",
+          "mildness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians describe the ferocity of the fighting at Verdun in 1916, where artillery fire shattered the landscape and hundreds of thousands of soldiers died.",
+        "form": "ferocity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Mongol cavalry of the thirteenth century gained a reputation for ferocity, and many cities surrendered rather than face a long and bloody siege.",
+        "form": "ferocity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Zoologists note that the ferocity of a lioness defending her cubs can surprise even large predators, since she will attack with speed and total commitment.",
+        "form": "ferocity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Meteorologists measuring the hurricane's winds were astonished by its ferocity, as gusts tore roofs from buildings and hurled debris across the coast.",
+        "form": "ferocity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the ferocity of the storm at sea terrifies the crew, and waves the height of houses crash across the deck.",
+        "form": "ferocity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the ferocity in the wolf's eyes makes the shepherd boy drop his staff and run toward the village.",
+        "form": "ferocity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that the ferocity of political arguments online often exceeds that of face-to-face debate, since people feel freer to attack strangers.",
+        "form": "ferocity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers who study sports crowds report that ferocity in the stands can rise quickly when a rivalry match is close, though most fans never act on it.",
+        "form": "ferocity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Commentators praised the ferocity of the goalkeeper's defense in the final, as she blocked eleven shots in the second half.",
+        "form": "ferocity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Firefighters were overwhelmed by the ferocity of the wildfire, which jumped highways and burned thousands of acres in a single night.",
+        "form": "ferocity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "ferocitas (Latin)",
+        "meaning": "wildness, fierceness"
+      },
+      {
+        "part": "ferox, ferocis (Latin)",
+        "meaning": "wild, bold"
+      },
+      {
+        "part": "-itas (Latin suffix)",
+        "meaning": "state or quality"
+      }
+    ],
+    "context": {
+      "text": "The hikers retreated from the ridge when the sudden ______ of the hailstorm battered their tents and snapped the aluminum poles.",
+      "options": [
+        "patience",
+        "ferocity",
+        "curiosity",
+        "elegance"
+      ],
+      "answer": 1,
+      "why": "Crashing waves and tearing wind show violent, savage force."
+    }
+  },
+  {
+    "id": "nuisance",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a person, thing, or situation that causes annoyance or inconvenience",
+        "synonyms": [
+          "bother",
+          "pest",
+          "irritant"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "In medieval cities, townspeople complained that butchers dumping waste in the street were a public nuisance, and councils passed laws to move the slaughterhouses outside the walls.",
+        "form": "nuisance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During the construction of early railways in Britain, landowners often saw surveying teams as a trespassing nuisance and tried to keep them off their estates.",
+        "form": "nuisance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Entomologists say that fruit flies are mainly a nuisance in kitchens, though in orchards they can damage crops and cost farmers large sums of money.",
+        "form": "nuisance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Ecologists note that some invasive plants are more than a nuisance, since they crowd out native species and permanently change the habitat.",
+        "form": "nuisance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the lodger is a constant nuisance, playing the violin at dawn and borrowing the landlady's umbrella without asking.",
+        "form": "nuisance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the village children are a nuisance to the baker, stealing warm rolls from his windowsill every morning.",
+        "form": "nuisance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that neighbors often tolerate small nuisances for years, though a single quarrel over noise or parking can suddenly end a friendship.",
+        "form": "nuisances",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Lawyers explain that a private nuisance occurs when one person's activity unreasonably interferes with a neighbor's use of land, such as by causing smoke or constant noise.",
+        "form": "nuisance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "City officials said the street vendors were a nuisance to drivers, though shoppers argued that the stalls brought life to the neighborhood.",
+        "form": "nuisance",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Consumers call repeated robocalls during dinner a daily nuisance, and regulators now require carriers to block suspected spam numbers.",
+        "form": "nuisance",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "nuisance (Old French)",
+        "meaning": "harm, injury"
+      },
+      {
+        "part": "nuire (Old French)",
+        "meaning": "to harm"
+      },
+      {
+        "part": "nocere (Latin)",
+        "meaning": "to harm"
+      }
+    ],
+    "context": {
+      "text": "The neighbor's barking dog was more than a minor ______: it woke the whole street each night, and several families had started complaining to the landlord.",
+      "options": [
+        "rumor",
+        "secret",
+        "nuisance",
+        "mystery"
+      ],
+      "answer": 2,
+      "why": "A dog that wakes the street causes ongoing annoyance and inconvenience."
+    }
+  },
+  {
+    "id": "devastation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "severe and widespread destruction or damage",
+        "synonyms": [
+          "ruin",
+          "havoc",
+          "destruction"
+        ],
+        "antonyms": [
+          "restoration",
+          "reconstruction"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The devastation of Hiroshima in August 1945 shocked the world, as a single bomb destroyed much of the city and killed tens of thousands of people.",
+        "form": "devastation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After the Thirty Years' War ended in 1648, parts of central Europe faced devastation so complete that whole villages had vanished from the map.",
+        "form": "devastation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Geologists studying the 2004 Indian Ocean earthquake explained that the devastation was caused mainly by the tsunami, which flooded coastlines thousands of miles away.",
+        "form": "devastation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Ecologists measured the devastation of the forest after the fire, finding that nearly all trees in the area had been destroyed and the soil was baked hard.",
+        "form": "devastation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the traveler surveys the devastation left by the siege, finding that only the church tower still stands above the rubble.",
+        "form": "devastation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old woman weeps at the devastation of her garden after the flood, for every flower and every tree has been washed away.",
+        "form": "devastation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that devastation from a natural disaster can strengthen community bonds in the short term, as neighbors share food, tools, and shelter.",
+        "form": "devastation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists estimate that the devastation caused by the war cost the country decades of growth, since factories, bridges, and farms had to be rebuilt.",
+        "form": "devastation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Aid workers described the devastation left by the cyclone, with whole neighborhoods flattened and thousands of families without clean water.",
+        "form": "devastation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Satellite images showed the devastation of the coastal town after the hurricane, and relief agencies launched an urgent appeal for funds.",
+        "form": "devastation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "devastatio (Latin)",
+        "meaning": "a laying waste"
+      },
+      {
+        "part": "devastare (Latin)",
+        "meaning": "to lay waste"
+      },
+      {
+        "part": "de- + vastus (Latin)",
+        "meaning": "thoroughly + empty, waste"
+      }
+    ],
+    "context": {
+      "text": "When the flood waters finally fell, the residents returned to find ______ everywhere: houses without roofs, roads washed away, and fields buried under thick mud.",
+      "options": [
+        "congestion",
+        "confusion",
+        "curiosity",
+        "devastation"
+      ],
+      "answer": 3,
+      "why": "Roofless houses and washed-away roads show widespread destruction."
+    }
+  },
+  {
+    "id": "separation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the act of dividing things or people, or the state of being apart",
+        "synonyms": [
+          "division",
+          "split",
+          "parting"
+        ],
+        "antonyms": [
+          "union",
+          "joining"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In 1947, the separation of British India into India and Pakistan caused the movement of millions of people and led to terrible violence.",
+        "form": "separation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The separation of church and state in the United States, enshrined in the First Amendment of 1791, was a principle shaped by earlier religious conflict in Europe.",
+        "form": "separation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Chemists use filtration for the separation of solids from liquids, passing the mixture through paper that traps the particles and lets the fluid through.",
+        "form": "separation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Chemists use chromatography for the separation of mixed pigments, allowing different compounds to travel at distinct rates along a treated strip.",
+        "form": "separation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the long separation of the two lovers, who are kept apart by war and distance, makes their final reunion all the more moving.",
+        "form": "separation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the separation of the twins at birth shapes their lives, for each grows up believing that he has no family at all.",
+        "form": "separation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists examine how the physical separation of neighborhoods by income limits social mobility and reduces contact between economic classes.",
+        "form": "separation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists note that a young child may suffer anxiety during separation from a parent, though most children learn to cope as they grow older.",
+        "form": "separation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Officials announced the separation of the two agencies, saying that dividing their duties would reduce delays and clarify who is responsible for each task.",
+        "form": "separation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Court records showed that the couple's separation lasted two years before the divorce was finalized, and custody of the children was shared.",
+        "form": "separation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "separatio (Latin)",
+        "meaning": "a dividing"
+      },
+      {
+        "part": "separare (Latin)",
+        "meaning": "to disjoin"
+      },
+      {
+        "part": "se- + parare (Latin)",
+        "meaning": "apart + to prepare, to arrange"
+      }
+    ],
+    "context": {
+      "text": "After months of ______ from her family while working overseas, the nurse finally returned home and hugged her mother at the airport.",
+      "options": [
+        "separation",
+        "generosity",
+        "ambition",
+        "improvement"
+      ],
+      "answer": 0,
+      "why": "Months spent away overseas describe being apart from family."
+    }
+  },
+  {
+    "id": "intensity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the degree of strength, force, or concentration of something",
+        "synonyms": [
+          "strength",
+          "force",
+          "vehemence"
+        ],
+        "antonyms": [
+          "weakness",
+          "mildness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians note the intensity of the debates in the Constitutional Convention of 1787, as delegates argued for weeks over representation and the powers of the national government.",
+        "form": "intensity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The intensity of the Blitz in 1940 forced Londoners to shelter in subway stations, where families slept on platforms for night after night.",
+        "form": "intensity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physicists measure the intensity of light by the amount of energy that passes through a given area each second, and the number falls as the source moves away.",
+        "form": "intensity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Seismologists rate the intensity of an earthquake by the shaking that people feel and the damage to buildings, which differs from the magnitude measured by instruments.",
+        "form": "intensity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the intensity of the young poet's gaze makes the guests uneasy, and conversation falls silent as he begins to read.",
+        "form": "intensity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the sheer intensity of the midday desert sun forces the traveler to shelter beneath a rocky ledge until dusk.",
+        "form": "intensity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the intensity of group loyalty often rises during conflict, as people feel closer to those who share the same danger or goal.",
+        "form": "intensity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists investigate how the intensity of an emotional experience influences how vividly it is remembered, though vivid memories are not always accurate.",
+        "form": "intensity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Coaches praised the intensity of the team's training before the final, noting that every player ran, passed, and defended at full speed for ninety minutes.",
+        "form": "intensity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Forecasters warned that the storm would increase in intensity overnight, and officials urged residents of low-lying areas to move to higher ground.",
+        "form": "intensity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "intensitas (Medieval Latin)",
+        "meaning": "a stretching, strength"
+      },
+      {
+        "part": "intendere (Latin)",
+        "meaning": "to stretch toward"
+      },
+      {
+        "part": "in- + tendere (Latin)",
+        "meaning": "toward + to stretch"
+      }
+    ],
+    "context": {
+      "text": "The lamp was so bright that visitors had to cover their eyes, and the sheer ______ of its glare made it impossible to look at directly.",
+      "options": [
+        "angle",
+        "intensity",
+        "distance",
+        "silence"
+      ],
+      "answer": 1,
+      "why": "A glare too strong to look at shows extreme force or degree."
+    }
+  },
+  {
+    "id": "duration",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the length of time that something continues or lasts",
+        "synonyms": [
+          "length",
+          "span",
+          "period"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians note that the Hundred Years' War was misnamed, since the actual duration of the conflict between England and France was more than one hundred sixteen years.",
+        "form": "duration",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The duration of the Roman Empire in the West, from Augustus to the deposition of the last emperor in 476, was about five centuries.",
+        "form": "duration",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Astronomers calculate the duration of a solar eclipse by tracking the interval between the moon's first and last contact with the sun's disk.",
+        "form": "duration",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists note that the duration of pregnancy varies widely among mammals, lasting about twenty-two months in elephants but only a few weeks in mice.",
+        "form": "duration",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the duration of the old general's speech tests the patience of the guests, who stare at the clock as it passes midnight.",
+        "form": "duration",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the duration of the winter seems endless to the young sailor, who counts each day in marks on the cabin wall.",
+        "form": "duration",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that the duration of unemployment affects families deeply, since a long period without work leads to debt and a loss of confidence.",
+        "form": "duration",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists note that the duration of a recession is hard to predict, as recovery depends on spending, trade, and government policy.",
+        "form": "duration",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Officials said the duration of the road closure would depend on the weather, and drivers were advised to use alternative routes.",
+        "form": "duration",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The airline announced that the duration of the flight would be reduced by forty minutes, thanks to a new and more direct route over the ocean.",
+        "form": "duration",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "duratio (Medieval Latin)",
+        "meaning": "continuance"
+      },
+      {
+        "part": "durare (Latin)",
+        "meaning": "to last, to harden"
+      },
+      {
+        "part": "durus (Latin)",
+        "meaning": "hard, lasting"
+      }
+    ],
+    "context": {
+      "text": "The doctor explained that the medicine would be taken for a short ______, just five days, after which the infection should be completely gone.",
+      "options": [
+        "dosage",
+        "distance",
+        "duration",
+        "secret"
+      ],
+      "answer": 2,
+      "why": "Five days describes how long the treatment lasts."
+    }
+  },
+  {
+    "id": "progression",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "gradual development through stages, or an ordered series of steps",
+        "synonyms": [
+          "advance",
+          "development",
+          "sequence"
+        ],
+        "antonyms": [
+          "regression",
+          "decline"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians describe the progression of the Roman conquest of Italy as slow, since Rome expanded over centuries through a series of wars, alliances, and colonies.",
+        "form": "progression",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The progression from the horse-drawn carriage to the automobile in the early twentieth century changed how cities were built, as roads were widened and gas stations appeared.",
+        "form": "progression",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Doctors monitor the progression of chronic kidney disease by measuring changes in kidney function and signs of increasing damage.",
+        "form": "progression",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Geologists read the progression of rock layers as a record of time, while accounting for erosion and folding that can disturb the original order.",
+        "form": "progression",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the progression of the heroine's feelings, from dislike to curiosity to love, is traced through a series of small conversations.",
+        "form": "progression",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the progression of the seasons marks the passing of the boy's childhood, from the first snow to the final harvest.",
+        "form": "progression",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists study the progression of a typical career, noting how workers move from entry-level tasks to management roles over decades.",
+        "form": "progression",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists note that the progression of a child's language skills is usually steady, beginning with single words and moving to full sentences by age three.",
+        "form": "progression",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Music industry analysts trace the progression of streaming platforms from small startups to dominant distributors that reshaped how artists earn royalties.",
+        "form": "progression",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Analysts say that the progression of the company's profits, from small gains to rapid growth, suggests that the new strategy is working.",
+        "form": "progression",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "progressio (Latin)",
+        "meaning": "an advance"
+      },
+      {
+        "part": "progredi (Latin)",
+        "meaning": "to go forward"
+      },
+      {
+        "part": "pro- + gradi (Latin)",
+        "meaning": "forward + to step"
+      }
+    ],
+    "context": {
+      "text": "The curator arranged the gallery to show the ______ of the painter's style, moving from early realistic portraits to bold abstract canvases over four decades.",
+      "options": [
+        "collection",
+        "origin",
+        "celebration",
+        "progression"
+      ],
+      "answer": 3,
+      "why": "A chart of stages over several weeks shows gradual development."
+    }
+  },
+  {
+    "id": "victorious",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "having won a battle, contest, or struggle",
+        "synonyms": [
+          "triumphant",
+          "winning",
+          "successful"
+        ],
+        "antonyms": [
+          "defeated",
+          "beaten"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The victorious Athenian army returned from Marathon in 490 BCE, having defeated a much larger Persian force and saved the city from invasion.",
+        "form": "victorious",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The victorious Allied leaders met at Potsdam in 1945 to decide the fate of defeated Germany, though disagreements soon divided the former partners.",
+        "form": "victorious",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During the breeding season, a victorious male deer may gain greater access to mates after defeating a rival in combat.",
+        "form": "victorious",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In experiments with competing bacterial colonies, the victorious strain is the one that outcompetes its rivals for limited nutrients and space.",
+        "form": "victorious",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the victorious general rides through the city gates to cheering crowds, though his thoughts are on the friends he has lost.",
+        "form": "victorious",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the victorious fox trots home with the stolen hen, while the farmer's dog sits panting at the broken fence.",
+        "form": "victorious",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists observe that victorious social movements often struggle to stay united once their main goal is achieved and internal debates begin.",
+        "form": "victorious",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists report that people feel a surge of confidence after being victorious in a contest, though the effect usually fades within a few hours.",
+        "form": "victorious",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The victorious candidate thanked her supporters at midnight, promising to work with her opponents on housing and education.",
+        "form": "victorious",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The victorious team paraded through the city on an open bus, and thousands of fans lined the streets to cheer the trophy-winning players.",
+        "form": "victorious",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "victoriosus (Latin)",
+        "meaning": "full of conquest"
+      },
+      {
+        "part": "victoria (Latin)",
+        "meaning": "conquest, success"
+      },
+      {
+        "part": "vincere (Latin)",
+        "meaning": "to conquer"
+      }
+    ],
+    "context": {
+      "text": "After the final whistle, the ______ players ran across the field, hugged one another, and lifted their coach onto their shoulders in front of the cheering crowd.",
+      "options": [
+        "victorious",
+        "tired",
+        "guilty",
+        "hesitant"
+      ],
+      "answer": 0,
+      "why": "Celebrating after the final whistle and being lifted by cheering crowds shows they won."
+    }
+  },
+  {
+    "id": "gracious",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "polite, kind, and generous in manner, especially toward others",
+        "synonyms": [
+          "courteous",
+          "kindly",
+          "generous"
+        ],
+        "antonyms": [
+          "rude",
+          "discourteous"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Queen Elizabeth I was known for her gracious manner toward foreign envoys, receiving them warmly while she kept her political aims firmly in mind.",
+        "form": "gracious",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After the surrender at Appomattox in 1865, Ulysses Grant offered gracious terms to Robert E. Lee's army, allowing soldiers to keep their horses and return home.",
+        "form": "gracious",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The physicist was gracious when a younger researcher found an error in his calculations, publicly crediting her for improving the final result.",
+        "form": "gracious",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Psychologists in laboratory studies report that people who receive a gracious reply after making a mistake often feel less stress than those who are sharply criticized.",
+        "form": "gracious",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In Jane Austen's Emma, Mrs. Weston's gracious manner toward everyone she meets contrasts with the heroine's occasional arrogance and thoughtless remarks.",
+        "form": "gracious",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the gracious old duchess invites the shabby traveler to dinner and seats him at her right hand.",
+        "form": "gracious",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists examine how gracious behavior toward newcomers can encourage inclusion and strengthen relationships in unfamiliar communities.",
+        "form": "gracious",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Hospitality scholars find that gracious service, such as remembering a guest's name, often matters more to travelers than the price of a hotel room.",
+        "form": "gracious",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The defeated candidate gave a gracious speech, congratulating her opponent and urging her supporters to accept the result of the election.",
+        "form": "gracious",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Visitors praised the museum's gracious staff, who patiently answered questions and offered help to families with small children.",
+        "form": "gracious",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "gratiosus (Latin)",
+        "meaning": "full of favor, agreeable"
+      },
+      {
+        "part": "gratia (Latin)",
+        "meaning": "favor, kindness, thanks"
+      },
+      {
+        "part": "gratus (Latin)",
+        "meaning": "pleasing, grateful"
+      }
+    ],
+    "context": {
+      "text": "Although she had lost the race by a single second, the runner was ______ in defeat, smiling, shaking the winner's hand, and praising her strong finish.",
+      "options": [
+        "reckless",
+        "ambitious",
+        "gracious",
+        "reserved"
+      ],
+      "answer": 2,
+      "why": "Smiling, shaking hands, and praising the winner show kindly good manners in defeat."
+    }
+  }
+]
