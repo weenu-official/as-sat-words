@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "abandonment",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the act of leaving someone or something behind completely",
+        "synonyms": [
+          "desertion",
+          "relinquishment",
+          "forsaking"
+        ],
+        "antonyms": [
+          "retention",
+          "commitment"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The abandonment of the Roanoke settlement remains a historical mystery, with carved inscriptions offering clues but no firm explanation for the settlers' disappearance.",
+        "form": "abandonment",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The abandonment of imperial administration in Britain in the early fifth century forced local communities to take on greater responsibility for their own defense.",
+        "form": "abandonment",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Archaeologists study the abandonment of Chaco Canyon in the thirteenth century, examining how prolonged drought and social change contributed to population decline.",
+        "form": "abandonment",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Child psychologists note that early abandonment by a caregiver can affect a young person's trust, making it harder to form close bonds later in life.",
+        "form": "abandonment",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine's abandonment of her village at night is described in a single paragraph, as she leaves behind her home and her promise.",
+        "form": "abandonment",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old dog's abandonment on the roadside breaks the boy's heart, and he spends the winter searching for it along the hills.",
+        "form": "abandonment",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists link the abandonment of rural towns to the loss of jobs, since young families move to cities when farms and factories close.",
+        "form": "abandonment",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Legal scholars note that the abandonment of real property usually requires both physical departure and a clear intent to give up ownership before an authority can claim it.",
+        "form": "abandonment",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Animal shelters report a rise in pet abandonment during economic downturns, when families struggle to afford food, vet care, and rent.",
+        "form": "abandonment",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Investors reacted sharply to the company's abandonment of its flagship project, which had cost billions and had failed to produce a working product.",
+        "form": "abandonment",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "abandonner (Old French)",
+        "meaning": "to give up, to surrender"
+      },
+      {
+        "part": "a- (Old French)",
+        "meaning": "to, at"
+      },
+      {
+        "part": "bandon (Old French)",
+        "meaning": "control, authority"
+      }
+    ],
+    "context": {
+      "text": "The ______ of the farm followed three bad harvests, and the family locked the door, left the tools in the barn, and moved to the city.",
+      "options": [
+        "inspection",
+        "abandonment",
+        "expansion",
+        "purchase"
+      ],
+      "answer": 1,
+      "why": "Leaving the farm behind after failed harvests shows complete giving up."
+    }
+  },
+  {
+    "id": "veneration",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "deep respect and reverence, often shown through ritual or honor",
+        "synonyms": [
+          "reverence",
+          "esteem",
+          "devotion"
+        ],
+        "antonyms": [
+          "contempt",
+          "disdain"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Medieval pilgrims traveled to Canterbury in veneration of Thomas Becket, whose shrine drew thousands of visitors each year after his murder in 1170.",
+        "form": "veneration",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In ancient Rome, the veneration of household gods was part of daily life, with families leaving small offerings at the hearth to protect their homes.",
+        "form": "veneration",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Anthropologists note that veneration of ancestors is central in many societies, where families keep altars and hold yearly rituals to honor the dead.",
+        "form": "veneration",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Historians of science note the veneration that Isaac Newton received after his death in 1727, when he was buried in Westminster Abbey with national honors.",
+        "form": "veneration",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the villagers treat the old healer with veneration, bowing as she passes and leaving baskets of fruit at her door.",
+        "form": "veneration",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the young monk's veneration of the sacred scroll is so deep that he refuses to touch it without first washing his hands.",
+        "form": "veneration",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that veneration of national heroes helps build a shared identity, since statues, holidays, and songs remind citizens of a common past.",
+        "form": "veneration",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Scholars of religion find that veneration differs from worship in some traditions, since saints are honored as examples while God alone receives adoration.",
+        "form": "veneration",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Audiences showed their veneration for the retiring conductor, standing in applause for ten minutes after the final symphony ended.",
+        "form": "veneration",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Fans' veneration of the aging singer was clear at the concert, where the crowd stood in silence as she walked onto the stage.",
+        "form": "veneration",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "veneratio (Latin)",
+        "meaning": "reverence, respect"
+      },
+      {
+        "part": "venerari (Latin)",
+        "meaning": "to revere, to worship"
+      },
+      {
+        "part": "venus, veneris (Latin)",
+        "meaning": "love, charm, desire"
+      }
+    ],
+    "context": {
+      "text": "The villagers' ______ for the old temple was clear, for they removed their shoes at the gate and spoke in whispers inside.",
+      "options": [
+        "veneration",
+        "suspicion",
+        "boredom",
+        "ownership"
+      ],
+      "answer": 0,
+      "why": "Removing shoes and whispering shows deep reverence."
+    }
+  },
+  {
+    "id": "imposition",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "an unfair burden, or the forcing of something on others",
+        "synonyms": [
+          "burden",
+          "intrusion",
+          "levy"
+        ],
+        "antonyms": [
+          "relief",
+          "exemption"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The imposition of the Stamp Act in 1765 angered American colonists, who objected to being taxed by a Parliament in which they had no representatives.",
+        "form": "imposition",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Treaty of Versailles in 1919 led to the imposition of heavy reparations on Germany, a burden that many historians say fed bitterness in the 1920s.",
+        "form": "imposition",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Environmental engineers note that the imposition of strict emissions caps forces factories to install costly filters before releasing exhaust into the air.",
+        "form": "imposition",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Ecologists warn that the imposition of artificial water restrictions on wetlands can disrupt breeding cycles and reduce biodiversity.",
+        "form": "imposition",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the visitor's long stay feels like an imposition to the family, who are too polite to ask him to leave.",
+        "form": "imposition",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the wizard's imposition of a year-long silence on the village forces neighbors to speak only through hand signs.",
+        "form": "imposition",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the imposition of one group's customs on another can cause lasting resentment, especially when schools forbid the minority's language.",
+        "form": "imposition",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Etiquette experts say that asking a busy colleague for a favor at midnight is an imposition, and that polite people offer something in return.",
+        "form": "imposition",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Small-business owners complained of the imposition of new reporting rules, saying that the paperwork would take hours that they could not afford.",
+        "form": "imposition",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Residents called the late-night construction an imposition, since the noise kept families awake and no one had asked for their consent.",
+        "form": "imposition",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "impositio (Latin)",
+        "meaning": "a laying on"
+      },
+      {
+        "part": "imponere (Latin)",
+        "meaning": "to place upon"
+      },
+      {
+        "part": "in- + ponere (Latin)",
+        "meaning": "on + to place"
+      }
+    ],
+    "context": {
+      "text": "Hosting five relatives for a month was a real ______ for the couple, who had little space and had never been asked whether they minded.",
+      "options": [
+        "promotion",
+        "invitation",
+        "imposition",
+        "reward"
+      ],
+      "answer": 2,
+      "why": "A burden forced on people who were not asked is an imposition."
+    }
+  },
+  {
+    "id": "treatise",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a formal written work that examines a subject in depth",
+        "synonyms": [
+          "dissertation",
+          "monograph",
+          "exposition"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "Thomas Aquinas wrote the Summa Theologica in the thirteenth century, a vast treatise that tried to join Christian faith with the reasoning of Aristotle.",
+        "form": "treatise",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In the first century BCE, Vitruvius completed a ten-volume treatise on architecture, covering everything from temple proportions to aqueducts and siege machines.",
+        "form": "treatise",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Isaac Newton's Principia, published in 1687, is a scientific treatise that sets out the laws of motion and the law of universal gravitation.",
+        "form": "treatise",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In 1543, Andreas Vesalius published a treatise on human anatomy, based on his own dissections, which corrected errors that had lasted since antiquity.",
+        "form": "treatise",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the old professor spends thirty years on a treatise about the habits of ants, and he dies before he can write the final chapter.",
+        "form": "treatise",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the monk hides a forbidden treatise under his bed and reads it by candlelight, though he knows the abbot would punish him.",
+        "form": "treatise",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Adam Smith's treatise on wealth, published in 1776, argued that specialized labor and free exchange could raise the prosperity of nations.",
+        "form": "treatise",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists often cite Emile Durkheim's treatise on suicide, which used statistics to show that social ties affect even the most private choices.",
+        "form": "treatise",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The university press announced a new treatise on climate policy, a long and carefully argued book that critics said would shape debates for years.",
+        "form": "treatise",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Legal experts praised the judge's treatise on privacy law, saying that it offered a clear guide for courts facing questions about digital data.",
+        "form": "treatise",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "tretis (Anglo-French)",
+        "meaning": "a written discourse"
+      },
+      {
+        "part": "tractare (Latin)",
+        "meaning": "to handle, to deal with"
+      },
+      {
+        "part": "trahere (Latin)",
+        "meaning": "to draw, to drag"
+      }
+    ],
+    "context": {
+      "text": "The scholar spent a decade writing a ______ on medieval law, a long, formal work that examined courts, customs, and punishments in detail.",
+      "options": [
+        "postcard",
+        "proverb",
+        "rumor",
+        "treatise"
+      ],
+      "answer": 3,
+      "why": "A long formal work examining a subject in detail is a treatise."
+    }
+  },
+  {
+    "id": "intrusion",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "an unwelcome entry into a place, activity, or private matter",
+        "synonyms": [
+          "trespass",
+          "encroachment",
+          "interruption"
+        ],
+        "antonyms": [
+          "withdrawal",
+          "noninterference"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The violent intrusion of Viking raiders into Lindisfarne monastery in 793 shocked Christian communities and foreshadowed further attacks on Britain.",
+        "form": "intrusion",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Native nations in the Ohio Valley resisted the intrusion of settlers in the 1780s, since white families kept crossing the lines drawn in treaties.",
+        "form": "intrusion",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Geologists monitor the intrusion of seawater into underground freshwater reserves, where rising salinity can threaten supplies of drinking water.",
+        "form": "intrusion",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Marine biologists warn that the intrusion of noisy ship traffic into whale habitats can disrupt the sounds that whales use to find mates and food.",
+        "form": "intrusion",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the stranger's sudden intrusion into the quiet dinner silences the guests, and the hostess lets her fork fall onto the plate.",
+        "form": "intrusion",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the wolf's intrusion into the sheepfold wakes the shepherd, who runs outside with a lantern and a heavy stick.",
+        "form": "intrusion",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that surveillance can feel like an intrusion into private life, especially when people do not know who watches or why.",
+        "form": "intrusion",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Anthropologists studying isolated communities warn that the sudden intrusion of commercial tourism can disrupt local languages and economies.",
+        "form": "intrusion",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The company apologized for the intrusion into customers' accounts after hackers broke through its weak passwords and viewed thousands of personal records.",
+        "form": "intrusion",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Neighbors complained of the intrusion of tourists into their quiet street, where visitors peered into windows and left litter on the front steps.",
+        "form": "intrusion",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "intrusio (Medieval Latin)",
+        "meaning": "a thrusting in"
+      },
+      {
+        "part": "intrudere (Latin)",
+        "meaning": "to thrust in"
+      },
+      {
+        "part": "in- + trudere (Latin)",
+        "meaning": "in + to push, to thrust"
+      }
+    ],
+    "context": {
+      "text": "Her diary was private, so she regarded the reading of it as a serious ______ and asked her brother never to touch it again.",
+      "options": [
+        "honor",
+        "promotion",
+        "repair",
+        "intrusion"
+      ],
+      "answer": 3,
+      "why": "Reading a private diary is unwelcome entry into private matters."
+    }
+  },
+  {
+    "id": "disposition",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a person's natural mood or habitual tendency",
+        "synonyms": [
+          "temperament",
+          "nature",
+          "character"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historical accounts of George III show how hard it is to tell his ordinary disposition from changes in behavior linked to recurring illness.",
+        "form": "disposition",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Contemporaries remarked on Abraham Lincoln's gentle disposition, noting that he met even harsh critics with humor and a calm manner.",
+        "form": "disposition",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Geneticists investigate how inherited traits and environment interact to shape an individual's disposition, including tendencies toward sociability or caution.",
+        "form": "disposition",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Animal behaviorists note that a dog's disposition depends on breeding and training, which together can make an animal calm around strangers or fearful of them.",
+        "form": "disposition",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine's cheerful disposition carries her through poverty, and she greets each hard morning with a joke and a song.",
+        "form": "disposition",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the giant's gentle disposition surprises the villagers, who had feared him and who now find him humming over his garden.",
+        "form": "disposition",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that a child's disposition interacts with the family environment, since the same temperament can be treated as shy or thoughtful.",
+        "form": "disposition",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that a sunny disposition is linked to resilience, although daily habits, sleep, and friendships also play large roles.",
+        "form": "disposition",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Coaches said that the new player's calm disposition on the field steadied the team, even when the crowd roared and the score was close.",
+        "form": "disposition",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Employers often describe a friendly disposition as a plus in customer service, though they also look for skill, reliability, and a willingness to learn.",
+        "form": "disposition",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "dispositio (Latin)",
+        "meaning": "an arrangement"
+      },
+      {
+        "part": "disponere (Latin)",
+        "meaning": "to arrange, to set in order"
+      },
+      {
+        "part": "dis- + ponere (Latin)",
+        "meaning": "apart + to place"
+      }
+    ],
+    "context": {
+      "text": "The nurse's gentle ______ made the frightened children feel at ease, for she spoke softly, smiled often, and never lost her patience.",
+      "options": [
+        "disposition",
+        "schedule",
+        "income",
+        "ancestry"
+      ],
+      "answer": 0,
+      "why": "Soft speech, smiles, and patience describe a person's natural temperament."
+    }
+  },
+  {
+    "id": "commencement",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the start or beginning of something",
+        "synonyms": [
+          "beginning",
+          "outset",
+          "onset"
+        ],
+        "antonyms": [
+          "conclusion",
+          "termination"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The commencement of the Revolutionary War is often dated to April 1775, when British troops and colonial militia clashed at Lexington and Concord.",
+        "form": "commencement",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The commencement of the Industrial Revolution in Britain in the late 1700s was marked by new machines, such as the steam engine, and the growth of factories.",
+        "form": "commencement",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Botanists identify the commencement of germination by increased metabolic activity and the eventual emergence of the embryonic root.",
+        "form": "commencement",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Cosmologists use observations of cosmic background radiation to study the commencement of the universe's expansion about 13.8 billion years ago.",
+        "form": "commencement",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the commencement of the voyage fills the young sailor with joy, until the first storm reminds him of the sea's power.",
+        "form": "commencement",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the commencement of the feast is signaled by a bell, and the villagers rush toward the long table in the square.",
+        "form": "commencement",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the commencement of a new school year can bring stress as well as excitement, since children must adjust to new teachers and classmates.",
+        "form": "commencement",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists track the commencement of a recession by examining consecutive declines in output, industrial production, and consumer spending.",
+        "form": "commencement",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The city announced the commencement of work on the new subway line, which engineers said would take six years and require closing several busy roads.",
+        "form": "commencement",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Officials delayed the commencement of the trial after a key witness fell ill, and the judge rescheduled the opening statements for the following month.",
+        "form": "commencement",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "commencement (Old French)",
+        "meaning": "a beginning"
+      },
+      {
+        "part": "comencier (Old French)",
+        "meaning": "to begin"
+      },
+      {
+        "part": "initiare (Latin, related root)",
+        "meaning": "to begin"
+      }
+    ],
+    "context": {
+      "text": "The ______ of the festival was announced by a trumpet blast at dawn, and the crowd cheered as the gates opened for the first time.",
+      "options": [
+        "cancellation",
+        "postponement",
+        "commencement",
+        "interruption"
+      ],
+      "answer": 2,
+      "why": "A trumpet blast as the gates open marks the start of the festival."
+    }
+  },
+  {
+    "id": "repetition",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the act of doing or saying something again",
+        "synonyms": [
+          "recurrence",
+          "duplication",
+          "reiteration"
+        ],
+        "antonyms": [
+          "novelty",
+          "variety"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Medieval monks practiced repetition to memorize long psalms, reciting the same verses day after day until they could chant them without a book.",
+        "form": "repetition",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Historians warn that the repetition of unproven stories can turn rumor into accepted fact, as happened with many tales told about famous rulers.",
+        "form": "repetition",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Neuroscientists find that repetition can strengthen memory by reinforcing neural pathways, particularly when learning sessions are spread over time.",
+        "form": "repetition",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Chemists rely on the repetition of experiments to confirm results, since a single trial might be affected by error, contamination, or chance.",
+        "form": "repetition",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the repetition of the same dream each night drives the captain to sleeplessness, until he finally follows the dream's directions.",
+        "form": "repetition",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old man's repetition of one phrase, about the river and the stone, puzzles the children until they find a hidden well.",
+        "form": "repetition",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the repetition of rituals, such as weekly meals or holidays, helps families build a sense of belonging across generations.",
+        "form": "repetition",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators find that repetition spaced over weeks works better than cramming, since the mind remembers facts reviewed at gradual intervals.",
+        "form": "repetition",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "During election campaigns, the repetition of short slogans can raise public recognition while discouraging more detailed discussion of policy.",
+        "form": "repetition",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Critics faulted the sequel for its repetition of jokes from the first film, saying that the writers had run out of fresh ideas.",
+        "form": "repetition",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "repetitio (Latin)",
+        "meaning": "a doing again"
+      },
+      {
+        "part": "repetere (Latin)",
+        "meaning": "to do again, to seek again"
+      },
+      {
+        "part": "re- + petere (Latin)",
+        "meaning": "again + to seek"
+      }
+    ],
+    "context": {
+      "text": "The teacher believed in ______, so the class recited the multiplication tables every morning until the answers came without thought.",
+      "options": [
+        "rebellion",
+        "repetition",
+        "invention",
+        "silence"
+      ],
+      "answer": 1,
+      "why": "Reciting the tables every morning shows doing the same thing again."
+    }
+  },
+  {
+    "id": "defiance",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "open resistance to or refusal to obey authority, rules, or demands",
+        "synonyms": [
+          "resistance",
+          "disobedience",
+          "insubordination"
+        ],
+        "antonyms": [
+          "obedience",
+          "submission"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The defiance of the Boston colonists, who threw tea into the harbor in 1773, was a bold answer to a tax that they regarded as unjust.",
+        "form": "defiance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In 1521, Martin Luther's defiance at the Diet of Worms, when he refused to recant his writings, made him an outlaw but a hero to many.",
+        "form": "defiance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Behavioral scientists study defiance in experiments by examining why participants sometimes resist instructions that they see as unfair or unreasonable.",
+        "form": "defiance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Galileo's defiance of church authority became especially controversial when he published arguments for a Sun-centered universe despite earlier warnings.",
+        "form": "defiance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the girl's defiance of her father is shown when she tears up the marriage contract and walks out into the rainy street.",
+        "form": "defiance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the little rabbit raises its head in defiance of the hawk's shadow, and the other animals take courage from its example.",
+        "form": "defiance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that public defiance of unjust laws can inspire others, as with sit-ins during the American civil rights movement of the 1960s.",
+        "form": "defiance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that defiance in toddlers is often a normal step toward independence, as children test limits and learn that their choices have effects.",
+        "form": "defiance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The athlete competed in defiance of her team doctors' advice, risking a lasting knee injury to represent her country in the final.",
+        "form": "defiance",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The company's defiance of the court order drew heavy fines, and regulators said that the firm had chosen to ignore the ruling.",
+        "form": "defiance",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "defiance (Old French)",
+        "meaning": "a challenge, a declaration of war"
+      },
+      {
+        "part": "desfier (Old French)",
+        "meaning": "to renounce faith, to challenge"
+      },
+      {
+        "part": "fides (Latin)",
+        "meaning": "faith, trust"
+      }
+    ],
+    "context": {
+      "text": "The prisoners stood in ______ of the guards' orders, folding their arms and refusing to move even when threatened with punishment.",
+      "options": [
+        "gratitude",
+        "confusion",
+        "defiance",
+        "agreement"
+      ],
+      "answer": 2,
+      "why": "Refusing to move despite threats is open refusal to obey."
+    }
+  },
+  {
+    "id": "fascination",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "strong attraction or interest that holds one's attention",
+        "synonyms": [
+          "allure",
+          "captivation",
+          "enchantment"
+        ],
+        "antonyms": [
+          "boredom",
+          "indifference"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Europeans' fascination with Egyptian antiquities grew after Napoleon's campaign of 1798, when scholars studied temples and the Rosetta Stone.",
+        "form": "fascination",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The fascination of Victorian audiences with the telescope and the microscope reflected a public eager to see worlds too distant or too small for the eye.",
+        "form": "fascination",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Astronomers often confess a lifelong fascination with the night sky, which first drew them to science when they saw a comet or the rings of Saturn.",
+        "form": "fascination",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Researchers investigate whether infants' fascination with moving objects reflects early attention preferences that shape later learning and visual development.",
+        "form": "fascination",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the archivist's fascination with coded medieval maps leads him to neglect his duties and travel across Europe in search of a lost abbey.",
+        "form": "fascination",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the princess watches the clockmaker with fascination, unable to look away as the tiny gears begin to turn.",
+        "form": "fascination",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that public fascination with celebrities can shape trends, since people copy clothing, speech, and habits of the stars they follow.",
+        "form": "fascination",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that fascination with a subject can make learning easier, because students pay closer attention to topics that spark their curiosity.",
+        "form": "fascination",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Critics noted the audience's fascination with the new documentary, which kept viewers glued to their seats during its two-hour exploration of deep-sea caves.",
+        "form": "fascination",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Museum staff reported that visitors' fascination with the dinosaur exhibit was greatest among children, who lingered for hours beside the giant skeletons.",
+        "form": "fascination",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "fascinatio (Latin)",
+        "meaning": "a bewitching"
+      },
+      {
+        "part": "fascinare (Latin)",
+        "meaning": "to bewitch, to enchant"
+      },
+      {
+        "part": "fascinum (Latin)",
+        "meaning": "a spell, a charm"
+      }
+    ],
+    "context": {
+      "text": "The children watched the magician with open-mouthed ______, unable to look away as the coin disappeared and reappeared behind the girl's ear.",
+      "options": [
+        "fascination",
+        "disapproval",
+        "forgetfulness",
+        "exhaustion"
+      ],
+      "answer": 0,
+      "why": "Staring and being unable to look away show strong captivating interest."
+    }
+  }
+]
