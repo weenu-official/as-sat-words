@@ -94238,15 +94238,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "respectful yielding to another's opinion or authority",
+     "synonyms": [
+      "respect",
+      "submission",
+      "reverence"
+     ],
+     "antonyms": [
+      "disrespect",
+      "defiance"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval knights showed deference to their lords by kneeling and swearing loyalty, a ritual that tied every landholder to someone of higher rank.",
+     "form": "deference",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Courtiers at Versailles showed deference to Louis XIV by never turning their backs to him, and rank decided who could sit in his presence.",
+     "form": "deference",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Primatologists note that lower-ranking monkeys show deference to dominant members of the group, lowering their bodies and looking away to avoid a fight.",
+     "form": "deference",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Researchers who study wolves find that subordinate animals display deference by crouching and licking the muzzles of leaders, which helps keep packs from fighting.",
+     "form": "deference",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the servant's deference to the old countess is so complete that he never speaks until she has finished her sentence.",
+     "form": "deference",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the young apprentice lowers his eyes in deference whenever the master glassblower passes, though inside he burns with disagreement.",
+     "form": "deference",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that deference toward elders varies widely across cultures, with some societies expecting children to wait for older relatives to eat first.",
+     "form": "deference",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that patients often show deference to doctors, sometimes hesitating to ask questions even when they do not understand the treatment.",
+     "form": "deference",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The new senator spoke with deference to the veteran members of the committee, thanking them for their advice before offering a single amendment.",
+     "form": "deference",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Out of deference to the chief justice's seniority, the panel let her question the witnesses before anyone else spoke.",
+     "form": "deference",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 504,
     "zipf": 2.96,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "deferentia (Latin)",
+     "meaning": "a yielding, bearing down"
+    },
+    {
+     "part": "deferre (Latin)",
+     "meaning": "to carry away, to yield"
+    },
+    {
+     "part": "ferre (Latin)",
+     "meaning": "to carry, to bear"
+    }
+   ],
+   "context": {
+    "text": "The young lawyer spoke to the veteran judge with great ______, waiting for her to finish every sentence and thanking her before leaving the room.",
+    "options": [
+     "deference",
+     "curiosity",
+     "hesitation",
+     "irritation"
+    ],
+    "answer": 0,
+    "why": "Waiting for her to finish and thanking her shows respectful yielding to authority."
    }
   },
   {
@@ -94259,15 +94359,119 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a strong dislike or reluctance toward something",
+     "synonyms": [
+      "dislike",
+      "distaste",
+      "repugnance"
+     ],
+     "antonyms": [
+      "fondness",
+      "liking"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Many Roman senators felt a deep aversion to kingship, a feeling rooted in the memory of the tyrant Tarquin and the founding of the Republic.",
+     "form": "aversion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Public aversion to the draft grew during the Vietnam War, and thousands of young Americans burned their cards or left the country rather than serve.",
+     "form": "aversion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In taste-aversion experiments, an animal that becomes ill after eating a food may later refuse its flavor, even when the illness occurred hours afterward.",
+     "form": "aversion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Researchers find that most infants show an aversion to bitter tastes, a reaction that may have helped early humans avoid poisonous plants.",
+     "form": "aversion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the miser's aversion to visitors is so strong that he paints his gate shut and tells the maid to say that he is dead.",
+     "form": "aversion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the young prince's aversion to hunting shocks his father, who cannot imagine a ruler who dislikes the sport of kings.",
+     "form": "aversion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that a growing aversion to crowds can shape city life, as some residents move to quiet suburbs to avoid noise and traffic.",
+     "form": "aversion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that loss aversion makes people feel the pain of losing money more strongly than the pleasure of gaining the same amount.",
+     "form": "aversion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Many travelers share an aversion to long airport lines, and some pay extra fees for priority access to security checks.",
+     "form": "aversion",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Surveys show a strong aversion among voters to new taxes, and several candidates promised during the campaign never to raise them.",
+     "form": "aversion",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 509,
     "zipf": 3.25,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "aversio (Latin)",
+     "meaning": "a turning away"
+    },
+    {
+     "part": "avertere (Latin)",
+     "meaning": "to turn away"
+    },
+    {
+     "part": "a- (Latin)",
+     "meaning": "away from"
+    },
+    {
+     "part": "vertere (Latin)",
+     "meaning": "to turn"
+    }
+   ],
+   "context": {
+    "text": "Her ______ to loud parties was well known, and she usually spent such evenings reading in the garden while the guests danced inside.",
+    "options": [
+     "invitation",
+     "aversion",
+     "talent",
+     "access"
+    ],
+    "answer": 1,
+    "why": "Avoiding loud parties shows a strong dislike of them."
    }
   },
   {
@@ -94280,15 +94484,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "restless dissatisfaction with one's situation",
+     "synonyms": [
+      "dissatisfaction",
+      "resentment",
+      "displeasure"
+     ],
+     "antonyms": [
+      "contentment",
+      "satisfaction"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Discontent among Roman farmers, who had lost their land to large estates, helped fuel the reforms of the Gracchi brothers in the second century BCE.",
+     "form": "Discontent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Widespread discontent over bread prices and taxes pushed ordinary French citizens toward revolt in 1789, and the crisis soon toppled the monarchy.",
+     "form": "discontent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Researchers studying crowded rat colonies describe rising aggression and poor mothering as signs of social stress, a condition some writers loosely call discontent.",
+     "form": "discontent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Researchers who study captive animals find that bored zoo animals may pace in circles, a behavior some scientists read as discontent with a barren enclosure.",
+     "form": "discontent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the young bride's discontent grows each winter, as the small farm offers none of the music and company she loved in the city.",
+     "form": "discontent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old fisherman feels a quiet discontent as he watches the ships sail away without him, wishing he were young again.",
+     "form": "discontent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that discontent often spreads when people see that others are gaining wealth while their own wages stand still.",
+     "form": "discontent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that discontent can motivate change, but constant comparison with others may leave people feeling restless even when their lives are going well.",
+     "form": "discontent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Factory workers voiced discontent over the new schedules, and union leaders warned that a strike might follow if managers did not offer better terms.",
+     "form": "discontent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Polls revealed deep discontent with the government's handling of the economy, and large crowds gathered in the capital to demand change.",
+     "form": "discontent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 511,
     "zipf": 3.37,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "dis- (Latin)",
+     "meaning": "not, apart"
+    },
+    {
+     "part": "contentus (Latin)",
+     "meaning": "satisfied, held together"
+    },
+    {
+     "part": "continere (Latin)",
+     "meaning": "to hold together, to contain"
+    }
+   ],
+   "context": {
+    "text": "Rising rents and falling wages created widespread ______ in the city, and neighbors began gathering each evening to demand action from the council.",
+    "options": [
+     "pride",
+     "loyalty",
+     "discontent",
+     "nostalgia"
+    ],
+    "answer": 2,
+    "why": "Falling wages and nightly demands show restless dissatisfaction with conditions."
    }
   },
   {
@@ -94301,15 +94605,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "convenient and practical, though perhaps not fully right",
+     "synonyms": [
+      "practical",
+      "convenient",
+      "advantageous"
+     ],
+     "antonyms": [
+      "impractical",
+      "unwise"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman emperors often found it expedient to give free grain to the poor of the capital, since a hungry crowd could quickly turn against a ruler.",
+     "form": "expedient",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "President Lincoln judged it expedient to delay the Emancipation Proclamation until the Union had won a battle, hoping the announcement would then seem strong rather than desperate.",
+     "form": "expedient",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Engineers found it expedient to use existing rock caves as storage tanks, since digging new ones would have taken years and cost far more.",
+     "form": "expedient",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Chemists found it expedient to run preliminary tests with a faster reagent, though its readings were slightly less precise.",
+     "form": "expedient",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the lawyer finds it expedient to tell a small lie about the date, though he feels uneasy about betraying the truth.",
+     "form": "expedient",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the king thinks it expedient to marry his daughter to a rival prince, even though she begs him to let her choose.",
+     "form": "expedient",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that people may find it expedient to follow unwritten rules in a workplace, even when they privately disagree with them.",
+     "form": "expedient",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that when pressed for time, people often choose the expedient option rather than the best one, and later regret hasty decisions.",
+     "form": "expedient",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The mayor said it was expedient to repair the old bridge rather than build a new one, since the budget would not cover the larger project.",
+     "form": "expedient",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many companies find it expedient to hire temporary workers during the holiday season, though critics argue that this practice weakens job security.",
+     "form": "expedient",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 512,
     "zipf": 2.83,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "expediens (Latin)",
+     "meaning": "freeing, advantageous"
+    },
+    {
+     "part": "expedire (Latin)",
+     "meaning": "to free from a snare, to make ready"
+    },
+    {
+     "part": "pes (Latin)",
+     "meaning": "foot"
+    }
+   ],
+   "context": {
+    "text": "The manager decided it was ______ to cancel the picnic because of the storm warning, though many employees had looked forward to it for weeks.",
+    "options": [
+     "premature",
+     "careless",
+     "foolish",
+     "expedient"
+    ],
+    "answer": 3,
+    "why": "Cancelling because of a storm warning is practical and convenient, even if disappointing."
    }
   },
   {
@@ -94322,15 +94726,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "an indirect reference to a person, event, or work",
+     "synonyms": [
+      "reference",
+      "hint",
+      "implication"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "The poet Virgil's Aeneid is full of allusions to Homer, and Roman readers recognized his deliberate echoes of the Iliad and the Odyssey.",
+     "form": "allusions",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval sermons often made an allusion to the story of the Flood, expecting congregations to recall its lesson of judgment and survival without further explanation.",
+     "form": "allusion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Science writers often use an allusion to mythology, naming a spacecraft or project after a Greek god, so that readers will remember the story behind it.",
+     "form": "allusion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Textbook authors sometimes make an allusion to Newton's falling apple, though historians doubt that the apple story happened exactly as it is told.",
+     "form": "allusion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the narrator's allusion to Hamlet tells the reader that the young heir is trapped between duty and doubt without naming the play.",
+     "form": "allusion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old teacher makes an allusion to Icarus when warning his student about flying too close to fame.",
+     "form": "allusion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that shared allusions can bind a group together, since jokes about a famous film or story signal that everyone knows the same culture.",
+     "form": "allusions",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Linguists find that writers use an allusion to compress meaning, because a single reference to a familiar story can call up an entire set of feelings.",
+     "form": "allusion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Newspaper headlines often rely on allusion, as when a story about a stormy election borrows the title of a famous play to catch the reader's eye.",
+     "form": "allusion",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many speeches include allusions to famous historical addresses, allowing speakers to borrow authority from well-known phrases without quoting them in full.",
+     "form": "allusions",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 518,
     "zipf": 2.94,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "allusio (Latin)",
+     "meaning": "a playing with, a jest"
+    },
+    {
+     "part": "alludere (Latin)",
+     "meaning": "to play with, to refer to"
+    },
+    {
+     "part": "ludere (Latin)",
+     "meaning": "to play"
+    }
+   ],
+   "context": {
+    "text": "Her speech contained a subtle ______ to a famous poem, and listeners who knew the verses smiled without needing her to name the author.",
+    "options": [
+     "allusion",
+     "criticism",
+     "insult",
+     "prediction"
+    ],
+    "answer": 0,
+    "why": "A subtle, unnamed mention of a famous poem is an indirect reference."
    }
   },
   {
@@ -94343,15 +94844,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "rescue or release from danger, bondage, or evil",
+     "synonyms": [
+      "rescue",
+      "liberation",
+      "salvation"
+     ],
+     "antonyms": [
+      "captivity",
+      "bondage"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Exodus story tells of the Israelites' deliverance from slavery in Egypt, and the Passover meal still recalls that rescue each year.",
+     "form": "deliverance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "For many Londoners, the end of the Blitz in 1941 meant deliverance from nightly fear, though the war itself continued for several more years.",
+     "form": "deliverance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Marine rescuers described the freeing of an entangled whale as its deliverance, after divers spent hours cutting away heavy nets.",
+     "form": "deliverance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Rescue teams described the trapped miners' release as deliverance, after crews cleared the final boulder and brought them safely to the surface.",
+     "form": "deliverance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the prisoner awaits his deliverance each night, listening for the rattle of keys that might mean a friend has found the cell.",
+     "form": "deliverance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the villagers pray for deliverance from the dragon, and the arrival of a lone knight at dawn seems to answer them.",
+     "form": "deliverance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that many religious communities speak of deliverance, a hope for release from suffering that gives meaning to hardship.",
+     "form": "deliverance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that hostages freed after months in captivity often describe their deliverance as unreal, struggling at first to trust that they are safe.",
+     "form": "deliverance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Flood victims greeted the arrival of the rescue boats with tears, calling it deliverance after three days on the rooftop.",
+     "form": "deliverance",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Refugees described the border crossing as deliverance from war, though many knew that they faced a long and uncertain road ahead.",
+     "form": "deliverance",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 523,
     "zipf": 3.07,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "delivrance (Old French)",
+     "meaning": "a setting free"
+    },
+    {
+     "part": "deliverer (Old French)",
+     "meaning": "to set free"
+    },
+    {
+     "part": "liberare (Latin)",
+     "meaning": "to free"
+    }
+   ],
+   "context": {
+    "text": "When the rescue boat finally appeared, the stranded hikers wept with relief, for it meant ______ from three days of cold and hunger.",
+    "options": [
+     "deliverance",
+     "distance",
+     "training",
+     "revenge"
+    ],
+    "answer": 0,
+    "why": "A rescue boat ending days of danger means release from that danger."
    }
   },
   {
@@ -94364,15 +94965,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the satisfaction of a desire, or the pleasure that results",
+     "synonyms": [
+      "pleasure",
+      "satisfaction",
+      "fulfillment"
+     ],
+     "antonyms": [
+      "frustration",
+      "dissatisfaction"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman emperors used free grain and arena spectacles to offer immediate gratification, distracting hungry citizens from deeper political grievances.",
+     "form": "gratification",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Moralists in ancient Greece warned against the pursuit of gratification, arguing that people who chase every pleasure lose control of their own lives.",
+     "form": "gratification",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Neuroscientists associate gratification with dopamine signaling, which helps the brain learn which actions and experiences are rewarding.",
+     "form": "gratification",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the Stanford marshmallow experiments begun in the late 1960s, children who could delay gratification for a second treat often did better later, though family background also mattered.",
+     "form": "gratification",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the young heir seeks instant gratification, spending his inheritance on parties and horses before he has reached the age of twenty-five.",
+     "form": "gratification",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old baker finds deep gratification in watching children enjoy his bread, even though he earns little from the work.",
+     "form": "gratification",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that advertising often promises quick gratification, urging buyers to purchase now and enjoy the product immediately.",
+     "form": "gratification",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that gratification fades quickly after a long-sought goal is reached, as people adapt to success and soon begin to want something more.",
+     "form": "gratification",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The company's new app offers instant gratification, letting users order food and see it arrive in less than twenty minutes.",
+     "form": "gratification",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Critics argue that social media feeds on gratification, since a steady stream of likes encourages people to keep checking their phones.",
+     "form": "gratification",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 529,
     "zipf": 3.27,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "gratificatio (Latin)",
+     "meaning": "a showing of favor"
+    },
+    {
+     "part": "gratificari (Latin)",
+     "meaning": "to do a favor"
+    },
+    {
+     "part": "gratus (Latin)",
+     "meaning": "pleasing, thankful"
+    }
+   ],
+   "context": {
+    "text": "The child wanted immediate ______ and could not wait a single day for the cake, so he ate a large slice before the guests had arrived.",
+    "options": [
+     "absence",
+     "advice",
+     "gratification",
+     "payment"
+    ],
+    "answer": 2,
+    "why": "Eating the cake early shows a wish for immediate satisfaction of a desire."
    }
   },
   {
@@ -94385,15 +95086,119 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the state of being the same throughout",
+     "synonyms": [
+      "sameness",
+      "homogeneity",
+      "regularity"
+     ],
+     "antonyms": [
+      "diversity",
+      "variation"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Roman army prized uniformity in its equipment and drill, so that soldiers from different provinces could fight in the same formations without confusion.",
+     "form": "uniformity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1884, countries agreed on standard time zones at an international conference, bringing uniformity to clocks that had once varied from town to town.",
+     "form": "uniformity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists find that the early universe showed remarkable uniformity, with temperature differing by only tiny fractions in every direction.",
+     "form": "uniformity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Farmers note that the uniformity of a seed lot affects the harvest, since plants that sprout together can be gathered together.",
+     "form": "uniformity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the visitor is disturbed by the uniformity of the houses, each painted the same gray and fenced in the same way.",
+     "form": "uniformity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the tyrant's demand for uniformity extends to haircuts and songs, until the villagers whisper that even their dreams are watched.",
+     "form": "uniformity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that large organizations often prize uniformity because shared rules make behavior predictable and easier to manage.",
+     "form": "uniformity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that pressure toward uniformity can silence honest disagreement, as group members avoid speaking up when everyone else appears to agree.",
+     "form": "uniformity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Fast-food chains promote uniformity, so that a burger in one city tastes the same as one bought hundreds of miles away.",
+     "form": "uniformity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Critics of the new curriculum complain that its uniformity ignores local needs, since schools in farming towns face different problems from those in cities.",
+     "form": "uniformity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 532,
     "zipf": 3.03,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "uniformitas (Latin)",
+     "meaning": "sameness of form"
+    },
+    {
+     "part": "uniformis (Latin)",
+     "meaning": "having one form"
+    },
+    {
+     "part": "unus (Latin)",
+     "meaning": "one"
+    },
+    {
+     "part": "forma (Latin)",
+     "meaning": "shape, form"
+    }
+   ],
+   "context": {
+    "text": "Visitors to the planned town were struck by its ______, with every street the same width and every house built from the same gray stone.",
+    "options": [
+     "clutter",
+     "age",
+     "beauty",
+     "uniformity"
+    ],
+    "answer": 3,
+    "why": "Identical streets and houses show sameness throughout."
    }
   },
   {
@@ -94406,15 +95211,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the act of ending or stopping",
+     "synonyms": [
+      "halt",
+      "termination",
+      "stoppage"
+     ],
+     "antonyms": [
+      "continuation",
+      "resumption"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The cessation of hostilities in November 1918 ended the fighting of World War I, and church bells rang across Europe as soldiers left the trenches.",
+     "form": "cessation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The cessation of Roman rule in Britain around 410 CE left towns to defend themselves, as imperial troops and officials withdrew from the island.",
+     "form": "cessation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Doctors note that the cessation of smoking begins to benefit the heart within days, as blood pressure falls and oxygen levels in the blood rise.",
+     "form": "cessation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Geologists describe the cessation of volcanic activity at an island as a slow process, with steam vents continuing to hiss for centuries after the last eruption.",
+     "form": "cessation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the cessation of the clock's ticking at midnight signals that the old house has finally fallen silent.",
+     "form": "cessation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the cessation of the drums tells the villagers that the festival is over and the dancers can rest.",
+     "form": "cessation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that the cessation of regular work, such as retirement, can change a person's daily routine, friendships, and sense of purpose.",
+     "form": "cessation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that sudden cessation of a long habit may cause irritability for a time, though most people adjust within a few weeks.",
+     "form": "cessation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Airlines announced the cessation of flights to the island after the airport closed, and passengers scrambled to book alternate routes by sea.",
+     "form": "cessation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Officials ordered the cessation of construction at the site after inspectors found cracks in the foundation and warned of a possible collapse.",
+     "form": "cessation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 533,
     "zipf": 3.25,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "cessatio (Latin)",
+     "meaning": "a delaying, a rest"
+    },
+    {
+     "part": "cessare (Latin)",
+     "meaning": "to stop, to be idle"
+    },
+    {
+     "part": "cedere (Latin)",
+     "meaning": "to go, to yield"
+    }
+   ],
+   "context": {
+    "text": "The doctor advised the complete ______ of smoking, and within a month the patient noticed that he could climb stairs without losing his breath.",
+    "options": [
+     "cessation",
+     "promotion",
+     "display",
+     "delay"
+    ],
+    "answer": 0,
+    "why": "Quitting entirely means a complete stopping of the habit."
    }
   },
   {
@@ -94427,15 +95332,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "strong hostility or ill will toward someone",
+     "synonyms": [
+      "hostility",
+      "enmity",
+      "bitterness"
+     ],
+     "antonyms": [
+      "goodwill",
+      "friendship"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The long-standing animosity between Athens and Sparta culminated in the Peloponnesian War, which weakened both powers and ended with Athens's defeat in 404 BCE.",
+     "form": "animosity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The animosity between Protestants and Catholics in sixteenth-century Europe led to brutal wars, and entire towns were destroyed in the name of faith.",
+     "form": "animosity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ecologists note that animosity between rival male birds can lead to fierce territory fights, in which each bird sings loudly and attacks the other's nest.",
+     "form": "animosity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists find that captive primates sometimes show animosity toward newcomers, chasing them and refusing to share food until the group accepts the stranger.",
+     "form": "animosity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the two sisters' animosity lasts for decades, kept alive by a quarrel over a ring that neither of them wears.",
+     "form": "animosity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the knight's animosity toward the baron grows each day, until he challenges the older man to a duel in the castle yard.",
+     "form": "animosity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that animosity between neighboring groups often rises when jobs are scarce, since each side blames the other for shortages.",
+     "form": "animosity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that animosity can fade when rivals work toward a shared goal, as in studies where rival teams cooperate to solve a puzzle.",
+     "form": "animosity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The two candidates showed open animosity during the debate, interrupting each other and trading insults until the moderator called for order.",
+     "form": "animosity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Fans of the rival teams showed so much animosity that police separated the crowds outside the stadium after the match.",
+     "form": "animosity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 534,
     "zipf": 3.17,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "animositas (Latin)",
+     "meaning": "boldness, spirit"
+    },
+    {
+     "part": "animosus (Latin)",
+     "meaning": "spirited, bold"
+    },
+    {
+     "part": "animus (Latin)",
+     "meaning": "mind, spirit, anger"
+    }
+   ],
+   "context": {
+    "text": "The two families had felt deep ______ toward each other for years, and neither side would attend the wedding of a cousin who married into the other.",
+    "options": [
+     "gratitude",
+     "curiosity",
+     "animosity",
+     "admiration"
+    ],
+    "answer": 2,
+    "why": "Refusing to attend a wedding shows strong hostility between the families."
    }
   },
   {
