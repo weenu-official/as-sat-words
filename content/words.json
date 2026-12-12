@@ -122023,15 +122023,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "willing to accept different beliefs or behavior without anger",
+     "synonyms": [
+      "accepting",
+      "forbearing",
+      "receptive"
+     ],
+     "antonyms": [
+      "bigoted",
+      "prejudiced"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Persian emperor Cyrus the Great was remembered as a tolerant ruler who allowed conquered peoples to keep their own religions and customs.",
+     "form": "tolerant",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In seventeenth-century Amsterdam, a tolerant city government welcomed Jewish and Protestant refugees, helping the Dutch Republic become a center of trade and learning.",
+     "form": "tolerant",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Immunologists describe immune cells as tolerant when they avoid attacking substances naturally present in the body's own tissues.",
+     "form": "tolerant",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Primatologists observe that bonobos are more tolerant of strangers than chimpanzees are, often sharing food with unfamiliar group members instead of fighting over it.",
+     "form": "tolerant",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the tolerant old priest listens calmly to the village atheist and never lectures him, even when the young man mocks the church.",
+     "form": "tolerant",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the tolerant elder listens patiently to the young rebel's wild plans before offering calm advice on how to avoid trouble.",
+     "form": "tolerant",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that tolerant communities often have more diverse neighborhoods, because newcomers feel safe opening shops and joining local clubs.",
+     "form": "tolerant",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Surveys show that younger voters in many countries are more tolerant of different family structures than their grandparents were.",
+     "form": "tolerant",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Teachers praised the school's tolerant culture, in which students of different faiths shared holiday meals and learned about one another's traditions.",
+     "form": "tolerant",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The mayor described the city as tolerant and open, and pointed to its festival of cultures as proof that residents value diversity.",
+     "form": "tolerant",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1004,
     "zipf": 3.58,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "tolerans, tolerantis (Latin)",
+     "meaning": "bearing, enduring"
+    },
+    {
+     "part": "tolerare (Latin)",
+     "meaning": "to bear, to endure"
+    },
+    {
+     "part": "-ant (Latin suffix)",
+     "meaning": "one who, having the quality of"
+    }
+   ],
+   "context": {
+    "text": "The new teacher was widely liked because she was ______ of different opinions, letting students disagree with her politely and never punishing them for unusual ideas.",
+    "options": [
+     "tolerant",
+     "dismissive",
+     "suspicious",
+     "envious"
+    ],
+    "answer": 0,
+    "why": "Letting students disagree without punishment shows acceptance of different views."
    }
   },
   {
@@ -122044,15 +122144,128 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "regarded as proper, honest, and deserving of approval",
+     "synonyms": [
+      "reputable",
+      "decent",
+      "honorable"
+     ],
+     "antonyms": [
+      "disreputable",
+      "unseemly"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "fairly good in size, amount, or quality",
+     "synonyms": [
+      "decent",
+      "fair",
+      "sizable"
+     ],
+     "antonyms": [
+      "meager",
+      "poor"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In Victorian Britain, a respectable family was expected to attend church, avoid debt, and keep its quarrels private, even when its members were deeply unhappy.",
+     "form": "respectable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In the eighteenth century, a respectable young man in Boston often trained as an apprentice, hoping to open his own shop and win the trust of neighbors.",
+     "form": "respectable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Statisticians say that a sample of two thousand voters gives a respectable level of accuracy, though the margin of error is never zero.",
+     "form": "respectable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Researchers reported a respectable improvement in test scores after the new teaching method, though they cautioned that a larger study was needed.",
+     "form": "respectable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the respectable banker hides his gambling debts behind a polished manner and a large house at the edge of town.",
+     "form": "respectable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the respectable widow insists that her daughters marry only into families with good names, and she turns away suitors without land.",
+     "form": "respectable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that people often judge a neighborhood as respectable by its clean streets and well-kept homes, even before they know anything about its residents.",
+     "form": "respectable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists find that households earning a respectable middle income still struggle to save when housing and childcare costs rise faster than wages.",
+     "form": "respectable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The team finished with a respectable third place in the tournament, a strong result for a squad that had won only two games the year before.",
+     "form": "respectable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The senator earned a respectable share of the vote in the primary, enough to keep her campaign alive for the next round of elections.",
+     "form": "respectable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1005,
     "zipf": 3.71,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "respectabilis (Medieval Latin)",
+     "meaning": "worthy of regard"
+    },
+    {
+     "part": "respectare (Latin)",
+     "meaning": "to look back at, to regard"
+    },
+    {
+     "part": "-abilis (Latin suffix)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "Although the novelist was not famous, her first book sold a ______ number of copies, enough to pay for a year of rent and the cost of printing.",
+    "options": [
+     "meager",
+     "respectable",
+     "excessive",
+     "negligible"
+    ],
+    "answer": 1,
+    "why": "Selling enough copies to cover rent and printing describes a fairly good number."
    }
   },
   {
@@ -122065,15 +122278,128 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "connected with spiritual mystery or direct experience of the divine",
+     "synonyms": [
+      "spiritual",
+      "numinous",
+      "otherworldly"
+     ],
+     "antonyms": [
+      "worldly",
+      "ordinary"
+     ]
+    },
+    {
+     "pos": "adj",
+     "def": "having a mysterious, magical quality that seems beyond ordinary experience",
+     "synonyms": [
+      "enchanted",
+      "magical",
+      "uncanny"
+     ],
+     "antonyms": [
+      "mundane",
+      "ordinary"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The thirteenth-century Persian poet Rumi wrote mystical verse about longing for union with God, and his words are still read across the world today.",
+     "form": "mystical",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval Christian mystics such as Julian of Norwich described mystical visions of divine love that they said could not be fully explained in ordinary words.",
+     "form": "mystical",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists distinguish mystical interpretations of quantum mechanics from scientific explanations that can be tested through mathematical predictions and experiments.",
+     "form": "mystical",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Neuroscientists studying meditation report that people who describe mystical experiences often show unusual patterns of activity in brain regions tied to the sense of self.",
+     "form": "mystical",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the mystical old monk speaks in riddles on the mountaintop, and the young traveler slowly realizes that the riddles hold the answers he seeks.",
+     "form": "mystical",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the mystical fog rolls over the village each spring, and the children believe that spirits dance within it.",
+     "form": "mystical",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that mystical practices, such as silent retreats and group chanting, can create strong bonds among members of a religious community.",
+     "form": "mystical",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists note that mystical beliefs often shape how communities explain illness, weather, and fortune, especially where scientific medicine is not widely available.",
+     "form": "mystical",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Tourists flock to the ancient stone circle for the mystical atmosphere at sunrise, though local guides warn that the site has few historical records.",
+     "form": "mystical",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Wellness companies sell retreats promising a mystical journey of the spirit, though critics say that many of the claims cannot be tested.",
+     "form": "mystical",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1042,
     "zipf": 3.55,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "mysticus (Latin)",
+     "meaning": "of secret rites"
+    },
+    {
+     "part": "mystes (Greek)",
+     "meaning": "one initiated into secret rites"
+    },
+    {
+     "part": "myein (Greek)",
+     "meaning": "to close the eyes or lips"
+    }
+   ],
+   "context": {
+    "text": "Pilgrims climbed the mountain at dawn, hoping for a ______ moment in which they would feel a direct and unforgettable closeness to the divine.",
+    "options": [
+     "practical",
+     "temporary",
+     "mystical",
+     "profitable"
+    ],
+    "answer": 2,
+    "why": "A direct closeness to the divine is a spiritual, mystical experience."
    }
   },
   {
@@ -122086,15 +122412,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "expressing agreement or saying yes",
+     "synonyms": [
+      "positive",
+      "agreeing",
+      "consenting"
+     ],
+     "antonyms": [
+      "negative",
+      "dissenting"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "When the Continental Congress voted on independence in July 1776, the delegates of twelve colonies gave an affirmative answer, and New York later joined in approval.",
+     "form": "affirmative",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In March 1920, the Treaty of Versailles won forty-nine affirmative votes in the Senate, short of the two-thirds needed for ratification, so the United States never joined the League of Nations.",
+     "form": "affirmative",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In logic, an affirmative statement asserts that something is true, while a negative statement denies it, and scientists use both forms when testing ideas.",
+     "form": "affirmative",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Researchers studying animal cognition train subjects to press one button for an affirmative response and another to show that a stimulus is absent.",
+     "form": "affirmative",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the lawyer receives an affirmative reply when she asks whether the witness will testify against his former employer.",
+     "form": "affirmative",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the affirmative nod of the old king settles the matter, and the messenger rides off with the news.",
+     "form": "affirmative",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that affirmative responses to requests rise sharply when the request comes from a friend rather than a stranger.",
+     "form": "affirmative",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Linguists note that some languages mark an affirmative answer with a single word, while others repeat the verb of the question to say yes.",
+     "form": "affirmative",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The committee gave an affirmative answer to the funding request, and construction of the new library is expected to begin next spring.",
+     "form": "affirmative",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Pollsters reported that fifty-six percent of respondents gave affirmative answers when asked whether they supported the new tax plan.",
+     "form": "affirmative",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1027,
     "zipf": 3.57,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "affirmativus (Late Latin)",
+     "meaning": "expressing assent"
+    },
+    {
+     "part": "affirmare (Latin)",
+     "meaning": "to make firm, to assert"
+    },
+    {
+     "part": "ad- + firmus (Latin)",
+     "meaning": "to + firm, strong"
+    }
+   ],
+   "context": {
+    "text": "The pilot waited for the tower's reply, and when the radio crackled with a clear and ______ answer, she began the descent toward the runway.",
+    "options": [
+     "cryptic",
+     "sarcastic",
+     "hesitant",
+     "affirmative"
+    ],
+    "answer": 3,
+    "why": "Beginning the descent shows that permission to land was given."
    }
   },
   {
@@ -122107,15 +122533,132 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to pass disease-causing germs to a person, animal, or wound",
+     "synonyms": [
+      "contaminate",
+      "taint",
+      "pollute"
+     ],
+     "antonyms": []
+    },
+    {
+     "pos": "verb",
+     "def": "to spread a mood or feeling to others",
+     "synonyms": [
+      "influence",
+      "pervade",
+      "spread"
+     ],
+     "antonyms": []
+    },
+    {
+     "pos": "verb",
+     "def": "to introduce harmful software into a computer or network",
+     "synonyms": [
+      "compromise",
+      "corrupt",
+      "contaminate"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the Black Death of the fourteenth century, fleas carried by rats could infect people with the plague, and the disease spread quickly along trade routes.",
+     "form": "infect",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1854, John Snow traced a London cholera outbreak to a water pump, showing that the contaminated water had infected hundreds of people living nearby.",
+     "form": "infected",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Virologists explain that a virus must enter a living cell before it can infect the body, because it needs the cell's machinery to make copies of itself.",
+     "form": "infect",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Microbiologists warn that bacteria on an unwashed hand can infect a small cut, which is why doctors recommend cleaning wounds with soap and water.",
+     "form": "infect",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the despair of the old captain begins to infect the crew, and soon even the cheerful cook stops whistling in the galley.",
+     "form": "infect",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, a rumor infects the village like a fever, passing from house to house until no one remembers who started it.",
+     "form": "infects",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that enthusiasm can infect a crowd, for a few people cheering at a rally can quickly cause thousands of others to join in.",
+     "form": "infect",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists report that one gloomy colleague can infect a whole team with worry, since moods spread through tone of voice and body language.",
+     "form": "infect",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Health officials urged residents to wash their hands often, since the new virus can infect people who touch contaminated surfaces and then rub their eyes.",
+     "form": "infect",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Cybersecurity experts warn that a single careless click can infect a company's whole network, allowing hackers to steal data from thousands of computers.",
+     "form": "infect",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1007,
     "zipf": 3.36,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "inficere (Latin)",
+     "meaning": "to stain, to taint"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "into"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to do, to make"
+    }
+   ],
+   "context": {
+    "text": "After the accident, the nurse cleaned the wound thoroughly and covered it with a sterile bandage, because harmful bacteria could enter the damaged tissue, multiply, and ______ the surrounding area within days.",
+    "options": [
+     "infect",
+     "expose",
+     "irritate",
+     "weaken"
+    ],
+    "answer": 0,
+    "why": "Dirt and bacteria entering a cut can pass germs into it and cause illness."
    }
   },
   {
@@ -122128,15 +122671,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "wildly excited by fear or worry, acting in a hurried, disordered way",
+     "synonyms": [
+      "frenzied",
+      "panicked",
+      "desperate"
+     ],
+     "antonyms": [
+      "calm",
+      "composed"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the Great Fire of London in 1666, frantic residents loaded carts with furniture and fled toward the fields as flames raced through narrow streets.",
+     "form": "frantic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In the last days of the Roman Empire in the West, frantic officials sent urgent requests for troops to distant provinces, though few reinforcements ever arrived.",
+     "form": "frantic",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists observe that a mother bird will make frantic calls and dive at intruders when a predator comes near her nest.",
+     "form": "frantic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Emergency physicians explain that frantic behavior with rapid breathing and trembling may signal an acute stress response that needs careful assessment.",
+     "form": "frantic",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the frantic mother searches the crowded market for her missing son, calling his name until her voice breaks.",
+     "form": "frantic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the frantic captain orders the crew to lower the boats as the ship begins to tilt in the roaring storm.",
+     "form": "frantic",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that frantic crowds in a disaster often behave more cooperatively than films suggest, as strangers help one another reach safety.",
+     "form": "frantic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that frantic parents reacting to sudden emergencies often struggle to recall basic instructions until their breathing slows.",
+     "form": "frantic",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Emergency crews made frantic efforts to reach the trapped miners, drilling through rock for three days as air and food ran low.",
+     "form": "frantic",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Stranded passengers made frantic calls to the airline after the storm cancelled flights, and phone lines were jammed for hours.",
+     "form": "frantic",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 604,
     "zipf": 3.33,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "phrenetikos (Greek)",
+     "meaning": "delirious, mad"
+    },
+    {
+     "part": "phren (Greek)",
+     "meaning": "mind, diaphragm"
+    },
+    {
+     "part": "-ikos (Greek suffix)",
+     "meaning": "of the nature of"
+    }
+   ],
+   "context": {
+    "text": "With only five minutes left to catch the train, the ______ traveler ran through the station, knocking over bags and shouting for people to move aside.",
+    "options": [
+     "careful",
+     "frantic",
+     "curious",
+     "bored"
+    ],
+    "answer": 1,
+    "why": "Running and shouting in a hurry shows disorderly, fearful rushing."
    }
   },
   {
@@ -122149,15 +122792,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "not wanted or not gladly received",
+     "synonyms": [
+      "unwanted",
+      "undesired",
+      "uninvited"
+     ],
+     "antonyms": [
+      "welcome",
+      "desired"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Roman governor's arrival in the village was unwelcome, for his soldiers demanded food and lodging and left the farmers with empty storehouses.",
+     "form": "unwelcome",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After 1945, many Eastern European families received unwelcome visits from officials who questioned their loyalties, and neighbors learned to keep their opinions private.",
+     "form": "unwelcome",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ecologists warn that an unwelcome new species, such as a fast-growing weed, can crowd out native plants and disturb the balance of a lake or forest.",
+     "form": "unwelcome",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Medical researchers note that unwelcome side effects, such as persistent nausea or dizziness, can discourage patients from continuing a medicine.",
+     "form": "unwelcome",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the unwelcome letter from the tax collector arrives on the morning of the wedding, casting a shadow over the household.",
+     "form": "unwelcome",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the unwelcome news of the war reaches the village at harvest time, and the festival ends in silence.",
+     "form": "unwelcome",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that unwelcome attention in public places, such as staring or comments from strangers, can make people feel unsafe and change their daily routes.",
+     "form": "unwelcome",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Workplace researchers say that unwelcome comments about appearance create a hostile atmosphere, and employers are advised to set clear rules and respond quickly to complaints.",
+     "form": "unwelcome",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Residents voiced strong objections to the unwelcome plan for a waste plant near the school, and hundreds attended the angry public meeting.",
+     "form": "unwelcome",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many users find unwelcome pop-up advertisements annoying, and some companies now offer paid versions of their apps that remove them.",
+     "form": "unwelcome",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 960,
     "zipf": 3.14,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "wilcuma (Old English)",
+     "meaning": "a welcome guest"
+    },
+    {
+     "part": "willa + cuma (Old English)",
+     "meaning": "desire, pleasure + comer"
+    }
+   ],
+   "context": {
+    "text": "The visitor's loud complaints about the food made him thoroughly ______ at the dinner, and the other diners quietly hoped he would leave early.",
+    "options": [
+     "unwelcome",
+     "famous",
+     "expected",
+     "hungry"
+    ],
+    "answer": 0,
+    "why": "Guests who spoil the evening and whom others hope will leave are not wanted."
    }
   },
   {
@@ -122170,15 +122913,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "lacking the qualities that deserve respect, praise, or reward",
+     "synonyms": [
+      "undeserving",
+      "unfit",
+      "ignoble"
+     ],
+     "antonyms": [
+      "deserving",
+      "admirable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1215, the barons of England argued that King John was unworthy of his crown, since he broke old customs and taxed his subjects without consent.",
+     "form": "unworthy",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After Nero's death in AD 68, Roman historians portrayed him as unworthy of imperial authority, stressing his cruelty and extravagance.",
+     "form": "unworthy",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Clinical psychologists investigate how persistent self-criticism can lead people to believe they are unworthy of affection, even when they receive steady support.",
+     "form": "unworthy",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Environmental scientists warned that the proposed dam was unworthy of approval, because its flawed data ignored severe risks to downstream wetlands.",
+     "form": "unworthy",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the proud young heir feels unworthy of the humble girl's kindness, and he quietly resolves to earn her good opinion.",
+     "form": "unworthy",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the unworthy knight boasts of battles he never fought, and the villagers soon see through his empty words.",
+     "form": "unworthy",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that people who grow up in constant criticism may feel unworthy of success, and they sometimes avoid opportunities that others would grasp.",
+     "form": "unworthy",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists note that feeling unworthy can discourage people from asking for help, even when family and friends would gladly give it.",
+     "form": "unworthy",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics called the film unworthy of its famous director, saying that its weak script and lazy editing wasted a talented cast.",
+     "form": "unworthy",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The committee judged the proposal unworthy of funding, since it offered few details and had no clear plan to measure results.",
+     "form": "unworthy",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 998,
     "zipf": 3.2,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "weorth (Old English)",
+     "meaning": "having value, deserving"
+    }
+   ],
+   "context": {
+    "text": "The judge rejected the lawyer's weak and careless argument as ______ of the court's time, since it offered no evidence and ignored every earlier ruling.",
+    "options": [
+     "proud",
+     "fond",
+     "capable",
+     "unworthy"
+    ],
+    "answer": 3,
+    "why": "An argument with no evidence does not deserve the court's attention."
    }
   },
   {
@@ -122191,15 +123030,111 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a feeling of great surprise and wonder",
+     "synonyms": [
+      "astonishment",
+      "wonder",
+      "awe"
+     ],
+     "antonyms": [
+      "boredom",
+      "indifference"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "When Galileo showed the moons of Jupiter to curious visitors in 1610, many viewers stared in amazement, for the sight challenged the old idea that everything circled Earth.",
+     "form": "amazement",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Crowds watched in amazement as a balloon carrying a sheep, a duck, and a rooster rose above Versailles in September 1783.",
+     "form": "amazement",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers expressed amazement when deep-space images revealed thousands of distant galaxies in a tiny patch of sky once thought empty.",
+     "form": "amazement",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists reported amazement at the discovery of fish living near deep-sea vents, where no sunlight reaches and the water is heated by volcanic activity.",
+     "form": "amazement",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the girl gazes in amazement at the glittering ballroom, never having imagined that so many candles could burn in one room.",
+     "form": "amazement",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old fisherman stares in amazement as the whale rises beside his boat and spouts a plume of silver water.",
+     "form": "amazement",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that children often express amazement at ordinary events, such as snow or a rainbow, in ways that remind adults to notice the world.",
+     "form": "amazement",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists have recorded the amazement of villagers who met unfamiliar technology, such as film, noting how their reactions reflected existing beliefs.",
+     "form": "amazement",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Commentators expressed amazement when the underdog team scored three goals in ten minutes to win the final, a result almost no one had predicted.",
+     "form": "amazement",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Crowds gathered in amazement as engineers unveiled a solar-powered ferry that can cross the harbor without burning any fuel.",
+     "form": "amazement",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 461,
     "zipf": 3,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "amasian (Old English)",
+     "meaning": "to confuse, stupefy"
+    },
+    {
+     "part": "-ment (Latin suffix)",
+     "meaning": "result or state"
+    }
+   ],
+   "context": {
+    "text": "The audience watched in ______ as the magician made the huge elephant vanish from the stage in a single flash of light and a puff of smoke.",
+    "options": [
+     "sorrow",
+     "suspicion",
+     "amazement",
+     "anger"
+    ],
+    "answer": 2,
+    "why": "A vanishing elephant would fill the audience with great surprise and wonder."
    }
   },
   {
@@ -122212,15 +123147,125 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a feeling of mild anger or impatience",
+     "synonyms": [
+      "irritation",
+      "vexation",
+      "displeasure"
+     ],
+     "antonyms": [
+      "delight",
+      "contentment"
+     ]
+    },
+    {
+     "pos": "noun",
+     "def": "a thing that bothers or irritates someone",
+     "synonyms": [
+      "nuisance",
+      "irritant",
+      "bother"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman writers recorded their annoyance at the noise of city streets, where carts clattered through the night and shopkeepers shouted from dawn.",
+     "form": "annoyance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Benjamin Franklin wrote about the annoyance of smoky fireplaces and described a better fireplace design that reduced indoor smoke.",
+     "form": "annoyance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Scientists in a noise study found that traffic sounds cause annoyance even at moderate levels, and that people exposed to them for years sleep less well.",
+     "form": "annoyance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Entomologists note that mosquitoes are a minor annoyance in cool weather but become a serious health threat in tropical regions, where they carry disease.",
+     "form": "annoyance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the headmaster's annoyance grows with every late arrival, until he finally slams the register shut and sends the offenders home.",
+     "form": "annoyance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the baker's chief annoyance is a stray cat that steals loaves from the window each night and ignores every attempt to scare it away.",
+     "form": "annoyance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that small annoyances, such as slow lines and rude drivers, can build into lasting resentment toward strangers if people never discuss them.",
+     "form": "annoyances",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists note that annoyance is a milder feeling than rage, though repeated irritation over small things can lead to angry outbursts later on.",
+     "form": "annoyance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The senator showed visible annoyance when reporters asked about the old scandal for the third time, and she ended the interview abruptly.",
+     "form": "annoyance",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Commuters voiced annoyance at the repeated delays, and the railway company offered discounts on monthly tickets in response to the angry messages.",
+     "form": "annoyance",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 606,
     "zipf": 3.33,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "enoier (Old French)",
+     "meaning": "to vex, to be hateful"
+    },
+    {
+     "part": "in odio (Latin)",
+     "meaning": "in hatred"
+    },
+    {
+     "part": "odium (Latin)",
+     "meaning": "hatred, dislike"
+    }
+   ],
+   "context": {
+    "text": "One student's habit of tapping his pen against the desk throughout the exam caused growing ______ among the students, who could no longer concentrate.",
+    "options": [
+     "anxiety",
+     "embarrassment",
+     "annoyance",
+     "disappointment"
+    ],
+    "answer": 2,
+    "why": "Constant tapping that prevents concentration causes irritation."
    }
   },
   {
