@@ -1,0 +1,1040 @@
+[
+  {
+    "id": "dreary",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "dull, gloomy, and lacking cheer or interest",
+        "synonyms": [
+          "gloomy",
+          "dismal",
+          "bleak"
+        ],
+        "antonyms": [
+          "cheerful",
+          "bright"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Charles Dickens depicted the dreary workhouses of nineteenth-century England, where poor residents ate thin gruel in bleak rooms with little hope of escape.",
+        "form": "dreary",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The dreary winter of 1777-78 at Valley Forge tested George Washington's army, as cold, hunger, and disease thinned the ranks of the soldiers.",
+        "form": "dreary",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Meteorologists note that a dreary stretch of gray, overcast days in winter can lower the mood of many people, since weak sunlight affects the body's natural rhythms.",
+        "form": "dreary",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists studying Arctic regions describe the dreary tundra in November, when the sun barely rises, the ground is frozen, and few animals remain active.",
+        "form": "dreary",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine moves into a dreary boarding house where the wallpaper peels, the soup is cold, and no one ever speaks at dinner.",
+        "form": "dreary",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the narrator describes a dreary banquet where guests exchange predictable compliments and listen to the host repeat stories everyone already knows.",
+        "form": "dreary",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that dreary public spaces, with broken lamps and empty lots, can lower residents' sense of pride and reduce the time they spend outdoors.",
+        "form": "dreary",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators report that dreary lessons, filled with long lectures and no discussion, make students lose interest and weaken their desire to learn.",
+        "form": "dreary",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Commuters described the dreary station as cold and dirty, and city officials promised a renovation with bright lighting and new benches.",
+        "form": "dreary",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Critics called the film dreary and slow, noting that its gray landscapes and quiet scenes left audiences feeling drained rather than moved.",
+        "form": "dreary",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "drerig (Old English)",
+        "meaning": "sad, bloody, cruel"
+      },
+      {
+        "part": "dreor (Old English)",
+        "meaning": "gore, gloom"
+      }
+    ],
+    "context": {
+      "text": "After the festival ended and the tourists left, the old seaside town felt so ______ that even the shopkeepers stopped sweeping and simply stared at the wet street.",
+      "options": [
+        "dreary",
+        "ancient",
+        "spacious",
+        "crowded"
+      ],
+      "answer": 0,
+      "why": "Days of rain and gray sky create a dull, gloomy mood."
+    }
+  },
+  {
+    "id": "unfavorable",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "not helpful or approving; likely to cause harm or failure",
+        "synonyms": [
+          "adverse",
+          "negative",
+          "disadvantageous"
+        ],
+        "antonyms": [
+          "favorable",
+          "advantageous"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The unfavorable winds that blew against the Spanish Armada in 1588 scattered its ships and forced many to sail around Scotland, where storms wrecked them.",
+        "form": "unfavorable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The unfavorable treaties imposed on Qing China after the Opium Wars opened more ports to foreign traders and limited its freedom to set tariffs.",
+        "form": "unfavorable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Meteorologists say that unfavorable weather conditions, such as strong crosswinds and low clouds, frequently disrupt aviation schedules and reduce visibility near runways.",
+        "form": "unfavorable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists note that unfavorable conditions, such as drought or extreme cold, can cause some seeds to stay dormant for years until the environment improves.",
+        "form": "unfavorable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the unfavorable review of his first play wounds the young writer, and he vows never to show his work to critics again.",
+        "form": "unfavorable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the sailors read the unfavorable signs in the sky and decide to wait in the harbor rather than risk the crossing.",
+        "form": "unfavorable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that unfavorable first impressions can last for years, since people often interpret later behavior in ways that confirm their early opinions.",
+        "form": "unfavorable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists note that unfavorable exchange rates can hurt exporters, since their goods become more expensive for buyers in other countries.",
+        "form": "unfavorable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The mayor's approval rating fell after an unfavorable report on city spending, and critics demanded a full public explanation of the missing funds.",
+        "form": "unfavorable",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Investors reacted to the unfavorable earnings report by selling shares, and the company's stock price fell by nearly ten percent in a single day.",
+        "form": "unfavorable",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "un- (Old English)",
+        "meaning": "not"
+      },
+      {
+        "part": "favor (Latin)",
+        "meaning": "goodwill, support"
+      },
+      {
+        "part": "-able (Latin suffix)",
+        "meaning": "able to be"
+      }
+    ],
+    "context": {
+      "text": "The pilot waited on the ground because ______ winds were forecast, and she knew that taking off in such conditions could put the passengers at risk.",
+      "options": [
+        "steady",
+        "unfavorable",
+        "seasonal",
+        "coastal"
+      ],
+      "answer": 1,
+      "why": "Winds that make flight risky are conditions that work against success."
+    }
+  },
+  {
+    "id": "miscellaneous",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "made up of various kinds that do not fit one group",
+        "synonyms": [
+          "assorted",
+          "varied",
+          "mixed"
+        ],
+        "antonyms": [
+          "uniform",
+          "homogeneous"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Archaeologists excavating the ancient Roman fort found miscellaneous objects, including coins, buttons, pottery pieces, and a child's carved toy, scattered in the old barracks.",
+        "form": "miscellaneous",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Victorian explorer's trunk held miscellaneous items from his travels, such as seashells, feathers, bits of cloth, and a dented brass compass.",
+        "form": "miscellaneous",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Laboratory technicians keep an inventory of miscellaneous supplies, including spare glassware, sample containers, measuring tools, and unused protective equipment.",
+        "form": "miscellaneous",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Zoologists note that the stomach of a stranded whale held miscellaneous trash, including plastic bags, ropes, and fishing nets collected from the ocean.",
+        "form": "miscellaneous",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the attic is filled with miscellaneous treasures, from broken clocks to faded photographs, and the children spend whole afternoons sorting through them.",
+        "form": "miscellaneous",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the peddler's cart carries miscellaneous goods, from needles to lanterns, and the villagers crowd around when it enters the square.",
+        "form": "miscellaneous",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that families often keep miscellaneous papers in a drawer, such as warranties and old receipts, until a crisis demands that someone find them.",
+        "form": "miscellaneous",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists examining household budgets often group miscellaneous purchases together when individual expenses are too small to justify separate categories.",
+        "form": "miscellaneous",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Volunteers collected miscellaneous donations after the flood, including blankets, canned food, toys, and books, and sorted them into boxes for each family.",
+        "form": "miscellaneous",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The auction featured miscellaneous lots, from antique clocks to stamp collections, and bidders traveled from several countries for the sale.",
+        "form": "miscellaneous",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "miscellaneus (Latin)",
+        "meaning": "mixed"
+      },
+      {
+        "part": "miscellus (Latin)",
+        "meaning": "mixed"
+      },
+      {
+        "part": "miscere (Latin)",
+        "meaning": "to mix"
+      }
+    ],
+    "context": {
+      "text": "The junk drawer held ______ objects, including a few batteries, a rubber band, an old key, a button, and a pencil with no point.",
+      "options": [
+        "decorative",
+        "fragile",
+        "miscellaneous",
+        "valuable"
+      ],
+      "answer": 2,
+      "why": "A drawer holding batteries, a key, a button, and a pencil contains many unrelated things."
+    }
+  },
+  {
+    "id": "animate",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to give life, energy, or spirit to something",
+        "synonyms": [
+          "enliven",
+          "invigorate",
+          "energize"
+        ],
+        "antonyms": [
+          "deaden",
+          "devitalize"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The ideals of liberty and equality animated the leaders of the American Revolution, who risked their lives and fortunes to challenge the power of the British Crown.",
+        "form": "animated",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "A deep faith animated medieval cathedral builders, who spent decades or even generations on a single church that they might never see completed.",
+        "form": "animated",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Luigi Galvani showed that electrical stimulation could animate a dissected frog's leg, making its muscles contract without any voluntary movement.",
+        "form": "animate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Physiologists note that a surge of adrenaline can animate a tired body, quickly raising the heart rate and sharpening alertness in moments of danger.",
+        "form": "animate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine's laughter animates the gloomy house, and even the stern butler allows himself a smile for the first time in years.",
+        "form": "animates",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old wizard whispers a spell to animate the clay figure, which slowly rises and walks to the door.",
+        "form": "animate",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that a strong sense of shared purpose can animate a community, motivating neighbors to rebuild a park or organize a market.",
+        "form": "animate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Anthropologists describe how a festival can animate a quiet town, drawing visitors, filling streets with music, and bringing new income to local shops.",
+        "form": "animate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The new coach hoped to animate a tired team by changing the training schedule and giving younger players a chance to start.",
+        "form": "animate",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Business leaders said that a clear mission could animate employees, who are more likely to work with energy when they understand the purpose of their jobs.",
+        "form": "animate",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "animare (Latin)",
+        "meaning": "to give life to"
+      },
+      {
+        "part": "anima (Latin)",
+        "meaning": "breath, life, soul"
+      }
+    ],
+    "context": {
+      "text": "The conductor raised her arms, and the first notes seemed to ______ the sleepy audience, who suddenly sat forward in their seats with bright, eager faces.",
+      "options": [
+        "punish",
+        "confuse",
+        "dismiss",
+        "animate"
+      ],
+      "answer": 3,
+      "why": "Music that wakes a sleepy audience gives it energy and life."
+    }
+  },
+  {
+    "id": "authorize",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to give official permission for something",
+        "synonyms": [
+          "approve",
+          "sanction",
+          "permit"
+        ],
+        "antonyms": [
+          "forbid",
+          "prohibit"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In 1803, Congress voted to authorize the funds needed for the Louisiana Purchase, which doubled the size of the United States for about fifteen million dollars.",
+        "form": "authorize",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In 1215, rebellious barons forced King John to accept a charter stating that only a royal council could authorize new taxes.",
+        "form": "authorize",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Pharmacologists explain that a medicine cannot reach the market until government regulators authorize it, after reviewing the results of tests on safety and effectiveness.",
+        "form": "authorize",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Before a commercial rocket launch can proceed, the relevant regulatory agency must authorize the operation after reviewing applicable safety requirements.",
+        "form": "authorize",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the duchess signs the document that will authorize her son's marriage, though her hand trembles as she writes her name.",
+        "form": "authorize",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old queen authorizes the knight to search the castle, and he sets off with a lantern and a heavy ring of keys.",
+        "form": "authorizes",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that parents often authorize older children to make small decisions, such as choosing clothes, so that the children learn responsibility gradually.",
+        "form": "authorize",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "In many legal systems, a judge must authorize a search of a private home unless a recognized exception to the warrant requirement applies.",
+        "form": "authorize",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The city council voted to authorize a new subway line, and construction is expected to begin once the funding plan is finished.",
+        "form": "authorize",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The bank said it would not process the payment unless the account holder authorized it by entering a code sent to her phone.",
+        "form": "authorized",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "auctorizare (Medieval Latin)",
+        "meaning": "to give permission"
+      },
+      {
+        "part": "auctor (Latin)",
+        "meaning": "originator, promoter"
+      },
+      {
+        "part": "-izare (Greek-Latin suffix)",
+        "meaning": "to make, to treat as"
+      }
+    ],
+    "context": {
+      "text": "The principal had to ______ the field trip before the class could go, signing a form that gave permission for the bus to leave the school at nine.",
+      "options": [
+        "authorize",
+        "delay",
+        "imagine",
+        "overhear"
+      ],
+      "answer": 0,
+      "why": "Signing a form that gives permission is how the trip is officially approved."
+    }
+  },
+  {
+    "id": "deprive",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to take something needed away from someone, or keep it from them",
+        "synonyms": [
+          "strip",
+          "rob",
+          "dispossess"
+        ],
+        "antonyms": [
+          "provide",
+          "grant"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The harsh laws imposed after the Civil War, known as Black Codes, sought to deprive freed people of their rights, and the Fourteenth Amendment was written in response.",
+        "form": "deprive",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The British Navy's blockade of Germany in the First World War aimed to deprive the enemy of food and supplies, and many civilians suffered from hunger.",
+        "form": "deprive",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physiologists explain that if the brain is deprived of oxygen for even a few minutes, cells begin to die and permanent damage can result.",
+        "form": "deprived",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Botanists find that plants deprived of light grow tall and pale as they stretch toward any source of brightness, a pattern that shows how much they depend on sunlight.",
+        "form": "deprived",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the cruel guardian deprives the orphan of food and warmth, and the boy dreams every night of running away.",
+        "form": "deprives",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the vengeful monarch deprives the fallen duke of his ancestral lands and banishes him from the kingdom forever.",
+        "form": "deprives",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that children deprived of attention in the first years of life often struggle later with trust and language, though supportive care can reduce harm.",
+        "form": "deprived",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Legal scholars explain that governments may not deprive a person of liberty without a fair process, a principle found in many national constitutions.",
+        "form": "deprive",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Aid agencies warned that the siege would deprive thousands of residents of clean water, and doctors expected a rise in disease within weeks.",
+        "form": "deprive",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Studies show that teenagers deprived of sleep by early school start times often struggle to concentrate, and some districts are moving classes to later hours.",
+        "form": "deprived",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "deprivare (Medieval Latin)",
+        "meaning": "to take away"
+      },
+      {
+        "part": "de- (Latin)",
+        "meaning": "away, completely"
+      },
+      {
+        "part": "privare (Latin)",
+        "meaning": "to rob, to release"
+      }
+    ],
+    "context": {
+      "text": "The harsh winter threatened to ______ the villagers of firewood, since the snow had buried the forest and the old wagon road had washed out.",
+      "options": [
+        "inform",
+        "deprive",
+        "accuse",
+        "remind"
+      ],
+      "answer": 1,
+      "why": "Snow burying the forest would keep the villagers from getting needed firewood."
+    }
+  },
+  {
+    "id": "unproductive",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "not producing much, or not achieving useful results",
+        "synonyms": [
+          "fruitless",
+          "futile",
+          "ineffective"
+        ],
+        "antonyms": [
+          "fruitful",
+          "productive"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Many historians describe the early years of the Articles of Confederation as unproductive, since Congress lacked the power to tax and could not solve the nation's debts.",
+        "form": "unproductive",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Medieval farmers learned that leaving land fallow for a year was not unproductive, since the rest allowed the soil to recover its richness.",
+        "form": "unproductive",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Agricultural scientists find that unproductive soil, poor in nutrients, can often be improved with compost and crop rotation over several seasons.",
+        "form": "unproductive",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Ecologists note that an unproductive lake, with few nutrients, supports little plant life and therefore few fish, though its water is often very clear.",
+        "form": "unproductive",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the sailor looks back on his unproductive years ashore, realizing he had wasted his youth without learning a trade.",
+        "form": "unproductive",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the detective abandons an unproductive investigation after weeks of questioning witnesses without discovering any useful evidence.",
+        "form": "unproductive",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that unproductive meetings, with no clear agenda, waste hours of workers' time and reduce trust in managers.",
+        "form": "unproductive",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists note that unproductive investment, such as expensive buildings that no one uses, can drain public funds without raising living standards.",
+        "form": "unproductive",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The coach called the practice unproductive, since players arrived late, ignored the drills, and left without improving any of their skills.",
+        "form": "unproductive",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Analysts say the long negotiations were unproductive, since both sides repeated the same demands and no agreement was reached on any issue.",
+        "form": "unproductive",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "un- (Old English)",
+        "meaning": "not"
+      },
+      {
+        "part": "productivus (Medieval Latin)",
+        "meaning": "able to produce"
+      },
+      {
+        "part": "producere (Latin)",
+        "meaning": "to bring forth"
+      }
+    ],
+    "context": {
+      "text": "After hours of talking in circles, the committee decided that the meeting had been ______ and ended it without making a single decision.",
+      "options": [
+        "thrilling",
+        "reckless",
+        "unproductive",
+        "secretive"
+      ],
+      "answer": 2,
+      "why": "Talking in circles with no decisions achieved nothing useful."
+    }
+  },
+  {
+    "id": "preferable",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "more desirable or suitable than another choice",
+        "synonyms": [
+          "better",
+          "superior",
+          "more desirable"
+        ],
+        "antonyms": [
+          "inferior",
+          "worse"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Many Roman senators judged exile preferable to execution, and some chose to leave the city rather than face the emperor's wrath.",
+        "form": "preferable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After the horrors of trench warfare, many soldiers of the First World War considered almost any life preferable to a return to the front.",
+        "form": "preferable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Engineers often find that a simple design is preferable to a complex one, since fewer parts means fewer chances for something to fail.",
+        "form": "preferable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Doctors say that a short walk after dinner is preferable to lying down, since light activity can help the body control blood sugar.",
+        "form": "preferable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine decides that poverty is preferable to a loveless marriage, and she leaves her father's house with only a small bag.",
+        "form": "preferable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the fox decides that hunger is preferable to the farmer's trap, and he turns away from the plump hen in the yard.",
+        "form": "preferable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that many young families consider renting preferable to buying in expensive cities, since it allows them to move for new jobs.",
+        "form": "preferable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists note that when prices are rising quickly, spending money now can be preferable to saving it, since its value may fall next year.",
+        "form": "preferable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The mayor said that repairing the old bridge was preferable to building a new one, since the cost would be much lower and the work much faster.",
+        "form": "preferable",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Travel experts say that booking flights early is preferable to waiting until the last minute, since prices rise sharply near the departure date.",
+        "form": "preferable",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "praeferabilis (Late Latin)",
+        "meaning": "worthy to be preferred"
+      },
+      {
+        "part": "praeferre (Latin)",
+        "meaning": "to carry before, to place above"
+      },
+      {
+        "part": "prae- + ferre (Latin)",
+        "meaning": "before + to carry"
+      }
+    ],
+    "context": {
+      "text": "The hikers decided that a night in the crowded shelter was far ______ to sleeping outside in the freezing rain without a tent.",
+      "options": [
+        "comparable",
+        "irrelevant",
+        "similar",
+        "preferable"
+      ],
+      "answer": 3,
+      "why": "A shelter is the better choice than the freezing rain."
+    }
+  },
+  {
+    "id": "envious",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "feeling longing, often with resentment, for another person's advantages or possessions",
+        "synonyms": [
+          "jealous",
+          "covetous",
+          "resentful"
+        ],
+        "antonyms": [
+          "content",
+          "satisfied"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "At Versailles, envious nobles whispered against anyone who gained the king's favor, coveting their titles, pensions, and apartments near the royal bedchamber.",
+        "form": "envious",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "In ancient Athens, envious rivals of Pericles attacked his friends in court, according to later writers such as Plutarch, hoping to weaken his influence.",
+        "form": "envious",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Some primatologists say monkeys that reject a smaller reward after watching a neighbor get more may be envious, though other explanations remain possible.",
+        "form": "envious",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Psychologists find that envious feelings often rise on social media, where people compare their ordinary lives with the carefully chosen highlights posted by friends.",
+        "form": "envious",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the envious sister watches the heroine dance with the prince, and her smile grows tight and cold.",
+        "form": "envious",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the envious shepherd hides his neighbor's best lamb, hoping to see the man's fortunes fall.",
+        "form": "envious",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that envious attitudes can spread in a workplace when pay differences are secret, since people suspect that others are treated better.",
+        "form": "envious",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists distinguish an envious reaction to a neighbor's wealth from objections to inequality based on broader ideas of fairness, though the two are hard to separate.",
+        "form": "envious",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Fans said they were envious of the lucky winner who traveled to the finals, and some joked online that they wanted her seat on the plane.",
+        "form": "envious",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The champion's envious rivals complained that her sponsors gave her unfair advantages, though officials said the rules had been followed.",
+        "form": "envious",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "invidiosus (Latin)",
+        "meaning": "full of envy"
+      },
+      {
+        "part": "invidia (Latin)",
+        "meaning": "envy, ill will"
+      },
+      {
+        "part": "invidere (Latin)",
+        "meaning": "to look at with ill will"
+      }
+    ],
+    "context": {
+      "text": "Watching her neighbor unpack a brand-new car, the ______ woman wondered why some people always seemed to have more luck and more money than she did.",
+      "options": [
+        "envious",
+        "amused",
+        "careless",
+        "sleepy"
+      ],
+      "answer": 0,
+      "why": "Wondering why others have more luck and money shows resentful longing."
+    }
+  },
+  {
+    "id": "bearable",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "possible to endure, though unpleasant",
+        "synonyms": [
+          "tolerable",
+          "endurable",
+          "manageable"
+        ],
+        "antonyms": [
+          "intolerable",
+          "unendurable"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The winter of 1709 in France was so cold that even wine froze, and the king's ministers could do little to make the hunger of the poor bearable.",
+        "form": "bearable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The cool breezes of the Alps made the summers bearable for the wealthy Romans who built villas in the hills.",
+        "form": "bearable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Physiologists explain that pain can be bearable when it is brief or expected, since the brain's response changes with context and with what a person believes will happen.",
+        "form": "bearable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Climate scientists note that extreme heat is often more bearable in dry regions, where sweat evaporates quickly, than in humid areas, though it can still be dangerous.",
+        "form": "bearable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the hero finds the long journey bearable only because of a small photograph hidden in his coat pocket.",
+        "form": "bearable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old sailor says that the voyage was bearable once he learned to ignore the hunger and think of home.",
+        "form": "bearable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists find that a stressful job becomes bearable when workers feel supported by colleagues, even if the pay remains low.",
+        "form": "bearable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists note that grief often becomes more bearable with time and support, though it may return suddenly on anniversaries.",
+        "form": "bearable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Residents said that the new air conditioners made the summer bearable, though the electric bills rose sharply in July and August.",
+        "form": "bearable",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Hospital staff said that new pain medicine made the recovery bearable for the patients, who had earlier struggled to sleep through the night.",
+        "form": "bearable",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "beran (Old English)",
+        "meaning": "to carry, to endure"
+      },
+      {
+        "part": "-able (Latin suffix)",
+        "meaning": "able to be"
+      }
+    ],
+    "context": {
+      "text": "The heat in the tent was nearly too much, but a cool breeze and a drink of water made the afternoon just ______ enough for the campers to rest.",
+      "options": [
+        "festive",
+        "profitable",
+        "bearable",
+        "permanent"
+      ],
+      "answer": 2,
+      "why": "A breeze and water make the heat possible to endure."
+    }
+  }
+]
