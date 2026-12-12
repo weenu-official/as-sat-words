@@ -93028,15 +93028,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "bright, glowing light, or a glowing look of joy",
+     "synonyms": [
+      "brilliance",
+      "glow",
+      "luminosity"
+     ],
+     "antonyms": [
+      "gloom",
+      "dullness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Gothic cathedral builders filled their walls with stained glass so that the radiance of colored sunlight would seem to bring a heavenly glow into the stone interior.",
+     "form": "radiance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Victorian painters such as Turner were praised for capturing the radiance of sunrise over water, using thin layers of yellow and gold to suggest light itself.",
+     "form": "radiance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers measure the radiance of a planet's sunlit clouds to study how much solar energy the atmosphere reflects back into space.",
+     "form": "radiance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Snow reflects much of the sun's radiance, and this strong reflection can damage unprotected eyes of mountain climbers after only a few hours at high altitude.",
+     "form": "radiance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the bride's face glows with such radiance at the altar that even the grumbling old uncle stops complaining and smiles.",
+     "form": "radiance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the lantern's radiance fills the cave, turning the dripping walls to gold and revealing a path the travelers had missed.",
+     "form": "radiance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that graduations fill families with radiance, as relatives gather in their best clothes to celebrate a milestone together.",
+     "form": "radiance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that genuine happiness gives a face a distinct radiance, because real smiles engage the muscles around the eyes.",
+     "form": "radiance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Photographers praised the evening radiance of the city skyline, when the setting sun turned the glass towers a warm orange.",
+     "form": "radiance",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The singer arrived at the awards ceremony with a radiance that drew the cameras, her silver dress catching every flash of light.",
+     "form": "radiance",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 468,
     "zipf": 3.04,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "radiantia (Latin)",
+     "meaning": "a shining, gleam"
+    },
+    {
+     "part": "radiare (Latin)",
+     "meaning": "to emit rays, to shine"
+    },
+    {
+     "part": "radius (Latin)",
+     "meaning": "ray, spoke of a wheel"
+    }
+   ],
+   "context": {
+    "text": "The children gasped at the sudden ______ on their mother's face when she opened the letter and learned she had won the prize, and the whole kitchen seemed brighter.",
+    "options": [
+     "shadow",
+     "coolness",
+     "radiance",
+     "weight"
+    ],
+    "answer": 2,
+    "why": "A face lighting up with joy shows a glowing look of happiness."
    }
   },
   {
@@ -93049,15 +93149,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the quality of being ridiculous or clearly senseless",
+     "synonyms": [
+      "ridiculousness",
+      "foolishness",
+      "irrationality"
+     ],
+     "antonyms": [
+      "sense",
+      "reasonableness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Jonathan Swift's 1729 essay on eating children exposed the absurdity of ignoring the poor, using shocking exaggeration to make readers see their own indifference.",
+     "form": "absurdity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Salem witch trials of 1692 exposed the absurdity of accepting spectral evidence, as claims of supernatural visions helped condemn innocent people.",
+     "form": "absurdity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Scientists point out the absurdity of the old belief that heavy objects always fall faster, a claim that a simple experiment with two stones disproves.",
+     "form": "absurdity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Physicists sometimes admit that quantum theory has a strange air of absurdity, since particles can seem to be in two places until measured.",
+     "form": "absurdity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the narrator laughs at the absurdity of the court's rules, which demand three signatures to approve a request to leave the room.",
+     "form": "absurdity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the absurdity of the king's decrees grows each day, until he orders the sun to rise only after he finishes breakfast.",
+     "form": "absurdity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that bureaucracy can produce absurdities, such as a form that must be signed by an office that no longer exists.",
+     "form": "absurdities",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that humor often rests on absurdity, as people laugh when an idea breaks the logic they expected in a familiar situation.",
+     "form": "absurdity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Comedians often mock the absurdity of airport security rules, joking about travelers who must remove their shoes but may carry a large bag of snacks.",
+     "form": "absurdity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Voters complained about the absurdity of the new parking law, which fined drivers for leaving cars on streets that had no signs.",
+     "form": "absurdity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 471,
     "zipf": 3.21,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "absurditas (Latin)",
+     "meaning": "dissonance, senselessness"
+    },
+    {
+     "part": "absurdus (Latin)",
+     "meaning": "out of tune, senseless"
+    },
+    {
+     "part": "surdus (Latin)",
+     "meaning": "deaf, dull-sounding"
+    }
+   ],
+   "context": {
+    "text": "The crowd burst out laughing at the sheer ______ of the rule, which required citizens to ask permission before asking for permission.",
+    "options": [
+     "solemnity",
+     "fairness",
+     "novelty",
+     "absurdity"
+    ],
+    "answer": 3,
+    "why": "A rule requiring permission to ask permission is clearly senseless and ridiculous."
    }
   },
   {
@@ -93070,15 +93270,119 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "high rank or fame, especially through achievement in a field",
+     "synonyms": [
+      "prominence",
+      "distinction",
+      "renown"
+     ],
+     "antonyms": [
+      "obscurity",
+      "insignificance"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Pericles rose to eminence in Athens in the fifth century BCE, guiding the city through its golden age and overseeing the building of the Parthenon.",
+     "form": "eminence",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Marie Curie achieved eminence as a scientist, becoming the first person to win Nobel Prizes in two different sciences, in 1903 and 1911.",
+     "form": "eminence",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Charles Darwin reached scientific eminence after publishing his theory of natural selection in 1859, and universities across Europe honored his careful field research.",
+     "form": "eminence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Physicians of great eminence were invited to examine the unusual disease, and their combined findings helped researchers identify the bacteria responsible.",
+     "form": "eminence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the young lawyer's rise to eminence is marked by a house on the hill and invitations to the governor's dinners.",
+     "form": "eminence",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old sculptor enjoys a quiet eminence in the village, where children point him out as the man who carved the fountain.",
+     "form": "eminence",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that eminence often depends on opportunity as well as talent, since people from wealthy families may reach positions of fame more easily.",
+     "form": "eminence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers who study fame find that academic eminence usually comes after decades of steady work, with citations gradually building a scholar's reputation.",
+     "form": "eminence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The retired judge, a figure of great eminence in the legal community, was invited to address the nation's lawyers at their annual conference.",
+     "form": "eminence",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Critics noted that her eminence in the film industry had grown with each award, and studios competed to sign her for new projects.",
+     "form": "eminence",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 472,
     "zipf": 3.21,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "eminentia (Latin)",
+     "meaning": "a standing out, prominence"
+    },
+    {
+     "part": "eminere (Latin)",
+     "meaning": "to stand out, project"
+    },
+    {
+     "part": "ex- (Latin)",
+     "meaning": "out"
+    },
+    {
+     "part": "minae (Latin)",
+     "meaning": "projecting points, threats"
+    }
+   ],
+   "context": {
+    "text": "After forty years of groundbreaking work, the physician reached such ______ in her field that hospitals around the world sought her advice.",
+    "options": [
+     "secrecy",
+     "weakness",
+     "innocence",
+     "eminence"
+    ],
+    "answer": 3,
+    "why": "Hospitals worldwide seeking her advice shows high rank and fame earned through achievement."
    }
   },
   {
@@ -93091,15 +93395,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a belief in luck or magic that has no rational basis",
+     "synonyms": [
+      "irrationality",
+      "credulity",
+      "delusion"
+     ],
+     "antonyms": [
+      "rationality",
+      "skepticism"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ancient Romans consulted priests who studied the flight of birds before major battles, a superstition that often shaped military plans despite its lack of any proof.",
+     "form": "superstition",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During the Black Death of the 1300s, superstition led some communities to blame outsiders for the plague, while its bacterial cause remained unknown.",
+     "form": "superstition",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Scientists note that superstition about the full moon causing strange behavior has been tested repeatedly, and careful studies have found no reliable link.",
+     "form": "superstition",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists find that even pigeons can develop a kind of superstition, repeating random movements that happened to precede food, as if those movements had caused the reward.",
+     "form": "superstition",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the sailors' superstition forbids whistling on deck, and the captain's quiet whistle sets the whole crew muttering in fear.",
+     "form": "superstition",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the villagers' superstition about the old well keeps children away, though the water is actually clean and cold.",
+     "form": "superstition",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that superstition often grows in uncertain jobs, as fishermen and actors follow small rituals that give a feeling of control.",
+     "form": "superstition",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that superstition can rise before important exams, when students carry lucky pens even though they know the pens cannot improve their answers.",
+     "form": "superstition",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Many athletes follow a pregame superstition, such as wearing the same socks, and teammates often tease them about it without asking them to stop.",
+     "form": "superstition",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Some apartment buildings skip the thirteenth floor out of superstition, and customers rarely complain even though the real floor count stays the same.",
+     "form": "superstition",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 473,
     "zipf": 3.21,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "superstitio (Latin)",
+     "meaning": "excessive fear of the gods"
+    },
+    {
+     "part": "superstare (Latin)",
+     "meaning": "to stand over"
+    },
+    {
+     "part": "stare (Latin)",
+     "meaning": "to stand"
+    }
+   ],
+   "context": {
+    "text": "The fisherman never sailed on Fridays, a ______ his grandfather had taught him, though he could not explain why Friday should bring bad luck.",
+    "options": [
+     "rumor",
+     "superstition",
+     "calculation",
+     "policy"
+    ],
+    "answer": 1,
+    "why": "A belief in bad luck on Fridays that he cannot explain is irrational."
    }
   },
   {
@@ -93112,15 +93516,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to treat with deep respect and awe",
+     "synonyms": [
+      "honor",
+      "venerate",
+      "esteem"
+     ],
+     "antonyms": [
+      "scorn",
+      "disrespect"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval pilgrims reverenced the relics of saints, traveling hundreds of miles to kneel before a bone or a piece of cloth in a famous shrine.",
+     "form": "reverenced",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ancient Egyptians reverenced the Nile as the giver of life, holding festivals each year when the river flooded and made the fields fertile.",
+     "form": "reverenced",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Some Indigenous communities reverence the land as a living relative, and their ceremonies teach children to give thanks for water, soil, and animals.",
+     "form": "reverence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Naturalists often reverence old forests as irreplaceable habitats, and they argue that a single ancient tree can support hundreds of species of insects and birds.",
+     "form": "reverence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the villagers reverenced the old healer so deeply that they removed their hats whenever her small cart rolled down the road.",
+     "form": "reverenced",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the young monk reverences his teacher, rising early each day to sweep the temple steps before the old man arrives.",
+     "form": "reverences",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that societies often reverence their elders, and many cultures give older people the first place at the table during family meals.",
+     "form": "reverence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists find that many communities reverence a founding ancestor, naming festivals and public places after the figure who first settled the land.",
+     "form": "reverence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Fans reverenced the retiring pianist at her final concert, standing in silence for a full minute before breaking into long applause.",
+     "form": "reverenced",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Visitors reverence the soldiers whose names are carved into the black wall, and many leave flowers or touch the stone in quiet respect.",
+     "form": "reverence",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 484,
     "zipf": 3.22,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "reverentia (Latin)",
+     "meaning": "awe, respect"
+    },
+    {
+     "part": "revereri (Latin)",
+     "meaning": "to stand in awe of"
+    },
+    {
+     "part": "vereri (Latin)",
+     "meaning": "to fear, to respect"
+    }
+   ],
+   "context": {
+    "text": "In the village, people ______ the old oak as sacred, bowing to it each spring and forbidding anyone to cut even a single branch.",
+    "options": [
+     "ignore",
+     "measure",
+     "reverence",
+     "trade"
+    ],
+    "answer": 2,
+    "why": "Bowing and forbidding any cutting show treating the tree with deep respect and awe."
    }
   },
   {
@@ -93133,15 +93637,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "restless eagerness or irritation at delay",
+     "synonyms": [
+      "restlessness",
+      "fretfulness",
+      "irritation"
+     ],
+     "antonyms": [
+      "patience",
+      "tolerance"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Louis XIV's impatience with court life in Paris helped motivate his decision to move the royal government to Versailles in 1682.",
+     "form": "impatience",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Impatience among Parisian crowds in July 1789, angry at delays in food supplies and reform, helped push them toward storming the Bastille.",
+     "form": "Impatience",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists note that young birds show impatience when waiting for food, opening their beaks wider and calling louder as the parent approaches the nest.",
+     "form": "impatience",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Researchers who study delayed rewards find that children's impatience falls with age, as the brain's control areas mature and help people wait for larger prizes.",
+     "form": "impatience",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine's impatience shows in the way she taps her foot and checks the clock while her uncle tells his long story.",
+     "form": "impatience",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the young prince's impatience gets him into trouble when he opens the sealed chest before the wizard has returned.",
+     "form": "impatience",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that fast delivery and instant messages may have raised public impatience, as people increasingly expect immediate answers to every request.",
+     "form": "impatience",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that impatience rises in traffic jams, when drivers feel that time is being wasted and blame others for the delay.",
+     "form": "impatience",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Customers showed growing impatience at the airport when the flight was delayed for the third time, and several began to shout at the gate staff.",
+     "form": "impatience",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Voters voiced impatience with slow reforms, saying that promises made a year earlier still had not produced new buses or repaired roads.",
+     "form": "impatience",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 485,
     "zipf": 2.98,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "impatientia (Latin)",
+     "meaning": "inability to endure"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "pati (Latin)",
+     "meaning": "to suffer, to endure"
+    }
+   ],
+   "context": {
+    "text": "The children's ______ grew as the bus stayed stuck in traffic, and soon they were pressing their faces to the glass and asking if the trip was nearly over.",
+    "options": [
+     "curiosity",
+     "impatience",
+     "gratitude",
+     "relief"
+    ],
+    "answer": 1,
+    "why": "Pressing faces to the glass and asking repeatedly shows restless irritation at delay."
    }
   },
   {
@@ -93154,15 +93758,111 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a sudden disaster causing great loss or distress",
+     "synonyms": [
+      "catastrophe",
+      "disaster",
+      "tragedy"
+     ],
+     "antonyms": [
+      "blessing",
+      "triumph"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The eruption of Vesuvius in 79 CE was a calamity for the Roman towns of Pompeii and Herculaneum, burying thousands of people in ash within hours.",
+     "form": "calamity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Great Fire of London in 1666 was a calamity that destroyed most of the old city, leaving tens of thousands of residents without homes.",
+     "form": "calamity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Geologists warn that a major earthquake near a crowded coast could become a calamity, since tsunami waves may follow within minutes of the shaking.",
+     "form": "calamity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Ecologists describe the collapse of the Atlantic cod fishery in the 1990s as an economic calamity for coastal towns that had depended on the catch for generations.",
+     "form": "calamity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the family's calamity begins when the river floods the farm, sweeping away the barn, the cattle, and the winter store of grain.",
+     "form": "calamity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the king ignores the calamity facing his people, feasting in the castle while the villages burn on the horizon.",
+     "form": "calamity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that communities often grow closer after a calamity, as neighbors share food, shelter, and labor during the long work of rebuilding.",
+     "form": "calamity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists note that people who endure a calamity may need months to recover, and social support can help them cope with its aftermath.",
+     "form": "calamity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The flood was a calamity for the town, and the mayor asked the national government to send emergency funds and temporary housing.",
+     "form": "calamity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Aid agencies rushed supplies to the region after the cyclone, calling the storm the worst calamity to strike the coast in decades.",
+     "form": "calamity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 486,
     "zipf": 3.22,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "calamitas (Latin)",
+     "meaning": "damage, misfortune"
+    },
+    {
+     "part": "calamitosus (Latin)",
+     "meaning": "full of misfortune"
+    }
+   ],
+   "context": {
+    "text": "The late frost proved a ______ for the orchard owners, destroying nearly every blossom and wiping out a whole year of income.",
+    "options": [
+     "calamity",
+     "rehearsal",
+     "tradition",
+     "bargain"
+    ],
+    "answer": 0,
+    "why": "Destroying every blossom and a year of income describes a sudden disaster."
    }
   },
   {
@@ -93175,15 +93875,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "skill at inventing clever solutions to problems",
+     "synonyms": [
+      "cleverness",
+      "inventiveness",
+      "resourcefulness"
+     ],
+     "antonyms": [
+      "stupidity",
+      "ineptitude"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman engineers showed great ingenuity in building aqueducts, using gentle slopes and arches to carry fresh water across valleys to distant cities.",
+     "form": "ingenuity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Johannes Gutenberg's ingenuity gave Europe movable-type printing around 1450, combining a wine press with metal letters that could be reused.",
+     "form": "ingenuity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists marvel at the ingenuity of New Caledonian crows, which bend flexible wire into hooks to pull food out of narrow containers.",
+     "form": "ingenuity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Engineers showed ingenuity in the Apollo 13 rescue of 1970, building a carbon dioxide filter from spare parts that the astronauts had on board.",
+     "form": "ingenuity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the castaway's ingenuity keeps him alive, as he builds a rain catcher from palm leaves and a fishing net from vines.",
+     "form": "ingenuity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the young inventor's ingenuity saves the village when she designs a water wheel from scraps of wood and old barrels.",
+     "form": "ingenuity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that poorer communities often show remarkable ingenuity, repairing machines and reusing materials when new equipment is too costly to buy.",
+     "form": "ingenuity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that ingenuity grows when people face limits, since a shortage of tools may push them toward unusual solutions that a rich workshop never required.",
+     "form": "ingenuity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Engineers admired the ingenuity of the new bridge design, which used light cables and a curved deck to span the river without a single central pillar.",
+     "form": "ingenuity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Teachers praised the students' ingenuity after the team built a working solar oven from cardboard, foil, and a plastic bag.",
+     "form": "ingenuity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 498,
     "zipf": 3.23,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "ingenium (Latin)",
+     "meaning": "natural talent, inborn quality"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "in, within"
+    },
+    {
+     "part": "gignere (Latin)",
+     "meaning": "to beget, to produce"
+    }
+   ],
+   "context": {
+    "text": "With only a rope, a bucket, and a few boards, the farmer showed remarkable ______ and built a lift that carried grain up to the loft.",
+    "options": [
+     "ingenuity",
+     "generosity",
+     "caution",
+     "luck"
+    ],
+    "answer": 0,
+    "why": "Building a lift from a few plain items shows skill at inventing a clever solution."
    }
   },
   {
@@ -93196,15 +93996,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the state of being lower in quality, rank, or ability",
+     "synonyms": [
+      "deficiency",
+      "subordination",
+      "inadequacy"
+     ],
+     "antonyms": [
+      "superiority",
+      "supremacy"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Many ancient empires justified conquest by claiming the inferiority of neighboring peoples, a belief that historians now treat as propaganda rather than fact.",
+     "form": "inferiority",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Nineteenth-century defenders of slavery claimed the inferiority of enslaved people, a false idea that abolitionists attacked with science, religion, and personal testimony.",
+     "form": "inferiority",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists reject claims of racial inferiority, noting that human genetic variation is continuous and does not divide people into separate biological races.",
+     "form": "inferiority",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Engineers noted the inferiority of the older bridge cables, which had weaker steel and broke under loads the new design could carry easily.",
+     "form": "inferiority",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the clerk's sense of inferiority makes him stammer in front of the wealthy visitors, though he is the cleverest man in the office.",
+     "form": "inferiority",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the young knight's inferiority in rank does not stop him from outwitting the arrogant lord who mocks his humble armor.",
+     "form": "inferiority",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that unfair systems often teach groups a feeling of inferiority, and these beliefs can limit ambition across several generations.",
+     "form": "inferiority",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists note that a feeling of inferiority can push some people to work harder, while in others it leads to withdrawal and silence.",
+     "form": "inferiority",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics said the film's special effects showed technical inferiority compared with its rivals, since the creatures looked flat and the explosions were poorly timed.",
+     "form": "inferiority",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Consumer groups reported the inferiority of the cheap helmets, which cracked in testing and offered little protection in simulated crashes.",
+     "form": "inferiority",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 499,
     "zipf": 2.97,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "inferior (Latin)",
+     "meaning": "lower"
+    },
+    {
+     "part": "inferus (Latin)",
+     "meaning": "situated below"
+    },
+    {
+     "part": "-itas (Latin)",
+     "meaning": "state or quality of"
+    }
+   ],
+   "context": {
+    "text": "The students' tests showed the ______ of the cheap glue, which gave way under half the weight that the standard brand easily held.",
+    "options": [
+     "inferiority",
+     "purity",
+     "popularity",
+     "flexibility"
+    ],
+    "answer": 0,
+    "why": "Failing under half the weight shows a lower quality than the standard brand."
    }
   },
   {
@@ -93217,15 +94117,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "lack of knowledge or skill gained from doing something",
+     "synonyms": [
+      "greenness",
+      "unfamiliarity",
+      "callowness"
+     ],
+     "antonyms": [
+      "expertise",
+      "seasoning"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians note that the young King Edward VI ruled through advisers, since his inexperience as a boy of nine made direct control of government impossible.",
+     "form": "inexperience",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The inexperience of many Union soldiers at the First Battle of Bull Run in 1861 helped turn an organized advance into a confused retreat.",
+     "form": "inexperience",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists note that the inexperience of juvenile birds makes prey capture difficult during their first weeks of independent hunting, and many lose weight quickly.",
+     "form": "inexperience",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Aviation researchers identify pilot inexperience as a risk factor, which is why flight schools require supervised practice before trainees carry passengers.",
+     "form": "inexperience",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the apprentice's inexperience shows when he drops the tray of glass, and the master baker sighs but gives him another chance.",
+     "form": "inexperience",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the young diplomat's inexperience shows when he addresses the foreign envoy by the wrong title during the royal banquet.",
+     "form": "inexperience",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that the inexperience of first-time voters often leads them to skip local races, since they have never navigated a long ballot before.",
+     "form": "inexperience",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that inexperience often brings overconfidence, since beginners may not yet know enough to see how many mistakes they could make.",
+     "form": "inexperience",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics blamed the new coach's inexperience for the loss, saying that he substituted players too late and ignored the clock in the final minutes.",
+     "form": "inexperience",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Employers often hire graduates despite their inexperience, trusting that training and patient supervision will turn eager newcomers into reliable staff.",
+     "form": "inexperience",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 500,
     "zipf": 2.97,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "inexperientia (Latin)",
+     "meaning": "want of experience"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "experiri (Latin)",
+     "meaning": "to try, to test"
+    }
+   ],
+   "context": {
+    "text": "The new manager's ______ showed in her first week, when she scheduled two meetings at once and forgot to tell the staff where to park.",
+    "options": [
+     "honesty",
+     "kindness",
+     "inexperience",
+     "laziness"
+    ],
+    "answer": 2,
+    "why": "Basic scheduling mistakes in the first week show a lack of practical experience."
    }
   },
   {
