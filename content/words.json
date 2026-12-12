@@ -89380,15 +89380,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "anxious fear that something bad will happen",
+     "synonyms": [
+      "anxiety",
+      "dread",
+      "unease"
+     ],
+     "antonyms": [
+      "confidence",
+      "calm"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "As the Persian fleet approached Greece in 480 BCE, apprehension spread through Athens, and many families left the city for nearby islands before the invaders arrived.",
+     "form": "apprehension",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Londoners lived with constant apprehension during the Blitz of 1940, never knowing whether the next night's air raid would destroy their homes.",
+     "form": "apprehension",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Psychologists note that apprehension raises the heart rate, since the body prepares for danger by releasing hormones that make muscles tense and senses sharp.",
+     "form": "apprehension",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Veterinarians note that dogs show apprehension before a thunderstorm, pacing, panting, and seeking a hiding place well before the first thunder is heard.",
+     "form": "apprehension",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the governess feels growing apprehension as she climbs the dark staircase, and each creaking step seems to warn her to turn back.",
+     "form": "apprehension",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the young knight rides toward the castle with apprehension in his heart, though he hides it behind a steady voice.",
+     "form": "apprehension",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that economic change often brings apprehension to workers, who fear that machines may replace their jobs before they can learn new skills.",
+     "form": "apprehension",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Studies of public speaking show that apprehension is common among students, and practice in front of friends can reduce the fear considerably.",
+     "form": "apprehension",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Residents expressed apprehension about the planned highway, worrying that traffic and noise would harm the quiet streets near the school.",
+     "form": "apprehension",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many travelers felt apprehension as storm warnings spread, and airlines canceled hundreds of flights before the first heavy rain arrived.",
+     "form": "apprehension",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 398,
     "zipf": 3.09,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "apprehensio (Latin)",
+     "meaning": "a seizing, a grasping"
+    },
+    {
+     "part": "ad- (Latin)",
+     "meaning": "toward"
+    },
+    {
+     "part": "prehendere (Latin)",
+     "meaning": "to seize, to grasp"
+    }
+   ],
+   "context": {
+    "text": "As the results were about to be announced, the candidates waited in silence, and every face showed growing ______ about what the numbers would reveal.",
+    "options": [
+     "apprehension",
+     "impatience",
+     "curiosity",
+     "relief"
+    ],
+    "answer": 0,
+    "why": "Silent waiting with worried faces points to anxious fear about the outcome."
    }
   },
   {
@@ -89401,15 +89501,114 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "an outward appearance or slight trace of something",
+     "synonyms": [
+      "appearance",
+      "trace",
+      "hint"
+     ],
+     "antonyms": [
+      "reality"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After the Wars of the Roses, Henry VII worked to restore a semblance of order to England, though rival claimants still plotted in secret.",
+     "form": "semblance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In the winter of 1917, the Russian army kept only a semblance of discipline, and whole units left the front as the government lost control.",
+     "form": "semblance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In early spring, the melting snow left only a semblance of winter, with thin patches clinging to shaded rocks.",
+     "form": "semblance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "After hibernation, the weak bear showed only a semblance of its former strength until it found enough food.",
+     "form": "semblance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the widow keeps a semblance of calm as the creditors crowd her parlor, but her trembling hands betray her.",
+     "form": "semblance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the ruined castle still keeps a semblance of grandeur, with a marble staircase curving into a roof open to the sky.",
+     "form": "semblance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that families under stress often struggle to keep a semblance of normal routine, such as shared meals and regular bedtimes.",
+     "form": "semblance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers on workplace culture find that some firms offer only a semblance of fairness, with policies that exist on paper but are rarely followed.",
+     "form": "semblance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "After the storm, city workers restored a semblance of normal life by reopening the main road and delivering food to the hardest-hit neighborhoods.",
+     "form": "semblance",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The company's new website gives a semblance of openness, but critics say it still hides the data that customers most want to see.",
+     "form": "semblance",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 399,
     "zipf": 3.1,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "semblant (Old French)",
+     "meaning": "appearing, seeming"
+    },
+    {
+     "part": "sembler (Old French)",
+     "meaning": "to seem, to appear"
+    },
+    {
+     "part": "similis (Latin)",
+     "meaning": "like, similar"
+    }
+   ],
+   "context": {
+    "text": "After weeks of chaos in the office, the new manager finally restored a ______ of order by posting a clear schedule and assigning each task to one person.",
+    "options": [
+     "rumor",
+     "semblance",
+     "shortage",
+     "secret"
+    ],
+    "answer": 1,
+    "why": "A schedule and clear assignments restore at least an outward appearance of order."
    }
   },
   {
@@ -89422,15 +89621,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "an admission or recognition that something is true or exists",
+     "synonyms": [
+      "recognition",
+      "admission",
+      "acceptance"
+     ],
+     "antonyms": [
+      "denial",
+      "disregard"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Treaty of Westphalia in 1648 brought formal acknowledgment of the independence of the Dutch Republic, ending decades of war with Spain.",
+     "form": "acknowledgment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In December 1989 the Soviet Congress of People's Deputies gave formal acknowledgment to the secret protocol of the 1939 pact with Germany, admitting what officials had denied for decades.",
+     "form": "acknowledgment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Climate researchers say early acknowledgment of rising sea levels allowed coastal cities to plan seawalls before major floods hit.",
+     "form": "acknowledgment",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The theory of plate tectonics gained wide acknowledgment in the 1960s, after evidence from the seafloor convinced geologists who had doubted it.",
+     "form": "acknowledgment",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the old duke's brief acknowledgment of his illegitimate son comes only at his deathbed, and it arrives too late to heal the wound.",
+     "form": "acknowledgment",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the princess waits for a sign of acknowledgment from her father, but he turns away without a word.",
+     "form": "acknowledgment",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that workers value acknowledgment of their efforts, such as a simple thanks from a manager, as much as pay in some jobs.",
+     "form": "acknowledgment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers find that public acknowledgment of past wrongs, such as a government apology, can help communities begin to repair trust.",
+     "form": "acknowledgment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The mayor offered a public acknowledgment of the city's mistakes during the flood, promising an independent review and new funds for repairs.",
+     "form": "acknowledgment",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Health officials stressed that public acknowledgment of vaccine side effects builds trust when agencies explain how rare they are.",
+     "form": "acknowledgment",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 400,
     "zipf": 3.11,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "acknowledgen (Middle English)",
+     "meaning": "to admit, to recognize"
+    },
+    {
+     "part": "on- (Old English)",
+     "meaning": "on, toward"
+    },
+    {
+     "part": "cnawan (Old English)",
+     "meaning": "to know"
+    }
+   ],
+   "context": {
+    "text": "The company issued a formal ______ of the error, admitting that the billing mistake was its own and promising to refund every affected customer.",
+    "options": [
+     "threat",
+     "guess",
+     "explanation",
+     "acknowledgment"
+    ],
+    "answer": 3,
+    "why": "Admitting the mistake is its own is a recognition that something is true."
    }
   },
   {
@@ -89443,15 +89742,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a sudden cry or remark expressing strong emotion",
+     "synonyms": [
+      "outcry",
+      "shout",
+      "cry"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "According to a famous later account, Archimedes ran through Syracuse with the exclamation Eureka, thrilled that he had solved the problem of the king's crown.",
+     "form": "exclamation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "When the Berlin Wall fell in November 1989, crowds greeted the opening of the gates with joyful exclamations, and strangers embraced one another in the street.",
+     "form": "exclamations",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Researchers studying speech note that a sudden exclamation raises pitch and volume, alerting listeners to immediate danger.",
+     "form": "exclamation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Linguists classify interjections such as wow as exclamations, since the words express feeling and carry little other meaning on their own.",
+     "form": "exclamations",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, an exclamation of surprise escapes the maid as she finds the front door open, and the whole household wakes at her cry.",
+     "form": "exclamation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the traveler lets out an exclamation of delight when the fog clears, revealing a valley of silver lakes and golden fields.",
+     "form": "exclamation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociolinguists note that exclamations such as cries of surprise or grief can be understood across cultural groups, even when listeners do not share a language.",
+     "form": "exclamations",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers who study conversation find that exclamations help speakers show emotion, and listeners respond to them even before they understand the words that follow.",
+     "form": "exclamations",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The crowd's exclamation of joy rose as the final goal went in, and the roar could be heard blocks away from the stadium.",
+     "form": "exclamation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Viewers let out exclamations of surprise when the winner of the contest, a retired teacher, stepped onto the stage.",
+     "form": "exclamations",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 401,
     "zipf": 3.09,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "exclamatio (Latin)",
+     "meaning": "a loud call, an outcry"
+    },
+    {
+     "part": "ex- (Latin)",
+     "meaning": "out"
+    },
+    {
+     "part": "clamare (Latin)",
+     "meaning": "to cry out, to shout"
+    }
+   ],
+   "context": {
+    "text": "A sudden ______ of pain escaped from the climber as the rope slipped, and his companions rushed across the ledge to help him.",
+    "options": [
+     "calculation",
+     "suggestion",
+     "description",
+     "exclamation"
+    ],
+    "answer": 3,
+    "why": "A sudden cry of pain is an outburst of strong emotion."
    }
   },
   {
@@ -89464,15 +89860,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "something that causes pain, suffering, or distress",
+     "synonyms": [
+      "malady",
+      "hardship",
+      "scourge"
+     ],
+     "antonyms": [
+      "blessing",
+      "comfort"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "For centuries leprosy was a dreaded affliction in Europe, and people who had the disease were often forced to live apart in special hospitals.",
+     "form": "affliction",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Great Famine in Ireland in the 1840s was an affliction that killed about a million people and drove millions more to leave the country.",
+     "form": "affliction",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Malaria remains a serious affliction in many tropical regions, where mosquitoes spread the parasite to millions of people each year.",
+     "form": "affliction",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A rare affliction of the nerves can cause constant pain in the hands, and researchers are testing new medicines to ease the symptoms.",
+     "form": "affliction",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the sailor's blindness is a lifelong affliction, yet he navigates the harbor by sound and by the feel of the wind.",
+     "form": "affliction",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, the king views the plague as an affliction punishing his pride, and he begs the oracle for mercy.",
+     "form": "affliction",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that poverty can be a lasting affliction for families, since low incomes affect health, schooling, and the chance to find stable work.",
+     "form": "affliction",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers find that loneliness can be an affliction for older adults, linked to poorer health and a shorter life in some studies.",
+     "form": "affliction",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The charity said that hunger remains the greatest affliction facing the region, as the long drought has destroyed harvests in three provinces.",
+     "form": "affliction",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Hospitals reported that respiratory afflictions rose sharply during the heat wave, and wards were crowded with people struggling to breathe.",
+     "form": "afflictions",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 402,
     "zipf": 3.11,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "afflictio (Latin)",
+     "meaning": "suffering, distress"
+    },
+    {
+     "part": "ad- (Latin)",
+     "meaning": "toward"
+    },
+    {
+     "part": "fligere (Latin)",
+     "meaning": "to strike, to dash down"
+    }
+   ],
+   "context": {
+    "text": "For the old farmer, the ______ of failing eyesight was a constant burden, and he could no longer read the letters his children sent from the city.",
+    "options": [
+     "affliction",
+     "privilege",
+     "reward",
+     "custom"
+    ],
+    "answer": 0,
+    "why": "Failing eyesight that makes reading letters impossible is a lasting source of suffering."
    }
   },
   {
@@ -89485,15 +89981,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "careful judgment that avoids unnecessary risk",
+     "synonyms": [
+      "caution",
+      "wisdom",
+      "discretion"
+     ],
+     "antonyms": [
+      "recklessness",
+      "rashness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Roman general Fabius earned fame for prudence, avoiding open battle with Hannibal and wearing down the invaders through delay and careful movements.",
+     "form": "prudence",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Benjamin Franklin urged colonists to practice prudence in spending, writing that a small leak can sink a great ship if it is not mended.",
+     "form": "prudence",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Good laboratory practice depends on prudence, since researchers wear goggles and gloves even when a chemical seems harmless.",
+     "form": "prudence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Mountaineers value prudence above courage, turning back from a summit when the weather changes and avoiding the risk of a fatal fall.",
+     "form": "prudence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the lawyer's prudence saves the family's fortune, for he refuses to invest in the grand scheme that ruins his neighbors.",
+     "form": "prudence",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old tailor teaches his apprentice prudence, urging him to measure twice and cut once so that no cloth is wasted.",
+     "form": "prudence",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that prudence in saving, such as setting aside a small share of income each month, helps families survive sudden losses.",
+     "form": "prudence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that prudence often grows with age, as people gain experience of the harm that hasty choices can cause.",
+     "form": "prudence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The bank's lending policy emphasized prudence, requiring careful checks of each borrower's finances before any loan was approved.",
+     "form": "prudence",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Officials urged prudence as floodwaters rose, asking residents to stay away from the riverbanks even though the rain had temporarily stopped.",
+     "form": "prudence",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 405,
     "zipf": 3.08,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "prudentia (Latin)",
+     "meaning": "foresight, good judgment"
+    },
+    {
+     "part": "providentia (Latin)",
+     "meaning": "foresight"
+    },
+    {
+     "part": "videre (Latin)",
+     "meaning": "to see"
+    }
+   ],
+   "context": {
+    "text": "The investor showed great ______ by keeping part of her savings in cash, ready for emergencies, instead of spending everything on a single risky venture.",
+    "options": [
+     "generosity",
+     "prudence",
+     "ambition",
+     "impatience"
+    ],
+    "answer": 1,
+    "why": "Holding savings back for emergencies shows careful judgment that avoids risk."
    }
   },
   {
@@ -89506,15 +90102,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "anger aroused by something unjust or unworthy",
+     "synonyms": [
+      "outrage",
+      "resentment",
+      "umbrage"
+     ],
+     "antonyms": [
+      "approval",
+      "contentment"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "News of the Stamp Act of 1765 stirred widespread indignation in the American colonies, where many people refused to pay a tax they had no vote to approve.",
+     "form": "indignation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Émile Zola's open letter of 1898 expressed his indignation at the treatment of Alfred Dreyfus, and it helped turn public opinion against the army's verdict.",
+     "form": "indignation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Chimpanzees show something like indignation when treated unfairly, and researchers have recorded them refusing food after seeing a companion receive a better reward.",
+     "form": "indignation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Psychologists report that indignation can motivate people to act against unfairness, though intense anger may also cloud judgment and lead to poor choices.",
+     "form": "indignation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine's indignation flares when the squire insults her brother, and she leaves the table with her head held high.",
+     "form": "indignation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old servant trembles with indignation as the stranger demands the keys to the house his family has kept for generations.",
+     "form": "indignation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that collective indignation over unfair treatment has fueled many protest movements, as strangers discover that others share their anger.",
+     "form": "indignation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Studies of consumer behavior find that customers often express indignation when a company raises prices after a disaster, and many promise never to buy from it again.",
+     "form": "indignation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Residents voiced indignation after learning that city officials had sold the public park to developers without a hearing.",
+     "form": "indignation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Fans reacted with indignation when the league announced a ruling that overturned the winning goal, and thousands signed a petition within hours.",
+     "form": "indignation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 406,
     "zipf": 3.08,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "indignatio (Latin)",
+     "meaning": "anger, annoyance"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "dignus (Latin)",
+     "meaning": "worthy"
+    }
+   ],
+   "context": {
+    "text": "The villagers reacted with ______ when they learned that the mayor had spent the flood relief money on a statue of himself.",
+    "options": [
+     "delight",
+     "confusion",
+     "indignation",
+     "boredom"
+    ],
+    "answer": 2,
+    "why": "Learning that relief money was misused would arouse anger at the injustice."
    }
   },
   {
@@ -89527,15 +90223,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a noisy and confused disturbance",
+     "synonyms": [
+      "uproar",
+      "disturbance",
+      "turmoil"
+     ],
+     "antonyms": [
+      "calm",
+      "quiet"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "News of Caesar's crossing of the Rubicon in 49 BCE caused a commotion in Rome, where residents feared that another civil war was about to begin.",
+     "form": "commotion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The commotion outside the Bastille on July 14, 1789, grew into a riot as a crowd demanded weapons and the release of prisoners held inside.",
+     "form": "commotion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A sudden commotion in the hive tells the beekeeper that something has disturbed the colony, since workers fly out in a loud, angry stream.",
+     "form": "commotion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Animals scatter at the commotion of a fire, and ecologists note that smoke and noise can drive entire herds miles from their usual grazing ground.",
+     "form": "commotion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, a commotion in the courtyard interrupts the dinner, and the guests rush to the window to see who has arrived at such an hour.",
+     "form": "commotion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the play, a sudden commotion backstage halts the performance, and the actors freeze as shouting echoes behind the curtain.",
+     "form": "commotion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that a sudden commotion in a crowded place often brings confusion, with people moving in different directions because no one knows what has happened.",
+     "form": "commotion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers on crowd behavior find that clear signs and calm instructions can reduce panic when a commotion breaks out in a stadium.",
+     "form": "commotion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A commotion erupted outside the courthouse as protesters and reporters crowded the steps, and police formed a line to keep the entrance clear.",
+     "form": "commotion",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The commotion at the airport gate died down when the airline announced a new departure time and offered meal vouchers to the waiting passengers.",
+     "form": "commotion",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 409,
     "zipf": 3.13,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "commotio (Latin)",
+     "meaning": "a violent movement, agitation"
+    },
+    {
+     "part": "com- (Latin)",
+     "meaning": "together, thoroughly"
+    },
+    {
+     "part": "movere (Latin)",
+     "meaning": "to move"
+    }
+   ],
+   "context": {
+    "text": "The sudden ______ in the hallway, with slamming doors, shouting, and running feet, interrupted the teacher in the middle of her lesson.",
+    "options": [
+     "ceremony",
+     "announcement",
+     "pattern",
+     "commotion"
+    ],
+    "answer": 3,
+    "why": "Slamming doors, shouting, and running feet are a noisy, confused disturbance."
    }
   },
   {
@@ -89548,15 +90344,119 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the act of following a law, rule, or custom",
+     "synonyms": [
+      "compliance",
+      "adherence",
+      "keeping"
+     ],
+     "antonyms": [
+      "violation",
+      "neglect"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Roman calendar was crowded with religious observances, and public life paused on festival days so that citizens could attend the sacrifices.",
+     "form": "observances",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Strict observance of the Sabbath shaped daily life in many Puritan settlements in New England, where Sunday work and many recreational activities were restricted.",
+     "form": "observance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Careful observance of laboratory rules, such as wearing goggles and labeling chemicals, prevents most accidents in school science rooms.",
+     "form": "observance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Strict observance of a drug trial's schedule is essential, since a missed dose can change the results that researchers are trying to measure.",
+     "form": "observance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the old squire's observance of every ancient custom amuses the guests, who watch him bow to the fire before each meal.",
+     "form": "observance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the monk's careful observance of the rule of silence puzzles the visitors, who cannot understand why he never answers their questions.",
+     "form": "observance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that religious observances, such as shared meals and prayers, bind communities together by giving people regular occasions to meet.",
+     "form": "observances",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists find that the observance of seasonal rituals helps communities mark time, with festivals tied to planting, harvest, and the turning of the year.",
+     "form": "observance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The mayor called for strict observance of the water restrictions, and officials said fines would rise for households that ignored the limits.",
+     "form": "observance",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many companies close their offices in observance of the national holiday, and employees receive a paid day to spend with their families.",
+     "form": "observance",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 410,
     "zipf": 3.13,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "observantia (Latin)",
+     "meaning": "a watching, a keeping of rules"
+    },
+    {
+     "part": "observare (Latin)",
+     "meaning": "to watch, to keep"
+    },
+    {
+     "part": "ob- (Latin)",
+     "meaning": "toward"
+    },
+    {
+     "part": "servare (Latin)",
+     "meaning": "to keep, to guard"
+    }
+   ],
+   "context": {
+    "text": "The temple was closed all day in careful ______ of the festival's ancient rules, and shops in the neighborhood posted notices that they would reopen the next morning.",
+    "options": [
+     "observance",
+     "suspicion",
+     "ignorance",
+     "invention"
+    ],
+    "answer": 0,
+    "why": "Closing in line with the festival's rules shows that a custom was being followed."
    }
   },
   {
@@ -89569,15 +90469,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a feeling of annoyance or disapproval",
+     "synonyms": [
+      "annoyance",
+      "disapproval",
+      "irritation"
+     ],
+     "antonyms": [
+      "approval",
+      "satisfaction"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Henry VIII's displeasure was feared throughout his court, since officials who lost his favor could be dismissed, imprisoned, or even executed.",
+     "form": "displeasure",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Pope Gregory expressed displeasure at the king's defiance, and in January 1077 the ruler waited at Canossa to seek his forgiveness.",
+     "form": "displeasure",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A cat shows displeasure with flattened ears and a twitching tail, signals that warn people and other animals to keep their distance.",
+     "form": "displeasure",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists note that young chimpanzees express displeasure with loud cries when a companion takes their food, and the adults sometimes step in.",
+     "form": "displeasure",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the duchess shows her displeasure by lowering her fan and glancing at the clock, and her guests quietly start to leave.",
+     "form": "displeasure",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the queen's displeasure falls on the messenger who brings the bad news, and he spends the night in a cold tower.",
+     "form": "displeasure",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that groups often signal displeasure through small gestures, such as silence or frowns, long before open conflict begins.",
+     "form": "displeasure",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Studies of customer feedback suggest that expressions of displeasure can alert businesses to problems that might otherwise remain unnoticed.",
+     "form": "displeasure",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The mayor made her displeasure clear at the meeting, telling the contractor that the delays and rising costs were unacceptable to the city.",
+     "form": "displeasure",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Fans expressed displeasure with the new ticket policy on social media, and the team promised to review it within two weeks.",
+     "form": "displeasure",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 414,
     "zipf": 3.14,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "desplaisir (Old French)",
+     "meaning": "dissatisfaction, annoyance"
+    },
+    {
+     "part": "des- (Old French)",
+     "meaning": "not, opposite of"
+    },
+    {
+     "part": "placere (Latin)",
+     "meaning": "to please"
+    }
+   ],
+   "context": {
+    "text": "The teacher did not raise her voice, but her ______ was obvious from the frown on her face and the long, quiet look she gave the class.",
+    "options": [
+     "exhaustion",
+     "confusion",
+     "displeasure",
+     "curiosity"
+    ],
+    "answer": 2,
+    "why": "A frown and a long, quiet look show she was annoyed and disapproving."
    }
   },
   {
