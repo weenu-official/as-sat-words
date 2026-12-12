@@ -99068,15 +99068,111 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "action taken to make amends for a wrong or injury",
+     "synonyms": [
+      "amends",
+      "penance",
+      "reparation"
+     ],
+     "antonyms": [
+      "impenitence",
+      "remorselessness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1174, King Henry II walked barefoot into Canterbury and accepted a whipping from monks as atonement for the murder of Archbishop Thomas Becket.",
+     "form": "atonement",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Jews observe Yom Kippur, the Day of Atonement, with fasting and prayer, a tradition described in ancient texts and still kept by communities worldwide.",
+     "form": "Atonement",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Environmental scientists note that restoring a mined hillside offers only partial atonement for the damage, since soil and forest take centuries to rebuild.",
+     "form": "atonement",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Environmental ethicists question whether technological solutions can offer meaningful atonement when industrial pollution has permanently damaged an ecosystem.",
+     "form": "atonement",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the guilty steward seeks atonement by spending his savings to rebuild the burned cottage of the family he wronged.",
+     "form": "atonement",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the sailor's atonement is a lifelong promise to carry the drowned boy's letters to every port on his route.",
+     "form": "atonement",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that many societies have public rituals of atonement, through which wrongdoers repair trust with the community that they harmed.",
+     "form": "atonement",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Scholars of restorative justice argue that atonement works best when offenders meet victims, listen to the harm they caused, and agree on ways to repair it.",
+     "form": "atonement",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The city's formal apology and compensation fund were presented as atonement for decades of unfair housing policy, though some residents called the sums far too small.",
+     "form": "atonement",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The mining company pledged financial atonement after the toxic spill, agreeing to fund river cleanup and compensate local fishers for lost income.",
+     "form": "atonement",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 666,
     "zipf": 3.09,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "at + one (Middle English)",
+     "meaning": "in harmony, reconciled"
+    },
+    {
+     "part": "-ment (Latin)",
+     "meaning": "result or means of an action"
+    }
+   ],
+   "context": {
+    "text": "After the scandal, the director gave her entire salary to the victims' fund as ______ for the harm that her company had caused over many years.",
+    "options": [
+     "atonement",
+     "revenge",
+     "praise",
+     "promotion"
+    ],
+    "answer": 0,
+    "why": "Giving money to victims to make up for harm shows an act of making amends."
    }
   },
   {
@@ -99089,15 +99185,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the likelihood of being easily affected or harmed by something",
+     "synonyms": [
+      "vulnerability",
+      "sensitivity",
+      "proneness"
+     ],
+     "antonyms": [
+      "immunity",
+      "resistance"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The susceptibility of Indigenous peoples of the Americas to smallpox, a disease absent there before 1492, devastated communities after European contact.",
+     "form": "susceptibility",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval physicians knew little about germs, so crowded towns showed great susceptibility to plague, which spread rapidly along trade routes in the 1340s.",
+     "form": "susceptibility",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Immunologists find that a person's susceptibility to infection depends on age, nutrition, and earlier exposure, as well as on inherited differences in immune genes.",
+     "form": "susceptibility",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Genetically uniform crops often show greater susceptibility to certain diseases because every plant may share the same inherited weaknesses.",
+     "form": "susceptibility",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the vain count's susceptibility to flattery makes him easy prey for the swindler who praises his taste and his ancient name.",
+     "form": "susceptibility",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the child's susceptibility to frightening tales leaves her unable to sleep after the old servant describes the ghost in the cellar.",
+     "form": "susceptibility",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that susceptibility to rumor rises in tense times, when people feel anxious and want quick answers that seem to explain events.",
+     "form": "susceptibility",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists note that a country's susceptibility to sudden currency crises increases when it holds large amounts of short-term foreign debt and low cash reserves.",
+     "form": "susceptibility",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Consumer groups warn that older adults' susceptibility to phone scams can lead to large losses, especially when callers pretend to be bank officials.",
+     "form": "susceptibility",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Cybersecurity experts say that employees' susceptibility to fake emails is the weakest link in many companies, so training is repeated every year.",
+     "form": "susceptibility",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 667,
     "zipf": 3.1,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "susceptibilis (Late Latin)",
+     "meaning": "capable of being taken up"
+    },
+    {
+     "part": "suscipere (Latin)",
+     "meaning": "to take up, undertake"
+    },
+    {
+     "part": "sub- + capere (Latin)",
+     "meaning": "under + to take"
+    }
+   ],
+   "context": {
+    "text": "Doctors warn that the very young and the very old have a greater ______ to infection, since their immune systems are less able to fight off germs.",
+    "options": [
+     "reaction",
+     "susceptibility",
+     "invitation",
+     "indifference"
+    ],
+    "answer": 1,
+    "why": "Weaker immune systems make people more easily harmed by infection."
    }
   },
   {
@@ -99110,15 +99306,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the quality of being stiff or unwilling to change",
+     "synonyms": [
+      "stiffness",
+      "inflexibility",
+      "strictness"
+     ],
+     "antonyms": [
+      "flexibility",
+      "adaptability"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The rigidity of the Qing examination system, which tested candidates on the same classical texts for centuries, left officials poorly prepared for modern science and industry.",
+     "form": "rigidity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Historians blame the rigidity of generals in 1914, who clung to old plans of attack even as machine guns made such assaults deadly.",
+     "form": "rigidity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Engineers choose steel beams for their rigidity, since the metal resists bending under heavy loads far better than wood of the same size.",
+     "form": "rigidity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The rigidity of woody plant tissues depends partly on lignin, which strengthens cell walls and helps stems withstand mechanical stress.",
+     "form": "rigidity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the headmaster's rigidity softens only slightly when he learns that his strict rules have driven the brightest pupil away.",
+     "form": "rigidity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old queen's rigidity is shown in her refusal to change a single rule of the court, even as the kingdom starves.",
+     "form": "rigidity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that bureaucratic rigidity can frustrate citizens, since officials who follow rules to the letter may ignore unusual cases.",
+     "form": "rigidity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that cognitive rigidity makes problem solving harder, because people stick to one strategy even after it has stopped working.",
+     "form": "rigidity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists said that the rigidity of the country's labor laws made it hard for firms to hire quickly when demand for their goods grew.",
+     "form": "rigidity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Critics of the airline's rigidity said that its refusal to rebook stranded passengers showed how little the rules had been designed for real emergencies.",
+     "form": "rigidity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 668,
     "zipf": 2.99,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "rigiditas (Latin)",
+     "meaning": "stiffness, hardness"
+    },
+    {
+     "part": "rigidus (Latin)",
+     "meaning": "stiff, hard"
+    },
+    {
+     "part": "rigere (Latin)",
+     "meaning": "to be stiff"
+    }
+   ],
+   "context": {
+    "text": "Critics blamed the company's ______ for its failure, saying that managers refused to change their methods even as customers moved to new products in a rapidly changing market.",
+    "options": [
+     "generosity",
+     "curiosity",
+     "rigidity",
+     "popularity"
+    ],
+    "answer": 2,
+    "why": "Refusing to change methods shows stiffness and unwillingness to adapt."
    }
   },
   {
@@ -99131,15 +99427,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a natural tendency or preference toward a certain action",
+     "synonyms": [
+      "tendency",
+      "leaning",
+      "preference"
+     ],
+     "antonyms": [
+      "aversion",
+      "reluctance"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "George Washington showed no inclination to rule for life, and his decision to leave the presidency after two terms set a lasting American example.",
+     "form": "inclination",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Thomas Jefferson's inclination toward science led him to measure rainfall, study fossils, and keep detailed weather records throughout his life.",
+     "form": "inclination",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A migratory bird's inclination to travel may be influenced by seasonal changes in daylight, food availability, temperature, and inherited behavioral patterns.",
+     "form": "inclination",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Ethologists observe that young ducklings show a strong inclination to follow the first moving object they see after hatching, a rapid learning process called imprinting.",
+     "form": "inclination",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the young heir has no inclination for business and spends his father's money on books, music, and long walks in the country.",
+     "form": "inclination",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old miller has little inclination to talk, answering questions with a nod while his wheel creaks in the stream.",
+     "form": "inclination",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that people have an inclination to trust others who share their background, language, or beliefs, a bias that can shape hiring and friendship.",
+     "form": "inclination",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that the human inclination to seek approval from peers is strongest in adolescence, when friendships come to matter more than family opinion.",
+     "form": "inclination",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Pollsters said that voters' inclination to stay home grew when the race seemed already decided, lowering turnout in several districts.",
+     "form": "inclination",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Labor economists report that recent graduates show a growing inclination to accept remote jobs, even when office-based roles offer slightly higher starting salaries.",
+     "form": "inclination",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 675,
     "zipf": 3.37,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "inclinatio (Latin)",
+     "meaning": "a leaning, bending toward"
+    },
+    {
+     "part": "inclinare (Latin)",
+     "meaning": "to lean toward"
+    },
+    {
+     "part": "in- + clinare (Latin)",
+     "meaning": "toward + to lean"
+    }
+   ],
+   "context": {
+    "text": "She had no ______ to join the family business, preferring to spend her days painting in a small studio far from the city's offices.",
+    "options": [
+     "reward",
+     "ancestry",
+     "permission",
+     "inclination"
+    ],
+    "answer": 3,
+    "why": "Preferring to paint shows she lacked a natural leaning toward the family business."
    }
   },
   {
@@ -99152,15 +99548,114 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a firmly held false belief despite clear evidence",
+     "synonyms": [
+      "misconception",
+      "misbelief"
+     ],
+     "antonyms": [
+      "truth",
+      "reality"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1841, Charles Mackay described the Dutch tulip craze of the 1630s as a popular delusion, in which buyers paid fortunes for single bulbs.",
+     "form": "delusion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Historians say that the Spanish explorers' delusion of a golden city, Eldorado, led men deep into jungles where many died of hunger and disease.",
+     "form": "delusion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Psychiatrists note that Capgras delusion causes patients to believe that a close relative has been replaced by an identical impostor, despite clearly recognizing the face.",
+     "form": "delusion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers recall that the delusion of canals on Mars, drawn by observers in the 1890s, faded when spacecraft photographed the planet's real surface.",
+     "form": "delusion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In Don Quixote, the knight's delusion that windmills are giants sends him charging into battle against the turning sails.",
+     "form": "delusion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old actress lives in a delusion that crowds still wait outside her theater, though it has been closed for thirty years.",
+     "form": "delusion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that a group can share a collective delusion, such as the belief that a rumored plot threatens the town, when fear spreads faster than facts.",
+     "form": "delusion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists distinguish a persistent delusion about personal abilities from ordinary overconfidence by examining how individuals respond to contradictory evidence.",
+     "form": "delusion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Fact-checkers say that the delusion that a miracle cure exists fuels the sale of fake remedies online, which often target the desperate.",
+     "form": "delusion",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The founder's delusion that the product would sell itself led him to skip advertising, and the start-up closed within a year.",
+     "form": "delusion",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 676,
     "zipf": 3.37,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "delusio (Latin)",
+     "meaning": "a deceiving, mocking"
+    },
+    {
+     "part": "deludere (Latin)",
+     "meaning": "to deceive, to mock"
+    },
+    {
+     "part": "de- + ludere (Latin)",
+     "meaning": "down, away + to play"
+    }
+   ],
+   "context": {
+    "text": "He lived under the ______ that he was a great inventor, even though every machine he built had failed to work and no one had ever bought one.",
+    "options": [
+     "delusion",
+     "agreement",
+     "warning",
+     "ambition"
+    ],
+    "answer": 0,
+    "why": "Believing something clearly false despite repeated failure is a firmly held false belief."
    }
   },
   {
@@ -99173,15 +99668,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a state of delighted wonder, or a magical spell",
+     "synonyms": [
+      "charm",
+      "fascination",
+      "spell"
+     ],
+     "antonyms": [
+      "disgust",
+      "disenchantment"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval accounts of pilgrimage sometimes conveyed a sense of enchantment through descriptions of sacred architecture, unfamiliar landscapes, and elaborate religious ceremonies.",
+     "form": "enchantment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The elaborate mirrors, gilded decorations, and candlelit interiors of Versailles created an atmosphere of enchantment during the reign of Louis XIV.",
+     "form": "enchantment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "For many observers, the enchantment of a total solar eclipse comes from the sudden appearance of the Sun's normally hidden corona.",
+     "form": "enchantment",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Marine biologists describe the enchantment of bioluminescent bays, where tiny organisms flash blue light whenever the water is disturbed by a paddle.",
+     "form": "enchantment",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the fairy tale, the witch's enchantment turns the prince into a stag, and only a kiss of true love can break the spell.",
+     "form": "enchantment",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the novel, the young poet falls under the enchantment of the island, where mist, music, and strange perfume seem to drift from the cliffs.",
+     "form": "enchantment",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that the enchantment of celebrity culture often relies on carefully staged media images that make ordinary people seem larger than life to fans.",
+     "form": "enchantment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Folklorists find that tales of enchantment appear in nearly every culture, from stories of cursed castles to songs about creatures that lure travelers.",
+     "form": "enchantment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Tourists often leave the old city with a sense of enchantment, charmed by lantern-lit lanes, street musicians, and the smell of fresh bread.",
+     "form": "enchantment",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The film's enchantment comes from its handmade sets and soft lighting, which critics said gave audiences a sense of wonder rarely found in modern blockbusters.",
+     "form": "enchantment",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 677,
     "zipf": 2.98,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "incantamentum (Late Latin)",
+     "meaning": "a magic spell"
+    },
+    {
+     "part": "incantare (Latin)",
+     "meaning": "to chant a spell over"
+    },
+    {
+     "part": "in- + cantare (Latin)",
+     "meaning": "in, upon + to sing"
+    }
+   ],
+   "context": {
+    "text": "The children listened in ______ as the storyteller described a forest where trees whispered secrets and rivers sang at night.",
+    "options": [
+     "envy",
+     "enchantment",
+     "confusion",
+     "anger"
+    ],
+    "answer": 1,
+    "why": "Listening to a magical tale with delight shows a state of wonder."
    }
   },
   {
@@ -99194,15 +99789,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "fairness that favors no side in a dispute",
+     "synonyms": [
+      "fairness",
+      "neutrality",
+      "objectivity"
+     ],
+     "antonyms": [
+      "bias",
+      "favoritism"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "John Adams defended British soldiers after the Boston Massacre of 1770, hoping that a fair trial would show the impartiality of colonial courts.",
+     "form": "impartiality",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Athenian jurors swore an oath of impartiality, promising to vote according to the laws and evidence and not out of favor or fear.",
+     "form": "impartiality",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Researchers use double-blind trials to improve impartiality by reducing the influence of participants' and investigators' expectations on experimental results.",
+     "form": "impartiality",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Some academic journals promote impartiality through double-anonymous peer review, concealing authors' and reviewers' identities to reduce potential bias.",
+     "form": "impartiality",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the magistrate's impartiality is tested when his own nephew stands accused, and he must rule as sternly as he would for any stranger.",
+     "form": "impartiality",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the village elder's impartiality is so famous that rival families bring their quarrels to him instead of to the royal court.",
+     "form": "impartiality",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that trust in courts depends on perceived impartiality, since people accept rulings more readily when they believe all sides were heard fairly.",
+     "form": "impartiality",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that true impartiality is hard to achieve, because people often favor those who look, speak, or think like themselves without noticing.",
+     "form": "impartiality",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sports leagues train referees to value impartiality, penalizing officials who show favor for home teams or who accept gifts from clubs.",
+     "form": "impartiality",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Election observers praised the commission's impartiality, noting that it counted every ballot in public and allowed representatives of all parties to watch.",
+     "form": "impartiality",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 681,
     "zipf": 2.91,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "partialis (Late Latin)",
+     "meaning": "of a part, biased"
+    },
+    {
+     "part": "pars, partis (Latin)",
+     "meaning": "part, side"
+    }
+   ],
+   "context": {
+    "text": "The judge was praised for her ______, since she gave both sides equal time and ruled only on the evidence, not on friendship or personal opinion.",
+    "options": [
+     "harshness",
+     "curiosity",
+     "impartiality",
+     "wealth"
+    ],
+    "answer": 2,
+    "why": "Giving both sides equal time and ruling on evidence shows fairness favoring no side."
    }
   },
   {
@@ -99215,15 +99910,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the quality of being unique or strikingly different from all others",
+     "synonyms": [
+      "uniqueness",
+      "distinctiveness",
+      "peculiarity"
+     ],
+     "antonyms": [
+      "ordinariness",
+      "uniformity"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians often note the singularity of Venice, a city built on water that ruled seaborne trade for centuries without walls or farmland.",
+     "form": "singularity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many admirers pointed to the singularity of Joan of Arc, a peasant girl who led armies in 1429 and changed the course of a war.",
+     "form": "singularity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Naturalists marvel at the singularity of the platypus, a mammal that lays eggs, has a duck-like bill, and detects prey through electric signals.",
+     "form": "singularity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists note that the singularity of each fingerprint, formed before birth, has made it a trusted way to tell one person from another.",
+     "form": "singularity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the detective's singularity is plain in his habits: he plays the cello at midnight and files his notes inside an old hatbox.",
+     "form": "singularity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the young painter's singularity shows in her portraits, which use colors that no other artist in the village would dare to mix.",
+     "form": "singularity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that modern cultures prize singularity in personal style, even though most people also copy trends to fit in with friends.",
+     "form": "singularity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists document the singularity of endangered languages by recording grammatical structures and expressions that distinguish them from more widely spoken tongues.",
+     "form": "singularity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Reviewers praised the singularity of the new restaurant, which serves only dishes cooked over open fire and changes its entire menu each week.",
+     "form": "singularity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Tech analysts highlighted the singularity of the new quantum chip, noting that no rival laboratory has yet matched its low error rate.",
+     "form": "singularity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 682,
     "zipf": 3.16,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "singularitas (Late Latin)",
+     "meaning": "oneness, uniqueness"
+    },
+    {
+     "part": "singularis (Latin)",
+     "meaning": "alone, single"
+    },
+    {
+     "part": "singulus (Latin)",
+     "meaning": "one at a time"
+    }
+   ],
+   "context": {
+    "text": "The lighthouse is famous for its ______ on the coast: no other tower for a hundred miles shares its spiral stripes and bright red lantern.",
+    "options": [
+     "abundance",
+     "simplicity",
+     "popularity",
+     "singularity"
+    ],
+    "answer": 3,
+    "why": "No other tower shares its look, so it is one of a kind."
    }
   },
   {
@@ -99236,15 +100031,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the act of asking for money, help, food, or business",
+     "synonyms": [
+      "appeal",
+      "request",
+      "petition"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "Before the Reformation, the Church's solicitation of donations through the sale of indulgences angered reformers such as Martin Luther in 1517.",
+     "form": "solicitation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1861, President Lincoln's solicitation of volunteers, through a public call for seventy-five thousand troops, drew thousands of men to recruiting offices.",
+     "form": "solicitation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ornithologists note that a nestling's solicitation of food, with wide-open beaks and loud calls, is strongest when the chick has been hungry the longest.",
+     "form": "solicitation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Researchers who study primates note that a young monkey's solicitation of grooming, through gentle presentation of its back, can calm tension within the troop.",
+     "form": "solicitation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the widow ignores every solicitation from the creditors and spends her last coins on candles for the abandoned chapel.",
+     "form": "solicitation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the beggar's solicitation grows bolder each night, until the miser locks his gate and leaves the porch lantern burning.",
+     "form": "solicitation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that charities prefer personal solicitation over mass mailings, since a request from a friend is far more likely to win a gift.",
+     "form": "solicitation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "City ordinances on solicitation reflect a debate about public space, balancing the right to ask for help against residents' wish to walk freely.",
+     "form": "solicitation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Regulators fined a company for illegal phone solicitation after it kept calling customers who had asked to be removed from its list.",
+     "form": "solicitation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Many universities now rely on online solicitation of alumni gifts, sending videos and emails that urge graduates to support scholarships.",
+     "form": "solicitation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 684,
     "zipf": 3.17,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "sollicitatio (Latin)",
+     "meaning": "agitation, urging"
+    },
+    {
+     "part": "sollicitare (Latin)",
+     "meaning": "to disturb, to urge"
+    },
+    {
+     "part": "sollus + ciere (Latin)",
+     "meaning": "whole + to set in motion"
+    }
+   ],
+   "context": {
+    "text": "The charity's mail ______ arrived twice a month, asking neighbors for donations and enclosing a small envelope for the check.",
+    "options": [
+     "solicitation",
+     "inspection",
+     "permission",
+     "sentence"
+    ],
+    "answer": 0,
+    "why": "A letter asking neighbors for money is a request for donations."
    }
   },
   {
@@ -99257,15 +100149,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a violent uprising against a government or authority",
+     "synonyms": [
+      "uprising",
+      "revolt",
+      "rebellion"
+     ],
+     "antonyms": [
+      "obedience",
+      "loyalty"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The insurrection of enslaved people in Saint-Domingue in 1791, led by figures such as Toussaint Louverture, led to the creation of independent Haiti in 1804.",
+     "form": "insurrection",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Shays' Rebellion, a farmers' insurrection in Massachusetts in 1786 and 1787, alarmed leaders and strengthened calls for a stronger national government.",
+     "form": "insurrection",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Political psychologists studying an insurrection examine how perceived injustice and strong group identity lead ordinary people to join violent uprisings.",
+     "form": "insurrection",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Neuroscientists describe an epileptic seizure as a brief electrical insurrection in the brain, when groups of neurons fire together in defiance of normal inhibitory signals.",
+     "form": "insurrection",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the starving miners plot an insurrection against the mine's owner, planning to seize the company store on the night of the festival.",
+     "form": "insurrection",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the insurrection in the castle begins with a whisper among the kitchen servants and ends with the bells ringing before dawn.",
+     "form": "insurrection",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that an insurrection is more likely when people suffer deep inequality and see no legal path to change their situation.",
+     "form": "insurrection",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Political scientists find that an insurrection tends to succeed when soldiers refuse orders to fire on crowds, since the state then loses its force.",
+     "form": "insurrection",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The government declared a state of emergency after a short-lived insurrection in the northern province, citing reports that armed groups had seized a radio station.",
+     "form": "insurrection",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Analysts warned that the arrival of foreign weapons could turn a local protest into a wider insurrection, as the army was already divided.",
+     "form": "insurrection",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 685,
     "zipf": 3.17,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "insurrectio (Late Latin)",
+     "meaning": "a rising up"
+    },
+    {
+     "part": "insurgere (Latin)",
+     "meaning": "to rise up against"
+    },
+    {
+     "part": "in- + surgere (Latin)",
+     "meaning": "against, upon + to rise"
+    }
+   ],
+   "context": {
+    "text": "Soldiers in the capital put down the ______ within a day, arresting the leaders who had tried to seize the government by force.",
+    "options": [
+     "election",
+     "festival",
+     "insurrection",
+     "audit"
+    ],
+    "answer": 2,
+    "why": "Trying to seize the government by force describes a violent uprising."
    }
   },
   {
