@@ -118378,15 +118378,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a state of balance in which opposing forces are equal",
+     "synonyms": [
+      "balance",
+      "stability",
+      "steadiness"
+     ],
+     "antonyms": [
+      "imbalance",
+      "instability"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Metternich worked at the Congress of Vienna in 1815 to build an equilibrium among Europe's great powers, so that no single nation could dominate the others.",
+     "form": "equilibrium",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Cold War rested on a fragile equilibrium of nuclear arsenals, since each superpower feared that striking first would bring devastating retaliation.",
+     "form": "equilibrium",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Chemists say that a reaction reaches equilibrium when the forward and reverse reactions occur at the same rate, so the amounts of each substance stop changing.",
+     "form": "equilibrium",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Ecologists note that a healthy lake maintains an equilibrium among algae, fish, and nutrients, though heavy fertilizer runoff can easily disrupt the system.",
+     "form": "equilibrium",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the grieving widow finds a fragile equilibrium in her daily routines, which hold her together until a letter arrives from abroad.",
+     "form": "equilibrium",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the acrobat loses her equilibrium for one terrible moment on the wire, and the crowd gasps as she wobbles above the ring.",
+     "form": "equilibrium",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists describe a stable society as one in which competing groups reach an equilibrium, each accepting rules that prevent open conflict.",
+     "form": "equilibrium",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists say that a market reaches equilibrium when the quantity that buyers want equals the quantity that sellers offer at the same price.",
+     "form": "equilibrium",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Energy analysts examine whether electricity markets can keep equilibrium as renewable generation grows and demand shifts through the day.",
+     "form": "equilibrium",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Negotiators described the ceasefire as a fragile equilibrium, warning that a single incident along the border could send both armies back into battle.",
+     "form": "equilibrium",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 858,
     "zipf": 3.6,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "aequilibrium (Latin)",
+     "meaning": "horizontal position, balance"
+    },
+    {
+     "part": "aequus (Latin)",
+     "meaning": "equal, level"
+    },
+    {
+     "part": "libra (Latin)",
+     "meaning": "balance, scale"
+    }
+   ],
+   "context": {
+    "text": "A seesaw is in ______ when two children of equal weight sit at opposite ends, since the pull on each side is the same and neither end rises or falls.",
+    "options": [
+     "equilibrium",
+     "motion",
+     "danger",
+     "repair"
+    ],
+    "answer": 0,
+    "why": "Equal pulls on both sides leave the seesaw perfectly balanced."
    }
   },
   {
@@ -118399,15 +118499,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the speed of something, especially in a given direction",
+     "synonyms": [
+      "speed",
+      "rapidity",
+      "pace"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1687, Isaac Newton's laws explained how the velocity of an object changes when a force acts on it, which let scientists calculate the paths of planets.",
+     "form": "velocity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Early railway engineers in the 1830s were astonished that steam locomotives could carry passengers at about thirty miles an hour, a velocity that many travelers found startling.",
+     "form": "velocity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists explain that a car moving at constant speed around a bend changes its velocity, because its direction of motion keeps changing.",
+     "form": "velocity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers estimate the velocity of a distant galaxy toward or away from Earth by studying the shift in its light.",
+     "form": "velocity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the runaway carriage gathers such velocity on the hill that the driver can only close his eyes and pray.",
+     "form": "velocity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the velocity of the hawk's dive stuns the young farmer, who sees only a blur before the rabbit disappears.",
+     "form": "velocity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that the velocity of social change has increased as phones and the internet spread news and fashions across continents within hours.",
+     "form": "velocity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists describe the velocity of money as how quickly it changes hands, since the same coin can support much more trade when it circulates rapidly.",
+     "form": "velocity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Test engineers recorded the new train's velocity at over three hundred kilometers an hour, though regulations limit its speed on ordinary routes.",
+     "form": "velocity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Officials said the velocity of the wildfire, driven by strong winds, left residents only minutes to evacuate before flames reached the edge of town.",
+     "form": "velocity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 895,
     "zipf": 3.92,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "velocitas (Latin)",
+     "meaning": "swiftness"
+    },
+    {
+     "part": "velox, velocis (Latin)",
+     "meaning": "swift, fast"
+    },
+    {
+     "part": "-itas (Latin suffix)",
+     "meaning": "state or quality"
+    }
+   ],
+   "context": {
+    "text": "The scientist calculated the average ______ of the falling stone by dividing the distance it dropped by the time it took, noting also that it moved straight downward.",
+    "options": [
+     "mass",
+     "velocity",
+     "momentum",
+     "energy"
+    ],
+    "answer": 1,
+    "why": "Dividing distance by time while noting the direction gives velocity."
    }
   },
   {
@@ -118420,15 +118617,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "an unfair opinion formed without knowledge or reason, often against a group",
+     "synonyms": [
+      "bias",
+      "bigotry",
+      "intolerance"
+     ],
+     "antonyms": [
+      "impartiality",
+      "fairness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In nineteenth-century America, prejudice against Irish immigrants appeared in job notices that warned that no Irish need apply, showing how widely the hostility was accepted.",
+     "form": "prejudice",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Historians note that prejudice against Jews in medieval Europe led to expulsions from England in 1290 and from France and Spain in later centuries.",
+     "form": "prejudice",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Psychologists who study the brain report that prejudice can appear automatically, for people often show quick negative reactions to unfamiliar groups before they have time to think.",
+     "form": "prejudice",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Scientists design blind experiments to prevent prejudice from shaping results, since researchers who expect a certain outcome may read the data unfairly.",
+     "form": "prejudice",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine's prejudice against the proud stranger fades slowly, as his quiet kindness shows that her first opinion was unfair.",
+     "form": "prejudice",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the villagers' prejudice against the foreign tailor keeps them from his shop for years, until a winter storm forces them to ask for his help.",
+     "form": "prejudice",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that prejudice often weakens when members of different groups work together toward a shared goal, such as a sports team or a school project.",
+     "form": "prejudice",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Educators note that children learn prejudice from adults and media, so schools that teach about different cultures can reduce unfair beliefs early.",
+     "form": "prejudice",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Housing advocates warn that prejudice against families with children can lead landlords to turn away tenants unfairly, even when the families can pay.",
+     "form": "prejudice",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Hiring experts warned that prejudice can distort job interviews, urging companies to use structured questions so that candidates are judged on skills alone.",
+     "form": "prejudice",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 899,
     "zipf": 3.79,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "praejudicium (Latin)",
+     "meaning": "a judgment made beforehand"
+    },
+    {
+     "part": "prae- (Latin)",
+     "meaning": "before"
+    },
+    {
+     "part": "judicium (Latin)",
+     "meaning": "judgment"
+    }
+   ],
+   "context": {
+    "text": "She spoke out against the ______ she had seen in her town, where some shopkeepers refused to serve newcomers solely because of their accents and customs.",
+    "options": [
+     "generosity",
+     "curiosity",
+     "prejudice",
+     "efficiency"
+    ],
+    "answer": 2,
+    "why": "Refusing service because of accents and customs is an unfair opinion against a group."
    }
   },
   {
@@ -118441,15 +118738,114 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a person or organization that currently holds an office or position",
+     "synonyms": [
+      "officeholder",
+      "titleholder",
+      "holder"
+     ],
+     "antonyms": [
+      "challenger"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In the 1932 election, the incumbent Herbert Hoover lost to Franklin Roosevelt, as many voters blamed the sitting president for the economic misery of the Depression.",
+     "form": "incumbent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1840, the incumbent Martin Van Buren lost his bid for a second term, as the economic panic of 1837 and its long aftermath hurt his standing.",
+     "form": "incumbent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "At the national laboratory, the incumbent director defended the project against a challenger who argued that the funds should go to a new telescope instead.",
+     "form": "incumbent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "When a university department elects its chair, the incumbent often benefits from established relationships with colleagues and familiarity with procedures.",
+     "form": "incumbent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the incumbent mayor sits in his office rehearsing speeches, unaware that the young challenger has already won over the market square.",
+     "form": "incumbent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old village chief is the incumbent, and when the harvest fails, the people whisper that a younger leader should take his place.",
+     "form": "incumbent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Political scientists find that an incumbent usually has an edge in elections, thanks to name recognition, free media attention, and campaign funds that challengers lack.",
+     "form": "incumbent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists note that an incumbent in a local union often keeps the post for decades, since members prefer a familiar leader to an untested one.",
+     "form": "incumbent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The incumbent governor won a narrow victory, as voters weighed rising prices against the new roads and schools built during her first term.",
+     "form": "incumbent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Analysts said that the incumbent telephone company faced new competition from small firms offering cheaper internet service in the region.",
+     "form": "incumbent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 914,
     "zipf": 3.77,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "incumbens, incumbentis (Latin)",
+     "meaning": "lying on, leaning on"
+    },
+    {
+     "part": "incumbere (Latin)",
+     "meaning": "to lie upon, to apply oneself"
+    },
+    {
+     "part": "in- + cumbere (Latin)",
+     "meaning": "on + to lie down"
+    }
+   ],
+   "context": {
+    "text": "Voters in the district chose to keep the ______, who had held the seat for eight years and promised to continue the improvements made to roads and schools.",
+    "options": [
+     "stranger",
+     "witness",
+     "visitor",
+     "incumbent"
+    ],
+    "answer": 3,
+    "why": "A person who has held the seat for eight years is the current officeholder."
    }
   },
   {
@@ -118462,15 +118858,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "free time away from work or duties",
+     "synonyms": [
+      "recreation",
+      "relaxation",
+      "respite"
+     ],
+     "antonyms": [
+      "labor",
+      "toil"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In ancient Athens, wealthy citizens had leisure to debate in the agora, since enslaved workers and women performed much of the daily labor.",
+     "form": "leisure",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Industrial Revolution at first left workers little leisure, with many factories demanding fourteen-hour days until reformers won shorter hours in the 1800s.",
+     "form": "leisure",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Sleep researchers find that leisure time spent outdoors lowers stress levels, as walking in green spaces reduces the hormones linked to anxiety.",
+     "form": "leisure",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Behavioral scientists study whether spending leisure outdoors improves concentration and mood compared with spending free time in crowded indoor spaces.",
+     "form": "leisure",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the count spends his leisure reading by the fire, while his steward counts the harvest and his daughters play the piano.",
+     "form": "leisure",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the fisherman uses his leisure to carve small boats from driftwood, and the children of the village collect them as treasures.",
+     "form": "leisure",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that leisure is unevenly shared, since workers with two jobs and long commutes have far less free time than wealthy professionals.",
+     "form": "leisure",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Historians of culture note that the growth of leisure in the twentieth century helped create new industries, such as cinema, sports leagues, and package holidays.",
+     "form": "leisure",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Employees who receive work messages all weekend may struggle to enjoy their leisure without feeling pressure to reply at once.",
+     "form": "leisure",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "City planners say new parks and cycling paths will give residents more places for leisure, from picnics to evening football games.",
+     "form": "leisure",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 927,
     "zipf": 3.92,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "leisir (Old French)",
+     "meaning": "permission, free time"
+    },
+    {
+     "part": "licere (Latin)",
+     "meaning": "to be allowed"
+    },
+    {
+     "part": "-ure (Old French suffix)",
+     "meaning": "result or state"
+    }
+   ],
+   "context": {
+    "text": "After years of long hours at the factory, the retired worker finally had the ______ to read novels, fish in the lake, and visit friends in the afternoon.",
+    "options": [
+     "leisure",
+     "obligation",
+     "urgency",
+     "fatigue"
+    ],
+    "answer": 0,
+    "why": "Reading, fishing, and visiting friends fill free time away from work."
    }
   },
   {
@@ -118483,15 +118979,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the act of discovering or noticing something hidden",
+     "synonyms": [
+      "discovery",
+      "identification",
+      "recognition"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1940, radar stations along the English coast improved the detection of enemy aircraft, giving British fighters time to rise and meet the attackers.",
+     "form": "detection",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Spy planes and satellites of the Cold War made the detection of missile launches possible within minutes, which increased fears of mistaken alarms and accidental war.",
+     "form": "detection",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists reported the first direct detection of gravitational waves, recorded in September 2015 by instruments that sensed ripples from two merging black holes.",
+     "form": "detection",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Doctors say that early detection of cancer improves the chance of successful treatment, which is why regular screening tests are recommended for older adults.",
+     "form": "detection",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the spy's skill lies in avoiding detection, for he moves through the crowded station with a newspaper held high and his hat low.",
+     "form": "detection",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the guard's detection of a faint scent of smoke sends him running through the corridors of the sleeping castle.",
+     "form": "detection",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that the detection of neighborhood crime often depends on residents who report suspicious activity, since police cannot patrol every street at once.",
+     "form": "detection",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that the detection of lies is harder than people believe, for most individuals guess correctly only slightly more often than chance.",
+     "form": "detection",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Airport officials announced new machines for the detection of hidden weapons, saying that they scan passengers faster and produce fewer false alarms.",
+     "form": "detection",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Banks are investing in software for the detection of fraud, as it can spot unusual spending patterns within seconds and freeze suspicious accounts.",
+     "form": "detection",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 1,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 948,
     "zipf": 4.06,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "detectio (Latin)",
+     "meaning": "an uncovering"
+    },
+    {
+     "part": "detegere (Latin)",
+     "meaning": "to uncover"
+    },
+    {
+     "part": "de- + tegere (Latin)",
+     "meaning": "off, away + to cover"
+    }
+   ],
+   "context": {
+    "text": "The new smoke alarm allows early ______ of fires, giving families time to leave the house before flames or heavy smoke fill the hallway.",
+    "options": [
+     "storage",
+     "detection",
+     "decoration",
+     "imitation"
+    ],
+    "answer": 1,
+    "why": "A smoke alarm notices a hidden fire early."
    }
   },
   {
@@ -118504,15 +119097,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "an official order or instruction",
+     "synonyms": [
+      "command",
+      "mandate",
+      "order"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1493, Pope Alexander VI issued a directive that gave Spain rights over most lands across the Atlantic, a ruling other European powers refused to accept.",
+     "form": "directive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1941, President Roosevelt issued Executive Order 8802, a directive banning discrimination in defense industries, after A. Philip Randolph threatened a mass march on Washington.",
+     "form": "directive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Research ethics boards issue a directive that experiments on human subjects must have informed consent, forbidding scientists to proceed without it.",
+     "form": "directive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Before a spacecraft launch, engineers may receive a directive requiring extra inspection of parts that could cause a mechanical failure.",
+     "form": "directive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the captain's last directive to the crew is a single line scribbled on a scrap of paper: keep the lamp burning until morning.",
+     "form": "directive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the queen's directive is read aloud in the square, and the villagers learn that every family must give one lamb to the castle.",
+     "form": "directive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that a directive from a manager is followed more willingly when employees understand the reasons behind it and feel that the order is fair.",
+     "form": "directive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Political scientists study how a directive from a central government is carried out by local officials, who may follow it strictly, bend it, or ignore it.",
+     "form": "directive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The European Union issued a directive requiring phone makers to use a common charging port, a rule intended to reduce waste and simplify life for consumers.",
+     "form": "directive",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The health ministry issued a directive ordering hospitals to publish waiting times each month, so that patients could compare services in different areas.",
+     "form": "directive",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 952,
     "zipf": 3.71,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "directivus (Medieval Latin)",
+     "meaning": "guiding"
+    },
+    {
+     "part": "dirigere (Latin)",
+     "meaning": "to guide, to straighten"
+    },
+    {
+     "part": "dis- + regere (Latin)",
+     "meaning": "apart + to rule, to guide"
+    }
+   ],
+   "context": {
+    "text": "The principal sent a ______ to all teachers, ordering them to submit grades by Friday and warning that late reports would not be accepted under any circumstances.",
+    "options": [
+     "rumor",
+     "suggestion",
+     "directive",
+     "inquiry"
+    ],
+    "answer": 2,
+    "why": "A written order with a firm deadline is a directive."
    }
   },
   {
@@ -118525,15 +119215,124 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the biological process by which living things produce offspring",
+     "synonyms": [
+      "breeding",
+      "propagation",
+      "procreation"
+     ],
+     "antonyms": []
+    },
+    {
+     "pos": "noun",
+     "def": "a copy of an artwork, document, or recording, or the process of copying one",
+     "synonyms": [
+      "replica",
+      "copy",
+      "duplicate"
+     ],
+     "antonyms": [
+      "original"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Johannes Gutenberg's press in the 1450s made the reproduction of books fast and cheap, ending the age in which every page had to be copied by hand.",
+     "form": "reproduction",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Museums in the nineteenth century often displayed plaster reproductions of ancient Greek statues, allowing students in distant cities to study works they could not travel to see.",
+     "form": "reproductions",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists explain that reproduction can be sexual, as in most animals, or asexual, as when a bacterium splits into two identical cells.",
+     "form": "reproduction",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Botanists studying flowering plants note that reproduction often depends on insects that carry pollen between flowers, though some species rely on wind instead.",
+     "form": "reproduction",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the painting on the parlor wall is only a cheap reproduction, though the family proudly tells every visitor that it is a masterpiece.",
+     "form": "reproduction",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the sailors watch the sea turtles' annual reproduction on the moonlit beach, where females come ashore to lay eggs in the sand.",
+     "form": "reproduction",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Demographers study reproduction rates in different countries, since the number of children born per woman affects how quickly a population grows or shrinks.",
+     "form": "reproduction",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Art historians note that mass reproduction of famous paintings on posters and postcards has made masterpieces familiar to millions who may never visit a museum.",
+     "form": "reproduction",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Conservation researchers monitor reproduction among the endangered birds by counting breeding pairs, eggs laid, and chicks hatched each nesting season.",
+     "form": "reproduction",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Music fans praised the new vinyl reproduction of the old jazz album, which matched the original sleeve art and sound closely.",
+     "form": "reproduction",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 963,
     "zipf": 3.79,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "re- (Latin)",
+     "meaning": "again, back"
+    },
+    {
+     "part": "producere (Latin)",
+     "meaning": "to bring forth"
+    },
+    {
+     "part": "pro- + ducere (Latin)",
+     "meaning": "forward + to lead"
+    }
+   ],
+   "context": {
+    "text": "The gallery sold a cheap ______ of the famous painting, so that visitors could take home an image of the masterpiece without paying the high price of an original.",
+    "options": [
+     "donation",
+     "invention",
+     "restoration",
+     "reproduction"
+    ],
+    "answer": 3,
+    "why": "A cheap copy of a painting is a reproduction."
    }
   },
   {
@@ -118546,15 +119345,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "height above sea level or above the ground",
+     "synonyms": [
+      "height",
+      "elevation",
+      "level"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1953, Edmund Hillary and Tenzing Norgay reached the summit of Everest, where the extreme altitude leaves climbers struggling to breathe the thin air.",
+     "form": "altitude",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During the Second World War, bomber crews flew at high altitude to avoid anti-aircraft fire, though the cold at such heights froze equipment and caused frostbite.",
+     "form": "altitude",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Meteorologists note that air pressure falls with altitude, which is why a bag of chips sealed at sea level swells when carried up a mountain.",
+     "form": "altitude",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Physiologists explain that at high altitude the body produces more red blood cells over several weeks, helping it carry oxygen through the thin air.",
+     "form": "altitude",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the pilot loses altitude over the dark sea, watching the needle fall while the cabin fills with the sound of the engine.",
+     "form": "altitude",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the eagle circles at great altitude above the valley, and the shepherd far below sees only a small dark mark against the clouds.",
+     "form": "altitude",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Anthropologists studying Andean villages note that people living at high altitude often build their lives around potatoes, llamas, and terraces suited to thin air and steep slopes.",
+     "form": "altitude",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists note that altitude can shape culture, as isolated mountain communities develop distinct dialects, foods, and customs far from lowland cities.",
+     "form": "altitude",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Airline officials said the jet descended to a safer altitude after a pressure warning, and passengers were told to remain calm as oxygen masks dropped.",
+     "form": "altitude",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Mountain officials closed the trail after sudden snow, warning hikers that altitude sickness can strike quickly above three thousand meters.",
+     "form": "altitude",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 973,
     "zipf": 3.92,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "altitudo (Latin)",
+     "meaning": "height, depth"
+    },
+    {
+     "part": "altus (Latin)",
+     "meaning": "high, deep"
+    },
+    {
+     "part": "-tudo (Latin suffix)",
+     "meaning": "state or quality"
+    }
+   ],
+   "context": {
+    "text": "The pilot reported that the plane had climbed to an ______ of ten thousand meters, where the air was so thin and cold that the cabin had to be pressurized.",
+    "options": [
+     "altitude",
+     "distance",
+     "latitude",
+     "velocity"
+    ],
+    "answer": 0,
+    "why": "Ten thousand meters describes the height of the plane above the ground."
    }
   },
   {
@@ -118567,15 +119463,112 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a period of time or a space between two events or points",
+     "synonyms": [
+      "gap",
+      "pause",
+      "break"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "A long interval separated the end of the Napoleonic Wars in 1815 from the next major clash among Europe's great powers in the Crimean War of 1853.",
+     "form": "interval",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Historians note a long interval between the end of Roman rule in the West in the fifth century and the Carolingian revival of learning around 800, a time of deep change across Europe.",
+     "form": "interval",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers observe that Halley's Comet returns at intervals averaging about seventy-six years, so a person may see it once or, rarely, twice in a lifetime.",
+     "form": "intervals",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Physicians explain that medicine taken at regular intervals keeps a steady level in the blood, which is why patients are told to follow the schedule closely.",
+     "form": "intervals",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, a long interval passes between the two letters, and when the second finally arrives, the sender is no longer alive to read the reply.",
+     "form": "interval",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the claps of thunder arrive at longer intervals as the storm moves away, until the old man at the window hears only the dripping of rain.",
+     "form": "intervals",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Urban sociologists note that a long interval between public parks in dense neighborhoods can lower how often residents exercise outdoors.",
+     "form": "interval",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Demographers measure the interval between births in a family, since longer gaps often improve the health of mothers and children.",
+     "form": "interval",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The bus company promised shorter intervals between buses during rush hour, so that commuters would not wait more than ten minutes at crowded stops.",
+     "form": "intervals",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Referees allowed a short interval at halftime, and players rested, drank water, and listened to the coach before returning to the field.",
+     "form": "interval",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1014,
     "zipf": 3.77,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "intervallum (Latin)",
+     "meaning": "space between ramparts"
+    },
+    {
+     "part": "inter- (Latin)",
+     "meaning": "between"
+    },
+    {
+     "part": "vallum (Latin)",
+     "meaning": "rampart, wall"
+    }
+   ],
+   "context": {
+    "text": "The photographer set the camera to take a picture at regular ______ of ten seconds, so that the sunrise could be shown in a smooth sequence of images.",
+    "options": [
+     "sequences",
+     "colors",
+     "intervals",
+     "exposures"
+    ],
+    "answer": 2,
+    "why": "Pictures taken every ten seconds are spaced by regular intervals of time."
    }
   },
   {
