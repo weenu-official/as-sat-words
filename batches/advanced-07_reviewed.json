@@ -1,0 +1,1050 @@
+[
+  {
+    "id": "perceptive",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "quick to notice and understand subtle details or feelings",
+        "synonyms": [
+          "observant",
+          "insightful",
+          "astute"
+        ],
+        "antonyms": [
+          "oblivious",
+          "unobservant"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Thucydides was a perceptive observer of the plague that struck Athens in 430 BCE, and his careful notes on its symptoms are still read by historians of medicine.",
+        "form": "perceptive",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During the Congress of Vienna in 1815, perceptive negotiators could see how rivalries among the great powers would shape the final settlement.",
+        "form": "perceptive",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Bats are perceptive hunters in the dark, using echoes from their own calls to detect even the thin wing of a moth in flight.",
+        "form": "perceptive",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "A perceptive field biologist notices small changes, such as a bird's altered song, that may signal a shift in the health of an entire forest.",
+        "form": "perceptive",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the perceptive governess realizes from a single trembling hand that the cheerful host is hiding terrible news from his guests.",
+        "form": "perceptive",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the perceptive housekeeper notices that the guest's boots are dry on a rainy night and quietly guesses that he never walked from the station.",
+        "form": "perceptive",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that perceptive observers often detect unspoken rules in a group, such as who may speak first, long before anyone explains them.",
+        "form": "perceptive",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that perceptive managers notice when a team member grows quiet, and they ask about the cause before a small problem becomes a crisis.",
+        "form": "perceptive",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The perceptive reporter noticed that the company's figures changed between two press releases, and her questions led to a major story about hidden debts.",
+        "form": "perceptive",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "A perceptive teacher spotted that the student who kept losing homework could not see the board clearly, and she asked the school to arrange an eye exam.",
+        "form": "perceptive",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "percipere (Latin)",
+        "meaning": "to seize, to understand"
+      },
+      {
+        "part": "per- (Latin)",
+        "meaning": "thoroughly"
+      },
+      {
+        "part": "capere (Latin)",
+        "meaning": "to take, to grasp"
+      },
+      {
+        "part": "-ive (Latin)",
+        "meaning": "tending to"
+      }
+    ],
+    "context": {
+      "text": "The ______ librarian noticed that the quiet boy never checked out a book, and she gently asked whether he needed help finding something he could read easily.",
+      "options": [
+        "careless",
+        "perceptive",
+        "boastful",
+        "hurried"
+      ],
+      "answer": 1,
+      "why": "Noticing a subtle sign about the boy's difficulty shows she was quick to understand what others missed."
+    }
+  },
+  {
+    "id": "consolidate",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to combine into a single, stronger whole",
+        "synonyms": [
+          "merge",
+          "unite",
+          "integrate"
+        ],
+        "antonyms": [
+          "divide",
+          "fragment",
+          "split"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "After conquering the neighboring kingdoms, Qin Shi Huang worked to consolidate his rule in 221 BCE by standardizing writing, weights, and measures across China.",
+        "form": "consolidate",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Otto von Bismarck sought to consolidate the German states into a single empire, and the new nation was proclaimed in 1871 at Versailles.",
+        "form": "consolidate",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "During sleep, the brain begins to consolidate new memories, strengthening the connections that were formed during the day so that facts can be recalled later.",
+        "form": "consolidate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Glaciers consolidate loose snow into dense ice as new layers press down from above and squeeze out the air that once lay between the flakes.",
+        "form": "consolidate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the young widow works to consolidate the family's scattered farms into one estate, and her cousins grow nervous about her ambition.",
+        "form": "consolidate",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the rebel captain consolidates his forces on the hill each night, gathering the scattered bands before the enemy's scouts arrive at dawn.",
+        "form": "consolidates",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists observe that immigrant communities often consolidate around shared institutions such as churches and markets, which give newcomers a stable place to meet.",
+        "form": "consolidate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Business researchers find that firms consolidate departments after a merger to reduce costs, though employees may lose their jobs when two similar teams are combined.",
+        "form": "consolidate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Two regional banks plan to consolidate their operations next year, merging their computer systems and closing branches that stand close to one another.",
+        "form": "consolidate",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Local school boards voted to consolidate three small elementary schools into one new building, hoping that a larger school can offer more classes.",
+        "form": "consolidate",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "consolidare (Latin)",
+        "meaning": "to make firm"
+      },
+      {
+        "part": "con- (Latin)",
+        "meaning": "together, thoroughly"
+      },
+      {
+        "part": "solidus (Latin)",
+        "meaning": "solid, firm"
+      }
+    ],
+    "context": {
+      "text": "After the election, the president tried to ______ his power by replacing rival officials with loyal supporters and bringing separate agencies under one office.",
+      "options": [
+        "consolidate",
+        "surrender",
+        "disguise",
+        "advertise"
+      ],
+      "answer": 0,
+      "why": "Replacing rivals and bringing agencies under one office describes making his power stronger and unified."
+    }
+  },
+  {
+    "id": "narrate",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to tell a story or describe events in order",
+        "synonyms": [
+          "recount",
+          "relate",
+          "chronicle"
+        ],
+        "antonyms": [
+          "withhold"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Herodotus set out to narrate the Persian Wars in the fifth century BCE, collecting stories from travelers and soldiers across the Greek world.",
+        "form": "narrate",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Medieval monks used illuminated manuscripts to narrate the lives of saints, with painted scenes that unfolded across the pages for readers who could not read Latin.",
+        "form": "narrate",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Many nature documentaries narrate the journey of migrating whales, following a single animal for thousands of miles across open ocean.",
+        "form": "narrate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Science writers narrate the history of a canyon by explaining how its rock layers record millions of years of climate change.",
+        "form": "narrate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, an elderly sailor narrates his voyages to a boy on the dock, and the stories grow wilder each time he tells them.",
+        "form": "narrates",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the ghost narrates her own death in a quiet voice, and the listeners realize that she does not know she has died.",
+        "form": "narrates",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that families often narrate shared memories at holiday gatherings, and these retellings help young members feel part of a lasting group.",
+        "form": "narrate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Anthropologists record elders who narrate the stories of their villages, preserving traditions that have been passed from one generation to the next without any written text.",
+        "form": "narrate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "A veteran actor was chosen to narrate the new series about the climate, and critics praised his calm voice as a steady guide through the facts.",
+        "form": "narrate",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Museum guides now narrate the history of the city through phone recordings, so visitors can walk the old streets and hear each story at the right place.",
+        "form": "narrate",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "narrare (Latin)",
+        "meaning": "to tell, to relate"
+      },
+      {
+        "part": "gnarus (Latin)",
+        "meaning": "knowing, acquainted with"
+      }
+    ],
+    "context": {
+      "text": "The old fisherman loved to ______ the story of the great storm, describing each wave in order from the first dark cloud to the dawn that saved them.",
+      "options": [
+        "erase",
+        "forbid",
+        "narrate",
+        "measure"
+      ],
+      "answer": 2,
+      "why": "Describing events in order from the first cloud to the dawn is telling a story."
+    }
+  },
+  {
+    "id": "disinterested",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "impartial because one has nothing to gain from the outcome",
+        "synonyms": [
+          "impartial",
+          "neutral",
+          "unbiased"
+        ],
+        "antonyms": [
+          "biased",
+          "partisan"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In some medieval Italian cities, a disinterested foreign magistrate was appointed to settle disputes, reducing the influence of powerful local families.",
+        "form": "disinterested",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "At the Nuremberg trials, the judges came from four Allied nations, and critics argued that a truly disinterested court would have included jurists from neutral countries.",
+        "form": "disinterested",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Scientists ask a disinterested colleague to repeat the key experiment, since someone with no stake in the result is less likely to be swayed by hopes.",
+        "form": "disinterested",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Medical journals prefer reviews by a disinterested panel, meaning experts who have no financial ties to the company that makes the drug under study.",
+        "form": "disinterested",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the village elders ask a disinterested traveler to settle the dispute over the well, since he owns no land and favors neither family.",
+        "form": "disinterested",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the disinterested old judge refuses a gift from either side, saying that he can weigh the evidence fairly only if he owes nothing to anyone.",
+        "form": "disinterested",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists argue that a disinterested observer can describe a community more fairly than its leaders, who may be tempted to show only what flatters them.",
+        "form": "disinterested",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Political scientists say that voters trust disinterested election officials more than party members, because those officials gain nothing from either candidate's victory.",
+        "form": "disinterested",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The city hired a disinterested engineer to examine the bridge, someone with no tie to the builders, so the public could trust the safety report.",
+        "form": "disinterested",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Both sides in the contract dispute agreed to hear from a disinterested mediator who would gain nothing no matter which proposal was chosen.",
+        "form": "disinterested",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "dis- (Latin)",
+        "meaning": "apart from, without"
+      },
+      {
+        "part": "interesse (Latin)",
+        "meaning": "to be between, to concern"
+      },
+      {
+        "part": "inter- (Latin)",
+        "meaning": "between"
+      },
+      {
+        "part": "esse (Latin)",
+        "meaning": "to be"
+      }
+    ],
+    "context": {
+      "text": "The family asked a ______ accountant, someone who would gain nothing from the outcome, to divide the inheritance fairly among the three heirs.",
+      "options": [
+        "wealthy",
+        "hurried",
+        "forgetful",
+        "disinterested"
+      ],
+      "answer": 3,
+      "why": "An accountant who gains nothing from the outcome can decide impartially."
+    }
+  },
+  {
+    "id": "devious",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "sneaky and dishonest in the methods used to get something",
+        "synonyms": [
+          "cunning",
+          "underhanded",
+          "scheming"
+        ],
+        "antonyms": [
+          "honest",
+          "straightforward",
+          "candid"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The devious Roman senator Catiline plotted in 63 BCE to seize power by promising favors to the poor, while planning in secret to overthrow the republic.",
+        "form": "devious",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Machiavelli described rulers who used devious means, such as false promises and secret deals, to gain power over their rivals in the Italian city-states.",
+        "form": "devious",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Evolutionary biologists note that brood parasites seem devious, laying eggs in another bird's nest so that the unsuspecting hosts raise the chick.",
+        "form": "devious",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Some orchids use seemingly devious mimicry, resembling female wasps so that males land on them and carry away the pollen.",
+        "form": "devious",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the devious steward forges the old lord's signature and sells the best fields before anyone notices that the deeds have changed.",
+        "form": "devious",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the play, the devious advisor flatters the young prince while secretly carrying the royal treasure away to a hidden vault of his own.",
+        "form": "devious",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that people who use devious methods, such as spreading false rumors, may gain short-term advantages but often lose the trust of their group.",
+        "form": "devious",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers on workplace ethics find that devious employees often hide small errors from managers until the problems become too large to conceal.",
+        "form": "devious",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Investigators said the devious scheme involved fake invoices sent to elderly customers, who paid the bills believing that the charges were legitimate.",
+        "form": "devious",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Police warned about a devious email scam that copies a bank's logo and asks recipients to confirm their passwords on a counterfeit website.",
+        "form": "devious",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "devius (Latin)",
+        "meaning": "out of the way, roundabout"
+      },
+      {
+        "part": "de- (Latin)",
+        "meaning": "away from"
+      },
+      {
+        "part": "via (Latin)",
+        "meaning": "road, way"
+      }
+    ],
+    "context": {
+      "text": "The ______ salesman secretly changed the price tags before the sale began, so that customers would think they were getting a discount on every item.",
+      "options": [
+        "clumsy",
+        "devious",
+        "generous",
+        "cautious"
+      ],
+      "answer": 1,
+      "why": "Secretly changing the tags to trick customers is sneaky and dishonest."
+    }
+  },
+  {
+    "id": "poetical",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "having the beauty or imaginative quality of verse",
+        "synonyms": [
+          "lyrical",
+          "expressive",
+          "evocative"
+        ],
+        "antonyms": [
+          "prosaic"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman readers praised Virgil's Aeneid for its poetical power, which turned the story of Rome's founding into a long, musical tale of loss and duty.",
+        "form": "poetical",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The English Romantics, writing around 1800, gave nature a poetical treatment, describing lakes and mountains as sources of wonder rather than mere scenery.",
+        "form": "poetical",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Some astronomers adopt a poetical style when writing for the public, describing nebulae as nurseries where infant stars are born.",
+        "form": "poetical",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Marine biologists sometimes use poetical language when describing the glow of plankton, comparing the shimmering waves to a field of fallen stars.",
+        "form": "poetical",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the lonely clerk keeps a poetical diary, describing each ordinary morning as if the street were a river and the clouds were ships.",
+        "form": "poetical",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old lighthouse keeper speaks in poetical phrases, calling the fog a gray blanket and the waves the sea's long breathing.",
+        "form": "poetical",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that love letters are often poetical even when their writers have no training, since strong feeling pushes people toward images and comparisons.",
+        "form": "poetical",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists note that political movements often adopt poetical slogans, turning complex goals into vivid images that rally large crowds.",
+        "form": "poetical",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Critics called the film's final scene poetical, with falling snow and a single violin turning a quiet farewell into something dreamlike.",
+        "form": "poetical",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The mayor's speech took on a poetical tone as she described the river as the city's memory, though some listeners wanted more plain facts about the budget.",
+        "form": "poetical",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "poietikos (Greek)",
+        "meaning": "creative, relating to making"
+      },
+      {
+        "part": "poiein (Greek)",
+        "meaning": "to make, to create"
+      },
+      {
+        "part": "-al (Latin)",
+        "meaning": "relating to"
+      }
+    ],
+    "context": {
+      "text": "Instead of listing the facts plainly, the guide gave a ______ description of the valley, calling the morning mist a silver veil drawn across the hills.",
+      "options": [
+        "poetical",
+        "technical",
+        "hostile",
+        "statistical"
+      ],
+      "answer": 0,
+      "why": "Describing mist as a silver veil is imaginative, verse-like language."
+    }
+  },
+  {
+    "id": "plaintive",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "sounding sad and mournful, as if complaining softly",
+        "synonyms": [
+          "mournful",
+          "sorrowful",
+          "lamenting"
+        ],
+        "antonyms": [
+          "cheerful",
+          "joyful"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The plaintive songs of enslaved Africans in the American South carried grief and hope together, and they later helped shape the spirituals sung in many churches.",
+        "form": "plaintive",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Soldiers in the trenches of the First World War wrote of the plaintive notes of a bugle at dusk, which reminded them of home and of friends lost that day.",
+        "form": "plaintive",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The plaintive call of a loon echoes across northern lakes at night, a long, wavering cry that scientists believe helps pairs find one another.",
+        "form": "plaintive",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Humpback whales sing long, plaintive songs that travel for miles underwater, though marine biologists still debate their exact social function.",
+        "form": "plaintive",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the widow hears a plaintive flute from the hillside each evening, and the music seems to repeat her own sorrow back to her.",
+        "form": "plaintive",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, a plaintive voice calls from the well at midnight, and the villagers who lean over the edge see only their own pale faces.",
+        "form": "plaintive",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the language of protest can turn plaintive when a group feels ignored, with pleas replacing the angry slogans of earlier marches.",
+        "form": "plaintive",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists studying migration note that folk songs of exile often carry a plaintive tone, expressing deep longing for a lost homeland.",
+        "form": "plaintive",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "A plaintive violin solo opened the memorial concert, and many in the audience wiped their eyes as the notes rose slowly into the silent hall.",
+        "form": "plaintive",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Animal shelter workers said the plaintive whimpering of the abandoned puppies made the volunteers work late, until each had been fed and wrapped in a blanket.",
+        "form": "plaintive",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "plaintif (Old French)",
+        "meaning": "lamenting, complaining"
+      },
+      {
+        "part": "plangere (Latin)",
+        "meaning": "to strike the breast, to lament"
+      }
+    ],
+    "context": {
+      "text": "From the empty porch came a ______ meow, thin and sad, and the neighbors gathered quietly to look for the kitten that had been left behind.",
+      "options": [
+        "triumphant",
+        "mechanical",
+        "plaintive",
+        "rhythmic"
+      ],
+      "answer": 2,
+      "why": "A thin, sad cry that draws sympathy is mournful and complaining."
+    }
+  },
+  {
+    "id": "tremendous",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "extremely large in amount, size, or force",
+        "synonyms": [
+          "enormous",
+          "immense",
+          "colossal"
+        ],
+        "antonyms": [
+          "tiny",
+          "minor",
+          "slight"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The pyramids at Giza required a tremendous effort, with tens of thousands of workers hauling limestone blocks across the desert over many years.",
+        "form": "tremendous",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The eruption of Krakatoa in 1883 produced a tremendous explosion that was heard thousands of miles away and sent waves across the oceans.",
+        "form": "tremendous",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "A star many times larger than the Sun ends its life in a tremendous burst of energy, called a supernova, which can briefly outshine a whole galaxy.",
+        "form": "tremendous",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "The pressure at the bottom of the ocean is tremendous, so submarines that travel there must have thick walls to avoid being crushed.",
+        "form": "tremendous",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, a tremendous wave rises over the harbor wall, and the villagers, who had been laughing a moment before, run for the hills.",
+        "form": "tremendous",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the giant lets out a tremendous roar that rattles the windows of every cottage in the valley and sends the birds into the sky.",
+        "form": "tremendous",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that migration on a tremendous scale, such as the movement of millions from farms to cities, changes family life, work, and community ties.",
+        "form": "tremendous",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists predicted that the new rail line would bring a tremendous increase in trade, as farms and factories gained cheap access to distant ports.",
+        "form": "tremendous",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Firefighters faced tremendous heat as the warehouse blaze spread, and crews from three towns worked through the night to protect nearby homes.",
+        "form": "tremendous",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Fans gave the team a tremendous welcome at the airport, filling the arrivals hall with banners and cheering until the players could hardly be heard.",
+        "form": "tremendous",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "tremendus (Latin)",
+        "meaning": "to be trembled at, fearful"
+      },
+      {
+        "part": "tremere (Latin)",
+        "meaning": "to tremble, to shake"
+      }
+    ],
+    "context": {
+      "text": "The earthquake caused ______ damage across the region, with entire neighborhoods destroyed and thousands of families left without homes or electricity.",
+      "options": [
+        "tentative",
+        "scarce",
+        "temporary",
+        "tremendous"
+      ],
+      "answer": 3,
+      "why": "Entire neighborhoods destroyed means the damage was extremely large."
+    }
+  },
+  {
+    "id": "resemble",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to look like or be similar to",
+        "synonyms": [
+          "match",
+          "parallel",
+          "mirror"
+        ],
+        "antonyms": [
+          "differ",
+          "diverge"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Many Roman villas resembled Greek houses, with an inner courtyard and rooms arranged around it, since wealthy Romans admired Greek style and copied it.",
+        "form": "resembled",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The first airplanes built by the Wright brothers in 1903 resembled large kites, with thin wooden frames covered in cloth.",
+        "form": "resembled",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Some harmless butterflies resemble poisonous species, a trick that helps them avoid predators who have learned to leave the dangerous kind alone.",
+        "form": "resemble",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "The structure of an atom is sometimes said to resemble a tiny solar system, although physicists note that electrons do not travel in neat circles.",
+        "form": "resemble",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the stranger resembles the heroine's dead father so closely that she drops her teacup and stares at him across the room.",
+        "form": "resembles",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old castle resembles a sleeping giant, with two towers like folded arms and a great gate like a slow, patient mouth.",
+        "form": "resembles",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists observe that many large cities resemble one another in layout, with business centers surrounded by apartment districts and long routes for commuters.",
+        "form": "resemble",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Spanish and Portuguese resemble each other in vocabulary and grammar, although differences in pronunciation can make spoken conversation difficult.",
+        "form": "resemble",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The new stadium resembles a giant bowl, with a curved roof that keeps rain off fans and a design that makes cheers echo loudly.",
+        "form": "resembles",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Analysts noted that the new trade agreement closely resembles an earlier pact, keeping the same tariff limits on imported steel and grain.",
+        "form": "resembles",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "resembler (Old French)",
+        "meaning": "to be similar"
+      },
+      {
+        "part": "re- (Latin)",
+        "meaning": "again, back"
+      },
+      {
+        "part": "simulare (Latin)",
+        "meaning": "to make like, to imitate"
+      }
+    ],
+    "context": {
+      "text": "From a distance, the old windmill seemed to ______ a tall man with outstretched arms, and the children were afraid to walk past it at night.",
+      "options": [
+        "resemble",
+        "replace",
+        "avoid",
+        "measure"
+      ],
+      "answer": 0,
+      "why": "A windmill that looks like a tall man with outstretched arms is similar to him in shape."
+    }
+  },
+  {
+    "id": "unstable",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "likely to change, fall, or fail suddenly",
+        "synonyms": [
+          "shaky",
+          "volatile",
+          "precarious"
+        ],
+        "antonyms": [
+          "stable",
+          "steady",
+          "secure"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The Weimar Republic was politically unstable in the 1920s, with governments rising and falling quickly as economic crisis and street violence worsened.",
+        "form": "unstable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The area around Pompeii grew unstable after the earthquake of 62 CE, as repeated tremors damaged buildings long before Vesuvius erupted in 79 CE.",
+        "form": "unstable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Some radioactive isotopes are unstable, and their nuclei decay at characteristic rates, releasing radiation as they change into other elements, a process used to date ancient rocks.",
+        "form": "unstable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Steep mountain slopes covered in loose rock are unstable after heavy rain, since the water can loosen the soil and send it sliding downhill.",
+        "form": "unstable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the unstable rope bridge sways beneath the travelers, and each footstep sends a shiver along the creaking planks.",
+        "form": "unstable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the king's mood is unstable, so that his servants never know whether he will reward or punish them from one hour to the next.",
+        "form": "unstable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that families under constant financial strain can become unstable, as repeated moves and job losses weaken the routines children depend on.",
+        "form": "unstable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists say that a country with unstable prices has trouble planning, since businesses cannot tell whether next year's costs will double or fall.",
+        "form": "unstable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Engineers closed the old bridge after finding that its supports were unstable, and drivers were told to use a longer route until repairs are finished.",
+        "form": "unstable",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The unstable ceasefire collapsed within days as both sides accused each other of breaking the agreement, and fighting resumed in the northern towns.",
+        "form": "unstable",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "un- (Old English)",
+        "meaning": "not"
+      },
+      {
+        "part": "stabilis (Latin)",
+        "meaning": "firm, steady"
+      },
+      {
+        "part": "stare (Latin)",
+        "meaning": "to stand"
+      }
+    ],
+    "context": {
+      "text": "The tower was declared ______ after cracks appeared in its foundation, and engineers feared that a strong wind might bring the whole structure down.",
+      "options": [
+        "historic",
+        "abandoned",
+        "unstable",
+        "spacious"
+      ],
+      "answer": 2,
+      "why": "Cracks in the foundation and fear of collapse show that the tower could fall suddenly."
+    }
+  }
+]
