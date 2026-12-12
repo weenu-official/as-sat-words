@@ -1,0 +1,1048 @@
+[
+  {
+    "id": "omission",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "something left out, or the act of leaving it out",
+        "synonyms": [
+          "exclusion",
+          "oversight",
+          "deletion"
+        ],
+        "antonyms": [
+          "inclusion",
+          "insertion"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians criticized the omission of women from early textbooks of the American Revolution, since their work in supplying armies and running farms had been largely ignored.",
+        "form": "omission",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Medieval copyists sometimes made a careless omission, skipping a line when two lines ended with the same word and leaving a gap that later readers had to fill.",
+        "form": "omission",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Chemists warn that the omission of a single step in a procedure, such as cooling a mixture, can cause an experiment to fail or even become dangerous.",
+        "form": "omission",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Physicians note that the omission of a family illness from a patient's history can mislead doctors, since inherited risks often shape the best choice of treatment.",
+        "form": "omission",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the lawyer's omission of one small fact from his speech lets the jury believe that the accused man was far from the scene.",
+        "form": "omission",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the narrator's omission of his brother's name from the guest list is no accident, and everyone at the party quietly understands why.",
+        "form": "omission",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the omission of unpaid caregiving from national economic statistics hides the vital labor that keeps households functioning.",
+        "form": "omission",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that people often judge a harmful action more harshly than an equally harmful omission, even when the outcome for the victim is the same.",
+        "form": "omission",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The omission of a crucial safety warning from the emergency instructions prompted regulators to demand clearer communication about potential hazards.",
+        "form": "omission",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Critics said that the omission of any mention of rising rents from the mayor's speech showed how little the council wanted to discuss the housing crisis.",
+        "form": "omission",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "omissio (Latin)",
+        "meaning": "a leaving out"
+      },
+      {
+        "part": "omittere (Latin)",
+        "meaning": "to let go, to leave out"
+      },
+      {
+        "part": "ob- + mittere (Latin)",
+        "meaning": "toward + to send"
+      }
+    ],
+    "context": {
+      "text": "The editor was troubled by the ______ of the key date from the report, because without it readers could not tell when the accident had happened.",
+      "options": [
+        "omission",
+        "revision",
+        "repetition",
+        "prediction"
+      ],
+      "answer": 0,
+      "why": "A key date missing from the report is something left out."
+    }
+  },
+  {
+    "id": "perseverance",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "steady effort to continue despite difficulty or delay",
+        "synonyms": [
+          "persistence",
+          "tenacity",
+          "determination"
+        ],
+        "antonyms": [
+          "surrender",
+          "quitting"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The perseverance of Roman engineers amazed later visitors, for they built aqueducts across valleys and hills that carried water to cities for centuries.",
+        "form": "perseverance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Marie Curie's perseverance through years of demanding work in a damp shed helped her isolate radium chloride from tons of ore in 1902, despite scarce resources.",
+        "form": "perseverance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Biologists note that a salmon's perseverance in leaping up waterfalls is vital to its life, since it must reach the stream where it was born to spawn.",
+        "form": "perseverance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Engineers credit the perseverance of the Voyager team for the probes' success, since they solved problems from millions of miles away for decades.",
+        "form": "perseverance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the old fisherman's perseverance shows when he spends three days fighting a giant marlin, refusing to let go of the line.",
+        "form": "perseverance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the orphan's perseverance wins the teacher's respect, for she practices the violin each dawn until her fingers finally find the notes.",
+        "form": "perseverance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that perseverance often matters as much as talent, since students who keep trying after failure tend to finish difficult courses.",
+        "form": "perseverance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that perseverance grows when people see setbacks as lessons, and not as proof that they lack the ability to succeed.",
+        "form": "perseverance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The marathon runner credited perseverance for her victory, saying that she nearly quit twice but kept moving one step at a time until the finish.",
+        "form": "perseverance",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Small-business owners say that perseverance carried them through the pandemic, as many kept their shops open by learning to sell online.",
+        "form": "perseverance",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "perseverantia (Latin)",
+        "meaning": "steadfastness"
+      },
+      {
+        "part": "perseverare (Latin)",
+        "meaning": "to continue steadily"
+      },
+      {
+        "part": "severus (Latin)",
+        "meaning": "serious, strict"
+      }
+    ],
+    "context": {
+      "text": "After failing the exam twice, she showed great ______ by studying even harder, and on her third attempt she earned the highest score in the class.",
+      "options": [
+        "hesitation",
+        "luck",
+        "jealousy",
+        "perseverance"
+      ],
+      "answer": 3,
+      "why": "Studying harder after two failures shows steady effort despite difficulty."
+    }
+  },
+  {
+    "id": "sincerity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "honesty of feeling, intention, or expression, without pretense",
+        "synonyms": [
+          "honesty",
+          "earnestness",
+          "candor"
+        ],
+        "antonyms": [
+          "hypocrisy",
+          "insincerity"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Visitors to the court of Louis XIV often doubted the sincerity of the compliments they heard, since flattery was the common currency of royal favor.",
+        "form": "sincerity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Lincoln's reputation for sincerity helped him as president, for people believed that he said what he meant even when they disagreed with him.",
+        "form": "sincerity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Researchers who study lie detection find that sincerity is hard to judge, since confident liars often seem as honest as people who speak the truth.",
+        "form": "sincerity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Researchers studying human communication distinguish sincerity from accuracy, since a person can genuinely believe a statement that is objectively false.",
+        "form": "sincerity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the stranger's sincerity wins the old woman's trust, for he admits his mistakes plainly and asks for nothing in return.",
+        "form": "sincerity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the king tests the sincerity of his three daughters by asking each to describe her love, and only the youngest answers without flattery.",
+        "form": "sincerity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that sincerity is prized in friendship, since close relationships tend to fade when people suspect that kind words are only polite lies.",
+        "form": "sincerity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that perceived sincerity in customer service depends heavily on vocal warmth and eye contact rather than on scripted polite phrases.",
+        "form": "sincerity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Voters often say that they value sincerity in candidates, though polls suggest that confidence and charm still shape many choices at the ballot box.",
+        "form": "sincerity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The company's online apology was criticized for lacking sincerity, since customers noted that it repeated the same phrases used after earlier scandals.",
+        "form": "sincerity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "sinceritas (Latin)",
+        "meaning": "purity, soundness"
+      },
+      {
+        "part": "sincerus (Latin)",
+        "meaning": "clean, pure, genuine"
+      }
+    ],
+    "context": {
+      "text": "Her apology was full of such obvious ______ that even the people she had hurt began to forgive her, for they could see that she truly regretted her actions.",
+      "options": [
+        "cleverness",
+        "sincerity",
+        "speed",
+        "wealth"
+      ],
+      "answer": 1,
+      "why": "Truly regretting her actions shows honest feeling without pretense."
+    }
+  },
+  {
+    "id": "serenity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a state of calm and peaceful quiet",
+        "synonyms": [
+          "calm",
+          "tranquility",
+          "composure"
+        ],
+        "antonyms": [
+          "turmoil",
+          "agitation"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Japanese monks at Kyoto's temples built rock gardens to encourage serenity, and visitors have sat before the raked gravel in silence for centuries.",
+        "form": "serenity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Roman writers such as Seneca praised serenity of mind, urging readers to meet loss and misfortune with a calm and steady spirit.",
+        "form": "serenity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Meteorologists note that the serenity of the sky before a storm can be deceptive, since a sudden drop in air pressure often signals trouble ahead.",
+        "form": "serenity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Oceanographers note that the deep ocean can seem to possess a quiet serenity, though sensitive instruments reveal slow currents that carry heat and nutrients across vast distances.",
+        "form": "serenity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine finds serenity aboard the night train, watching silver moonlight slide across empty fields while the other passengers sleep.",
+        "form": "serenity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old monk's serenity never breaks, even when the storm tears the roof from the temple and soaks the scrolls.",
+        "form": "serenity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that urban residents often seek serenity in parks, since green spaces offer a break from noise, crowds, and constant demands.",
+        "form": "serenity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that slow breathing can bring a sense of serenity, since it lowers the heart rate and quiets the body's response to stress.",
+        "form": "serenity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The newly opened coastal resort markets serenity to burned-out executives, offering digital-detox cabins perched on cliffs above a secluded cove.",
+        "form": "serenity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Many commuters now use meditation apps to find a few moments of serenity, hoping to start the workday without feeling rushed or anxious.",
+        "form": "serenity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "serenitas (Latin)",
+        "meaning": "clearness, calm weather"
+      },
+      {
+        "part": "serenus (Latin)",
+        "meaning": "clear, fair, calm"
+      },
+      {
+        "part": "-itas (Latin suffix)",
+        "meaning": "state or quality"
+      }
+    ],
+    "context": {
+      "text": "The lake at dawn was so still and quiet that visitors spoke in whispers, as if loud voices would shatter its ______.",
+      "options": [
+        "serenity",
+        "symmetry",
+        "severity",
+        "velocity"
+      ],
+      "answer": 0,
+      "why": "A still, quiet lake suggests a peaceful calm that loud voices would break."
+    }
+  },
+  {
+    "id": "vigilance",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "careful watchfulness for possible danger or trouble",
+        "synonyms": [
+          "alertness",
+          "watchfulness",
+          "attentiveness"
+        ],
+        "antonyms": [
+          "negligence",
+          "inattention"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The vigilance of the geese on Rome's Capitoline Hill is a famous legend, for their cries are said to have warned the garrison of a night attack in 390 BCE.",
+        "form": "vigilance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Lighthouse keepers of the nineteenth century prized vigilance, since a single night of carelessness could lead ships onto rocks and cost many lives.",
+        "form": "vigilance",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Biologists note that vigilance is costly for grazing animals, since each moment spent scanning for predators is a moment not spent feeding.",
+        "form": "vigilance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Epidemiologists stress the need for vigilance in tracking new viruses, since an early warning from a clinic can prevent a local outbreak from spreading.",
+        "form": "vigilance",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the night watchman's vigilance saves the manor, for he notices a faint glow in the cellar long before the flames can spread.",
+        "form": "vigilance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the shepherd's vigilance never wavers through the long winter, and not one lamb is lost to the wolves circling the hills.",
+        "form": "vigilance",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that neighborhood watch groups rely on vigilance, with residents learning to notice unusual activity and report it to the police.",
+        "form": "vigilance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists studying vigilance find that prolonged monitoring tasks reduce attention, so regular breaks help workers who must detect rare threats.",
+        "form": "vigilance",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Cybersecurity experts urge constant vigilance against phishing emails, noting that a single careless click can give criminals access to an entire company.",
+        "form": "vigilance",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Lifeguards say that vigilance is the core of their work, since a swimmer in trouble can slip beneath the surface within seconds.",
+        "form": "vigilance",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "vigilantia (Latin)",
+        "meaning": "wakefulness"
+      },
+      {
+        "part": "vigil (Latin)",
+        "meaning": "awake, alert"
+      },
+      {
+        "part": "vigere (Latin)",
+        "meaning": "to be lively, to thrive"
+      }
+    ],
+    "context": {
+      "text": "Constant ______ is essential for air traffic controllers, who must keep watching dozens of screens in case two aircraft drift too close.",
+      "options": [
+        "humility",
+        "vigilance",
+        "speed",
+        "nostalgia"
+      ],
+      "answer": 1,
+      "why": "Continually watching for danger describes careful alertness."
+    }
+  },
+  {
+    "id": "posterity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "future generations, or all who come after",
+        "synonyms": [
+          "descendants",
+          "future generations",
+          "offspring"
+        ],
+        "antonyms": [
+          "ancestors",
+          "forebears"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The Egyptian pharaohs carved their names in stone for posterity, hoping that the temples and tombs would keep their memory alive for thousands of years.",
+        "form": "posterity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The writers of the American Constitution declared their aim to secure liberty for themselves and their posterity, looking beyond their own lifetimes.",
+        "form": "posterity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Geologists leave records for posterity, such as core samples stored in archives, so that scientists in future centuries can test new ideas against old evidence.",
+        "form": "posterity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Seed banks preserve genetic diversity for posterity by storing viable seeds under carefully controlled conditions that slow deterioration and keep them able to germinate.",
+        "form": "posterity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the dying scholar burns his journals instead of leaving them for posterity, saying that no future reader deserves his private shame.",
+        "form": "posterity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the aging chronicler copies the village's oral ballads onto parchment, determined to preserve the local dialect for posterity before the last elders pass away.",
+        "form": "posterity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that parents often make sacrifices for posterity, working long hours so that their children and grandchildren can enjoy better opportunities.",
+        "form": "posterity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that thinking about posterity can change behavior, since people who imagine future generations tend to be more willing to protect the environment.",
+        "form": "posterity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Climate negotiators argue that the decisions of this decade will be judged by posterity, as emissions today will shape the world for centuries.",
+        "form": "posterity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Museums now digitize old photographs for posterity, storing high-resolution copies so that images will survive even if the paper prints fade.",
+        "form": "posterity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "posteritas (Latin)",
+        "meaning": "future time, the future"
+      },
+      {
+        "part": "posterus (Latin)",
+        "meaning": "coming after, following"
+      },
+      {
+        "part": "post (Latin)",
+        "meaning": "after"
+      }
+    ],
+    "context": {
+      "text": "Though she knew she would never see the finished cathedral, the architect designed every arch with care, working not for herself but for ______.",
+      "options": [
+        "posterity",
+        "publicity",
+        "ambition",
+        "profit"
+      ],
+      "answer": 0,
+      "why": "Designing a building she will never see finished shows she works for future generations."
+    }
+  },
+  {
+    "id": "felicity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "great happiness, or a pleasing skill in expression",
+        "synonyms": [
+          "bliss",
+          "joy",
+          "happiness"
+        ],
+        "antonyms": [
+          "misery",
+          "sorrow"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman writers often wished the emperor felicity, and coins stamped with the word Felicitas celebrated the good fortune that they hoped would bless the empire.",
+        "form": "felicity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Queen Victoria's journal after her wedding in 1840 describes a felicity so complete that she wrote of never having spent such a happy evening.",
+        "form": "felicity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Biologists note that scientists cannot measure felicity directly, but they can observe changes in animals' behavior and brain chemistry that suggest pleasure.",
+        "form": "felicity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Neuroscientists studying felicity examine how reward circuits and chemical messengers interact, noting that no single molecule can explain such a complex emotional state.",
+        "form": "felicity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the newlyweds enjoy a brief felicity, but the arrival of the first letter from the front breaks their quiet happiness.",
+        "form": "felicity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the poet's felicity of phrase delights the court, and each guest hopes that she will turn her gift to a verse in his honor.",
+        "form": "felicity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists investigating felicity examine whether supportive friendships add to life satisfaction independently of income, education, and occupation.",
+        "form": "felicity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that moments of sudden felicity often arise from shared awe, such as watching a solar eclipse or hearing live music in a crowd.",
+        "form": "felicity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The critic praised the felicity of the translator's phrasing, saying that the English verses captured the humor of the original without seeming forced.",
+        "form": "felicity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "At a citizenship ceremony, the judge praised the felicity of the occasion, as families from dozens of nations celebrated together on the courthouse steps.",
+        "form": "felicity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "felicitas (Latin)",
+        "meaning": "good fortune, happiness"
+      },
+      {
+        "part": "felix (Latin)",
+        "meaning": "fortunate, happy"
+      },
+      {
+        "part": "-itas (Latin suffix)",
+        "meaning": "state or quality"
+      }
+    ],
+    "context": {
+      "text": "The couple's marriage was marked by such unbroken ______ that neighbors often remarked on the laughter drifting from their open windows.",
+      "options": [
+        "solitude",
+        "frugality",
+        "felicity",
+        "formality"
+      ],
+      "answer": 2,
+      "why": "Constant laughter shows great happiness."
+    }
+  },
+  {
+    "id": "individuality",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the qualities that make a person distinct from others",
+        "synonyms": [
+          "uniqueness",
+          "distinctiveness",
+          "selfhood"
+        ],
+        "antonyms": [
+          "conformity",
+          "sameness"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Renaissance portraiture increasingly emphasized individuality, showing distinctive faces, personal possessions, and expressions instead of relying only on conventional religious images.",
+        "form": "individuality",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Walt Whitman's poetry in the 1850s celebrated individuality, rejecting strict forms to sing of the common person in a voice that no one else shared.",
+        "form": "individuality",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Geneticists note that even identical twins show individuality, since small changes in how genes are switched on make each person biologically unique.",
+        "form": "individuality",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Immunologists find that every person's immune system has its own individuality, shaped by past infections and by a unique set of genes.",
+        "form": "individuality",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine's individuality shows in her unusual hats and her habit of speaking her mind, which shocks the other ladies at the ball.",
+        "form": "individuality",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the village potter's individuality is plain in his bowls, for each one carries a mark that no other craftsman uses.",
+        "form": "individuality",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that societies differ in how they value individuality, with some stressing personal choice and others stressing duty to the community.",
+        "form": "individuality",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that teenagers often express individuality through clothing and music, even while following the choices of a particular peer group.",
+        "form": "individuality",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Many schools now encourage individuality in art classes, letting students choose their own subjects instead of copying a single model.",
+        "form": "individuality",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Fashion brands say that customers want individuality, so they offer custom colors and engraved names to help buyers stand out from the crowd.",
+        "form": "individuality",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "individualis (Latin)",
+        "meaning": "indivisible"
+      },
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "dividere (Latin)",
+        "meaning": "to divide"
+      }
+    ],
+    "context": {
+      "text": "Her bright scarves and unusual jewelry were an expression of her ______, setting her apart in an office where everyone else wore gray.",
+      "options": [
+        "punctuality",
+        "mortality",
+        "individuality",
+        "generosity"
+      ],
+      "answer": 2,
+      "why": "Looking different from coworkers expresses the qualities that make her distinct."
+    }
+  },
+  {
+    "id": "recurrence",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a repeated occurrence of something, often after a pause",
+        "synonyms": [
+          "return",
+          "repetition",
+          "reappearance"
+        ],
+        "antonyms": [
+          "cessation",
+          "nonrecurrence"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Chroniclers of the fourteenth century feared the recurrence of the plague, which swept through European towns every few years after the first great outbreak.",
+        "form": "recurrence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The recurrence of Halley's Comet about every seventy-six years allowed Edmond Halley to predict its return, a triumph for Newton's laws of motion.",
+        "form": "recurrence",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Astronomers observe that the recurrence of intense solar activity follows roughly an eleven-year cycle, although individual solar flares remain difficult to predict.",
+        "form": "recurrence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Oncologists monitor patients for the recurrence of cancer after treatment, scheduling regular scans to catch any returning cells at an early stage.",
+        "form": "recurrence",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the recurrence of the same nightmare tortures the old general, who wakes each time just before the cannon fires.",
+        "form": "recurrence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the recurrence of a knock at midnight frightens the household, though no one ever finds a footprint outside the door.",
+        "form": "recurrence",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the recurrence of economic crises tends to hit poorer families hardest, since they have fewer savings to carry them through.",
+        "form": "recurrence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists find that the recurrence of a bad habit is common after a stressful week, so many plans for change include steps for relapse.",
+        "form": "recurrence",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "City planners worry about the recurrence of flooding in the lower district, which has been swamped three times in six years.",
+        "form": "recurrence",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Public health officials expanded vaccination campaigns to prevent a recurrence of measles outbreaks in communities where immunization rates had declined.",
+        "form": "recurrence",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "recurrens (Latin)",
+        "meaning": "running back"
+      },
+      {
+        "part": "re- (Latin)",
+        "meaning": "back, again"
+      },
+      {
+        "part": "currere (Latin)",
+        "meaning": "to run"
+      }
+    ],
+    "context": {
+      "text": "Doctors urged the patient to return for regular checkups, since the main risk after treatment was a ______ of the illness within a few years.",
+      "options": [
+        "remission",
+        "symptom",
+        "diagnosis",
+        "recurrence"
+      ],
+      "answer": 3,
+      "why": "A return of the illness after treatment is a repeated occurrence."
+    }
+  },
+  {
+    "id": "predicament",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a difficult situation from which escape is hard",
+        "synonyms": [
+          "dilemma",
+          "plight",
+          "quandary"
+        ],
+        "antonyms": [
+          "ease",
+          "advantage"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Napoleon's army faced a terrible predicament in the winter of 1812, when the retreat from Moscow left soldiers without food, shelter, or enough warm clothing.",
+        "form": "predicament",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The crew of Apollo 13 faced a deadly predicament in 1970 when an explosion crippled their spacecraft, and they had to return using the lunar module.",
+        "form": "predicament",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Ecologists note that mountain species face a predicament as the climate warms, since they can move higher only until they reach the peak.",
+        "form": "predicament",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Biologists describe the predicament of the polar bear, which hunts from sea ice that now melts earlier each spring.",
+        "form": "predicament",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the young clerk's predicament deepens when he loses the wealthy client's letter and cannot admit the loss to his employer.",
+        "form": "predicament",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the goat finds himself in a predicament, trapped at the bottom of a deep well after the fox climbs out over his horns.",
+        "form": "predicament",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that many young adults face a predicament, since rents rise faster than wages and make independent living hard to afford.",
+        "form": "predicament",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Psychologists describe a moral predicament as a choice between two duties, such as telling a hard truth or protecting a friend's feelings.",
+        "form": "predicament",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The mayor was in a predicament over the budget, for she could not repair the bridge without cutting funds for the schools.",
+        "form": "predicament",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Travelers faced a predicament when a storm shut down the airport, leaving hundreds without hotel rooms, taxis, or any way to reach their families.",
+        "form": "predicament",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "praedicamentum (Late Latin)",
+        "meaning": "a category, a declared state"
+      },
+      {
+        "part": "praedicare (Latin)",
+        "meaning": "to proclaim"
+      },
+      {
+        "part": "prae- + dicare (Latin)",
+        "meaning": "before + to declare"
+      }
+    ],
+    "context": {
+      "text": "The hikers were in a serious ______ when the bridge washed away, leaving them stranded between the flooded river and the steep cliff.",
+      "options": [
+        "expedition",
+        "celebration",
+        "predicament",
+        "destination"
+      ],
+      "answer": 2,
+      "why": "Being stranded between a flood and a cliff is a hard situation with no easy escape."
+    }
+  }
+]
