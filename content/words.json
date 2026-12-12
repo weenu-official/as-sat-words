@@ -105082,15 +105082,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "an irresistible urge, or the use of force to make someone act",
+     "synonyms": [
+      "urge",
+      "coercion",
+      "impulse"
+     ],
+     "antonyms": [
+      "choice",
+      "restraint"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the Roman Republic, some citizens entered military service under compulsion because the state required eligible men to serve in its armies.",
+     "form": "compulsion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During the Second World War, workers conscripted for factory labor in occupied Europe acted under compulsion, since refusing could mean prison or the loss of food rations.",
+     "form": "compulsion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Neuroscientists studying obsessive habits describe compulsion as a repeated act that people feel driven to perform, even when they know it brings little real benefit.",
+     "form": "compulsion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Psychologists note that a compulsion to check locks can ease anxiety for a moment, but the relief fades quickly and the urge soon returns.",
+     "form": "compulsion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the miser counts his coins each midnight from a compulsion he cannot name, though the sum never changes and the sound brings him no joy.",
+     "form": "compulsion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the sailor feels a strange compulsion to follow the song across the water, though his friends beg him to stay on the ship.",
+     "form": "compulsion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that conformity can act as a quiet compulsion, because people fear mockery and exclusion if they ignore the habits of their group.",
+     "form": "compulsion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Legal scholars say that a confession given under compulsion is unreliable, since a frightened person may say anything to end the pressure.",
+     "form": "compulsion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Health officials warned that a compulsion to keep checking phones can harm sleep, as many users scroll long after midnight without any wish to do so.",
+     "form": "compulsion",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Consumer advocates describe online gambling apps as designed to trigger compulsion, using flashing rewards and near-wins that keep players betting past their budgets.",
+     "form": "compulsion",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 802,
     "zipf": 3.1,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "compulsio (Latin)",
+     "meaning": "a driving, constraint"
+    },
+    {
+     "part": "compellere (Latin)",
+     "meaning": "to drive together, to force"
+    },
+    {
+     "part": "com- + pellere (Latin)",
+     "meaning": "together + to drive"
+    }
+   ],
+   "context": {
+    "text": "She felt a sudden ______ to open the letter at once, though she had promised herself that she would wait until the end of the day.",
+    "options": [
+     "hesitation",
+     "permission",
+     "compulsion",
+     "courtesy"
+    ],
+    "answer": 2,
+    "why": "An urge strong enough to break a promise shows an irresistible urge."
    }
   },
   {
@@ -105103,15 +105203,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the right to come first because of rank or importance",
+     "synonyms": [
+      "priority",
+      "primacy",
+      "seniority"
+     ],
+     "antonyms": [
+      "inferiority",
+      "subordination"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "At the court of Louis XIV, the order of precedence decided who might sit, who must stand, and who could enter the king's chamber first.",
+     "form": "precedence",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "At the Congress of Vienna in 1815, diplomats set rules for precedence within each diplomatic class, based on the date of official arrival notification.",
+     "form": "precedence",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists give precedence to experiment over theory, since even an elegant idea must be abandoned if careful measurements fail to match its predictions.",
+     "form": "precedence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Doctors in emergency rooms give precedence to patients in danger of dying, treating a heart attack before a sprained ankle, whatever the arrival order.",
+     "form": "precedence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the duchess insists on precedence at every dinner, and she regards a seat below the bishop as an insult to her family.",
+     "form": "precedence",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the young knight yields precedence to the old squire at the gate, a courtesy that earns him a quiet smile from the king.",
+     "form": "precedence",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that societies often grant precedence to elders, so that older relatives speak first, eat first, and receive special titles in daily life.",
+     "form": "precedence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Linguists note that in some languages a speaker must give precedence to the form for a superior, choosing different words for a teacher than for a friend.",
+     "form": "precedence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "City officials gave precedence to ambulances at the new intersection, installing sensors that turn traffic lights green as emergency vehicles approach.",
+     "form": "precedence",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The airline gave precedence to passengers with tight connections, allowing them to leave the plane first while others waited in their seats.",
+     "form": "precedence",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 803,
     "zipf": 3.33,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "praecedentia (Medieval Latin)",
+     "meaning": "a going before"
+    },
+    {
+     "part": "prae- (Latin)",
+     "meaning": "before"
+    },
+    {
+     "part": "cedere (Latin)",
+     "meaning": "to go, to yield"
+    }
+   ],
+   "context": {
+    "text": "At the ceremony, the ambassador's long service entitled him to ______ over the younger envoys, so he was introduced to the president first.",
+    "options": [
+     "precedence",
+     "suspicion",
+     "tolerance",
+     "sympathy"
+    ],
+    "answer": 0,
+    "why": "Being introduced first because of rank or service shows the right to come first."
    }
   },
   {
@@ -105124,15 +105324,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "stubborn persistence in holding to a goal or grip",
+     "synonyms": [
+      "persistence",
+      "perseverance",
+      "doggedness"
+     ],
+     "antonyms": [
+      "wavering",
+      "irresolution"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians praise the tenacity of the Dutch, who flooded their fields and fought for decades to win independence from Spain in the sixteenth century.",
+     "form": "tenacity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Marie Curie's tenacity became evident in the years after her discovery of radium, as she processed large quantities of ore to isolate its compounds.",
+     "form": "tenacity",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists study the tenacity of barnacles, whose natural adhesive keeps them attached to rocks despite powerful waves and changing tides.",
+     "form": "tenacity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Sports scientists note that the tenacity of mountaineers is aided by training, since the body adapts slowly to thin air and bitter cold.",
+     "form": "tenacity",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine's tenacity wins the case, for she keeps searching old records for months after everyone else has declared the matter closed.",
+     "form": "tenacity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the little terrier shows great tenacity, holding the fox's tail in its teeth despite the farmer's attempts to pull it away.",
+     "form": "tenacity",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that the tenacity of local traditions can surprise visitors, since families keep old festivals alive even after leaving their home villages.",
+     "form": "tenacity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Educational psychologists investigate how tenacity contributes to achievement by encouraging students to keep practicing difficult skills despite repeated setbacks.",
+     "form": "tenacity",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Reporters praised the tenacity of the young journalist, who spent two years chasing documents before exposing the scandal at the city agency.",
+     "form": "tenacity",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Athletes at the marathon showed tenacity in the final miles, pushing on through blisters and heat while the crowd shouted encouragement from the roadside.",
+     "form": "tenacity",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 804,
     "zipf": 3.11,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "tenacitas (Latin)",
+     "meaning": "a holding fast"
+    },
+    {
+     "part": "tenax (Latin)",
+     "meaning": "holding fast, gripping"
+    },
+    {
+     "part": "tenere (Latin)",
+     "meaning": "to hold"
+    }
+   ],
+   "context": {
+    "text": "The lawyer's ______ impressed the judges, for she appealed the case six times and refused to drop it, even when her colleagues advised her to quit.",
+    "options": [
+     "generosity",
+     "humility",
+     "tenacity",
+     "carelessness"
+    ],
+    "answer": 2,
+    "why": "Refusing to quit after six appeals shows stubborn persistence."
    }
   },
   {
@@ -105145,15 +105445,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a noisy, heated quarrel or fight",
+     "synonyms": [
+      "quarrel",
+      "squabble",
+      "dispute"
+     ],
+     "antonyms": [
+      "agreement",
+      "harmony"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "A heated altercation between Henry II and Thomas Becket at Northampton in 1164 reflected their growing quarrel over the authority of the Church.",
+     "form": "altercation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The altercation between Alexander Hamilton and Aaron Burr grew from years of insults and ended in the fatal duel of 1804.",
+     "form": "altercation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Primatologists note that an altercation over food among baboons is usually brief, with bared teeth and loud shrieks, and rarely ends in serious injury.",
+     "form": "altercation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Ethologists observe that an altercation between rival stags may begin with roaring and parallel walking, and often ends before any antlers are locked.",
+     "form": "altercation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, an altercation between the two brothers in the barn leaves a broken lantern and a silence that lasts until the harvest.",
+     "form": "altercation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the loud altercation in the market draws a crowd, until the old judge arrives and the two fruit sellers fall silent.",
+     "form": "altercation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that a street altercation can grow quickly when bystanders take sides, since crowds can turn a small insult into a larger conflict.",
+     "form": "altercation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers on conflict find that an altercation often begins with a minor offense, such as a bump or a glance, that is read as a sign of disrespect.",
+     "form": "altercation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Police said an altercation between rival supporters outside the stadium began over a banner, and officers separated the two groups before anyone was hurt.",
+     "form": "altercation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Witnesses described an altercation in the grocery line after a customer cut ahead, and the manager asked both people to calm down or leave.",
+     "form": "altercation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 805,
     "zipf": 3.12,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "altercatio (Latin)",
+     "meaning": "a dispute"
+    },
+    {
+     "part": "altercari (Latin)",
+     "meaning": "to quarrel"
+    },
+    {
+     "part": "alter (Latin)",
+     "meaning": "other, one of two"
+    }
+   ],
+   "context": {
+    "text": "A brief ______ broke out between the two drivers over the dented fender, and their raised voices drew neighbors to their windows.",
+    "options": [
+     "altercation",
+     "inspection",
+     "celebration",
+     "negotiation"
+    ],
+    "answer": 0,
+    "why": "Raised voices over a dented fender describe a noisy quarrel."
    }
   },
   {
@@ -105166,15 +105566,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a feeling of being cut off or estranged from others or one's surroundings",
+     "synonyms": [
+      "estrangement",
+      "isolation",
+      "detachment"
+     ],
+     "antonyms": [
+      "belonging",
+      "closeness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians note that the alienation of the French peasantry from the monarchy grew in the 1780s, as heavy taxes and bad harvests left villagers hungry and angry.",
+     "form": "alienation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Wilfred Owen's wartime poetry conveys the alienation of soldiers whose traumatic experiences separated them emotionally from civilians unfamiliar with the horrors of combat.",
+     "form": "alienation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Neuroscientists investigating social alienation have identified patterns of brain activity that partially overlap with neural responses associated with physical pain.",
+     "form": "alienation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Psychologists find that alienation in adolescence can follow repeated rejection by classmates, leaving a young person unsure that any group will accept them.",
+     "form": "alienation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the immigrant's alienation deepens each winter, as unfamiliar customs and a language he barely speaks keep him apart from his neighbors.",
+     "form": "alienation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the robot's alienation is clear when it stands alone at the window, watching the family laugh over a game it cannot understand.",
+     "form": "alienation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists following Karl Marx describe alienation as the sense that workers feel cut off from the products of their labor, as in factory assembly lines.",
+     "form": "alienation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers on city life find that alienation can rise in large apartment blocks, where residents may pass one another daily without ever speaking.",
+     "form": "alienation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Mental health groups warn that remote work can add to alienation, as employees who rarely meet colleagues may feel that no one notices their effort.",
+     "form": "alienation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Voters' alienation from politics grew after the scandal, and many said that they would stay home because no party seemed to care about their concerns.",
+     "form": "alienation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 814,
     "zipf": 3.16,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "alienatio (Latin)",
+     "meaning": "a transfer, estrangement"
+    },
+    {
+     "part": "alienus (Latin)",
+     "meaning": "of another, foreign"
+    },
+    {
+     "part": "alius (Latin)",
+     "meaning": "other"
+    }
+   ],
+   "context": {
+    "text": "After years in the huge, noisy city, she felt a deep ______ from everyone around her, for she knew none of her neighbors by name.",
+    "options": [
+     "pride",
+     "alienation",
+     "gratitude",
+     "loyalty"
+    ],
+    "answer": 1,
+    "why": "Knowing no neighbors and feeling cut off describes estrangement."
    }
   },
   {
@@ -105187,15 +105687,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a death caused by an accident, disaster, or violence",
+     "synonyms": [
+      "death",
+      "demise",
+      "mortality"
+     ],
+     "antonyms": [
+      "survival",
+      "recovery"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians record that the Triangle Shirtwaist Factory fire of 1911 claimed 146 lives, and public grief over each fatality led New York to adopt tougher fire-safety laws.",
+     "form": "fatality",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Military records of the Battle of Gettysburg list thousands of killed on each side, and each fatality left behind a family waiting for news at home.",
+     "form": "fatality",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Epidemiologists track each fatality in an outbreak, since the rate of deaths among those infected helps them judge how dangerous a disease is.",
+     "form": "fatality",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Geologists report that a single fatality from a rockfall can lead to new rules for mining tunnels, such as stronger supports and tighter inspections.",
+     "form": "fatality",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the first fatality on the expedition shakes the group, and the crew buries the young cook while the wind howls over the ice.",
+     "form": "fatality",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the knight mourns each fatality of the siege by lighting a candle, until the chapel glows with hundreds of small flames.",
+     "form": "fatality",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that every fatality in a small town touches many people, since neighbors, relatives, and coworkers all share in the loss.",
+     "form": "fatality",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Safety researchers find that a single fatality on a road may shift public attitudes, leading communities to lower speed limits near schools.",
+     "form": "fatality",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Transport officials said that the crash caused one fatality and three injuries, and that investigators would review the train's brakes and signal records.",
+     "form": "fatality",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The company halted work after a fatality at the construction site, promising a full inquiry and compensation for the worker's family.",
+     "form": "fatality",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 816,
     "zipf": 3.16,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "fatalitas (Late Latin)",
+     "meaning": "fate, destiny"
+    },
+    {
+     "part": "fatalis (Latin)",
+     "meaning": "of fate, deadly"
+    },
+    {
+     "part": "fatum (Latin)",
+     "meaning": "what has been spoken, fate"
+    }
+   ],
+   "context": {
+    "text": "The report said the collision caused one ______ and two injuries, and the investigators asked witnesses to describe what happened at the crossing.",
+    "options": [
+     "adjustment",
+     "amendment",
+     "detour",
+     "fatality"
+    ],
+    "answer": 3,
+    "why": "A collision causing a death alongside injuries describes a fatality."
    }
   },
   {
@@ -105208,15 +105808,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "agreement or approval, often given formally or reluctantly",
+     "synonyms": [
+      "consent",
+      "approval",
+      "agreement"
+     ],
+     "antonyms": [
+      "dissent",
+      "refusal"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1215, rebellious English barons compelled King John to give his assent to Magna Carta, which set important limits on royal authority.",
+     "form": "assent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The American Constitution required nine states to give assent before it could take effect, and New Hampshire's vote in 1788 supplied the ninth.",
+     "form": "assent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medical researchers generally seek assent from children able to understand a proposed study, in addition to permission from their parents or legal guardians.",
+     "form": "assent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Physicists seldom win assent for a bold theory until experiments confirm it, as happened when starlight bent around the Sun in 1919.",
+     "form": "assent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the old squire gives his grudging assent to the marriage, nodding once without looking at his daughter or her suitor.",
+     "form": "assent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the villagers murmur their assent when the elder speaks, and the decision to move the festival is made without a vote.",
+     "form": "assent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Political scientists note that treaties often require the assent of a legislature, since leaders cannot bind a nation without institutional approval.",
+     "form": "assent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Legal scholars say that valid assent to a contract requires understanding, since a person who is tricked or pressured has not truly agreed.",
+     "form": "assent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The council gave its assent to the new park plan, and construction crews were told to begin work as soon as the permits arrived.",
+     "form": "assent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The senator nodded her assent when the chair asked whether the committee could move on to the next item on the agenda.",
+     "form": "assent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 818,
     "zipf": 3.03,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "assentire (Latin)",
+     "meaning": "to agree with"
+    },
+    {
+     "part": "ad- (Latin)",
+     "meaning": "to, toward"
+    },
+    {
+     "part": "sentire (Latin)",
+     "meaning": "to feel, to think"
+    }
+   ],
+   "context": {
+    "text": "The board's formal ______ was needed before the plan could proceed, so the directors voted, and the chairman signed the order.",
+    "options": [
+     "assent",
+     "absence",
+     "complaint",
+     "inquiry"
+    ],
+    "answer": 0,
+    "why": "A formal approval is needed before a plan can proceed."
    }
   },
   {
@@ -105229,15 +105929,112 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to invent or plan something through careful thought",
+     "synonyms": [
+      "invent",
+      "concoct",
+      "contrive"
+     ],
+     "antonyms": []
+    }
+   ],
+   "examples": [
+    {
+     "text": "Johannes Gutenberg devised a printing system around 1450 that combined movable metal type, oil-based ink, and a press to reproduce texts quickly.",
+     "form": "devised",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After the disaster of 1666, Christopher Wren helped devise plans to rebuild London, though most of his wide streets were never built.",
+     "form": "devise",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Galileo devised experiments with rolling balls on inclined planes, since he found that slow motion was easier to measure than falling objects.",
+     "form": "devised",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Engineers at the dam had to devise a way to release extra water slowly, so that the river below would not flood the villages downstream.",
+     "form": "devise",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the lawyer devises a clever trick to expose the forger, leaving a false document on the desk and waiting to see who reaches for it.",
+     "form": "devises",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old sailor devised a signal of lanterns and bells so that the lost fishermen could find the harbor through the fog.",
+     "form": "devised",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that families facing poverty often devise informal systems, such as shared child care or loans among neighbors, to survive hard months.",
+     "form": "devise",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Teachers devise lessons that use real problems, since students tend to remember ideas they have tested for themselves.",
+     "form": "devise",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "City planners are devising a strategy to reduce traffic downtown, including bus lanes, bike paths, and a fee for cars that enter at rush hour.",
+     "form": "devising",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Software teams devised a system to detect fraud, flagging purchases that differ sharply from a customer's usual pattern.",
+     "form": "devised",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 822,
     "zipf": 3.19,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "deviser (Old French)",
+     "meaning": "to divide, arrange, plan"
+    },
+    {
+     "part": "dividere (Latin)",
+     "meaning": "to divide"
+    },
+    {
+     "part": "de- (Latin)",
+     "meaning": "apart, away"
+    }
+   ],
+   "context": {
+    "text": "The engineers had to ______ a new way to lift the heavy stones, since the old ropes had snapped under the strain.",
+    "options": [
+     "ignore",
+     "forget",
+     "devise",
+     "inherit"
+    ],
+    "answer": 2,
+    "why": "Finding a new way to lift stones requires inventing a plan."
    }
   },
   {
@@ -105250,15 +106047,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "grand and impressive beauty or splendor",
+     "synonyms": [
+      "splendor",
+      "grandeur",
+      "majesty"
+     ],
+     "antonyms": [
+      "plainness",
+      "ordinariness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Visitors to Versailles in the seventeenth century were stunned by its magnificence, from the Hall of Mirrors to the gardens stretching beyond the palace.",
+     "form": "magnificence",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The magnificence of Hagia Sophia in Constantinople, with its great dome and golden mosaics, impressed travelers for centuries after its completion in 537.",
+     "form": "magnificence",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers describe the magnificence of the Orion Nebula, a vast cloud of glowing gas where new stars are being born about 1,300 light-years away.",
+     "form": "magnificence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Geologists admire the magnificence of the Grand Canyon, where erosion has exposed sedimentary layers and ancient basement rocks that reveal a long geological history.",
+     "form": "magnificence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the narrator is struck by the magnificence of the ballroom, with its crystal chandeliers, polished floors, and walls of gilded glass.",
+     "form": "magnificence",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the traveler gazes at the magnificence of the mountain at dawn, when the snow turns gold and the valley fills with mist.",
+     "form": "magnificence",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that displays of magnificence have long been used by rulers, since grand ceremonies and palaces signal wealth and power to their subjects.",
+     "form": "magnificence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists examine how the magnificence of ceremonial clothing reinforces social ranks by distinguishing leaders from other participants during public rituals.",
+     "form": "magnificence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Reviewers praised the magnificence of the opening ceremony, with thousands of dancers, bright costumes, and fireworks lighting the stadium.",
+     "form": "magnificence",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Tourists in Dubai often remark on the magnificence of the tallest tower, whose glass spire rises above the desert like a needle of light.",
+     "form": "magnificence",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 826,
     "zipf": 2.79,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "magnificentia (Latin)",
+     "meaning": "splendor, grandeur"
+    },
+    {
+     "part": "magnus (Latin)",
+     "meaning": "great"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to make, to do"
+    }
+   ],
+   "context": {
+    "text": "The travelers fell silent before the ______ of the great cathedral, where sunlight poured through colored glass onto the golden altar.",
+    "options": [
+     "symmetry",
+     "antiquity",
+     "dimensions",
+     "magnificence"
+    ],
+    "answer": 3,
+    "why": "A great cathedral with colored glass and a golden altar shows grand splendor."
    }
   },
   {
@@ -105271,15 +106168,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "harm or damage, or something that causes it",
+     "synonyms": [
+      "harm",
+      "damage",
+      "disadvantage"
+     ],
+     "antonyms": [
+      "benefit",
+      "advantage"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians note that the cutting of forests for ship timber in Tudor England was to the detriment of rural villages, which lost firewood and grazing land.",
+     "form": "detriment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Dust Bowl of the 1930s proved a severe detriment to Great Plains farms after dry grassland was plowed and the loosened soil blew away.",
+     "form": "detriment",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists find that noise from ships is a detriment to whales, which rely on sound to find food, to meet mates, and to keep their young close.",
+     "form": "detriment",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Medical researchers warn that skipping sleep for many nights is to the detriment of memory, mood, and the body's ability to fight infection.",
+     "form": "detriment",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the prince lets pride rule his choices to his own detriment, and he loses the support of the generals who might have saved him.",
+     "form": "detriment",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the greedy merchant works to his own detriment, since the cheap goods he sells ruin his name and leave his shop empty.",
+     "form": "detriment",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that long commutes can be a detriment to family life, leaving parents too tired to share meals or help with homework.",
+     "form": "detriment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists argue that rent controls may work to the detriment of future renters, since landlords may stop repairing apartments or leave the market.",
+     "form": "detriment",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Environmental groups said the new mine would be a detriment to the river, as chemicals from the site could poison fish and drinking water downstream.",
+     "form": "detriment",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Critics argued that the new law worked to the detriment of small farms, which could not afford the costly equipment that the rules required.",
+     "form": "detriment",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 829,
     "zipf": 3.26,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "detrimentum (Latin)",
+     "meaning": "a rubbing away, loss"
+    },
+    {
+     "part": "deterere (Latin)",
+     "meaning": "to wear away"
+    },
+    {
+     "part": "de- + terere (Latin)",
+     "meaning": "away + to rub"
+    }
+   ],
+   "context": {
+    "text": "Late-night snacking proved a ______ to his health, for his doctor found that the habit had raised his blood sugar and disturbed his sleep.",
+    "options": [
+     "puzzle",
+     "detriment",
+     "compliment",
+     "shortcut"
+    ],
+    "answer": 1,
+    "why": "A habit that raised his blood sugar and disturbed sleep is something causing harm."
    }
   },
   {
