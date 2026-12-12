@@ -1,0 +1,1036 @@
+[
+  {
+    "id": "modification",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a change made to alter, improve, or adapt something",
+        "synonyms": [
+          "alteration",
+          "adjustment",
+          "revision"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "The Roman calendar underwent a major modification under Julius Caesar, who introduced a solar calendar with an extra day added every fourth year.",
+        "form": "modification",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Military engineers made a modification to the musket, adding rifled barrels that spun the bullet and greatly improved its accuracy.",
+        "form": "modification",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Modern genetic studies suggest that a modification in a gene involved in development can influence the size and shape of a bird's beak.",
+        "form": "modification",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Chemists explain that the modification of a protein with a single phosphate group can switch an enzyme on or off, changing how a cell responds to signals.",
+        "form": "modification",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the tailor's only modification to the wedding gown is a narrow ribbon at the waist, yet the bride cries when she sees it.",
+        "form": "modification",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the inventor's last modification to the clockwork bird lets it sing, and the king offers him a seat at the royal table.",
+        "form": "modification",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that every modification of a school schedule, however small, affects families, since parents must adjust jobs, meals, and transport.",
+        "form": "modification",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists find that a modification of tax rules can change behavior, as firms and households adjust spending and saving to take advantage of new incentives.",
+        "form": "modification",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The company announced a software modification to its smartwatch after users reported battery problems, and the update was sent to customers overnight.",
+        "form": "modification",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "City officials approved a modification to the bus route, adding two stops near the hospital after residents complained about long walks.",
+        "form": "modification",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "modificatio (Latin)",
+        "meaning": "a measuring, a limiting"
+      },
+      {
+        "part": "modus (Latin)",
+        "meaning": "measure, manner"
+      },
+      {
+        "part": "facere (Latin)",
+        "meaning": "to make"
+      }
+    ],
+    "context": {
+      "text": "The architect said that a single ______ to the plan, moving the staircase to the east wall, would let morning sunlight reach every room in the house.",
+      "options": [
+        "illustration",
+        "estimation",
+        "modification",
+        "inspection"
+      ],
+      "answer": 2,
+      "why": "Moving the staircase is a small change made to improve the plan."
+    }
+  },
+  {
+    "id": "continuity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "an unbroken, consistent connection or flow over time",
+        "synonyms": [
+          "persistence",
+          "consistency"
+        ],
+        "antonyms": [
+          "interruption",
+          "disruption"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians identify remarkable continuity in Egyptian religious traditions despite political, artistic, and social changes across three millennia of pharaonic rule.",
+        "form": "continuity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "After the Glorious Revolution of 1688, English lawmakers stressed continuity with older traditions, presenting the change of monarchs as a defense of ancient liberties.",
+        "form": "continuity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Mathematicians define the continuity of a function by requiring that small changes in the input cause only small changes in the output, with no sudden jumps.",
+        "form": "continuity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Geneticists note that DNA copying provides continuity of inherited traits, since each new cell receives a nearly exact copy of the instructions held in its parent.",
+        "form": "continuity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the old house provides continuity for the family, as each generation hangs its portrait on the same wall of the hall.",
+        "form": "continuity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the sailor finds comfort in the continuity of the sea, whose rhythm is the same on every voyage as it was for his father.",
+        "form": "continuity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that rituals such as weddings and holidays give a community a sense of continuity, linking present members to ancestors and descendants.",
+        "form": "continuity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists note that continuity in a country's laws helps business, since firms invest more readily when they expect the rules to remain stable for years.",
+        "form": "continuity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The new prime minister promised continuity in foreign policy, telling allies that the commitments made by her predecessor would remain in place.",
+        "form": "continuity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Hospital managers stressed the continuity of care, arranging for the same nurses to treat each patient during the entire stay.",
+        "form": "continuity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "continuitas (Latin)",
+        "meaning": "unbroken connection"
+      },
+      {
+        "part": "continere (Latin)",
+        "meaning": "to hold together"
+      },
+      {
+        "part": "con- + tenere (Latin)",
+        "meaning": "together + to hold"
+      }
+    ],
+    "context": {
+      "text": "The teacher valued the ______ of the program, which allowed students to move from one year to the next without gaps, repeated lessons, or sudden changes in method.",
+      "options": [
+        "continuity",
+        "novelty",
+        "distance",
+        "complexity"
+      ],
+      "answer": 0,
+      "why": "Moving smoothly from year to year without gaps describes an unbroken connection."
+    }
+  },
+  {
+    "id": "rejection",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "the refusal to accept, believe, or approve of something or someone",
+        "synonyms": [
+          "refusal",
+          "denial",
+          "dismissal"
+        ],
+        "antonyms": [
+          "acceptance",
+          "approval"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In 1517, Martin Luther's rejection of the sale of indulgences, set out in his Ninety-five Theses, helped to spark the Protestant Reformation.",
+        "form": "rejection",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Senate's rejection of the Treaty of Versailles in 1919 kept the United States out of the League of Nations.",
+        "form": "rejection",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Surgeons warn that rejection of a transplanted organ can occur when the recipient's immune system attacks the new tissue, so patients take drugs to suppress it.",
+        "form": "rejection",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Scientists treat the rejection of a hypothesis as progress, since a failed prediction narrows the search for a better explanation of the evidence.",
+        "form": "rejection",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the young soldier's rejection by the village girl leaves him silent for days, and his friends worry as he stops eating.",
+        "form": "rejection",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the princess's rejection of every suitor puzzles the court until it learns that she is waiting for a letter from the sea.",
+        "form": "rejection",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Psychologists find that social rejection activates brain regions linked to physical pain, which helps explain why exclusion from a group can hurt so deeply.",
+        "form": "rejection",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists note that the rejection of newcomers by long-time residents often fades as neighbors share schools, shops, and workplaces.",
+        "form": "rejection",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Voters' rejection of the transit plan in the local referendum surprised officials, who had predicted that the measure would pass easily.",
+        "form": "rejection",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The author said that the rejection of her manuscript by thirty publishers taught her patience before an editor finally accepted her first novel.",
+        "form": "rejection",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "rejectio (Latin)",
+        "meaning": "a throwing back"
+      },
+      {
+        "part": "re- (Latin)",
+        "meaning": "back"
+      },
+      {
+        "part": "jacere (Latin)",
+        "meaning": "to throw"
+      }
+    ],
+    "context": {
+      "text": "After hearing the board's ______ of his proposal, the young engineer left the meeting quietly, though he was determined to try again the next year.",
+      "options": [
+        "delivery",
+        "rejection",
+        "translation",
+        "invention"
+      ],
+      "answer": 1,
+      "why": "Leaving quietly but determined to try again shows his proposal was refused."
+    }
+  },
+  {
+    "id": "infinity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "endless space, time, or quantity without any limit",
+        "synonyms": [
+          "boundlessness",
+          "limitlessness"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "Medieval scholars debated whether infinity could exist in nature, since Aristotle had argued that an endless series could be imagined but never completed.",
+        "form": "infinity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Ancient Greek thinkers such as Anaximander pondered infinity, suggesting that the cosmos arose from an endless, boundless substance without edge or limit.",
+        "form": "infinity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Mathematicians use the symbol for infinity to describe limits, as when the values of one divided by a number grow closer to zero while the number grows without bound.",
+        "form": "infinity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Astronomers cannot say whether the universe stretches to infinity, since the light from its most distant regions has not had time to reach Earth.",
+        "form": "infinity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the story, the child lies in the grass and gazes at the stars, awed by the vast infinity of the night sky.",
+        "form": "infinity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the novel, the library seems to stretch toward infinity, with shelves repeating in every direction until the lamplight fades.",
+        "form": "infinity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Anthropologists note that cultures picture infinity in different ways, with some linking it to the circular rhythm of seasons and others to a straight line of time.",
+        "form": "infinity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Educators find that young children grasp infinity slowly, often believing at first that a very large number is the biggest one that exists.",
+        "form": "infinity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Technology reporters joked that the scrolling feed offered a view of infinity, since the stream of new posts never reached an end.",
+        "form": "infinity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Commuters stuck in the traffic jam said that the line of red taillights seemed to extend to infinity as the hour grew late.",
+        "form": "infinity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "infinitas (Latin)",
+        "meaning": "endlessness"
+      },
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "finis (Latin)",
+        "meaning": "end, limit"
+      }
+    ],
+    "context": {
+      "text": "The astronomer tried to describe a universe that might extend to ______, with no edge, no boundary, and no last star beyond which nothing lies.",
+      "options": [
+        "proximity",
+        "obscurity",
+        "symmetry",
+        "infinity"
+      ],
+      "answer": 3,
+      "why": "A universe with no edge or boundary extends without limit."
+    }
+  },
+  {
+    "id": "necessity",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "something essential, or the condition of being unavoidable",
+        "synonyms": [
+          "requirement",
+          "essential",
+          "need"
+        ],
+        "antonyms": [
+          "luxury",
+          "nonessential"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "During the Great Depression, many American families saw even a daily meal as a necessity they could not afford, and soup kitchens appeared in cities across the country.",
+        "form": "necessity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Roman engineers built aqueducts because the city of Rome had grown too large to rely on local springs, and a steady supply of water was a necessity for its people.",
+        "form": "necessity",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Biologists note that water is a necessity for all known life, because chemical reactions inside cells take place in a watery solution.",
+        "form": "necessity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Nutritionists describe vitamin C as a dietary necessity for humans, whose bodies cannot synthesize it and must obtain it through food or supplements.",
+        "form": "necessity",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the exile learns to sleep on the floor, by necessity rather than choice, since the family has sold every bed.",
+        "form": "necessity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old fisherman treats a sharp knife as a necessity, for without it he cannot cut his lines or clean the catch.",
+        "form": "necessity",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that what counts as a necessity changes over time, as items once seen as luxuries, such as phones, become required for work and school.",
+        "form": "necessity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists classify a good as a necessity when demand for it rises proportionally less than income as households become wealthier.",
+        "form": "necessity",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Many city officials describe affordable housing as a necessity, not a luxury, noting that workers who cannot find homes nearby cannot support local businesses.",
+        "form": "necessity",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Many cities opened cooling centers during the heatwave, arguing that shelter from extreme heat is a necessity for older residents.",
+        "form": "necessity",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "necessitas (Latin)",
+        "meaning": "compulsion, unavoidable need"
+      },
+      {
+        "part": "necesse (Latin)",
+        "meaning": "unavoidable, needful"
+      },
+      {
+        "part": "ne- + cedere (Latin)",
+        "meaning": "not + to yield"
+      }
+    ],
+    "context": {
+      "text": "For villagers in the remote valley, a good road is no luxury but a ______, since without it they cannot reach the clinic or sell their harvest in town.",
+      "options": [
+        "necessity",
+        "privilege",
+        "ornament",
+        "pastime"
+      ],
+      "answer": 0,
+      "why": "Reaching a clinic and selling the harvest makes a road something they cannot do without."
+    }
+  },
+  {
+    "id": "precipitation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "rain, snow, or other water falling from clouds",
+        "synonyms": [
+          "rainfall",
+          "snowfall",
+          "sleet"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians believe that years of low precipitation helped to weaken the Maya cities of the southern lowlands, as droughts shrank harvests and strained political systems.",
+        "form": "precipitation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Dust Bowl of the 1930s followed years of below-average precipitation across the southern Great Plains, which dried the soil and let winds carry it away.",
+        "form": "precipitation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Meteorologists classify precipitation into forms such as rain, snow, sleet, and hail according to atmospheric conditions and the processes that produce them.",
+        "form": "precipitation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Hydrologists measure precipitation with rain gauges and radar, since the data are essential for predicting floods and managing the water stored in reservoirs.",
+        "form": "precipitation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the endless precipitation of the autumn confines the family to the house, where the sound of the rain fills each silent room.",
+        "form": "precipitation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the traveler waits at the inn while the first heavy precipitation of winter turns the mountain road into a river of mud.",
+        "form": "precipitation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Geographers note that settlement patterns follow precipitation, since farming communities tend to gather where rainfall is reliable and wells or rivers supply water.",
+        "form": "precipitation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists studying farming find that uncertain precipitation raises risk for farmers, who may buy insurance or plant drought-resistant crops to protect their income.",
+        "form": "precipitation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Forecasters said that record precipitation over the weekend had flooded streets in several towns, and emergency crews rescued drivers from stranded cars.",
+        "form": "precipitation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Climate scientists report that warmer air holds more moisture, so heavy precipitation is becoming more common in many regions, increasing the risk of sudden floods.",
+        "form": "precipitation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "praecipitatio (Latin)",
+        "meaning": "a falling headlong"
+      },
+      {
+        "part": "prae- (Latin)",
+        "meaning": "before, forward"
+      },
+      {
+        "part": "caput, capitis (Latin)",
+        "meaning": "head"
+      }
+    ],
+    "context": {
+      "text": "The farmers worried when the region received almost no ______ for four months, since the wells were running low and the young crops were turning brown.",
+      "options": [
+        "pollution",
+        "attention",
+        "precipitation",
+        "inspection"
+      ],
+      "answer": 2,
+      "why": "Low wells and browning crops point to a lack of rain."
+    }
+  },
+  {
+    "id": "derivative",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "something obtained or developed from an earlier source",
+        "synonyms": [
+          "offshoot",
+          "spinoff"
+        ],
+        "antonyms": [
+          "original",
+          "source"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians note that the Roman alphabet is a derivative of the Etruscan script, which in turn drew on the Greek alphabet used in southern Italy.",
+        "form": "derivative",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Historians note that Gutenberg's printing press was a derivative of the agricultural screw press, adapted with movable metal type to imprint ink onto paper.",
+        "form": "derivative",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Chemists describe aspirin as a derivative of salicylic acid, a compound that occurs naturally in the bark of willow trees.",
+        "form": "derivative",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Pharmacologists produce many medicines as derivatives of plant compounds, altering the molecules slightly so that the drug works better and causes fewer side effects.",
+        "form": "derivatives",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the critics call the young author's first book a pale derivative of a famous romance, though readers find it fresh and charming.",
+        "form": "derivative",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the painter's latest canvas is a derivative of his teacher's best work, and the old master quietly notices every borrowed brushstroke.",
+        "form": "derivative",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that many modern holidays are derivatives of older festivals, as customs from earlier traditions have been reshaped and given new meanings over time.",
+        "form": "derivatives",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Linguists note that the English word algebra is a derivative of an Arabic term, showing how languages borrow vocabulary through trade and scholarship.",
+        "form": "derivative",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Several fuel products on the market are derivatives of crude oil, and the price of each tends to follow the cost of the raw material.",
+        "form": "derivatives",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Regulators examined whether the app was a derivative of a rival's software, comparing the code line by line after the competitor filed a complaint.",
+        "form": "derivative",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "derivativus (Late Latin)",
+        "meaning": "derived"
+      },
+      {
+        "part": "de- (Latin)",
+        "meaning": "from, away"
+      },
+      {
+        "part": "rivus (Latin)",
+        "meaning": "stream"
+      }
+    ],
+    "context": {
+      "text": "Scientists said the new plastic was a ______ of corn starch, made by chemically changing the natural material so that it could be molded into cups and plates.",
+      "options": [
+        "rival",
+        "sample",
+        "contaminant",
+        "derivative"
+      ],
+      "answer": 3,
+      "why": "A product made by changing corn starch is obtained from that earlier source."
+    }
+  },
+  {
+    "id": "inequality",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "an unfair difference in wealth, rights, or opportunity among groups",
+        "synonyms": [
+          "disparity",
+          "imbalance",
+          "inequity"
+        ],
+        "antonyms": [
+          "equality",
+          "parity"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians cite the inequality of the Gilded Age, when a few industrial families held vast fortunes while millions of workers lived in crowded tenements.",
+        "form": "inequality",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Before the French Revolution, legal inequality was reinforced by privileges that exempted many members of the nobility and clergy from certain taxes.",
+        "form": "inequality",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Public-health researchers find that inequality in access to clean water leaves poorer districts with higher rates of disease than wealthier areas of the same city.",
+        "form": "inequality",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Epidemiologists note that inequality in income often shows up in life expectancy, as people in poorer neighborhoods tend to die years earlier than those in rich ones.",
+        "form": "inequality",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the stark inequality between the manor and the village is shown by the manor's banquet and the villagers' empty bowls.",
+        "form": "inequality",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the child notices inequality when she compares her patched shoes with the polished boots worn by the mayor's daughter.",
+        "form": "inequality",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists measure income inequality with the Gini coefficient, which equals zero when everyone earns the same and approaches one as income concentrates.",
+        "form": "inequality",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists debate whether inequality can be reduced through education, since schools in wealthier neighborhoods often have better teachers, smaller classes, and more resources.",
+        "form": "inequality",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Protesters said that rising housing costs were deepening inequality, pointing out that young workers could no longer afford to live in the cities where they worked.",
+        "form": "inequality",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Public-health reports highlighted inequality in global vaccine distribution, which left many lower-income countries with limited protection against severe disease during the pandemic.",
+        "form": "inequality",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "inaequalitas (Latin)",
+        "meaning": "unevenness"
+      },
+      {
+        "part": "in- (Latin)",
+        "meaning": "not"
+      },
+      {
+        "part": "aequus (Latin)",
+        "meaning": "level, equal"
+      }
+    ],
+    "context": {
+      "text": "Researchers found that growing ______ in the city meant that the richest tenth of residents earned far more than the poorest half combined, even as wages in general rose.",
+      "options": [
+        "harmony",
+        "inequality",
+        "density",
+        "efficiency"
+      ],
+      "answer": 1,
+      "why": "A small rich group earning more than a much larger poor group shows an unfair gap."
+    }
+  },
+  {
+    "id": "domination",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "control or rule over others through power or influence",
+        "synonyms": [
+          "control",
+          "supremacy",
+          "ascendancy"
+        ],
+        "antonyms": [
+          "submission",
+          "subordination"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Roman domination of the Mediterranean lasted for centuries, as the empire controlled coasts from Spain to Syria and called the sea Mare Nostrum, meaning our sea.",
+        "form": "domination",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Many Latin American independence movements of the early 1800s sought to end Spanish domination, which had left political and economic power in the hands of officials sent from Madrid.",
+        "form": "domination",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Ecologists note that the domination of a forest by one tree species can reduce diversity, since shade and fallen leaves make the ground unsuitable for many other plants.",
+        "form": "domination",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Primatologists note that domination within a troop is often maintained by threats and alliances rather than constant fighting, so that rank is usually settled without serious injury.",
+        "form": "domination",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the baron's domination of the village is complete, for no one sells grain, marries, or leaves without his written permission.",
+        "form": "domination",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the sorceress's domination over the island ends when the sailors learn the secret of her enchanted comb.",
+        "form": "domination",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that the domination of a society by a small elite can persist when ordinary people accept its rule as natural or beyond change.",
+        "form": "domination",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Political scientists study how media domination by a few owners can limit the range of opinions that citizens hear on public issues.",
+        "form": "domination",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Antitrust officials examined whether the company's domination of online advertising allowed it to set prices and crush smaller rivals.",
+        "form": "domination",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Human-rights groups condemned the military's domination of political life, noting that generals controlled the parliament, the courts, and the press.",
+        "form": "domination",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "dominatio (Latin)",
+        "meaning": "rule, lordship"
+      },
+      {
+        "part": "dominus (Latin)",
+        "meaning": "master, lord"
+      },
+      {
+        "part": "domus (Latin)",
+        "meaning": "house"
+      }
+    ],
+    "context": {
+      "text": "Colonial subjects resented the foreign ______ of their land, in which officials from a distant capital made every important decision without asking local people.",
+      "options": [
+        "admiration",
+        "friendship",
+        "domination",
+        "generosity"
+      ],
+      "answer": 2,
+      "why": "Distant officials making every decision shows control over others."
+    }
+  },
+  {
+    "id": "dissertation",
+    "senses": [
+      {
+        "pos": "noun",
+        "def": "a long, formal piece of writing on a subject, usually for a university degree",
+        "synonyms": [
+          "thesis",
+          "treatise"
+        ],
+        "antonyms": []
+      }
+    ],
+    "examples": [
+      {
+        "text": "Karl Marx submitted his doctoral dissertation on ancient Greek philosophers to the University of Jena in 1841, though he never took up an academic career.",
+        "form": "dissertation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Marie Curie completed her doctoral dissertation on radioactive substances in 1903, the same year she shared the Nobel Prize in Physics.",
+        "form": "dissertation",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "A chemistry graduate student may spend years running experiments before assembling the findings into a dissertation, which a committee of professors must read and approve.",
+        "form": "dissertation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Astronomers entering the profession often write a dissertation based on telescope data, showing that they can design a study, analyze results, and defend their conclusions.",
+        "form": "dissertation",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the weary student has been writing his dissertation for seven years, and the pile of pages on his desk grows taller than his teacup.",
+        "form": "dissertation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the aging scholar's unpublished dissertation on forgotten poets sits untouched on a shelf, read by no one but his loyal wife.",
+        "form": "dissertation",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that writing a dissertation is a lonely process, as doctoral students often work for years with little guidance beyond a single adviser.",
+        "form": "dissertation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Education researchers find that doctoral students finish a dissertation more often when they join writing groups, since regular deadlines and peer feedback help them keep going.",
+        "form": "dissertation",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "A university announced that a graduate's dissertation on urban housing would be published as a book, after reviewers praised its research and clear writing.",
+        "form": "dissertation",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The minister resigned after investigators found that her dissertation contained long passages copied from other authors without credit, and the university revoked her degree.",
+        "form": "dissertation",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "dissertatio (Latin)",
+        "meaning": "a discussion"
+      },
+      {
+        "part": "dissertare (Latin)",
+        "meaning": "to discuss at length"
+      },
+      {
+        "part": "dis- + serere (Latin)",
+        "meaning": "apart + to join, to link"
+      }
+    ],
+    "context": {
+      "text": "To earn his doctorate, the student spent three years researching and writing a long ______ on medieval trade routes, which a committee of professors would read and question.",
+      "options": [
+        "dissertation",
+        "syllabus",
+        "editorial",
+        "manifesto"
+      ],
+      "answer": 0,
+      "why": "A long formal study for a doctorate is a dissertation."
+    }
+  }
+]
