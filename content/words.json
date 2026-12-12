@@ -131813,15 +131813,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "pleasing to the senses through beauty, texture, sound, or taste",
+     "synonyms": [
+      "lush",
+      "rich",
+      "indulgent"
+     ],
+     "antonyms": [
+      "austere",
+      "harsh"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Mughal gardens were designed to be sensuous retreats, with fragrant jasmine, cool marble fountains, and shaded paths that soothed weary visitors.",
+     "form": "sensuous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Impressionist painters filled their canvases with sensuous brushwork, inviting viewers to almost feel the warmth of sunlight and the softness of summer air.",
+     "form": "sensuous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Neuroscientists note that sensuous experiences, such as the smell of fresh bread or the feel of warm sand, can activate memory and emotion in the brain.",
+     "form": "sensuous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Food scientists explain that the sensuous appeal of chocolate comes from its melting point, which lies just below body temperature and gives a smooth feel on the tongue.",
+     "form": "sensuous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the narrator describes the sensuous warmth of the Italian summer, with its heavy scent of oranges and the hum of insects in the heat.",
+     "form": "sensuous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the poem, the sensuous language of the speaker paints the harvest in gold and crimson, and the reader can almost taste the ripe fruit.",
+     "form": "sensuous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that sensuous experiences, such as shared meals, music, and dance, strengthen the sense of belonging in many communities.",
+     "form": "sensuous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists note that in many cultures, festivals offer sensuous pleasures, such as drumming, incense, and rich food, that bind people together.",
+     "form": "sensuous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics praised the film for its sensuous cinematography, with slow shots of rippling water, glowing lanterns, and silk curtains lifted by a breeze.",
+     "form": "sensuous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The perfumer described her latest fragrance as sensuous, blending vanilla, amber, and jasmine in a scent that she hopes will linger on the skin.",
+     "form": "sensuous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 781,
     "zipf": 2.79,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "sensus (Latin)",
+     "meaning": "feeling, sense"
+    },
+    {
+     "part": "-osus (Latin suffix)",
+     "meaning": "full of"
+    }
+   ],
+   "context": {
+    "text": "The chef served a ______ dessert of warm chocolate, ripe berries, and silky cream that delighted every sense of the guests at the table.",
+    "options": [
+     "sensuous",
+     "metallic",
+     "hurried",
+     "sparse"
+    ],
+    "answer": 0,
+    "why": "A dessert that delights every sense is pleasing to the senses."
    }
   },
   {
@@ -131834,15 +131930,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to make oneself or others well acquainted with something",
+     "synonyms": [
+      "acquaint",
+      "orient",
+      "accustom"
+     ],
+     "antonyms": [
+      "estrange",
+      "alienate"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Before the 1804 expedition, Meriwether Lewis spent weeks in Philadelphia to familiarize himself with botany, medicine, and navigation from the nation's leading scholars.",
+     "form": "familiarize",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval apprentices spent years in workshops to familiarize themselves with the tools and customs of their trade before being allowed to work alone.",
+     "form": "familiarize",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers familiarize themselves with newly installed telescope controls by observing well-known stars before collecting data from more distant objects.",
+     "form": "familiarize",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists run short training sessions to familiarize new field assistants with the local species, so that the data they collect is accurate.",
+     "form": "familiarize",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the new governess spends her first week trying to familiarize herself with the winding halls of the old house, and still gets lost.",
+     "form": "familiarize",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the young knight is sent to familiarize himself with the rules of the court before he meets the queen.",
+     "form": "familiarize",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that new immigrants often take language classes to familiarize themselves with local customs, which helps them find work and friends.",
+     "form": "familiarize",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Educators say that a short orientation can familiarize new students with the layout of the campus, easing the stress of the first week.",
+     "form": "familiarize",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The airline said it will familiarize crews with the new aircraft during a month of training, before the planes enter service in the spring.",
+     "form": "familiarize",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Employees must complete a short course to familiarize themselves with the new security rules, and managers will check that everyone has finished.",
+     "form": "familiarize",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 783,
     "zipf": 2.79,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "familiaris (Latin)",
+     "meaning": "of a household, well known"
+    },
+    {
+     "part": "-ize (Greek-Latin suffix)",
+     "meaning": "to make, to treat as"
+    }
+   ],
+   "context": {
+    "text": "The guide arrived early to ______ the new volunteers with the trail, pointing out the steep sections, the water stops, and the safest crossings.",
+    "options": [
+     "burden",
+     "familiarize",
+     "excuse",
+     "intimidate"
+    ],
+    "answer": 1,
+    "why": "Pointing out sections, stops, and crossings helps volunteers become well acquainted with the trail."
    }
   },
   {
@@ -131855,15 +132047,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to fill with air or gas, or to exaggerate or raise artificially",
+     "synonyms": [
+      "expand",
+      "swell",
+      "exaggerate"
+     ],
+     "antonyms": [
+      "deflate",
+      "shrink"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1783, the Montgolfier brothers used hot air to inflate a huge paper-lined balloon, which carried the first human passengers over Paris.",
+     "form": "inflate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ancient Assyrian reliefs show soldiers using their breath to inflate animal skins that helped them stay afloat while crossing rivers.",
+     "form": "inflate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists explain that a balloon will inflate when air is forced inside, as the gas pressure pushes the rubber outward until it stretches thin.",
+     "form": "inflate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists note that a pufferfish can inflate its body with water when threatened, a trick that makes it too large for many predators to swallow.",
+     "form": "inflate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the vain mayor inflates every small success into a great triumph, and the townspeople smile politely at his speeches.",
+     "form": "inflates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old fisherman inflates the size of his catch each time he tells the tale, until the fish is bigger than the boat.",
+     "form": "inflates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that people sometimes inflate their achievements on social media, hoping to impress friends and seem more successful than they feel.",
+     "form": "inflate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists warn that desperate sellers sometimes inflate asking prices during shortages, quoting figures far above what similar goods actually cost.",
+     "form": "inflate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The company was accused of trying to inflate its profits by counting future sales as income, and regulators opened an investigation.",
+     "form": "inflate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Critics said the report inflated the number of jobs that the project would create, since many of the positions were temporary and part-time.",
+     "form": "inflated",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 787,
     "zipf": 3.01,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "inflare (Latin)",
+     "meaning": "to blow into, to puff up"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "into"
+    },
+    {
+     "part": "flare (Latin)",
+     "meaning": "to blow"
+    }
+   ],
+   "context": {
+    "text": "The campers used a small pump to ______ the mattress, and within minutes the flat sheet of rubber had swelled into a thick, springy bed.",
+    "options": [
+     "paint",
+     "fold",
+     "inflate",
+     "measure"
+    ],
+    "answer": 2,
+    "why": "A pump fills the mattress with air until it swells."
    }
   },
   {
@@ -131876,15 +132168,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "too large or difficult to control or handle",
+     "synonyms": [
+      "uncontrollable",
+      "unruly",
+      "overwhelming"
+     ],
+     "antonyms": [
+      "manageable",
+      "tractable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "By the late Roman Empire, the vast territory had become unmanageable for a single ruler, and emperors divided it among several co-rulers.",
+     "form": "unmanageable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The overcrowded cities of nineteenth-century Britain became unmanageable as sewage, disease, and smoke outpaced the efforts of local councils.",
+     "form": "unmanageable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ecologists warn that an invasive plant can become unmanageable once it spreads, since it grows faster than workers can remove it.",
+     "form": "unmanageable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Physicians may recommend hospital care when an infection causes unmanageable symptoms that prevent patients from staying hydrated at home.",
+     "form": "unmanageable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine's unmanageable household accounts spiral into chaos, and she sits up past midnight trying to balance the ledgers.",
+     "form": "unmanageable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the unmanageable dragon tears up the garden and snaps its chains, and the villagers hide in the cellar until it grows tired.",
+     "form": "unmanageable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that workloads that feel unmanageable are linked to burnout, especially in jobs where workers cannot control their schedules.",
+     "form": "unmanageable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists warn that unmanageable debts can push households into crisis, since interest payments grow faster than their incomes.",
+     "form": "unmanageable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The mayor said the traffic had become unmanageable after the bridge closed, and the council approved extra buses to ease the strain.",
+     "form": "unmanageable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Aid groups warned that the refugee camp was unmanageable, with too few tents, doctors, and clean water for the thousands who arrived each day.",
+     "form": "unmanageable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 789,
     "zipf": 2.68,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "manus (Latin)",
+     "meaning": "hand"
+    },
+    {
+     "part": "-able (Latin suffix)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "The pile of paperwork on her desk had grown so large and so tangled that it was ______, and she asked her manager for extra help.",
+    "options": [
+     "decorative",
+     "delicate",
+     "efficient",
+     "unmanageable"
+    ],
+    "answer": 3,
+    "why": "A pile too large and tangled to handle leads her to ask for help."
    }
   },
   {
@@ -131897,15 +132289,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "having corresponding parts arranged in matching patterns around a line, point, or plane",
+     "synonyms": [
+      "balanced",
+      "mirrored",
+      "bilateral"
+     ],
+     "antonyms": [
+      "lopsided",
+      "irregular"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Renaissance architects favored symmetrical facades, with matching windows and columns on either side of a central door, inspired by the temples of ancient Rome.",
+     "form": "symmetrical",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The gardens at Versailles were laid out in a strictly symmetrical pattern, with paths and ponds mirrored on both sides of a central avenue.",
+     "form": "symmetrical",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists note that most animals are bilaterally symmetrical, meaning that the left and right sides of the body are mirror images of one another.",
+     "form": "symmetrical",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Crystallographers study the symmetrical arrangement of atoms in a snowflake, which produces six-sided patterns that repeat in each of its arms.",
+     "form": "symmetrical",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine admires the symmetrical staircase of the old hall, which curves upward on both sides to meet at a single landing.",
+     "form": "symmetrical",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the poem, the symmetrical design of the scallop shell becomes a sign of order in a world that seems wild and uncertain.",
+     "form": "symmetrical",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Psychologists find that people often judge symmetrical faces as more attractive, though the effect is small and varies among cultures.",
+     "form": "symmetrical",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Urban sociologists examine how symmetrical public spaces can communicate political authority through the deliberate arrangement of monuments and government buildings.",
+     "form": "symmetrical",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The architect said the new stadium would be symmetrical, with identical stands on both sides of the field and entrances placed in matching pairs.",
+     "form": "symmetrical",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Designers praised the new logo for its symmetrical shape, which looks the same when flipped from left to right and fits neatly on a button.",
+     "form": "symmetrical",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 421,
     "zipf": 3.28,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "symmetros (Greek)",
+     "meaning": "of like measure, proportioned"
+    },
+    {
+     "part": "syn- (Greek)",
+     "meaning": "together, with"
+    },
+    {
+     "part": "metron (Greek)",
+     "meaning": "measure"
+    }
+   ],
+   "context": {
+    "text": "The butterfly's wings were perfectly ______, so that the pattern on the left side looked like a mirror image of the one on the right.",
+    "options": [
+     "symmetrical",
+     "fragile",
+     "transparent",
+     "crowded"
+    ],
+    "answer": 0,
+    "why": "Left and right patterns that mirror each other are matching on either side of a center line."
    }
   },
   {
@@ -131918,15 +132410,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to identify an illness, condition, or problem through examination",
+     "synonyms": [
+      "identify",
+      "pinpoint",
+      "detect"
+     ],
+     "antonyms": [
+      "misjudge",
+      "overlook"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ancient Egyptian physicians learned to diagnose many ailments by examining patients, and surviving papyri list symptoms and suggested treatments in careful detail.",
+     "form": "diagnose",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1854, John Snow used a map of cholera cases to diagnose the waterborne nature of the disease, leading officials to shut a contaminated London pump.",
+     "form": "diagnose",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Doctors can diagnose a broken bone by taking an X-ray, which uses invisible radiation to reveal the shape of the skeleton beneath the skin.",
+     "form": "diagnose",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Plant pathologists examine damaged leaves and analyze tissue samples to diagnose fungal infections before they spread through an agricultural research plot.",
+     "form": "diagnose",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the village doctor diagnoses the heroine's cough as a sign of exhaustion, and he orders her to rest at the seaside.",
+     "form": "diagnoses",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old healer diagnoses the king's strange illness after sniffing the herbs at his bedside and listening to his breath.",
+     "form": "diagnoses",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Psychologists note that it can be difficult to diagnose a disorder in children, since normal development varies widely from one child to the next.",
+     "form": "diagnose",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Social workers are trained to diagnose problems in families by listening carefully, so that they can recommend the right form of support.",
+     "form": "diagnose",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers said that a new blood test could diagnose several kinds of cancer earlier than scans, though larger trials are still needed.",
+     "form": "diagnose",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Rural clinics are using video calls so that specialists in the city can diagnose patients who live hours away from the nearest hospital.",
+     "form": "diagnose",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 637,
     "zipf": 3.41,
     "satSignal": null,
     "nawl": true
+   },
+   "roots": [
+    {
+     "part": "diagnosis (Greek)",
+     "meaning": "a discerning, a distinguishing"
+    },
+    {
+     "part": "dia- (Greek)",
+     "meaning": "through, apart"
+    },
+    {
+     "part": "gignoskein (Greek)",
+     "meaning": "to know, to recognize"
+    }
+   ],
+   "context": {
+    "text": "The veterinarian took a blood sample and listened to the dog's chest in order to ______ the sudden cough that had lasted all week.",
+    "options": [
+     "monitor",
+     "diagnose",
+     "document",
+     "anticipate"
+    ],
+    "answer": 1,
+    "why": "Blood tests and listening to the chest help identify the cause of the cough."
    }
   },
   {
@@ -131939,15 +132531,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to praise or portray as more splendid than reality",
+     "synonyms": [
+      "exalt",
+      "idealize",
+      "romanticize"
+     ],
+     "antonyms": [
+      "condemn",
+      "vilify"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Roman emperors often built triumphal arches to glorify their victories, covering the stone with carvings of battles, captives, and gods.",
+     "form": "glorify",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After the First World War, some memorials were criticized for glorifying the conflict, and many veterans wanted monuments that honored suffering and loss.",
+     "form": "glorifying",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Evolutionary biologists caution that documentaries may glorify predatory strength while overlooking cooperation and adaptation as equally important strategies for survival.",
+     "form": "glorify",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Environmental scientists warn that advertisements may glorify large engineering projects while ignoring their measurable effects on biodiversity and local ecosystems.",
+     "form": "glorify",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the old soldier glorifies the war in his stories, though the young listeners can see the scars he does not mention.",
+     "form": "glorifies",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the poem, the court singer glorifies the king in thunderous verse, praising his courage while the hungry crowd waits outside the gate.",
+     "form": "glorifies",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that media can glorify celebrity lifestyles, leading young people to believe that fame and wealth are easier to reach than they are.",
+     "form": "glorify",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Educators say that textbooks should not glorify national leaders, since students learn more when they study both the successes and the mistakes of the past.",
+     "form": "glorify",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics said the new film glorifies violence, pointing to scenes in which the heroes are cheered for harming their enemies.",
+     "form": "glorifies",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Parents' groups complained that a popular video game glorifies reckless driving, and they asked the company to add clear warnings.",
+     "form": "glorifies",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 630,
     "zipf": 3.05,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "glorificare (Late Latin)",
+     "meaning": "to make glorious"
+    },
+    {
+     "part": "gloria (Latin)",
+     "meaning": "fame, renown"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to make"
+    }
+   ],
+   "context": {
+    "text": "The film was criticized because it seemed to ______ the outlaw, showing him as a noble hero and hiding the suffering he caused.",
+    "options": [
+     "abandon",
+     "question",
+     "glorify",
+     "explain"
+    ],
+    "answer": 2,
+    "why": "Showing an outlaw as noble while hiding his harm presents him as more splendid than he was."
    }
   },
   {
@@ -131960,15 +132652,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to leave a place, position, or home empty",
+     "synonyms": [
+      "evacuate",
+      "abandon",
+      "quit"
+     ],
+     "antonyms": [
+      "occupy",
+      "inhabit"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "When the Roman legions began to vacate Britain in the early fifth century, local rulers were left to defend the island on their own.",
+     "form": "vacate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1863, Confederate forces decided to vacate Gettysburg after three days of fierce fighting, retreating south and leaving the field to the Union army.",
+     "form": "vacate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Chemists note that pressurized gas will quickly vacate the upper chamber when the seal breaks, rushing into the lower tank until the pressures equalize.",
+     "form": "vacate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Ecologists observe that seabirds sometimes vacate their nesting grounds when warming seas reduce the supply of fish nearby.",
+     "form": "vacate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the heroine is ordered to vacate the cottage by the end of the month, and she packs her few belongings by candlelight.",
+     "form": "vacate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old king refuses to vacate his throne, even after the council begs him to let his daughter rule.",
+     "form": "vacate",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that residents forced to vacate their homes by rising rents often lose touch with neighbors and the schools they know.",
+     "form": "vacate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists note that when a large employer decides to vacate a downtown office tower, nearby shops and restaurants may lose many customers.",
+     "form": "vacate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Residents were told to vacate the apartment building within an hour after inspectors found a dangerous crack in the foundation.",
+     "form": "vacate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The senator announced that she would vacate her seat at the end of the month, triggering a special election to choose her successor.",
+     "form": "vacate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 712,
     "zipf": 3.14,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "vacare (Latin)",
+     "meaning": "to be empty"
+    },
+    {
+     "part": "vacuus (Latin)",
+     "meaning": "empty"
+    }
+   ],
+   "context": {
+    "text": "The tenants were given thirty days to ______ the apartment, and the landlord planned to repaint the walls before new renters arrived.",
+    "options": [
+     "purchase",
+     "repair",
+     "vacate",
+     "insure"
+    ],
+    "answer": 2,
+    "why": "Tenants given thirty days must leave the apartment so it is empty for new renters."
    }
   },
   {
@@ -131981,15 +132769,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to bring legal action against someone accused of a crime",
+     "synonyms": [
+      "indict",
+      "charge",
+      "arraign"
+     ],
+     "antonyms": [
+      "defend",
+      "acquit"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In ancient Rome, private citizens, rather than the state, often chose to prosecute wrongdoers, and famous orators like Cicero won fame in the courts.",
+     "form": "prosecute",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "At Nuremberg in 1945, the Allied powers agreed to prosecute leading Nazi figures before an international tribunal, setting a major precedent for the law of war.",
+     "form": "prosecute",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Forensic scientists provide evidence that can help the state prosecute a case, such as fingerprints, DNA samples, and traces of chemicals found at a crime scene.",
+     "form": "prosecute",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Toxicologists testify in court when the state seeks to prosecute poisoning cases, explaining how the substance acts on the human body.",
+     "form": "prosecute",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the ambitious young lawyer is chosen to prosecute the baron, and he lies awake at night rehearsing his speech to the jury.",
+     "form": "prosecute",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the village elder prosecutes the thief before the council, and the crowd listens in silence as the stolen goods are laid on the table.",
+     "form": "prosecutes",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that the choice of whom to prosecute can reflect social bias, with some groups more likely than others to face harsh charges.",
+     "form": "prosecute",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Legal scholars note that a state must gather sufficient evidence to prosecute a defendant, and must prove guilt beyond a reasonable doubt to convict.",
+     "form": "prosecute",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Federal lawyers announced that they would prosecute the company for fraud, saying that it had hidden its debts from investors for several years.",
+     "form": "prosecute",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The attorney general said her office will prosecute anyone who sells counterfeit medicine online, and a task force has been formed to track them.",
+     "form": "prosecute",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 671,
     "zipf": 3.54,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "prosequi (Latin)",
+     "meaning": "to pursue, to follow after"
+    },
+    {
+     "part": "pro- (Latin)",
+     "meaning": "forward"
+    },
+    {
+     "part": "sequi (Latin)",
+     "meaning": "to follow"
+    }
+   ],
+   "context": {
+    "text": "The state decided to ______ the man for fraud, bringing charges in court and presenting records that showed he had stolen from his employer.",
+    "options": [
+     "prosecute",
+     "monitor",
+     "question",
+     "subpoena"
+    ],
+    "answer": 0,
+    "why": "Bringing charges in court is what it means to take legal action against him."
    }
   },
   {
@@ -132002,15 +132890,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to confirm officially that something is true or meets standards",
+     "synonyms": [
+      "verify",
+      "attest",
+      "validate"
+     ],
+     "antonyms": [
+      "decertify",
+      "invalidate"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Medieval guilds would certify a craftsman's skill only after years of apprenticeship and the creation of a masterwork judged by senior members.",
+     "form": "certify",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Port authorities in Venice would certify a ship's bill of health before it could unload, and vessels from plague-stricken ports were held offshore for forty days.",
+     "form": "certify",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Chemists must certify that laboratory reference samples meet strict purity standards before other researchers can use them to test unknown compounds.",
+     "form": "certify",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Engineers certify that a bridge is safe only after testing its steel, its concrete, and its supports under heavy loads.",
+     "form": "certify",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the village doctor certifies the old squire's death, and the family gathers around the table to hear the will read aloud.",
+     "form": "certifies",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the king's astronomer certifies that the comet is a sign of good fortune, and the festival begins that evening.",
+     "form": "certifies",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that licensing boards certify workers in fields such as nursing and teaching, which can build public trust but also limit entry to the profession.",
+     "form": "certify",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists note that independent auditors certify a company's accounts, giving investors confidence that the figures were not altered.",
+     "form": "certify",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Election boards must certify the results before a winner can take office, and recounts can delay the date by several weeks.",
+     "form": "certify",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Before the new medical laboratory can begin operating, independent inspectors must certify that its equipment and procedures meet established safety standards.",
+     "form": "certify",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 669,
     "zipf": 3.08,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "certificare (Late Latin)",
+     "meaning": "to make certain"
+    },
+    {
+     "part": "certus (Latin)",
+     "meaning": "sure, settled"
+    },
+    {
+     "part": "facere (Latin)",
+     "meaning": "to make"
+    }
+   ],
+   "context": {
+    "text": "A licensed inspector must ______ that the elevator is safe before the building can reopen, signing a statement that confirms every test was passed.",
+    "options": [
+     "predict",
+     "doubt",
+     "imagine",
+     "certify"
+    ],
+    "answer": 3,
+    "why": "A signed statement that confirms the tests were passed is an official confirmation."
    }
   }
  ]
