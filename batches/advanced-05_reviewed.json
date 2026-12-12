@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "communicable",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "able to be passed from one person or animal to another",
+        "synonyms": [
+          "contagious",
+          "infectious",
+          "transmissible"
+        ],
+        "antonyms": [
+          "noncontagious"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "In 1377 the port of Ragusa, fearing that plague was communicable, began holding arriving ships offshore for thirty days before letting crews land.",
+        "form": "communicable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Louis Pasteur and Robert Koch helped establish germ theory in the 1800s, showing how specific microbes cause diseases that are communicable from one host to another.",
+        "form": "communicable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Influenza is communicable, spreading when infected people cough or sneeze and tiny droplets carry the virus to the people nearby.",
+        "form": "communicable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Unlike measles, diabetes is not communicable, because it cannot be passed from one person to another through coughing, touch, or shared air.",
+        "form": "communicable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the doctor warns the villagers that the fever is communicable and urges families to keep sick relatives apart from healthy children.",
+        "form": "communicable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the sailors fear that the strange illness aboard their ship is communicable, so the captain orders the sick below deck and seals the hatch.",
+        "form": "communicable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Public health researchers note that communicable diseases spread faster in crowded housing, where many people share small rooms and limited sanitation.",
+        "form": "communicable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists point out that fear of communicable illness has often led towns to blame outsiders, even when the outbreak actually spread along local trade routes.",
+        "form": "communicable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Health officials reminded parents that the flu is communicable and asked them to keep sick children home from school until their fever has gone.",
+        "form": "communicable",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The clinic posted signs asking visitors with communicable illnesses such as colds to wear masks, protecting patients whose immune systems are weak.",
+        "form": "communicable",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "communicare (Latin)",
+        "meaning": "to share, to make common"
+      },
+      {
+        "part": "communis (Latin)",
+        "meaning": "shared by all"
+      },
+      {
+        "part": "-able (Latin)",
+        "meaning": "able to be"
+      }
+    ],
+    "context": {
+      "text": "Because the rash was ______, the school nurse sent the student home and told classmates who had touched him to wash their hands carefully.",
+      "options": [
+        "painless",
+        "communicable",
+        "permanent",
+        "seasonal"
+      ],
+      "answer": 1,
+      "why": "Sending him home and having others wash their hands shows the rash could spread to other people."
+    }
+  },
+  {
+    "id": "chronological",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "arranged in the order in which events happened",
+        "synonyms": [
+          "sequential",
+          "ordered",
+          "time-ordered"
+        ],
+        "antonyms": [
+          "random",
+          "jumbled"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Historians arrange events in chronological order, so a timeline places the sealing of Magna Carta in 1215 before the Black Death and the Hundred Years' War.",
+        "form": "chronological",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The ancient chronicler listed the pharaohs of Egypt in a rough chronological sequence, though later scholars found that some of the reigns overlapped.",
+        "form": "chronological",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Geologists read rock layers in chronological order, with the oldest layers at the bottom and the youngest at the top, unless forces have folded the strata.",
+        "form": "chronological",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Doctors keep chronological records of a patient's temperature, noting each measurement in time order so that changes in the illness can be traced.",
+        "form": "chronological",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "The novel is not told in chronological order; it jumps between the heroine's childhood and old age, which keeps readers guessing about her secret.",
+        "form": "chronological",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the memoir, the author abandons chronological order and begins with her father's funeral before returning to the summers of her youth.",
+        "form": "chronological",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists collecting life stories often ask people to tell events in chronological order, which helps them see how one experience led to another.",
+        "form": "chronological",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Demographers present census data in chronological tables, so readers can follow how a city's population grew from one decade to the next.",
+        "form": "chronological",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Recent news reports traced the housing slump in chronological order, beginning with interest rate hikes two years ago and ending with last month's drop in sales.",
+        "form": "chronological",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "City museums now offer phone apps that present exhibits in chronological order, letting visitors follow a neighborhood from its founding to the present day.",
+        "form": "chronological",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "chronos (Greek)",
+        "meaning": "time"
+      },
+      {
+        "part": "logos (Greek)",
+        "meaning": "word, study"
+      },
+      {
+        "part": "-ical (Greek)",
+        "meaning": "relating to"
+      }
+    ],
+    "context": {
+      "text": "The museum arranged its exhibits in ______ order, so visitors walked from the Stone Age through the Bronze Age and finally into the age of iron.",
+      "options": [
+        "chronological",
+        "alphabetical",
+        "geographic",
+        "numerical"
+      ],
+      "answer": 0,
+      "why": "Moving from the Stone Age to the Bronze Age to the age of iron follows the order of time."
+    }
+  },
+  {
+    "id": "innovate",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to introduce new ideas, methods, or products",
+        "synonyms": [
+          "pioneer",
+          "originate",
+          "invent"
+        ],
+        "antonyms": [
+          "stagnate",
+          "imitate"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Gutenberg's workshop in Mainz was able to innovate in printing by combining movable metal type with an oil-based ink and a press adapted from wine making.",
+        "form": "innovate",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Engineers of the Industrial Revolution, such as James Watt, continued to innovate by improving the steam engine so that it burned less coal and could power factories.",
+        "form": "innovate",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Researchers must innovate when old methods fail, as when chemists devised new ways to measure tiny amounts of pollutants in drinking water.",
+        "form": "innovate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Materials scientists innovate by studying gecko feet, then designing adhesive tapes that grip smooth walls without any glue.",
+        "form": "innovate",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Poets such as Walt Whitman chose to innovate by writing long, unrhymed lines in free verse, breaking with the tidy rhyme schemes that readers expected.",
+        "form": "innovate",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the novel, the young inventor refuses to copy her teacher's designs and instead tries to innovate, building a machine unlike anything in the village.",
+        "form": "innovate",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that organizations often innovate best when employees from different backgrounds share ideas, since varied experiences lead people to see problems differently.",
+        "form": "innovate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Economists argue that firms facing strong competition have more reason to innovate, because new products can win customers away from rivals.",
+        "form": "innovate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Car makers are racing to innovate in battery design, hoping that lighter, cheaper batteries will let electric vehicles travel farther on a single charge.",
+        "form": "innovate",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Small restaurants innovated during the pandemic by selling meal kits and takeout, which helped many of them stay open when dining rooms were closed.",
+        "form": "innovated",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "innovare (Latin)",
+        "meaning": "to renew, to make new"
+      },
+      {
+        "part": "in- (Latin)",
+        "meaning": "into"
+      },
+      {
+        "part": "novus (Latin)",
+        "meaning": "new"
+      }
+    ],
+    "context": {
+      "text": "Instead of copying the old design, the engineering students decided to ______ and built a bridge that used a lightweight material no one in the class had tried before.",
+      "options": [
+        "conform",
+        "retreat",
+        "postpone",
+        "innovate"
+      ],
+      "answer": 3,
+      "why": "Trying a material no one had used means they introduced something new."
+    }
+  },
+  {
+    "id": "pristine",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "in perfect, original, clean condition; untouched",
+        "synonyms": [
+          "spotless",
+          "unspoiled",
+          "immaculate"
+        ],
+        "antonyms": [
+          "soiled",
+          "polluted",
+          "damaged"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Antarctica remained largely pristine through the nineteenth century, since no one lived there and almost no visitors had ever crossed its frozen plains.",
+        "form": "pristine",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Archaeologists in 1922 found the tomb of Tutankhamun largely intact, with many gold objects still in pristine condition despite two ancient break-ins.",
+        "form": "pristine",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Ice cores drilled from pristine glaciers hold air bubbles trapped for thousands of years, letting scientists measure the gases in the atmosphere long ago.",
+        "form": "pristine",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Water in a pristine mountain stream contains very few pollutants, so ecologists often use such places as a standard when judging polluted rivers.",
+        "form": "pristine",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the new bride walks into a pristine kitchen where every surface gleams, and she feels like a guest in her own house.",
+        "form": "pristine",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, pristine snow lay unbroken across the meadow until the fox's tracks marked the first line of the morning's tale.",
+        "form": "pristine",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that people often prize pristine wilderness as a symbol of freedom, even though few of them will ever visit such remote places.",
+        "form": "pristine",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Anthropologists caution that no culture remains pristine, because trade, migration, and ideas have always carried customs across borders.",
+        "form": "pristine",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Collectors paid a high price for the pristine comic book because it had never been opened, and its pages and cover showed no creases or stains.",
+        "form": "pristine",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Hotel guests praised the pristine rooms, saying every surface was spotless and the sheets looked as if no one had ever slept in them.",
+        "form": "pristine",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "pristinus (Latin)",
+        "meaning": "former, earlier, original"
+      },
+      {
+        "part": "prius (Latin)",
+        "meaning": "before"
+      }
+    ],
+    "context": {
+      "text": "After a painstaking restoration, the old car looked ______ again, with flawless paint and every original detail carefully preserved.",
+      "options": [
+        "ancient",
+        "faded",
+        "pristine",
+        "dented"
+      ],
+      "answer": 2,
+      "why": "Flawless paint and preserved original details describe perfect, untouched condition."
+    }
+  },
+  {
+    "id": "admissible",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "allowed or accepted, especially as evidence in a trial",
+        "synonyms": [
+          "allowable",
+          "acceptable",
+          "permissible"
+        ],
+        "antonyms": [
+          "disallowed",
+          "barred"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "At the Nuremberg trials, prosecutors made captured German documents admissible as evidence, which let judges examine the orders that officials had signed.",
+        "form": "admissible",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Some medieval courts treated a witness's testimony as admissible only if he was a man of good reputation, a rule that excluded many people from speaking.",
+        "form": "admissible",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "A judge may find a fingerprint match admissible after an expert explains how the print was collected and compared, since the jury needs to know how reliable the method is.",
+        "form": "admissible",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Courts may treat DNA analysis as admissible once its scientific reliability is established, since judges must first decide whether the method meets legal standards for evidence.",
+        "form": "admissible",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the courtroom drama, the lawyer waves a bloodstained glove and insists it is admissible, though the judge warns that the jury may consider it only if its origin is proven.",
+        "form": "admissible",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the old magistrate refuses to hear rumors, accepting only admissible testimony from witnesses who actually saw the fire.",
+        "form": "admissible",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Legal scholars explain that a confession is admissible only when it was given voluntarily, which is meant to prevent pressure from producing false statements.",
+        "form": "admissible",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Sociologists studying courtrooms find that jurors often struggle to separate admissible facts from information they have picked up from news coverage.",
+        "form": "admissible",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Prosecutors argued that the security video was admissible because the store owner could testify that it showed the entrance accurately at the time of the theft.",
+        "form": "admissible",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "Courts debating artificial intelligence are deciding whether AI-enhanced video should be admissible, since the software may add details that were never in the original footage.",
+        "form": "admissible",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "admissibilis (Late Latin)",
+        "meaning": "that may be allowed"
+      },
+      {
+        "part": "admittere (Latin)",
+        "meaning": "to let in, to allow"
+      },
+      {
+        "part": "ad- (Latin)",
+        "meaning": "toward"
+      }
+    ],
+    "context": {
+      "text": "The judge ruled that the store's security recording was ______ as evidence, so the jury was allowed to watch it during the trial.",
+      "options": [
+        "admissible",
+        "confidential",
+        "lengthy",
+        "faulty"
+      ],
+      "answer": 0,
+      "why": "The jury being allowed to watch it means the recording could be accepted as evidence."
+    }
+  },
+  {
+    "id": "vindicate",
+    "senses": [
+      {
+        "pos": "verb",
+        "def": "to clear someone of blame or show that they were right",
+        "synonyms": [
+          "exonerate",
+          "absolve",
+          "acquit"
+        ],
+        "antonyms": [
+          "blame",
+          "condemn",
+          "accuse"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Within a century of Galileo's condemnation in 1633, Newton's physics had vindicated his view that the Earth moves around the Sun.",
+        "form": "vindicated",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Alfred Dreyfus, a French army officer falsely convicted of treason in 1894, was finally vindicated in 1906, when a court cleared his name.",
+        "form": "vindicated",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Years of observations vindicated Alfred Wegener's idea of drifting continents, which had been mocked until the theory of plate tectonics explained how land moves.",
+        "form": "vindicated",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "When a repeated experiment produces the same result, it vindicates the original claim, but if the result fails to appear, the claim must be questioned.",
+        "form": "vindicates",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the final chapter vindicates the old servant who was accused of theft, when the stolen jewels turn up in the nephew's trunk.",
+        "form": "vindicates",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the heroine's prediction of the flood is vindicated when the river rises above the village wall just as she warned.",
+        "form": "vindicated",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Political scientists note that leaders who take unpopular stands during crises often hope future historians will vindicate their decisions once the archives open.",
+        "form": "vindicate",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers on wrongful convictions note that DNA testing has vindicated many prisoners, freeing people who spent years in jail for crimes they did not commit.",
+        "form": "vindicated",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The investigation vindicated the nurse, finding that she had followed hospital procedures and that the error came from a faulty label.",
+        "form": "vindicated",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The company felt vindicated when sales of the controversial product beat forecasts, proving that its critics had underestimated the demand.",
+        "form": "vindicated",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "vindicare (Latin)",
+        "meaning": "to claim, to avenge, to set free"
+      },
+      {
+        "part": "vindex (Latin)",
+        "meaning": "a claimant, a protector"
+      }
+    ],
+    "context": {
+      "text": "When the audit found no missing money, the treasurer felt ______ after months of rumors that he had stolen from the club.",
+      "options": [
+        "abandoned",
+        "embarrassed",
+        "vindicated",
+        "indifferent"
+      ],
+      "answer": 2,
+      "why": "Being cleared of the rumors shows he was proven innocent."
+    }
+  },
+  {
+    "id": "errant",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "wandering off course or straying from the proper path",
+        "synonyms": [
+          "stray",
+          "wayward",
+          "wandering"
+        ],
+        "antonyms": [
+          "dutiful",
+          "unerring"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Medieval courts sometimes worried about errant nobles who ignored royal orders and wandered the countryside with armed followers, raiding villages for supplies.",
+        "form": "errant",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "At the Battle of Hastings in 1066, an errant arrow could easily strike a friend rather than a foe, since archers fired over the heads of the front lines.",
+        "form": "errant",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "An errant comet knocked from its orbit by Jupiter's gravity can wander into the inner solar system, where the Sun's heat makes its tail glow.",
+        "form": "errant",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "A single errant cell that escapes the body's normal controls can multiply and form a tumor, which is why researchers study how cells normally regulate growth.",
+        "form": "errant",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the errant husband returns after three years of wandering, and the villagers whisper about whether his wife should forgive him.",
+        "form": "errant",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the errant sheep leads the shepherd boy deep into the forest, where he finds a hidden spring that no one else knew.",
+        "form": "errant",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists note that families sometimes work hard to guide an errant teenager back toward school, often with the help of mentors and neighbors.",
+        "form": "errant",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers on organizations find that a team can correct an errant colleague more easily when the group has clear shared rules about acceptable behavior.",
+        "form": "errant",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Officials urged owners to keep pets on leashes after an errant dog wandered onto the highway and caused a crash during the morning rush hour.",
+        "form": "errant",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "An errant pass sailed over the receiver's head in the final seconds, ending the team's hopes of winning the championship game.",
+        "form": "errant",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "errans (Latin)",
+        "meaning": "wandering"
+      },
+      {
+        "part": "errare (Latin)",
+        "meaning": "to wander, to go astray"
+      }
+    ],
+    "context": {
+      "text": "One ______ throw from the pitcher bounced off the fence and rolled across the field, allowing two runners to score before anyone could pick up the ball.",
+      "options": [
+        "careful",
+        "errant",
+        "scheduled",
+        "early"
+      ],
+      "answer": 1,
+      "why": "A throw that strays off target and bounces off the fence is wayward."
+    }
+  },
+  {
+    "id": "pungent",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "having a strong, sharp smell or taste",
+        "synonyms": [
+          "sharp",
+          "acrid",
+          "piquant"
+        ],
+        "antonyms": [
+          "bland",
+          "mild",
+          "faint"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Ancient Romans prized garum, a pungent sauce made from fermented fish, and cooks added it to dishes much as people today add salt or soy sauce.",
+        "form": "pungent",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Medieval European merchants grew wealthy importing pungent black pepper from India, which cooks used heavily to flavor preserved meats.",
+        "form": "pungent",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Chemists identify ammonia by its pungent smell, a sharp odor that stings the nose and warns people to avoid breathing too much of the gas.",
+        "form": "pungent",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Onions release a pungent compound when cut, which reacts with the moisture in the eyes and makes people cry while they chop.",
+        "form": "pungent",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the narrator wrinkles his nose at the pungent smell of the fish market, where salt, smoke, and tar mingle in the hot morning air.",
+        "form": "pungent",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the story, the witch's pungent potion fills the hut with a smell so sharp that the cat sneezes and runs out into the rain.",
+        "form": "pungent",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Anthropologists note that foods with pungent smells, such as fermented cabbage or aged cheese, can bring a community together, since people share the dishes at feasts and festivals.",
+        "form": "pungent",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Researchers studying taste find that cultures differ on which pungent flavors are enjoyable, so mustard that delights one diner may seem painfully sharp to another.",
+        "form": "pungent",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Neighbors complained about the pungent smell coming from the factory, and inspectors visited to check whether the company was releasing chemicals into the air.",
+        "form": "pungent",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The restaurant's signature dish uses pungent kimchi, and diners say its sharp, tangy flavor wakes up the whole meal.",
+        "form": "pungent",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "pungens (Latin)",
+        "meaning": "pricking, stinging"
+      },
+      {
+        "part": "pungere (Latin)",
+        "meaning": "to prick, to sting"
+      }
+    ],
+    "context": {
+      "text": "The cheese was so ______ that the smell filled the whole refrigerator, and visitors wrinkled their noses as soon as the door opened.",
+      "options": [
+        "creamy",
+        "imported",
+        "pungent",
+        "crumbly"
+      ],
+      "answer": 2,
+      "why": "A smell that fills the refrigerator and makes people wrinkle their noses is strong and sharp."
+    }
+  },
+  {
+    "id": "unquestionable",
+    "senses": [
+      {
+        "pos": "adj",
+        "def": "so certain that no one can doubt it",
+        "synonyms": [
+          "indisputable",
+          "undeniable",
+          "certain"
+        ],
+        "antonyms": [
+          "doubtful",
+          "uncertain"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "Few Romans doubted Augustus's authority after the civil wars, which was unquestionable in practice even though he called himself only the first citizen.",
+        "form": "unquestionable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The importance of the printing press for spreading new ideas in the 1500s is unquestionable, since pamphlets and books moved faster than any earlier messenger could.",
+        "form": "unquestionable",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The fact that Earth orbits the Sun is unquestionable among astronomers, supported by centuries of observations from telescopes, spacecraft, and satellites.",
+        "form": "unquestionable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "Fossil evidence makes the existence of dinosaurs unquestionable, since bones, footprints, and eggs have been found on every continent.",
+        "form": "unquestionable",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the queen's authority is unquestionable until a child in the crowd asks why her crown is made of paper.",
+        "form": "unquestionable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "In the fable, the lion declares that his right to the best meat is unquestionable, and none of the other animals dares to argue.",
+        "form": "unquestionable",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists observe that traditions can seem unquestionable to the people who grow up inside them, even though outsiders may see them as just one choice among many.",
+        "form": "unquestionable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Political scientists note that policies once treated as unquestionable can quickly unravel when economic shocks divide voters.",
+        "form": "unquestionable",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The coach's commitment to the team seemed unquestionable, since he stayed late every night during the season to review video with each player.",
+        "form": "unquestionable",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "The mayor said the importance of clean drinking water is unquestionable and promised that repairs to the aging pipes would begin by spring.",
+        "form": "unquestionable",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "un- (Old English)",
+        "meaning": "not"
+      },
+      {
+        "part": "quaestio (Latin)",
+        "meaning": "inquiry, a seeking"
+      },
+      {
+        "part": "quaerere (Latin)",
+        "meaning": "to seek, to ask"
+      }
+    ],
+    "context": {
+      "text": "After the lab confirmed the results three separate times, the accuracy of the findings seemed ______, and not even the skeptical reviewers could argue.",
+      "options": [
+        "unquestionable",
+        "temporary",
+        "imaginary",
+        "private"
+      ],
+      "answer": 0,
+      "why": "Results confirmed three times that even skeptics cannot dispute are beyond doubt."
+    }
+  },
+  {
+    "id": "strikingly",
+    "senses": [
+      {
+        "pos": "adv",
+        "def": "in a way that is very noticeable or impressive",
+        "synonyms": [
+          "remarkably",
+          "notably",
+          "markedly"
+        ],
+        "antonyms": [
+          "unremarkably",
+          "inconspicuously"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "text": "The Parthenon, built in the fifth century BCE, is strikingly balanced, with columns spaced so carefully that the building looks harmonious from every side.",
+        "form": "strikingly",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "The Egyptian pyramids at Giza are strikingly precise, as their sides line up almost exactly with the four compass directions.",
+        "form": "strikingly",
+        "sense": 0,
+        "field": "History"
+      },
+      {
+        "text": "Octopuses can change color strikingly fast, matching a rock or coral in less than a second to hide from predators.",
+        "form": "strikingly",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "The two finch species on the island were strikingly similar in appearance, though their beaks differed because each had adapted to a different food source.",
+        "form": "strikingly",
+        "sense": 0,
+        "field": "Science"
+      },
+      {
+        "text": "In the novel, the heroine's voice is strikingly calm as she describes the burning of the town, and readers feel the horror more deeply for it.",
+        "form": "strikingly",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "The old castle was strikingly empty at night, with only the echo of the narrator's footsteps answering him from the dark halls.",
+        "form": "strikingly",
+        "sense": 0,
+        "field": "Literature"
+      },
+      {
+        "text": "Sociologists observe that neighborhoods only a few miles apart can differ strikingly in income, health, and access to schools, even within the same city.",
+        "form": "strikingly",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "Surveys show that views on the same law are strikingly divided by age, with younger people often giving very different answers from their grandparents.",
+        "form": "strikingly",
+        "sense": 0,
+        "field": "Social science"
+      },
+      {
+        "text": "The two candidates took strikingly different positions on the budget, with one promising tax cuts and the other asking for more spending on schools.",
+        "form": "strikingly",
+        "sense": 0,
+        "field": "Current affairs"
+      },
+      {
+        "text": "After the storm passed, the sky over the city was strikingly clear, and residents posted photos of stars they had not seen in years.",
+        "form": "strikingly",
+        "sense": 0,
+        "field": "Current affairs"
+      }
+    ],
+    "roots": [
+      {
+        "part": "strican (Old English)",
+        "meaning": "to move, to stroke"
+      },
+      {
+        "part": "-ly (Old English)",
+        "meaning": "in a manner"
+      }
+    ],
+    "context": {
+      "text": "The twin sisters looked ______ alike, and even their teachers had to check their names on the attendance list to tell them apart.",
+      "options": [
+        "rarely",
+        "sadly",
+        "formally",
+        "strikingly"
+      ],
+      "answer": 3,
+      "why": "Teachers who cannot tell them apart means the likeness was very noticeable."
+    }
+  }
+]
