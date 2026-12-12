@@ -84549,15 +84549,114 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to adjust or vary the strength, tone, or pitch of something",
+     "synonyms": [
+      "adjust",
+      "regulate",
+      "vary"
+     ],
+     "antonyms": [
+      "stabilize"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Greek orators trained in the fourth century BCE to modulate their voices, rising and falling in pitch so that distant listeners in the open assembly could follow every argument.",
+     "form": "modulate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval choirs learned to modulate from one musical mode to another during a service, and the shifting sound helped mark the different parts of the liturgy.",
+     "form": "modulate",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The brain can modulate pain signals, so soldiers wounded in battle sometimes report feeling little hurt until the fighting has ended and the body calms down.",
+     "form": "modulate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Modern boilers modulate their output by adjusting how fast fuel burns, supplying more heat on cold days and less when the temperature rises.",
+     "form": "modulate",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the old teacher modulates her voice from a whisper to a thunderclap, and the sleepy students suddenly sit upright in their chairs.",
+     "form": "modulates",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the singer modulated her tone so skillfully that the king, who had come to scold her, found himself weeping at the final verse.",
+     "form": "modulated",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists observe that people modulate their speech depending on the audience, using one style with close friends and a more careful style with employers.",
+     "form": "modulate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers on workplace behavior find that managers who modulate their tone during disagreements, neither shouting nor staying silent, tend to keep teams working together.",
+     "form": "modulate",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Central banks modulate interest rates over time, raising them when inflation accelerates and lowering them when economic growth weakens.",
+     "form": "modulate",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Streaming platforms modulate video quality automatically, lowering the sharpness of a film when a viewer's internet connection weakens so that playback does not stop.",
+     "form": "modulate",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1059,
     "zipf": 2.74,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "modulari (Latin)",
+     "meaning": "to measure off, to regulate"
+    },
+    {
+     "part": "modulus (Latin)",
+     "meaning": "a small measure"
+    },
+    {
+     "part": "modus (Latin)",
+     "meaning": "measure, manner"
+    }
+   ],
+   "context": {
+    "text": "Before the speech, the coach advised the nervous captain to ______ her voice, speaking softly at first and then building in volume as she reached the main point.",
+    "options": [
+     "modulate",
+     "conceal",
+     "delay",
+     "abandon"
+    ],
+    "answer": 0,
+    "why": "Starting softly and then growing louder means she varied the strength of her voice."
    }
   },
   {
@@ -84570,15 +84669,120 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "confident and direct in stating what one wants or believes",
+     "synonyms": [
+      "forthright",
+      "self-assured",
+      "confident"
+     ],
+     "antonyms": [
+      "timid",
+      "meek",
+      "passive"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Queen Elizabeth I was assertive in dealing with Parliament, telling its members plainly that decisions about her marriage and the succession were not theirs to make.",
+     "form": "assertive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Rosa Parks, who refused to give up her seat on a Montgomery bus in 1955, was calmly assertive in defending her right to be treated equally.",
+     "form": "assertive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Among many bird species, an assertive male claims the best nesting site by singing loudly and chasing rivals away from the territory.",
+     "form": "assertive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Researchers who study primates report that an assertive young monkey may challenge older rivals for the best feeding spots, while shyer group members wait their turn.",
+     "form": "assertive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the young lawyer is assertive in court, interrupting the witness politely but firmly whenever the answers drift away from the question.",
+     "form": "assertive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the shy apprentice grows assertive after a year in the workshop and finally tells the master that the design needs to change.",
+     "form": "assertive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists find that people are often judged differently for being assertive, with the same firm style seen as leadership in one person and as rudeness in another.",
+     "form": "assertive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Workplace studies suggest that employees who are assertive about their schedules, stating clearly what they can and cannot do, tend to feel less stressed.",
+     "form": "assertive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The senator was assertive during the hearing, repeating her question three times until the company's director gave a direct answer about the safety reports.",
+     "form": "assertive",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Young job seekers are encouraged to be assertive in interviews by explaining clearly what they have achieved without sounding boastful or hesitant.",
+     "form": "assertive",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1061,
     "zipf": 3.19,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "asserere (Latin)",
+     "meaning": "to claim, to declare"
+    },
+    {
+     "part": "ad- (Latin)",
+     "meaning": "toward"
+    },
+    {
+     "part": "serere (Latin)",
+     "meaning": "to join, to put in a row"
+    },
+    {
+     "part": "-ive (Latin)",
+     "meaning": "tending to"
+    }
+   ],
+   "context": {
+    "text": "During the meeting, the new intern was ______ enough to point out a mistake in the budget, explaining clearly and politely why the totals did not add up.",
+    "options": [
+     "reluctant",
+     "assertive",
+     "indifferent",
+     "generous"
+    ],
+    "answer": 1,
+    "why": "Speaking up directly and clearly about a mistake shows confident, direct behavior."
    }
   },
   {
@@ -84591,15 +84795,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to hold back or keep under control",
+     "synonyms": [
+      "curb",
+      "check",
+      "hold back"
+     ],
+     "antonyms": [
+      "unleash",
+      "release"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After the revolution of 1789, the new French assembly tried to restrain the power of the king by writing laws that limited what he could command.",
+     "form": "restrain",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "During the Cuban Missile Crisis of 1962, leaders on both sides worked to restrain their generals, who might otherwise have pushed the standoff toward war.",
+     "form": "restrain",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Seat belts restrain passengers during a sudden stop, holding their bodies against the seat so that they do not fly forward into the dashboard.",
+     "form": "restrain",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Regulatory T cells restrain immune responses, so the body's defenses attack harmful germs without damaging healthy tissues or overreacting to harmless dust.",
+     "form": "restrain",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the hero struggles to restrain his anger as the stranger insults his family, and his clenched fists tremble at his sides.",
+     "form": "restrain",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, it takes two guards to restrain the wild horse as the stable boy slips a rope around its neck.",
+     "form": "restrain",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that social rules restrain behavior in public places, so people usually wait in line even when no official is watching them.",
+     "form": "restrain",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that people who practice breathing exercises can restrain sudden impulses, pausing long enough to choose how to respond instead of reacting at once.",
+     "form": "restrain",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Officials asked drivers to restrain their speed on icy roads after a series of crashes closed two lanes of the highway for hours.",
+     "form": "restrain",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Police set up steel barriers to restrain the surging crowd outside the stadium, preventing fans from rushing the gates before security arrived.",
+     "form": "restrain",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1063,
     "zipf": 3.27,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "restringere (Latin)",
+     "meaning": "to bind back, to draw tight"
+    },
+    {
+     "part": "re- (Latin)",
+     "meaning": "back"
+    },
+    {
+     "part": "stringere (Latin)",
+     "meaning": "to draw tight, to bind"
+    }
+   ],
+   "context": {
+    "text": "The referee had to ______ the angry player, stepping between him and the opposing team before the argument turned into a fight in front of the crowd.",
+    "options": [
+     "applaud",
+     "recruit",
+     "restrain",
+     "greet"
+    ],
+    "answer": 2,
+    "why": "Stepping between them to stop the fight means holding the angry player back."
    }
   },
   {
@@ -84612,15 +84916,115 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to announce something publicly and officially",
+     "synonyms": [
+      "declare",
+      "announce",
+      "herald"
+     ],
+     "antonyms": [
+      "conceal",
+      "suppress"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1776 the Continental Congress approved a document to proclaim the independence of the thirteen colonies, and the words were read aloud in public squares.",
+     "form": "proclaim",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After the First World War ended, Germany's leaders proclaimed a republic in November 1918 from a balcony in Berlin, as the emperor's rule collapsed.",
+     "form": "proclaimed",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers proclaimed the discovery of gravitational waves in 2016, announcing that instruments had detected ripples in space caused by two black holes merging.",
+     "form": "proclaimed",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In 1980 the World Health Assembly proclaimed smallpox eradicated, the first human disease to be wiped out after decades of vaccination campaigns around the world.",
+     "form": "proclaimed",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the herald rides into the village square and proclaims that the king has died, and the crowd falls silent.",
+     "form": "proclaims",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the town crier climbs onto the stone fountain and proclaims that the harbor blockade has ended, prompting cheers from the dockworkers.",
+     "form": "proclaims",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Political scientists observe that newly independent states quickly proclaim national holidays and symbols to build a shared civic identity among their citizens.",
+     "form": "proclaim",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists describe ceremonies in which a community proclaims a young person an adult, marking the change with songs, gifts, and a shared meal.",
+     "form": "proclaims",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The mayor proclaimed a day of mourning after the factory fire, and flags across the city were lowered to half height.",
+     "form": "proclaimed",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Banners across the stadium proclaim the team's new sponsor, and fans online have already started debating whether the colors suit the old jerseys.",
+     "form": "proclaim",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1064,
     "zipf": 3.27,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "proclamare (Latin)",
+     "meaning": "to cry out, to announce"
+    },
+    {
+     "part": "pro- (Latin)",
+     "meaning": "forth"
+    },
+    {
+     "part": "clamare (Latin)",
+     "meaning": "to shout, to call"
+    }
+   ],
+   "context": {
+    "text": "At sunrise the village leader climbed the steps of the town hall to ______ the start of the harvest festival, and church bells rang across the valley.",
+    "options": [
+     "postpone",
+     "whisper",
+     "forget",
+     "proclaim"
+    ],
+    "answer": 3,
+    "why": "Climbing the town hall steps to announce the festival means making a public declaration."
    }
   },
   {
@@ -84633,15 +85037,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "producing no useful result despite effort",
+     "synonyms": [
+      "futile",
+      "vain",
+      "unproductive"
+     ],
+     "antonyms": [
+      "fruitful",
+      "successful"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Spanish explorers made fruitless journeys through the American Southwest in the 1540s, hunting for golden cities that existed only in rumors told to them by travelers.",
+     "form": "fruitless",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Years of negotiations after the Second World War proved fruitless for the two sides, who could not agree on how to share the city of Berlin.",
+     "form": "fruitless",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval alchemists made fruitless attempts to turn lead into gold, although their experiments helped develop techniques that modern chemists later adopted.",
+     "form": "fruitless",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A fruitless search for a cure can still teach researchers something, since each failed trial rules out one more possible treatment for the disease.",
+     "form": "fruitless",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the detective's fruitless questioning of the villagers leaves him with nothing but a headache and a long walk back to the inn.",
+     "form": "fruitless",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the fisherman's fruitless night on the lake ends with an empty net and a boat full of cold, damp fog.",
+     "form": "fruitless",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that long job searches can feel fruitless, causing some workers to withdraw from the labor market even when new openings are available.",
+     "form": "fruitless",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Studies of persuasion suggest that arguing with someone who is deeply angry is usually fruitless, since people rarely change their minds while they feel attacked.",
+     "form": "fruitless",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "After a fruitless hunt through the files, the mayor's staff asked the public to help them find the missing copy of the budget.",
+     "form": "fruitless",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Rescue teams ended a fruitless two-day search of the mountain without finding the hikers, and they promised to return when the snow stopped falling.",
+     "form": "fruitless",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1066,
     "zipf": 3.04,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "fruit (Old French)",
+     "meaning": "fruit, produce"
+    },
+    {
+     "part": "fructus (Latin)",
+     "meaning": "enjoyment, produce"
+    },
+    {
+     "part": "-less (Old English)",
+     "meaning": "without"
+    }
+   ],
+   "context": {
+    "text": "After ______ weeks of knocking on doors, the volunteers had not found one person willing to sign the petition, and they began to doubt their plan.",
+    "options": [
+     "fruitless",
+     "generous",
+     "festive",
+     "hurried"
+    ],
+    "answer": 0,
+    "why": "Weeks of effort that produced not one signature are weeks without a useful result."
    }
   },
   {
@@ -84654,15 +85158,111 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "good enough to deserve praise or respect",
+     "synonyms": [
+      "commendable",
+      "praiseworthy",
+      "admirable"
+     ],
+     "antonyms": [
+      "shameful",
+      "disgraceful"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The small Greek force made a creditable stand at Thermopylae in 480 BCE, holding a narrow pass against a far larger Persian army for several days.",
+     "form": "creditable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Although British forces suffered defeat at Isandlwana in 1879, the defenders of nearby Rorke's Drift made a creditable stand against a much larger Zulu force.",
+     "form": "creditable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Biologists conducting a year-long field study produced a creditable data set on songbird migration, though severe storms interrupted several weeks of observation.",
+     "form": "creditable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "A new telescope made a creditable first observation of the star cluster, producing images clear enough to show individual stars at the edge.",
+     "form": "creditable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the young soldier's creditable conduct under fire earns him the respect of the veterans who had mocked him on the march.",
+     "form": "creditable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the young cook's creditable first meal for the king earns her a place in the palace kitchen, though the roast is slightly dry.",
+     "form": "creditable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that communities often admire a creditable effort even when it fails, treating the attempt itself as a sign of good character.",
+     "form": "creditable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Education researchers find that students who earn a creditable grade after months of struggle often feel prouder than those who always succeed easily.",
+     "form": "creditable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The new coach's team made a creditable showing in the national tournament, reaching the quarterfinals despite losing two of its best players to injuries.",
+     "form": "creditable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The local library made a creditable response to the flood, reopening within a week and lending books from a temporary room in the town hall.",
+     "form": "creditable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1067,
     "zipf": 2.52,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "credere (Latin)",
+     "meaning": "to believe, to trust"
+    },
+    {
+     "part": "-able (Latin)",
+     "meaning": "worthy of"
+    }
+   ],
+   "context": {
+    "text": "Although the novice team did not win the match, its play was ______, and even the champions praised the way the players kept fighting until the final whistle.",
+    "options": [
+     "careless",
+     "creditable",
+     "predictable",
+     "accidental"
+    ],
+    "answer": 1,
+    "why": "A losing team praised by the champions for its effort deserves respect."
    }
   },
   {
@@ -84675,15 +85275,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "giving enough information or reason to act on",
+     "synonyms": [
+      "usable",
+      "operational",
+      "practical"
+     ],
+     "antonyms": [
+      "unusable",
+      "impractical"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "After the Great Fire of London in 1666, Parliament passed actionable rules for rebuilding, requiring brick houses and setting minimum street widths, and construction soon began.",
+     "form": "actionable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Allied codebreakers in the First World War gave commanders actionable information from intercepted radio messages, such as where enemy ships would be at dawn.",
+     "form": "actionable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A good weather forecast is actionable, since it tells a farmer whether to harvest today or wait because heavy rain is expected by evening.",
+     "form": "actionable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Doctors want test results that are actionable, meaning they point clearly to a treatment instead of simply listing numbers that nobody can interpret.",
+     "form": "actionable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the spy delivers actionable information at last, a time and a place, and the general finally orders his men to move.",
+     "form": "actionable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the scout's report is not actionable, for it mentions enemy riders near the border without giving their numbers or direction.",
+     "form": "actionable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists argue that surveys are most useful when their results are actionable, giving city leaders clear findings they can use to change neighborhood services.",
+     "form": "actionable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Management researchers find that feedback is more helpful when it is actionable, naming one specific habit to change instead of offering a general complaint.",
+     "form": "actionable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Investigators said the anonymous tip was actionable because it named the warehouse, the day, and the truck, and officers were sent there that afternoon.",
+     "form": "actionable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Health officials want data on the outbreak that is actionable, such as which streets are affected, so crews can decide quickly where to send vaccines.",
+     "form": "actionable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1068,
     "zipf": 3,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "agere (Latin)",
+     "meaning": "to do, to drive"
+    },
+    {
+     "part": "actio (Latin)",
+     "meaning": "a doing, a deed"
+    },
+    {
+     "part": "-able (Latin)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "The report was not ______, since it listed many problems but offered no clear steps, and the managers had no idea what to do on Monday morning.",
+    "options": [
+     "lengthy",
+     "confidential",
+     "timely",
+     "actionable"
+    ],
+    "answer": 3,
+    "why": "A report with no clear steps gives the managers nothing they can act on."
    }
   },
   {
@@ -84696,15 +85396,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "wicked and criminal, especially in a deliberate way",
+     "synonyms": [
+      "villainous",
+      "wicked",
+      "sinister"
+     ],
+     "antonyms": [
+      "honorable",
+      "virtuous"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians describe Guy Fawkes's nefarious scheme of 1605 as a plot to blow up Parliament, though guards found the barrels of gunpowder before the king arrived.",
+     "form": "nefarious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Roman writers described the nefarious conspiracy against Julius Caesar as the work of men who stabbed him in the Senate on the Ides of March.",
+     "form": "nefarious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Computer scientists warn that nefarious software can hide inside harmless-looking programs, quietly stealing passwords until the owner notices strange charges.",
+     "form": "nefarious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists stress that nature has no nefarious villains, since a wasp that lays eggs inside a caterpillar is only following an instinct that helps its young survive.",
+     "form": "nefarious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the nefarious baron plans to steal the orphan's land, and he forges a letter to make the theft look legal.",
+     "form": "nefarious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the nefarious wizard lures travelers into his tower with promises of treasure, then locks them in the cellar.",
+     "form": "nefarious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that societies often invent nefarious enemies during hard times, blaming secret groups for problems that actually have many ordinary causes.",
+     "form": "nefarious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers studying trust distinguish ordinary mistakes from nefarious deception, in which people deliberately mislead others to gain money or influence.",
+     "form": "nefarious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Police say a nefarious group of hackers stole thousands of customers' card numbers from the retailer, and the company has promised to refund every loss.",
+     "form": "nefarious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Detectives arrested three people for a nefarious plan to sell fake concert tickets online, which cost fans hundreds of thousands of dollars.",
+     "form": "nefarious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1069,
     "zipf": 3,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "nefarius (Latin)",
+     "meaning": "wicked, impious"
+    },
+    {
+     "part": "ne- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "fas (Latin)",
+     "meaning": "divine law, right"
+    }
+   ],
+   "context": {
+    "text": "In the film's final scene, the detective reveals the ______ plan of the mayor, who had secretly sold the town's water supply to line his own pockets.",
+    "options": [
+     "ambitious",
+     "elaborate",
+     "temporary",
+     "nefarious"
+    ],
+    "answer": 3,
+    "why": "Secretly selling the water supply for personal gain is a wicked scheme."
    }
   },
   {
@@ -84717,15 +85517,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "mixed with other substances so that it is not clean",
+     "synonyms": [
+      "contaminated",
+      "tainted",
+      "adulterated"
+     ],
+     "antonyms": [
+      "pure",
+      "uncontaminated"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Early metalworkers learned that impure copper ore made brittle tools, so they built hotter furnaces to separate the metal from the rocky slag.",
+     "form": "impure",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Roman engineers built aqueducts to carry fresh water into cities, because the impure water of the river often carried disease through crowded neighborhoods.",
+     "form": "impure",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Chemists distill impure water by boiling it and collecting the condensed vapor, which separates the water from dissolved salts and many other nonvolatile contaminants.",
+     "form": "impure",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Impure gold is often mixed with copper or silver, which changes its color, so jewelers use acid tests to learn how much real gold a ring holds.",
+     "form": "Impure",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the traveler spits out the first sip of the village well, impure and bitter, and decides to leave before nightfall.",
+     "form": "impure",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old king claims that impure water has made his people ill, though the true cause is a poison hidden in the castle.",
+     "form": "impure",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Environmental sociologists find that communities near industrial zones often view local groundwater as impure, relying on bottled water even after the city upgrades its pipes.",
+     "form": "impure",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Public health researchers find that impure drinking water remains a leading cause of illness in places without reliable pipes or treatment plants.",
+     "form": "impure",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Inspectors found the factory's cooking oil to be impure, mixed with a cheaper oil, and the company was fined and told to recall its products.",
+     "form": "impure",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Residents were told to boil any water until tests prove it is no longer impure, since a broken pipe let dirt seep into the system.",
+     "form": "impure",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1073,
     "zipf": 2.95,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "impurus (Latin)",
+     "meaning": "unclean, foul"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "purus (Latin)",
+     "meaning": "clean, clear"
+    }
+   ],
+   "context": {
+    "text": "Tests showed that the lake's water was ______, containing traces of oil and chemicals, so the town closed the beach until crews could clean the shoreline.",
+    "options": [
+     "impure",
+     "shallow",
+     "seasonal",
+     "frozen"
+    ],
+    "answer": 0,
+    "why": "Traces of oil and chemicals mean the water was mixed with unwanted substances."
    }
   },
   {
@@ -84738,15 +85638,111 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to refuse to give or share something",
+     "synonyms": [
+      "keep back",
+      "hold back",
+      "reserve"
+     ],
+     "antonyms": [
+      "grant",
+      "disclose"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In 1773 colonists in Boston refused to pay the tea tax, and many merchants chose to withhold their orders from British ships.",
+     "form": "withhold",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In ancient Athens, a law attributed to Solon is said to have penalized citizens who chose to withhold their support from either side during civil strife.",
+     "form": "withhold",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Trees withhold water from their outer branches during a long drought, letting some limbs die so that the trunk and roots can survive.",
+     "form": "withhold",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Some chemists withhold a key ingredient until the end of an experiment, because adding it too early would make the whole mixture react at once.",
+     "form": "withhold",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the lawyer withholds the letter from his client for a week, fearing that the news inside would break the old man's heart.",
+     "form": "withholds",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the witch withholds her name from the traveler, knowing that anyone who learns it gains power over her.",
+     "form": "withholds",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists observe that families sometimes withhold bad news from one another, hoping to protect loved ones even when honest talk might help.",
+     "form": "withhold",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that parents who withhold praise from children, hoping to push them harder, often see lower confidence rather than better results.",
+     "form": "withhold",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The company agreed to withhold the names of its donors, but a court ordered it to reveal them after a complaint from a reporter.",
+     "form": "withhold",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Transparency advocates criticized the agency for continuing to withhold safety inspection records even after lawmakers requested the files for public review.",
+     "form": "withhold",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 1080,
     "zipf": 3.28,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "with- (Old English)",
+     "meaning": "against, back"
+    },
+    {
+     "part": "healdan (Old English)",
+     "meaning": "to hold, to keep"
+    }
+   ],
+   "context": {
+    "text": "The judge warned the witness that it was illegal to ______ evidence, and that anything she knew about the robbery had to be shared with the court.",
+    "options": [
+     "inspect",
+     "overlook",
+     "withhold",
+     "misplace"
+    ],
+    "answer": 2,
+    "why": "Refusing to hand over evidence she knows about is what the judge's warning forbids."
    }
   },
   {
