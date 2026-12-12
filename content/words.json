@@ -78584,15 +78584,110 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "able to be prevented or kept from happening",
+     "synonyms": [
+      "preventable",
+      "avertable"
+     ],
+     "antonyms": [
+      "unavoidable",
+      "inevitable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Historians note that many deaths in the 1854 London cholera outbreak were avoidable, because the disease spread through a contaminated water pump that residents could have stopped using.",
+     "form": "avoidable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Inquiries after 1912 concluded that much of the Titanic's loss of life was avoidable, since the ship carried lifeboats for only about half of the people on board.",
+     "form": "avoidable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many cases of food poisoning are avoidable, because thoroughly cooking meat and washing hands and cutting boards kills or removes the bacteria that cause the illness.",
+     "form": "avoidable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Engineers call a bridge failure avoidable when inspections could have revealed the corroded steel in time, allowing repairs before the stress grew large enough to cause a collapse.",
+     "form": "avoidable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the quarrel between the two families seems avoidable to the reader, since a single honest conversation would have cleared up the misunderstanding that sparked it.",
+     "form": "avoidable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The heroine of the story laments that her heartbreak was avoidable, for she had ignored every warning her sister gave about the charming stranger.",
+     "form": "avoidable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Public health scholars describe some deaths from poverty-related disease as avoidable, because affordable clinics, clean water, and basic vaccines already exist and have simply not reached the families who need them.",
+     "form": "avoidable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "In a hypothetical town, traffic jams might be largely avoidable if employers staggered start times, so that thousands of commuters would no longer arrive downtown within the same quarter hour.",
+     "form": "avoidable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Airline regulators try to learn from every accident, asking whether it was avoidable and which warning signs, maintenance checks, or training gaps could have prevented it.",
+     "form": "avoidable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "City officials said the flooding in the low-lying neighborhood was avoidable, since clogged storm drains had been reported for months but were never cleared before the heavy rain arrived.",
+     "form": "avoidable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 792,
     "zipf": 2.97,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "esvuidier (Old French)",
+     "meaning": "to empty out, to clear away"
+    },
+    {
+     "part": "-able (Latin)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "Because the company had ignored three written safety warnings, the investigator ruled that the factory fire was ______ and placed the blame on its management.",
+    "options": [
+     "accidental",
+     "avoidable",
+     "sudden",
+     "contained"
+    ],
+    "answer": 1,
+    "why": "Ignored warnings mean the fire could have been prevented, so it was avoidable."
    }
   },
   {
@@ -78605,15 +78700,113 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "actually present in the real world, not imagined",
+     "synonyms": [
+      "real",
+      "actual"
+     ],
+     "antonyms": [
+      "nonexistent"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Scholars once doubted that Troy was an existent place, until nineteenth-century excavations at Hisarlik in Turkey uncovered the ruins of a large ancient settlement.",
+     "form": "existent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "After Mount Vesuvius buried Pompeii in 79 CE, the city ceased to be an existent community, although its streets and buildings lay hidden under ash until excavations began centuries later.",
+     "form": "existent",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Astronomers treat a planet as an existent object only after repeated observations confirm its orbit, because a single faint signal could be a flaw in the instrument.",
+     "form": "existent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Before microscopes, scientists had no proof that microbes were existent, yet the organisms had been living in water and soil all along, quietly shaping the world long before anyone saw them.",
+     "form": "existent",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the tale, the villagers scoff at the old hermit's warnings until the dragon proves to be an existent creature, towering over the rooftops and breathing fire.",
+     "form": "existent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The narrator of the ghost story insists that the figure at the window was a flesh-and-blood, existent person, not a spirit, because it left muddy footprints on the floor.",
+     "form": "existent",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists studying a village's history check that a claimed festival tradition is existent in old records, not merely remembered, before treating it as a custom that people really practiced.",
+     "form": "existent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Demographers working with census data must separate existent households, whose members can be counted at an address, from addresses that appear in records but no longer have anyone living there.",
+     "form": "existent",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Fact-checkers searched the official code to learn whether the supposed law was an existent rule, and they found that no such regulation had ever been passed.",
+     "form": "existent",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Engineers surveying an old neighborhood first confirm which underground pipes are existent, because outdated maps sometimes show lines that were removed years ago.",
+     "form": "existent",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 806,
     "zipf": 3.51,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "existere (Latin)",
+     "meaning": "to step forth, to appear"
+    },
+    {
+     "part": "ex- (Latin)",
+     "meaning": "out"
+    },
+    {
+     "part": "sistere (Latin)",
+     "meaning": "to stand"
+    }
+   ],
+   "context": {
+    "text": "Before the expedition, many sailors dismissed the island as a legend, but the explorer's detailed map convinced the crew that it was truly ______, complete with sandy beaches and fresh water.",
+    "options": [
+     "barren",
+     "sunken",
+     "famous",
+     "existent"
+    ],
+    "answer": 3,
+    "why": "A detailed map convinced the crew the island was not a legend, so it was actually present."
    }
   },
   {
@@ -78626,15 +78819,116 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "stormy and harsh, especially describing weather",
+     "synonyms": [
+      "stormy",
+      "tempestuous",
+      "harsh"
+     ],
+     "antonyms": [
+      "mild",
+      "fair",
+      "pleasant"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Napoleon's army suffered terribly in the inclement winter of 1812, when freezing temperatures and snow turned the long retreat from Moscow into a disaster.",
+     "form": "inclement",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Forecasts of inclement weather led General Dwight Eisenhower to postpone the planned Normandy landings from June 5 to June 6, 1944, since high winds and rough seas threatened the landing craft.",
+     "form": "inclement",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Meteorologists issue warnings about inclement weather, such as thunderstorms, blizzards, and strong winds, so that pilots and drivers can change their plans before conditions turn dangerous.",
+     "form": "inclement",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Migrating birds often wait out inclement conditions at stopover sites, resting and feeding until the storms pass and the winds favor another stretch of the long journey.",
+     "form": "inclement",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the travelers reach the inn soaked and shivering after a long walk through the inclement night, and the keeper hurries them toward the roaring fire.",
+     "form": "inclement",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the shepherd finds comfort in his warm cottage while inclement weather rattles the shutters, glad to be indoors while the storm howls outside.",
+     "form": "inclement",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Researchers who study commuting habits find that inclement weather, like heavy rain or ice, often pushes more people to drive instead of bike, which can worsen traffic.",
+     "form": "inclement",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists observe that inclement weather can cancel outdoor events, and communities often turn to libraries and community centers so that neighbors can still meet and share company.",
+     "form": "inclement",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Because of inclement weather, the school district announced that classes would begin two hours late, advising families to stay off icy roads until crews finished plowing.",
+     "form": "inclement",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Organizers moved the outdoor concert indoors because of inclement weather, since the forecast called for lightning and heavy rain that could endanger the crowd.",
+     "form": "inclement",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 825,
     "zipf": 2.8,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "inclemens (Latin)",
+     "meaning": "harsh, merciless"
+    },
+    {
+     "part": "in- (Latin)",
+     "meaning": "not"
+    },
+    {
+     "part": "clemens (Latin)",
+     "meaning": "mild, gentle"
+    }
+   ],
+   "context": {
+    "text": "The marathon organizers delayed the start by an hour because of ______ weather, with lightning flashing over the course and heavy rain flooding the streets near the finish line.",
+    "options": [
+     "inclement",
+     "seasonal",
+     "humid",
+     "unusual"
+    ],
+    "answer": 0,
+    "why": "Lightning and flooding rain describe harsh, stormy weather."
    }
   },
   {
@@ -78647,15 +78941,115 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "giving details that help you picture something",
+     "synonyms": [
+      "detailed",
+      "vivid",
+      "illustrative"
+     ],
+     "antonyms": [
+      "vague",
+      "cursory"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "In their descriptive journals, Meriwether Lewis and William Clark recorded the plants, animals, and landscapes of the American West, allowing readers back east to picture lands they had never seen.",
+     "form": "descriptive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "The Domesday Book of 1086 is a descriptive survey of English land, listing villages, mills, plows, and livestock so thoroughly that historians still use it to study the period.",
+     "form": "descriptive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Field naturalists keep descriptive notes, writing down an animal's size, color, and behavior as precisely as possible, so that other scientists can identify the same species later.",
+     "form": "descriptive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Early astronomy was largely descriptive, cataloging the positions and brightness of stars before researchers tried to explain why the stars shine.",
+     "form": "descriptive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "The novelist's descriptive paragraph about the old harbor, with its tar-scented ropes, gull cries, and shimmering oil on the water, lets readers feel they are standing on the dock.",
+     "form": "descriptive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the narrator's descriptive account of the abandoned house, with peeling wallpaper and a clock stuck at midnight, makes the dread seem almost physical.",
+     "form": "descriptive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Anthropologists often begin with descriptive research, recording what daily life in a community looks like before offering theories about why its customs developed.",
+     "form": "descriptive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "A descriptive statistic, such as an average or a median, summarizes the main features of a data set without trying to explain why the numbers turned out that way.",
+     "form": "descriptive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The reporter's descriptive article about the flooded town, with soaked furniture lining the curb and boats drifting down Main Street, helped distant readers grasp the scale of the damage.",
+     "form": "descriptive",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The online listing was so descriptive, mentioning the creaky porch swing, the lemon tree, and the morning light in the kitchen, that buyers felt they had already toured the house.",
+     "form": "descriptive",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 2,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 827,
     "zipf": 3.54,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "describere (Latin)",
+     "meaning": "to write down, to copy"
+    },
+    {
+     "part": "de- (Latin)",
+     "meaning": "down"
+    },
+    {
+     "part": "scribere (Latin)",
+     "meaning": "to write"
+    }
+   ],
+   "context": {
+    "text": "The travel writer's ______ essay about the night market, with its sizzling skewers, glowing lanterns, and the clatter of metal bowls, made readers feel as though they were walking through the crowd.",
+    "options": [
+     "persuasive",
+     "descriptive",
+     "technical",
+     "brief"
+    ],
+    "answer": 1,
+    "why": "Sensory details that let readers picture the market make the essay descriptive."
    }
   },
   {
@@ -78668,15 +79062,109 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "having a strong wish for something",
+     "synonyms": [
+      "eager",
+      "keen"
+     ],
+     "antonyms": [
+      "indifferent"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Desirous of a western sea route to Asian trade, Christopher Columbus persuaded the Spanish crown in 1492 to fund a voyage across the Atlantic.",
+     "form": "Desirous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many Romans, desirous of peace after decades of civil war, accepted the rule of Augustus, who restored order across the empire.",
+     "form": "desirous",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In animal-learning studies, a lab mouse desirous of a sweet reward quickly learns to press a lever whenever a small green light flashes, even after the reward is delayed.",
+     "form": "desirous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Desirous of learning how birds find their way, the biologist attached tiny tracking devices to a flock of migrating storks and followed their routes across the continent.",
+     "form": "Desirous",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the tale, the lonely king, desirous of an heir, announces that anyone who can break the spell on the castle will receive a share of his kingdom.",
+     "form": "desirous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The young heroine, desirous of an education her village could not provide, secretly studies by candlelight after the rest of the family has gone to bed.",
+     "form": "desirous",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that people desirous of higher status often copy the clothing and habits of the groups they admire, even when the imitation is expensive.",
+     "form": "desirous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists point out that a shopper desirous of a scarce item may pay a much higher price than usual, which is one reason sellers limit supply.",
+     "form": "desirous",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Desirous of a career in medicine, the high school junior volunteered at a hospital every weekend to learn what the work is really like.",
+     "form": "Desirous",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Several small businesses, desirous of reaching more customers, joined the neighborhood's new online marketplace, hoping that shoppers would find them beyond the local streets.",
+     "form": "desirous",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 832,
     "zipf": 2.54,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "desirous (Old French)",
+     "meaning": "full of longing"
+    },
+    {
+     "part": "desiderare (Latin)",
+     "meaning": "to long for"
+    }
+   ],
+   "context": {
+    "text": "The apprentice, ______ of a place in the master's workshop, arrived before dawn every day and swept the floor, hoping the old craftsman would notice her determination.",
+    "options": [
+     "capable",
+     "fearful",
+     "desirous",
+     "tired"
+    ],
+    "answer": 2,
+    "why": "Arriving early and sweeping floors shows she strongly wanted a place in the workshop."
    }
   },
   {
@@ -78689,15 +79177,116 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "possible to get or acquire",
+     "synonyms": [
+      "available",
+      "attainable",
+      "accessible",
+      "procurable"
+     ],
+     "antonyms": [
+      "unobtainable",
+      "unavailable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During World War II, sugar, gasoline, and tires were rationed in the United States, so even families with money found that these goods were no longer easily obtainable.",
+     "form": "obtainable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In the Middle Ages, spices such as pepper were obtainable in Europe mainly through long trade routes from Asia, which made them expensive luxuries.",
+     "form": "obtainable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Pure water is obtainable from seawater by distillation, a process in which the water is boiled off as steam and then cooled, leaving the salt behind.",
+     "form": "obtainable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Chemists prefer reagents that are cheaply obtainable, since an experiment that depends on a rare substance may be impossible for other laboratories to repeat.",
+     "form": "obtainable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the poor student discovers that the rare book he needs is not obtainable in any shop in town, forcing him to travel to the capital.",
+     "form": "obtainable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the fable, the fox decides that the grapes hanging high above the vine are not truly obtainable, and so he walks away convinced they were sour anyway.",
+     "form": "obtainable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Researchers studying poverty ask whether basic services such as clean water and medical care are obtainable by every household, or only by those who live near the city.",
+     "form": "obtainable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Sociologists point out that a college degree is formally obtainable by anyone who qualifies, yet the cost can place it out of reach for many families.",
+     "form": "obtainable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "After the storm, bottled water and batteries were obtainable only at a few shops that still had power, and long lines formed outside before the doors opened.",
+     "form": "obtainable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The company promised that its new phone would be obtainable in every store by the end of the month, but supply problems left shelves empty for weeks.",
+     "form": "obtainable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 848,
     "zipf": 3.07,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "obtenir (Old French)",
+     "meaning": "to hold, to get"
+    },
+    {
+     "part": "obtinere (Latin)",
+     "meaning": "to hold on to"
+    },
+    {
+     "part": "tenere (Latin)",
+     "meaning": "to hold"
+    }
+   ],
+   "context": {
+    "text": "Tickets for the final match were ______ only through a lottery, so thousands of fans entered their names and hoped for luck.",
+    "options": [
+     "obtainable",
+     "printed",
+     "refundable",
+     "transferable"
+    ],
+    "answer": 0,
+    "why": "Fans had to win a lottery to get tickets, so tickets could be gotten only that way."
    }
   },
   {
@@ -78710,15 +79299,114 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "able to be given a number using a tool or scale",
+     "synonyms": [
+      "quantifiable",
+      "calculable"
+     ],
+     "antonyms": [
+      "immeasurable",
+      "unquantifiable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Isaac Newton's laws helped make the motion of the planets measurable, letting scientists predict their positions with numbers instead of relying on myth or guesswork.",
+     "form": "measurable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1887, Albert Michelson and Edward Morley searched for a measurable difference in the speed of light depending on its direction, but their careful experiment found none.",
+     "form": "measurable",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "A good scientific hypothesis predicts a result that is measurable, such as a change in temperature or mass, so that other researchers can test it with instruments.",
+     "form": "measurable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Even a tiny dip in a star's brightness is measurable with modern telescopes, which can detect changes of less than one percent when a planet passes in front.",
+     "form": "measurable",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the tale, the clerk tries to total the old merchant's debt to his rescuer but finds it is no longer measurable in coins, since the kindness saved the man's whole family.",
+     "form": "measurable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The novel's hero keeps a diary of his progress, but his deeper changes, like growing courage, never feel measurable to him, however faithfully he records the days.",
+     "form": "measurable",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Social scientists try to turn vague ideas such as well-being into measurable quantities, for example by asking people to rate their satisfaction on a numbered scale.",
+     "form": "measurable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists rely on measurable indicators, such as quarterly employment rates and consumer spending, to judge whether a stimulus policy is actually working.",
+     "form": "measurable",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The city set a measurable target of cutting its carbon emissions by thirty percent, so residents could check each year's report to see whether leaders were keeping their promise.",
+     "form": "measurable",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Fitness trackers make daily steps and heart rate measurable, giving users clear numbers that they can compare from week to week.",
+     "form": "measurable",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 878,
     "zipf": 3.32,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "mensurare (Latin)",
+     "meaning": "to measure"
+    },
+    {
+     "part": "metiri (Latin)",
+     "meaning": "to measure, to mete out"
+    },
+    {
+     "part": "-able (Latin)",
+     "meaning": "able to be"
+    }
+   ],
+   "context": {
+    "text": "The school wanted ______ evidence that the tutoring program worked, so it compared the students' test scores before and after the sessions instead of relying on parents' opinions.",
+    "options": [
+     "dramatic",
+     "recent",
+     "measurable",
+     "public"
+    ],
+    "answer": 2,
+    "why": "Comparing test scores gives evidence that can be counted, which is measurable."
    }
   },
   {
@@ -78731,15 +79419,108 @@
    "pos": [
     "verb"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "verb",
+     "def": "to make air, water, or land dirty or harmful",
+     "synonyms": [
+      "contaminate",
+      "taint",
+      "foul"
+     ],
+     "antonyms": [
+      "purify",
+      "cleanse",
+      "clean"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "During the Industrial Revolution, coal-burning factories in cities such as Manchester began to pollute the air with thick smoke that blackened buildings and made breathing difficult.",
+     "form": "pollute",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In 1969, oil and debris floating on Ohio's Cuyahoga River caught fire, drawing national attention to the way factories had polluted American waterways for decades.",
+     "form": "polluted",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Excess fertilizer washing off farm fields can pollute rivers and lakes, feeding algae that grow so thick they use up the oxygen that fish need to survive.",
+     "form": "pollute",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Plastic bags that drift into the sea pollute the ocean, and sea turtles sometimes mistake the floating bags for jellyfish and swallow them.",
+     "form": "pollute",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the greedy mill owner lets his factory pollute the stream, and the villagers who once drank from it watch the water turn gray and foul.",
+     "form": "pollute",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, smoke from the tannery has polluted the little town's skies so badly that even the sunsets look dirty and brown.",
+     "form": "polluted",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Social scientists call it an externality when a company can pollute without paying for the damage, because the cost falls on others, which is why many governments charge fees for emissions.",
+     "form": "pollute",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Neighborhoods near highways and factories often suffer more from fumes that pollute the air they breathe, a pattern sociologists study when they examine unequal living conditions.",
+     "form": "pollute",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The city council voted to ban cars from the old town center, hoping to cut the exhaust that pollutes the narrow streets and harms residents' lungs.",
+     "form": "pollutes",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Environmental groups sued the company after inspectors reported that its leaking storage tanks had polluted the groundwater beneath the nearby farms.",
+     "form": "polluted",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 889,
     "zipf": 2.86,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "polluere (Latin)",
+     "meaning": "to soil, to defile"
+    }
+   ],
+   "context": {
+    "text": "Officials warned that dumping used motor oil down a storm drain can ______ rivers, because the oil flows untreated into the water where fish and ducks live.",
+    "options": [
+     "warm",
+     "widen",
+     "flood",
+     "pollute"
+    ],
+    "answer": 3,
+    "why": "Oil flowing untreated into the water makes it dirty and harmful."
    }
   },
   {
@@ -78752,15 +79533,114 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "not reacting to what is said, done, or needed",
+     "synonyms": [
+      "unreceptive",
+      "unmoved"
+     ],
+     "antonyms": [
+      "responsive",
+      "receptive"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Many colonists in 1760s America felt that the British Parliament was unresponsive to their complaints about taxes, since their petitions were largely ignored in London.",
+     "form": "unresponsive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "In the early years of the Great Depression, many Americans considered President Herbert Hoover unresponsive to their suffering, because they felt his relief efforts were far too small.",
+     "form": "unresponsive",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Paramedics check whether an injured person is unresponsive by speaking loudly and tapping the shoulders, then call for help immediately if there is no reaction.",
+     "form": "unresponsive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In nutrient-rich soils, crops may stay unresponsive to extra fertilizer, because adding more of a nutrient that is already plentiful does little to speed their growth.",
+     "form": "unresponsive",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the story, the sulky teenager sits unresponsive at the dinner table, staring at his plate while his parents ask question after question.",
+     "form": "unresponsive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "The old stone statue in the novel seems unresponsive to the villagers' prayers, standing cold and silent no matter how many candles they light.",
+     "form": "unresponsive",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Researchers study how babies react when caregivers are unresponsive to their cries and signals, because consistent comfort is thought to help children feel secure.",
+     "form": "unresponsive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Survey researchers worry when many households are unresponsive, since people who never answer calls or emails may differ from those who do, which can distort the results.",
+     "form": "unresponsive",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Customers complained that the company's help desk was unresponsive, leaving emails unanswered for days even as their problems grew more urgent.",
+     "form": "unresponsive",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "The phone was unresponsive after the update, ignoring every swipe and tap on the screen until the owner held the power button for ten seconds.",
+     "form": "unresponsive",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 892,
     "zipf": 2.99,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "un- (Old English)",
+     "meaning": "not"
+    },
+    {
+     "part": "respondere (Latin)",
+     "meaning": "to answer"
+    },
+    {
+     "part": "spondere (Latin)",
+     "meaning": "to pledge"
+    }
+   ],
+   "context": {
+    "text": "After three weeks without a reply, the tenants grew angry at the landlord, who remained ______ to their messages about the broken heater even as winter arrived.",
+    "options": [
+     "unresponsive",
+     "hostile",
+     "grateful",
+     "loyal"
+    ],
+    "answer": 0,
+    "why": "Three weeks without a reply shows the landlord was not reacting to their messages."
    }
   },
   {
@@ -78773,15 +79653,108 @@
    "pos": [
     "adj"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "adj",
+     "def": "rich, sweet, and delicious; very pleasing to the senses",
+     "synonyms": [
+      "succulent",
+      "juicy",
+      "delectable",
+      "mouthwatering"
+     ],
+     "antonyms": [
+      "bland",
+      "unappetizing"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Sailors on long sea voyages dreamed of luscious fresh fruit, since months of dried biscuits and salted meat left many of them weak and sick with scurvy.",
+     "form": "luscious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Roman banquets for the wealthy featured luscious dishes such as honeyed figs and dates stuffed with nuts, meant to impress guests with rich flavors and showy abundance.",
+     "form": "luscious",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ripe peaches have a luscious flavor because their sugars become more concentrated as the fruit softens, and the sweet aroma helps animals find and eat them.",
+     "form": "luscious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Many plants produce berries with luscious, sweet pulp that attracts hungry birds, which later scatter the seeds in their droppings far from the parent plant.",
+     "form": "luscious",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the child gazes through the bakery window at luscious cakes topped with glossy strawberries, and her mouth waters though she has no coins to spend.",
+     "form": "luscious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the hero is invited into a hall where luscious pies, ripe pears, and creamy custards crowd the long table.",
+     "form": "luscious",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Consumer researchers note that advertisements show luscious images of burgers and pizza, with dripping sauces and glowing colors, to stir cravings before shoppers even enter a store.",
+     "form": "luscious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Anthropologists studying festivals describe luscious foods like roasted meats and honeyed pastries as a way communities mark special occasions and show generosity to guests.",
+     "form": "luscious",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "The food magazine's cover photo of a luscious chocolate tart, glossy and layered with cream, made readers rush to try the recipe that weekend.",
+     "form": "luscious",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Farmers at the weekend market offered luscious tomatoes warm from the sun, and shoppers lined up early to buy them before they sold out.",
+     "form": "luscious",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 893,
     "zipf": 2.99,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "lucius (Middle English)",
+     "meaning": "perhaps an altered form of delicious"
+    }
+   ],
+   "context": {
+    "text": "At the farm stand, the shoppers stopped to admire the ______ peaches, which were so ripe that sweet nectar dripped down the vendor's wrist when she cut one open.",
+    "options": [
+     "organic",
+     "imported",
+     "luscious",
+     "canned"
+    ],
+    "answer": 2,
+    "why": "Ripe fruit dripping sweet nectar is rich, sweet, and delicious."
    }
   },
   {
