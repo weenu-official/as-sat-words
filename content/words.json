@@ -102676,15 +102676,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "poor or careless handling of resources or responsibilities",
+     "synonyms": [
+      "incompetence",
+      "neglect",
+      "misrule"
+     ],
+     "antonyms": [
+      "competence",
+      "efficiency"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The mismanagement of relief during the Irish potato blight by British officials in the 1840s deepened the famine, as aid remained slow and food exports continued.",
+     "form": "mismanagement",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Contemporaries blamed the mismanagement of British military supplies during the Crimean War for the deaths of thousands of soldiers from cold, disease, and hunger.",
+     "form": "mismanagement",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Fisheries scientists blame mismanagement for the collapse of the Atlantic cod stocks off Newfoundland in the early 1990s, when catch limits were set too high.",
+     "form": "mismanagement",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Environmental scientists note that mismanagement of river water, diverted for cotton farming, caused the Aral Sea to shrink dramatically after the 1960s.",
+     "form": "mismanagement",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the steward's mismanagement of the estate is revealed when the ledgers show unpaid rents, rotting barns, and money spent on gambling.",
+     "form": "mismanagement",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the captain's mismanagement of the ship's water leaves the crew thirsty before they reach land.",
+     "form": "mismanagement",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that public anger often follows mismanagement of disaster relief, since slow aid reveals gaps in planning and unequal care for different neighborhoods.",
+     "form": "mismanagement",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers on organizations find that mismanagement often begins with unclear roles, as workers assume that someone else is watching the budget.",
+     "form": "mismanagement",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Auditors accused the transit agency of mismanagement after finding that millions of dollars for new trains had been spent without contracts or clear schedules.",
+     "form": "mismanagement",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Shareholders blamed mismanagement for the retailer's collapse, pointing to rapid expansion, bloated stock, and executives who ignored warnings from store managers.",
+     "form": "mismanagement",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 754,
     "zipf": 3.09,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "mis- (Old English)",
+     "meaning": "wrongly, badly"
+    },
+    {
+     "part": "maneggiare (Italian)",
+     "meaning": "to handle, to train horses"
+    },
+    {
+     "part": "manus (Latin)",
+     "meaning": "hand"
+    }
+   ],
+   "context": {
+    "text": "The audit blamed ______ for the charity's collapse, noting that thousands of donated dollars were lost through careless bookkeeping and unpaid bills.",
+    "options": [
+     "mismanagement",
+     "generosity",
+     "publicity",
+     "inspiration"
+    ],
+    "answer": 0,
+    "why": "Careless bookkeeping and unpaid bills show poor handling of resources."
    }
   },
   {
@@ -102697,15 +102797,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "complete destruction so that nothing remains",
+     "synonyms": [
+      "obliteration",
+      "extermination",
+      "eradication"
+     ],
+     "antonyms": [
+      "creation",
+      "preservation"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "The Roman destruction of Carthage in 146 BCE aimed at the annihilation of the city, which was burned and its people killed or enslaved.",
+     "form": "annihilation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Fear of nuclear annihilation shaped the Cold War, as the Cuban Missile Crisis of 1962 brought the United States and Soviet Union close to open conflict.",
+     "form": "annihilation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Physicists describe annihilation as a process in which a particle and its antiparticle interact, converting their energy into photons or other particles.",
+     "form": "annihilation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists warn that the annihilation of rainforest habitat, if not halted, could cause countless species to vanish before scientists have even named them.",
+     "form": "annihilation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the war threatens the annihilation of the island's people, and the old queen orders every boat to carry women and children first.",
+     "form": "annihilation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the dragon's annihilation of the village is so complete that the returning knight finds nothing left where the homes once stood.",
+     "form": "annihilation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists study how dehumanizing propaganda can facilitate the annihilation of targeted communities by weakening public resistance to organized violence.",
+     "form": "annihilation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Scholars of war study how fear of annihilation can push leaders to take desperate risks, rejecting compromise even when talks might protect both sides.",
+     "form": "annihilation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Arms-control advocates warn that the spread of nuclear weapons increases the risk of annihilation, urging treaties that limit stockpiles and require inspections.",
+     "form": "annihilation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Residents feared the annihilation of the historic neighborhood when developers proposed demolishing every nineteenth-century building to clear space for a highway.",
+     "form": "annihilation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 758,
     "zipf": 3.22,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "annihilatio (Late Latin)",
+     "meaning": "a reducing to nothing"
+    },
+    {
+     "part": "annihilare (Late Latin)",
+     "meaning": "to reduce to nothing"
+    },
+    {
+     "part": "ad- + nihil (Latin)",
+     "meaning": "to + nothing"
+    }
+   ],
+   "context": {
+    "text": "Historians say that the empire's armies sought not defeat but total ______, burning towns and fields so that no rival could ever rise again.",
+    "options": [
+     "alliance",
+     "annihilation",
+     "inspection",
+     "coronation"
+    ],
+    "answer": 1,
+    "why": "Burning everything so no rival can rise shows complete destruction."
    }
   },
   {
@@ -102718,15 +102918,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the act of abandoning a person, post, or duty in violation of an obligation",
+     "synonyms": [
+      "abandonment",
+      "defection",
+      "dereliction"
+     ],
+     "antonyms": [
+      "loyalty",
+      "fidelity"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Desertion plagued the Continental Army during the harsh winter of 1777 and 1778, as hungry and unpaid soldiers slipped away from their camps.",
+     "form": "Desertion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Napoleon's retreat from Russia in 1812 led to mass desertion, as starving soldiers from allied armies left the column in search of food and safety.",
+     "form": "desertion",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ornithologists note that nest desertion by parent birds can follow heavy disturbance, leaving eggs to cool when adults fear that predators are nearby.",
+     "form": "desertion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Marine biologists report that mass desertion of reefs by fish can follow coral bleaching, since the loss of shelter and food forces many species to leave.",
+     "form": "desertion",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the captain's desertion of his post during the storm is revealed only after the shipwreck, when the surviving sailors tell what they saw.",
+     "form": "desertion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old widow never forgives her son's desertion, for he left her alone in the farmhouse the night the harvest failed.",
+     "form": "desertion",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that desertion by a parent can leave children with long economic and emotional burdens, especially in communities with few social services.",
+     "form": "desertion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Military historians find that desertion rises when soldiers believe their cause is lost, their pay is late, or their leaders no longer share their hardships.",
+     "form": "desertion",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Tech companies faced mass desertion by engineers after the founder's abrupt departure, as employees left in groups to join rivals offering better pay.",
+     "form": "desertion",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Union leaders feared the desertion of key factory stewards, who were abandoning their posts during the strike to accept management bonuses.",
+     "form": "desertion",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 760,
     "zipf": 2.85,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "desertio (Latin)",
+     "meaning": "an abandoning"
+    },
+    {
+     "part": "deserere (Latin)",
+     "meaning": "to abandon, to forsake"
+    },
+    {
+     "part": "de- + serere (Latin)",
+     "meaning": "undo + to join together"
+    }
+   ],
+   "context": {
+    "text": "The captain was charged with ______ after he left his post during the battle, and his sudden departure left the soldiers without orders.",
+    "options": [
+     "promotion",
+     "retirement",
+     "desertion",
+     "negotiation"
+    ],
+    "answer": 2,
+    "why": "Leaving his post during battle is abandoning a duty without permission."
    }
   },
   {
@@ -102739,15 +103039,111 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "self-restraint, especially moderation in drinking or other habits",
+     "synonyms": [
+      "moderation",
+      "restraint",
+      "abstemiousness"
+     ],
+     "antonyms": [
+      "excess",
+      "indulgence"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Temperance movements in nineteenth-century America urged people to avoid alcohol, and in 1919 their campaigns helped win ratification of the Eighteenth Amendment.",
+     "form": "Temperance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ancient Greek philosophers praised temperance as a virtue, teaching that a person who controls appetite and anger can live more wisely and calmly.",
+     "form": "temperance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Nutrition researchers note that temperance in eating, meaning moderate portions of varied foods, is more consistently linked to health than strict bans on single items.",
+     "form": "temperance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Pharmacologists emphasize temperance in the use of painkillers because excessive doses of certain medications can damage organs or lead to dependence.",
+     "form": "temperance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the vicar preaches temperance every Sunday, though the villagers notice that his own dinners are loud and that his cellar is full.",
+     "form": "temperance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old king's temperance surprises visitors, for he eats only bread and olives and drinks water at feasts held in his honor.",
+     "form": "temperance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that temperance societies once served as social clubs, offering members friendship, music, and fellowship in towns where taverns were the main gathering places.",
+     "form": "temperance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that temperance in spending is easier when people track expenses, since small purchases that seem harmless can add up quickly.",
+     "form": "temperance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Health officials urge temperance in sugar consumption, noting that sweet drinks account for a large share of added sugar in many diets.",
+     "form": "temperance",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Public health campaigns urge temperance in alcohol consumption, warning that heavy weekend drinking increases the risk of accidents and liver disease.",
+     "form": "temperance",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 763,
     "zipf": 3.15,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "temperantia (Latin)",
+     "meaning": "moderation, self-control"
+    },
+    {
+     "part": "temperare (Latin)",
+     "meaning": "to restrain, to mix in proportion"
+    }
+   ],
+   "context": {
+    "text": "Her ______ at dinner, in which she took small portions and declined a second glass, impressed the guests who had expected a lavish performance.",
+    "options": [
+     "rudeness",
+     "generosity",
+     "ambition",
+     "temperance"
+    ],
+    "answer": 3,
+    "why": "Small portions and declining more show self-restraint and moderation."
    }
   },
   {
@@ -102760,15 +103156,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "a substance or thing that raises activity or alertness",
+     "synonyms": [
+      "energizer",
+      "booster",
+      "spur"
+     ],
+     "antonyms": [
+      "sedative",
+      "depressant"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Coffee became a popular stimulant in seventeenth-century Europe, and coffeehouses in London and Vienna turned into places for news, business, and debate.",
+     "form": "stimulant",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Andean farmers have chewed coca leaves for centuries as a mild stimulant, easing fatigue and altitude sickness during long climbs at high elevation.",
+     "form": "stimulant",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Pharmacologists classify caffeine as a stimulant because it blocks adenosine receptors in the brain, which delays the feeling of sleepiness.",
+     "form": "stimulant",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Botanists note that certain plant hormones act as a growth stimulant, accelerating cell division and stem elongation in young seedlings.",
+     "form": "stimulant",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the detective drinks black coffee as a stimulant through the long night, though his trembling hands reveal the cost of staying awake.",
+     "form": "stimulant",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the old inventor finds the stranger's visit a stimulant, for the questions bring back his energy and a long-forgotten plan.",
+     "form": "stimulant",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Economists note that targeted tax rebates can act as a short-term stimulant to consumer spending when household demand slows down.",
+     "form": "stimulant",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers on workplaces find that deadlines can serve as a stimulant for some workers, though constant pressure can lead to exhaustion and mistakes.",
+     "form": "stimulant",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Health authorities warn that energy drinks contain a strong stimulant, and they advise teenagers and pregnant women to avoid large amounts of caffeine.",
+     "form": "stimulant",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Regulators warn that over-the-counter diet pills often contain a hidden stimulant that can dangerously elevate heart rate and blood pressure.",
+     "form": "stimulant",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 765,
     "zipf": 3.06,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "stimulans (Latin)",
+     "meaning": "goading, spurring"
+    },
+    {
+     "part": "stimulare (Latin)",
+     "meaning": "to goad, to urge on"
+    },
+    {
+     "part": "stimulus (Latin)",
+     "meaning": "a goad, a spur"
+    }
+   ],
+   "context": {
+    "text": "Many students rely on coffee as a ______ before exams, hoping that the caffeine will keep them awake and alert during long hours of study.",
+    "options": [
+     "stimulant",
+     "distraction",
+     "allowance",
+     "souvenir"
+    ],
+    "answer": 0,
+    "why": "Caffeine that keeps people alert acts as something that raises alertness."
    }
   },
   {
@@ -102781,15 +103277,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "annoyance, or soreness and inflammation caused by something unwelcome",
+     "synonyms": [
+      "annoyance",
+      "vexation",
+      "soreness"
+     ],
+     "antonyms": [
+      "pleasure",
+      "delight"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Colonists' irritation over the Stamp Act of 1765 grew into organized protests, as merchants and printers signed agreements to boycott British goods.",
+     "form": "irritation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Queen Victoria expressed irritation in her letters when ministers pursued policies she opposed, despite the constitutional limits on her authority.",
+     "form": "irritation",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Dermatologists note that skin irritation can follow contact with harsh soaps, since strong detergents strip away natural oils that protect the surface.",
+     "form": "irritation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Botanists explain that stinging nettles cause irritation when tiny hairs inject chemicals into the skin, producing a burning sensation that can last for hours.",
+     "form": "irritation",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the professor's irritation grows each time the student interrupts, until he finally slams the book shut and dismisses the class.",
+     "form": "irritation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the cat's irritation is plain from her twitching tail, and the visitor wisely moves away from the sunlit chair.",
+     "form": "irritation",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that crowded housing can increase irritation among neighbors, as noise, shared walls, and limited space turn small habits into daily conflicts.",
+     "form": "irritation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that irritation often rises when people are hungry, tired, or interrupted, which is why small problems seem larger late in the day.",
+     "form": "irritation",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Commuters voiced irritation over repeated delays on the rail line, saying that frequent announcements about signal faults had replaced real solutions.",
+     "form": "irritation",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Customers' irritation with endless pop-up ads led the website to remove them, and its traffic improved within a month.",
+     "form": "irritation",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 766,
     "zipf": 3.42,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "irritatio (Latin)",
+     "meaning": "an incitement, annoyance"
+    },
+    {
+     "part": "irritare (Latin)",
+     "meaning": "to excite, to provoke"
+    },
+    {
+     "part": "-tio (Latin suffix)",
+     "meaning": "act or result"
+    }
+   ],
+   "context": {
+    "text": "She could not hide her ______ when the audience's phones rang again, and she stopped the piano piece to ask for silence.",
+    "options": [
+     "amusement",
+     "irritation",
+     "hunger",
+     "curiosity"
+    ],
+    "answer": 1,
+    "why": "Stopping the piece over ringing phones shows annoyance."
    }
   },
   {
@@ -102802,15 +103398,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "kindness and goodwill shown through helpful actions",
+     "synonyms": [
+      "kindness",
+      "charity",
+      "generosity"
+     ],
+     "antonyms": [
+      "malice",
+      "cruelty"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Andrew Carnegie's benevolence funded thousands of public libraries in the late nineteenth and early twentieth centuries, giving many communities their first free access to books.",
+     "form": "benevolence",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Medieval monasteries were known for benevolence toward travelers and the poor, offering food, shelter, and basic care to people who came to their gates.",
+     "form": "benevolence",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Evolutionary biologists debate whether food sharing among vampire bats resembles benevolence or repayment of favors, since bats feed roost mates that once fed them.",
+     "form": "benevolence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Primatologists describe consolation among chimpanzees as behavior resembling benevolence, since individuals sometimes comfort a distressed companion with gentle touch.",
+     "form": "benevolence",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the wealthy widow's benevolence shows when she quietly pays the schoolmaster's debts and asks that her name never be mentioned.",
+     "form": "benevolence",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the stranger's benevolence surprises the orphan, who expected a beating and instead receives a warm coat and a seat by the fire.",
+     "form": "benevolence",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that benevolence is shaped by community norms, since people give more freely when helping neighbors is seen as a shared duty.",
+     "form": "benevolence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Economists who study giving find that benevolence rises when donors see clear results, such as a school built or a family fed, and not only abstract goals.",
+     "form": "benevolence",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Local businesses showed benevolence after the flood, donating food, tools, and clean water to residents whose homes had been damaged by the rising river.",
+     "form": "benevolence",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Critics said that the billionaire's benevolence looked more like public relations than real kindness, since his foundation avoided funding any cause that might embarrass his company.",
+     "form": "benevolence",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 4,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 767,
     "zipf": 2.78,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "benevolentia (Latin)",
+     "meaning": "good will"
+    },
+    {
+     "part": "bene (Latin)",
+     "meaning": "well"
+    },
+    {
+     "part": "velle (Latin)",
+     "meaning": "to wish"
+    }
+   ],
+   "context": {
+    "text": "The old doctor's ______ was well known in the town, for he treated poor patients without payment and often paid for their medicine himself.",
+    "options": [
+     "strictness",
+     "curiosity",
+     "benevolence",
+     "vanity"
+    ],
+    "answer": 2,
+    "why": "Treating poor patients for free shows kindness and goodwill through helpful actions."
    }
   },
   {
@@ -102823,15 +103519,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "unwillingness or hesitation to do something",
+     "synonyms": [
+      "hesitation",
+      "unwillingness",
+      "disinclination"
+     ],
+     "antonyms": [
+      "eagerness",
+      "willingness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "King George III's reluctance to compromise with the American colonists hardened the conflict, as he preferred firm measures to negotiation in the 1770s.",
+     "form": "reluctance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Many European leaders showed reluctance to fight in 1938, remembering the horror of the First World War and hoping that concessions to Hitler would preserve peace.",
+     "form": "reluctance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Behavioral scientists note that reluctance to switch to new technologies is common, since people prefer familiar routines even when better options exist.",
+     "form": "reluctance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Biologists studying wild birds observe reluctance to approach new objects, a trait called neophobia, which can protect animals from unfamiliar dangers.",
+     "form": "reluctance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the young prince accepts the crown with reluctance, aware that the throne will cost him his freedom and perhaps his friends.",
+     "form": "reluctance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the villagers follow the guide with reluctance, glancing back at the safe hills as the path narrows toward the dark gorge.",
+     "form": "reluctance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that reluctance to ask for help is common in tight-knit communities, where people fear that admitting trouble will harm their reputation.",
+     "form": "reluctance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Researchers on voting find that reluctance to vote can grow when citizens believe that no candidate speaks for them or that the result is already certain.",
+     "form": "reluctance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Banks showed reluctance to lend to small shops during the downturn, demanding collateral from owners who had never missed a payment.",
+     "form": "reluctance",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Voters' reluctance to support a tax increase was clear in the poll, as most respondents said that they liked the new library but opposed paying for it.",
+     "form": "reluctance",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 768,
     "zipf": 3.42,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "reluctari (Latin)",
+     "meaning": "to struggle against"
+    },
+    {
+     "part": "re- (Latin)",
+     "meaning": "against, back"
+    },
+    {
+     "part": "luctari (Latin)",
+     "meaning": "to wrestle, to struggle"
+    }
+   ],
+   "context": {
+    "text": "He signed the contract with obvious ______, pausing twice with the pen above the paper and asking the lawyer to read the final clause again.",
+    "options": [
+     "pride",
+     "gratitude",
+     "impatience",
+     "reluctance"
+    ],
+    "answer": 3,
+    "why": "Pausing and asking for rereading shows unwillingness and hesitation."
    }
   },
   {
@@ -102844,15 +103640,115 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "graceful refinement in style, or pleasing simplicity in design or reasoning",
+     "synonyms": [
+      "grace",
+      "refinement",
+      "polish"
+     ],
+     "antonyms": [
+      "clumsiness",
+      "crudeness"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Visitors to the court of Louis XIV admired the elegance of its fashions, which set standards for clothing and manners across Europe for generations.",
+     "form": "elegance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Athenian architects pursued elegance in the Parthenon, using subtle curves in columns and steps so that the temple would look perfectly straight to the eye.",
+     "form": "elegance",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Mathematicians praise the elegance of Euler's identity, which links five fundamental numbers in one short equation.",
+     "form": "elegance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Physicists often value elegance in a theory, preferring explanations that use few assumptions to describe many phenomena, as Einstein's equation does for mass and energy.",
+     "form": "elegance",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the countess moves with such elegance that the guests stop talking, and even the musicians lose their place in the waltz.",
+     "form": "elegance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the swan's elegance is admired by the villagers, who gather each morning at the pond to watch it glide across the water.",
+     "form": "elegance",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists note that elegance is often tied to class, since refined manners and expensive clothing can mark membership in a particular social circle.",
+     "form": "elegance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Scholars of design find that elegance depends on cultural taste, since a style that seems refined in one society may seem plain or showy in another.",
+     "form": "elegance",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Critics praised the elegance of the new bridge, whose slim arch spans the river without a single visible support in the water.",
+     "form": "elegance",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Fashion reviewers admired the elegance of the designer's new line, noting how clean cuts and soft fabrics gave each garment understated beauty.",
+     "form": "elegance",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 769,
     "zipf": 3.42,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "elegantia (Latin)",
+     "meaning": "refinement, taste"
+    },
+    {
+     "part": "elegans (Latin)",
+     "meaning": "tasteful, choice"
+    },
+    {
+     "part": "eligere (Latin)",
+     "meaning": "to pick out, to choose"
+    }
+   ],
+   "context": {
+    "text": "The pianist played with such ______ that the audience forgot the difficulty of the piece and heard only smooth, graceful phrases.",
+    "options": [
+     "elegance",
+     "volume",
+     "hesitation",
+     "speed"
+    ],
+    "answer": 0,
+    "why": "Smooth, graceful phrases show refined beauty of style."
    }
   },
   {
@@ -102865,15 +103761,111 @@
    "pos": [
     "noun"
    ],
-   "senses": [],
-   "examples": [],
+   "senses": [
+    {
+     "pos": "noun",
+     "def": "the state of being alone, often by choice",
+     "synonyms": [
+      "seclusion",
+      "isolation",
+      "aloneness"
+     ],
+     "antonyms": [
+      "company",
+      "companionship"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "text": "Henry David Thoreau sought solitude at Walden Pond in 1845, living in a small cabin where he could read, write, and observe nature.",
+     "form": "solitude",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Early Christian hermits in the Egyptian desert sought solitude, hoping that silence and fasting would bring them closer to God.",
+     "form": "solitude",
+     "sense": 0,
+     "field": "History"
+    },
+    {
+     "text": "Ethologists observe that adult tigers generally live in solitude, although females remain with their dependent cubs until the young become independent.",
+     "form": "solitude",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "Astronomers who work at remote mountain observatories often value solitude, since the dark sky and quiet nights allow long, uninterrupted observation.",
+     "form": "solitude",
+     "sense": 0,
+     "field": "Science"
+    },
+    {
+     "text": "In the novel, the lighthouse keeper cherishes solitude until a storm brings a stranger to his door, and he realizes how long he has gone without conversation.",
+     "form": "solitude",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "In the story, the princess seeks solitude in the high tower, where she can read in peace and avoid the endless demands of the court.",
+     "form": "solitude",
+     "sense": 0,
+     "field": "Literature"
+    },
+    {
+     "text": "Sociologists distinguish between solitude and loneliness, noting that people can enjoy being alone by choice while still feeling connected to friends and family.",
+     "form": "solitude",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Psychologists find that short periods of solitude can improve creativity, since quiet time gives the mind space to wander and connect ideas.",
+     "form": "solitude",
+     "sense": 0,
+     "field": "Social science"
+    },
+    {
+     "text": "Urban planners note that modern apartments rarely offer true solitude, as thin walls and crowded courtyards leave residents constantly aware of neighbors.",
+     "form": "solitude",
+     "sense": 0,
+     "field": "Current affairs"
+    },
+    {
+     "text": "Retreat centers advertise solitude to stressed professionals, offering silent weekends in forest cabins with no internet, television, or group activities.",
+     "form": "solitude",
+     "sense": 0,
+     "field": "Current affairs"
+    }
+   ],
    "difficulty": 3,
-   "status": "planned",
+   "status": "reviewed",
    "meta": {
     "overallRank": 770,
     "zipf": 3.42,
     "satSignal": null,
     "nawl": false
+   },
+   "roots": [
+    {
+     "part": "solitudo (Latin)",
+     "meaning": "loneliness, a lonely place"
+    },
+    {
+     "part": "solus (Latin)",
+     "meaning": "alone"
+    }
+   ],
+   "context": {
+    "text": "After a week of crowded meetings, he drove to the quiet lake cabin, craving the ______ that he could never find in the busy office.",
+    "options": [
+     "applause",
+     "traffic",
+     "solitude",
+     "gossip"
+    ],
+    "answer": 2,
+    "why": "Craving quiet away from crowds shows a wish to be alone."
    }
   },
   {
