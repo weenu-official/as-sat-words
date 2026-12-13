@@ -176,8 +176,8 @@ test("650-word program: the trial shows 65 units with Challenge locked; a paid a
   await signIn(page, "program650@example.com");
   const over = () => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   await page.click('.tabbar button[data-tab="progress"]');
-  await expect(page.locator(".ulab").first()).toHaveText("Essential · Units 1–35");
-  await expect(page.locator(".ulab").nth(1)).toHaveText("Challenge · Units 36–65");
+  await expect(page.locator(".ulab").first()).toHaveText(/Essential\s*Units 1–35/);
+  await expect(page.locator(".ulab").nth(1)).toHaveText(/Challenge\s*Units 36–65/);
   await expect(page.locator(".units .unit")).toHaveCount(65);
   await expect(page.locator('[aria-label="Unit 36, locked"]')).toBeVisible();
   await expect(page.getByText("650 words learned", { exact: false }).first()).toBeVisible();
@@ -194,7 +194,9 @@ test("650-word program: the trial shows 65 units with Challenge locked; a paid a
   await expect(page.locator("#go")).toBeVisible();
   await expect(page.getByText(/90-day plan · Day 10 · /)).toBeVisible();
   await page.click('.tabbar button[data-tab="progress"]');
-  await expect(page.locator(".promise")).toContainText("Day 10 of 90");
+  await expect(page.locator(".plan .pday")).toHaveText(/Day\s*10\s*\/\s*90/);
+  await expect(page.locator(".plan .road img.a")).toBeVisible();          // mascot A walks the 90-day road
+  await expect(page.locator(".plan .pmsg")).toHaveText("Next stop: Day 30.");
   await expect(page.locator('[aria-label="Unit 36, locked"]')).toHaveCount(0);
   await page.click('.tabbar button[data-tab="settings"]');
   await page.click('[data-tab-go="parent"]');

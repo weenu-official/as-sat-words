@@ -218,7 +218,41 @@ body.nosample .morebtn{display:none}
 .trackseg button{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:10px 12px;text-align:left;cursor:pointer;color:var(--ink);font-family:var(--sans)}
 .trackseg button b{display:block;font-size:16px}.trackseg button span{font-size:12px;color:var(--muted)}
 .trackseg button[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
-.ulab{grid-column:1/-1;margin:6px 0 -2px;font-size:13px;font-weight:600;color:var(--muted)}
+.ulab{grid-column:1/-1;margin:8px 0 -2px;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--ink)}
+.ulab::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--ink)}
+.ulab.ch::before{background:var(--gold);transform:rotate(45deg)}
+.ulab small{font-weight:500;color:var(--muted)}
+/* 90-day road: mascot A walks the plan; stops at Day 30, 60 and 90 */
+.plan{margin-top:14px;padding:16px 16px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--rule);overflow:hidden}
+.plan .ptop{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.plan .ptop b{font-size:15px}
+.plan .pday{font:700 13px var(--sans);color:var(--muted)}.plan .pday em{font:700 22px var(--serif);font-style:normal;color:var(--ink)}
+.road{position:relative;height:56px;margin:6px 6px 0}
+.road .rail{position:absolute;left:0;right:0;bottom:12px;height:6px;border-radius:3px;background:repeating-linear-gradient(90deg,var(--l0) 0 10px,transparent 10px 16px)}
+.road .fill{position:absolute;left:0;bottom:12px;height:6px;border-radius:3px;background:var(--ink);width:var(--p);animation:roadgrow .9s cubic-bezier(.2,.8,.2,1) both}
+.road .stop{position:absolute;bottom:7px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--surface);border:2px solid var(--l1);display:grid;place-items:center}
+.road .stop.on{border-color:var(--ink);background:var(--gold)}
+.road .stop span{position:absolute;top:18px;font-size:10px;font-weight:700;color:var(--muted);white-space:nowrap}
+.road .a{position:absolute;bottom:18px;left:var(--p);width:34px;height:34px;margin-left:-17px;animation:awalk .9s cubic-bezier(.2,.8,.2,1) both,abob 2.4s ease-in-out 1s infinite}
+.plan .pmsg{margin:16px 0 0;font-weight:600;font-size:14px}
+.plan .pstats{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.plan .pstats span{font-size:12px;color:var(--muted);background:var(--bg);border-radius:999px;padding:4px 10px}
+.plan .pstats b{color:var(--ink)}
+.plan.cheer{border-color:var(--gold);box-shadow:0 0 0 3px rgba(242,182,48,.18)}
+.plan.cheer .a{width:44px;height:44px;margin-left:-22px;animation:awalk .9s cubic-bezier(.2,.8,.2,1) both,ajump .7s ease-out .9s 2}
+.plan.cheer .road::after{content:"";position:absolute;left:var(--p);bottom:40px;width:4px;height:4px;border-radius:50%;box-shadow:-14px -6px var(--gold),12px -10px var(--gold),-6px -18px var(--ink),16px 2px var(--ink),0 -24px var(--gold);animation:spark 1s ease-out .9s both}
+@keyframes roadgrow{from{width:0}}
+@keyframes awalk{from{left:0}}
+@keyframes abob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes ajump{0%,100%{transform:translateY(0) rotate(0)}40%{transform:translateY(-12px) rotate(-6deg)}}
+@keyframes spark{0%{opacity:0;transform:scale(.3)}40%{opacity:1}100%{opacity:0;transform:scale(1.4)}}
+/* one-time card when Essential 350 is done and Challenge starts */
+.levelup{margin-top:14px;padding:16px;border-radius:14px;background:var(--ink);color:#FBF5EA;display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;animation:fade .4s ease-out both}
+.levelup img{width:64px;height:64px;animation:ajump .7s ease-out .3s 2}
+.levelup b{display:block;font-size:16px;color:var(--gold)}
+.levelup p{margin:2px 0 10px;font-size:14px;opacity:.9}
+.levelup button{background:var(--gold);color:#1B2556;border:0;border-radius:10px;font:700 14px var(--sans);padding:8px 14px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.road .fill,.road .a,.plan.cheer .a,.plan.cheer .road::after,.levelup,.levelup img{animation:none}}
 .units{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:8px;margin-top:12px}
 .unit{aspect-ratio:1;border-radius:10px;border:1px solid var(--rule);background:var(--surface);color:var(--muted);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-family:var(--sans);padding:0}
 .unit b{font-size:15px;color:var(--ink)}.unit .stars{font-size:10px;line-height:1;color:var(--ink)}
@@ -877,7 +911,7 @@ function planHTML(){const rows=OPTS.map(m=>({m,w:perDay(m),f:finishFor(perDay(m)
     <span class="pd"><b>${r.f.d} days</b>${fmtDay(r.f.day).replace(/, \d{4}$/,"")}</span></button>`).join("")}</div>`}
 function unitMapHTML(){
   const track=state.settings.track,us=unitsOf(),cur=currentUnit();
-  return `<div class="units">${us.map((u,n)=>(n===0?`<p class="ulab">Essential · Units 1–${ESSENTIAL_UNITS}</p>`:n===ESSENTIAL_UNITS?`<p class="ulab">Challenge · Units ${ESSENTIAL_UNITS+1}–${us.length}</p>`:"")+(()=>{const st=unitState(track,n);const locked=!paid()&&n*UNIT>=FREE_WORDS;const ready=!locked&&st.ready&&!st.cleared;const cls=locked?"lock":st.cleared?"done":ready?"ready":(n===cur?"cur":(st.learned?"part":""));
+  return `<div class="units">${us.map((u,n)=>(n===0?`<p class="ulab">Essential <small>Units 1–${ESSENTIAL_UNITS}</small></p>`:n===ESSENTIAL_UNITS?`<p class="ulab ch">Challenge <small>Units ${ESSENTIAL_UNITS+1}–${us.length}</small></p>`:"")+(()=>{const st=unitState(track,n);const locked=!paid()&&n*UNIT>=FREE_WORDS;const ready=!locked&&st.ready&&!st.cleared;const cls=locked?"lock":st.cleared?"done":ready?"ready":(n===cur?"cur":(st.learned?"part":""));
     if(locked)return `<button class="unit lock" data-unit="${n}" aria-label="Unit ${n+1}, locked"><b>${n+1}</b><span class="stars">${LOCK}</span></button>`;
     return `<button class="unit ${cls}" data-unit="${n}" aria-label="Unit ${n+1}${st.cleared?", "+st.stars+" stars":ready?", ready for the unit test":""}"><b>${n+1}</b><span class="stars">${ready?"TEST":st.cleared?"★".repeat(st.stars)+`<span>${"★".repeat(3-st.stars)}</span>`:(st.learned?st.learned+"/"+u.length:"")}</span></button>`})()).join("")}</div>`}
 const LOCK='<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
@@ -1021,6 +1055,7 @@ function renderToday(){
     </section>
     ${(()=>{const ms=todayMilestone();return ms?`<p class="milestone"><span aria-hidden="true">✓</span> ${ms}</p>`:""})()}
     ${!paid()&&trialDone()?unlockCard("You finished the free trial","You learned all 30 trial words. Keep going with the full 650-word program; your progress carries over."):""}
+    ${levelUpHTML()}
     ${testReadyHTML()}
     <section class="overall" aria-label="Overall progress">
       <div class="row"><h2 style="margin:0">Overall progress</h2><span class="small muted">${c.learned} of ${c.T} words</span></div>
@@ -1029,6 +1064,7 @@ function renderToday(){
     </section>
     ${missed.length?`<h2 style="margin-bottom:6px">Often missed</h2><div class="chips missed">${missed.map(i=>`<span class="wchip">${esc(DATA[i].w)}</span>`).join("")}</div>`:""}`;
   const go=document.getElementById("go");if(go)go.onclick=()=>startSession();
+  const lv=document.getElementById("lvlGo");if(lv)lv.onclick=()=>{planMark("levelup");render()};
   const more=document.getElementById("more");if(more)more.onclick=()=>startSession(5);
 }
 function wireUnits(){
@@ -1038,11 +1074,33 @@ function wireUnits(){
 }
 function planLine(){const p=plan90();if(!p)return "";const f=finishFor(state.settings.daily),left=counts(TRACKS.basic.idx).unseen;
   return `<p class="sub">${p.over?"90-day plan finished · access until "+dstr(ENT.expires_at):`90-day plan · Day ${p.day} · ${left?"on pace to finish "+fmtDay(f.day).replace(/, \d{4}$/,""):"every word met"}`}</p>`}
+const PLAN_STOPS=[30,60,90];
+function planSeen(k){try{return localStorage.getItem(LS+":plan:"+k)==="1"}catch(e){return true}}   // per-device "already cheered" flag only
+function planMark(k){try{localStorage.setItem(LS+":plan:"+k,"1")}catch(e){}}
+function planMsg(p,c,ess){ // a short, plain line for each stretch of the road
+  if(p.over)return c.unseen?"The 90 days are up, and the road stays open. Keep going.":"Plan complete. Every word met. Now make them stick.";
+  if(p.day>=90)return "Day 90. You made it to the end of the road.";
+  if(ess&&p.day<90)return c.unseen?"Essential 350 done. Challenge mode: on.":"Every word met before Day 90. Nicely done.";
+  if(p.day>=60)return p.day===60?"Day 60! Two thirds done. Keep the rhythm.":"Final stretch. Next stop: Day 90.";
+  if(p.day>=30)return p.day===30?"Day 30! A third of the road behind you.":"Next stop: Day 60.";
+  if(p.day<=3)return "Day "+p.day+" of the road. Ten words a day is all it takes.";
+  return "Next stop: Day 30.";
+}
 function plan90HTML(){const p=plan90();if(!p)return "";const c=counts(),f=finishFor(state.settings.daily);
-  if(p.over)return `<div class="promise"><div class="row"><b>90-day plan</b><span class="small">Finished</span></div><p class="small muted" style="margin:0">The 90-day plan ended on ${fmtDay(p.end)}. Access continues until ${dstr(ENT.expires_at)}, so keep reviewing.</p></div>`;
-  return `<div class="promise"><div class="row"><b>90-day plan</b><span class="small">Day ${p.day} of ${PLAN_DAYS}</span></div>
-    <div class="gbar"><i style="width:${Math.min(100,p.day/PLAN_DAYS*100)}%;background:var(--ink)"></i></div>
-    <p class="small muted" style="margin:0">${p.studied} study day${p.studied===1?"":"s"} so far · ${c.learned} of ${c.T} words learned · ${c.unseen?"all words met by "+fmtDay(f.day):"every word met"}. The plan ends ${fmtDay(p.end)}.</p></div>`}
+  const ess=counts(TRACKS.basic.idx.slice(0,ESSENTIAL_UNITS*UNIT)).unseen===0;
+  const pct=Math.min(100,(p.over?PLAN_DAYS:p.day)/PLAN_DAYS*100);
+  const hit=PLAN_STOPS.filter(d=>p.day>=d).pop(),cheer=hit&&!planSeen(hit);if(cheer)planMark(hit);
+  return `<div class="plan${cheer?" cheer":""}" aria-label="90-day plan, day ${Math.min(p.day,PLAN_DAYS)} of ${PLAN_DAYS}">
+    <div class="ptop"><b>90-day plan</b><span class="pday">${p.over?"Finished":`Day <em>${p.day}</em> / ${PLAN_DAYS}`}</span></div>
+    <div class="road" style="--p:${pct}%" aria-hidden="true"><i class="rail"></i><i class="fill"></i>
+      ${[0,...PLAN_STOPS].map(d=>`<i class="stop ${p.day>=d||p.over?"on":""}" style="left:${d/PLAN_DAYS*100}%"><span>${d?"Day "+d:"Start"}</span></i>`).join("")}
+      <img class="a" src="${IMG("cheer")}" alt=""></div>
+    <p class="pmsg">${planMsg(p,c,ess)}</p>
+    <div class="pstats"><span><b>${p.studied}</b> study day${p.studied===1?"":"s"}</span><span><b>${c.learned}</b> / ${c.T} words</span>${c.unseen?`<span>finish <b>${fmtDay(f.day).replace(/, \d{4}$/,"")}</b></span>`:""}<span>plan ends ${fmtDay(p.end).replace(/, \d{4}$/,"")}</span></div></div>`}
+function levelUpHTML(){ // once, when Essential 350 has been met and Challenge has not started yet
+  if(!paid()||planSeen("levelup"))return "";const e=counts(TRACKS.basic.idx.slice(0,ESSENTIAL_UNITS*UNIT)),ch=counts(TRACKS.basic.idx.slice(ESSENTIAL_UNITS*UNIT));
+  if(e.unseen||ch.unseen<ch.T)return "";
+  return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>Essential 350: done.</b><p>Challenge 300 starts with your next words. Same 15 minutes, harder words.</p><button id="lvlGo">Let's go</button></div></div>`}
 function renderSettings(){
   app.innerHTML=`<h1>Settings</h1>
     <h2 style="margin-bottom:4px">Daily study</h2>
