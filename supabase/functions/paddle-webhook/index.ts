@@ -1,17 +1,18 @@
 // Paddle Billing webhook -> grants access in public.entitlements.
 // Deploy: supabase functions deploy paddle-webhook --no-verify-jwt
-// Secrets: PADDLE_WEBHOOK_SECRET, PADDLE_PRICE_PROGRAM, PADDLE_PRICE_EXTENSION
+// Secrets: PADDLE_WEBHOOK_SECRET, PADDLE_PRICE_PROGRAM, PADDLE_PRICE_ADVANCED, PADDLE_PRICE_BUNDLE, PADDLE_PRICE_EXTENSION
+// The access rules (how long, what opens, what a refund takes back) live in ../_shared/access.mjs and are unit-tested.
 import { createClient } from "npm:@supabase/supabase-js@2";
+import { grant, refund, kindOf } from "../_shared/access.mjs";
 
 const SECRET = Deno.env.get("PADDLE_WEBHOOK_SECRET") ?? "";
-const PRICE_PROGRAM = Deno.env.get("PADDLE_PRICE_PROGRAM") ?? "";
-const PRICE_EXTENSION = Deno.env.get("PADDLE_PRICE_EXTENSION") ?? "";
-// Program = 1 year of access (owner 2026-11-28; was 90 days). The 30-day review pass is no longer sold in the app,
-// but its price stays handled here until the advanced course replaces it (stage B).
-const PROGRAM_DAYS = 365, EXTENSION_DAYS = 30;
+const PRICES = {
+  program: Deno.env.get("PADDLE_PRICE_PROGRAM") ?? "",
+  advanced: Deno.env.get("PADDLE_PRICE_ADVANCED") ?? "",
+  bundle: Deno.env.get("PADDLE_PRICE_BUNDLE") ?? "",
+  extension: Deno.env.get("PADDLE_PRICE_EXTENSION") ?? "",   // old 30-day review pass: no longer sold, still refundable
+};
 const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
-const DAY = 86_400_000;
-const addDays = (d: Date, n: number) => new Date(d.getTime() + n * DAY).toISOString();
 
 async function verify(raw: string, header: string): Promise<boolean> {
   // Paddle-Signature: ts=1700000000;h1=<hex HMAC-SHA256 of "ts:rawBody">
@@ -41,18 +42,12 @@ Deno.serve(async (req) => {
     if (seen) return new Response("duplicate", { status: 200 });
 
     const priceIds: string[] = (tx.items ?? []).map((i: any) => i.price?.id);
-    const kind = priceIds.includes(PRICE_PROGRAM) ? "program" : priceIds.includes(PRICE_EXTENSION) ? "extension" : null;
+    const kind = kindOf(priceIds, PRICES);
     if (!kind) return new Response("unknown price", { status: 200 });
 
     const { data: ent } = await admin.from("entitlements").select("*").eq("user_id", userId).maybeSingle();
     const now = new Date();
-    const active = !!ent?.expires_at && new Date(ent.expires_at) > now;
-    const base = active ? new Date(ent!.expires_at) : now;
-    const row = kind === "program"
-      ? { user_id: userId, program_start: active && ent?.program_start ? ent.program_start : now.toISOString(),
-          expires_at: addDays(base, PROGRAM_DAYS), guarantee_status: active ? ent?.guarantee_status ?? null : null, updated_at: now.toISOString() }
-      : { user_id: userId, program_start: ent?.program_start ?? null,
-          expires_at: addDays(base, EXTENSION_DAYS), guarantee_status: ent?.guarantee_status ?? null, updated_at: now.toISOString() };
+    const row = { user_id: userId, ...grant(ent, kind, now.getTime()), updated_at: now.toISOString() };
 
     const { error } = await admin.from("entitlements").upsert(row);
     if (error) return new Response("db error", { status: 500 }); // Paddle retries on non-2xx
@@ -66,10 +61,8 @@ Deno.serve(async (req) => {
     const { data: pay } = await admin.from("payments").select("*").eq("transaction_id", ev.data.transaction_id).maybeSingle();
     if (pay && pay.status !== "refunded") {
       const { data: ent } = await admin.from("entitlements").select("*").eq("user_id", pay.user_id).maybeSingle();
-      if (ent?.expires_at) {
-        const cut = pay.kind === "program" ? PROGRAM_DAYS : EXTENSION_DAYS;
-        const newEnd = new Date(Math.max(Date.now(), new Date(ent.expires_at).getTime() - cut * DAY)).toISOString();
-        await admin.from("entitlements").update({ expires_at: newEnd, updated_at: new Date().toISOString() }).eq("user_id", pay.user_id);
+      if (ent) {
+        await admin.from("entitlements").update({ ...refund(ent, pay.kind, Date.now()), updated_at: new Date().toISOString() }).eq("user_id", pay.user_id);
       }
       await admin.from("payments").update({ status: "refunded" }).eq("transaction_id", pay.transaction_id);
     }

@@ -58,7 +58,7 @@ export function studyMs(events, fromDay, toDay) {
   for (let k = 0; k < evs.length; k++) { const gap = k ? evs[k].at - evs[k - 1].at : 0; ms += (k && evs[k].day === evs[k - 1].day && gap <= 120000) ? gap : 20000; }
   return ms;
 }
-const LEARNED_MARKS = [50, 100, 175, 250, 350, 500, 650], STREAK_MARKS = [3, 7, 14, 30];
+const LEARNED_MARKS = [50, 100, 175, 250, 350, 500, 650, 800, 950, 1100], STREAK_MARKS = [3, 7, 14, 30];
 
 export function stats({ C, units, rows, tz, day, kind }) {
   const events = rows.map(fromRow);

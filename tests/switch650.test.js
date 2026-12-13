@@ -46,9 +46,11 @@ test("S3 no 44-day promise or review pass is left in the app, landing page or le
   assert.ok(!fs.existsSync(path.join(ROOT, "supabase/functions/guarantee")), "guarantee function removed from the repo");
 });
 
-test("S4 the program grants 1 year in the app (demo) and in the Paddle webhook", () => {
+test("S4 the program grants 1 year in the app (demo) and in the Paddle webhook rules", () => {
   assert.match(APP, /PROGRAM_DAYS=365, PLAN_DAYS=90/);
-  assert.match(read("supabase/functions/paddle-webhook/index.ts"), /const PROGRAM_DAYS = 365, EXTENSION_DAYS = 30;/);
+  assert.match(APP, /\{program:365,advanced:365,bundle:730\}/, "demo purchases use the same days as _shared/access.mjs");
+  assert.match(read("supabase/functions/_shared/access.mjs"), /DAYS = \{ program: 365, advanced: 365, bundle: 730, extension: 30 \}/);
+  assert.match(read("supabase/functions/paddle-webhook/index.ts"), /from "\.\.\/_shared\/access\.mjs"/);
 });
 
 test("S5 the Korean price label is readable (no double-encoded text)", () => {

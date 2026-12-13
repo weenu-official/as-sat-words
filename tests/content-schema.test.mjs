@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { validate, checkWord, FIELDS } from "../content/validate.mjs";
-import { buildData, toFile } from "../scripts/build-content.mjs";
+import { buildData, toFile, outputs } from "../scripts/build-content.mjs";
 const require = createRequire(import.meta.url);
 const words = JSON.parse(readFileSync(new URL("../content/words.json", import.meta.url), "utf8")).words;
 const UNITS = require("../public/app/units.js");
@@ -26,17 +26,22 @@ test("W3 every frozen word id is in the content (ids never change)", () => {
   assert.deepEqual(FROZEN.filter(id => !ids.has(id)), []);
 });
 
-test("W4 public/app/words.js is exactly what the build script makes from content/words.json", () => {
-  assert.equal(readFileSync(new URL("../public/app/words.js", import.meta.url), "utf8"), toFile(buildData(words, UNITS)));
+test("W4 public/app/words.js and words-adv.js are exactly what the build script makes from content/words.json", () => {
+  for (const o of outputs(words, UNITS, 65))
+    assert.equal(readFileSync(new URL("../" + o.file, import.meta.url), "utf8"), toFile(o.data, o.name), o.file);
 });
 
 test("W5 only reviewed words in published units reach the app", () => {
   const data = buildData(words, UNITS);
   assert.equal(data.length, UNITS.flat().length);
+  const [prog, adv] = outputs(words, UNITS, 65);
+  assert.equal(prog.data.length, 650, "words.js: the 1-year program");
+  assert.equal(adv.data.length, 450, "words-adv.js: Advanced 450 only");
+  assert.ok(adv.data.every(o => o.u > 65) && prog.data.every(o => o.u <= 65), "no level leaks into the other file");
   const draft = { ...words.find(w => w.set === "challenge"), status: "planned" };
   assert.equal(buildData([draft], [[draft.id]]).length, 0, "planned words never ship");
-  const reviewed = words.find(w => w.set === "extra" && w.status === "reviewed");
-  if (reviewed) assert.equal(buildData([reviewed], UNITS).length, 0, "reviewed words in unpublished units (Advanced 450) do not ship yet");
+  const reviewed = { ...words.find(w => w.set === "extra"), id: "notinanyunit", word: "notinanyunit" };
+  assert.equal(buildData([reviewed], UNITS).length, 0, "reviewed words outside the published units do not ship");
 });
 
 // a well-formed new word, for the rule tests below

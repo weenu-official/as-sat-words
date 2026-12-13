@@ -25,25 +25,31 @@ test("C3 the frozen units are the first 35 units (append-only)", () => {
   assert.equal(UNITS.slice(0, 35).flat().length, 350);
 });
 
-// 650-word switch (owner 2026-11-28): Essential 350 (units 1-35) + Challenge 300 (units 36-65); Advanced 450 is not published yet
+// Essential 350 (units 1-35) + Challenge 300 (units 36-65) = the 1-year program; Advanced 450 (units 66-110) = add-on / bundle
 const WORDS = require("../content/words.json").words;
 const setOf = new Map(WORDS.map(w => [w.id, w]));
-test("C6 the program is 65 units: units 1-35 are Essential, units 36-65 are Challenge, in content order", () => {
-  assert.equal(UNITS.length, 65);
-  assert.equal(UNITS.flat().length, 650);
+const { loadProgram, loadAdvanced } = require("./helpers/content.js");
+test("C6 110 units: 1-35 Essential, 36-65 Challenge, 66-110 Advanced, in content order; the program is the first 65", () => {
+  assert.equal(UNITS.length, 110);
+  assert.equal(UNITS.flat().length, 1100);
+  assert.equal(globalThis.AS_PROGRAM_UNITS, 65);
   UNITS.forEach((u, n) => { assert.equal(u.length, 10, "unit " + (n + 1)); u.forEach(id => {
     const w = setOf.get(id); assert.ok(w, id);
-    assert.equal(w.set, n < 35 ? "basic" : "challenge", id + " level"); assert.equal(w.unit, n + 1, id + " unit"); }); });
-  const ch = WORDS.filter(w => w.set === "challenge").sort((a, b) => a.order - b.order).map(w => w.id);
-  assert.deepEqual(UNITS.slice(35).flat(), ch);
+    assert.equal(w.set, n < 35 ? "basic" : n < 65 ? "challenge" : "extra", id + " level"); assert.equal(w.unit, n + 1, id + " unit"); }); });
+  for (const [set, from, to] of [["challenge", 35, 65], ["extra", 65, 110]]) {
+    const ids = WORDS.filter(w => w.set === set).sort((a, b) => a.order - b.order).map(w => w.id);
+    assert.deepEqual(UNITS.slice(from, to).flat(), ids, set);
+  }
 });
-test("C7 the app data has all 650 program words, all reviewed, and no Advanced word", () => {
-  assert.equal(DATA.length, 650);
+test("C7 words.js has the 650 program words and words-adv.js the 450 Advanced words, all reviewed, ten examples each", () => {
+  const P = loadProgram(), A = loadAdvanced();
+  assert.equal(P.length, 650); assert.equal(A.length, 450);
+  assert.deepEqual(P.filter(o => setOf.get(o.w).set === "extra").map(o => o.w), [], "no Advanced word in words.js");
+  assert.ok(A.every(o => setOf.get(o.w).set === "extra"), "only Advanced words in words-adv.js");
   assert.ok(DATA.every(o => setOf.get(o.w).status === "reviewed"));
-  assert.deepEqual(DATA.filter(o => setOf.get(o.w).set === "extra").map(o => o.w), []);
   assert.ok(DATA.every(o => o.x.length === 10), "ten examples per word");
 });
-test("C8 every program word has a Words in Context question the app can use (4 options, one blank, answer in range)", () => {
+test("C8 every word has a Words in Context question the app can use (4 options, one blank, answer in range)", () => {
   const bad = DATA.filter(o => { const c = o.cx; return !c || c.options.length !== 4 || !(c.answer >= 0 && c.answer < 4)
     || c.text.split("______").length !== 2 || new Set(c.options).size !== 4; }).map(o => o.w);
   assert.deepEqual(bad, []);

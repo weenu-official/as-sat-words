@@ -11,6 +11,12 @@ import webpush from "npm:web-push@3.6.7";
 
 const C = (globalThis as any).ASCore;
 const UNITS: string[][] = (globalThis as any).AS_UNITS;
+const PROGRAM_UNITS: number = (globalThis as any).AS_PROGRAM_UNITS;
+// a report counts the words this family can study: the 650-word program, or all 1,100 once Advanced 450 was bought
+async function unitsFor(uid: string) {
+  const { data } = await admin.from("entitlements").select("advanced_start").eq("user_id", uid).maybeSingle();
+  return data?.advanced_start ? UNITS : UNITS.slice(0, PROGRAM_UNITS);
+}
 const URL_ = Deno.env.get("SUPABASE_URL")!;
 const admin = createClient(URL_, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 const anon = Deno.env.get("SUPABASE_ANON_KEY")!;
@@ -42,7 +48,7 @@ async function sendOne(p: any, kind: string, day: string, period: string, logKin
     const to = recipient(p, u?.user?.email || "");
     if (!to) throw new Error("no address");
     const lang = langOf(p), reportKind = kind === "daily" ? "daily" : "weekly";
-    const st = stats({ C, units: UNITS, rows: await events(p.user_id), tz: p.timezone || "UTC", day, kind: reportKind });
+    const st = stats({ C, units: await unitsFor(p.user_id), rows: await events(p.user_id), tz: p.timezone || "UTC", day, kind: reportKind });
     const unsub = (k: string) => `${SITE}/unsubscribe?t=${p.unsub_token}&k=${k}`;
     const mail = render({ st, lang, name: p.student_name || "", seed: Number(day.replace(/\D/g, "")) % 7,
       links: { app: `${SITE}/app/?src=email_${reportKind}`, unsub: { weekly: unsub("weekly"), daily: unsub("daily"), all: unsub("all") } } });

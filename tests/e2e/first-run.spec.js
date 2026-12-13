@@ -178,8 +178,9 @@ test("650-word program: the trial shows 65 units with Challenge locked; a paid a
   await page.click('.tabbar button[data-tab="progress"]');
   await expect(page.locator(".ulab").first()).toHaveText(/Essential\s*Units 1–35/);
   await expect(page.locator(".ulab").nth(1)).toHaveText(/Challenge\s*Units 36–65/);
-  await expect(page.locator(".units .unit")).toHaveCount(65);
+  await expect(page.locator(".units .unit")).toHaveCount(110);                // 65 program units + 45 Advanced, shown locked
   await expect(page.locator('[aria-label="Unit 36, locked"]')).toBeVisible();
+  await expect(page.locator('[aria-label="Unit 66, Advanced 450, locked"]')).toBeVisible();
   await expect(page.getByText("650 words learned", { exact: false }).first()).toBeVisible();
   expect(await over()).toBeLessThanOrEqual(0);
   // every Challenge word has a Words in Context passage, with its answer first (the app shuffles the choices)
@@ -194,16 +195,70 @@ test("650-word program: the trial shows 65 units with Challenge locked; a paid a
   await expect(page.locator("#go")).toBeVisible();
   await expect(page.getByText(/90-day plan · Day 10 · /)).toBeVisible();
   await page.click('.tabbar button[data-tab="progress"]');
-  await expect(page.locator(".plan .pday")).toHaveText(/Day\s*10\s*\/\s*90/);
-  await expect(page.locator(".plan .road img.a")).toBeVisible();          // mascot A walks the 90-day road
-  await expect(page.locator(".plan .pmsg")).toHaveText("Next stop: Day 30.");
+  await expect(page.locator(".proad .pday")).toHaveText(/Day\s*10\s*\/\s*90/);
+  await expect(page.locator(".proad .road img.a")).toBeVisible();          // mascot A walks the 90-day road
+  await expect(page.locator(".proad .pmsg")).toHaveText("Next stop: Day 30.");
   await expect(page.locator('[aria-label="Unit 36, locked"]')).toHaveCount(0);
   await page.click('.tabbar button[data-tab="settings"]');
   await page.click('[data-tab-go="parent"]');
   await page.fill("#pin", "1357"); await page.click("#pinGo");
-  await expect(page.getByText(/1 year of access: 35\d days left/)).toBeVisible();
-  await expect(page.locator("[data-buy]")).toHaveCount(0);
+  await expect(page.getByText(/650 words: 35\d days left/)).toBeVisible();
+  await expect(page.locator("[data-buy]")).toHaveCount(1);
+  await expect(page.locator('[data-buy="advanced"]')).toContainText("Add Advanced 450 · +1 year");
   const body = await page.evaluate(() => document.body.innerText);
   expect(body).not.toMatch(/promise|review pass/i);
+  expect(await over()).toBeLessThanOrEqual(0);
+});
+
+test("Advanced 450: trial sees program + bundle; a program owner sees Advanced locked; an Advanced owner gets 1,100 words and the 60-day road", async ({ page }) => {
+  await signIn(page, "advanced450@example.com");
+  const over = () => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  const seed = ent => page.evaluate(e => { const db = __fake.load(), d = 864e5, t = n => new Date(Date.now() + n * d).toISOString();
+    db.entitlements = [{ user_id: USER.id, program_start: t(e.start), expires_at: t(e.end), advanced_start: e.adv == null ? null : t(e.adv) }];
+    db.survey_responses = [{ user_id: USER.id, answer: "skip" }]; __fake.save(db); }, ent);
+  const parent = async () => { await page.click('.tabbar button[data-tab="settings"]'); await page.click('[data-tab-go="parent"]');
+    if (await page.locator("#pin").count()) { await page.fill("#pin", "2468"); await page.click("#pinGo"); } };
+
+  // free trial: the parent can buy the program or the 2-year bundle, nothing else
+  await parent();
+  await expect(page.locator('[data-buy="program"]')).toBeVisible();
+  await expect(page.locator('[data-buy="bundle"]')).toContainText("All 1,100 words, 2 years");
+  await expect(page.locator("[data-buy]")).toHaveCount(2);
+
+  // program owner: Advanced units are locked; tapping one explains the add-on
+  await seed({ start: -20, end: 345, adv: null });
+  await page.reload(); await expect(page.locator("#go")).toBeVisible();
+  await page.click('.tabbar button[data-tab="progress"]');
+  await page.click('[aria-label="Unit 70, Advanced 450, locked"]');
+  await expect(page.locator(".sheet")).toContainText("Add Advanced 450");
+  await expect(page.locator(".sheet")).toContainText("one more year of access to all 1,100 words");
+  expect(await page.evaluate(() => typeof window.AS_DATA_ADV)).toBe("undefined");   // Advanced words are not downloaded
+
+  // Advanced owner (add-on bought today on top of the program): the device loads words-adv.js once and opens everything
+  await seed({ start: -20, end: 345 + 365, adv: 0 });
+  await page.reload();
+  await expect(page.locator("#go")).toBeVisible();
+  await expect.poll(() => page.evaluate(() => (window.AS_DATA_ADV || []).length)).toBe(450);
+  await expect(page.locator(".levelup.adv")).toContainText("Advanced 450: unlocked.");
+  await page.click("#lvlGo");
+  await expect(page.locator(".levelup.adv")).toHaveCount(0);
+  await expect(page.getByText("of 1,100 words")).toBeVisible();
+  await page.click('.tabbar button[data-tab="progress"]');
+  await expect(page.locator(".ulab.adv")).toHaveText(/Advanced\s*Units 66–110/);
+  await expect(page.locator(".unit.advl")).toHaveCount(0);
+  await expect(page.locator(".units .unit")).toHaveCount(110);
+  await expect(page.locator(".proad .ptop b")).toHaveText("90-day plan");            // the 650 come first
+  // the first Advanced word studied starts the 60-day Advanced road
+  await page.evaluate(() => { ENG.see(DATA[ADV_IDX[0]].w); render(); });
+  await expect(page.locator(".proad.adv .ptop b")).toHaveText("Advanced · 60-day plan");
+  await expect(page.locator(".proad.adv .pday")).toHaveText(/Day\s*1\s*\/\s*60/);
+  await expect(page.locator(".proad.adv .stop span").nth(1)).toHaveText("Day 20");
+  // an Advanced word has a Words in Context question built from its own passage
+  const q = await page.evaluate(() => satQ(ADV_IDX[5]));
+  expect(q.length).toBeGreaterThanOrEqual(1); expect(q[q.length - 1].o).toHaveLength(4);
+  await parent();
+  await expect(page.getByText(/All 1,100 words active/)).toBeVisible();
+  await expect(page.getByText(/Program \+ Advanced 450: \d+ days left/)).toBeVisible();
+  await expect(page.locator("[data-buy]")).toHaveCount(0);
   expect(await over()).toBeLessThanOrEqual(0);
 });

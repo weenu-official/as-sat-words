@@ -221,12 +221,16 @@ body.nosample .morebtn{display:none}
 .ulab{grid-column:1/-1;margin:8px 0 -2px;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--ink)}
 .ulab::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--ink)}
 .ulab.ch::before{background:var(--gold);transform:rotate(45deg)}
+.ulab.adv::before{background:var(--l3);border-radius:50%;box-shadow:0 0 0 3px var(--l1)}
+.unit.advl{border-color:var(--l1)}.unit.advl b{color:var(--l3)}
+.proad.adv .fill{background:linear-gradient(90deg,var(--ink),var(--l3))}.proad.adv .stop.on{border-color:var(--l3)}
+.levelup.adv{background:linear-gradient(135deg,var(--ink),#4F5B95)}
 .ulab small{font-weight:500;color:var(--muted)}
 /* 90-day road: mascot A walks the plan; stops at Day 30, 60 and 90 */
-.plan{margin-top:14px;padding:16px 16px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--rule);overflow:hidden}
-.plan .ptop{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.plan .ptop b{font-size:15px}
-.plan .pday{font:700 13px var(--sans);color:var(--muted)}.plan .pday em{font:700 22px var(--serif);font-style:normal;color:var(--ink)}
+.proad{margin-top:14px;padding:16px 16px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--rule);overflow:hidden}
+.proad .ptop{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.proad .ptop b{font-size:15px}
+.proad .pday{font:700 13px var(--sans);color:var(--muted)}.plan .pday em{font:700 22px var(--serif);font-style:normal;color:var(--ink)}
 .road{position:relative;height:56px;margin:6px 6px 0}
 .road .rail{position:absolute;left:0;right:0;bottom:12px;height:6px;border-radius:3px;background:repeating-linear-gradient(90deg,var(--l0) 0 10px,transparent 10px 16px)}
 .road .fill{position:absolute;left:0;bottom:12px;height:6px;border-radius:3px;background:var(--ink);width:var(--p);animation:roadgrow .9s cubic-bezier(.2,.8,.2,1) both}
@@ -234,13 +238,13 @@ body.nosample .morebtn{display:none}
 .road .stop.on{border-color:var(--ink);background:var(--gold)}
 .road .stop span{position:absolute;top:18px;font-size:10px;font-weight:700;color:var(--muted);white-space:nowrap}
 .road .a{position:absolute;bottom:18px;left:var(--p);width:34px;height:34px;margin-left:-17px;animation:awalk .9s cubic-bezier(.2,.8,.2,1) both,abob 2.4s ease-in-out 1s infinite}
-.plan .pmsg{margin:16px 0 0;font-weight:600;font-size:14px}
-.plan .pstats{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
-.plan .pstats span{font-size:12px;color:var(--muted);background:var(--bg);border-radius:999px;padding:4px 10px}
-.plan .pstats b{color:var(--ink)}
-.plan.cheer{border-color:var(--gold);box-shadow:0 0 0 3px rgba(242,182,48,.18)}
-.plan.cheer .a{width:44px;height:44px;margin-left:-22px;animation:awalk .9s cubic-bezier(.2,.8,.2,1) both,ajump .7s ease-out .9s 2}
-.plan.cheer .road::after{content:"";position:absolute;left:var(--p);bottom:40px;width:4px;height:4px;border-radius:50%;box-shadow:-14px -6px var(--gold),12px -10px var(--gold),-6px -18px var(--ink),16px 2px var(--ink),0 -24px var(--gold);animation:spark 1s ease-out .9s both}
+.proad .pmsg{margin:16px 0 0;font-weight:600;font-size:14px}
+.proad .pstats{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.proad .pstats span{font-size:12px;color:var(--muted);background:var(--bg);border-radius:999px;padding:4px 10px}
+.proad .pstats b{color:var(--ink)}
+.proad.cheer{border-color:var(--gold);box-shadow:0 0 0 3px rgba(242,182,48,.18)}
+.proad.cheer .a{width:44px;height:44px;margin-left:-22px;animation:awalk .9s cubic-bezier(.2,.8,.2,1) both,ajump .7s ease-out .9s 2}
+.proad.cheer .road::after{content:"";position:absolute;left:var(--p);bottom:40px;width:4px;height:4px;border-radius:50%;box-shadow:-14px -6px var(--gold),12px -10px var(--gold),-6px -18px var(--ink),16px 2px var(--ink),0 -24px var(--gold);animation:spark 1s ease-out .9s both}
 @keyframes roadgrow{from{width:0}}
 @keyframes awalk{from{left:0}}
 @keyframes abob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
@@ -252,7 +256,7 @@ body.nosample .morebtn{display:none}
 .levelup b{display:block;font-size:16px;color:var(--gold)}
 .levelup p{margin:2px 0 10px;font-size:14px;opacity:.9}
 .levelup button{background:var(--gold);color:#1B2556;border:0;border-radius:10px;font:700 14px var(--sans);padding:8px 14px;cursor:pointer}
-@media (prefers-reduced-motion:reduce){.road .fill,.road .a,.plan.cheer .a,.plan.cheer .road::after,.levelup,.levelup img{animation:none}}
+@media (prefers-reduced-motion:reduce){.road .fill,.road .a,.proad.cheer .a,.plan.cheer .road::after,.levelup,.levelup img{animation:none}}
 .units{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:8px;margin-top:12px}
 .unit{aspect-ratio:1;border-radius:10px;border:1px solid var(--rule);background:var(--surface);color:var(--muted);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-family:var(--sans);padding:0}
 .unit b{font-size:15px;color:var(--ink)}.unit .stars{font-size:10px;line-height:1;color:var(--ink)}
@@ -352,6 +356,7 @@ body.nosample .morebtn{display:none}
 <script src="/app/satq.js"></script>
 <script src="/app/units.js"></script>
 <script src="/app/words.js"></script>
+<script>try{if(localStorage.getItem("as-sat-words-v1:adv")==="1")document.write('<script src="/app/words-adv.js"><\/script>')}catch(e){}</script>
 <script src="/app/core.js"></script>
 <script src="/app/metrics.js"></script>
 <script src="/app/push.js"></script>
@@ -372,7 +377,7 @@ body.nosample .morebtn{display:none}
 </div></nav>
 
 <script>
-const DATA=window.AS_DATA||[];   // word content: content/words.json -> scripts/build-content.mjs -> /app/words.js
+const DATA=(window.AS_DATA||[]).concat(window.AS_DATA_ADV||[]);   // content/words.json -> scripts/build-content.mjs -> /app/words.js (+ words-adv.js for Advanced owners)
 const LS="as-sat-words-v1";
 const INT=[0,1,2,4,7,15,30,60];
 const MASTER=5, UNIT=10;
@@ -389,7 +394,13 @@ function fmtDay(n){return new Date(n*86400000).toLocaleDateString("en-US",{timeZ
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
 /* ---------- tracks ---------- */
-const TRACKS={basic:{name:"650 words",sub:"Essential 350 + Challenge 300",idx:(window.AS_UNITS||[]).flat().map(w=>DATA.findIndex(o=>o.w===w))}};
+const PROGRAM_UNITS=window.AS_PROGRAM_UNITS||65, ADV_PLAN_DAYS=60;   // units 1-65 = 1-year program; 66-110 = Advanced 450
+const UIDX=us=>us.flat().map(w=>DATA.findIndex(o=>o.w===w));
+const PROG_IDX=UIDX((window.AS_UNITS||[]).slice(0,PROGRAM_UNITS)), ADV_IDX=UIDX((window.AS_UNITS||[]).slice(PROGRAM_UNITS));
+const HAS_ADV=ADV_IDX.length>0&&ADV_IDX.every(i=>i>=0);   // words-adv.js loaded on this device
+function advOpen(){return HAS_ADV&&adv()}
+const TRACKS={basic:{get name(){return advOpen()?"1,100 words":"650 words"},get sub(){return "Essential 350 + Challenge 300"+(advOpen()?" + Advanced 450":"")},
+  get idx(){return advOpen()?PROG_IDX.concat(ADV_IDX):PROG_IDX}}};
 const TRACK_OF=i=>"basic";
 
 /* ---------- progress: event log (core.js) ---------- */
@@ -492,8 +503,13 @@ window.addEventListener("online",()=>{pushEvents();refreshFromServer()});
 async function loadEnt(){
   if(DEMO){try{ENT=JSON.parse(localStorage.getItem(LS+":demo-ent"))}catch(e){ENT=null}return}
   try{const {data}=await sb.from("entitlements").select("*").eq("user_id",USER.id).maybeSingle();ENT=data||null}catch(e){}
+  ensureAdvData();
 }
 function paid(){return !!(ENT&&ENT.expires_at&&new Date(ENT.expires_at)>new Date())}
+function adv(){return paid()&&!!ENT.advanced_start}   // Advanced 450 owned and access active
+// The Advanced words (words-adv.js) load at start only where this device knows the account owns Advanced:
+// the first time it learns that, it remembers it and reloads once.
+function ensureAdvData(){if(!adv()||HAS_ADV)return;try{localStorage.setItem(LS+":adv","1");if(sessionStorage.getItem(LS+":advReload"))return;sessionStorage.setItem(LS+":advReload","1")}catch(e){return}location.reload()}
 function daysLeft(){return ENT&&ENT.expires_at?Math.max(0,Math.ceil((new Date(ENT.expires_at)-new Date())/864e5)):0}
 const dstr=iso=>new Date(iso).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"});
 function plan90(){ // 90-day study plan from the purchase day. Display only (rules 6 and 7): it never changes progress or access.
@@ -520,11 +536,13 @@ function loadPaddle(){
 function priceLabel(kind){const ko=(navigator.language||"").toLowerCase().startsWith("ko");const P=CFG.displayPrices||{};
   return (ko?(P.ko||{}):(P.en||{}))[kind]||""}
 async function buy(kind){
-  if(DEMO){const now=new Date();let e=ENT||{};
-    {const base=paid()?new Date(e.expires_at):now;e={program_start:e.program_start&&paid()?e.program_start:now.toISOString(),expires_at:new Date(base.getTime()+PROGRAM_DAYS*864e5).toISOString()}}
-    ENT=e;localStorage.setItem(LS+":demo-ent",JSON.stringify(ENT));render();return}
+  if(DEMO){const now=Date.now(),e=ENT||{},act=paid(),base=act?Date.parse(e.expires_at):now,D={program:365,advanced:365,bundle:730}[kind]||PROGRAM_DAYS;   // same rules as _shared/access.mjs
+    ENT={program_start:act&&e.program_start?e.program_start:new Date(now).toISOString(),expires_at:new Date(base+D*864e5).toISOString(),
+      advanced_start:(act&&e.advanced_start)||(kind!=="program"?new Date(now).toISOString():null)};
+    localStorage.setItem(LS+":demo-ent",JSON.stringify(ENT));ensureAdvData();render();return}
   const ok=await loadPaddle();if(!ok){alert("Checkout couldn't open. Please try again in a moment.");return}
-  Paddle.Checkout.open({items:[{priceId:kind==="program"?CFG.priceProgram:CFG.priceExtension,quantity:1}],
+  const priceId={program:CFG.priceProgram,advanced:CFG.priceAdvanced,bundle:CFG.priceBundle}[kind];if(!priceId){alert("This option isn't available yet.");return}
+  Paddle.Checkout.open({items:[{priceId,quantity:1}],
     customer:{email:USER.email},customData:{user_id:USER.id,kind},...(PROMO?{discountCode:PROMO}:{}),
     settings:{displayMode:"overlay",theme:"light",locale:(navigator.language||"en").toLowerCase().startsWith("ko")?"ko":"en"}});
 }
@@ -607,7 +625,7 @@ function signedOut(){mt("setUser",null);TOKEN=null;USER=null;ENG=null;PROFILE=nu
 
 /* ---------- derived: everything below is computed from the event log ---------- */
 const WIX={};DATA.forEach((o,i)=>{WIX[o.w]=i});
-const ALLW=(window.AS_UNITS||[]).flat();                       // frozen word order (content/word-ids.json)
+function allW(){return TRACKS.basic.idx.map(i=>DATA[i].w)}     // the words this account can study, frozen order (units.js)
 const LEVEL={new:0,learning:1,review:3,mastered:5};
 const BYPOS={};DATA.forEach((o,i)=>{const p=o.s[0].p;(BYPOS[p]=BYPOS[p]||[]).push(i)});
 // rec(i): undefined for a word never touched; otherwise its computed record
@@ -654,7 +672,7 @@ const headCls=w=>w.length>12?" xl":w.length>9?" l":"";
 function acc7(){let a=0,c=0;const t=dayNum();for(let k=0;k<7;k++){const L=ENG.dayStats(dayKey(t-k));a+=L.answers;c+=L.correct}return a?Math.round(c/a*100):null}
 
 /* ---------- units: fixed membership (units.js), completion from the words' real states (rule 6) ---------- */
-function unitsOf(){return (window.AS_UNITS||[]).map(ws=>ws.map(w=>WIX[w]))}
+function unitsOf(){return (window.AS_UNITS||[]).slice(0,advOpen()?undefined:PROGRAM_UNITS).map(ws=>ws.map(w=>WIX[w]))}
 function unitKey(track,n){return track+":"+n}
 function unitState(track,n){const words=unitsOf()[n]||[];const u=ENG.unitStatus(n),stars=ENG.unitStars(n);
   return{words,learned:u.done,started:u.started,stars,cleared:stars>0,ready:u.ready,complete:u.complete}}
@@ -859,8 +877,9 @@ document.addEventListener("keydown",e=>{
 });
 
 /* ---------- goals, ranks, badges ---------- */
-const RANKS=[[0,"Starter"],[25,"Explorer"],[75,"Reader"],[150,"Scholar"],[250,"Wordsmith"],[350,"Essential Master"],[500,"Challenger"],[650,"Word Master"]];
-function rankOf(n){let k=0;RANKS.forEach((r,i)=>{if(n>=r[0])k=i});return k}
+const RANKS=[[0,"Starter"],[25,"Explorer"],[75,"Reader"],[150,"Scholar"],[250,"Wordsmith"],[350,"Essential Master"],[500,"Challenger"],[650,"Word Master"],[800,"Advanced Climber"],[950,"Lexicon Pro"],[1100,"SAT Word Legend"]];
+function ranks(){return RANKS.filter(r=>r[0]<=TRACKS.basic.idx.length)}   // Advanced ranks show once Advanced is open
+function rankOf(n){let k=0;ranks().forEach((r,i)=>{if(n>=r[0])k=i});return k}
 function finishFor(daily,track=state.settings.track){
   const left=counts(TRACKS[track].idx).unseen,t=dayNum();if(!left)return{d:0,day:t};
   const todayLeft=track===state.settings.track?Math.min(left,Math.max(0,daily-tl().n)):0;
@@ -875,31 +894,35 @@ const BADGES=[
   {id:"w100",g:"100",n:"100 words",d:"Learn 100 words",ok:x=>x.started>=100},
   {id:"half",g:"175",n:"175 words",d:"Learn 175 words",ok:x=>x.started>=175},
   {id:"all",g:"350",n:"Essential 350",d:"Learn 350 words",ok:x=>x.started>=350},
-  {id:"all650",g:"650",n:"All 650",d:"Learn every word",ok:x=>x.started>=650},
+  {id:"all650",g:"650",n:"All 650",d:"Learn all 650 program words",ok:x=>x.started>=650},
+  {id:"w800",g:"800",n:"800 words",d:"Learn 800 words",ok:x=>x.started>=800,adv:true},
+  {id:"all1100",g:"1100",n:"All 1,100",d:"Learn all 1,100 words",ok:x=>x.started>=1100,adv:true},
   {id:"u10",g:"U10",n:"10 units cleared",d:"Clear 10 units",ok:x=>x.cleared>=10},
   {id:"stars105",g:"★105",n:"105 stars",d:"Earn 105 unit stars",ok:x=>x.stars>=105},
-  {id:"stars195",g:"★195",n:"Every star",d:"Earn all 195 unit stars",ok:x=>x.stars>=195},
+  {id:"stars195",g:"★195",n:"Program stars",d:"Earn all 195 program stars",ok:x=>x.stars>=195},
+  {id:"stars330",g:"★330",n:"Every star",d:"Earn all 330 unit stars",ok:x=>x.stars>=330,adv:true},
   {id:"m100",g:"M100",n:"100 mastered",d:"Master 100 words",ok:x=>x.mastered>=100},
   {id:"perfect",g:"★",n:"Perfect run",d:"10+ words, all right on the first try",ok:x=>x.perfect>0}
 ];
 function badgeCtx(){const c=counts();return{started:c.learned,mastered:c.m,best:bestStreak(),perfect:ENG.perfectRuns(),stars:starsTotal(),cleared:unitsOf().filter((u,n)=>ENG.unitStars(n)>0).length}}
-function earned(){const x=badgeCtx();return BADGES.filter(b=>b.ok(x)).map(b=>b.id)}
-function badgesHTML(){const e=new Set(earned());return `<div class="badges">${BADGES.map(b=>`<div class="badge ${e.has(b.id)?"on":""}"><i aria-hidden="true">${b.g}</i><b>${b.n}</b>${e.has(b.id)?"Earned":b.d}</div>`).join("")}</div>`}
+function badgeList(){return BADGES.filter(b=>!b.adv||advOpen())}
+function earned(){const x=badgeCtx();return badgeList().filter(b=>b.ok(x)).map(b=>b.id)}
+function badgesHTML(){const e=new Set(earned());return `<div class="badges">${badgeList().map(b=>`<div class="badge ${e.has(b.id)?"on":""}"><i aria-hidden="true">${b.g}</i><b>${b.n}</b>${e.has(b.id)?"Earned":b.d}</div>`).join("")}</div>`}
 function journeyHTML(){
   const track=state.settings.track,tr=TRACKS[track],c=counts(tr.idx),T=c.T,started=c.learned;
   const pct=started/T*100,mp=c.m/T*100,f=finishFor(state.settings.daily);
-  const marks=[100,200,350,500,650];
-  const allS=started,rk=rankOf(allS),nx=RANKS[rk+1];
-  const rp=nx?(allS-RANKS[rk][0])/(nx[0]-RANKS[rk][0])*100:100;
+  const marks=T>650?[200,350,650,800,950,1100]:[100,200,350,500,650];
+  const RK=ranks(),allS=started,rk=rankOf(allS),nx=RK[rk+1];
+  const rp=nx?(allS-RK[rk][0])/(nx[0]-RK[rk][0])*100:100;
   return `<section class="journey" aria-label="Progress in ${tr.name}">
-    <div class="jtop"><div class="pct"><b>${pct<10&&pct>0?pct.toFixed(1):Math.floor(pct)}%</b><span>${started} of ${T} words learned</span></div>
-    <div class="dd"><b>${c.unseen?(f.d===0?"D-day":"D-"+f.d):"All met"}</b><span>${c.unseen?"All "+T+" met by "+fmtDay(f.day):"Every word met; keep reviewing"}</span></div></div>
+    <div class="jtop"><div class="pct"><b>${pct<10&&pct>0?pct.toFixed(1):Math.floor(pct)}%</b><span>${started} of ${T.toLocaleString("en-US")} words learned</span></div>
+    <div class="dd"><b>${c.unseen?(f.d===0?"D-day":"D-"+f.d):"All met"}</b><span>${c.unseen?"All "+T.toLocaleString("en-US")+" met by "+fmtDay(f.day):"Every word met; keep reviewing"}</span></div></div>
     <div class="track" role="img" aria-label="${started} learned, ${c.m} mastered">
       <div class="seen" style="width:${pct}%"></div><div class="mast" style="width:${mp}%"></div>
       ${marks.slice(0,-1).map(m=>`<span class="tick" style="left:${m/T*100}%"></span>`).join("")}
       ${marks.map((m,k)=>`<span class="tl ${started>=m?"on":""} ${k===marks.length-1?"end":""}" style="left:${m/T*100}%">${m}</span>`).join("")}
       <span class="you" style="left:${Math.max(1.2,Math.min(98.8,pct))}%" title="You are here"></span></div>
-    <div class="rank"><span class="rk">${RANKS[rk][1]}</span><span class="rkbar"><i style="width:${rp}%"></i></span><span class="small muted">${nx?(nx[0]-allS)+" words to "+nx[1]:"Top rank reached"}</span></div>
+    <div class="rank"><span class="rk">${RK[rk][1]}</span><span class="rkbar"><i style="width:${rp}%"></i></span><span class="small muted">${nx?(nx[0]-allS)+" words to "+nx[1]:"Top rank reached"}</span></div>
   </section>`}
 function weekHTML(){const t=dayNum(),days=logDays();let cells="";
   for(let k=6;k>=0;k--){const d=t-k,on=days.has(d);const wd=new Date(d*86400000).toLocaleDateString("en-US",{timeZone:"UTC",weekday:"narrow"});
@@ -911,17 +934,30 @@ function planHTML(){const rows=OPTS.map(m=>({m,w:perDay(m),f:finishFor(perDay(m)
     <span class="pd"><b>${r.f.d} days</b>${fmtDay(r.f.day).replace(/, \d{4}$/,"")}</span></button>`).join("")}</div>`}
 function unitMapHTML(){
   const track=state.settings.track,us=unitsOf(),cur=currentUnit();
-  return `<div class="units">${us.map((u,n)=>(n===0?`<p class="ulab">Essential <small>Units 1–${ESSENTIAL_UNITS}</small></p>`:n===ESSENTIAL_UNITS?`<p class="ulab ch">Challenge <small>Units ${ESSENTIAL_UNITS+1}–${us.length}</small></p>`:"")+(()=>{const st=unitState(track,n);const locked=!paid()&&n*UNIT>=FREE_WORDS;const ready=!locked&&st.ready&&!st.cleared;const cls=locked?"lock":st.cleared?"done":ready?"ready":(n===cur?"cur":(st.learned?"part":""));
+  return `<div class="units">${us.map((u,n)=>(n===0?`<p class="ulab">Essential <small>Units 1–${ESSENTIAL_UNITS}</small></p>`:n===ESSENTIAL_UNITS?`<p class="ulab ch">Challenge <small>Units ${ESSENTIAL_UNITS+1}–${PROGRAM_UNITS}</small></p>`:n===PROGRAM_UNITS?`<p class="ulab adv">Advanced <small>Units ${PROGRAM_UNITS+1}–${(window.AS_UNITS||[]).length}</small></p>`:"")+(()=>{const st=unitState(track,n);const locked=!paid()&&n*UNIT>=FREE_WORDS;const ready=!locked&&st.ready&&!st.cleared;const cls=locked?"lock":st.cleared?"done":ready?"ready":(n===cur?"cur":(st.learned?"part":""));
     if(locked)return `<button class="unit lock" data-unit="${n}" aria-label="Unit ${n+1}, locked"><b>${n+1}</b><span class="stars">${LOCK}</span></button>`;
-    return `<button class="unit ${cls}" data-unit="${n}" aria-label="Unit ${n+1}${st.cleared?", "+st.stars+" stars":ready?", ready for the unit test":""}"><b>${n+1}</b><span class="stars">${ready?"TEST":st.cleared?"★".repeat(st.stars)+`<span>${"★".repeat(3-st.stars)}</span>`:(st.learned?st.learned+"/"+u.length:"")}</span></button>`})()).join("")}</div>`}
+    return `<button class="unit ${cls}" data-unit="${n}" aria-label="Unit ${n+1}${st.cleared?", "+st.stars+" stars":ready?", ready for the unit test":""}"><b>${n+1}</b><span class="stars">${ready?"TEST":st.cleared?"★".repeat(st.stars)+`<span>${"★".repeat(3-st.stars)}</span>`:(st.learned?st.learned+"/"+u.length:"")}</span></button>`})()).join("")}${advTeaserHTML(us.length)}</div>`}
+function advTeaserHTML(from){ // Advanced units shown locked until Advanced 450 is open on this account
+  const all=(window.AS_UNITS||[]).length;if(advOpen()||from>=all)return "";let h=`<p class="ulab adv">Advanced <small>Units ${from+1}–${all} · 450 harder words</small></p>`;
+  for(let n=from;n<all;n++)h+=`<button class="unit lock advl" data-unit="${n}" aria-label="Unit ${n+1}, Advanced 450, locked"><b>${n+1}</b><span class="stars">${LOCK}</span></button>`;return h}
+function advCard(){ // what a parent can buy to open Advanced, by account state
+  if(paid())return `<div class="paywall"><b>Add Advanced 450</b><p>Units 66 to 110: 450 harder words. Adding it also gives one more year of access to all 1,100 words.</p>
+    <div class="actions"><button class="btn" data-parent-unlock style="flex:1">I'm a parent: add Advanced 450</button></div>
+    <p class="small muted" style="margin:10px 0 0">Advanced 450${priceLabel("advanced")?" · "+priceLabel("advanced"):""} · +1 year for everything.</p></div>`;
+  return `<div class="paywall"><b>All 1,100 words, 2 years</b><p>Advanced 450 comes with the 1,100-word bundle: Essential 350 + Challenge 300 + Advanced 450.</p>
+    <div class="actions"><button class="btn" data-parent-unlock style="flex:1">I'm a parent: see the options</button></div>
+    <p class="small muted" style="margin:10px 0 0">1,100-word bundle${priceLabel("bundle")?" · "+priceLabel("bundle"):""} · 2 years of access.</p></div>`}
 const LOCK='<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
 function unlockCard(title,body){return `<div class="paywall"><b>${title}</b><p>${body}</p>
   <div class="actions"><button class="btn" data-parent-unlock style="flex:1">I'm a parent: unlock all 650</button></div>
-  <p class="small muted" style="margin:10px 0 0">1-year program${priceLabel("program")?" · "+priceLabel("program"):""}. Essential 350 + Challenge 300 with a 90-day study plan.</p></div>`}
+  <p class="small muted" style="margin:10px 0 0">1-year program${priceLabel("program")?" · "+priceLabel("program"):""}. Essential 350 + Challenge 300 with a 90-day study plan. Or all 1,100 words for 2 years${priceLabel("bundle")?" · "+priceLabel("bundle"):""}.</p></div>`}
 function unitSheet(){
-  const track=state.settings.track,n=unitOpen,st=unitState(track,n);
+  const track=state.settings.track,n=unitOpen;
+  if(n>=PROGRAM_UNITS&&!advOpen())return `<div class="sheet" role="dialog" aria-label="Unit ${n+1}"><div class="row"><h2 style="margin:0">Unit ${n+1} · Advanced</h2><button class="btn ghost" id="closeU" style="min-height:36px;padding:6px 12px;font-size:14px">Close</button></div>
+    <p class="small muted" style="margin:6px 0 12px">Units ${PROGRAM_UNITS+1} to ${(window.AS_UNITS||[]).length} are Advanced 450: the hardest words, for after the 650.</p>${advCard()}</div>`;
+  const st=unitState(track,n);
   if(!paid()&&n*UNIT>=FREE_WORDS)return `<div class="sheet" role="dialog" aria-label="Unit ${n+1}"><div class="row"><h2 style="margin:0">Unit ${n+1}</h2><button class="btn ghost" id="closeU" style="min-height:36px;padding:6px 12px;font-size:14px">Close</button></div>
-    <p class="small muted" style="margin:6px 0 12px">Units 4 to ${unitsOf().length} are part of the full program.</p>${unlockCard((ALLW.length-FREE_WORDS)+" more words are waiting","Your free trial covers Units 1 to 3. Ask a parent to unlock the full "+ALLW.length+"-word program.")}</div>`;
+    <p class="small muted" style="margin:6px 0 12px">Units 4 to ${PROGRAM_UNITS} are part of the full program.</p>${unlockCard((PROG_IDX.length-FREE_WORDS)+" more words are waiting","Your free trial covers Units 1 to 3. Ask a parent to unlock the full "+PROG_IDX.length+"-word program.")}</div>`;
   const mode=st.ready?"Unit test":"Test out";
   return `<div class="sheet" role="dialog" aria-label="Unit ${n+1}">
     <div class="row"><h2 style="margin:0">Unit ${n+1}</h2><button class="btn ghost" id="closeU" style="min-height:36px;padding:6px 12px;font-size:14px">Close</button></div>
@@ -1025,8 +1061,8 @@ function todayMilestone(){if(!ENG)return "";const t=dayNum(),today=dayKey(t),st=
   const u=ENG.history().filter(e=>e.kind==="unit_test"&&e.day===today&&e.data&&e.data.stars>0).pop();
   if(u)return `Unit ${(+u.data.unit||0)+1} test passed today.`;
   if(days.has(t)&&[3,7,14,30,50,100].includes(st))return `${st}-day streak.`;
-  const before=ASCore.createEngine({tz:tz(),units:window.AS_UNITS,events:ENG.history().filter(e=>e.day<today)}).counts(ALLW),now=ENG.counts(ALLW);
-  const a=before.review+before.mastered,b=now.review+now.mastered,m=[50,100,175,250,350,500,650].find(x=>a<x&&b>=x);
+  const before=ASCore.createEngine({tz:tz(),units:window.AS_UNITS,events:ENG.history().filter(e=>e.day<today)}).counts(allW()),now=ENG.counts(allW());
+  const a=before.review+before.mastered,b=now.review+now.mastered,m=[50,100,175,250,350,500,650,800,950,1100].find(x=>a<x&&b>=x);
   return m?`${m} words learned.`:""}
 function renderToday(){
   if(FRESH)mt("milestone","home_view",{},true);setTimeout(maybeSurvey,0);
@@ -1040,7 +1076,7 @@ function renderToday(){
   const nCheck=counts().check;
   const c=counts(),pct=c.learned/c.T*100;
   const missed=missedTop(3);
-  const trialLine=!paid()&&!trialDone()?`<p class="sub">Free trial · ${counts(TRACKS.basic.idx.slice(0,FREE_WORDS)).learned} of 30 words learned (Units 1 to 3)</p>`:"";
+  const trialLine=!paid()&&!trialDone()?`<p class="sub">Free trial · ${counts(PROG_IDX.slice(0,FREE_WORDS)).learned} of 30 words learned (Units 1 to 3)</p>`:"";
   const plan=remain===0?"Today's plan is finished.":`${nw} new word${nw===1?"":"s"}${due?` · ${Math.min(due,40)} review${due===1?"":"s"}`:""} · about ${mins} min${nCheck?` · includes ${nCheck} quick check${nCheck===1?"":"s"}`:""}`;
   app.innerHTML=`<div class="hello"><div><h1>${greet}${state.settings.name?", "+esc(state.settings.name):""}</h1>
       <div class="meta">${st?`<span>${FLAME}${st}-day streak</span>`:""}<span>This week ${fmtMin(wk.ms)}</span></div></div></div>
@@ -1058,13 +1094,13 @@ function renderToday(){
     ${levelUpHTML()}
     ${testReadyHTML()}
     <section class="overall" aria-label="Overall progress">
-      <div class="row"><h2 style="margin:0">Overall progress</h2><span class="small muted">${c.learned} of ${c.T} words</span></div>
+      <div class="row"><h2 style="margin:0">Overall progress</h2><span class="small muted">${c.learned} of ${c.T.toLocaleString("en-US")} words</span></div>
       <div class="obar"><span class="big">${pct<10&&pct>0?pct.toFixed(1):Math.floor(pct)}%</span><div class="stack" role="img" aria-label="${c.m} mastered, ${c.rv} learned"><i style="width:${c.m/c.T*100}%;background:var(--l4)"></i><i style="width:${c.rv/c.T*100}%;background:var(--gold)"></i></div></div>
       <div class="legend"><span><em style="background:var(--l4)"></em>Mastered ${c.m}</span><span><em style="background:var(--gold)"></em>Learned ${c.rv}</span></div>
     </section>
     ${missed.length?`<h2 style="margin-bottom:6px">Often missed</h2><div class="chips missed">${missed.map(i=>`<span class="wchip">${esc(DATA[i].w)}</span>`).join("")}</div>`:""}`;
   const go=document.getElementById("go");if(go)go.onclick=()=>startSession();
-  const lv=document.getElementById("lvlGo");if(lv)lv.onclick=()=>{planMark("levelup");render()};
+  const lv=document.getElementById("lvlGo");if(lv)lv.onclick=()=>{planMark(lv.dataset.k||"levelup");render()};
   const more=document.getElementById("more");if(more)more.onclick=()=>startSession(5);
 }
 function wireUnits(){
@@ -1072,9 +1108,11 @@ function wireUnits(){
   const cu2=document.getElementById("closeU");if(cu2)cu2.onclick=()=>{unitOpen=null;render()};
   const bg=document.getElementById("bossGo");if(bg)bg.onclick=()=>startBoss(state.settings.track,unitOpen);
 }
-function planLine(){const p=plan90();if(!p)return "";const f=finishFor(state.settings.daily),left=counts(TRACKS.basic.idx).unseen;
+function planLine(){const R=activeRoad();if(R&&R.adv){const p=R.p,f=finishFor(state.settings.daily),left=counts(ADV_IDX).unseen;
+    return `<p class="sub">${p.notStarted?"Advanced plan · starts with your first Advanced word":p.over?"Advanced plan finished · access until "+dstr(ENT.expires_at):`Advanced plan · Day ${p.day} · ${left?"on pace to finish "+fmtDay(f.day).replace(/, \d{4}$/,""):"all 1,100 words met"}`}</p>`}
+  const p=plan90();if(!p)return "";const f=finishFor(state.settings.daily),left=counts(PROG_IDX).unseen;
   return `<p class="sub">${p.over?"90-day plan finished · access until "+dstr(ENT.expires_at):`90-day plan · Day ${p.day} · ${left?"on pace to finish "+fmtDay(f.day).replace(/, \d{4}$/,""):"every word met"}`}</p>`}
-const PLAN_STOPS=[30,60,90];
+const PLAN_STOPS=[30,60,90], ADV_STOPS=[20,40,60];
 function planSeen(k){try{return localStorage.getItem(LS+":plan:"+k)==="1"}catch(e){return true}}   // per-device "already cheered" flag only
 function planMark(k){try{localStorage.setItem(LS+":plan:"+k,"1")}catch(e){}}
 function planMsg(p,c,ess){ // a short, plain line for each stretch of the road
@@ -1086,25 +1124,52 @@ function planMsg(p,c,ess){ // a short, plain line for each stretch of the road
   if(p.day<=3)return "Day "+p.day+" of the road. Ten words a day is all it takes.";
   return "Next stop: Day 30.";
 }
-function plan90HTML(){const p=plan90();if(!p)return "";const c=counts(),f=finishFor(state.settings.daily);
-  const ess=counts(TRACKS.basic.idx.slice(0,ESSENTIAL_UNITS*UNIT)).unseen===0;
-  const pct=Math.min(100,(p.over?PLAN_DAYS:p.day)/PLAN_DAYS*100);
-  const hit=PLAN_STOPS.filter(d=>p.day>=d).pop(),cheer=hit&&!planSeen(hit);if(cheer)planMark(hit);
-  return `<div class="plan${cheer?" cheer":""}" aria-label="90-day plan, day ${Math.min(p.day,PLAN_DAYS)} of ${PLAN_DAYS}">
-    <div class="ptop"><b>90-day plan</b><span class="pday">${p.over?"Finished":`Day <em>${p.day}</em> / ${PLAN_DAYS}`}</span></div>
+function advPlan(){ // 60-day Advanced road: starts the day the first Advanced word was studied. Display only, like plan90.
+  if(!advOpen()||!ENG)return null;const aw=new Set(ADV_IDX.map(i=>DATA[i].w));let first=null;
+  for(const e of ENG.history())if((e.kind==="seen"||e.kind==="answer"||e.kind==="claim_known")&&e.word&&aw.has(e.word)&&(!first||e.day<first))first=e.day;
+  if(!first)return{day:0,notStarted:true,studied:0,over:false};
+  const s0=ASCore.dayIndex(first),t=dayNum();let studied=0;logDays().forEach(d=>{if(d>=s0&&d<s0+ADV_PLAN_DAYS&&d<=t)studied++});
+  return{day:Math.max(1,t-s0+1),end:s0+ADV_PLAN_DAYS-1,studied,over:t-s0>=ADV_PLAN_DAYS};
+}
+function advMsg(p,c){
+  if(p.notStarted)return "Advanced 450 is open. Day 1 starts with your first Advanced word.";
+  if(!c.unseen&&!p.over)return "All 1,100 words met before Day 60. Legendary.";
+  if(p.over)return c.unseen?"The 60 days are up, and the road stays open. Keep climbing.":"All 1,100 words met. Now make them stick.";
+  if(p.day>=60)return "Day 60. The Advanced road is complete.";
+  if(p.day>=40)return p.day===40?"Day 40! Two thirds of Advanced behind you.":"Final stretch. Next stop: Day 60.";
+  if(p.day>=20)return p.day===20?"Day 20! A third of Advanced done.":"Next stop: Day 40.";
+  if(p.day<=3)return "Advanced road, Day "+p.day+". Harder words, same ten a day.";
+  return "Next stop: Day 20.";
+}
+// which road to show: the Advanced road once the 650 are all met or Advanced has started; otherwise the 90-day road
+function activeRoad(){if(!paid())return null;const a=advPlan();
+  if(a&&(!a.notStarted||counts(PROG_IDX).unseen===0))return{adv:true,p:a};
+  const p=plan90();return p?{adv:false,p}:(a?{adv:true,p:a}:null)}
+function roadHTML(o){ // o: {key, title, days, stops, p, c, f, msg, adv}
+  const {p,c,f}=o,day=p.notStarted?0:p.day,pct=p.notStarted?0:Math.min(100,(p.over?o.days:day)/o.days*100);
+  const hit=o.stops.filter(d=>day>=d).pop(),cheer=hit&&!planSeen(o.key+hit);if(cheer)planMark(o.key+hit);
+  return `<div class="proad${o.adv?" adv":""}${cheer?" cheer":""}" aria-label="${o.title}, day ${Math.min(day,o.days)} of ${o.days}">
+    <div class="ptop"><b>${o.title}</b><span class="pday">${p.over?"Finished":p.notStarted?"Ready":`Day <em>${day}</em> / ${o.days}`}</span></div>
     <div class="road" style="--p:${pct}%" aria-hidden="true"><i class="rail"></i><i class="fill"></i>
-      ${[0,...PLAN_STOPS].map(d=>`<i class="stop ${p.day>=d||p.over?"on":""}" style="left:${d/PLAN_DAYS*100}%"><span>${d?"Day "+d:"Start"}</span></i>`).join("")}
+      ${[0,...o.stops].map(d=>`<i class="stop ${(!p.notStarted&&day>=d)||p.over?"on":""}" style="left:${d/o.days*100}%"><span>${d?"Day "+d:"Start"}</span></i>`).join("")}
       <img class="a" src="${IMG("cheer")}" alt=""></div>
-    <p class="pmsg">${planMsg(p,c,ess)}</p>
-    <div class="pstats"><span><b>${p.studied}</b> study day${p.studied===1?"":"s"}</span><span><b>${c.learned}</b> / ${c.T} words</span>${c.unseen?`<span>finish <b>${fmtDay(f.day).replace(/, \d{4}$/,"")}</b></span>`:""}<span>plan ends ${fmtDay(p.end).replace(/, \d{4}$/,"")}</span></div></div>`}
-function levelUpHTML(){ // once, when Essential 350 has been met and Challenge has not started yet
-  if(!paid()||planSeen("levelup"))return "";const e=counts(TRACKS.basic.idx.slice(0,ESSENTIAL_UNITS*UNIT)),ch=counts(TRACKS.basic.idx.slice(ESSENTIAL_UNITS*UNIT));
+    <p class="pmsg">${o.msg}</p>
+    <div class="pstats"><span><b>${p.studied}</b> study day${p.studied===1?"":"s"}</span><span><b>${c.learned}</b> / ${c.T} words</span>${c.unseen&&!p.notStarted?`<span>finish <b>${fmtDay(f.day).replace(/, \d{4}$/,"")}</b></span>`:""}${p.end!=null?`<span>plan ends ${fmtDay(p.end).replace(/, \d{4}$/,"")}</span>`:""}</div></div>`}
+function plan90HTML(){const R=activeRoad();if(!R)return "";const f=finishFor(state.settings.daily);
+  if(R.adv){const c=counts(ADV_IDX);return roadHTML({key:"adv:",title:"Advanced · 60-day plan",days:ADV_PLAN_DAYS,stops:ADV_STOPS,p:R.p,c,f,msg:advMsg(R.p,c),adv:true})}
+  const c=counts(PROG_IDX),ess=counts(PROG_IDX.slice(0,ESSENTIAL_UNITS*UNIT)).unseen===0;
+  return roadHTML({key:"",title:"90-day plan",days:PLAN_DAYS,stops:PLAN_STOPS,p:R.p,c,f,msg:planMsg(R.p,c,ess),adv:false})}
+function levelUpHTML(){ // one-time cards: Advanced unlocked; Essential 350 done and Challenge starting
+  if(!paid())return "";
+  if(advOpen()&&!planSeen("advup")){const left=counts(PROG_IDX).unseen;
+    return `<div class="levelup adv"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>Advanced 450: unlocked.</b><p>${left?"450 harder words wait right after your 650. Your road just got longer.":"Your next new words are Advanced. Units 66 to 110, one unit a day."}</p><button id="lvlGo" data-k="advup">Let's go</button></div></div>`}
+  if(planSeen("levelup"))return "";const e=counts(PROG_IDX.slice(0,ESSENTIAL_UNITS*UNIT)),ch=counts(PROG_IDX.slice(ESSENTIAL_UNITS*UNIT));
   if(e.unseen||ch.unseen<ch.T)return "";
-  return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>Essential 350: done.</b><p>Challenge 300 starts with your next words. Same 15 minutes, harder words.</p><button id="lvlGo">Let's go</button></div></div>`}
+  return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>Essential 350: done.</b><p>Challenge 300 starts with your next words. Same 15 minutes, harder words.</p><button id="lvlGo" data-k="levelup">Let's go</button></div></div>`}
 function renderSettings(){
   app.innerHTML=`<h1>Settings</h1>
     <h2 style="margin-bottom:4px">Daily study</h2>
-    <p class="small muted" style="margin:0">How many minutes a day? Tap a plan to see when you'll finish all 650 words. 5 minutes always counts as done for the day.</p>
+    <p class="small muted" style="margin:0">How many minutes a day? Tap a plan to see when you'll finish all ${TRACKS.basic.idx.length.toLocaleString("en-US")} words. 5 minutes always counts as done for the day.</p>
     ${planHTML()}
     ${habitHTML()}
     <h2>Time zone</h2>
@@ -1127,14 +1192,14 @@ function wireAccount(){
 }
 function renderWords(){
   const {q,f}=wordsView;const ql=q.trim().toLowerCase();
-  let list=DATA.map((o,i)=>i).sort((a,b)=>DATA[a].w.localeCompare(DATA[b].w)).filter(i=>{
+  let list=TRACKS.basic.idx.slice().sort((a,b)=>DATA[a].w.localeCompare(DATA[b].w)).filter(i=>{
     if(ql&&!DATA[i].w.startsWith(ql)&&!(ql.length>2&&DATA[i].s.some(s=>s.d.toLowerCase().includes(ql))))return false;
-    if(f==="all")return true;if(f==="essential")return DATA[i].u<=ESSENTIAL_UNITS;if(f==="challenge")return DATA[i].u>ESSENTIAL_UNITS;
+    if(f==="all")return true;if(f==="essential")return DATA[i].u<=ESSENTIAL_UNITS;if(f==="challenge")return DATA[i].u>ESSENTIAL_UNITS&&DATA[i].u<=PROGRAM_UNITS;if(f==="advanced")return DATA[i].u>PROGRAM_UNITS;
     if(f==="trouble"){const r=rec(i);return r&&r.w>=2}if(f==="check"){const r=rec(i);return r&&r.check}return status(i)===f});
   const total=list.length;list=list.slice(0,wordsView.limit);
   const chip=(k,l)=>`<button class="chip" data-f="${k}" aria-pressed="${f===k}">${l}</button>`;
   app.innerHTML=`<button class="back" data-tab-go="progress">‹ My progress</button><h1 style="margin-top:4px">All words</h1><input class="search" id="q" type="search" placeholder="Search a word or a definition" value="${esc(q)}" aria-label="Search words">
-    <div class="chips">${chip("all","All")}${chip("essential","Essential")}${chip("challenge","Challenge")}${chip("new","Not started")}${chip("learning","Learning")}${chip("review","Review")}${chip("mastered","Mastered")}${chip("check","Needs a check")}${chip("trouble","Often missed")}</div>
+    <div class="chips">${chip("all","All")}${chip("essential","Essential")}${chip("challenge","Challenge")}${advOpen()?chip("advanced","Advanced"):""}${chip("new","Not started")}${chip("learning","Learning")}${chip("review","Review")}${chip("mastered","Mastered")}${chip("check","Needs a check")}${chip("trouble","Often missed")}</div>
     <p class="small muted" style="margin:6px 0 4px">${total} word${total===1?"":"s"}</p>
     <ul class="list">${list.map(i=>{const o=DATA[i],st=status(i),r=rec(i),open=wordsView.open===i;
       return `<li><button class="item" data-i="${i}" aria-expanded="${open}"><span class="dot ${st==="review"?"learning":st}"></span><span class="wd">${esc(o.w)}</span><span class="pos" style="font-size:15px">${o.s[0].p}.</span><span class="st">${!r?"":(st==="new"?(r.k?"Marked known":"Seen"):st[0].toUpperCase()+st.slice(1))+(r&&r.check?" · check":"")}</span></button>
@@ -1158,7 +1223,7 @@ function progressHTML(ro){
   return `${ro?"<h2>Details</h2>":"<h1>Progress</h1>"}
     <p class="muted" style="margin:0">${lastDay?"Last studied "+new Date(lastDay+"T00:00:00Z").toLocaleDateString("en-US",{timeZone:"UTC",weekday:"long",month:"short",day:"numeric"})+".":"No study sessions yet."}</p>
     <div class="figs four"><div class="fig"><b>${streak()}</b><span>day streak (best ${bestStreak()})</span></div><div class="fig"><b>${started}</b><span>words learned</span></div><div class="fig"><b>${starsTotal()}</b><span>unit stars</span></div><div class="fig"><b>${a7===null?"–":a7+"%"}</b><span>accuracy, 7 days</span></div></div>
-    <h2>All ${ALLW.length} words</h2>${trackBar("basic")}
+    <h2>All ${TRACKS.basic.idx.length.toLocaleString("en-US")} words</h2>${trackBar("basic")}
     <p class="small muted" style="margin-top:10px">${known?known+" word"+(known===1?"":"s")+" waiting for a quick check. ":""}${c.rv} in review, ${c.m} mastered. A word counts as learned once you answer it right on two different days.</p>
     <h2>Badges</h2>${badgesHTML()}
     <h2>Last 4 weeks</h2><div class="heat" aria-label="Daily activity for the last 28 days">${cells}</div>
@@ -1181,7 +1246,7 @@ function renderProgress(){
     <p class="small muted" style="margin:0">Learn 10 words, then take the unit test to earn up to three stars. Already know a unit? Tap it to test out.</p>
     ${unitMapHTML()}
     ${unitOpen!=null?unitSheet():""}
-    <button class="rowlink" data-tab-go="words"><span>All ${ALLW.length} words</span><span aria-hidden="true">›</span></button>
+    <button class="rowlink" data-tab-go="words"><span>All ${TRACKS.basic.idx.length.toLocaleString("en-US")} words</span><span aria-hidden="true">›</span></button>
     ${progressHTML(true)}`;
   wireUnits();
 }
@@ -1198,12 +1263,15 @@ function renderParentGate(){
   document.getElementById("pinGo").onclick=go;inp.addEventListener("keydown",e=>{if(e.key==="Enter")go()});
 }
 function accountHTML(){
-  let status,actions="";
-  if(paid()){status=`<b>Full program active</b><span>1 year of access: ${daysLeft()} days left, until ${dstr(ENT.expires_at)}.</span>`}
-  else if(ENT&&ENT.expires_at){status=`<b>Access ended ${dstr(ENT.expires_at)}</b><span>Progress is saved in this account. Buying the program again reopens all ${ALLW.length} words for 1 year.</span>`;
-    actions=`<button class="btn" data-buy="program">Buy the 1-year program${priceLabel("program")?" · "+priceLabel("program"):""}</button>`}
-  else{status=`<b>Free trial</b><span>Units 1 to 3 (30 words). The full program unlocks all ${ALLW.length} words (Essential 350 + Challenge 300) for 1 year, with a 90-day study plan.</span>`;
-    actions=`<button class="btn" data-buy="program">Unlock the 1-year program${priceLabel("program")?" · "+priceLabel("program"):""}</button>`}
+  let status,actions="";const pl=k=>priceLabel(k)?" · "+priceLabel(k):"";
+  if(adv()){status=`<b>All 1,100 words active</b><span>Program + Advanced 450: ${daysLeft()} days left, until ${dstr(ENT.expires_at)}.</span>`}
+  else if(paid()){status=`<b>Full program active</b><span>650 words: ${daysLeft()} days left, until ${dstr(ENT.expires_at)}.</span>`;
+    actions=`<button class="btn" data-buy="advanced">Add Advanced 450 · +1 year${pl("advanced")}</button>
+      <p class="small muted" style="margin:4px 0 0;flex-basis:100%">Opens Units 66 to 110 (450 harder words) and adds one more year to all 1,100 words: access until ${dstr(new Date(Date.parse(ENT.expires_at)+365*864e5).toISOString())}.</p>`}
+  else if(ENT&&ENT.expires_at){status=`<b>Access ended ${dstr(ENT.expires_at)}</b><span>Progress is saved in this account. Pick up where you left off.</span>`;
+    actions=`<button class="btn" data-buy="program">650 words, 1 year${pl("program")}</button><button class="btn ghost" data-buy="advanced">All 1,100 words, 1 year${pl("advanced")}</button>`}
+  else{status=`<b>Free trial</b><span>Units 1 to 3 (30 words). The program opens all ${PROG_IDX.length} words (Essential 350 + Challenge 300) for 1 year with a 90-day study plan. The bundle adds Advanced 450: all 1,100 words for 2 years.</span>`;
+    actions=`<button class="btn" data-buy="program">Unlock the 1-year program${pl("program")}</button><button class="btn ghost" data-buy="bundle">All 1,100 words, 2 years${pl("bundle")}</button>`}
   return `<section class="acct"><h2 style="margin-top:0">Plan</h2><div class="pstatus on">${status}</div>
     ${actions?`<div class="actions" style="flex-wrap:wrap">${actions}</div>`:""}
     ${PROMO&&!DEMO?`<p class="small" style="margin:10px 0 0">Promo code <b>${esc(PROMO)}</b> will be applied at checkout. <button class="linkbtn" data-promo-clear>Remove</button></p>`:""}
