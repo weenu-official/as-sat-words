@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="google" content="notranslate">
 <title>A's SAT Words</title>
-<meta name="description" content="350 Digital SAT words in 15 minutes a day. Built by a mom for her daughter.">
+<meta name="description" content="650 Digital SAT words in 15 minutes a day: Essential 350 and Challenge 300 in a 90-day plan. Built by a mom for her daughter.">
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#1B2556">
 <link rel="apple-touch-icon" href="/icon-192.png">
@@ -218,6 +218,7 @@ body.nosample .morebtn{display:none}
 .trackseg button{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:10px 12px;text-align:left;cursor:pointer;color:var(--ink);font-family:var(--sans)}
 .trackseg button b{display:block;font-size:16px}.trackseg button span{font-size:12px;color:var(--muted)}
 .trackseg button[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.ulab{grid-column:1/-1;margin:6px 0 -2px;font-size:13px;font-weight:600;color:var(--muted)}
 .units{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:8px;margin-top:12px}
 .unit{aspect-ratio:1;border-radius:10px;border:1px solid var(--rule);background:var(--surface);color:var(--muted);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-family:var(--sans);padding:0}
 .unit b{font-size:15px;color:var(--ink)}.unit .stars{font-size:10px;line-height:1;color:var(--ink)}
@@ -354,7 +355,7 @@ function fmtDay(n){return new Date(n*86400000).toLocaleDateString("en-US",{timeZ
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
 /* ---------- tracks ---------- */
-const TRACKS={basic:{name:"Basic",sub:"350 core words",idx:(window.AS_UNITS||[]).flat().map(w=>DATA.findIndex(o=>o.w===w))}};
+const TRACKS={basic:{name:"650 words",sub:"Essential 350 + Challenge 300",idx:(window.AS_UNITS||[]).flat().map(w=>DATA.findIndex(o=>o.w===w))}};
 const TRACK_OF=i=>"basic";
 
 /* ---------- progress: event log (core.js) ---------- */
@@ -365,7 +366,7 @@ const OPTS=[5,10,15,20,30,45];
 function perDay(m){return Math.max(3,Math.round(m*2/3))}   // 15 min -> 10 new words: one unit a day, 35 days
 const CFG=window.AS_CONFIG||{};
 const DEMO=!CFG.supabaseUrl;          // no backend configured: local demo with simulated purchases
-const FREE_WORDS=30, PROGRAM_DAYS=90, PROMISE_DAYS=44, PROMISE_STUDY_DAYS=35, EXT_DAYS=30;
+const FREE_WORDS=30, PROGRAM_DAYS=365, PLAN_DAYS=90, ESSENTIAL_UNITS=35;   // program = 1 year of access with a 90-day study plan
 const DEVICE_TZ=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone||"UTC"}catch(e){return "UTC"}})();
 let USER=null, ENG=null, PROFILE=null, LOADED=false;
 let sb=null,DB=null,ENT=null,pushing=false,pushTimer=null;
@@ -461,20 +462,11 @@ async function loadEnt(){
 function paid(){return !!(ENT&&ENT.expires_at&&new Date(ENT.expires_at)>new Date())}
 function daysLeft(){return ENT&&ENT.expires_at?Math.max(0,Math.ceil((new Date(ENT.expires_at)-new Date())/864e5)):0}
 const dstr=iso=>new Date(iso).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"});
-function promise(){ // 44-day completion promise: 35 study days of the first 44
-  if(!ENT||!ENT.program_start)return null;
-  const start=new Date(ENT.program_start),end=new Date(start.getTime()+PROMISE_DAYS*864e5);
-  const s0=ASCore.dayIndex(ASCore.localDay(start.getTime(),tz()));
-  let studied=0;logDays().forEach(d=>{if(d>=s0&&d<s0+PROMISE_DAYS)studied++});
-  return{start,end,studied,over:new Date()>=end,status:ENT.guarantee_status||null};
-}
-async function checkGuarantee(){
-  const g=promise();if(!g||!g.over||g.status)return;
-  const eligible=ENG.counts(ALLW).started<ALLW.length&&g.studied>=PROMISE_STUDY_DAYS;
-  if(DEMO){ENT.guarantee_status=eligible?"extended":(ENG.counts(ALLW).started>=ALLW.length?"completed":"not_eligible");
-    if(eligible)ENT.expires_at=new Date(new Date(ENT.expires_at).getTime()+EXT_DAYS*864e5).toISOString();
-    localStorage.setItem(LS+":demo-ent",JSON.stringify(ENT));return}
-  try{await pushEvents();await sb.functions.invoke("guarantee",{body:{}});await loadEnt()}catch(e){}
+function plan90(){ // 90-day study plan from the purchase day. Display only (rules 6 and 7): it never changes progress or access.
+  if(!paid()||!ENT.program_start)return null;
+  const s0=ASCore.dayIndex(ASCore.localDay(new Date(ENT.program_start).getTime(),tz())),t=dayNum();
+  let studied=0;logDays().forEach(d=>{if(d>=s0&&d<s0+PLAN_DAYS&&d<=t)studied++});
+  return{day:Math.max(1,t-s0+1),end:s0+PLAN_DAYS-1,studied,over:t-s0>=PLAN_DAYS};
 }
 /* Paddle checkout */
 const PROMO_KEY=LS+":promo";
@@ -495,8 +487,7 @@ function priceLabel(kind){const ko=(navigator.language||"").toLowerCase().starts
   return (ko?(P.ko||{}):(P.en||{}))[kind]||""}
 async function buy(kind){
   if(DEMO){const now=new Date();let e=ENT||{};
-    if(kind==="program"){const base=paid()?new Date(e.expires_at):now;e={program_start:e.program_start&&paid()?e.program_start:now.toISOString(),expires_at:new Date(base.getTime()+PROGRAM_DAYS*864e5).toISOString(),guarantee_status:paid()?e.guarantee_status:null}}
-    else{const base=paid()?new Date(e.expires_at):now;e=Object.assign({},e,{expires_at:new Date(base.getTime()+EXT_DAYS*864e5).toISOString()})}
+    {const base=paid()?new Date(e.expires_at):now;e={program_start:e.program_start&&paid()?e.program_start:now.toISOString(),expires_at:new Date(base.getTime()+PROGRAM_DAYS*864e5).toISOString()}}
     ENT=e;localStorage.setItem(LS+":demo-ent",JSON.stringify(ENT));render();return}
   const ok=await loadPaddle();if(!ok){alert("Checkout couldn't open. Please try again in a moment.");return}
   Paddle.Checkout.open({items:[{priceId:kind==="program"?CFG.priceProgram:CFG.priceExtension,quantity:1}],
@@ -567,7 +558,7 @@ function boot(u){   // one boot per user, even if both getSession and onAuthStat
     try{const k="as-sat-visits:"+u.id;localStorage.setItem(k,String((+localStorage.getItem(k)||0)+1))}catch(e){}
     await Promise.all([loadProgress(),loadEnt()]);lastRefresh=Date.now();
     FRESH=!ENG.history().some(e=>e.kind==="answer"||e.kind==="migrated");
-    await checkGuarantee();READY=true;render();syncPush().catch(()=>{})})();
+    READY=true;render();syncPush().catch(()=>{})})();
   return booting}
 function signedOut(){mt("setUser",null);TOKEN=null;USER=null;ENG=null;PROFILE=null;LOADED=false;booting=null;bootedFor=null;PARENT=false;S=null;tab="today";READY=true;render()}
 (async()=>{
@@ -677,7 +668,11 @@ function startBoss(track,n){
 }
 function insertLater(item,gap){const at=Math.min(S.q.length,S.pos+1+gap);S.q.splice(at,0,item)}
 const SATBANK=window.SATQ||{};   // loaded from satq.js
-function satQ(i){return SATBANK[DATA[i].w]}
+const CXQ={};
+function cxQuestion(cx){ // content/words.json context question -> the satq.js shape: the first option is the answer
+  if(!cx||!cx.text||!Array.isArray(cx.options)||cx.options.length!==4||!(cx.answer>=0&&cx.answer<4))return null;
+  return{t:cx.text,o:[cx.options[cx.answer],...cx.options.filter((_,k)=>k!==cx.answer)],why:cx.why||""}}
+function satQ(i){const w=DATA[i].w;if(!(w in CXQ)){const q=(SATBANK[w]||[]).slice(),c=cxQuestion(DATA[i].cx);if(c)q.push(c);CXQ[w]=q.length?q:null}return CXQ[w]}
 function hasCloze(i){return DATA[i].x.some(x=>x.c&&x.src==="own")||aiX(i).length>0}
 function pickType(i,boss){
   const r=rec(i),b=r?r.b:0;let pool;
@@ -830,7 +825,7 @@ document.addEventListener("keydown",e=>{
 });
 
 /* ---------- goals, ranks, badges ---------- */
-const RANKS=[[0,"Starter"],[25,"Explorer"],[75,"Reader"],[150,"Scholar"],[250,"Wordsmith"],[350,"Word Master"]];
+const RANKS=[[0,"Starter"],[25,"Explorer"],[75,"Reader"],[150,"Scholar"],[250,"Wordsmith"],[350,"Essential Master"],[500,"Challenger"],[650,"Word Master"]];
 function rankOf(n){let k=0;RANKS.forEach((r,i)=>{if(n>=r[0])k=i});return k}
 function finishFor(daily,track=state.settings.track){
   const left=counts(TRACKS[track].idx).unseen,t=dayNum();if(!left)return{d:0,day:t};
@@ -844,10 +839,12 @@ const BADGES=[
   {id:"s7",g:"7d",n:"7-day streak",d:"Study 7 days in a row",ok:x=>x.best>=7},
   {id:"s30",g:"30d",n:"30-day streak",d:"Study 30 days in a row",ok:x=>x.best>=30},
   {id:"w100",g:"100",n:"100 words",d:"Learn 100 words",ok:x=>x.started>=100},
-  {id:"half",g:"175",n:"Halfway",d:"Learn 175 words",ok:x=>x.started>=175},
-  {id:"all",g:"350",n:"All 350",d:"Learn every word",ok:x=>x.started>=350},
+  {id:"half",g:"175",n:"175 words",d:"Learn 175 words",ok:x=>x.started>=175},
+  {id:"all",g:"350",n:"Essential 350",d:"Learn 350 words",ok:x=>x.started>=350},
+  {id:"all650",g:"650",n:"All 650",d:"Learn every word",ok:x=>x.started>=650},
   {id:"u10",g:"U10",n:"10 units cleared",d:"Clear 10 units",ok:x=>x.cleared>=10},
-  {id:"stars105",g:"★105",n:"Every star",d:"Earn all 105 unit stars",ok:x=>x.stars>=105},
+  {id:"stars105",g:"★105",n:"105 stars",d:"Earn 105 unit stars",ok:x=>x.stars>=105},
+  {id:"stars195",g:"★195",n:"Every star",d:"Earn all 195 unit stars",ok:x=>x.stars>=195},
   {id:"m100",g:"M100",n:"100 mastered",d:"Master 100 words",ok:x=>x.mastered>=100},
   {id:"perfect",g:"★",n:"Perfect run",d:"10+ words, all right on the first try",ok:x=>x.perfect>0}
 ];
@@ -857,12 +854,12 @@ function badgesHTML(){const e=new Set(earned());return `<div class="badges">${BA
 function journeyHTML(){
   const track=state.settings.track,tr=TRACKS[track],c=counts(tr.idx),T=c.T,started=c.learned;
   const pct=started/T*100,mp=c.m/T*100,f=finishFor(state.settings.daily);
-  const marks=track==="basic"?[100,200,300,350]:[150,300,450,600,750];
+  const marks=[100,200,350,500,650];
   const allS=started,rk=rankOf(allS),nx=RANKS[rk+1];
   const rp=nx?(allS-RANKS[rk][0])/(nx[0]-RANKS[rk][0])*100:100;
   return `<section class="journey" aria-label="Progress in ${tr.name}">
     <div class="jtop"><div class="pct"><b>${pct<10&&pct>0?pct.toFixed(1):Math.floor(pct)}%</b><span>${started} of ${T} words learned</span></div>
-    <div class="dd"><b>${c.unseen?(f.d===0?"D-day":"D-"+f.d):"All met"}</b><span>${c.unseen?"All 350 met by "+fmtDay(f.day):"Every word met; keep reviewing"}</span></div></div>
+    <div class="dd"><b>${c.unseen?(f.d===0?"D-day":"D-"+f.d):"All met"}</b><span>${c.unseen?"All "+T+" met by "+fmtDay(f.day):"Every word met; keep reviewing"}</span></div></div>
     <div class="track" role="img" aria-label="${started} learned, ${c.m} mastered">
       <div class="seen" style="width:${pct}%"></div><div class="mast" style="width:${mp}%"></div>
       ${marks.slice(0,-1).map(m=>`<span class="tick" style="left:${m/T*100}%"></span>`).join("")}
@@ -880,17 +877,17 @@ function planHTML(){const rows=OPTS.map(m=>({m,w:perDay(m),f:finishFor(perDay(m)
     <span class="pd"><b>${r.f.d} days</b>${fmtDay(r.f.day).replace(/, \d{4}$/,"")}</span></button>`).join("")}</div>`}
 function unitMapHTML(){
   const track=state.settings.track,us=unitsOf(),cur=currentUnit();
-  return `<div class="units">${us.map((u,n)=>{const st=unitState(track,n);const locked=!paid()&&n*UNIT>=FREE_WORDS;const ready=!locked&&st.ready&&!st.cleared;const cls=locked?"lock":st.cleared?"done":ready?"ready":(n===cur?"cur":(st.learned?"part":""));
+  return `<div class="units">${us.map((u,n)=>(n===0?`<p class="ulab">Essential · Units 1–${ESSENTIAL_UNITS}</p>`:n===ESSENTIAL_UNITS?`<p class="ulab">Challenge · Units ${ESSENTIAL_UNITS+1}–${us.length}</p>`:"")+(()=>{const st=unitState(track,n);const locked=!paid()&&n*UNIT>=FREE_WORDS;const ready=!locked&&st.ready&&!st.cleared;const cls=locked?"lock":st.cleared?"done":ready?"ready":(n===cur?"cur":(st.learned?"part":""));
     if(locked)return `<button class="unit lock" data-unit="${n}" aria-label="Unit ${n+1}, locked"><b>${n+1}</b><span class="stars">${LOCK}</span></button>`;
-    return `<button class="unit ${cls}" data-unit="${n}" aria-label="Unit ${n+1}${st.cleared?", "+st.stars+" stars":ready?", ready for the unit test":""}"><b>${n+1}</b><span class="stars">${ready?"TEST":st.cleared?"★".repeat(st.stars)+`<span>${"★".repeat(3-st.stars)}</span>`:(st.learned?st.learned+"/"+u.length:"")}</span></button>`}).join("")}</div>`}
+    return `<button class="unit ${cls}" data-unit="${n}" aria-label="Unit ${n+1}${st.cleared?", "+st.stars+" stars":ready?", ready for the unit test":""}"><b>${n+1}</b><span class="stars">${ready?"TEST":st.cleared?"★".repeat(st.stars)+`<span>${"★".repeat(3-st.stars)}</span>`:(st.learned?st.learned+"/"+u.length:"")}</span></button>`})()).join("")}</div>`}
 const LOCK='<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
 function unlockCard(title,body){return `<div class="paywall"><b>${title}</b><p>${body}</p>
-  <div class="actions"><button class="btn" data-parent-unlock style="flex:1">I'm a parent: unlock all 350</button></div>
-  <p class="small muted" style="margin:10px 0 0">3-month program${priceLabel("program")?" · "+priceLabel("program"):""}. Includes the ${PROMISE_DAYS}-day completion promise.</p></div>`}
+  <div class="actions"><button class="btn" data-parent-unlock style="flex:1">I'm a parent: unlock all 650</button></div>
+  <p class="small muted" style="margin:10px 0 0">1-year program${priceLabel("program")?" · "+priceLabel("program"):""}. Essential 350 + Challenge 300 with a 90-day study plan.</p></div>`}
 function unitSheet(){
   const track=state.settings.track,n=unitOpen,st=unitState(track,n);
   if(!paid()&&n*UNIT>=FREE_WORDS)return `<div class="sheet" role="dialog" aria-label="Unit ${n+1}"><div class="row"><h2 style="margin:0">Unit ${n+1}</h2><button class="btn ghost" id="closeU" style="min-height:36px;padding:6px 12px;font-size:14px">Close</button></div>
-    <p class="small muted" style="margin:6px 0 12px">Units 4 to 35 are part of the full program.</p>${unlockCard("320 more words are waiting","Your free trial covers Units 1 to 3. Ask a parent to unlock the full 350-word program.")}</div>`;
+    <p class="small muted" style="margin:6px 0 12px">Units 4 to ${unitsOf().length} are part of the full program.</p>${unlockCard((ALLW.length-FREE_WORDS)+" more words are waiting","Your free trial covers Units 1 to 3. Ask a parent to unlock the full "+ALLW.length+"-word program.")}</div>`;
   const mode=st.ready?"Unit test":"Test out";
   return `<div class="sheet" role="dialog" aria-label="Unit ${n+1}">
     <div class="row"><h2 style="margin:0">Unit ${n+1}</h2><button class="btn ghost" id="closeU" style="min-height:36px;padding:6px 12px;font-size:14px">Close</button></div>
@@ -914,7 +911,7 @@ function reminderParts(){ // a 15-minute event starting today at the chosen loca
   const a=new Date(d.getFullYear(),d.getMonth(),d.getDate(),h,m),b=new Date(a.getTime()+15*6e4);
   const f=x=>x.getFullYear()+p(x.getMonth()+1)+p(x.getDate())+"T"+p(x.getHours())+p(x.getMinutes())+"00";
   return{start:f(a),end:f(b),url:location.origin+"/app/",title:"A's SAT Words: 15 minutes"}}
-const REMIND_DAYS=PROMISE_DAYS;   // 44: covers the whole promise window
+const REMIND_DAYS=PLAN_DAYS;   // 90: covers the whole study plan
 function reminderFile(){const r=reminderParts();return "/reminder.ics?t="+HABIT.time.replace(":","")+"&d="+r.start.slice(0,8)}   // built by functions/reminder.ics.js
 function reminderGoogle(){const r=reminderParts();return "https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(r.title)+"&dates="+r.start+"/"+r.end+
   "&recur="+encodeURIComponent("RRULE:FREQ=DAILY;COUNT="+REMIND_DAYS)+"&details="+encodeURIComponent("Today's words are ready. "+r.url)+"&crm=AVAILABLE&trp=false"}
@@ -995,7 +992,7 @@ function todayMilestone(){if(!ENG)return "";const t=dayNum(),today=dayKey(t),st=
   if(u)return `Unit ${(+u.data.unit||0)+1} test passed today.`;
   if(days.has(t)&&[3,7,14,30,50,100].includes(st))return `${st}-day streak.`;
   const before=ASCore.createEngine({tz:tz(),units:window.AS_UNITS,events:ENG.history().filter(e=>e.day<today)}).counts(ALLW),now=ENG.counts(ALLW);
-  const a=before.review+before.mastered,b=now.review+now.mastered,m=[50,100,175,250,350].find(x=>a<x&&b>=x);
+  const a=before.review+before.mastered,b=now.review+now.mastered,m=[50,100,175,250,350,500,650].find(x=>a<x&&b>=x);
   return m?`${m} words learned.`:""}
 function renderToday(){
   if(FRESH)mt("milestone","home_view",{},true);setTimeout(maybeSurvey,0);
@@ -1020,10 +1017,10 @@ function renderToday(){
       <div class="gbar" role="progressbar" aria-label="Minutes studied today" aria-valuemin="0" aria-valuemax="${state.settings.minutes}" aria-valuenow="${Math.round(todayMs/60000)}"><i style="width:${gp}%"></i>${remain&&minAt<100?`<span class="min" style="left:${minAt}%"></span>`:""}</div>
       ${dayDone?"":`<p class="sub" style="margin-top:-6px">5 minutes counts as done.</p>`}
       ${remain===0?(trialDone()?"":`<button class="btn ghost wide" id="more">Learn 5 bonus words</button>`):`<button class="btn start" id="go">${done?"Continue":"Start"}</button>`}
-      ${trialLine}
+      ${trialLine}${planLine()}
     </section>
     ${(()=>{const ms=todayMilestone();return ms?`<p class="milestone"><span aria-hidden="true">✓</span> ${ms}</p>`:""})()}
-    ${!paid()&&trialDone()?unlockCard("You finished the free trial","You learned all 30 trial words. Keep going with the full 350-word program; your progress carries over."):""}
+    ${!paid()&&trialDone()?unlockCard("You finished the free trial","You learned all 30 trial words. Keep going with the full 650-word program; your progress carries over."):""}
     ${testReadyHTML()}
     <section class="overall" aria-label="Overall progress">
       <div class="row"><h2 style="margin:0">Overall progress</h2><span class="small muted">${c.learned} of ${c.T} words</span></div>
@@ -1039,13 +1036,17 @@ function wireUnits(){
   const cu2=document.getElementById("closeU");if(cu2)cu2.onclick=()=>{unitOpen=null;render()};
   const bg=document.getElementById("bossGo");if(bg)bg.onclick=()=>startBoss(state.settings.track,unitOpen);
 }
-function promiseHTML(){const g=promise();return g&&!g.over?`<div class="promise"><div class="row"><b>${PROMISE_DAYS}-day promise</b><span class="small">${g.studied} of ${PROMISE_STUDY_DAYS} study days</span></div>
-    <div class="gbar"><i style="width:${Math.min(100,g.studied/PROMISE_STUDY_DAYS*100)}%;background:var(--ink)"></i></div>
-    <p class="small muted" style="margin:0">Study on ${PROMISE_STUDY_DAYS} of the first ${PROMISE_DAYS} days. If all 350 words aren't finished by ${dstr(g.end.toISOString())}, you get an extra month free.</p></div>`:""}
+function planLine(){const p=plan90();if(!p)return "";const f=finishFor(state.settings.daily),left=counts(TRACKS.basic.idx).unseen;
+  return `<p class="sub">${p.over?"90-day plan finished · access until "+dstr(ENT.expires_at):`90-day plan · Day ${p.day} · ${left?"on pace to finish "+fmtDay(f.day).replace(/, \d{4}$/,""):"every word met"}`}</p>`}
+function plan90HTML(){const p=plan90();if(!p)return "";const c=counts(),f=finishFor(state.settings.daily);
+  if(p.over)return `<div class="promise"><div class="row"><b>90-day plan</b><span class="small">Finished</span></div><p class="small muted" style="margin:0">The 90-day plan ended on ${fmtDay(p.end)}. Access continues until ${dstr(ENT.expires_at)}, so keep reviewing.</p></div>`;
+  return `<div class="promise"><div class="row"><b>90-day plan</b><span class="small">Day ${p.day} of ${PLAN_DAYS}</span></div>
+    <div class="gbar"><i style="width:${Math.min(100,p.day/PLAN_DAYS*100)}%;background:var(--ink)"></i></div>
+    <p class="small muted" style="margin:0">${p.studied} study day${p.studied===1?"":"s"} so far · ${c.learned} of ${c.T} words learned · ${c.unseen?"all words met by "+fmtDay(f.day):"every word met"}. The plan ends ${fmtDay(p.end)}.</p></div>`}
 function renderSettings(){
   app.innerHTML=`<h1>Settings</h1>
     <h2 style="margin-bottom:4px">Daily study</h2>
-    <p class="small muted" style="margin:0">How many minutes a day? Tap a plan to see when you'll finish all 350 words. 5 minutes always counts as done for the day.</p>
+    <p class="small muted" style="margin:0">How many minutes a day? Tap a plan to see when you'll finish all 650 words. 5 minutes always counts as done for the day.</p>
     ${planHTML()}
     ${habitHTML()}
     <h2>Time zone</h2>
@@ -1070,12 +1071,12 @@ function renderWords(){
   const {q,f}=wordsView;const ql=q.trim().toLowerCase();
   let list=DATA.map((o,i)=>i).sort((a,b)=>DATA[a].w.localeCompare(DATA[b].w)).filter(i=>{
     if(ql&&!DATA[i].w.startsWith(ql)&&!(ql.length>2&&DATA[i].s.some(s=>s.d.toLowerCase().includes(ql))))return false;
-    if(f==="all")return true;if(f==="basic")return DATA[i].t===1;if(f==="challenge")return DATA[i].t>1;
+    if(f==="all")return true;if(f==="essential")return DATA[i].u<=ESSENTIAL_UNITS;if(f==="challenge")return DATA[i].u>ESSENTIAL_UNITS;
     if(f==="trouble"){const r=rec(i);return r&&r.w>=2}if(f==="check"){const r=rec(i);return r&&r.check}return status(i)===f});
   const total=list.length;list=list.slice(0,wordsView.limit);
   const chip=(k,l)=>`<button class="chip" data-f="${k}" aria-pressed="${f===k}">${l}</button>`;
   app.innerHTML=`<button class="back" data-tab-go="progress">‹ My progress</button><h1 style="margin-top:4px">All words</h1><input class="search" id="q" type="search" placeholder="Search a word or a definition" value="${esc(q)}" aria-label="Search words">
-    <div class="chips">${chip("all","All")}${chip("new","Not started")}${chip("learning","Learning")}${chip("review","Review")}${chip("mastered","Mastered")}${chip("check","Needs a check")}${chip("trouble","Often missed")}</div>
+    <div class="chips">${chip("all","All")}${chip("essential","Essential")}${chip("challenge","Challenge")}${chip("new","Not started")}${chip("learning","Learning")}${chip("review","Review")}${chip("mastered","Mastered")}${chip("check","Needs a check")}${chip("trouble","Often missed")}</div>
     <p class="small muted" style="margin:6px 0 4px">${total} word${total===1?"":"s"}</p>
     <ul class="list">${list.map(i=>{const o=DATA[i],st=status(i),r=rec(i),open=wordsView.open===i;
       return `<li><button class="item" data-i="${i}" aria-expanded="${open}"><span class="dot ${st==="review"?"learning":st}"></span><span class="wd">${esc(o.w)}</span><span class="pos" style="font-size:15px">${o.s[0].p}.</span><span class="st">${!r?"":(st==="new"?(r.k?"Marked known":"Seen"):st[0].toUpperCase()+st.slice(1))+(r&&r.check?" · check":"")}</span></button>
@@ -1099,7 +1100,7 @@ function progressHTML(ro){
   return `${ro?"<h2>Details</h2>":"<h1>Progress</h1>"}
     <p class="muted" style="margin:0">${lastDay?"Last studied "+new Date(lastDay+"T00:00:00Z").toLocaleDateString("en-US",{timeZone:"UTC",weekday:"long",month:"short",day:"numeric"})+".":"No study sessions yet."}</p>
     <div class="figs four"><div class="fig"><b>${streak()}</b><span>day streak (best ${bestStreak()})</span></div><div class="fig"><b>${started}</b><span>words learned</span></div><div class="fig"><b>${starsTotal()}</b><span>unit stars</span></div><div class="fig"><b>${a7===null?"–":a7+"%"}</b><span>accuracy, 7 days</span></div></div>
-    <h2>All 350 words</h2>${trackBar("basic")}
+    <h2>All ${ALLW.length} words</h2>${trackBar("basic")}
     <p class="small muted" style="margin-top:10px">${known?known+" word"+(known===1?"":"s")+" waiting for a quick check. ":""}${c.rv} in review, ${c.m} mastered. A word counts as learned once you answer it right on two different days.</p>
     <h2>Badges</h2>${badgesHTML()}
     <h2>Last 4 weeks</h2><div class="heat" aria-label="Daily activity for the last 28 days">${cells}</div>
@@ -1117,12 +1118,12 @@ function renderProgress(){
     <h2>This week<span class="small muted" style="font-weight:500;margin-left:8px">${wk.days} of 7 days · ${fmtMin(wk.ms)}</span></h2>
     ${weekHTML()}
     <p class="small muted" style="margin-top:8px">One rest day a week won't break your streak.</p>
-    ${promiseHTML()}
+    ${plan90HTML()}
     <h2 style="margin-bottom:4px">Units</h2>
     <p class="small muted" style="margin:0">Learn 10 words, then take the unit test to earn up to three stars. Already know a unit? Tap it to test out.</p>
     ${unitMapHTML()}
     ${unitOpen!=null?unitSheet():""}
-    <button class="rowlink" data-tab-go="words"><span>All 350 words</span><span aria-hidden="true">›</span></button>
+    <button class="rowlink" data-tab-go="words"><span>All ${ALLW.length} words</span><span aria-hidden="true">›</span></button>
     ${progressHTML(true)}`;
   wireUnits();
 }
@@ -1139,17 +1140,14 @@ function renderParentGate(){
   document.getElementById("pinGo").onclick=go;inp.addEventListener("keydown",e=>{if(e.key==="Enter")go()});
 }
 function accountHTML(){
-  const g=promise();let status,actions="";
-  if(paid()){status=`<b>Full program active</b><span>${daysLeft()} days left, until ${dstr(ENT.expires_at)}.</span>`;
-    actions=`<button class="btn ghost" data-buy="extension">Add 30 review days${priceLabel("extension")?" · "+priceLabel("extension"):""}</button>`}
-  else if(ENT&&ENT.expires_at){status=`<b>Program ended ${dstr(ENT.expires_at)}</b><span>Progress is saved. A review pass reopens everything for 30 days.</span>`;
-    actions=`<button class="btn" data-buy="extension">Buy a 30-day review pass${priceLabel("extension")?" · "+priceLabel("extension"):""}</button>`}
-  else{status=`<b>Free trial</b><span>Units 1 to 3 (30 words). The full program unlocks all 350 words for 3 months.</span>`;
-    actions=`<button class="btn" data-buy="program">Unlock the 3-month program${priceLabel("program")?" · "+priceLabel("program"):""}</button>`}
-  const gtxt=!g?"":g.status==="extended"?"Promise applied: one extra month was added.":g.status==="completed"?`All 350 words finished within ${PROMISE_DAYS} days.`:g.status==="not_eligible"?`Promise period ended with ${g.studied} study days (${PROMISE_STUDY_DAYS} needed).`:`${g.studied} of ${PROMISE_STUDY_DAYS} study days so far. Ends ${dstr(g.end.toISOString())}.`;
+  let status,actions="";
+  if(paid()){status=`<b>Full program active</b><span>1 year of access: ${daysLeft()} days left, until ${dstr(ENT.expires_at)}.</span>`}
+  else if(ENT&&ENT.expires_at){status=`<b>Access ended ${dstr(ENT.expires_at)}</b><span>Progress is saved in this account. Buying the program again reopens all ${ALLW.length} words for 1 year.</span>`;
+    actions=`<button class="btn" data-buy="program">Buy the 1-year program${priceLabel("program")?" · "+priceLabel("program"):""}</button>`}
+  else{status=`<b>Free trial</b><span>Units 1 to 3 (30 words). The full program unlocks all ${ALLW.length} words (Essential 350 + Challenge 300) for 1 year, with a 90-day study plan.</span>`;
+    actions=`<button class="btn" data-buy="program">Unlock the 1-year program${priceLabel("program")?" · "+priceLabel("program"):""}</button>`}
   return `<section class="acct"><h2 style="margin-top:0">Plan</h2><div class="pstatus on">${status}</div>
-    ${g?`<p class="small muted" style="margin:10px 0 0"><b>${PROMISE_DAYS}-day promise:</b> ${gtxt}</p>`:""}
-    <div class="actions" style="flex-wrap:wrap">${actions}</div>
+    ${actions?`<div class="actions" style="flex-wrap:wrap">${actions}</div>`:""}
     ${PROMO&&!DEMO?`<p class="small" style="margin:10px 0 0">Promo code <b>${esc(PROMO)}</b> will be applied at checkout. <button class="linkbtn" data-promo-clear>Remove</button></p>`:""}
     <p class="small muted" style="margin:12px 0 0"><b>Refunds:</b> within 7 days of purchase if units beyond the free trial (Unit 4 and up) haven't been used. Email <a href="mailto:asat@weenu.com?subject=A's%20SAT%20Words%20refund">asat@weenu.com</a> from your account email. <a href="/legal/refund.html" target="_blank" rel="noopener">Refund policy</a></p>
     ${DEMO?`<p class="small muted" style="margin-top:8px">Demo mode: purchases are simulated on this device.</p>`:""}</section>`}
@@ -1201,7 +1199,7 @@ function renderParent(){
     <div class="pstatus ${today?"on":""}"><b>${today?"Studied today":"Not studied yet today"}</b>
       <span>${today?`${L.q||L.a||0} questions answered, ${L.n||0} of ${state.settings.daily} new words${L.a?`, ${Math.round(L.c/L.a*100)}% correct`:""}`:`Plan: ${state.settings.minutes} minutes and ${state.settings.daily} new words a day${st?`. Current streak: ${st} days`:""}`}</span></div>
     ${accountHTML()}
-    ${promiseHTML()}
+    ${plan90HTML()}
     <h2 style="margin-bottom:4px">Units</h2><p class="small muted" style="margin:0">Gold is the current unit. Stars show unit tests passed.</p>
     ${unitMapHTML().replace('class="units"','class="units ro"')}
     ${progressHTML(true)}

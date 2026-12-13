@@ -171,3 +171,37 @@ test.describe("iPhone Safari tab", () => {
     await expect(page.getByText("Tap Add to Home Screen")).toBeVisible();
   });
 });
+
+test("650-word program: the trial shows 65 units with Challenge locked; a paid account gets 1 year and the 90-day plan, no promise", async ({ page }) => {
+  await signIn(page, "program650@example.com");
+  const over = () => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  await page.click('.tabbar button[data-tab="progress"]');
+  await expect(page.locator(".ulab").first()).toHaveText("Essential · Units 1–35");
+  await expect(page.locator(".ulab").nth(1)).toHaveText("Challenge · Units 36–65");
+  await expect(page.locator(".units .unit")).toHaveCount(65);
+  await expect(page.locator('[aria-label="Unit 36, locked"]')).toBeVisible();
+  await expect(page.getByText("650 words learned", { exact: false }).first()).toBeVisible();
+  expect(await over()).toBeLessThanOrEqual(0);
+  // every Challenge word has a Words in Context passage, with its answer first (the app shuffles the choices)
+  const q = await page.evaluate(() => { const i = DATA.findIndex(o => o.w === "zealous"); return satQ(i); });
+  expect(q.length).toBe(1); expect(q[0].o[0]).toBe("zealous"); expect(q[0].o).toHaveLength(4);
+
+  // bought 9 days ago (as the Paddle webhook would record it): 1 year of access
+  await page.evaluate(() => { const db = __fake.load(); const d = 864e5;
+    db.entitlements = [{ user_id: USER.id, program_start: new Date(Date.now() - 9 * d).toISOString(), expires_at: new Date(Date.now() + 356 * d).toISOString() }];
+    __fake.save(db); });
+  await page.reload();
+  await expect(page.locator("#go")).toBeVisible();
+  await expect(page.getByText(/90-day plan · Day 10 · /)).toBeVisible();
+  await page.click('.tabbar button[data-tab="progress"]');
+  await expect(page.locator(".promise")).toContainText("Day 10 of 90");
+  await expect(page.locator('[aria-label="Unit 36, locked"]')).toHaveCount(0);
+  await page.click('.tabbar button[data-tab="settings"]');
+  await page.click('[data-tab-go="parent"]');
+  await page.fill("#pin", "1357"); await page.click("#pinGo");
+  await expect(page.getByText(/1 year of access: 35\d days left/)).toBeVisible();
+  await expect(page.locator("[data-buy]")).toHaveCount(0);
+  const body = await page.evaluate(() => document.body.innerText);
+  expect(body).not.toMatch(/promise|review pass/i);
+  expect(await over()).toBeLessThanOrEqual(0);
+});

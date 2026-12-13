@@ -6,7 +6,9 @@ import { createClient } from "npm:@supabase/supabase-js@2";
 const SECRET = Deno.env.get("PADDLE_WEBHOOK_SECRET") ?? "";
 const PRICE_PROGRAM = Deno.env.get("PADDLE_PRICE_PROGRAM") ?? "";
 const PRICE_EXTENSION = Deno.env.get("PADDLE_PRICE_EXTENSION") ?? "";
-const PROGRAM_DAYS = 90, EXTENSION_DAYS = 30;
+// Program = 1 year of access (owner 2026-11-28; was 90 days). The 30-day review pass is no longer sold in the app,
+// but its price stays handled here until the advanced course replaces it (stage B).
+const PROGRAM_DAYS = 365, EXTENSION_DAYS = 30;
 const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 const DAY = 86_400_000;
 const addDays = (d: Date, n: number) => new Date(d.getTime() + n * DAY).toISOString();

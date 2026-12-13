@@ -35,8 +35,8 @@ test("W5 only reviewed words in published units reach the app", () => {
   assert.equal(data.length, UNITS.flat().length);
   const draft = { ...words.find(w => w.set === "challenge"), status: "planned" };
   assert.equal(buildData([draft], [[draft.id]]).length, 0, "planned words never ship");
-  const reviewed = words.find(w => w.set === "challenge" && w.status === "reviewed");
-  if (reviewed) assert.equal(buildData([reviewed], UNITS).length, 0, "reviewed words in unpublished units do not ship yet");
+  const reviewed = words.find(w => w.set === "extra" && w.status === "reviewed");
+  if (reviewed) assert.equal(buildData([reviewed], UNITS).length, 0, "reviewed words in unpublished units (Advanced 450) do not ship yet");
 });
 
 // a well-formed new word, for the rule tests below
