@@ -295,6 +295,9 @@ body.nosample .morebtn{display:none}
 .ppreview .row{display:flex;justify-content:space-between;align-items:center}.ppreview b{font-size:17px}
 .ppreview .tag{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--gold);color:#1B2556;border-radius:999px;padding:3px 9px}
 .ppreview p{margin:6px 0 12px;font-size:14px;color:var(--muted)}
+.giftform{margin:10px 0 16px}.giftform summary{cursor:pointer;font-weight:700;font-size:15px;color:var(--accent,inherit)}
+.giftform .spell{margin-top:8px;max-width:420px}.giftform .giftIn{text-transform:uppercase;letter-spacing:.06em}
+.giftbad{margin-top:14px;padding:14px 16px;border-radius:14px;border:1px solid var(--rule);background:var(--surface)}.giftbad p{margin:4px 0 10px;font-size:14px;color:var(--muted)}
 .ppreview .pp-list{margin:0 0 12px;padding-left:20px;font-size:14px;line-height:1.6}
 .ppreview img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--rule);box-shadow:0 10px 24px rgba(27,37,86,.12)}
 .whatsnew{margin-top:14px;padding:18px;border-radius:16px;background:var(--surface);border:2px solid var(--gold);animation:fade .4s ease-out both}
@@ -661,7 +664,7 @@ function boot(u){   // one boot per user, even if both getSession and onAuthStat
   booting=(async()=>{USER=u;LOADED=false;READY=false;mt("setUser",u.id);surveyChecked=false;render();
     try{const k="as-sat-visits:"+u.id;localStorage.setItem(k,String((+localStorage.getItem(k)||0)+1))}catch(e){}
     await Promise.all([loadProgress(),loadEnt()]);lastRefresh=Date.now();
-    await Promise.all([recordSignup(),claimInvite().then(loadInvites)]);
+    await Promise.all([recordSignup(),claimInvite().then(loadInvites),redeemGift()]);
     FRESH=!ENG.history().some(e=>e.kind==="answer"||e.kind==="migrated");
     READY=true;render();syncPush().catch(()=>{})})();
   return booting}
@@ -1148,6 +1151,7 @@ function renderToday(){
     ${(()=>{const ms=todayMilestone();return ms?`<p class="milestone"><span aria-hidden="true">✓</span> ${ms}</p>`:""})()}
     ${!paid()&&trialDone()?unlockCard("You finished the free trial","You learned all 30 trial words. Keep going with the full 650-word program; your progress carries over."):""}
     ${whatsNewHTML()}
+    ${giftCardHTML()}
     ${friendCardHTML()}
     ${levelUpHTML()}
     ${testReadyHTML()}
@@ -1263,6 +1267,30 @@ function goalCardHTML(){
     ${note}${pick}<div style="margin-top:10px"><button class="linkbtn quiet" data-goal-clear>Remove the goal</button></div></section>`}
 function goalLine(){const p=goalPlan();if(!p||!p.studyDays)return "";
   return `<p class="sub">Goal ${fmtDay(p.goal).replace(/, \d{4}$/,"")} · ${p.dleft>0?"D-"+p.dleft:"D-day"} · ${p.done?"every word met":p.daily+" new words a day"}${p.reason==="tight"?" · tight":""}</p>`}
+/* ---------- free access codes from the company (promotion): ?gift=CODE opens the program without payment ---------- */
+const GIFT_KEY=LS+":gift";
+try{const q=new URLSearchParams(location.search).get("gift");if(q&&/^[A-Za-z0-9-]{6,32}$/.test(q)){localStorage.setItem(GIFT_KEY,q.toUpperCase());const u=new URL(location.href);u.searchParams.delete("gift");history.replaceState(null,"",u.pathname+u.search+u.hash)}}catch(e){}
+let GIFT_NEW=null;   // {status, kind, expires_at} to show once on Today
+function giftSaved(){try{return localStorage.getItem(GIFT_KEY)}catch(e){return null}}
+const GIFT_MSG={unknown:"That code didn't work. Check the spelling, or ask the person who sent it.",expired:"This code has expired.",full:"This code has already been used up.",
+  already:"This account has already used a free access code.",wait:"Too many tries. Please try again in an hour.",signin:"Sign in first, then use the code.",error:"Couldn't check the code. Please try again."};
+async function redeemGift(code){const fromLink=!code;code=(code||giftSaved()||"").trim().toUpperCase();if(!code||!USER)return null;
+  let r;if(DEMO||!sb)r={status:"unknown"};
+  else try{const {data,error}=await sb.rpc("redeem_promo",{p_code:code});r=error||!data?{status:"error"}:data}catch(e){r={status:"error"}}
+  if(r.status!=="error"&&r.status!=="wait")try{localStorage.removeItem(GIFT_KEY)}catch(e){}
+  if(r.status==="ok"){mt("milestone","gift_redeemed");   // a bundle code reloads the page once (Advanced words): keep the celebration across it
+    try{sessionStorage.setItem(LS+":giftNew",JSON.stringify(r))}catch(e){}await loadEnt();try{sessionStorage.removeItem(LS+":giftNew")}catch(e){}}
+  if(fromLink||r.status==="ok")GIFT_NEW=r;
+  return r}
+function giftCardHTML(){
+  if(!GIFT_NEW)try{const s=sessionStorage.getItem(LS+":giftNew");if(s){GIFT_NEW=JSON.parse(s);sessionStorage.removeItem(LS+":giftNew")}}catch(e){}
+  if(!GIFT_NEW)return "";const g=GIFT_NEW;
+  if(g.status==="ok")return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>Free access unlocked!</b><p>You're invited: all ${g.kind==="bundle"?"1,100":"650"} words are open until ${dstr(g.expires_at)}. No payment needed.</p><button data-gift-ok>Let's start</button></div></div>`;
+  return `<section class="giftbad"><b>Free access code</b><p>${esc(GIFT_MSG[g.status]||GIFT_MSG.unknown)} Units 1 to 3 stay free.</p><button class="btn ghost" data-gift-ok>OK</button></section>`}
+function giftFormHTML(){if(paid()||DEMO)return "";
+  return `<details class="giftform"><summary>Have a free access code?</summary>
+    <div class="spell"><input class="giftIn" autocapitalize="characters" autocomplete="off" maxlength="32" placeholder="CODE" aria-label="Free access code"><button class="btn" data-gift-go>Apply</button></div>
+    <p class="small giftMsg" aria-live="polite" style="margin:6px 0 0"></p></details>`}
 /* ---------- friends: invite links (badges only; the friend signs up with their own email, 14 or older) ---------- */
 const REF_KEY=LS+":ref";
 try{const q=new URLSearchParams(location.search).get("ref");if(q&&/^[A-Za-z2-9]{6}$/.test(q)){localStorage.setItem(REF_KEY,q.toUpperCase());const u=new URL(location.href);u.searchParams.delete("ref");history.replaceState(null,"",u.pathname+u.search+u.hash)}}catch(e){}
@@ -1309,6 +1337,7 @@ function renderSettings(){
     <select id="tzSel" class="search" style="margin-top:8px" aria-label="Time zone">${tzOptions(tz())}</select>
     <button class="parentcard" data-tab-go="parent">${LOCKI}<span style="flex:1"><b>Parent view</b><span>Weekly summary, plan and purchases · PIN</span></span><span aria-hidden="true">›</span></button>
     <h2>Account</h2>
+    ${giftFormHTML()}
     <p class="small muted" style="margin:0">${DEMO?"Demo mode: progress is saved on this device only.":"Signed in as "+esc(USER.email||"")+". "+(syncMode==="synced"?"Progress is saved to your account and syncs across devices.":"Offline: answers are kept on this device until you reconnect.")}</p>
     <div class="actions" style="flex-wrap:wrap"><button class="btn ghost" id="exportGo">Download my progress</button>${DEMO?"":`<button class="btn ghost" id="signOut">Sign out</button>`}</div>`;
   app.querySelectorAll("[data-min]").forEach(b=>b.onclick=async()=>{await saveSettings({minutes:+b.dataset.min,target:""});render()});
@@ -1418,6 +1447,7 @@ function accountHTML(){
     actions=`<button class="btn" data-buy="program">Unlock the 1-year program${pl("program")}</button><button class="btn ghost" data-buy="bundle">All 1,100 words, 2 years${pl("bundle")}</button>`}
   return `<section class="acct"><h2 style="margin-top:0">Plan</h2><div class="pstatus on">${status}</div>
     ${actions?`<div class="actions" style="flex-wrap:wrap"><label class="gcheck"><input type="checkbox" id="guardianOk"><span>I'm the parent or guardian, and I'm the one paying.</span></label>${actions}<p class="small" id="buyMsg" style="margin:0;flex-basis:100%;color:var(--bad)" aria-live="polite"></p></div>`:""}
+    ${giftFormHTML()}
     ${INV.friends?`<p class="small muted" style="margin:10px 0 0">${INV.friends} friend${INV.friends===1?"":"s"} joined with ${esc(nm())}'s invite link.</p>`:""}
     ${PROMO&&!DEMO?`<p class="small" style="margin:10px 0 0">Promo code <b>${esc(PROMO)}</b> will be applied at checkout. <button class="linkbtn" data-promo-clear>Remove</button></p>`:""}
     <p class="small muted" style="margin:12px 0 0"><b>Refunds:</b> within 7 days of purchase if units beyond the free trial (Unit 4 and up) haven't been used. Email <a href="mailto:asat@weenu.com?subject=A's%20SAT%20Words%20refund">asat@weenu.com</a> from your account email. <a href="/legal/refund.html" target="_blank" rel="noopener">Refund policy</a></p>
@@ -1498,11 +1528,11 @@ const SIGNUP_KEY=LS+":signup";
 function invitedRef(){try{return localStorage.getItem(REF_KEY)}catch(e){return null}}
 function renderLogin(){
   if(!loginSent){
-    const inv=invitedRef();
+    const inv=invitedRef(),gift=giftSaved();
     app.innerHTML=`<div class="hero"><img src="${IMG("hero")}" alt="A, the A's SAT mascot, giving a thumbs up with an SAT book">
-      <h1>${inv?"A friend invited you":"Your Saturday Boost,<br>A's SAT"}</h1>
-      <p class="muted" style="margin:0">${inv?"Learn SAT words together, a few minutes a day. Units 1 to 3 are free.":"SAT words, a few minutes a day. Sign in with your email, no password."}</p></div>
-      ${inv?`<p class="invited">Your friend's invite is saved. You both get the Study buddy badge.</p>`:""}
+      <h1>${gift?"You're invited":inv?"A friend invited you":"Your Saturday Boost,<br>A's SAT"}</h1>
+      <p class="muted" style="margin:0">${gift?"Free access to A's SAT Words is waiting. Sign in with your email, no password.":inv?"Learn SAT words together, a few minutes a day. Units 1 to 3 are free.":"SAT words, a few minutes a day. Sign in with your email, no password."}</p></div>
+      ${gift?`<p class="invited">Free access code <b>${esc(gift)}</b> saved. It opens as soon as you sign in. No payment needed.</p>`:inv?`<p class="invited">Your friend's invite is saved. You both get the Study buddy badge.</p>`:""}
       <div class="rolepick" role="group" aria-label="Who is signing in?">
         <button data-role="student" aria-pressed="${signupRole==="student"}">I'm a student<span>14 or older</span></button>
         <button data-role="parent" aria-pressed="${signupRole==="parent"}">I'm a parent<span>for my child</span></button></div>
@@ -1567,6 +1597,11 @@ app.addEventListener("change",e=>{if(e.target.id==="remTime"){saveRemindTime(e.t
 app.addEventListener("click",e=>{
   if(e.target.closest("[data-install]")){if(installEvt){const ev=installEvt;installEvt=null;ev.prompt();Promise.resolve(ev.userChoice).finally(()=>{if(onToday())render()})}return}
   const ut=e.target.closest("[data-unittest]");if(ut){startBoss(state.settings.track,+ut.dataset.unittest);return}
+  if(e.target.closest("[data-gift-ok]")){GIFT_NEW=null;render();return}
+  const gg=e.target.closest("[data-gift-go]");if(gg){const box=gg.closest(".giftform"),inp=box.querySelector(".giftIn"),m=box.querySelector(".giftMsg"),v=inp.value.trim();
+    if(!/^[A-Za-z0-9-]{6,32}$/.test(v)){m.textContent="Type the code you received, like WINTER-FRIENDS.";return}
+    gg.disabled=true;m.textContent="Checking…";
+    redeemGift(v).then(r=>{gg.disabled=false;if(r&&r.status==="ok"){GIFT_NEW=r;if(PARENT){render()}else{goTab("today")}}else m.textContent=GIFT_MSG[(r&&r.status)||"error"]||GIFT_MSG.unknown});return}
   if(e.target.closest("[data-promo-clear]")){PROMO=null;try{localStorage.removeItem(PROMO_KEY)}catch(x){}render();return}
   if(e.target.closest("[data-habit-hide]")){HABIT.hide=true;saveHabit();render();return}
   if(e.target.closest("[data-habit-show]")){HABIT.hide=false;saveHabit();render();return}

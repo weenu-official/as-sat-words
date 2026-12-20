@@ -361,3 +361,41 @@ test("renewal: buying needs the parent or guardian box", async ({ page }) => {
   await page.click('[data-buy="program"]');
   await expect(page.locator("#buyMsg")).toContainText("parent or guardian");
 });
+
+test("free access code: a gift link opens the program after sign-in, no payment; a code can also be typed in Settings", async ({ page }) => {
+  await page.goto("/app/");
+  await page.evaluate(() => { const db = __fake.load(); db.promo_codes = [
+    { code: "WINTER-FRIENDS", kind: "program", days: 365, max_uses: 5, used: 0 },
+    { code: "ONE-SEAT", kind: "program", days: 365, max_uses: 1, used: 1 },
+    { code: "TYPED-CODE", kind: "program", days: 180, max_uses: 2, used: 0 }]; __fake.save(db); });
+
+  // the link: invited header, code kept, address cleaned
+  await page.goto("/app/?gift=winter-friends");
+  await expect(page.getByRole("heading", { name: "You're invited" })).toBeVisible();
+  await expect(page.locator(".invited")).toContainText("WINTER-FRIENDS");
+  expect(page.url()).not.toContain("gift=");
+  await page.click('[data-role="parent"]'); await page.fill("#em", "gift.family@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
+  await expect(page.locator(".levelup")).toContainText("Free access unlocked!");
+  await expect(page.locator(".levelup")).toContainText("650 words");
+  expect(await page.evaluate(() => paid())).toBe(true);
+  const ent = await page.evaluate(() => __fake.load().entitlements.find(e => e.user_id === USER.id));
+  expect(Math.round((Date.parse(ent.expires_at) - Date.now()) / 864e5)).toBe(365);
+  await page.click("[data-gift-ok]");
+  await expect(page.locator(".levelup")).toHaveCount(0);
+  await page.click('.tabbar button[data-tab="settings"]');
+  await expect(page.locator(".giftform")).toHaveCount(0);           // paid: nothing to enter
+  await page.click("#signOut");
+
+  // typing a code in Settings: used-up code, then a good one
+  await page.evaluate(() => localStorage.setItem("as-sat-survey:user-typedexamplecom", "1"));
+  await page.click('[data-role="parent"]'); await page.fill("#em", "typed@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
+  await expect(page.locator("#go")).toBeVisible();
+  await page.click('.tabbar button[data-tab="settings"]');
+  await page.click(".giftform summary");
+  await page.fill(".giftIn", "ONE-SEAT"); await page.click("[data-gift-go]");
+  await expect(page.locator(".giftMsg")).toHaveText("This code has already been used up.");
+  await page.fill(".giftIn", "typed-code"); await page.click("[data-gift-go]");
+  await expect(page.locator(".levelup")).toContainText("Free access unlocked!");
+  expect(await page.evaluate(() => paid())).toBe(true);
+  expect(await page.evaluate(() => __fake.load().promo_codes.find(c => c.code === "TYPED-CODE").used)).toBe(1);
+});

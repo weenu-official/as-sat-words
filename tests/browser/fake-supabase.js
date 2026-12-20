@@ -75,6 +75,22 @@
       if ((db.old_accounts || []).includes(u.id)) return { data: "old", error: null };
       refs.push({ invitee_id: u.id, inviter_id: c.user_id }); save(db); return { data: "ok", error: null };
     }
+    if (name === "redeem_promo") {   // migration 20261221000000_promo_access.sql, same rules
+      const pcs = db.promo_codes || [], reds = db.promo_redemptions || (db.promo_redemptions = []);
+      if (reds.some(r => r.user_id === u.id)) return { data: { status: "already" }, error: null };
+      const c = String(args.p_code || "").trim().toUpperCase(), pc = pcs.find(r => r.code === c);
+      if (!pc) return { data: { status: "unknown" }, error: null };
+      if (pc.valid_until && Date.parse(pc.valid_until) < Date.now()) return { data: { status: "expired" }, error: null };
+      if ((pc.used || 0) >= (pc.max_uses || 1)) return { data: { status: "full" }, error: null };
+      const ents = db.entitlements || (db.entitlements = []), e = ents.find(r => r.user_id === u.id) || {};
+      const now = Date.now(), active = e.expires_at && Date.parse(e.expires_at) > now;
+      const exp = new Date((active ? Date.parse(e.expires_at) : now) + (pc.days || 365) * 864e5).toISOString();
+      const row = { user_id: u.id, program_start: active && e.program_start ? e.program_start : new Date(now).toISOString(), expires_at: exp,
+        advanced_start: (active && e.advanced_start) || (pc.kind === "bundle" ? new Date(now).toISOString() : null) };
+      const i = ents.findIndex(r => r.user_id === u.id); if (i < 0) ents.push(row); else ents[i] = Object.assign({}, ents[i], row);
+      pc.used = (pc.used || 0) + 1; reds.push({ user_id: u.id, code: c }); save(db);
+      return { data: { status: "ok", kind: pc.kind, expires_at: exp }, error: null };
+    }
     if (name === "my_invites") return { data: { friends: refs.filter(r => r.inviter_id === u.id).length, joined: refs.some(r => r.invitee_id === u.id) }, error: null };
     return { data: null, error: { message: "unknown function " + name } };
   }

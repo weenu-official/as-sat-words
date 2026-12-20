@@ -107,3 +107,25 @@ test("R10 parent report is paid: emails only for active entitlements; landing an
   const rp = app.indexOf("${reportsHTML()}"), gate = app.lastIndexOf("${paid()?", rp);
   assert.ok(gate > 0 && rp - gate < 600, "report-email settings sit inside the paid block");
 });
+
+test("R11 free access codes: additive migration, one per account, same access rule as a purchase, guessing limited", () => {
+  const m = read("supabase/migrations/20261221000000_promo_access.sql");
+  assert.ok(!/\b(drop table|drop column|delete from|truncate)\b/i.test(m), "additive only");
+  assert.match(m, /revoke all on public\.promo_codes, public\.promo_redemptions, public\.promo_attempts from anon, authenticated/);
+  assert.match(m, /if exists \(select 1 from promo_redemptions where user_id = uid\)/, "one code per account");
+  assert.match(m, /interval '1 hour'\) >= 10/, "at most 10 wrong tries an hour");
+  assert.match(m, /case when active then prev else now\(\) end\) \+ make_interval\(days => pc\.days\)/, "adds to active access, else from today");
+  assert.match(m, /if pc\.kind = 'bundle' then adv := coalesce\(adv, now\(\)\)/);
+  assert.match(m, /grant execute on function public\.redeem_promo\(text\) to authenticated/);
+  const app = read("public/app/index.html");
+  assert.match(app, /get\("gift"\)/); assert.match(app, /sb\.rpc\("redeem_promo"/); assert.match(app, /function giftFormHTML\(\)\{if\(paid\(\)\|\|DEMO\)return ""/);
+  const t = read("public/legal/terms.html");
+  assert.match(t, /무료 이용 코드는 계정당 1번만/); assert.match(t, /One free access code per account/);
+});
+
+test("R12 Paddle is live: production token and the live price IDs", () => {
+  const c = read("public/config.js");
+  assert.match(c, /paddleEnv: "production"/); assert.match(c, /paddleClientToken: "live_/);
+  for (const id of ["pri_01m3tdc83rxaf13ma9dnqvgzka", "pri_01m9ph1d1h9dz4krk2bhvdd96c", "pri_01m9ph474m546n7ejsf12xv91v"]) assert.ok(c.includes(id), id);
+  assert.ok(!/test_|pri_01m9pf/.test(c), "no sandbox values left");
+});
