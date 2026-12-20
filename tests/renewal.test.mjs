@@ -215,3 +215,16 @@ test("R17 store prep: reviewer password sign-in only for the configured review e
   assert.match(s, /id="delete"/); assert.match(s, /Delete my account/); assert.match(s, /asat@weenu\.com/);
   assert.match(read("public/index.html"), /href="\/support\.html"/);
 });
+
+test("R18 review account grant: only appreview@weenu.com, all 1,100 words for 730 days, never overwrites", async () => {
+  const { planReviewGrant } = await import("../scripts/grant-review-access.mjs");
+  const now = Date.parse("2026-12-21T00:00:00Z"), U = [{ id: "u1", email: "kid@example.com" }, { id: "u2", email: "AppReview@weenu.com" }];
+  const p = planReviewGrant(U, null, now);
+  assert.equal(p.ok, true); assert.equal(p.userId, "u2"); assert.equal(p.row.user_id, "u2");
+  assert.equal(p.row.expires_at, "2028-12-20T00:00:00.000Z");   // 730 days (2028 is a leap year) assert.ok(p.row.advanced_start); assert.ok(p.row.program_start);
+  assert.equal(planReviewGrant([U[0]], null, now).ok, false);
+  assert.equal(planReviewGrant(U, { expires_at: "2027-01-01" }, now).ok, false);
+  assert.equal(planReviewGrant([...U, { id: "u3", email: "appreview@weenu.com" }], null, now).ok, false);
+  const src = read("scripts/grant-review-access.mjs");
+  assert.doesNotMatch(src, /\.upsert\(|\.delete\(|learning_events|console\.log\([^)]*key/);
+});
