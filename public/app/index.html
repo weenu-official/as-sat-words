@@ -291,6 +291,11 @@ body.nosample .morebtn{display:none}
 .invited{margin:14px 0 0;padding:10px 14px;border-radius:12px;background:rgba(242,182,48,.18);font-size:14px;font-weight:600;text-align:center}
 .gcheck{display:flex;gap:10px;align-items:flex-start;flex-basis:100%;font-size:14px;margin:4px 0 6px;cursor:pointer}
 .gcheck input{width:20px;height:20px;flex:0 0 auto;margin:1px 0 0;accent-color:var(--ink)}
+.ppreview{margin-top:18px;padding:16px;border-radius:16px;background:var(--surface);border:1px solid var(--rule)}
+.ppreview .row{display:flex;justify-content:space-between;align-items:center}.ppreview b{font-size:17px}
+.ppreview .tag{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--gold);color:#1B2556;border-radius:999px;padding:3px 9px}
+.ppreview p{margin:6px 0 12px;font-size:14px;color:var(--muted)}
+.ppreview img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--rule);box-shadow:0 10px 24px rgba(27,37,86,.12)}
 .whatsnew{margin-top:14px;padding:18px;border-radius:16px;background:var(--surface);border:2px solid var(--gold);animation:fade .4s ease-out both}
 .whatsnew .wtop{display:flex;align-items:center;gap:12px}.whatsnew img{width:52px;height:52px;animation:ajump .7s ease-out .3s 2}
 .whatsnew b{font-size:17px}.whatsnew ol{margin:10px 0 12px;padding-left:20px;font-size:14px}.whatsnew li{margin:4px 0}
@@ -1395,6 +1400,10 @@ function renderParentGate(){
     if(v===state.settings.pin){PARENT=true;render()}else{document.getElementById("pinMsg").textContent="That PIN doesn't match.";inp.value=""}};
   document.getElementById("pinGo").onclick=go;inp.addEventListener("keydown",e=>{if(e.key==="Enter")go()});
 }
+function parentPreviewHTML(){ // before purchase: what the report looks like (a sample, not this student's data)
+  return `<section class="ppreview"><div class="row"><b>The parent report</b><span class="tag">Sample</span></div>
+    <p>Opens when a parent or guardian buys: study days and time, accuracy, often-missed words, the plan, unit stars, and weekly or daily email summaries. All behind your PIN.</p>
+    <img src="${IMG("parent-preview").replace(".png",".jpg")}" alt="Sample parent report: 5 of 7 study days, 47 minutes this week, 32 percent of 650 words learned, often missed words" width="660" loading="lazy"></section>`}
 function accountHTML(){
   let status,actions="";const pl=k=>priceLabel(k)?" · "+priceLabel(k):"";
   if(adv()){status=`<b>All 1,100 words active</b><span>Program + Advanced 450: ${daysLeft()} days left, until ${dstr(ENT.expires_at)}.</span>`}
@@ -1449,7 +1458,7 @@ function renderParent(){
   const coach=window.ASReport?esc(ASReport.coachLine({studyDays:wk.days},(PROFILE&&PROFILE.report_lang)||"en",state.settings.name||ASReport.T[(PROFILE&&PROFILE.report_lang)||"en"].student,dayNum()))
     :(wk.days>=1?`${wk.days} study day${wk.days===1?"":"s"} this week.`:"No study yet this week.");
   app.innerHTML=`<div class="row" style="margin-top:22px"><h1 style="margin:0">${esc(nm())} · this week</h1><button class="btn ghost" id="exitP" style="min-height:40px;padding:6px 12px;font-size:14px">Exit</button></div>
-    <section class="psum" aria-label="This week">
+    ${paid()?`    <section class="psum" aria-label="This week">
       <div class="row"><b>Study days</b><b>${wk.days} of 7</b></div>
       ${weekHTML()}
       <div class="two"><div><b>${fmtMin(wk.ms)}</b><span>time studied</span></div><div><b>${Math.floor(c.learned/c.T*100)}%</b><span>${c.learned} of ${c.T} words learned</span></div></div>
@@ -1458,12 +1467,14 @@ function renderParent(){
     </section>
     <div class="pstatus ${today?"on":""}"><b>${today?"Studied today":"Not studied yet today"}</b>
       <span>${today?`${L.q||L.a||0} questions answered, ${L.n||0} of ${dailyNow()} new words${L.a?`, ${Math.round(L.c/L.a*100)}% correct`:""}`:`Plan: ${state.settings.minutes} minutes and ${dailyNow()} new words a day${st?`. Current streak: ${st} days`:""}`}</span></div>
+`:parentPreviewHTML()}
     ${accountHTML()}
-    ${plan90HTML()}
+    ${paid()?`    ${plan90HTML()}
     <h2 style="margin-bottom:4px">Units</h2><p class="small muted" style="margin:0">Gold is the current unit. Stars show unit tests passed.</p>
     ${unitMapHTML().replace('class="units"','class="units ro"')}
     ${progressHTML(true)}
     ${reportsHTML()}
+`:""}
     <h2>Student</h2>
     <div class="spell" style="max-width:420px"><input id="nmIn" value="${esc(state.settings.name)}" placeholder="Student's first name" aria-label="Student's first name"><button class="btn ghost" id="nmGo">Save</button></div>
     <div class="actions" style="flex-wrap:wrap"><button class="btn ghost" id="pinReset">Change PIN</button></div>

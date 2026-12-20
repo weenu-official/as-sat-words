@@ -113,8 +113,27 @@ test("every main screen fits a 375px phone without sideways scrolling, and the f
   expect(await over()).toBeLessThanOrEqual(0);
 });
 
+test("parent view: before purchase only a sample report and the purchase options; after purchase the real report", async ({ page }) => {
+  await signIn(page, "preview@example.com");
+  await page.click('.tabbar button[data-tab="settings"]'); await page.click('[data-tab-go="parent"]');
+  await page.fill("#pin", "1357"); await page.click("#pinGo");
+  await expect(page.locator(".ppreview")).toContainText("The parent report");
+  await expect(page.locator(".ppreview img")).toHaveAttribute("src", "/app/img/parent-preview.jpg");
+  await expect(page.locator(".psum")).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Report emails" })).toHaveCount(0);
+  await expect(page.locator('[data-buy="program"]')).toBeVisible();
+  await page.evaluate(() => { const db = __fake.load(), d = 864e5;
+    db.entitlements = [{ user_id: USER.id, program_start: new Date().toISOString(), expires_at: new Date(Date.now() + 365 * d).toISOString() }]; __fake.save(db); });
+  await page.reload(); await page.click('.tabbar button[data-tab="settings"]'); await page.click('[data-tab-go="parent"]');
+  await page.fill("#pin", "1357"); await page.click("#pinGo");
+  await expect(page.locator(".psum")).toBeVisible(); await expect(page.locator(".ppreview")).toHaveCount(0);
+});
+
 test("parent view: report email settings are saved; a blank address falls back to the account email", async ({ page }) => {
   await signIn(page, "family@example.com");
+  await page.evaluate(() => { const db = __fake.load(), d = 864e5;   // the report opens once a parent has paid
+    db.entitlements = [{ user_id: USER.id, program_start: new Date().toISOString(), expires_at: new Date(Date.now() + 365 * d).toISOString() }]; __fake.save(db); });
+  await page.reload(); await expect(page.locator("#go")).toBeVisible();
   await page.click('.tabbar button[data-tab="settings"]');
   await page.click('[data-tab-go="parent"]');
   await page.fill("#pin", "2468"); await page.click("#pinGo");

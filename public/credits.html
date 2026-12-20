@@ -1,50 +1,86 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Credits · A's SAT Words</title>
-<link rel="stylesheet" href="/legal/legal.css">
+<meta name="description" content="A's SAT Words was planned, designed and pilot-tested by two SAT students, A. and E., from September to December 2026.">
+<link rel="icon" href="/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF5EA;--ink:#1B2556;--muted:#5F6478;--rule:#E9DFCC;--gold:#F2B630;--card:#fff;--serif:"Source Serif 4",Georgia,serif;--sans:"Manrope",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+*{box-sizing:border-box}html[data-lang=en] [lang=ko],html[data-lang=ko] [lang=en]{display:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+header a.home{font:700 19px var(--serif);text-decoration:none}
+.lang{display:inline-flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden;background:var(--card)}
+.lang button{border:0;background:none;color:var(--muted);font:700 13px var(--sans);padding:7px 12px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+.hero{padding:34px 0 10px;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center}
+.kick{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font:700 clamp(34px,8vw,52px)/1.08 var(--serif);margin:10px 0 12px;letter-spacing:-.01em}
+h1 .hl{background:linear-gradient(transparent 62%,rgba(242,182,48,.55) 0)}
+.lede{font-size:17px;color:var(--muted);margin:0;max-width:30em}
+.hero img{width:120px;height:auto;animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px) rotate(-3deg)}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0 0}
+.who{background:var(--ink);color:#FBF5EA;border-radius:20px;padding:22px;position:relative;overflow:hidden}
+.who .ini{font:700 64px/1 var(--serif);color:var(--gold)}
+.who span{display:block;margin-top:6px;font-size:14px;opacity:.85}
+.who::after{content:"";position:absolute;right:-26px;bottom:-26px;width:90px;height:90px;border-radius:50%;background:rgba(255,255,255,.07)}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.role{background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:18px}
+.role i{font-style:normal;display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#FFF3CF;font-size:19px}
+.role b{display:block;margin-top:10px;font-size:16px}.role p{margin:4px 0 0;font-size:14px;color:var(--muted);line-height:1.5}
+.time{margin:28px 0 0;background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:20px}
+.time b{font-size:15px}.bar{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+.bar div{background:var(--ink);color:#fff;border-radius:10px;padding:10px 0;text-align:center;font:800 13px var(--sans)}
+.bar div:last-child{background:var(--gold);color:var(--ink)}
+.bar small{display:block;font-weight:600;opacity:.8;font-size:11px}
+.verify{margin:12px 0 0;border:2px dashed var(--rule);border-radius:18px;padding:18px;font-size:14px;color:var(--muted)}
+.verify b{color:var(--ink);display:block;font-size:15px;margin-bottom:2px}
+footer{margin:36px 0 40px;font-size:12px;color:var(--muted)}
+@media (max-width:540px){.hero{grid-template-columns:1fr}.hero img{width:90px;order:-1}.role{padding:14px}.role p{font-size:13px}}
+@media (prefers-reduced-motion:reduce){.hero img{animation:none}}
+</style>
 </head>
-<body><main id="top">
-<div class="top"><a href="/">← A's SAT Words</a><nav><a href="/credits.html">Credits</a><a href="/legal/terms.html">이용약관</a><a href="/legal/privacy.html">개인정보처리방침</a></nav></div>
+<body>
+<div class="wrap">
+<header><a class="home" href="/">A's SAT Words</a>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="ko" aria-pressed="false">한국어</button></div></header>
 
-<h1>Credits</h1>
-<p class="meta">A's SAT Words · planned, built and pilot-tested September to December 2026 · <a href="#ko">한국어</a></p>
+<section class="hero"><div>
+  <p class="kick"><span lang="en">Credits</span><span lang="ko">만든 사람들</span></p>
+  <h1><span lang="en">Made by students <span class="hl">who needed it.</span></span><span lang="ko">필요해서 <span class="hl">직접 만든</span> 학생들.</span></h1>
+  <p class="lede"><span lang="en">Two SAT students wanted to study every day without a tutor, so they designed the app they wished they had.</span><span lang="ko">튜터 없이 매일 공부하고 싶었던 두 SAT 수험생이, 갖고 싶던 앱을 직접 설계했습니다.</span></p>
+</div><img src="/app/img/cheer.png" alt=""></section>
 
-<h2>Student creators</h2>
-<p><b>A.</b> and <b>E.</b>, sisters preparing for the SAT in Seoul</p>
-<ul>
-<li><b>Planning:</b> identified the problem (keeping up daily vocabulary study without an academy or a tutor) and set the product goals.</li>
-<li><b>Feature design:</b> proposed the app's ideas and features, including short daily sessions, unit stars, the study plan, and studying with friends.</li>
-<li><b>Development with AI:</b> built the app with their mother using AI tools.</li>
-<li><b>Pilot testing:</b> used the app daily and fed back problems and improvements during the pilot.</li>
-</ul>
-<p>Period: September to December 2026 (4 months).</p>
+<div class="duo">
+  <div class="who"><div class="ini">A.</div><span lang="en">Student creator</span><span lang="ko">학생 제작자</span></div>
+  <div class="who"><div class="ini">E.</div><span lang="en">Student creator</span><span lang="ko">학생 제작자</span></div>
+</div>
+<div class="roles">
+  <div class="role"><i>💡</i><b><span lang="en">Planning</span><span lang="ko">기획</span></b><p><span lang="en">Found the real problem: not the words, but showing up every day.</span><span lang="ko">진짜 문제를 찾았어요. 단어가 아니라 매일 하는 것.</span></p></div>
+  <div class="role"><i>🧩</i><b><span lang="en">Feature design</span><span lang="ko">기능 설계</span></b><p><span lang="en">Short sessions, unit stars, the study plan, studying with friends.</span><span lang="ko">짧은 학습, 유닛 별, 학습 계획, 친구와 함께 공부하기.</span></p></div>
+  <div class="role"><i>🤖</i><b><span lang="en">Built with AI</span><span lang="ko">AI로 개발</span></b><p><span lang="en">Turned the ideas into a working app with their mom, using AI.</span><span lang="ko">엄마와 함께 AI로 아이디어를 실제 앱으로 만들었어요.</span></p></div>
+  <div class="role"><i>🧪</i><b><span lang="en">Pilot testing</span><span lang="ko">파일럿 테스트</span></b><p><span lang="en">Used it daily and sent back what broke and what to fix.</span><span lang="ko">매일 쓰면서 고장 난 곳과 고칠 점을 찾아냈어요.</span></p></div>
+</div>
 
-<h2>Product and operation</h2>
-<p>Their mother, and Weenu Co., Ltd., which runs the service.</p>
+<div class="time"><b><span lang="en">4 months, start to launch</span><span lang="ko">시작부터 출시까지 4개월</span></b>
+  <div class="bar"><div>SEP<small>2026</small></div><div>OCT</div><div>NOV</div><div>DEC<small><span lang="en">launch</span><span lang="ko">출시</span></small></div></div></div>
 
-<h2>Verifying this credit</h2>
-<p>Schools or programs that need to confirm the students' contribution can write to <a href="mailto:asat@weenu.com?subject=A's%20SAT%20Words%20credit%20verification">asat@weenu.com</a>. Weenu Co., Ltd. will confirm the students' full names and roles with the family's consent. Names are shown here as initials to protect the students' privacy.</p>
+<div class="verify"><b><span lang="en">Need to verify this credit?</span><span lang="ko">기여 사실 확인이 필요하신가요?</span></b>
+  <span lang="en">Schools and programs can write to <a href="mailto:asat@weenu.com?subject=A's%20SAT%20Words%20credit%20verification">asat@weenu.com</a>. With the family's consent, Weenu Co., Ltd. confirms the students' full names and roles. Initials are shown to protect their privacy.</span>
+  <span lang="ko">학교나 기관은 <a href="mailto:asat@weenu.com?subject=A's%20SAT%20Words%20credit%20verification">asat@weenu.com</a>으로 문의해 주세요. 가족의 동의를 받아 주식회사 위누가 학생의 실명과 역할을 확인해 드립니다. 개인정보 보호를 위해 이니셜로 표기합니다.</span></div>
 
-<section id="ko">
-<h1>만든 사람들</h1>
-<h2>학생 제작자</h2>
-<p><b>A.</b>, <b>E.</b> · 서울에서 SAT를 준비하는 자매</p>
-<ul>
-<li><b>기획:</b> 학원이나 튜터 없이 매일 단어 공부를 이어가기 어렵다는 문제를 찾고 제품 목표를 정했습니다.</li>
-<li><b>기능 설계:</b> 짧은 하루 학습, 유닛 별, 학습 계획, 친구와 함께 공부하기 등 앱의 아이디어와 기능을 제안했습니다.</li>
-<li><b>AI 활용 개발:</b> 엄마와 함께 AI 도구로 앱을 만들었습니다.</li>
-<li><b>파일럿 테스트:</b> 파일럿 기간 동안 매일 앱을 쓰며 문제점과 개선점을 전달했습니다.</li>
-</ul>
-<p>기간: 2026년 9월~12월 (4개월)</p>
-<h2>제품과 운영</h2>
-<p>두 학생의 엄마, 그리고 서비스를 운영하는 주식회사 위누</p>
-<h2>기여 확인</h2>
-<p>학교나 기관에서 두 학생의 기여를 확인해야 하는 경우 <a href="mailto:asat@weenu.com?subject=A's%20SAT%20Words%20credit%20verification">asat@weenu.com</a>으로 문의해 주세요. 가족의 동의를 받아 주식회사 위누가 학생의 실명과 역할을 확인해 드립니다. 학생의 개인정보 보호를 위해 이 페이지에는 이니셜만 표기합니다.</p>
-</section>
-
-<p class="biz">주식회사 위누 (Weenu Co., Ltd.) · 대표 허미호 · 서울특별시 성동구 성덕정길 87, 2층 · 사업자등록번호 119-81-98826 · 통신판매업 신고 제2016-서울성동-00123호 · <a href="mailto:asat@weenu.com">asat@weenu.com</a></p>
-</main></body>
+<footer>A's SAT Words · Weenu Co., Ltd. (주식회사 위누) · Planned, built and pilot-tested September to December 2026 · 2026년 9월~12월 · <a href="/">sat.weenu.com</a></footer>
+</div>
+<script>
+(function(){const r=document.documentElement,set=l=>{r.dataset.lang=l;r.lang=l;document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));try{localStorage.setItem("as-lang",l)}catch(e){}};
+let s=null;try{s=localStorage.getItem("as-lang")}catch(e){}set(s==="ko"||(!s&&(navigator.language||"").toLowerCase().startsWith("ko"))?"ko":"en");
+document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>set(b.dataset.l))})();
+</script>
+</body>
 </html>

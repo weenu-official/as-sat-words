@@ -74,10 +74,11 @@ test("R7 sign-up asks student or parent; students confirm 14+; purchases need th
   assert.ok(!/contacts|navigator\.contacts/.test(app), "the app never reads the address book");
 });
 
-test("R8 landing story: two students with Mom and AI, initials only; credits page with roles, period and verification", () => {
+test("R8 landing is about the product (no family story); credits page has roles, period and verification, initials only", () => {
   const land = read("public/index.html");
-  assert.ok(!/her daughter|my daughter|딸|女儿/.test(land), "no 'mom built it for her daughter' story left");
-  assert.match(land, /A\. and E\./); assert.match(land, /href="\/credits\.html"/);
+  assert.ok(!/her daughter|my daughter|딸|女儿|id="story"/.test(land), "no family story on the landing page");
+  assert.match(land, /친구들과 <span class="hl">하루 15분<\/span>이면 충분해요\./);
+  assert.match(land, /id="features"/); assert.match(land, /href="\/credits\.html"/);
   const cr = read("public/credits.html");
   for (const s of ["September to December 2026", "2026년 9월~12월", "Pilot testing", "Feature design", "asat@weenu.com"]) assert.ok(cr.includes(s), s);
   assert.ok(!/Aina|Evon/i.test(land + cr + read("docs/credits-record.md")), "no full names in public files or the repo");

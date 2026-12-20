@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="google" content="notranslate">
-<title>A's SAT Words · Made by two SAT students, with Mom and AI</title>
-<meta name="description" content="650 Digital SAT words, 15 minutes a day, in a 90-day plan with 1 year of access. Pick a finish date, study with friends. Made by two SAT students with their mom, using AI.">
+<title>A's SAT Words · Digital SAT vocabulary, 15 minutes a day</title>
+<meta name="description" content="650 Digital SAT words, 15 minutes a day. Pick a finish date and the app plans every day, reviews included. Study with friends. Advanced 450 when you want more.">
 <meta property="og:title" content="A's SAT Words">
-<meta property="og:description" content="The SAT vocabulary app two students designed to keep going without a tutor, and to study with friends.">
+<meta property="og:description" content="No tutor needed. 15 minutes a day with friends is enough.">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/icon-192.png">
@@ -149,6 +149,11 @@ footer a{margin-right:14px}
   section{padding:56px 0}
 }
 @media (max-width:520px){.steps{grid-template-columns:1fr}.navr .btn{display:none}.letter .body p{font-size:18px}}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.feat>div{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:22px}
+.feat .n{display:block;font:700 34px var(--serif);color:var(--accent);line-height:1}
+.feat h3{font-size:17px;margin:12px 0 6px}.feat p{margin:0;font-size:15px;color:var(--muted)}
+@media (max-width:860px){.feat{grid-template-columns:1fr 1fr}}@media (max-width:520px){.feat{grid-template-columns:1fr}}
 .series{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
 .ser{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:24px;display:flex;flex-direction:column}
 .ser.now{border:2px solid var(--ink)}
@@ -177,12 +182,12 @@ footer a{margin-right:14px}
 <main id="top">
 <div class="wrap hero">
   <div>
-    <p class="eyebrow"><span lang="en">Made by two SAT students, with Mom and AI</span><span lang="ko">SAT를 공부하는 두 학생이 엄마와 AI로 만든 앱</span><span lang="zh">由两名SAT学生和妈妈一起用AI打造</span></p>
-    <h1><span lang="en">No tutor needed. <span class="hl">Just 15 minutes</span> and friends.</span><span lang="ko">튜터 없이도, <span class="hl">하루 15분</span>과 친구들이면 충분해요.</span><span lang="zh">不用家教，<span class="hl">每天15分钟</span>，再加上朋友。</span></h1>
-    <p class="lede"><span lang="en">Pick your finish date and the app works out the words a day, reviews included. 650 Digital SAT words (Essential 350 + Challenge 300), then Advanced 450 if you want more. Invite friends and keep each other going.</span><span lang="ko">목표일을 고르면 하루 단어 수와 복습 시간까지 앱이 계산해 줍니다. Digital SAT 650단어(Essential 350 + Challenge 300), 더 원하면 Advanced 450까지. 친구를 초대해 서로 끌어 주세요.</span><span lang="zh">选好完成日期，应用会算出每天的单词量和复习时间。机考SAT 650个单词（Essential 350 + Challenge 300），想要更多还有Advanced 450。邀请朋友，互相督促。</span></p>
+    <p class="eyebrow"><span lang="en">Digital SAT vocabulary · Words in Context</span><span lang="ko">Digital SAT 어휘 · Words in Context 대비</span><span lang="zh">机考SAT词汇 · Words in Context</span></p>
+    <h1><span lang="en">No tutor needed. <span class="hl">15 minutes a day</span> with friends is enough.</span><span lang="ko">튜터 없이도, 친구들과 <span class="hl">하루 15분</span>이면 충분해요.</span><span lang="zh">不用家教，和朋友<span class="hl">每天15分钟</span>就够了。</span></h1>
+    <p class="lede"><span lang="en">650 Digital SAT words, practiced the way the test asks. Pick a finish date and the app plans every day, reviews included.</span><span lang="ko">Digital SAT 650단어를 시험과 같은 방식으로 연습합니다. 목표일을 고르면 복습까지 포함해 매일의 학습량을 앱이 정해 줍니다.</span><span lang="zh">按考试方式练习机考SAT 650个单词。选好完成日期，应用会安排每天的学习量，包括复习。</span></p>
     <div class="ctas">
       <a class="btn" href="/app/"><span lang="en">Start free with 30 words</span><span lang="ko">30단어 무료로 시작하기</span><span lang="zh">免费开始：先学30个单词</span></a>
-      <a class="btn ghost" href="#story"><span lang="en">Our story</span><span lang="ko">우리가 만든 이유</span><span lang="zh">我们的故事</span></a>
+      <a class="btn ghost" href="#features"><span lang="en">See the features</span><span lang="ko">기능 보기</span><span lang="zh">查看功能</span></a>
     </div>
     <p class="fine"><span lang="en">Just an email, no password, no app store. Start on any phone, tablet or laptop, and pick up where you left off on any of them.</span><span lang="ko">이메일 하나면 돼요. 비밀번호도 설치도 필요 없고, 휴대폰·태블릿·노트북 어디서든 이어서 공부할 수 있습니다.</span><span lang="zh">只需一个邮箱，无需密码，无需下载。手机、平板、电脑都能开始，并在任何设备上继续学习。</span></p>
   </div>
@@ -196,20 +201,15 @@ footer a{margin-right:14px}
   </div>
 </div>
 
-<section id="story"><div class="wrap letter">
-  <div><p class="kicker"><span lang="en">The story</span><span lang="ko">이야기</span><span lang="zh">故事</span></p>
-    <h2><span lang="en">Made by two SAT students, with Mom and AI</span><span lang="ko">SAT를 공부하는 두 학생이, 엄마와 AI로 만든 앱</span><span lang="zh">由两名SAT学生和妈妈一起用AI打造</span></h2></div>
-  <div class="body">
-    <p lang="en">We're A. and E., two sisters studying for the SAT. No academy, no tutor, just us. The hard part wasn't the words. It was keeping going every day.</p>
-    <p lang="en">So we talked it through with our mom: what would make us open a vocabulary app on a busy night, and what would make it more fun with friends? We came up with the ideas and features, built it with her using AI, and tested it ourselves for four months.</p>
-    <p lang="en">The result: 15 minutes a day, a finish date you choose, mascot A cheering you on, and friends to study with.</p>
-    <p lang="ko">저희는 SAT를 준비하는 자매 A.와 E.입니다. 학원도 튜터도 없이 공부하다 보니, 어려운 건 단어보다 매일 꾸준히 하는 일이었어요.</p>
-    <p lang="ko">그래서 엄마와 이야기를 나눴습니다. 바쁜 밤에도 단어 앱을 열게 만드는 건 무엇일까, 친구들과 함께하면 더 재미있지 않을까. 아이디어와 기능은 저희가 내고, 엄마와 함께 AI로 만들고, 4개월 동안 직접 써 보며 고쳤습니다.</p>
-    <p lang="ko">그렇게 나온 것이 하루 15분, 내가 고르는 목표일, 응원하는 마스코트 A, 그리고 함께 공부하는 친구입니다.</p>
-    <p lang="zh">我们是正在准备SAT的姐妹A.和E.。没有补习班，也没有家教。最难的不是单词，而是每天坚持。</p>
-    <p lang="zh">于是我们和妈妈一起讨论：什么能让我们在忙碌的晚上也愿意打开单词应用？和朋友一起会不会更有趣？想法和功能由我们提出，和妈妈一起用AI做出来，并亲自试用修改了四个月。</p>
-    <p lang="zh">结果就是：每天15分钟，自己选择完成日期，吉祥物A为你加油，还有朋友一起学习。</p>
-    <p class="sig"><span lang="en">— A. and E., with Mom · Seoul</span><span lang="ko">— 서울에서, A.와 E. 그리고 엄마</span><span lang="zh">—— A.和E.，与妈妈，于首尔</span> · <a href="/credits.html"><span lang="en">Credits</span><span lang="ko">만든 사람들</span><span lang="zh">制作人员</span></a></p>
+
+<section id="features"><div class="wrap">
+  <p class="kicker"><span lang="en">Built to keep you going</span><span lang="ko">끝까지 가게 만드는 기능</span><span lang="zh">让你坚持到底的功能</span></p>
+  <h2><span lang="en">Your date. Your pace. Your friends.</span><span lang="ko">내 목표일, 내 속도, 내 친구들.</span><span lang="zh">你的日期，你的节奏，你的朋友。</span></h2>
+  <div class="feat">
+    <div><b class="n">D-60</b><h3><span lang="en">Goal date planner</span><span lang="ko">목표일 플래너</span><span lang="zh">目标日期规划</span></h3><p><span lang="en">Pick a finish date. The app sets new words a day and shows the minutes it takes, reviews included.</span><span lang="ko">끝낼 날짜를 고르면 하루 새 단어 수와 복습을 포함한 학습 시간을 앱이 정해 줍니다.</span><span lang="zh">选好完成日期，应用会设定每天的新词数量，并显示包含复习在内的学习时间。</span></p></div>
+    <div><b class="n">+1</b><h3><span lang="en">Study with friends</span><span lang="ko">친구와 함께</span><span lang="zh">和朋友一起学</span></h3><p><span lang="en">Send an invite link. Friends start free, and you keep each other's streaks alive.</span><span lang="ko">초대 링크를 보내면 친구는 무료로 시작하고, 서로의 연속 학습을 지켜 줍니다.</span><span lang="zh">发送邀请链接，朋友免费开始，互相保持连续学习。</span></p></div>
+    <div><b class="n">1,350</b><h3><span lang="en">Digital SAT questions</span><span lang="ko">Digital SAT형 문제</span><span lang="zh">机考SAT题型</span></h3><p><span lang="en">Every word is practiced the way the test asks: a short passage and four close choices.</span><span lang="ko">모든 단어를 시험과 같은 방식, 짧은 지문과 헷갈리는 보기 네 개로 연습합니다.</span><span lang="zh">每个单词都按考试方式练习：一段短文和四个相近选项。</span></p></div>
+    <div><b class="n">1,100</b><h3><span lang="en">Three levels</span><span lang="ko">세 단계</span><span lang="zh">三个级别</span></h3><p><span lang="en">Essential 350 and Challenge 300 in the program; Advanced 450 when you want more.</span><span lang="ko">프로그램에 Essential 350과 Challenge 300, 더 원하면 Advanced 450.</span><span lang="zh">课程包含Essential 350和Challenge 300，想要更多还有Advanced 450。</span></p></div>
   </div>
 </div></section>
 
@@ -252,7 +252,7 @@ footer a{margin-right:14px}
     <div class="step"><h3><span lang="en">Learn new words</span><span lang="ko">새 단어 배우기</span><span lang="zh">学习新单词</span></h3><p><span lang="en">Ten a day on the 15-minute plan, exactly one unit, each with a clear definition and example sentences.</span><span lang="ko">15분 플랜 기준 하루 10개, 딱 1유닛. 쉬운 정의와 예문이 함께 나옵니다.</span><span lang="zh">15分钟计划每天学10个，正好一个单元，每个都有清晰释义和例句。</span></p></div>
     <div class="step"><h3><span lang="en">Answer in context</span><span lang="ko">문맥 속에서 풀기</span><span lang="zh">在语境中作答</span></h3><p><span lang="en">Short passages with four close answer choices, in the Digital SAT format.</span><span lang="ko">짧은 지문과 헷갈리는 보기 네 개. Digital SAT 형식 그대로 풉니다.</span><span lang="zh">短文加四个相近的选项，与机考SAT题型一致。</span></p></div>
     <div class="step"><h3><span lang="en">Review at the right time</span><span lang="ko">잊기 전에 복습</span><span lang="zh">在对的时间复习</span></h3><p><span lang="en">Missed words come back tomorrow. Known words come back days and weeks later.</span><span lang="ko">틀린 단어는 다음 날, 맞힌 단어는 며칠에서 몇 주 뒤에 다시 나옵니다.</span><span lang="zh">答错的单词明天再出现，答对的单词几天或几周后再复习。</span></p></div>
-    <div class="step"><h3><span lang="en">See the finish line</span><span lang="ko">결승선 보기</span><span lang="zh">看见终点线</span></h3><p><span lang="en">A 90-day plan with the day all 650 words are done, a streak, badges and unit stars.</span><span lang="ko">90일 계획과 650단어 완주 예정일, 연속 학습일, 배지와 유닛 별.</span><span lang="zh">90天学习计划和学完650个单词的预计日期、连续学习天数、徽章和单元星星。</span></p></div>
+    <div class="step"><h3><span lang="en">See the finish line</span><span lang="ko">결승선 보기</span><span lang="zh">看见终点线</span></h3><p><span lang="en">Your goal date, D-day, streak, badges and unit stars.</span><span lang="ko">목표일과 D-day, 연속 학습일, 배지와 유닛 별.</span><span lang="zh">目标日期、倒计时、连续学习天数、徽章和单元星星。</span></p></div>
   </div>
 </div></section>
 
@@ -260,7 +260,7 @@ footer a{margin-right:14px}
   <div>
     <p class="kicker"><span lang="en">For parents</span><span lang="ko">부모님을 위해</span><span lang="zh">给家长</span></p>
     <h2><span lang="en">A report, not a nag.</span><span lang="ko">잔소리 대신, 리포트.</span><span lang="zh">是报告，不是唠叨。</span></h2>
-    <p class="sub"><span lang="en">Your child studies on your account. Your report sits behind a parent PIN, so you can check in without asking.</span><span lang="ko">자녀는 부모님 계정으로 공부하고, 리포트는 부모 PIN으로 보호됩니다. 묻지 않아도 확인할 수 있습니다.</span><span lang="zh">孩子用您的账号学习，报告由家长PIN码保护，不用追问也能随时查看。</span></p>
+    <p class="sub"><span lang="en">The parent or guardian who buys the program gets a PIN-protected report, plus weekly or daily email summaries.</span><span lang="ko">프로그램을 결제한 보호자는 PIN으로 보호되는 리포트와 주간·일일 이메일 요약을 받습니다.</span><span lang="zh">购买课程的家长可查看PIN码保护的报告，并收到每周或每日邮件摘要。</span></p>
     <ul class="checks">
       <li><span lang="en">Studied today or not, with questions answered and accuracy</span><span lang="ko">오늘 공부했는지, 푼 문제 수와 정답률</span><span lang="zh">今天是否学习，答题数量和正确率</span></li>
       <li><span lang="en">Days to finish, streak and this week at a glance</span><span lang="ko">완주까지 남은 날, 연속 학습일, 이번 주 기록</span><span lang="zh">距离学完的天数、连续学习天数和本周记录</span></li>
