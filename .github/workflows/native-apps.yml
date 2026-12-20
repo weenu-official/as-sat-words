@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["public/app/**", "public/config.js", "android/**", "ios/**", "capacitor.config.json", "package.json", "scripts/build-native.mjs"]
+    paths: ["public/app/**", "public/config.js", "android/**", "ios/**", "capacitor.config.json", "package.json", "scripts/build-native.mjs", ".github/workflows/native-apps.yml"]
 jobs:
   android:
     runs-on: ubuntu-latest
