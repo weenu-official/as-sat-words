@@ -95,7 +95,28 @@
     const G = db.study_groups || (db.study_groups = []), M = db.group_members || (db.group_members = []),
       ST = db.group_stats || (db.group_stats = []), CH = db.group_cheers || (db.group_cheers = []);
     const ok = d => ({ data: d, error: null }), today = new Date().toISOString().slice(0, 10);
-    const nickOk = k => k.length >= 1 && k.length <= 16;
+    const nickOk = k => k.length >= 1 && k.length <= 16 && !/@/.test(k) && !/\d{6,}/.test(k) && !/(fuck|shit|bitch|dick|porn|sex|씨발|시발|병신|좆|개새|섹스|ㅅㅂ|ㅂㅅ)/i.test(k);
+    // weekly league: migration 20261222000100_weekly_league.sql, same rules
+    const LM = db.league_members || (db.league_members = []), LW = db.league_weeks || (db.league_weeks = []);
+    const addDays = (iso, n) => new Date(Date.parse(iso + "T00:00:00Z") + n * 864e5).toISOString().slice(0, 10);
+    const assign = (uid, wk) => {
+      if (LW.some(r => r.week_start === wk && r.user_id === uid)) return;
+      const pr = LW.find(r => r.week_start === addDays(wk, -7) && r.user_id === uid); let t = 1;
+      if (pr) { t = pr.tier; const same = LW.filter(r => r.week_start === pr.week_start && r.tier === pr.tier && r.bucket === pr.bucket);
+        const n = same.length, rk = same.filter(r => r.week_ms > pr.week_ms).length + 1;
+        if (pr.week_ms > 0 && rk <= 3 && n >= 2) t = Math.min(5, t + 1); else if (pr.week_ms === 0 || (n >= 8 && rk > n - 3)) t = Math.max(1, t - 1); }
+      else { const old = LW.filter(r => r.user_id === uid).sort((a, b) => b.week_start.localeCompare(a.week_start))[0]; if (old) t = old.tier; }
+      const k = LW.filter(r => r.week_start === wk && r.tier === t).length, st = (db.group_stats || []).find(s => s.user_id === uid && s.week_start === wk);
+      LW.push({ week_start: wk, user_id: uid, tier: t, bucket: Math.floor(k / 20), week_ms: st ? st.week_ms : 0 });
+    };
+    if (name === "join_league") { const k = String(args.p_nick || "").trim(); if (!nickOk(k)) return { data: { status: "name" }, error: null };
+      const m = LM.find(x => x.user_id === u.id); if (m) m.nickname = k; else LM.push({ user_id: u.id, nickname: k }); save(db); return { data: { status: "ok" }, error: null }; }
+    if (name === "leave_league") { db.league_weeks = LW.filter(r => r.user_id !== u.id); db.league_members = LM.filter(r => r.user_id !== u.id); save(db); return { data: true, error: null }; }
+    if (name === "league_board") { const m = LM.find(x => x.user_id === u.id); if (!m) return { data: { joined: false }, error: null };
+      assign(u.id, args.p_week); save(db); const me = LW.find(r => r.week_start === args.p_week && r.user_id === u.id);
+      const rows = LW.filter(r => r.week_start === args.p_week && r.tier === me.tier && r.bucket === me.bucket)
+        .map(r => ({ nick: (LM.find(x => x.user_id === r.user_id) || {}).nickname, me: r.user_id === u.id, week_ms: r.week_ms })).sort((a, b) => b.week_ms - a.week_ms);
+      return { data: { joined: true, nick: m.nickname, tier: me.tier, week_start: args.p_week, rows }, error: null }; }
     if (name === "create_group") {
       const n = String(args.p_name || "").trim(), k = String(args.p_nick || "").trim();
       if (!n || n.length > 24 || !nickOk(k)) return ok({ status: "name" });
@@ -119,7 +140,9 @@
     if (name === "my_groups") return ok(M.filter(m => m.user_id === u.id).map(m => { const g = G.find(x => x.id === m.group_id);
       return { id: g.id, name: g.name, code: g.code, nick: m.nickname, members: M.filter(x => x.group_id === g.id).length }; }));
     if (name === "publish_stats") {
-      if (!M.some(m => m.user_id === u.id)) return ok(false);
+      const inLeague = LM.some(m => m.user_id === u.id);
+      if (!M.some(m => m.user_id === u.id) && !inLeague) return ok(false);
+      if (inLeague) { assign(u.id, args.p_week_start); const w = LW.find(r => r.week_start === args.p_week_start && r.user_id === u.id); if (w) w.week_ms = args.p_week_ms; }
       const r = { user_id: u.id, day: args.p_day, today_ms: args.p_today_ms, week_start: args.p_week_start, week_ms: args.p_week_ms, streak: args.p_streak, learned: args.p_learned };
       const i = ST.findIndex(s => s.user_id === u.id); if (i < 0) ST.push(r); else ST[i] = r; save(db); return ok(true);
     }

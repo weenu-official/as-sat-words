@@ -73,6 +73,20 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var
 .board .who span{font-size:12px;color:var(--muted)}.board .ok{color:#1F7A57;font-style:normal;font-weight:800}
 .board .wk{text-align:right;flex:none}.board .wk b{display:block;font-size:15px}.board .wk span{font-size:11px;color:var(--muted)}
 .board .ch{flex:none;border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:6px 9px;font-size:13px;cursor:pointer;color:var(--ink)}.board .ch:disabled{opacity:.55;cursor:default}.board .ch.mine{cursor:default}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:4px;margin-bottom:14px}
+.seg button{border:0;background:none;border-radius:9px;padding:9px 6px;font:700 14px var(--sans);color:var(--muted);cursor:pointer}.seg button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
+.tier{display:inline-block;font:800 12px var(--sans);letter-spacing:.02em;color:#fff;background:var(--tc);border-radius:999px;padding:3px 10px;vertical-align:2px}
+.race{margin-top:14px;padding:16px;border-radius:16px;background:var(--surface);border:1px solid var(--rule)}
+.race .rtop{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}.race .rtop b{font-size:17px}.race .rtop span{font-size:13px;color:var(--muted)}
+.rrow{display:grid;grid-template-columns:74px 1fr 64px;gap:10px;align-items:center;margin:6px 0;font-size:13px}.rrow b{text-align:right;font-size:14px}
+.rbar{position:relative;height:12px;border-radius:99px;background:var(--l0)}.rbar i{display:block;height:100%;border-radius:99px;background:var(--gold)}
+.rrow.last .rbar i{background:var(--l2)}.rbar em{position:absolute;top:-3px;width:3px;height:18px;margin-left:-1px;border-radius:2px;background:var(--ink)}
+.rvs{margin:10px 0 0;font-size:14px}.rvs .muted{display:block;font-size:13px;margin-top:2px}
+.pace{margin:8px 0 0;font-size:14px;padding:8px 10px;border-radius:10px;background:var(--l0)}.pace.ok b{color:#1F7A57}.pace.warn b{color:#B5362F}
+.raceleague{display:flex;align-items:center;gap:10px;width:100%;margin-top:10px;padding:10px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--bg);font:500 14px var(--sans);color:var(--ink);cursor:pointer;text-align:left}
+.raceleague span:nth-child(2){flex:1}
+.board li.up{box-shadow:inset 3px 0 0 #1F7A57}.board li.down{box-shadow:inset 3px 0 0 #B5362F}.board li.up .who span{color:#1F7A57}.board li.down .who span{color:#B5362F}
+.gintro.league{padding-left:18px}
 .steps3{margin:8px 0 0;padding-left:22px;line-height:1.6}.steps3 li{margin-bottom:6px}
 .tabbar button{background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 4px 8px;min-height:56px;font:600 12px var(--sans);color:var(--muted);cursor:pointer}
 .tabbar button svg{width:23px;height:23px}
@@ -693,9 +707,9 @@ function boot(u){   // one boot per user, even if both getSession and onAuthStat
   booting=(async()=>{USER=u;LOADED=false;READY=false;mt("setUser",u.id);surveyChecked=false;render();
     try{const k="as-sat-visits:"+u.id;localStorage.setItem(k,String((+localStorage.getItem(k)||0)+1))}catch(e){}
     await Promise.all([loadProgress(),loadEnt()]);lastRefresh=Date.now();
-    await Promise.all([recordSignup(),claimInvite().then(loadInvites),redeemGift(),loadGroups()]);
+    await Promise.all([recordSignup(),claimInvite().then(loadInvites),redeemGift(),loadGroups(),loadLeague()]);
     if(groupPending())tab="friends";
-    publishStats().then(()=>GROUPS[0]?loadBoard(GROUPS[0].id):null).then(()=>{if(tab==="today"&&!S)render()});
+    publishStats().then(()=>Promise.all([GROUPS[0]?loadBoard(GROUPS[0].id):null,LEAGUE&&LEAGUE.joined?loadLeague():null])).then(()=>{if(tab==="today"&&!S)render()});
     FRESH=!ENG.history().some(e=>e.kind==="answer"||e.kind==="migrated");
     READY=true;render();syncPush().catch(()=>{})})();
   return booting}
@@ -853,7 +867,7 @@ function learnDone(known){
 }
 function next(){S.pos++;S.answered=false;if(S.pos>=S.q.length)pushEvents();render()}
 function endSession(){if(S&&!S.ended)mt("track","session_end",{mode:S.mode==="boss"?"unit_test":"daily",done:false,ms:Date.now()-(S.t0||Date.now()),at_item:S.pos,items:S.q.length,first:S.first,firstOk:S.firstOk});
-  S=null;pushEvents();mt("flush");render();publishStats().then(()=>{BOARD={};if(GROUPS[0])return loadBoard(GROUPS[0].id)}).then(()=>{if(tab==="today"&&!S)render()})}
+  S=null;pushEvents();mt("flush");render();publishStats().then(()=>{BOARD={};return Promise.all([GROUPS[0]?loadBoard(GROUPS[0].id):null,LEAGUE&&LEAGUE.joined?loadLeague():null])}).then(()=>{if(tab==="today"&&!S)render()})}
 function finishBoss(){
   if(S.done)return;S.done=true;
   const n=Object.values(S.res).filter(Boolean).length,tot=S.q.length;
@@ -1185,6 +1199,7 @@ function renderToday(){
       ${trialLine}${goalLine()||planLine()}
     </section>
     ${!paid()&&!trialDone()?unlockBarHTML():""}
+    ${raceHTML()}
     ${(()=>{const ms=todayMilestone();return ms?`<p class="milestone"><span aria-hidden="true">✓</span> ${ms}</p>`:""})()}
     ${!paid()&&trialDone()?unlockCard("You finished the free trial","You learned all 30 trial words. Keep going with the full 650-word program; your progress carries over."):""}
     ${whatsNewHTML()}
@@ -1359,7 +1374,7 @@ function clearGroupPending(){try{localStorage.removeItem(GROUP_KEY)}catch(e){}GP
 async function loadGroups(){if(DEMO||!sb)return;try{const {data}=await sb.rpc("my_groups");GROUPS=Array.isArray(data)?data:[];
   if(!GROUPS.some(g=>g.id===GSEL))GSEL=GROUPS.length?GROUPS[0].id:null}catch(e){}}
 function weekStartDay(t){const dow=new Date(dayKey(t)+"T00:00:00Z").getUTCDay();return t-((dow+6)%7)}
-async function publishStats(){if(DEMO||!sb||!USER||!ENG||!GROUPS.length)return;const t=dayNum(),mon=weekStartDay(t);
+async function publishStats(){if(DEMO||!sb||!USER||!ENG||!(GROUPS.length||(LEAGUE&&LEAGUE.joined)))return;const t=dayNum(),mon=weekStartDay(t);
   try{await sb.rpc("publish_stats",{p_day:dayKey(t),p_today_ms:Math.round(studyMs(dayKey(t),dayKey(t))),p_week_start:dayKey(mon),
     p_week_ms:Math.round(studyMs(dayKey(mon),dayKey(t))),p_streak:streak(),p_learned:counts().learned})}catch(e){}}
 async function loadBoard(id){if(DEMO||!sb||!id)return;try{const {data}=await sb.rpc("group_board",{p_group:id});if(Array.isArray(data))BOARD[id]=data}catch(e){}}
@@ -1393,6 +1408,8 @@ function pendingHTML(){const code=groupPending();if(!code)return "";
 function renderFriends(){const n=INV.friends,e=new Set(earned()),g=GROUPS.find(x=>x.id===GSEL);
   app.innerHTML=`<h1>Friends</h1>
     <p class="muted" style="margin:0 0 14px">No tutor needed: study together, see who's on a roll, and cheer each other on.</p>
+    <div class="seg" role="tablist"><button role="tab" data-ftab="groups" aria-selected="${FTAB!=="league"||!!groupPending()}">Study groups</button><button role="tab" data-ftab="league" aria-selected="${FTAB==="league"&&!groupPending()}">Weekly league</button></div>
+    ${FTAB==="league"&&!groupPending()?leagueHTML():`
     ${pendingHTML()}
     ${g?`${GROUPS.length>1?`<div class="gchips">${GROUPS.map(x=>`<button data-g-sel="${x.id}" aria-pressed="${x.id===GSEL}">${esc(x.name)}</button>`).join("")}</div>`:""}
       <section class="group"><div class="ghead"><div><b>${esc(g.name)}</b><span>${g.members} member${g.members===1?"":"s"} · code ${esc(g.code)}</span></div><button class="btn" data-g-invite>Invite</button></div>
@@ -1409,8 +1426,9 @@ function renderFriends(){const n=INV.friends,e=new Set(earned()),g=GROUPS.find(x
     ${inviteHTML()}
     <h2>Friend badges</h2>
     <div class="badges">${badgeList().filter(b=>/^buddy/.test(b.id)).map(b=>`<div class="badge ${e.has(b.id)?"on":""}"><i aria-hidden="true">${b.g}</i><b>${b.n}</b>${e.has(b.id)?"Earned":b.d}</div>`).join("")}</div>
-    <p class="small muted" style="margin-top:14px">We never read your contacts or send messages for you. Invites earn badges only.</p>`;
+    <p class="small muted" style="margin-top:14px">We never read your contacts or send messages for you. Invites earn badges only.</p>`}`;
   const ig=document.getElementById("inviteGo");if(ig)ig.onclick=()=>shareInvite(ig);
+  if(!DEMO&&FTAB==="league"&&LEAGUE&&LEAGUE.joined&&!LEAGUE.rows)loadLeague().then(()=>{if(tab==="friends")render()});
   if(!DEMO){
     if(groupPending()&&!GPEND_NAME)sb.rpc("group_name",{p_code:groupPending()}).then(({data})=>{if(data){GPEND_NAME=data;if(tab==="friends")render()}}).catch(()=>{});
     if(g&&!BOARD[g.id])publishStats().then(()=>loadBoard(g.id)).then(()=>{if(tab==="friends")render()});
@@ -1423,7 +1441,7 @@ async function shareGroup(btn){const g=GROUPS.find(x=>x.id===GSEL);if(!g)return;
   const out=btn.closest("section").querySelector(".ilink");mt("track","group_invite",{});
   if(navigator.share){try{await navigator.share({title:"A's SAT Words",text,url});return}catch(e){if(e&&e.name==="AbortError")return}}
   try{await navigator.clipboard.writeText(text+" "+url);if(out)out.textContent="Link copied: "+url}catch(e){if(out)out.textContent=url}}
-const GMSG={signin:"Please sign in first.",name:"Use 1 to 24 characters for the group name and 1 to 16 for your nickname.",limit:"You can be in up to 5 groups.",
+const GMSG={signin:"Please sign in first.",name:"Group names: 1 to 24 characters. Nicknames: 1 to 16 characters, no email, phone number or swear words.",limit:"You can be in up to 5 groups.",
   unknown:"That group code didn't work. Check it with your friend.",full:"This group is full (30 members).",error:"Couldn't reach the server. Please try again."};
 async function groupAction(btn){const box=btn.closest("section,details"),msg=box&&box.querySelector(".gmsg"),say=t=>{if(msg)msg.textContent=t};
   const val=id=>{const el=document.getElementById(id);return el?el.value.trim():""};
@@ -1455,6 +1473,66 @@ function groupStripHTML(){const g=GROUPS[0];if(!g)return "";const rows=BOARD[g.i
   if(!rows)return `<section class="friendstrip"><img src="${IMG("cheer")}" alt=""><div><b>${esc(g.name)}</b><span>See how your group is doing</span></div><button class="btn" data-tab-go="friends">Open</button></section>`;
   const R=ranked(rows),i=R.findIndex(r=>r.me),today=rows.filter(r=>r.today_ms>0).length;
   return `<section class="friendstrip"><img src="${IMG("cheer")}" alt=""><div><b>${esc(g.name)} · you're #${i+1}</b><span>${today} of ${rows.length} studied today${R[0]&&!R[0].me&&R[0].week_ms>0?` · ${esc(R[0].nick)} leads`:""}</span></div><button class="btn" data-tab-go="friends">Open</button></section>`}
+/* ---------- race: you vs last week, goal pace, weekly league (owner 2026-12-21) ---------- */
+let LEAGUE=null,FTAB="groups";
+const TIERS=[{n:"Bronze",c:"#B87333"},{n:"Silver",c:"#8E99A8"},{n:"Gold",c:"#D9A400"},{n:"Platinum",c:"#3E9C94"},{n:"Diamond",c:"#5B6EE0"}];
+const NICK_RE=/^(?!.*@)(?!.*\d{6,})(?!.*(fuck|shit|bitch|dick|porn|sex|씨발|시발|병신|좆|개새|섹스|ㅅㅂ|ㅂㅅ)).{1,16}$/i;
+async function loadLeague(){if(DEMO||!sb||!USER)return;try{const {data}=await sb.rpc("league_board",{p_week:dayKey(weekStartDay(dayNum()))});if(data)LEAGUE=data}catch(e){}}
+function tierPill(t){const T=TIERS[(t||1)-1];return `<span class="tier" style="--tc:${T.c}">${T.n}</span>`}
+function leagueRank(){if(!LEAGUE||!LEAGUE.joined||!Array.isArray(LEAGUE.rows))return null;const R=LEAGUE.rows,i=R.findIndex(r=>r.me);return i<0?null:{i,n:R.length,R}}
+function weekInfo(){const t=dayNum(),mon=weekStartDay(t);return{t,mon,left:6-(t-mon)}}
+function raceNumbers(){const {t,mon}=weekInfo();const thisW=studyMs(dayKey(mon),dayKey(t)),lastSame=studyMs(dayKey(mon-7),dayKey(t-7)),lastFull=studyMs(dayKey(mon-7),dayKey(mon-1));
+  const days=ENG?ENG.studyDays():[];let best=0;
+  if(days.length){for(let w=weekStartDay(ASCore.dayIndex(days[0]));w<=mon-7;w+=7)best=Math.max(best,studyMs(dayKey(w),dayKey(w+6)))}
+  return{thisW,lastSame,lastFull,best}}
+function paceLine(){if(!ENG)return "";const left=counts().unseen;if(!left)return "";const t=dayNum(),days=ENG.studyDays();if(days.length<2)return `<p class="pace">Your pace shows after two study days.</p>`;
+  const span=Math.min(7,t-ASCore.dayIndex(days[0])+1);let n=0;for(let k=0;k<span;k++)n+=ENG.dayStats(dayKey(t-k)).newWords||0;
+  const rate=n/span,q=plan90(),gp=goalPlan(),target=gp&&gp.goal>t?gp.goal:(q&&!q.over&&q.end>t?q.end:null),what=gp&&gp.goal>t?"your goal":"the 90-day plan";
+  if(!rate)return `<p class="pace warn"><b>Pace:</b> no new words in the last ${span} days.${target?` ${Math.ceil(left/Math.max(1,target-t))} a day still makes ${what}.`:""}</p>`;
+  const proj=t+Math.ceil(left/rate);
+  if(!target)return `<p class="pace"><b>Pace:</b> about ${Math.round(rate)} new words a day. All ${counts().T.toLocaleString("en-US")} by ${fmtDay(proj).replace(/, \d{4}$/,"")}.</p>`;
+  const d=target-proj;
+  return d>=0?`<p class="pace ok"><b>On pace:</b> ${d?d+" day"+(d===1?"":"s")+" ahead of "+what:"right on "+what}. Finish ${fmtDay(proj).replace(/, \d{4}$/,"")}.</p>`
+    :`<p class="pace warn"><b>${-d} day${d===-1?"":"s"} behind ${what}.</b> Now about ${Math.round(rate)} new words a day; ${Math.ceil(left/Math.max(1,target-t))} a day catches up.</p>`}
+function raceHTML(){if(!ENG||!ENG.studyDays().length)return "";const x=raceNumbers(),{left}=weekInfo(),max=Math.max(x.thisW,x.lastFull,1);
+  const diff=x.thisW-x.lastSame;
+  const vs=!x.lastFull?`Your first week here: set the bar.`:diff>=0?`<b>${diff?fmtMin(diff)+" ahead of":"Level with"} last week</b> at this point.`:`<b>${fmtMin(-diff)} behind last week</b> at this point. One session catches up.`;
+  const best=x.best?(x.thisW>=x.best&&x.thisW>0?`New best week! 🎉`:`Best week ${fmtMin(x.best)} · ${fmtMin(x.best-x.thisW)} to beat it`):"";
+  const lr=leagueRank();let lg;
+  if(lr){const me=lr.R[lr.i],third=lr.R[2],T=TIERS[(LEAGUE.tier||1)-1];
+    lg=`<button class="raceleague" data-l-open>${tierPill(LEAGUE.tier)}<span><b>#${lr.i+1} of ${lr.n}</b> in your league · ${lr.i<3?(LEAGUE.tier<5?"move-up zone":"top of Diamond"):third?fmtMin(Math.max(60000,third.week_ms-me.week_ms+60000))+" to the top 3":""}</span><span aria-hidden="true">›</span></button>`}
+  else lg=`<button class="raceleague" data-l-open><span class="tier" style="--tc:#B87333">League</span><span><b>Weekly league</b> · race students like you</span><span aria-hidden="true">›</span></button>`;
+  return `<section class="race" aria-label="This week's race"><div class="rtop"><b>This week's race</b><span>${left?"Ends in "+left+" day"+(left===1?"":"s"):"Last day of the week"}</span></div>
+    <div class="rrow"><span>This week</span><div class="rbar"><i style="width:${x.thisW/max*100}%"></i></div><b>${fmtMin(x.thisW)}</b></div>
+    <div class="rrow last"><span>Last week</span><div class="rbar"><i style="width:${x.lastFull/max*100}%"></i>${x.lastFull?`<em style="left:${x.lastSame/max*100}%" title="Last week by this day"></em>`:""}</div><b>${fmtMin(x.lastFull)}</b></div>
+    <p class="rvs">${vs}${best?` <span class="muted">${best}</span>`:""}</p>
+    ${paceLine()}
+    ${lg}</section>`}
+const LEAGUE_SHARE="League members see your nickname and this week's study time. Never your email, name, answers or missed words. You can leave anytime.";
+function leagueHTML(){
+  if(!LEAGUE||!LEAGUE.joined)return `<section class="gintro league"><b>Weekly league</b><p>Every Monday you race up to 20 students by study time. The top 3 move up: Bronze, Silver, Gold, Platinum, Diamond. No friends needed.</p></section>
+    <div class="gform"><label class="flabel" for="lNick">Your nickname in the league</label><input id="lNick" class="field" maxlength="16" value="${esc((GROUPS[0]&&GROUPS[0].nick)||state.settings.name||"")}" placeholder="e.g. Mia">
+    <p class="small muted">${LEAGUE_SHARE}</p><button class="btn wide" data-l-join>Join this week's league</button><p class="small gmsg" aria-live="polite"></p></div>`;
+  const lr=leagueRank();if(!lr)return `<p class="small muted">Loading your league…</p>`;
+  const {left}=weekInfo(),n=lr.n,up=LEAGUE.tier<5?TIERS[LEAGUE.tier].n:null;
+  return `<section class="group"><div class="ghead"><div><b>${tierPill(LEAGUE.tier)} league</b><span>${n} student${n===1?"":"s"} · ${left?"ends in "+left+" day"+(left===1?"":"s"):"last day"}${up?" · top 3 move up to "+up:""}</span></div></div>
+    <ol class="board">${lr.R.map((r,i)=>{const zone=i<3&&r.week_ms>0&&n>=2&&up?"up":(n>=8&&i>=n-3)||(!r.week_ms&&i>=3)?"down":"";
+      return `<li class="${r.me?"me":""} ${zone}"><span class="rk">${i+1}</span><span class="who"><b>${esc(r.nick)}${r.me?" <em>me</em>":""}</b><span>${zone==="up"?"▲ move-up zone":zone==="down"?"▼ move-down zone":""}</span></span><span class="wk"><b>${fmtMin(r.week_ms)}</b><span>this week</span></span></li>`}).join("")}</ol>
+    ${n<4?`<p class="small muted" style="margin:10px 0 0">Your league fills up as more students join this week.</p>`:""}</section>
+    <details class="gmore"><summary>League options</summary><p class="small muted">Nickname: ${esc(LEAGUE.nick||"")}. No study time last week moves you down one league.</p>
+      <div class="actions"><button class="btn ghost" data-l-leave>Leave the league</button></div></details>`}
+async function leagueClick(e){const t=e.target;let b;
+  if((b=t.closest("[data-ftab]"))){FTAB=b.dataset.ftab;render();return true}
+  if(t.closest("[data-l-open]")){FTAB="league";goTab("friends");return true}
+  if((b=t.closest("[data-l-join]"))){const m=b.parentNode.querySelector(".gmsg"),v=document.getElementById("lNick").value.trim();
+    if(DEMO){m.textContent="Demo mode: the league needs an account.";return true}
+    if(!NICK_RE.test(v)){m.textContent=GMSG.name;return true}
+    b.disabled=true;let r=null;try{const {data}=await sb.rpc("join_league",{p_nick:v});r=data}catch(x){}
+    if(!r||r.status!=="ok"){b.disabled=false;m.textContent=GMSG[(r&&r.status)||"error"]||GMSG.error;return true}
+    mt("milestone","league_joined");await loadLeague();await publishStats();await loadLeague();render();return true}
+  if(t.closest("[data-l-leave]")){if(!confirm("Leave the weekly league? Other students will no longer see you."))return true;
+    try{await sb.rpc("leave_league")}catch(x){}LEAGUE={joined:false};render();return true}
+  return false}
 function friendCardHTML(){ // one-time celebration: you joined through a friend, or a friend joined with your link
   if(INV_NEW==="joined")return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>You joined with a friend's invite.</b><p>Study buddy badge earned. Keep each other going: same 15 minutes a day.</p><button id="friendGo">Let's go</button></div></div>`;
   if(USER&&INV.friends>friendsSeen())return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>${INV.friends-friendsSeen()===1?"A friend":INV.friends-friendsSeen()+" friends"} joined with your link!</b><p>${INV.friends} study buddy${INV.friends===1?"":"s"} so far. Studying together keeps the streak alive.</p><button id="friendGo">Nice</button></div></div>`;
@@ -1748,6 +1826,7 @@ app.addEventListener("click",e=>{
   if(e.target.closest("[data-install]")){if(installEvt){const ev=installEvt;installEvt=null;ev.prompt();Promise.resolve(ev.userChoice).finally(()=>{if(onToday())render()})}return}
   const ut=e.target.closest("[data-unittest]");if(ut){startBoss(state.settings.track,+ut.dataset.unittest);return}
   const iv=e.target.closest("[data-invite]");if(iv){shareInvite(iv);return}
+  if(e.target.closest("[data-ftab],[data-l-open],[data-l-join],[data-l-leave]")){leagueClick(e);return}
   if(e.target.closest("[data-g-create],[data-g-join],[data-g-pjoin],[data-g-pskip],[data-g-sel],[data-g-invite],[data-g-cheer],[data-g-leave],[data-g-nick]")){groupClick(e);return}
   if(e.target.closest("[data-gift-ok]")){GIFT_NEW=null;render();return}
   const gg=e.target.closest("[data-gift-go]");if(gg){const box=gg.closest(".giftform"),inp=box.querySelector(".giftIn"),m=box.querySelector(".giftMsg"),v=inp.value.trim();

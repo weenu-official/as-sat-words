@@ -475,3 +475,38 @@ test("study group: create, a friend joins by link, both see the ranking with tod
   await expect(page.locator(".board")).toHaveCount(0);
   await expect(page.locator(".gintro")).toBeVisible();
 });
+
+test("race and league: this week vs last week on Today, join the weekly league, ranking, move up after a top-3 week", async ({ page }) => {
+  await signIn(page, "racer@example.com");
+  // a little study so the race card has a week to show
+  await page.click("#go");
+  let answered = 0;
+  for (let k = 0; k < 40 && answered < 3; k++) { const r = await step(page); if (r === "answered") answered++; if (r === "none" || r === "end") break; }
+  await page.click("#quit");
+  await expect(page.locator(".race")).toContainText("This week's race");
+  await expect(page.locator(".race")).toContainText("Your first week here");
+  await expect(page.locator(".race .pace")).toContainText("after two study days");
+  // two students already race this week in Bronze; last week Racer won a Bronze league of 2, so Racer moves up to Silver
+  await page.evaluate(() => { const db = __fake.load(), wk = dayKey(weekStartDay(dayNum())), prev = dayKey(weekStartDay(dayNum()) - 7), m = 60000;
+    db.league_members = [{ user_id: "u-leo", nickname: "Leo" }, { user_id: "u-yuna", nickname: "Yuna" }, { user_id: "u-old", nickname: "Old" }];
+    db.league_weeks = [{ week_start: wk, user_id: "u-leo", tier: 2, bucket: 0, week_ms: 50 * m }, { week_start: wk, user_id: "u-yuna", tier: 1, bucket: 0, week_ms: 20 * m },
+      { week_start: prev, user_id: USER.id, tier: 1, bucket: 0, week_ms: 30 * m }, { week_start: prev, user_id: "u-old", tier: 1, bucket: 0, week_ms: 10 * m }];
+    __fake.save(db); });
+  await page.click(".race [data-l-open]");
+  await expect(page.locator('.seg [data-ftab="league"]')).toHaveAttribute("aria-selected", "true");
+  await page.fill("#lNick", "me@mail.com"); await page.click("[data-l-join]");
+  await expect(page.locator(".gmsg")).toContainText("no email");
+  await page.fill("#lNick", "Racer"); await page.click("[data-l-join]");
+  await expect(page.locator(".group .tier")).toHaveText("Silver");
+  await expect(page.locator(".board li")).toHaveCount(2);                       // Leo is in Silver too
+  await expect(page.locator(".board li").first()).toContainText("Leo");
+  await expect(page.locator(".board li.me")).toContainText("Racer");
+  await page.click('.tabbar button[data-tab="today"]');
+  await expect(page.locator(".race .raceleague")).toContainText("#2 of 2");
+  // leave: nobody sees Racer any more
+  await page.click(".race [data-l-open]");
+  page.once("dialog", d => d.accept());
+  await page.click(".gmore summary"); await page.click("[data-l-leave]");
+  await expect(page.locator("[data-l-join]")).toBeVisible();
+  expect(await page.evaluate(() => __fake.load().league_weeks.filter(r => r.user_id === USER.id).length)).toBe(0);
+});

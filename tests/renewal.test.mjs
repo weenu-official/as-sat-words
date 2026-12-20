@@ -145,3 +145,21 @@ test("R13 study groups: additive migration, members only, nothing shared before 
   assert.match(t, /스터디 그룹을 만들거나/); assert.match(t, /create a study group/);
   assert.match(p, /스터디 그룹\(선택\)/); assert.match(p, /Study groups \(optional\)/);
 });
+
+test("R14 weekly league: additive, opt-in, real members only, nickname filter, leave deletes, legal text", () => {
+  const m = read("supabase/migrations/20261222000100_weekly_league.sql");
+  assert.ok(!/\b(drop table|drop column|truncate)\b/i.test(m), "additive only");
+  assert.match(m, /revoke all on public\.league_members, public\.league_weeks from anon, authenticated/);
+  assert.match(m, /if nick is null then return jsonb_build_object\('joined', false\)/, "only members who joined see a league");
+  assert.match(m, /if pr\.week_ms > 0 and rk <= 3 and n >= 2 then t := least\(5, t \+ 1\)/, "top 3 move up");
+  assert.match(m, /elsif pr\.week_ms = 0 or \(n >= 8 and rk > n - 3\) then t := greatest\(1, t - 1\)/, "bottom 3 or no study move down");
+  assert.match(m, /bucket, week_ms\)\s+values \(wk, uid, t, k \/ 20/, "20 a league");
+  assert.match(m, /delete from league_weeks where user_id = auth\.uid\(\);\s+delete from league_members where user_id = auth\.uid\(\)/, "leaving deletes the records");
+  assert.match(m, /k !~ '@' and k !~ '\[0-9\]\{6,\}'/, "no email or phone in nicknames");
+  assert.ok(!/insert into league_members[^;]*'bot|fake/i.test(m), "no bots");
+  const app = read("public/app/index.html");
+  assert.match(app, /function raceHTML\(\)/); assert.match(app, /function paceLine\(\)/); assert.match(app, /Never your email, name, answers or missed words\. You can leave anytime\./);
+  const t = read("public/legal/terms.html"), p = read("public/legal/privacy.html");
+  assert.match(t, /주간 리그에 참여할 수 있습니다/); assert.match(t, /join the weekly league/);
+  assert.match(p, /주간 리그\(선택\)/); assert.match(p, /Weekly league \(optional\)/);
+});
