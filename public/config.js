@@ -17,6 +17,10 @@ window.AS_CONFIG = {
   priceBundle: "pri_01m9ph474m546n7ejsf12xv91v",            // pri_... (1,100-word bundle: 2 years)
   priceExtension: "pri_01m3tdensf5qhzd770thq1vwgs",         // pri_... (old 30-day extension: no longer sold; kept for old payments)
 
+  // iPhone / Android apps: in-app purchase through RevenueCat (public SDK keys, safe to ship). Empty key = buying is off in that app.
+  // Product ids must match App Store Connect and Google Play Console, and the RC_PRODUCT_* secrets of revenuecat-webhook.
+  iap: { appleKey: "", googleKey: "", products: { program: "asat_program_1y", advanced: "asat_advanced_1y", bundle: "asat_bundle_2y" } },
+
   // Labels shown in the app. Paddle checkout always shows the exact local price and tax.
   displayPrices: {
     en: { program: "$29 launch price (reg. $39)", advanced: "$29", bundle: "$59" },

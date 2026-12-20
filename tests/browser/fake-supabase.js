@@ -158,12 +158,24 @@
       if (CH.some(c => c.to_member === m.id && c.from_user === u.id && c.day === today)) return ok("already");
       CH.push({ group_id: m.group_id, from_user: u.id, to_member: m.id, day: today }); save(db); return ok("ok");
     }
+    if (name === "report_nickname") {   // migration 20261223000000_app_store.sql
+      (db.ugc_reports || (db.ugc_reports = [])).push({ reporter: u.id, place: args.p_place, nickname: args.p_nick, reason: args.p_reason }); save(db); return { data: true, error: null }; }
     if (name === "my_invites") return { data: { friends: refs.filter(r => r.inviter_id === u.id).length, joined: refs.some(r => r.invitee_id === u.id) }, error: null };
     return { data: null, error: { message: "unknown function " + name } };
   }
   window.supabase = { createClient() { return {
     from: q, rpc,
-    functions: { invoke: async () => ({ data: {}, error: null }) },
+    functions: { invoke: async (fn, opts) => {
+      if (fn !== "delete-account") return { data: {}, error: null };
+      const s = getSession(); if (!s) return { data: null, error: { message: "signin" } };
+      if (!opts || !opts.body || opts.body.confirm !== "DELETE") return { data: { ok: false }, error: { message: "confirm" } };
+      const db = load(), id = s.user.id;
+      for (const t of Object.keys(db)) if (Array.isArray(db[t])) {
+        if (t === "payments") db[t].forEach(r => { if (r.user_id === id) r.user_id = null; });
+        else db[t] = db[t].filter(r => r.user_id !== id && r.inviter_id !== id && r.invitee_id !== id);
+      }
+      (db.deleted_users || (db.deleted_users = [])).push(id); save(db); return { data: { ok: true }, error: null };
+    } },
     auth: {
       onAuthStateChange(cb) { listeners.push(cb); const s = getSession(); setTimeout(() => cb("INITIAL_SESSION", s), 0); return { data: { subscription: { unsubscribe() {} } } }; },
       async getSession() { return { data: { session: getSession() } }; },

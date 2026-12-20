@@ -118,7 +118,7 @@ test("R11 free access codes: additive migration, one per account, same access ru
   assert.match(m, /if pc\.kind = 'bundle' then adv := coalesce\(adv, now\(\)\)/);
   assert.match(m, /grant execute on function public\.redeem_promo\(text\) to authenticated/);
   const app = read("public/app/index.html");
-  assert.match(app, /get\("gift"\)/); assert.match(app, /sb\.rpc\("redeem_promo"/); assert.match(app, /function giftFormHTML\(\)\{if\(paid\(\)\|\|DEMO\)return ""/);
+  assert.match(app, /get\("gift"\)/); assert.match(app, /sb\.rpc\("redeem_promo"/); assert.match(app, /function giftFormHTML\(\)\{if\(paid\(\)\|\|DEMO\|\|\(window\.ASNative&&ASNative\.on\)\)return ""/);
   const t = read("public/legal/terms.html");
   assert.match(t, /무료 이용 코드는 계정당 1번만/); assert.match(t, /One free access code per account/);
 });
@@ -162,4 +162,36 @@ test("R14 weekly league: additive, opt-in, real members only, nickname filter, l
   const t = read("public/legal/terms.html"), p = read("public/legal/privacy.html");
   assert.match(t, /주간 리그에 참여할 수 있습니다/); assert.match(t, /join the weekly league/);
   assert.match(p, /주간 리그\(선택\)/); assert.match(p, /Weekly league \(optional\)/);
+});
+
+test("R15 store apps: in-app purchase rules, webhook auth, account deletion, report, store rules in the app", async () => {
+  const { rcDecision } = await import("../supabase/functions/_shared/iap.mjs");
+  const P = { program: "asat_program_1y", advanced: "asat_advanced_1y", bundle: "asat_bundle_2y" };
+  const uid = "0b6f1a2e-3c4d-4e5f-8a9b-0c1d2e3f4a5b";
+  const ev = e => ({ event: { app_user_id: uid, product_id: "asat_program_1y", transaction_id: "1000", environment: "PRODUCTION", ...e } });
+  assert.deepEqual(rcDecision(ev({ type: "NON_RENEWING_PURCHASE" }), P).action, "grant");
+  assert.equal(rcDecision(ev({ type: "NON_RENEWING_PURCHASE" }), P).kind, "program");
+  assert.equal(rcDecision(ev({ type: "NON_RENEWING_PURCHASE", product_id: "asat_bundle_2y" }), P).kind, "bundle");
+  assert.equal(rcDecision(ev({ type: "NON_RENEWING_PURCHASE" }), P).txId, "rc:1000");
+  assert.equal(rcDecision(ev({ type: "CANCELLATION" }), P).action, "refund");
+  assert.equal(rcDecision(ev({ type: "NON_RENEWING_PURCHASE", product_id: "other" }), P).action, "ignore");
+  assert.equal(rcDecision(ev({ type: "NON_RENEWING_PURCHASE", app_user_id: "$RCAnonymousID:abc", aliases: [] }), P).action, "ignore", "anonymous buyers never get access");
+  assert.equal(rcDecision(ev({ type: "NON_RENEWING_PURCHASE", app_user_id: "$RCAnonymousID:abc", aliases: [uid] }), P).userId, uid);
+  assert.equal(rcDecision(ev({ type: "TEST" }), P).action, "ignore");
+  assert.equal(rcDecision(ev({ type: "NON_RENEWING_PURCHASE", environment: "SANDBOX" }), P).sandbox, true);
+  const wh = read("supabase/functions/revenuecat-webhook/index.ts");
+  assert.match(wh, /if \(!AUTH \|\| !same\(req\.headers\.get\("authorization"\)/, "webhook needs the shared secret");
+  assert.match(wh, /eq\("transaction_id", d\.txId\)\.maybeSingle\(\);\s+if \(seen\) return/, "a purchase grants once");
+  assert.match(wh, /grant\(ent, d\.kind/, "same access rules as the website");
+  const del = read("supabase/functions/delete-account/index.ts");
+  assert.match(del, /if \(body\?\.confirm !== "DELETE"\)/); assert.match(del, /auth\.admin\.deleteUser\(uid\)/); assert.match(del, /if \(!uid\) return/);
+  const mig = read("supabase/migrations/20261223000000_app_store.sql");
+  assert.ok(!/\b(drop table|drop column|truncate)\b/i.test(mig), "additive only");
+  assert.match(mig, /revoke all on public\.ugc_reports from anon, authenticated/);
+  const app = read("public/app/index.html"), nat = read("public/app/native.js");
+  assert.match(app, /<script src="\/app\/native\.js"><\/script>/);
+  assert.match(app, /if\(window\.ASNative&&ASNative\.on\)\{const m=document\.getElementById\("buyMsg"\),r=await ASNative\.buy/, "the apps buy through the store, never the web checkout");
+  assert.match(app, /Delete my account/); assert.match(app, /Restore purchases/);
+  assert.match(nat, /appUserID: userId/, "purchases are tied to the signed-in account");
+  assert.ok(!/paddle/i.test(nat));
 });

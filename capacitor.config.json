@@ -1,0 +1,14 @@
+{
+  "appId": "com.weenu.asatwords",
+  "appName": "A's SAT Words",
+  "webDir": "native-www",
+  "backgroundColor": "#FBF5EA",
+  "server": { "androidScheme": "https", "iosScheme": "capacitor" },
+  "ios": { "contentInset": "never", "scrollEnabled": true, "limitsNavigationsToAppBoundDomains": false },
+  "android": { "allowMixedContent": false },
+  "plugins": {
+    "SplashScreen": { "launchAutoHide": false, "backgroundColor": "#000000", "showSpinner": false },
+    "StatusBar": { "style": "LIGHT", "backgroundColor": "#FBF5EA", "overlaysWebView": false },
+    "LocalNotifications": { "iconColor": "#1B2556" }
+  }
+}

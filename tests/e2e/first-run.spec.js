@@ -510,3 +510,81 @@ test("race and league: this week vs last week on Today, join the weekly league, 
   await expect(page.locator("[data-l-join]")).toBeVisible();
   expect(await page.evaluate(() => __fake.load().league_weeks.filter(r => r.user_id === USER.id).length)).toBe(0);
 });
+
+// a stand-in for the iPhone app shell (Capacitor + RevenueCat + notifications), so the app's native mode runs in the browser
+const FAKE_NATIVE = () => {
+  window.__nat = { scheduled: [], opened: [], purchased: [] };
+  const products = [{ identifier: "asat_program_1y", priceString: "₩39,000" }, { identifier: "asat_bundle_2y", priceString: "₩79,000" }, { identifier: "asat_advanced_1y", priceString: "₩39,000" }];
+  window.Capacitor = { isNativePlatform: () => true, getPlatform: () => "ios", Plugins: {
+    Purchases: {
+      configure: async () => {}, getProducts: async () => ({ products }), logOut: async () => {}, restorePurchases: async () => ({}),
+      purchaseStoreProduct: async ({ product }) => {   // the store charges, RevenueCat calls revenuecat-webhook, the webhook writes entitlements
+        __nat.purchased.push(product.identifier);
+        const db = JSON.parse(localStorage.getItem("__fakedb") || "{}"), s = JSON.parse(localStorage.getItem(Object.keys(localStorage).find(k => /session/i.test(k))) || "null");
+        const uid = s && s.user && s.user.id, now = Date.now();
+        db.entitlements = (db.entitlements || []).filter(r => r.user_id !== uid).concat([{ user_id: uid, program_start: new Date(now).toISOString(), expires_at: new Date(now + 365 * 864e5).toISOString(), advanced_start: null }]);
+        localStorage.setItem("__fakedb", JSON.stringify(db)); return {};
+      } },
+    LocalNotifications: { cancel: async () => {}, requestPermissions: async () => ({ display: "granted" }), schedule: async o => { __nat.scheduled.push(o); } },
+    Browser: { open: async o => { __nat.opened.push(o.url); } },
+    App: { addListener: () => {} }, StatusBar: { setStyle: () => {} }, SplashScreen: { hide: () => {} },
+  } };
+};
+
+test("iPhone app: store prices, no web checkout or code box, in-app purchase opens the words, daily notification, restore", async ({ page }) => {
+  await page.addInitScript(FAKE_NATIVE);
+  await signIn(page, "app@example.com");
+  expect(await page.evaluate(() => document.documentElement.classList.contains("native-ios"))).toBe(true);
+  await expect(page.locator("header .about")).toBeHidden();
+  await expect(page.locator(".unlockbar")).toContainText("₩39,000");
+  await expect(page.locator(".unlockbar")).not.toContainText("free access code");
+  await expect(page.locator(".unlockbar .giftform")).toHaveCount(0);
+  await page.click('.tabbar button[data-tab="parent"]');
+  await expect(page.locator(".acct")).toContainText("Apple");                 // refunds go through Apple in the app
+  await expect(page.locator("[data-restore]")).toBeVisible();
+  await page.check("#guardianOk");
+  await page.click('[data-buy="program"]');
+  await expect(page.locator("#app")).toContainText("Parent area", { timeout: 15000 });   // paid: the parent area asks for a PIN next, same as on the web
+  expect(await page.evaluate(() => paid())).toBe(true);
+  expect(await page.evaluate(() => __nat.purchased)).toEqual(["asat_program_1y"]);
+  expect(await page.evaluate(() => typeof Paddle)).toBe("undefined");      // the web checkout never loaded
+  // daily notification on the device
+  await page.click(".gearbtn");
+  await page.click("[data-natrem='1']");
+  await expect(page.locator("[data-natrem='0']")).toBeVisible();
+  const sch = await page.evaluate(() => __nat.scheduled[0].notifications[0].schedule.on);
+  expect(typeof sch.hour).toBe("number");
+});
+
+test("delete my account: typed DELETE and a confirm, then the account's data is gone and payments stay without the user", async ({ page }) => {
+  await signIn(page, "bye@example.com");
+  await page.click("#go"); for (let k = 0; k < 6; k++) { const r = await step(page); if (r === "none" || r === "end") break; } await page.click("#quit");
+  await page.evaluate(() => { const db = __fake.load(); (db.payments || (db.payments = [])).push({ transaction_id: "t1", user_id: USER.id, kind: "program" }); __fake.save(db); });
+  await page.click(".gearbtn");
+  await page.click("details.danger summary");
+  await expect(page.locator("#delGo")).toBeDisabled();
+  await page.fill("#delType", "delete");
+  await expect(page.locator("#delGo")).toBeEnabled();
+  page.on("dialog", d => d.accept());
+  const uid = await page.evaluate(() => USER.id);
+  await page.click("#delGo");
+  await expect(page.locator("#emGo")).toBeVisible({ timeout: 15000 });     // back on the sign-in screen
+  const db = await page.evaluate(() => __fake.load());
+  expect((db.learning_events || []).filter(r => r.user_id === uid).length).toBe(0);
+  expect(db.payments.find(r => r.transaction_id === "t1").user_id).toBe(null);
+});
+
+test("report and hide a nickname in the weekly league", async ({ page }) => {
+  await signIn(page, "fair@example.com");
+  await page.evaluate(() => { const db = __fake.load(), wk = dayKey(weekStartDay(dayNum()));
+    db.league_members = [{ user_id: "u-x", nickname: "BadName" }]; db.league_weeks = [{ week_start: wk, user_id: "u-x", tier: 1, bucket: 0, week_ms: 60000 }]; __fake.save(db); });
+  await page.click('.tabbar button[data-tab="friends"]'); await page.click('[data-ftab="league"]');
+  await page.fill("#lNick", "Fair"); await page.click("[data-l-join]");
+  await expect(page.locator(".board li")).toHaveCount(2);
+  page.on("dialog", d => d.accept());
+  await page.click('.board [data-rep][data-nick="BadName"]');
+  await expect(page.locator(".board")).toContainText("Hidden student");
+  await expect(page.locator(".board")).not.toContainText("BadName");
+  const r = await page.evaluate(() => __fake.load().ugc_reports);
+  expect(r[0]).toMatchObject({ place: "league", nickname: "BadName" });
+});

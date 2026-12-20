@@ -46,6 +46,27 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var
 .wrap{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--surface);border-top:1px solid var(--rule);padding:4px 0 env(safe-area-inset-bottom,0px)}
 .tabbar .tabs{max-width:640px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (min-width:768px){
+  body{font-size:17px}.wrap,.bar{max-width:720px;padding-left:28px;padding-right:28px}.tabbar .tabs{max-width:720px}
+  .tabbar button{min-height:60px}
+}
+@media (min-width:900px){
+  .wrap.wide{max-width:1080px}.tcols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:start}
+  .tside>:first-child{margin-top:0}.tmain>:first-child{margin-top:0}
+}
+/* landscape tablets: the tab bar becomes a side rail so the screen height goes to the content */
+@media (min-width:1000px) and (orientation:landscape){
+  body:not(.nonav):not(.sess){padding-left:96px}
+  body:not(.nonav):not(.sess) header{margin-left:-96px;padding-left:96px}
+  .tabbar{top:0;right:auto;width:96px;border-top:0;border-right:1px solid var(--rule);padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px);display:flex;align-items:center}
+  .tabbar .tabs{grid-template-columns:1fr;grid-auto-rows:84px;width:100%;margin:0}
+  .wrap{padding-bottom:48px}
+  .wrap.wide,.bar{max-width:1120px}
+}
+html.native .about{display:none}
+.board .rep{border:0;background:none;color:var(--muted);font:700 15px var(--sans);padding:0 6px;margin-left:4px;cursor:pointer;vertical-align:1px;border-radius:6px}.board .rep:hover{background:var(--l0)}
+details.danger{margin-top:22px;padding:12px 14px;border:1px solid #E7B7B2;border-radius:12px}details.danger summary{cursor:pointer;font-weight:700;color:#B5362F}
+.btn.danger{background:#B5362F;color:#fff;margin-top:10px}.btn.danger:disabled{opacity:.45}
 .hdr-r{display:flex;align-items:center;gap:4px}.gearbtn{background:none;border:0;padding:8px;margin:-6px -8px -6px 0;color:var(--ink);cursor:pointer;display:inline-flex;border-radius:10px}
 .gearbtn svg{width:22px;height:22px}.gearbtn[aria-current="page"]{background:var(--gold-soft)}body.nonav .gearbtn{display:none}
 .unlockbar{margin-top:14px;padding:16px;border-radius:16px;background:#1B2556;color:#FBF5EA}
@@ -462,6 +483,7 @@ body.nosample .morebtn{display:none}
 .coach{margin-top:12px;border-top:1px solid var(--rule);padding-top:12px;font-size:14px;color:var(--muted)}
 </style>
 <script src="/config.js"></script>
+<script src="/app/native.js"></script>
 <script src="/app/satq.js"></script>
 <script src="/app/units.js"></script>
 <script src="/app/words.js"></script>
@@ -610,7 +632,7 @@ async function refreshFromServer(){
   if(DEMO||!sb||!USER||!READY||Date.now()-lastRefresh<15000)return;lastRefresh=Date.now();
   const was=ENT&&ENT.expires_at;let added=0;
   try{const remote=await fetchEvents();added=ENG.merge(remote);if(!LOADED){LOADED=true}const c=cached(),have=new Set(remote.map(e=>e.id));setCache(remote.concat(c.filter(e=>!have.has(e.id))));syncMode="synced"}catch(e){}
-  await loadEnt();pushEvents();
+  await loadEnt();pushEvents();
   if((added||(ENT&&ENT.expires_at)!==was)&&!S)render()}
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")pushEvents();else refreshFromServer()});
 window.addEventListener("pageshow",e=>{if(e.persisted)refreshFromServer()});
@@ -649,7 +671,7 @@ function loadPaddle(){
     sc.onerror=()=>res(false);document.head.appendChild(sc)});
   return paddleLoading;
 }
-function priceLabel(kind){const ko=(navigator.language||"").toLowerCase().startsWith("ko");const P=CFG.displayPrices||{};
+function priceLabel(kind){if(window.ASNative&&ASNative.on)return ASNative.price(kind);const ko=(navigator.language||"").toLowerCase().startsWith("ko");const P=CFG.displayPrices||{};
   return (ko?(P.ko||{}):(P.en||{}))[kind]||""}
 async function buy(kind){
   const gk=document.getElementById("guardianOk");if(gk&&!gk.checked){const m=document.getElementById("buyMsg");if(m)m.textContent="Please tick the box: a parent or guardian makes the purchase.";gk.focus();return}
@@ -657,6 +679,9 @@ async function buy(kind){
     ENT={program_start:act&&e.program_start?e.program_start:new Date(now).toISOString(),expires_at:new Date(base+D*864e5).toISOString(),
       advanced_start:(act&&e.advanced_start)||(kind!=="program"?new Date(now).toISOString():null)};
     localStorage.setItem(LS+":demo-ent",JSON.stringify(ENT));ensureAdvData();render();return}
+  if(window.ASNative&&ASNative.on){const m=document.getElementById("buyMsg"),r=await ASNative.buy(kind,USER.id);
+    if(r.ok){if(m)m.textContent="Thank you! Opening your words…";mt("milestone","iap_done");afterPurchase();return}
+    if(m)m.textContent=r.why==="cancelled"?"":r.why==="unavailable"?"Purchases aren't available on this device right now. Please try again later.":"The purchase didn't go through. You weren't charged.";return}
   const ok=await loadPaddle();if(!ok){alert("Checkout couldn't open. Please try again in a moment.");return}
   const priceId={program:CFG.priceProgram,advanced:CFG.priceAdvanced,bundle:CFG.priceBundle}[kind];if(!priceId){alert("This option isn't available yet.");return}
   Paddle.Checkout.open({items:[{priceId,quantity:1}],
@@ -727,6 +752,7 @@ function boot(u){   // one boot per user, even if both getSession and onAuthStat
     try{const k="as-sat-visits:"+u.id;localStorage.setItem(k,String((+localStorage.getItem(k)||0)+1))}catch(e){}
     await Promise.all([loadProgress(),loadEnt()]);lastRefresh=Date.now();
     await Promise.all([recordSignup(),claimInvite().then(loadInvites),redeemGift(),loadGroups(),loadLeague()]);
+    if(window.ASNative&&ASNative.on)ASNative.setup(USER.id).then(ok=>{if(ok&&!S)render()});   // store prices for the buy buttons
     if(groupPending())tab="friends";
     publishStats().then(()=>Promise.all([GROUPS[0]?loadBoard(GROUPS[0].id):null,LEAGUE&&LEAGUE.joined?loadLeague():null])).then(()=>{if(tab==="today"&&!S)render()});
     FRESH=!ENG.history().some(e=>e.kind==="answer"||e.kind==="migrated");
@@ -1077,7 +1103,7 @@ function advCard(){ // what a parent can buy to open Advanced, by account state
     <p class="small muted" style="margin:10px 0 0">1,100-word bundle${priceLabel("bundle")?" · "+priceLabel("bundle"):""} · 2 years of access.</p></div>`}
 const LOCK='<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
 function unlockBarHTML(){const pl=priceLabel("program");
-  return `<section class="unlockbar">${MASCOT("reading","mas-r")}<b>Free trial · Units 1 to 3</b><p>Unlock all ${PROG_IDX.length} words for 1 year${pl?" · "+pl:""}. A parent or guardian pays, or use a free access code.</p>
+  return `<section class="unlockbar">${MASCOT("reading","mas-r")}<b>Free trial · Units 1 to 3</b><p>Unlock all ${PROG_IDX.length} words for 1 year${pl?" · "+pl:""}. A parent or guardian pays${window.ASNative&&ASNative.on?"":", or use a free access code"}.</p>
     <button class="btn" data-tab-go="parent">Unlock all ${PROG_IDX.length} words</button>${giftFormHTML()}</section>`}
 function friendStripHTML(){if(GROUPS.length)return groupStripHTML();const n=INV.friends;
   return `<section class="friendstrip"><img src="${IMG("wink")}" alt=""><div><b>Study with friends</b><span>Start a study group: see each other's study time and cheer each other.</span></div><button class="btn" data-tab-go="friends">Start</button></section>`}
@@ -1142,7 +1168,11 @@ function pushWanted(){try{return localStorage.getItem(pushKey())==="on"}catch(e)
 function pushEnv(){return{ua:navigator.userAgent,platform:navigator.platform,maxTouchPoints:navigator.maxTouchPoints||0,standalone:isStandalone(),
   hasSW:"serviceWorker" in navigator,hasPush:"PushManager" in window,hasNotification:"Notification" in window}}
 // on | off | blocked | install | unsupported
-function pushStatus(){if(DEMO||!CFG.vapidPublicKey||!window.ASPush)return "unsupported";const s=ASPush.support(pushEnv());if(s!=="ok")return s;
+const natRemKey=()=>"as-sat-natrem:"+(USER&&USER.id);
+function natRemOn(){try{return localStorage.getItem(natRemKey())==="on"}catch(e){return false}}
+async function natRemSet(v){const ok=await ASNative.remind(v,remindTime(),"Your SAT words are waiting. A few minutes keeps the streak going.");
+  try{v&&ok?localStorage.setItem(natRemKey(),"on"):localStorage.removeItem(natRemKey())}catch(e){}if(v&&!ok)alert("Notifications are off for A's SAT Words. Turn them on in your phone's Settings, then try again.");render()}
+function pushStatus(){if(window.ASNative&&ASNative.on)return "unsupported";if(DEMO||!CFG.vapidPublicKey||!window.ASPush)return "unsupported";const s=ASPush.support(pushEnv());if(s!=="ok")return s;
   if(Notification.permission==="denied")return "blocked";return pushWanted()&&Notification.permission==="granted"?"on":"off"}
 async function syncPush(){   // keeps this browser's subscription on the server; renews it if it expired or the key changed
   if(pushStatus()!=="on")return;
@@ -1171,8 +1201,9 @@ function reminderRowsHTML(){const rt=remindTime(),st=pushStatus(),tok=PROFILE&&P
   const webcal=tok?"webcal://"+location.host+"/cal/"+tok+".ics":"";
   return `<div class="hrow"><div><b>Daily reminder time</b><span>Used for phone notifications and your calendar.</span></div>
       <div class="hctl"><input type="time" id="remTime" value="${rt}" aria-label="Reminder time"></div></div>
+    ${window.ASNative&&ASNative.on?`<div class="hrow"><div><b>Daily notification</b><span>${natRemOn()?"On. Every day at "+fmtTime(rt)+".":"A reminder on this device every day at "+fmtTime(rt)+"."}</span></div>${natRemOn()?`<button class="btn ghost" data-natrem="0">Turn off</button>`:`<button class="btn" data-natrem="1">Turn on</button>`}</div>`:""}
     ${st==="unsupported"?"":`<div class="hrow"><div><b>Phone notification</b><span>${pushLine}</span></div>${pushCtl}</div>`}
-    ${webcal?`<div class="hrow"><div><b>Calendar</b><span>Subscribe once. When you change the time here, your calendar follows by itself (Google Calendar can take up to a day).</span></div>
+    ${webcal&&!(window.ASNative&&ASNative.on)?`<div class="hrow"><div><b>Calendar</b><span>Subscribe once. When you change the time here, your calendar follows by itself (Google Calendar can take up to a day).</span></div>
       <div class="hctl"><a class="btn ghost" data-cal href="${esc(webcal)}">iPhone / Mac</a><a class="btn ghost" data-cal href="${esc("https://calendar.google.com/calendar/r?cid="+encodeURIComponent(webcal))}" target="_blank" rel="noopener">Google Calendar</a></div></div>`:""}`}
 function habitHTML(){
   if(HABIT.hide)return `<section class="habit"><div class="row"><h2 style="margin:0">Reminders</h2><button class="linkbtn" data-habit-show aria-expanded="false">Show</button></div>
@@ -1181,7 +1212,7 @@ function habitHTML(){
     :installEvt?`<button class="btn ghost" data-install>Add to Home Screen</button>`
     :installGuide();
   return `<section class="habit"><div class="row"><h2 style="margin:0">Reminders</h2><button class="linkbtn" data-habit-hide aria-expanded="true">Hide</button></div>
-    <div class="hrow"><div><b>Home screen</b><span>Open A's SAT Words with one tap, like an app.</span></div>${inst}</div>
+    ${window.ASNative&&ASNative.on?"":`<div class="hrow"><div><b>Home screen</b><span>Open A's SAT Words with one tap, like an app.</span></div>${inst}</div>`}
     ${reminderRowsHTML()}</section>`}
 function testReadyHTML(){ // the first unit whose words are all learned but whose test is not passed yet
   const track=state.settings.track,us=unitsOf();
@@ -1364,7 +1395,7 @@ function giftCardHTML(){
   if(!GIFT_NEW)return "";const g=GIFT_NEW;
   if(g.status==="ok")return `<div class="levelup">${MASCOT("party","")}<div><b>Free access unlocked!</b><p>You're invited: all ${g.kind==="bundle"?"1,100":"650"} words are open until ${dstr(g.expires_at)}. No payment needed.</p><button data-gift-ok>Let's start</button></div></div>`;
   return `<section class="giftbad"><b>Free access code</b><p>${esc(GIFT_MSG[g.status]||GIFT_MSG.unknown)} Units 1 to 3 stay free.</p><button class="btn ghost" data-gift-ok>OK</button></section>`}
-function giftFormHTML(){if(paid()||DEMO)return "";
+function giftFormHTML(){if(paid()||DEMO||(window.ASNative&&ASNative.on))return "";
   return `<details class="giftform"><summary>Have a free access code?</summary>
     <div class="spell"><input class="giftIn" autocapitalize="characters" autocomplete="off" maxlength="32" placeholder="CODE" aria-label="Free access code"><button class="btn" data-gift-go>Apply</button></div>
     <p class="small giftMsg" aria-live="polite" style="margin:6px 0 0"></p></details>`}
@@ -1404,13 +1435,22 @@ async function publishStats(){if(DEMO||!sb||!USER||!ENG||!(GROUPS.length||(LEAGU
 async function loadBoard(id){if(DEMO||!sb||!id)return;try{const {data}=await sb.rpc("group_board",{p_group:id});if(Array.isArray(data))BOARD[id]=data}catch(e){}}
 function ranked(rows){return rows.slice().sort((a,b)=>(b.week_ms-a.week_ms)||(b.today_ms-a.today_ms)||(b.learned-a.learned))}
 const MEDAL=["🥇","🥈","🥉"];
+const HIDE_KEY="as-sat-hidden";
+function hiddenNames(){try{return JSON.parse(localStorage.getItem(HIDE_KEY)||"[]")}catch(e){return []}}
+const shownNick=n=>hiddenNames().includes(n)?"Hidden student":n;
+const repBtn=(place,nick,grp)=>`<button class="rep" data-rep="${place}" data-nick="${esc(nick)}"${grp?` data-grp="${esc(grp)}"`:""} aria-label="Report or hide ${esc(nick)}" title="Report or hide">⋯</button>`;
+async function reportNick(b){const nick=b.dataset.nick,place=b.dataset.rep;
+  if(!confirm(`Report "${nick}" for a rude name or cheating, and hide this name on your device?`))return;
+  const h=hiddenNames();if(!h.includes(nick)){h.push(nick);try{localStorage.setItem(HIDE_KEY,JSON.stringify(h))}catch(e){}}
+  if(!DEMO)try{await sb.rpc("report_nickname",{p_place:place,p_nick:nick,p_week:dayKey(weekStartDay(dayNum())),p_group:b.dataset.grp||null,p_reason:"other"})}catch(e){}
+  mt("track","ugc_report",{place});alert("Thanks. We'll review it. The name is hidden on this device.");render()}
 function boardHTML(g){const rows=BOARD[g.id];
   if(!rows)return `<p class="small muted">Loading the group…</p>`;
   const R=ranked(rows),today=rows.filter(r=>r.today_ms>0).length;
   return `<p class="small muted" style="margin:0 0 8px">This week's ranking · ${today} of ${rows.length} studied today</p>
     <ol class="board">${R.map((r,i)=>`<li class="${r.me?"me":""}">
       <span class="rk">${i<3&&r.week_ms>0?MEDAL[i]:i+1}</span>
-      <span class="who"><b>${esc(r.nick)}${r.me?" <em>me</em>":""}</b><span>${r.today_ms>0?`<i class="ok">✓</i> Today ${fmtMin(r.today_ms)}`:`Not yet today`}${r.streak?` · 🔥 ${r.streak}`:""} · ${r.learned} words</span></span>
+      <span class="who"><b>${esc(r.me?r.nick:shownNick(r.nick))}${r.me?" <em>me</em>":repBtn("group",r.nick,g.id)}</b><span>${r.today_ms>0?`<i class="ok">✓</i> Today ${fmtMin(r.today_ms)}`:`Not yet today`}${r.streak?` · 🔥 ${r.streak}`:""} · ${r.learned} words</span></span>
       <span class="wk"><b>${fmtMin(r.week_ms)}</b><span>this week</span></span>
       ${r.me?`<span class="ch mine" title="Cheers you got today">👏 ${r.cheers}</span>`:`<button class="ch" data-g-cheer="${r.member}" ${r.cheered?"disabled":""} aria-label="Cheer ${esc(r.nick)}">👏 ${r.cheers}</button>`}
     </li>`).join("")}</ol>`}
@@ -1542,7 +1582,7 @@ function leagueHTML(){
   const {left}=weekInfo(),n=lr.n,up=LEAGUE.tier<5?TIERS[LEAGUE.tier].n:null;
   return `<section class="group"><div class="ghead">${MASCOT(lr.i<3&&lr.R[lr.i].week_ms>0?"cool":"running","mas-s")}<div><b>${tierPill(LEAGUE.tier)} league</b><span>${n} student${n===1?"":"s"} · ${left?"ends in "+left+" day"+(left===1?"":"s"):"last day"}${up?" · top 3 move up to "+up:""}</span></div></div>
     <ol class="board">${lr.R.map((r,i)=>{const zone=i<3&&r.week_ms>0&&n>=2&&up?"up":(n>=8&&i>=n-3)||(!r.week_ms&&i>=3)?"down":"";
-      return `<li class="${r.me?"me":""} ${zone}"><span class="rk">${i+1}</span><span class="who"><b>${esc(r.nick)}${r.me?" <em>me</em>":""}</b><span>${zone==="up"?"▲ move-up zone":zone==="down"?"▼ move-down zone":""}</span></span><span class="wk"><b>${fmtMin(r.week_ms)}</b><span>this week</span></span></li>`}).join("")}</ol>
+      return `<li class="${r.me?"me":""} ${zone}"><span class="rk">${i+1}</span><span class="who"><b>${esc(r.me?r.nick:shownNick(r.nick))}${r.me?" <em>me</em>":repBtn("league",r.nick)}</b><span>${zone==="up"?"▲ move-up zone":zone==="down"?"▼ move-down zone":""}</span></span><span class="wk"><b>${fmtMin(r.week_ms)}</b><span>this week</span></span></li>`}).join("")}</ol>
     ${n<4?`<p class="small muted" style="margin:10px 0 0">Your league fills up as more students join this week.</p>`:""}</section>
     <details class="gmore"><summary>League options</summary><p class="small muted">Nickname: ${esc(LEAGUE.nick||"")}. No study time last week moves you down one league.</p>
       <div class="actions"><button class="btn ghost" data-l-leave>Leave the league</button></div></details>`}
@@ -1582,7 +1622,11 @@ function renderSettings(){
     <h2>Account</h2>
     ${giftFormHTML()}
     <p class="small muted" style="margin:0">${DEMO?"Demo mode: progress is saved on this device only.":"Signed in as "+esc(USER.email||"")+". "+(syncMode==="synced"?"Progress is saved to your account and syncs across devices.":"Offline: answers are kept on this device until you reconnect.")}</p>
-    <div class="actions" style="flex-wrap:wrap"><button class="btn ghost" id="exportGo">Download my progress</button>${DEMO?"":`<button class="btn ghost" id="signOut">Sign out</button>`}</div>`;
+    <div class="actions" style="flex-wrap:wrap"><button class="btn ghost" id="exportGo">Download my progress</button>${DEMO?"":`<button class="btn ghost" id="signOut">Sign out</button>`}</div>
+    ${DEMO?"":`<details class="danger"><summary>Delete my account</summary>
+      <p class="small">This deletes your account, all study progress, groups and league records for good. It can't be undone. Payment records are kept as the law requires, without your account. Time left on a plan is not refunded by deleting.</p>
+      <label class="flabel" for="delType">Type DELETE to confirm</label><input id="delType" class="field" autocomplete="off" autocapitalize="characters">
+      <button class="btn danger" id="delGo" disabled>Delete my account</button><p class="small" id="delMsg" aria-live="polite"></p></details>`}`;
   app.querySelectorAll("[data-min]").forEach(b=>b.onclick=async()=>{await saveSettings({minutes:+b.dataset.min,target:""});render()});
   wireGoal();wireAccount();
   const ig=document.getElementById("inviteGo");if(ig)ig.onclick=()=>shareInvite(ig);
@@ -1594,7 +1638,15 @@ function wireGoal(){
   const cl=app.querySelector("[data-goal-clear]");if(cl)cl.onclick=()=>setGoal("");
 }
 function wireAccount(){
-  const so=document.getElementById("signOut");if(so)so.onclick=async()=>{await pushEvents();await mt("flush");await pushOff(true);await sb.auth.signOut()};
+  const so=document.getElementById("signOut");if(so)so.onclick=async()=>{await pushEvents();await mt("flush");await pushOff(true);if(window.ASNative)ASNative.logout();await sb.auth.signOut()};
+  const dt=document.getElementById("delType"),dg=document.getElementById("delGo");
+  if(dt&&dg){dt.oninput=()=>{dg.disabled=dt.value.trim().toUpperCase()!=="DELETE"};
+    dg.onclick=async()=>{if(!confirm("Delete your account and all progress for good?"))return;const m=document.getElementById("delMsg");dg.disabled=true;m.textContent="Deleting…";
+      await pushEvents();await pushOff(true);if(window.ASNative)await ASNative.remind(false);
+      let ok=false;try{const {data,error}=await sb.functions.invoke("delete-account",{body:{confirm:"DELETE"}});ok=!error&&data&&data.ok}catch(e){}
+      if(!ok){dg.disabled=false;m.textContent="Couldn't delete right now. Please try again, or email asat@weenu.com.";return}
+      try{Object.keys(localStorage).filter(k=>k.startsWith(LS)||k.startsWith("as-sat")).forEach(k=>localStorage.removeItem(k))}catch(e){}
+      if(window.ASNative)ASNative.logout();await sb.auth.signOut().catch(()=>{});alert("Your account was deleted.");location.reload()}}
   const tzs=document.getElementById("tzSel");if(tzs)tzs.onchange=async()=>{if(!ASCore.validTz(tzs.value))return;PROFILE.timezone=tzs.value;
     if(!DEMO)try{await sb.from("profiles").update({timezone:tzs.value,updated_at:new Date().toISOString()}).eq("user_id",USER.id)}catch(e){}
     buildEngine(ENG.history());render()};
@@ -1701,8 +1753,9 @@ function accountHTML(){
     ${actions?`<div class="actions" style="flex-wrap:wrap"><label class="gcheck"><input type="checkbox" id="guardianOk"><span>I'm the parent or guardian, and I'm the one paying.</span></label>${actions}<p class="small" id="buyMsg" style="margin:0;flex-basis:100%;color:var(--bad)" aria-live="polite"></p></div>`:""}
     ${giftFormHTML()}
     ${INV.friends?`<p class="small muted" style="margin:10px 0 0">${INV.friends} friend${INV.friends===1?"":"s"} joined with ${esc(nm())}'s invite link.</p>`:""}
-    ${PROMO&&!DEMO?`<p class="small" style="margin:10px 0 0">Promo code <b>${esc(PROMO)}</b> will be applied at checkout. <button class="linkbtn" data-promo-clear>Remove</button></p>`:""}
-    <p class="small muted" style="margin:12px 0 0"><b>Refunds:</b> within 7 days of purchase if units beyond the free trial (Unit 4 and up) haven't been used. Email <a href="mailto:asat@weenu.com?subject=A's%20SAT%20Words%20refund">asat@weenu.com</a> from your account email. <a href="/legal/refund.html" target="_blank" rel="noopener">Refund policy</a></p>
+    ${window.ASNative&&ASNative.on?`<p class="small" style="margin:10px 0 0"><button class="linkbtn" data-restore>Restore purchases</button></p>`:""}
+    ${PROMO&&!DEMO&&!(window.ASNative&&ASNative.on)?`<p class="small" style="margin:10px 0 0">Promo code <b>${esc(PROMO)}</b> will be applied at checkout. <button class="linkbtn" data-promo-clear>Remove</button></p>`:""}
+    ${window.ASNative&&ASNative.on?`<p class="small muted" style="margin:12px 0 0"><b>Refunds:</b> purchases made in this app are refunded by ${ASNative.platform==="ios"?"Apple (reportaproblem.apple.com)":"Google Play (Order history)"}.</p>`:`<p class="small muted" style="margin:12px 0 0"><b>Refunds:</b> within 7 days of purchase if units beyond the free trial (Unit 4 and up) haven't been used. Email <a href="mailto:asat@weenu.com?subject=A's%20SAT%20Words%20refund">asat@weenu.com</a> from your account email. <a href="/legal/refund.html" target="_blank" rel="noopener">Refund policy</a></p>`}
     ${DEMO?`<p class="small muted" style="margin-top:8px">Demo mode: purchases are simulated on this device.</p>`:""}</section>`}
 function tzOptions(cur){const list=["America/New_York","America/Chicago","America/Denver","America/Los_Angeles","America/Anchorage","Pacific/Honolulu","Asia/Seoul","Asia/Tokyo","Asia/Shanghai","Europe/London","UTC"];
   if(!list.includes(cur))list.unshift(cur);if(!list.includes(DEVICE_TZ))list.unshift(DEVICE_TZ);
@@ -1840,17 +1893,28 @@ function render(){
   if(!READY){app.innerHTML=`<div class="loading"><p class="muted">Loading…</p></div>`;return}
   if(!USER){renderLogin();return}
   if(tab==="parent"){if(S){S=null}PARENT?renderParent():(paid()||PINASK)?renderParentGate():renderParentShop();return}
-  if(tab==="today"&&S)renderSession();else if(tab==="today")renderToday();else if(tab==="words")renderWords();else if(tab==="settings")renderSettings();else if(tab==="friends")renderFriends();else renderProgress();
+  app.classList.remove("wide");
+  if(tab==="today"&&S)renderSession();else if(tab==="today"){renderToday();wideToday()}else if(tab==="words")renderWords();else if(tab==="settings")renderSettings();else if(tab==="friends")renderFriends();else renderProgress();
 }
+/* tablets (iPad, Galaxy Tab): Today becomes two columns, the plan on the left, race and cards on the right.
+   Phones keep the same single column and order, so nothing moves for them. */
+const WIDE=window.matchMedia("(min-width:900px)");
+function wideToday(){if(!WIDE.matches)return;const kids=[...app.children];if(kids.length<3)return;
+  const a=document.createElement("div"),b=document.createElement("div"),c=document.createElement("div");c.className="tcols";a.className="tmain";b.className="tside";
+  const side=e=>e.matches(".race,.unlockbar,.whatsnew,.levelup,.giftbad,.friendstrip,.testready,.paywall");
+  kids.slice(1).forEach(e=>(side(e)?b:a).appendChild(e));if(!b.children.length)return;c.append(a,b);app.appendChild(c);app.classList.add("wide")}
+WIDE.addEventListener("change",()=>{if(READY&&!S)render()});
+window.ASNativeBack=()=>{if(S){if(confirm("Stop this session?")){endSession();S=null;render()}return true}if(tab!=="today"){goTab("today");return true}return false};
 function goTab(t){if(t!=="parent")PINASK=false;if(t!==tab){mt("tabChange",t);try{history.pushState({tab:t},"")}catch(e){}}tab=t;render();window.scrollTo(0,0)}
 document.querySelectorAll(".tabbar button,.gearbtn").forEach(b=>b.onclick=()=>{if(S&&b.dataset.tab!=="today")S=null;goTab(b.dataset.tab)});
 try{history.replaceState({tab:"today"},"")}catch(e){}
 window.addEventListener("popstate",e=>{const t=e.state&&e.state.tab;if(!t||!USER)return;mt("track","back_nav",{from:tab,to:t});tab=t;render();window.scrollTo(0,0)});
-app.addEventListener("change",e=>{if(e.target.id==="remTime"){saveRemindTime(e.target.value||"20:00").then(render)}});
+app.addEventListener("change",e=>{if(e.target.id==="remTime"){saveRemindTime(e.target.value||"20:00").then(()=>{if(window.ASNative&&ASNative.on&&natRemOn())return ASNative.remind(true,remindTime())}).then(render)}});
 app.addEventListener("click",e=>{
   if(e.target.closest("[data-install]")){if(installEvt){const ev=installEvt;installEvt=null;ev.prompt();Promise.resolve(ev.userChoice).finally(()=>{if(onToday())render()})}return}
   const ut=e.target.closest("[data-unittest]");if(ut){startBoss(state.settings.track,+ut.dataset.unittest);return}
   const iv=e.target.closest("[data-invite]");if(iv){shareInvite(iv);return}
+  {const rb=e.target.closest("[data-rep]");if(rb){reportNick(rb);return}}
   if(e.target.closest("[data-ftab],[data-l-open],[data-l-join],[data-l-leave]")){leagueClick(e);return}
   if(e.target.closest("[data-g-create],[data-g-join],[data-g-pjoin],[data-g-pskip],[data-g-sel],[data-g-invite],[data-g-cheer],[data-g-leave],[data-g-nick]")){groupClick(e);return}
   if(e.target.closest("[data-gift-ok]")){GIFT_NEW=null;render();return}
@@ -1862,6 +1926,8 @@ app.addEventListener("click",e=>{
   if(e.target.closest("[data-habit-hide]")){HABIT.hide=true;saveHabit();render();return}
   if(e.target.closest("[data-habit-show]")){HABIT.hide=false;saveHabit();render();return}
   if(e.target.closest("[data-push-on]")){pushOn();return}
+  {const n=e.target.closest("[data-natrem]");if(n){natRemSet(n.dataset.natrem==="1");return}}
+  if(e.target.closest("[data-restore]")){const b=e.target.closest("[data-restore]");b.disabled=true;ASNative.restore(USER.id).then(ok=>{b.disabled=false;const m=document.getElementById("buyMsg");if(m)m.textContent=ok?"Checking your purchases…":"Couldn't reach the store. Try again later.";if(ok)afterPurchase()});return}
   if(e.target.closest("[data-push-off]")){pushOff();return}
   if(e.target.closest("[data-cal]")){HABIT.set=true;saveHabit();return}   // the link itself opens the calendar
   const tg=e.target.closest("[data-tab-go]");if(tg){goTab(tg.dataset.tabGo);return}

@@ -10,3 +10,6 @@ backups/
 tests/e2e/.harness/
 test-results/
 playwright-report/
+
+# store apps: built from public/ by scripts/build-native.mjs
+native-www/
