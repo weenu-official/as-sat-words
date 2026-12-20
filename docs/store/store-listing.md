@@ -174,7 +174,7 @@ Sign-in: this app signs users in with a 6-digit code sent by email (no passwords
 2. Type appreview@weenu.com and tap "Send code".
 3. A password field appears. Type the password above and tap "Sign in".
 
-The review account has no purchase, so you can see the free trial (Units 1 to 3) and test in-app purchase in the sandbox: Parent tab > choose a pass. "Restore purchases" is on the same screen. Passes are non-renewing (1 or 2 years of access) and nothing renews automatically. After a purchase, the Parent tab asks the parent to set a 4-digit PIN for the parent area.
+The review account already has full access (all 1,100 words) so you can see every feature. To test in-app purchase in the sandbox, sign in with any new email (a 6-digit code is emailed), then Parent tab > choose a pass. "Restore purchases" is on the same screen. Passes are non-renewing (1 or 2 years of access) and nothing renews automatically. After a purchase, the Parent tab asks the parent to set a 4-digit PIN for the parent area.
 
 Account deletion: gear icon (top right) > Delete my account > type DELETE > confirm.
 User-generated content: only nicknames and study-group names are shown. The "..." button next to any nickname in a study group or the weekly league reports it and hides it on the device; reports are reviewed by us.
@@ -190,7 +190,7 @@ Contact: asat@weenu.com
    - Password: 1번 비밀번호
    - **Auto Confirm User** 체크
 3. 같은 비밀번호를 App Store Connect "앱 심사 정보"와 Google Play "앱 액세스 권한"에만 넣습니다.
-4. 이 계정은 결제 없는 상태로 둡니다. 심사관이 샌드박스에서 결제를 시험합니다.
+4. (완료 2026-12-21) 이 계정에는 결제 없이 1,100단어 전체 이용권을 넣었습니다(만료 2028-12-20 한국 시간). 결제 시험은 심사관이 새 이메일로 합니다.
 
 ## 10. 이미지 파일
 
