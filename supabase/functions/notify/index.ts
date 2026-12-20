@@ -74,6 +74,18 @@ async function sendOne(p: any, kind: string, day: string, period: string, logKin
   }
 }
 
+// report emails come with paid access (owner 2026-12-21): active = expires_at in the future
+async function activeIds(ids: string[]): Promise<Set<string>> {
+  const out = new Set<string>();
+  for (let i = 0; i < ids.length; i += 500) {
+    const { data, error } = await admin.from("entitlements").select("user_id")
+      .in("user_id", ids.slice(i, i + 500)).gt("expires_at", new Date().toISOString());
+    if (error) throw new Error(error.message);
+    for (const r of data ?? []) out.add(r.user_id);
+  }
+  return out;
+}
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
   const body = await req.json().catch(() => ({}));
@@ -89,6 +101,7 @@ Deno.serve(async (req) => {
     if ((count ?? 0) >= 5) return json({ error: "Too many test emails today. Try again tomorrow." }, 429);
     const { data: p } = await admin.from("profiles").select("*").eq("user_id", user.id).maybeSingle();
     if (!p) return json({ error: "no profile" }, 400);
+    if (!(await activeIds([user.id])).has(user.id)) return json({ error: "Report emails come with the program." }, 403);
     const day = C.localDay(Date.now(), p.timezone || "UTC");
     const r = await sendOne(p, body.test, day, "T" + new Date().toISOString().slice(0, 16), "test");
     return r === "sent" ? json({ ok: true }) : json({ error: r }, 500);
@@ -100,7 +113,10 @@ Deno.serve(async (req) => {
     .select("user_id,timezone,student_name,report_email,report_lang,weekly_report,daily_summary,unsub_token")
     .or("weekly_report.eq.true,daily_summary.eq.true");
   if (error) return json({ error: error.message }, 500);
-  for (const p of list ?? []) {
+  let paidSet: Set<string>;
+  try { paidSet = await activeIds((list ?? []).map((p) => p.user_id)); } catch (e) { return json({ error: String(e) }, 500); }
+  result.unpaid_skipped = (list ?? []).filter((p) => !paidSet.has(p.user_id)).length;
+  for (const p of (list ?? []).filter((p) => paidSet.has(p.user_id))) {
     for (const d of due(p, now)) {
       const r = await sendOne(p, d.kind, d.day, d.period);
       const k = r.startsWith("failed") ? "failed" : r; result[k] = (result[k] || 0) + 1;

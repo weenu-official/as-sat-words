@@ -88,6 +88,22 @@ test("R9 terms and privacy: students 14+ may sign up, guardians pay, invites are
   const t = read("public/legal/terms.html"), p = read("public/legal/privacy.html");
   assert.match(t, /만 14세 이상인 학생 본인/); assert.match(t, /유료 이용권은 부모 또는 법정대리인이 구매합니다/);
   assert.match(t, /금전이나 이용 기간을 주지 않습니다/); assert.match(t, /students? aged 14 or older/i);
-  assert.match(t, /시행일: 2026년 12월 27일 \(게시일: 2026년 12월 20일/);
+  assert.match(t, /시행일: 2026년 12월 28일 \(게시일: 2026년 12월 21일/);
+  assert.match(t, /리포트 이메일\(주간·일일\)은 유료 이용 기간 중에 제공/); assert.match(t, /report emails come with paid access/);
+  assert.match(p, /시행일: 2026년 12월 28일 \(게시일: 2026년 12월 21일/);
   assert.match(p, /초대한 계정과 초대받은 계정의 연결/); assert.match(p, /Sign-up and invites:/);
+});
+
+test("R10 parent report is paid: emails only for active entitlements; landing and parent area show a sample that leads to purchase", () => {
+  const n = read("supabase/functions/notify/index.ts");
+  assert.match(n, /from\("entitlements"\)\.select\("user_id"\)[\s\S]*?\.gt\("expires_at"/);
+  assert.match(n, /filter\(\(p\) => paidSet\.has\(p\.user_id\)\)/, "scheduled run skips unpaid accounts");
+  assert.match(n, /Report emails come with the program\./, "test email refused without paid access");
+  const land = read("public/index.html");
+  assert.ok(!/class="brand"[^>]*>A's SAT Words <span>650/.test(land), "no 650 next to the brand");
+  assert.match(land, /<figure class="psample">[\s\S]*?\/app\/img\/parent-preview\.jpg[\s\S]*?보호자 결제하고 리포트 받기/);
+  const app = read("public/app/index.html");
+  assert.match(app, /:parentPreviewHTML\(\)\}/); assert.match(app, /Unlock it in Plan below\./);
+  const rp = app.indexOf("${reportsHTML()}"), gate = app.lastIndexOf("${paid()?", rp);
+  assert.ok(gate > 0 && rp - gate < 600, "report-email settings sit inside the paid block");
 });

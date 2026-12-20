@@ -96,14 +96,12 @@ html[lang="ko"] body{word-break:keep-all;overflow-wrap:break-word}
 .step{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:20px}
 .step::before{counter-increment:s;content:counter(s);font-family:var(--serif);font-weight:700;font-size:28px;display:block;margin-bottom:8px}
 .step h3{font-size:17px;margin:0 0 6px}.step p{margin:0;color:var(--muted);font-size:15px}
+.psample{margin:0;position:relative;background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:14px}
+.psample img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--rule)}
+.psample .tag{position:absolute;top:24px;right:24px;font:800 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;background:#F2C14E;color:#1B2556;border-radius:999px;padding:4px 10px}
+.psample figcaption{font-size:14px;color:var(--muted);margin:12px 2px}
+.psample .btn{width:100%}
 .parent{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.report{background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:22px}
-.report .st{border:1px solid var(--rule);border-left:4px solid #1F7A57;border-radius:10px;padding:12px 14px;margin-bottom:16px}
-.report .st b{display:block}.report .st span{font-size:14px;color:var(--muted)}
-.report .wk{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:10px 0 16px}
-.report .wk i{aspect-ratio:1;border-radius:7px;background:var(--l0);display:block}.report .wk i.on{background:var(--l4)}
-.report .miss{display:flex;justify-content:space-between;border-top:1px solid var(--rule);padding:9px 0;font-size:15px}
-.report .miss b{font-family:var(--serif)}.report .miss span{color:#B5362F;font-weight:700;font-size:13px}
 ul.checks{list-style:none;padding:0;margin:18px 0 0}
 ul.checks li{padding:10px 0 10px 30px;border-top:1px solid var(--rule);position:relative}
 ul.checks li::before{content:"";position:absolute;left:4px;top:18px;width:12px;height:7px;border-left:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(-45deg)}
@@ -172,7 +170,7 @@ footer a{margin-right:14px}
 </head>
 <body>
 <header><div class="wrap bar">
-  <a class="brand" href="#top">A's SAT Words <span>650</span></a>
+  <a class="brand" href="#top">A's SAT Words</a>
   <div class="navr">
     <div class="lang" role="group" aria-label="Language"><button data-setlang="en" aria-pressed="true">EN</button><button data-setlang="ko" aria-pressed="false">한국어</button><button data-setlang="zh" aria-pressed="false">中文</button></div>
     <a class="btn sm" href="/app/"><span lang="en">Try free</span><span lang="ko">무료 체험</span><span lang="zh">免费试用</span></a>
@@ -260,22 +258,19 @@ footer a{margin-right:14px}
   <div>
     <p class="kicker"><span lang="en">For parents</span><span lang="ko">부모님을 위해</span><span lang="zh">给家长</span></p>
     <h2><span lang="en">A report, not a nag.</span><span lang="ko">잔소리 대신, 리포트.</span><span lang="zh">是报告，不是唠叨。</span></h2>
-    <p class="sub"><span lang="en">The parent or guardian who buys the program gets a PIN-protected report, plus weekly or daily email summaries.</span><span lang="ko">프로그램을 결제한 보호자는 PIN으로 보호되는 리포트와 주간·일일 이메일 요약을 받습니다.</span><span lang="zh">购买课程的家长可查看PIN码保护的报告，并收到每周或每日邮件摘要。</span></p>
+    <p class="sub"><span lang="en">When a parent or guardian buys the program, the report and weekly or daily email summaries open, behind a PIN.</span><span lang="ko">보호자가 프로그램을 결제하면 PIN으로 보호되는 리포트와 주간·일일 이메일 요약이 열립니다.</span><span lang="zh">家长购买课程后，即可查看PIN码保护的报告，并收到每周或每日邮件摘要。</span></p>
     <ul class="checks">
       <li><span lang="en">Studied today or not, with questions answered and accuracy</span><span lang="ko">오늘 공부했는지, 푼 문제 수와 정답률</span><span lang="zh">今天是否学习，答题数量和正确率</span></li>
       <li><span lang="en">Days to finish, streak and this week at a glance</span><span lang="ko">완주까지 남은 날, 연속 학습일, 이번 주 기록</span><span lang="zh">距离学完的天数、连续学习天数和本周记录</span></li>
       <li><span lang="en">The words your child misses most</span><span lang="ko">자녀가 가장 자주 틀리는 단어</span><span lang="zh">孩子最常答错的单词</span></li>
     </ul>
   </div>
-  <div class="report" aria-hidden="true">
-    <div class="st"><b><span lang="en">Studied today</span><span lang="ko">오늘 공부 완료</span><span lang="zh">今日已学习</span></b><span><span lang="en">31 questions answered, 10 of 10 new words, 87% correct</span><span lang="ko">31문제 풀이, 새 단어 10/10, 정답률 87%</span><span lang="zh">已答31题，新单词10/10，正确率87%</span></span></div>
-    <small style="color:var(--muted);font-size:13px"><span lang="en">This week</span><span lang="ko">이번 주</span><span lang="zh">本周</span></small>
-    <div class="wk"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
-    <small style="color:var(--muted);font-size:13px"><span lang="en">Often missed</span><span lang="ko">자주 틀리는 단어</span><span lang="zh">常错单词</span></small>
-    <div class="miss"><b>corroborate</b><span>3×</span></div>
-    <div class="miss"><b>arbitrary</b><span>2×</span></div>
-    <div class="miss"><b>implicit</b><span>2×</span></div>
-  </div>
+  <figure class="psample">
+    <span class="tag"><span lang="en">Sample</span><span lang="ko">예시</span><span lang="zh">示例</span></span>
+    <img src="/app/img/parent-preview.jpg" alt="Sample parent report: 5 of 7 study days, 47 minutes this week, 32 percent of 650 words learned, often missed words" width="750" height="1280" loading="lazy">
+    <figcaption><span lang="en">A sample report for a made-up student. Yours opens when a parent or guardian buys the program.</span><span lang="ko">가상의 학생으로 만든 예시입니다. 보호자가 프로그램을 결제하면 우리 아이의 실제 리포트가 열립니다.</span><span lang="zh">这是一位虚构学生的示例报告。家长购买课程后，即可查看孩子的真实报告。</span></figcaption>
+    <a class="btn" href="/app/"><span lang="en">Unlock the parent report</span><span lang="ko">보호자 결제하고 리포트 받기</span><span lang="zh">购买并查看家长报告</span></a>
+  </figure>
 </div></section>
 
 <section><div class="wrap">
