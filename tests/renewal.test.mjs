@@ -195,3 +195,14 @@ test("R15 store apps: in-app purchase rules, webhook auth, account deletion, rep
   assert.match(nat, /appUserID: userId/, "purchases are tied to the signed-in account");
   assert.ok(!/paddle/i.test(nat));
 });
+
+test("R16 legal text for the store apps: in-app purchase, RevenueCat, report, delete in Settings, store refunds", () => {
+  const t = read("public/legal/terms.html"), p = read("public/legal/privacy.html"), r = read("public/legal/refund.html");
+  assert.match(t, /앱 내 결제로 이용권을 살 수 있습니다/); assert.match(t, /in-app purchase/);
+  assert.match(t, /계정 삭제\(Delete my account\)에서 직접 계정을 삭제/); assert.match(t, /Settings &gt; Delete my account/);
+  assert.match(t, /닉네임을 신고하고 자기 기기에서 숨길 수/);
+  assert.match(p, /RevenueCat, Inc\. \(미국\)/); assert.match(p, /<b>RevenueCat, Inc\.<\/b>/);
+  assert.match(p, /<td>신고<\/td>/); assert.match(p, /계정 삭제 기록/);
+  assert.match(r, /reportaproblem\.apple\.com/); assert.match(r, /6\. 앱에서 산 이용권/);
+  for (const d of [t, p, r]) assert.match(d, /2026년 12월 28일/);
+});
