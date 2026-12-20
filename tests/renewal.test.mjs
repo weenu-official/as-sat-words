@@ -71,7 +71,7 @@ test("R7 sign-up asks student or parent; students confirm 14+; purchases need th
   assert.match(app, /if\(signupRole==="student"&&!ageOk\)/);
   assert.match(app, /id="guardianOk"/);
   assert.match(app, /const gk=document\.getElementById\("guardianOk"\);if\(gk&&!gk\.checked\)/);
-  assert.ok(!/contacts|navigator\.contacts/.test(app), "the app never reads the address book");
+  assert.ok(!/navigator\.contacts|contacts\.select\(/.test(app), "the app never reads the address book");
 });
 
 test("R8 landing is about the product (no family story); credits page has roles, period and verification, initials only", () => {

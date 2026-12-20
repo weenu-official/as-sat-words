@@ -45,7 +45,18 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var
 .about:hover{color:var(--ink);text-decoration:underline}
 .wrap{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--surface);border-top:1px solid var(--rule);padding:4px 0 env(safe-area-inset-bottom,0px)}
-.tabbar .tabs{max-width:640px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.tabbar .tabs{max-width:640px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.hdr-r{display:flex;align-items:center;gap:4px}.gearbtn{background:none;border:0;padding:8px;margin:-6px -8px -6px 0;color:var(--ink);cursor:pointer;display:inline-flex;border-radius:10px}
+.gearbtn svg{width:22px;height:22px}.gearbtn[aria-current="page"]{background:var(--gold-soft)}body.nonav .gearbtn{display:none}
+.unlockbar{margin-top:14px;padding:16px;border-radius:16px;background:#1B2556;color:#FBF5EA}
+.unlockbar b{display:block;font-size:17px}.unlockbar p{margin:4px 0 12px;font-size:14px;color:#D8DCF0}
+.unlockbar .btn{width:100%;background:#F2B630;color:#1B2556}
+.unlockbar .giftform summary{color:#FBF5EA}.unlockbar .giftMsg{color:#FFD7D2}
+.friendstrip{display:flex;align-items:center;gap:12px;margin-top:14px;padding:12px 14px;border-radius:16px;background:linear-gradient(135deg,#FFF3CF,#FBE3A0);border:1px solid #F2D27A;color:#1B2556}
+.friendstrip img{width:46px;height:46px;flex:none}.friendstrip div{flex:1;min-width:0}.friendstrip b{display:block;font-size:16px}.friendstrip span{font-size:13px;color:#3A4370}
+.friendstrip .btn{min-height:40px;padding:8px 14px;font-size:14px;background:#1B2556;color:#FBF5EA;flex:none}
+.friendstrip .ilink{display:block;font-size:12px;word-break:break-all}
+.steps3{margin:8px 0 0;padding-left:22px;line-height:1.6}.steps3 li{margin-bottom:6px}
 .tabbar button{background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 4px 8px;min-height:56px;font:600 12px var(--sans);color:var(--muted);cursor:pointer}
 .tabbar button svg{width:23px;height:23px}
 .tabbar button[aria-current="page"]{color:var(--ink);font-weight:700}
@@ -415,14 +426,15 @@ body.nosample .morebtn{display:none}
 <body>
 <header>
   <div class="bar">
-    <div class="brandrow"><div class="brand">A<span class="ap">'</span>s SAT Words</div><a class="about" href="/">About</a></div>
+    <div class="brandrow"><div class="brand">A<span class="ap">'</span>s SAT Words</div><div class="hdr-r"><a class="about" href="/">About</a><button class="gearbtn" data-tab="settings" aria-label="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></button></div></div>
   </div>
 </header>
 <main class="wrap" id="app"></main>
 <nav class="tabbar" aria-label="Main"><div class="tabs">
   <button data-tab="today" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Today</span></button>
-  <button data-tab="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>My progress</span></button>
-  <button data-tab="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg><span>Settings</span></button>
+  <button data-tab="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Progress</span></button>
+  <button data-tab="friends"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M15.5 14.2c3 .2 5.5 2.6 5.5 5.8"/></svg><span>Friends</span></button>
+  <button data-tab="parent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v5c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg><span>Parent</span></button>
 </div></nav>
 
 <script>
@@ -1007,8 +1019,13 @@ function advCard(){ // what a parent can buy to open Advanced, by account state
     <div class="actions"><button class="btn" data-parent-unlock style="flex:1">I'm a parent: see the options</button></div>
     <p class="small muted" style="margin:10px 0 0">1,100-word bundle${priceLabel("bundle")?" · "+priceLabel("bundle"):""} · 2 years of access.</p></div>`}
 const LOCK='<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+function unlockBarHTML(){const pl=priceLabel("program");
+  return `<section class="unlockbar"><b>Free trial · Units 1 to 3</b><p>Unlock all ${PROG_IDX.length} words for 1 year${pl?" · "+pl:""}. A parent or guardian pays, or use a free access code.</p>
+    <button class="btn" data-tab-go="parent">Unlock all ${PROG_IDX.length} words</button>${giftFormHTML()}</section>`}
+function friendStripHTML(){const n=INV.friends;
+  return `<section class="friendstrip"><img src="${IMG("cheer")}" alt=""><div><b>Study with friends</b><span>${n?n+" friend"+(n===1?"":"s")+" joined with your link":"Invite a friend. You both earn a badge."}</span><span class="ilink" aria-live="polite"></span></div><button class="btn" data-invite>Invite</button></section>`}
 function unlockCard(title,body){return `<div class="paywall"><b>${title}</b><p>${body}</p>
-  <div class="actions"><button class="btn" data-parent-unlock style="flex:1">I'm a parent: unlock all 650</button></div>
+  <div class="actions"><button class="btn" data-parent-unlock style="flex:1">Unlock all 650 words</button></div>${giftFormHTML()}
   <p class="small muted" style="margin:10px 0 0">1-year program${priceLabel("program")?" · "+priceLabel("program"):""}. Essential 350 + Challenge 300 with a 90-day study plan. Or all 1,100 words for 2 years${priceLabel("bundle")?" · "+priceLabel("bundle"):""}.</p></div>`}
 function unitSheet(){
   const track=state.settings.track,n=unitOpen;
@@ -1148,6 +1165,7 @@ function renderToday(){
       ${remain===0?(trialDone()?"":`<button class="btn ghost wide" id="more">Learn 5 bonus words</button>`):`<button class="btn start" id="go">${done?"Continue":"Start"}</button>`}
       ${trialLine}${goalLine()||planLine()}
     </section>
+    ${!paid()&&!trialDone()?unlockBarHTML():""}
     ${(()=>{const ms=todayMilestone();return ms?`<p class="milestone"><span aria-hidden="true">✓</span> ${ms}</p>`:""})()}
     ${!paid()&&trialDone()?unlockCard("You finished the free trial","You learned all 30 trial words. Keep going with the full 650-word program; your progress carries over."):""}
     ${whatsNewHTML()}
@@ -1155,6 +1173,7 @@ function renderToday(){
     ${friendCardHTML()}
     ${levelUpHTML()}
     ${testReadyHTML()}
+    ${friendStripHTML()}
     <section class="overall" aria-label="Overall progress">
       <div class="row"><h2 style="margin:0">Overall progress</h2><span class="small muted">${c.learned} of ${c.T.toLocaleString("en-US")} words</span></div>
       <div class="obar"><span class="big">${pct<10&&pct>0?pct.toFixed(1):Math.floor(pct)}%</span><div class="stack" role="img" aria-label="${c.m} mastered, ${c.rv} learned"><i style="width:${c.m/c.T*100}%;background:var(--l4)"></i><i style="width:${c.rv/c.T*100}%;background:var(--gold)"></i></div></div>
@@ -1305,13 +1324,26 @@ async function shareInvite(btn){
   let url;try{url=await inviteLink()}catch(e){url=null}if(!url){btn.textContent="Try again in a moment";return}
   const text="Study SAT words with me on A's SAT Words: 15 minutes a day, and Units 1 to 3 are free.";
   mt("track","invite_share",{});
-  const out=document.getElementById("inviteOut");
+  const out=(btn.closest("section")&&btn.closest("section").querySelector(".ilink"))||document.getElementById("inviteOut");
   if(navigator.share){try{await navigator.share({title:"A's SAT Words",text,url});if(out)out.textContent=url;return}catch(e){if(e&&e.name==="AbortError")return}}
   try{await navigator.clipboard.writeText(text+" "+url);if(out)out.textContent="Link copied: "+url}catch(e){if(out)out.textContent=url}}
 function inviteHTML(){const n=INV.friends;
   return `<section class="invite"><img src="${IMG("cheer")}" alt=""><b>Study with friends</b>
     <p>Send your link. Friends start free with Units 1 to 3, and you both earn the Study buddy badge.</p>
     <button class="btn" id="inviteGo">Invite a friend</button>${n?`<span class="icount">${n} friend${n===1?"":"s"} joined</span>`:""}<span class="ilink" id="inviteOut" aria-live="polite"></span></section>`}
+function renderFriends(){const n=INV.friends,e=new Set(earned());
+  app.innerHTML=`<h1>Friends</h1>
+    <p class="muted" style="margin:0 0 14px">No tutor needed: friends keep each other going, 15 minutes a day.</p>
+    ${inviteHTML()}
+    <div class="figs" style="margin-top:14px"><div class="fig"><b>${n}</b><span>friend${n===1?"":"s"} joined with your link</span></div><div class="fig"><b>${INV.joined?"Yes":"–"}</b><span>joined with a friend's link</span></div></div>
+    <h2>How it works</h2>
+    <ol class="steps3"><li><b>Send your link</b> by message or chat.</li><li><b>Your friend signs up</b> with their own email (14 or older, or on a parent's account) and starts free with Units 1 to 3.</li><li><b>You both earn the Study buddy badge.</b> 3 and 5 friends earn more.</li></ol>
+    <h2>Friend badges</h2>
+    <div class="badges">${badgeList().filter(b=>/^buddy/.test(b.id)).map(b=>`<div class="badge ${e.has(b.id)?"on":""}"><i aria-hidden="true">${b.g}</i><b>${b.n}</b>${e.has(b.id)?"Earned":b.d}</div>`).join("")}</div>
+    <p class="small muted" style="margin-top:14px">We never read your contacts or send messages for you. Invites earn badges only.</p>`;
+  const ig=document.getElementById("inviteGo");if(ig)ig.onclick=()=>shareInvite(ig);
+  if(!DEMO)loadInvites().then(()=>{if(tab==="friends"&&INV.friends!==n)render()});
+}
 function friendCardHTML(){ // one-time celebration: you joined through a friend, or a friend joined with your link
   if(INV_NEW==="joined")return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>You joined with a friend's invite.</b><p>Study buddy badge earned. Keep each other going: same 15 minutes a day.</p><button id="friendGo">Let's go</button></div></div>`;
   if(USER&&INV.friends>friendsSeen())return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>${INV.friends-friendsSeen()===1?"A friend":INV.friends-friendsSeen()+" friends"} joined with your link!</b><p>${INV.friends} study buddy${INV.friends===1?"":"s"} so far. Studying together keeps the streak alive.</p><button id="friendGo">Nice</button></div></div>`;
@@ -1328,14 +1360,11 @@ function renderSettings(){
     <details class="manual" ${goalDay()==null?"open":""}><summary>${goalDay()==null?"Or choose minutes a day":"Choose minutes a day instead"}</summary>
       <p class="small muted" style="margin:4px 0 0">Tap a plan to see when you'll finish all ${TRACKS.basic.idx.length.toLocaleString("en-US")} words. 5 minutes always counts as done for the day.${goalDay()!=null?" Choosing minutes removes the goal date.":""}</p>
       ${planHTML()}</details>
-    <p class="sect">Friends</p>
-    ${inviteHTML()}
     <p class="sect">Reminders</p>
     ${habitHTML()}
     <h2>Time zone</h2>
     <p class="small muted" style="margin:0">"Today" and study days follow this time zone.</p>
     <select id="tzSel" class="search" style="margin-top:8px" aria-label="Time zone">${tzOptions(tz())}</select>
-    <button class="parentcard" data-tab-go="parent">${LOCKI}<span style="flex:1"><b>Parent view</b><span>Weekly summary, plan and purchases · PIN</span></span><span aria-hidden="true">›</span></button>
     <h2>Account</h2>
     ${giftFormHTML()}
     <p class="small muted" style="margin:0">${DEMO?"Demo mode: progress is saved on this device only.":"Signed in as "+esc(USER.email||"")+". "+(syncMode==="synced"?"Progress is saved to your account and syncs across devices.":"Offline: answers are kept on this device until you reconnect.")}</p>
@@ -1418,10 +1447,18 @@ function renderProgress(){
     ${progressHTML(true)}`;
   wireUnits();
 }
+function renderParentShop(){
+  app.innerHTML=`<h1>Parent</h1>
+    <p class="muted" style="margin:0">Follow ${kidName()}'s study every week, without nagging.</p>
+    ${accountHTML()}
+    ${parentPreviewHTML(false)}
+    <button class="rowlink" id="pinAsk"><span>Family settings · parent PIN</span><span aria-hidden="true">›</span></button>`;
+  document.getElementById("pinAsk").onclick=()=>{PINASK=true;render()};
+}
 function renderParentGate(){
   const hasPin=!!state.settings.pin;
   app.innerHTML=`<h1>Parent area</h1>
-    <p class="muted" style="margin:0 0 18px">Progress report, purchases and settings. ${hasPin?"Enter your 4-digit parent PIN.":"Create a 4-digit parent PIN so only you can open this area."}</p>
+    <p class="muted" style="margin:0 0 18px">Progress report and family settings. ${hasPin?"Enter your 4-digit parent PIN.":"Create a 4-digit parent PIN so only you can open this area."}</p>
     <div class="spell" style="max-width:320px"><input id="pin" inputmode="numeric" maxlength="4" autocomplete="off" aria-label="Parent PIN" placeholder="••••"><button class="btn" id="pinGo">${hasPin?"Open":"Set PIN"}</button></div>
     <p class="small muted" id="pinMsg" style="margin-top:10px"></p>`;
   const inp=document.getElementById("pin");inp.focus();
@@ -1430,11 +1467,12 @@ function renderParentGate(){
     if(v===state.settings.pin){PARENT=true;render()}else{document.getElementById("pinMsg").textContent="That PIN doesn't match.";inp.value=""}};
   document.getElementById("pinGo").onclick=go;inp.addEventListener("keydown",e=>{if(e.key==="Enter")go()});
 }
-function parentPreviewHTML(){ // before purchase: what the report looks like (a sample, not this student's data)
+const kidName=()=>state.settings.name?esc(state.settings.name):"your child";
+function parentPreviewHTML(below){ // before purchase: what the report looks like (a sample, not this student's data)
   return `<section class="ppreview"><div class="row"><b>The parent report</b><span class="tag">Sample</span></div>
-    <p>This is a sample for a made-up student. When a parent or guardian buys, ${esc(nm())}'s own report opens here:</p>
-    <ul class="pp-list"><li>Study days, time and accuracy, every week</li><li>The words ${esc(nm())} misses most</li><li>Plan progress and unit stars</li><li>Weekly or daily report emails</li></ul>
-    <img src="${IMG("parent-preview").replace(".png",".jpg")}" alt="Sample parent report: 5 of 7 study days, 47 minutes this week, 32 percent of 650 words learned, often missed words" width="660" loading="lazy"><p class="small" style="margin:10px 0 0"><b>Unlock it in Plan below.</b></p></section>`}
+    <p>This is a sample for a made-up student. When a parent or guardian buys, ${kidName()}'s own report opens here:</p>
+    <ul class="pp-list"><li>Study days, time and accuracy, every week</li><li>The words ${kidName()} misses most</li><li>Plan progress and unit stars</li><li>Weekly or daily report emails</li></ul>
+    <img src="${IMG("parent-preview").replace(".png",".jpg")}" alt="Sample parent report: 5 of 7 study days, 47 minutes this week, 32 percent of 650 words learned, often missed words" width="660" loading="lazy">${below===false?"":`<p class="small" style="margin:10px 0 0"><b>Unlock it in Plan below.</b></p>`}</section>`}
 function accountHTML(){
   let status,actions="";const pl=k=>priceLabel(k)?" · "+priceLabel(k):"";
   if(adv()){status=`<b>All 1,100 words active</b><span>Program + Advanced 450: ${daysLeft()} days left, until ${dstr(ENT.expires_at)}.</span>`}
@@ -1577,26 +1615,28 @@ function renderLogin(){
     msg.textContent=error?"Couldn't send. Wait a minute and try again.":"New code sent. Use the newest email."};
   document.getElementById("other").onclick=()=>{loginSent=null;render()};
 }
-const TAB_GROUP={today:"today",progress:"progress",words:"progress",settings:"settings",parent:"settings"};
+const TAB_GROUP={today:"today",progress:"progress",words:"progress",settings:"settings",parent:"parent",friends:"friends"};
+let PINASK=false;   // parent tab: before purchase it opens on the sample and the purchase; the PIN only guards family settings
 function render(){
   GOALC=null;
   try{mt("setScreen",screenName());if(READY&&!USER&&!loginSent)mt("milestone","login_view")}catch(e){}
   document.body.classList.toggle("sess",!!S&&tab==="today"&&!!USER);
   document.body.classList.toggle("nonav",!READY||!USER);
-  document.querySelectorAll(".tabbar button").forEach(b=>b.setAttribute("aria-current",b.dataset.tab===TAB_GROUP[tab]?"page":"false"));
+  document.querySelectorAll(".tabbar button,.gearbtn").forEach(b=>b.setAttribute("aria-current",b.dataset.tab===TAB_GROUP[tab]?"page":"false"));
   if(!READY){app.innerHTML=`<div class="loading"><p class="muted">Loading…</p></div>`;return}
   if(!USER){renderLogin();return}
-  if(tab==="parent"){if(S){S=null}PARENT?renderParent():renderParentGate();return}
-  if(tab==="today"&&S)renderSession();else if(tab==="today")renderToday();else if(tab==="words")renderWords();else if(tab==="settings")renderSettings();else renderProgress();
+  if(tab==="parent"){if(S){S=null}PARENT?renderParent():(paid()||PINASK)?renderParentGate():renderParentShop();return}
+  if(tab==="today"&&S)renderSession();else if(tab==="today")renderToday();else if(tab==="words")renderWords();else if(tab==="settings")renderSettings();else if(tab==="friends")renderFriends();else renderProgress();
 }
-function goTab(t){if(t!==tab){mt("tabChange",t);try{history.pushState({tab:t},"")}catch(e){}}tab=t;render();window.scrollTo(0,0)}
-document.querySelectorAll(".tabbar button").forEach(b=>b.onclick=()=>{if(S&&b.dataset.tab!=="today")S=null;goTab(b.dataset.tab)});
+function goTab(t){if(t!=="parent")PINASK=false;if(t!==tab){mt("tabChange",t);try{history.pushState({tab:t},"")}catch(e){}}tab=t;render();window.scrollTo(0,0)}
+document.querySelectorAll(".tabbar button,.gearbtn").forEach(b=>b.onclick=()=>{if(S&&b.dataset.tab!=="today")S=null;goTab(b.dataset.tab)});
 try{history.replaceState({tab:"today"},"")}catch(e){}
 window.addEventListener("popstate",e=>{const t=e.state&&e.state.tab;if(!t||!USER)return;mt("track","back_nav",{from:tab,to:t});tab=t;render();window.scrollTo(0,0)});
 app.addEventListener("change",e=>{if(e.target.id==="remTime"){saveRemindTime(e.target.value||"20:00").then(render)}});
 app.addEventListener("click",e=>{
   if(e.target.closest("[data-install]")){if(installEvt){const ev=installEvt;installEvt=null;ev.prompt();Promise.resolve(ev.userChoice).finally(()=>{if(onToday())render()})}return}
   const ut=e.target.closest("[data-unittest]");if(ut){startBoss(state.settings.track,+ut.dataset.unittest);return}
+  const iv=e.target.closest("[data-invite]");if(iv){shareInvite(iv);return}
   if(e.target.closest("[data-gift-ok]")){GIFT_NEW=null;render();return}
   const gg=e.target.closest("[data-gift-go]");if(gg){const box=gg.closest(".giftform"),inp=box.querySelector(".giftIn"),m=box.querySelector(".giftMsg"),v=inp.value.trim();
     if(!/^[A-Za-z0-9-]{6,32}$/.test(v)){m.textContent="Type the code you received, like WINTER-FRIENDS.";return}
