@@ -6,6 +6,7 @@ async function signIn(page, email) {
   await page.goto("/app/");
   await expect(page.getByRole("heading", { name: /Saturday Boost/ })).toBeVisible();
   await page.waitForTimeout(400);                    // stay on the login screen long enough for its screen time to count
+  await page.click('[data-role="parent"]');          // who is signing in (a student must also confirm 14+)
   await page.fill("#em", email);
   await page.click("#emGo");
   await page.fill("#otp", "123456");               // the 6th digit signs in by itself: no extra tap
@@ -261,4 +262,83 @@ test("Advanced 450: trial sees program + bundle; a program owner sees Advanced l
   await expect(page.getByText(/Program \+ Advanced 450: \d+ days left/)).toBeVisible();
   await expect(page.locator("[data-buy]")).toHaveCount(0);
   expect(await over()).toBeLessThanOrEqual(0);
+});
+
+test("renewal: a goal date sets new words a day and minutes with reviews; the Today line follows it", async ({ page }) => {
+  await signIn(page, "goal@example.com");
+  const over = () => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  await page.click('.tabbar button[data-tab="settings"]');
+  await expect(page.locator(".goalcard .gdate")).toHaveText("When do you want to finish?");
+  await page.click('.gchip:has-text("90 days")');
+  await expect(page.locator(".goalcard .gdate")).toContainText("Finish by");
+  await expect(page.locator(".goalcard .dd")).toHaveText("D-90");
+  const daily = +(await page.locator(".gstats div").first().locator("b").textContent());
+  expect(daily).toBeGreaterThanOrEqual(3); expect(daily).toBeLessThanOrEqual(30);
+  await expect(page.locator(".gstats div").nth(1)).toContainText("reviews included");
+  // saved to the profile, with minutes for reminders
+  const prof = await page.evaluate(() => __fake.load().profiles.find(p => p.user_id === USER.id));
+  expect(prof.target_date).toMatch(/^\d{4}-\d{2}-\d{2}$/); expect([5, 10, 15, 20, 30, 45]).toContain(prof.minutes);
+  // a goal that is too close: warned, with a suggestion
+  const soon = await page.evaluate(() => dayISO(dayNum() + 10));
+  await page.fill("#goalDate", soon); await page.locator("#goalDate").dispatchEvent("change");
+  await expect(page.locator(".gnote.warn")).toContainText("more than the 30 we recommend");
+  await page.click(".gnote.warn [data-goal]");
+  await expect(page.locator(".gnote.warn")).toHaveCount(0);
+  expect(await over()).toBeLessThanOrEqual(0);
+  // Today shows the goal and uses its daily number
+  await page.click('.tabbar button[data-tab="today"]');
+  await expect(page.getByText(/^Goal .* · D-\d+ · \d+ new words a day/)).toBeVisible();
+  // choosing minutes removes the goal
+  await page.click('.tabbar button[data-tab="settings"]');
+  await page.click(".manual summary");
+  await page.click('[data-min="20"]');
+  await expect(page.locator(".goalcard .gdate")).toHaveText("When do you want to finish?");
+});
+
+test("renewal: a student invites a friend; the friend signs up as a 14+ student and both get the Study buddy badge", async ({ page, context }) => {
+  await signIn(page, "inviter@example.com");
+  await page.click('.tabbar button[data-tab="settings"]');
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]).catch(() => {});
+  await page.evaluate(() => { delete navigator.share; });
+  await page.click("#inviteGo");
+  await expect(page.locator("#inviteOut")).toContainText("/app/?ref=");
+  const link = (await page.locator("#inviteOut").textContent()).match(/https?:\S+/)[0];
+  await page.click('.tabbar button[data-tab="settings"]'); await page.click("#signOut");
+
+  // the friend opens the link: invited header, must choose student and confirm 14+
+  await page.goto(link.replace(/^https?:\/\/[^/]+/, ""));
+  await expect(page.getByRole("heading", { name: "A friend invited you" })).toBeVisible();
+  expect(page.url()).not.toContain("ref=");                       // the code is kept, the address is cleaned
+  await page.fill("#em", "friend@example.com"); await page.click("#emGo");
+  await expect(page.locator("#emMsg")).toHaveText("First choose: student or parent.");
+  await page.click('[data-role="student"]');
+  await page.click("#emGo");
+  await expect(page.locator("#emMsg")).toContainText("14 or older");
+  await page.check("#ageOk"); await page.click("#emGo");
+  await page.fill("#otp", "123456");
+  await expect(page.locator("#go")).toBeVisible();
+  await expect(page.locator(".levelup")).toContainText("You joined with a friend's invite.");
+  const prof = await page.evaluate(() => __fake.load().profiles.find(p => p.user_id === USER.id));
+  expect(prof.signup_role).toBe("student"); expect(prof.age_confirmed_at).toBeTruthy();
+  await page.click("#friendGo");
+  await page.click('.tabbar button[data-tab="progress"]');
+  await expect(page.locator(".badge.on", { hasText: "Study buddy" })).toBeVisible();
+
+  // the inviter sees the celebration and the badge
+  await page.click('.tabbar button[data-tab="settings"]'); await page.click("#signOut");
+  await page.evaluate(() => localStorage.setItem("as-sat-survey:user-inviterexamplecom", "1"));   // the survey has its own test
+  await page.click('[data-role="parent"]'); await page.fill("#em", "inviter@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
+  await expect(page.locator(".levelup")).toContainText("A friend joined with your link!");
+  await page.click("#friendGo");
+  await expect(page.locator(".levelup")).toHaveCount(0);
+  await page.click('.tabbar button[data-tab="settings"]');
+  await expect(page.locator(".invite .icount")).toHaveText("1 friend joined");
+});
+
+test("renewal: buying needs the parent or guardian box", async ({ page }) => {
+  await signIn(page, "guardian@example.com");
+  await page.click('.tabbar button[data-tab="settings"]'); await page.click('[data-tab-go="parent"]');
+  await page.fill("#pin", "1212"); await page.click("#pinGo");
+  await page.click('[data-buy="program"]');
+  await expect(page.locator("#buyMsg")).toContainText("parent or guardian");
 });

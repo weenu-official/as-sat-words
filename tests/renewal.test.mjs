@@ -1,0 +1,92 @@
+// Renewal (owner 2026-12-20): goal date -> new words a day and minutes with reviews; friend invites; student sign-up 14+.
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { createRequire } from "node:module";
+const require = createRequire(import.meta.url);
+const P = require("../public/app/plan.js");
+const read = f => readFileSync(new URL("../" + f, import.meta.url), "utf8");
+const T = 20442;   // 2025-12-20 as a day number; any day works
+
+test("R1 study days: both ends included, one rest day in every 7", () => {
+  assert.equal(P.studyDays(T, T), 1);
+  assert.equal(P.studyDays(T, T + 6), 6);
+  assert.equal(P.studyDays(T, T + 13), 12);
+  assert.equal(P.studyDays(T, T + 89), 78);
+  assert.equal(P.studyDays(T, T - 1), 0, "a past goal has no study days");
+});
+
+test("R2 new words a day: enough to meet every word by the goal, kept between 3 and 30", () => {
+  const r = P.dailyFor(650, T, T + 89);
+  assert.equal(r.daily, 9); assert.ok(r.daily * r.studyDays >= 650); assert.ok(r.ok);
+  const tight = P.dailyFor(650, T, T + 10);
+  assert.equal(tight.reason, "tight"); assert.equal(tight.daily, 30); assert.ok(tight.need > 30);
+  const roomy = P.dailyFor(20, T, T + 300);
+  assert.ok(roomy.roomy); assert.equal(roomy.daily, 3);
+  assert.deepEqual(P.dailyFor(0, T, T + 5).done, true);
+  assert.equal(P.dailyFor(100, T, T - 3).reason, "past");
+});
+
+test("R3 the earliest goal that fits 30 words a day really fits, and the day before does not", () => {
+  for (const left of [30, 350, 650, 1100]) {
+    const g = P.earliestGoal(left, T);
+    assert.ok(P.dailyFor(left, T, g).need <= 30, left + " fits");
+    if (g > T) assert.ok(P.dailyFor(left, T, g - 1).need > 30, left + " one day earlier does not");
+  }
+});
+
+test("R4 time estimate counts reviews: more than new words alone, busiest day at least the average", () => {
+  const e = P.estimate({ daily: 10, left: 650, today: T });
+  assert.ok(e.avg > Math.round(10 * 0.6), "reviews add time to the 6 minutes of new words");
+  assert.ok(e.peak >= e.avg);
+  assert.ok(e.avg >= 10 && e.avg <= 25, "10 a day lands near the 15-minute plan (" + e.avg + ")");
+  // every word is met: 650 words at 10 a day, 6 study days a week
+  assert.equal(e.days.reduce((a, d) => a + d.n, 0), 650);
+  assert.ok(e.days.every(d => (d.day - T + 1) % 7 !== 0), "no study on rest days");
+  // reviews already scheduled are included; ones on a rest day move to the next day
+  const withBacklog = P.estimate({ daily: 10, left: 100, today: T, scheduled: { [T]: 40, [T + 6]: 30 } });
+  const plain = P.estimate({ daily: 10, left: 100, today: T });
+  assert.ok(withBacklog.days[0].r === plain.days[0].r + 40);
+  assert.ok(withBacklog.days.find(d => d.day === T + 7).r >= 30);
+});
+
+test("R5 minutes for reminders: the nearest option at or above the estimate", () => {
+  const O = [5, 10, 15, 20, 30, 45];
+  assert.equal(P.minutesFor(13, O), 15); assert.equal(P.minutesFor(15, O), 15); assert.equal(P.minutesFor(80, O), 45);
+});
+
+test("R6 the migration only adds; invite tables are closed to clients and checked by the functions", () => {
+  const sql = read("supabase/migrations/20261220000000_goal_invites.sql");
+  assert.ok(!/drop column|drop table|delete from|truncate|update public\./i.test(sql), "nothing destructive");
+  assert.match(sql, /add column if not exists target_date date/);
+  assert.match(sql, /revoke all on public\.invite_codes, public\.referrals from anon, authenticated/);
+  assert.match(sql, /check \(invitee_id <> inviter_id\)/);
+  assert.match(sql, /interval '7 days'/, "only new accounts can join through an invite");
+  assert.match(sql, /grant execute on function public\.my_invite_code\(\), public\.claim_invite\(text\), public\.my_invites\(\) to authenticated/);
+});
+
+test("R7 sign-up asks student or parent; students confirm 14+; purchases need the guardian box", () => {
+  const app = read("public/app/index.html");
+  assert.match(app, /data-role="student"/); assert.match(app, /data-role="parent"/);
+  assert.match(app, /if\(signupRole==="student"&&!ageOk\)/);
+  assert.match(app, /id="guardianOk"/);
+  assert.match(app, /const gk=document\.getElementById\("guardianOk"\);if\(gk&&!gk\.checked\)/);
+  assert.ok(!/contacts|navigator\.contacts/.test(app), "the app never reads the address book");
+});
+
+test("R8 landing story: two students with Mom and AI, initials only; credits page with roles, period and verification", () => {
+  const land = read("public/index.html");
+  assert.ok(!/her daughter|my daughter|딸|女儿/.test(land), "no 'mom built it for her daughter' story left");
+  assert.match(land, /A\. and E\./); assert.match(land, /href="\/credits\.html"/);
+  const cr = read("public/credits.html");
+  for (const s of ["September to December 2026", "2026년 9월~12월", "Pilot testing", "Feature design", "asat@weenu.com"]) assert.ok(cr.includes(s), s);
+  assert.ok(!/Aina|Evon/i.test(land + cr + read("docs/credits-record.md")), "no full names in public files or the repo");
+});
+
+test("R9 terms and privacy: students 14+ may sign up, guardians pay, invites are badges only; 7 days' notice", () => {
+  const t = read("public/legal/terms.html"), p = read("public/legal/privacy.html");
+  assert.match(t, /만 14세 이상인 학생 본인/); assert.match(t, /유료 이용권은 부모 또는 법정대리인이 구매합니다/);
+  assert.match(t, /금전이나 이용 기간을 주지 않습니다/); assert.match(t, /students? aged 14 or older/i);
+  assert.match(t, /시행일: 2026년 12월 27일 \(게시일: 2026년 12월 20일/);
+  assert.match(p, /초대한 계정과 초대받은 계정의 연결/); assert.match(p, /Sign-up and invites:/);
+});

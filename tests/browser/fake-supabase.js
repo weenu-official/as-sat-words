@@ -55,8 +55,31 @@
     save(db); return new Response(null, { status: 201 });
   };
   const getSession = () => { try { return JSON.parse(localStorage.getItem(sessionKey)); } catch (e) { return null; } };
+  // the invite functions of migration 20261220000000_goal_invites.sql, with the same rules
+  const me = () => (getSession() || {}).user;
+  async function rpc(name, args) {
+    window.__fake.calls.push("rpc " + name);
+    if (window.__fake.offline) return { data: null, error: { message: "offline" } };
+    const db = load(), u = me(); if (!u) return { data: null, error: { message: "not signed in" } };
+    const codes = db.invite_codes || (db.invite_codes = []), refs = db.referrals || (db.referrals = []);
+    if (name === "my_invite_code") {
+      let c = codes.find(r => r.user_id === u.id);
+      if (!c) { c = { user_id: u.id, code: ("ABCDEFGH" + u.id.replace(/[^A-Z2-9]/gi, "").toUpperCase()).replace(/[01IO]/g, "Z").slice(-6) }; codes.push(c); save(db); }
+      return { data: c.code, error: null };
+    }
+    if (name === "claim_invite") {
+      if (refs.some(r => r.invitee_id === u.id)) return { data: "already", error: null };
+      const c = codes.find(r => r.code === String(args.p_code || "").trim().toUpperCase());
+      if (!c) return { data: "unknown", error: null };
+      if (c.user_id === u.id) return { data: "self", error: null };
+      if ((db.old_accounts || []).includes(u.id)) return { data: "old", error: null };
+      refs.push({ invitee_id: u.id, inviter_id: c.user_id }); save(db); return { data: "ok", error: null };
+    }
+    if (name === "my_invites") return { data: { friends: refs.filter(r => r.inviter_id === u.id).length, joined: refs.some(r => r.invitee_id === u.id) }, error: null };
+    return { data: null, error: { message: "unknown function " + name } };
+  }
   window.supabase = { createClient() { return {
-    from: q,
+    from: q, rpc,
     functions: { invoke: async () => ({ data: {}, error: null }) },
     auth: {
       onAuthStateChange(cb) { listeners.push(cb); const s = getSession(); setTimeout(() => cb("INITIAL_SESSION", s), 0); return { data: { subscription: { unsubscribe() {} } } }; },

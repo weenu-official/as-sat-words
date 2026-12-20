@@ -257,6 +257,45 @@ body.nosample .morebtn{display:none}
 .levelup p{margin:2px 0 10px;font-size:14px;opacity:.9}
 .levelup button{background:var(--gold);color:#1B2556;border:0;border-radius:10px;font:700 14px var(--sans);padding:8px 14px;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.road .fill,.road .a,.proad.cheer .a,.plan.cheer .road::after,.levelup,.levelup img{animation:none}}
+/* renewal 2026-12-20: goal date, invites, sign-up choice, what's new */
+.sect{margin:26px 0 8px;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.goalcard{padding:18px;border-radius:16px;background:var(--surface);border:1px solid var(--rule)}
+.goalcard .gtop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.goalcard .gtop b{display:block;font-size:13px;color:var(--muted);font-weight:700}
+.goalcard .gdate{font:700 22px var(--serif);color:var(--ink);margin-top:2px}
+.goalcard .dd{background:var(--ink);color:#FBF5EA;border-radius:12px;padding:8px 12px;font:800 18px var(--sans);white-space:nowrap}
+.gstats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.gstats div{background:var(--bg);border-radius:12px;padding:10px 12px}
+.gstats b{display:block;font:800 22px var(--sans);color:var(--ink)}.gstats span{font-size:12px;color:var(--muted)}
+.gstats .hot b{color:#B5362F}
+.gnote{margin:12px 0 0;font-size:14px;padding:10px 12px;border-radius:10px;background:rgba(242,182,48,.16)}
+.gnote.warn{background:rgba(181,54,47,.1)}
+.gpick{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.gpick input[type=date]{flex:1 1 160px;height:46px;border-radius:12px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);padding:0 12px;font:600 16px var(--sans)}
+.gchip{border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 12px;font:700 13px var(--sans);cursor:pointer;min-height:38px}
+.gchip[aria-pressed=true]{background:var(--ink);color:#FBF5EA;border-color:var(--ink)}
+.manual{margin-top:12px}.manual summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--accent);padding:8px 0;list-style:none}
+.manual summary::before{content:"+ "}.manual[open] summary::before{content:"– "}
+.invite{position:relative;overflow:hidden;padding:18px 18px 18px 96px;border-radius:16px;background:linear-gradient(135deg,#FFF3CF,#FBE3A0);color:#1B2556;border:1px solid #F2D27A}
+.invite img{position:absolute;left:14px;top:50%;width:68px;height:68px;margin-top:-34px;animation:abob 2.4s ease-in-out infinite}
+.invite b{display:block;font-size:17px}.invite p{margin:4px 0 12px;font-size:14px;color:#3A4370}
+.invite .btn{min-height:44px;padding:10px 16px;font-size:15px;background:#1B2556;color:#FBF5EA}
+.invite .ilink{display:block;margin-top:10px;font:600 13px var(--sans);word-break:break-all;color:#3A4370}
+.invite .icount{display:inline-block;margin-left:8px;font-size:13px;font-weight:700}
+.rolepick{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+.rolepick button{border:2px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:14px;padding:14px 10px;font:700 15px var(--sans);cursor:pointer;min-height:64px}
+.rolepick button span{display:block;font-size:12px;font-weight:500;color:var(--muted);margin-top:2px}
+.rolepick button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#FBF5EA}.rolepick button[aria-pressed=true] span{color:#C9CEE3}
+.agecheck{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:14px;line-height:1.4;cursor:pointer}
+.agecheck input{width:22px;height:22px;flex:0 0 auto;margin:0;accent-color:var(--ink)}
+.invited{margin:14px 0 0;padding:10px 14px;border-radius:12px;background:rgba(242,182,48,.18);font-size:14px;font-weight:600;text-align:center}
+.gcheck{display:flex;gap:10px;align-items:flex-start;flex-basis:100%;font-size:14px;margin:4px 0 6px;cursor:pointer}
+.gcheck input{width:20px;height:20px;flex:0 0 auto;margin:1px 0 0;accent-color:var(--ink)}
+.whatsnew{margin-top:14px;padding:18px;border-radius:16px;background:var(--surface);border:2px solid var(--gold);animation:fade .4s ease-out both}
+.whatsnew .wtop{display:flex;align-items:center;gap:12px}.whatsnew img{width:52px;height:52px;animation:ajump .7s ease-out .3s 2}
+.whatsnew b{font-size:17px}.whatsnew ol{margin:10px 0 12px;padding-left:20px;font-size:14px}.whatsnew li{margin:4px 0}
+.whatsnew .actions{display:flex;gap:8px}.whatsnew .btn{min-height:42px;padding:8px 14px;font-size:14px}
+@media (prefers-reduced-motion:reduce){.invite img,.whatsnew,.whatsnew img{animation:none}}
 .units{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:8px;margin-top:12px}
 .unit{aspect-ratio:1;border-radius:10px;border:1px solid var(--rule);background:var(--surface);color:var(--muted);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-family:var(--sans);padding:0}
 .unit b{font-size:15px;color:var(--ink)}.unit .stars{font-size:10px;line-height:1;color:var(--ink)}
@@ -358,6 +397,7 @@ body.nosample .morebtn{display:none}
 <script src="/app/words.js"></script>
 <script>try{if(localStorage.getItem("as-sat-words-v1:adv")==="1")document.write('<script src="/app/words-adv.js"><\/script>')}catch(e){}</script>
 <script src="/app/core.js"></script>
+<script src="/app/plan.js"></script>
 <script src="/app/metrics.js"></script>
 <script src="/app/push.js"></script>
 <script type="module">import * as R from "/app/report.mjs";window.ASReport=R;if(typeof tab!=="undefined"&&tab==="parent"&&PARENT)render();</script>
@@ -418,10 +458,10 @@ let sb=null,DB=null,ENT=null,pushing=false,pushTimer=null;
 // settings shown by the UI; they live in public.profiles, not in progress
 let state={settings:{minutes:15,daily:perDay(15),track:"basic",name:"",pin:""}};
 function applyProfile(p){PROFILE=p||PROFILE||{};const m=OPTS.includes(PROFILE.minutes)?PROFILE.minutes:15;
-  state.settings={minutes:m,daily:perDay(m),track:"basic",name:PROFILE.student_name||"",pin:PROFILE.parent_pin||""}}
+  state.settings={minutes:m,daily:perDay(m),track:"basic",name:PROFILE.student_name||"",pin:PROFILE.parent_pin||"",target:PROFILE.target_date||""}}
 async function saveSettings(patch){
-  const map={minutes:"minutes",name:"student_name",pin:"parent_pin"},row={};
-  Object.keys(patch).forEach(k=>{row[map[k]]=patch[k]});applyProfile(Object.assign({},PROFILE,row));
+  const map={minutes:"minutes",name:"student_name",pin:"parent_pin",target:"target_date"},row={};
+  Object.keys(patch).forEach(k=>{row[map[k]]=k==="target"&&!patch[k]?null:patch[k]});applyProfile(Object.assign({},PROFILE,row));
   if(DEMO){try{localStorage.setItem("as-sat-demo-profile",JSON.stringify(PROFILE))}catch(e){}return}
   try{await sb.from("profiles").update(Object.assign(row,{updated_at:new Date().toISOString()})).eq("user_id",USER.id)}catch(e){}
 }
@@ -470,6 +510,11 @@ function importGuest(){let g=null;try{g=JSON.parse(localStorage.getItem("as-sat-
   if(!g||!g.srs||!Object.keys(g.srs).length)return[];
   const evs=ASCore.legacyToEvents(USER.id,g,{batch:"guest1",tz:tz(),from:"guest"});try{localStorage.removeItem("as-sat-words-v1:guest")}catch(e){}return evs}
 function buildEngine(evs){ENG=ASCore.createEngine({tz:tz(),units:window.AS_UNITS,events:evs,onEvent})}
+async function recordSignup(){ // who signed up (student 14+ or parent): written once, from the choice on the login screen
+  if(DEMO||!PROFILE||PROFILE.signup_role)return;let s=null;try{s=JSON.parse(localStorage.getItem(SIGNUP_KEY))}catch(e){}
+  if(!s||(s.role!=="student"&&s.role!=="parent"))return;
+  const row={signup_role:s.role,age_confirmed_at:s.role==="student"?s.at:null};
+  try{const {error}=await sb.from("profiles").update(row).eq("user_id",USER.id);if(!error){Object.assign(PROFILE,row);localStorage.removeItem(SIGNUP_KEY)}}catch(e){}}
 async function loadProgress(){
   if(DEMO){let evs=[];try{evs=JSON.parse(localStorage.getItem("as-sat-demo-events")||"[]")}catch(e){}
     try{applyProfile(JSON.parse(localStorage.getItem("as-sat-demo-profile"))||{})}catch(e){applyProfile({})}
@@ -536,6 +581,7 @@ function loadPaddle(){
 function priceLabel(kind){const ko=(navigator.language||"").toLowerCase().startsWith("ko");const P=CFG.displayPrices||{};
   return (ko?(P.ko||{}):(P.en||{}))[kind]||""}
 async function buy(kind){
+  const gk=document.getElementById("guardianOk");if(gk&&!gk.checked){const m=document.getElementById("buyMsg");if(m)m.textContent="Please tick the box: a parent or guardian makes the purchase.";gk.focus();return}
   if(DEMO){const now=Date.now(),e=ENT||{},act=paid(),base=act?Date.parse(e.expires_at):now,D={program:365,advanced:365,bundle:730}[kind]||PROGRAM_DAYS;   // same rules as _shared/access.mjs
     ENT={program_start:act&&e.program_start?e.program_start:new Date(now).toISOString(),expires_at:new Date(base+D*864e5).toISOString(),
       advanced_start:(act&&e.advanced_start)||(kind!=="program"?new Date(now).toISOString():null)};
@@ -609,6 +655,7 @@ function boot(u){   // one boot per user, even if both getSession and onAuthStat
   booting=(async()=>{USER=u;LOADED=false;READY=false;mt("setUser",u.id);surveyChecked=false;render();
     try{const k="as-sat-visits:"+u.id;localStorage.setItem(k,String((+localStorage.getItem(k)||0)+1))}catch(e){}
     await Promise.all([loadProgress(),loadEnt()]);lastRefresh=Date.now();
+    await Promise.all([recordSignup(),claimInvite().then(loadInvites)]);
     FRESH=!ENG.history().some(e=>e.kind==="answer"||e.kind==="migrated");
     READY=true;render();syncPush().catch(()=>{})})();
   return booting}
@@ -637,7 +684,7 @@ function tl(){const s=ENG?ENG.todayStats():{answers:0,correct:0,questions:0,newW
 // due: scheduled reviews plus words seen, claimed or flagged but not yet confirmed by an answer
 function dueList(){return ENG?ENG.due().map(w=>WIX[w]).filter(i=>i!=null):[]}
 function trackIdx(){return TRACKS[state.settings.track].idx}
-function newList(extra=0){const left=Math.max(0,state.settings.daily-tl().n)+extra;const out=[];
+function newList(extra=0){const left=Math.max(0,dailyNow()-tl().n)+extra;const out=[];
   const idx=paid()?TRACKS.basic.idx:TRACKS.basic.idx.slice(0,FREE_WORDS);
   for(const i of idx){if(out.length>=left)break;if(ENG.isUnseen(DATA[i].w))out.push(i)}return out}
 function trialDone(){return !paid()&&TRACKS.basic.idx.slice(0,FREE_WORDS).every(i=>!ENG.isUnseen(DATA[i].w))}
@@ -902,15 +949,18 @@ const BADGES=[
   {id:"stars195",g:"★195",n:"Program stars",d:"Earn all 195 program stars",ok:x=>x.stars>=195},
   {id:"stars330",g:"★330",n:"Every star",d:"Earn all 330 unit stars",ok:x=>x.stars>=330,adv:true},
   {id:"m100",g:"M100",n:"100 mastered",d:"Master 100 words",ok:x=>x.mastered>=100},
-  {id:"perfect",g:"★",n:"Perfect run",d:"10+ words, all right on the first try",ok:x=>x.perfect>0}
+  {id:"perfect",g:"★",n:"Perfect run",d:"10+ words, all right on the first try",ok:x=>x.perfect>0},
+  {id:"buddy",g:"+1",n:"Study buddy",d:"Invite a friend, or join with a friend's link",ok:x=>x.joined||x.friends>=1},
+  {id:"buddy3",g:"+3",n:"Study group",d:"3 friends join with your link",ok:x=>x.friends>=3},
+  {id:"buddy5",g:"+5",n:"Class captain",d:"5 friends join with your link",ok:x=>x.friends>=5}
 ];
-function badgeCtx(){const c=counts();return{started:c.learned,mastered:c.m,best:bestStreak(),perfect:ENG.perfectRuns(),stars:starsTotal(),cleared:unitsOf().filter((u,n)=>ENG.unitStars(n)>0).length}}
+function badgeCtx(){const c=counts();return{friends:INV.friends,joined:INV.joined,started:c.learned,mastered:c.m,best:bestStreak(),perfect:ENG.perfectRuns(),stars:starsTotal(),cleared:unitsOf().filter((u,n)=>ENG.unitStars(n)>0).length}}
 function badgeList(){return BADGES.filter(b=>!b.adv||advOpen())}
 function earned(){const x=badgeCtx();return badgeList().filter(b=>b.ok(x)).map(b=>b.id)}
 function badgesHTML(){const e=new Set(earned());return `<div class="badges">${badgeList().map(b=>`<div class="badge ${e.has(b.id)?"on":""}"><i aria-hidden="true">${b.g}</i><b>${b.n}</b>${e.has(b.id)?"Earned":b.d}</div>`).join("")}</div>`}
 function journeyHTML(){
   const track=state.settings.track,tr=TRACKS[track],c=counts(tr.idx),T=c.T,started=c.learned;
-  const pct=started/T*100,mp=c.m/T*100,f=finishFor(state.settings.daily);
+  const pct=started/T*100,mp=c.m/T*100,f=finishFor(dailyNow());
   const marks=T>650?[200,350,650,800,950,1100]:[100,200,350,500,650];
   const RK=ranks(),allS=started,rk=rankOf(allS),nx=RK[rk+1];
   const rp=nx?(allS-RK[rk][0])/(nx[0]-RK[rk][0])*100:100;
@@ -1087,10 +1137,12 @@ function renderToday(){
       <div class="gbar" role="progressbar" aria-label="Minutes studied today" aria-valuemin="0" aria-valuemax="${state.settings.minutes}" aria-valuenow="${Math.round(todayMs/60000)}"><i style="width:${gp}%"></i>${remain&&minAt<100?`<span class="min" style="left:${minAt}%"></span>`:""}</div>
       ${dayDone?"":`<p class="sub" style="margin-top:-6px">5 minutes counts as done.</p>`}
       ${remain===0?(trialDone()?"":`<button class="btn ghost wide" id="more">Learn 5 bonus words</button>`):`<button class="btn start" id="go">${done?"Continue":"Start"}</button>`}
-      ${trialLine}${planLine()}
+      ${trialLine}${goalLine()||planLine()}
     </section>
     ${(()=>{const ms=todayMilestone();return ms?`<p class="milestone"><span aria-hidden="true">✓</span> ${ms}</p>`:""})()}
     ${!paid()&&trialDone()?unlockCard("You finished the free trial","You learned all 30 trial words. Keep going with the full 650-word program; your progress carries over."):""}
+    ${whatsNewHTML()}
+    ${friendCardHTML()}
     ${levelUpHTML()}
     ${testReadyHTML()}
     <section class="overall" aria-label="Overall progress">
@@ -1101,6 +1153,8 @@ function renderToday(){
     ${missed.length?`<h2 style="margin-bottom:6px">Often missed</h2><div class="chips missed">${missed.map(i=>`<span class="wchip">${esc(DATA[i].w)}</span>`).join("")}</div>`:""}`;
   const go=document.getElementById("go");if(go)go.onclick=()=>startSession();
   const lv=document.getElementById("lvlGo");if(lv)lv.onclick=()=>{planMark(lv.dataset.k||"levelup");render()};
+  const fg=document.getElementById("friendGo");if(fg)fg.onclick=()=>{INV_NEW=null;try{localStorage.setItem(LS+":friendsSeen:"+USER.id,String(INV.friends))}catch(e){}render()};
+  app.querySelectorAll("[data-new]").forEach(b=>b.onclick=()=>{try{localStorage.setItem(LS+":new2612","1")}catch(e){}if(b.dataset.new==="goal")goTab("settings");else render()});
   const more=document.getElementById("more");if(more)more.onclick=()=>startSession(5);
 }
 function wireUnits(){
@@ -1108,9 +1162,9 @@ function wireUnits(){
   const cu2=document.getElementById("closeU");if(cu2)cu2.onclick=()=>{unitOpen=null;render()};
   const bg=document.getElementById("bossGo");if(bg)bg.onclick=()=>startBoss(state.settings.track,unitOpen);
 }
-function planLine(){const R=activeRoad();if(R&&R.adv){const p=R.p,f=finishFor(state.settings.daily),left=counts(ADV_IDX).unseen;
+function planLine(){const R=activeRoad();if(R&&R.adv){const p=R.p,f=finishFor(dailyNow()),left=counts(ADV_IDX).unseen;
     return `<p class="sub">${p.notStarted?"Advanced plan · starts with your first Advanced word":p.over?"Advanced plan finished · access until "+dstr(ENT.expires_at):`Advanced plan · Day ${p.day} · ${left?"on pace to finish "+fmtDay(f.day).replace(/, \d{4}$/,""):"all 1,100 words met"}`}</p>`}
-  const p=plan90();if(!p)return "";const f=finishFor(state.settings.daily),left=counts(PROG_IDX).unseen;
+  const p=plan90();if(!p)return "";const f=finishFor(dailyNow()),left=counts(PROG_IDX).unseen;
   return `<p class="sub">${p.over?"90-day plan finished · access until "+dstr(ENT.expires_at):`90-day plan · Day ${p.day} · ${left?"on pace to finish "+fmtDay(f.day).replace(/, \d{4}$/,""):"every word met"}`}</p>`}
 const PLAN_STOPS=[30,60,90], ADV_STOPS=[20,40,60];
 function planSeen(k){try{return localStorage.getItem(LS+":plan:"+k)==="1"}catch(e){return true}}   // per-device "already cheered" flag only
@@ -1155,7 +1209,7 @@ function roadHTML(o){ // o: {key, title, days, stops, p, c, f, msg, adv}
       <img class="a" src="${IMG("cheer")}" alt=""></div>
     <p class="pmsg">${o.msg}</p>
     <div class="pstats"><span><b>${p.studied}</b> study day${p.studied===1?"":"s"}</span><span><b>${c.learned}</b> / ${c.T} words</span>${c.unseen&&!p.notStarted?`<span>finish <b>${fmtDay(f.day).replace(/, \d{4}$/,"")}</b></span>`:""}${p.end!=null?`<span>plan ends ${fmtDay(p.end).replace(/, \d{4}$/,"")}</span>`:""}</div></div>`}
-function plan90HTML(){const R=activeRoad();if(!R)return "";const f=finishFor(state.settings.daily);
+function plan90HTML(){const R=activeRoad();if(!R)return "";const f=finishFor(dailyNow());
   if(R.adv){const c=counts(ADV_IDX);return roadHTML({key:"adv:",title:"Advanced · 60-day plan",days:ADV_PLAN_DAYS,stops:ADV_STOPS,p:R.p,c,f,msg:advMsg(R.p,c),adv:true})}
   const c=counts(PROG_IDX),ess=counts(PROG_IDX.slice(0,ESSENTIAL_UNITS*UNIT)).unseen===0;
   return roadHTML({key:"",title:"90-day plan",days:PLAN_DAYS,stops:PLAN_STOPS,p:R.p,c,f,msg:planMsg(R.p,c,ess),adv:false})}
@@ -1166,11 +1220,83 @@ function levelUpHTML(){ // one-time cards: Advanced unlocked; Essential 350 done
   if(planSeen("levelup"))return "";const e=counts(PROG_IDX.slice(0,ESSENTIAL_UNITS*UNIT)),ch=counts(PROG_IDX.slice(ESSENTIAL_UNITS*UNIT));
   if(e.unseen||ch.unseen<ch.T)return "";
   return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>Essential 350: done.</b><p>Challenge 300 starts with your next words. Same 15 minutes, harder words.</p><button id="lvlGo" data-k="levelup">Let's go</button></div></div>`}
+/* ---------- goal date (plan.js): pick a finish date, the app works out new words a day and the time with reviews ---------- */
+let GOALC=null;   // cleared on every render
+function goalDay(){const t=state.settings.target;return t&&/^\d{4}-\d{2}-\d{2}$/.test(t)?ASCore.dayIndex(t):null}
+function scheduledReviews(){const out={};if(!ENG)return out;TRACKS.basic.idx.forEach(i=>{const w=DATA[i].w;if(ENG.isUnseen(w))return;const r=ENG.word(w);if(r.due!=null)out[r.due]=(out[r.due]||0)+1});return out}
+function goalPlan(target){ // target: day number (default: the saved goal). null when there is no goal or no progress engine yet
+  const g=target!=null?target:goalDay();if(g==null||!ENG)return null;const t=dayNum();
+  if(target==null&&GOALC&&GOALC.g===g)return GOALC.p;
+  const left=counts().unseen+tl().n,r=ASPlan.dailyFor(left,t,g);
+  const p=Object.assign({goal:g,left,dleft:g-t},r);
+  if(r.studyDays&&left){const e=ASPlan.estimate({daily:r.daily,left,today:t,scheduled:scheduledReviews()});p.avg=e.avg;p.peak=e.peak;p.finish=e.finish}
+  if(r.reason==="tight")p.earliest=ASPlan.earliestGoal(left,t);
+  if(target==null)GOALC={g,p};return p}
+function dailyNow(){const p=goalPlan();return p&&p.studyDays?(p.done?state.settings.daily:p.daily):state.settings.daily}
+const dayISO=n=>new Date(n*864e5).toISOString().slice(0,10);
+async function setGoal(iso){
+  if(!iso){await saveSettings({target:""});render();return}
+  const p=goalPlan(ASCore.dayIndex(iso));
+  const patch={target:iso};if(p&&p.avg)patch.minutes=ASPlan.minutesFor(p.avg,OPTS);   // reminders and the Today bar follow the goal
+  await saveSettings(patch);mt("track","goal_set",{days:p?p.dleft:0,daily:p?p.daily:0});render()}
+function goalCardHTML(){
+  const p=goalPlan(),t=dayNum(),c=counts();
+  const chips=[30,60,90].map(n=>`<button class="gchip" data-goal="${dayISO(t+n)}" aria-pressed="${p&&p.goal===t+n}">${n} days</button>`).join("")
+    +((()=>{const q=plan90();return q&&!q.over&&q.end>t?`<button class="gchip" data-goal="${dayISO(q.end)}" aria-pressed="${p&&p.goal===q.end}">90-day plan end</button>`:""})());
+  const pick=`<div class="gpick"><input type="date" id="goalDate" min="${dayISO(t+1)}" value="${p?dayISO(p.goal):""}" aria-label="Finish date">${chips}</div>`;
+  if(!p)return `<section class="goalcard"><div class="gtop"><div><b>Your goal</b><div class="gdate">When do you want to finish?</div></div></div>
+    <p class="small muted" style="margin:6px 0 0">Pick a date. We'll work out how many new words a day, and how long a day takes with reviews.</p>${pick}</section>`;
+  let note="";
+  if(p.reason==="past")note=`<p class="gnote warn">That day has passed. Pick a new date.</p>`;
+  else if(p.done)note=`<p class="gnote">Every word is already met. Keep reviewing until ${fmtDay(p.goal).replace(/, \d{4}$/,"")}.</p>`;
+  else if(p.reason==="tight")note=`<p class="gnote warn">That needs ${p.need} new words a day, more than the ${ASPlan.MAX_DAILY} we recommend. <button class="linkbtn" data-goal="${dayISO(p.earliest)}">Use ${fmtDay(p.earliest).replace(/, \d{4}$/,"")} instead</button></p>`;
+  else if(p.roomy)note=`<p class="gnote">Plenty of time. ${ASPlan.MIN_DAILY} new words a day keeps you comfortably ahead.</p>`;
+  return `<section class="goalcard"><div class="gtop"><div><b>Your goal · ${c.T.toLocaleString("en-US")} words</b><div class="gdate">Finish by ${fmtDay(p.goal)}</div></div><span class="dd">${p.dleft>0?"D-"+p.dleft:"D-day"}</span></div>
+    ${p.studyDays&&!p.done?`<div class="gstats"><div><b>${p.daily}</b><span>new words a day</span></div><div><b>~${p.avg} min</b><span>a day, reviews included</span></div>
+      <div class="${p.peak>=40?"hot":""}"><b>~${p.peak} min</b><span>busiest day</span></div><div><b>${p.left}</b><span>words to go</span></div></div><p class="small muted" style="margin:8px 0 0">Includes 1 rest day a week. Estimates: wrong answers add reviews.</p>`:""}
+    ${note}${pick}<div style="margin-top:10px"><button class="linkbtn quiet" data-goal-clear>Remove the goal</button></div></section>`}
+function goalLine(){const p=goalPlan();if(!p||!p.studyDays)return "";
+  return `<p class="sub">Goal ${fmtDay(p.goal).replace(/, \d{4}$/,"")} · ${p.dleft>0?"D-"+p.dleft:"D-day"} · ${p.done?"every word met":p.daily+" new words a day"}${p.reason==="tight"?" · tight":""}</p>`}
+/* ---------- friends: invite links (badges only; the friend signs up with their own email, 14 or older) ---------- */
+const REF_KEY=LS+":ref";
+try{const q=new URLSearchParams(location.search).get("ref");if(q&&/^[A-Za-z2-9]{6}$/.test(q)){localStorage.setItem(REF_KEY,q.toUpperCase());const u=new URL(location.href);u.searchParams.delete("ref");history.replaceState(null,"",u.pathname+u.search+u.hash)}}catch(e){}
+let INV={friends:0,joined:false},INV_CODE=null,INV_NEW=null;
+async function loadInvites(){if(DEMO||!sb)return;try{const {data}=await sb.rpc("my_invites");if(data)INV={friends:+data.friends||0,joined:!!data.joined}}catch(e){}}
+async function claimInvite(){let code=null;try{code=localStorage.getItem(REF_KEY)}catch(e){}if(!code||DEMO||!sb)return;
+  try{const {data,error}=await sb.rpc("claim_invite",{p_code:code});if(error)return;try{localStorage.removeItem(REF_KEY)}catch(e){}
+    if(data==="ok"){INV.joined=true;INV_NEW="joined";mt("milestone","invite_joined")}}catch(e){}}
+function friendsSeen(){try{return +localStorage.getItem(LS+":friendsSeen:"+USER.id)||0}catch(e){return 0}}
+async function inviteLink(){if(!INV_CODE){if(DEMO||!sb)INV_CODE="DEMO23";else{const {data}=await sb.rpc("my_invite_code");INV_CODE=data}}return location.origin+"/app/?ref="+INV_CODE}
+async function shareInvite(btn){
+  let url;try{url=await inviteLink()}catch(e){url=null}if(!url){btn.textContent="Try again in a moment";return}
+  const text="Study SAT words with me on A's SAT Words: 15 minutes a day, and Units 1 to 3 are free.";
+  mt("track","invite_share",{});
+  const out=document.getElementById("inviteOut");
+  if(navigator.share){try{await navigator.share({title:"A's SAT Words",text,url});if(out)out.textContent=url;return}catch(e){if(e&&e.name==="AbortError")return}}
+  try{await navigator.clipboard.writeText(text+" "+url);if(out)out.textContent="Link copied: "+url}catch(e){if(out)out.textContent=url}}
+function inviteHTML(){const n=INV.friends;
+  return `<section class="invite"><img src="${IMG("cheer")}" alt=""><b>Study with friends</b>
+    <p>Send your link. Friends start free with Units 1 to 3, and you both earn the Study buddy badge.</p>
+    <button class="btn" id="inviteGo">Invite a friend</button>${n?`<span class="icount">${n} friend${n===1?"":"s"} joined</span>`:""}<span class="ilink" id="inviteOut" aria-live="polite"></span></section>`}
+function friendCardHTML(){ // one-time celebration: you joined through a friend, or a friend joined with your link
+  if(INV_NEW==="joined")return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>You joined with a friend's invite.</b><p>Study buddy badge earned. Keep each other going: same 15 minutes a day.</p><button id="friendGo">Let's go</button></div></div>`;
+  if(USER&&INV.friends>friendsSeen())return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>${INV.friends-friendsSeen()===1?"A friend":INV.friends-friendsSeen()+" friends"} joined with your link!</b><p>${INV.friends} study buddy${INV.friends===1?"":"s"} so far. Studying together keeps the streak alive.</p><button id="friendGo">Nice</button></div></div>`;
+  return ""}
+function whatsNewHTML(){ // one-time "what's new" for people who used the app before the renewal
+  if(FRESH)return "";try{if(localStorage.getItem(LS+":new2612"))return ""}catch(e){return ""}
+  return `<section class="whatsnew"><div class="wtop"><img src="${IMG("cheer")}" alt=""><b>New in A's SAT Words</b></div>
+    <ol><li><b>Pick a finish date.</b> The app works out new words a day and the time with reviews.</li><li><b>Advanced 450</b> waits after the 650, for students who want more.</li><li><b>Invite friends</b> and study together.</li></ol>
+    <div class="actions"><button class="btn" data-new="goal">Set my goal</button><button class="btn ghost" data-new="ok">Got it</button></div></section>`}
 function renderSettings(){
   app.innerHTML=`<h1>Settings</h1>
-    <h2 style="margin-bottom:4px">Daily study</h2>
-    <p class="small muted" style="margin:0">How many minutes a day? Tap a plan to see when you'll finish all ${TRACKS.basic.idx.length.toLocaleString("en-US")} words. 5 minutes always counts as done for the day.</p>
-    ${planHTML()}
+    <p class="sect">Goal</p>
+    ${goalCardHTML()}
+    <details class="manual" ${goalDay()==null?"open":""}><summary>${goalDay()==null?"Or choose minutes a day":"Choose minutes a day instead"}</summary>
+      <p class="small muted" style="margin:4px 0 0">Tap a plan to see when you'll finish all ${TRACKS.basic.idx.length.toLocaleString("en-US")} words. 5 minutes always counts as done for the day.${goalDay()!=null?" Choosing minutes removes the goal date.":""}</p>
+      ${planHTML()}</details>
+    <p class="sect">Friends</p>
+    ${inviteHTML()}
+    <p class="sect">Reminders</p>
     ${habitHTML()}
     <h2>Time zone</h2>
     <p class="small muted" style="margin:0">"Today" and study days follow this time zone.</p>
@@ -1179,8 +1305,15 @@ function renderSettings(){
     <h2>Account</h2>
     <p class="small muted" style="margin:0">${DEMO?"Demo mode: progress is saved on this device only.":"Signed in as "+esc(USER.email||"")+". "+(syncMode==="synced"?"Progress is saved to your account and syncs across devices.":"Offline: answers are kept on this device until you reconnect.")}</p>
     <div class="actions" style="flex-wrap:wrap"><button class="btn ghost" id="exportGo">Download my progress</button>${DEMO?"":`<button class="btn ghost" id="signOut">Sign out</button>`}</div>`;
-  app.querySelectorAll("[data-min]").forEach(b=>b.onclick=()=>{saveSettings({minutes:+b.dataset.min});render()});
-  wireAccount();
+  app.querySelectorAll("[data-min]").forEach(b=>b.onclick=async()=>{await saveSettings({minutes:+b.dataset.min,target:""});render()});
+  wireGoal();wireAccount();
+  const ig=document.getElementById("inviteGo");if(ig)ig.onclick=()=>shareInvite(ig);
+  if(!DEMO)loadInvites().then(()=>{const c=app.querySelector(".invite .icount"),n=INV.friends;if(n&&!c){const s=document.createElement("span");s.className="icount";s.textContent=n+" friend"+(n===1?"":"s")+" joined";ig&&ig.after(s)}});
+}
+function wireGoal(){
+  const d=document.getElementById("goalDate");if(d)d.onchange=()=>{if(d.value&&ASCore.dayIndex(d.value)>dayNum())setGoal(d.value)};
+  app.querySelectorAll("[data-goal]").forEach(b=>b.onclick=()=>setGoal(b.dataset.goal));
+  const cl=app.querySelector("[data-goal-clear]");if(cl)cl.onclick=()=>setGoal("");
 }
 function wireAccount(){
   const so=document.getElementById("signOut");if(so)so.onclick=async()=>{await pushEvents();await mt("flush");await pushOff(true);await sb.auth.signOut()};
@@ -1273,7 +1406,8 @@ function accountHTML(){
   else{status=`<b>Free trial</b><span>Units 1 to 3 (30 words). The program opens all ${PROG_IDX.length} words (Essential 350 + Challenge 300) for 1 year with a 90-day study plan. The bundle adds Advanced 450: all 1,100 words for 2 years.</span>`;
     actions=`<button class="btn" data-buy="program">Unlock the 1-year program${pl("program")}</button><button class="btn ghost" data-buy="bundle">All 1,100 words, 2 years${pl("bundle")}</button>`}
   return `<section class="acct"><h2 style="margin-top:0">Plan</h2><div class="pstatus on">${status}</div>
-    ${actions?`<div class="actions" style="flex-wrap:wrap">${actions}</div>`:""}
+    ${actions?`<div class="actions" style="flex-wrap:wrap"><label class="gcheck"><input type="checkbox" id="guardianOk"><span>I'm the parent or guardian, and I'm the one paying.</span></label>${actions}<p class="small" id="buyMsg" style="margin:0;flex-basis:100%;color:var(--bad)" aria-live="polite"></p></div>`:""}
+    ${INV.friends?`<p class="small muted" style="margin:10px 0 0">${INV.friends} friend${INV.friends===1?"":"s"} joined with ${esc(nm())}'s invite link.</p>`:""}
     ${PROMO&&!DEMO?`<p class="small" style="margin:10px 0 0">Promo code <b>${esc(PROMO)}</b> will be applied at checkout. <button class="linkbtn" data-promo-clear>Remove</button></p>`:""}
     <p class="small muted" style="margin:12px 0 0"><b>Refunds:</b> within 7 days of purchase if units beyond the free trial (Unit 4 and up) haven't been used. Email <a href="mailto:asat@weenu.com?subject=A's%20SAT%20Words%20refund">asat@weenu.com</a> from your account email. <a href="/legal/refund.html" target="_blank" rel="noopener">Refund policy</a></p>
     ${DEMO?`<p class="small muted" style="margin-top:8px">Demo mode: purchases are simulated on this device.</p>`:""}</section>`}
@@ -1323,7 +1457,7 @@ function renderParent(){
       <p class="coach">${coach}</p>
     </section>
     <div class="pstatus ${today?"on":""}"><b>${today?"Studied today":"Not studied yet today"}</b>
-      <span>${today?`${L.q||L.a||0} questions answered, ${L.n||0} of ${state.settings.daily} new words${L.a?`, ${Math.round(L.c/L.a*100)}% correct`:""}`:`Plan: ${state.settings.minutes} minutes and ${state.settings.daily} new words a day${st?`. Current streak: ${st} days`:""}`}</span></div>
+      <span>${today?`${L.q||L.a||0} questions answered, ${L.n||0} of ${dailyNow()} new words${L.a?`, ${Math.round(L.c/L.a*100)}% correct`:""}`:`Plan: ${state.settings.minutes} minutes and ${dailyNow()} new words a day${st?`. Current streak: ${st} days`:""}`}</span></div>
     ${accountHTML()}
     ${plan90HTML()}
     <h2 style="margin-bottom:4px">Units</h2><p class="small muted" style="margin:0">Gold is the current unit. Stars show unit tests passed.</p>
@@ -1346,16 +1480,31 @@ function renderParent(){
     ENG.newRound(undefined,true,true);pushEvents();PARENT=false;tab="today";render()};
 }
 let verifying=false;
+let signupRole=null,ageOk=false;
+const SIGNUP_KEY=LS+":signup";
+function invitedRef(){try{return localStorage.getItem(REF_KEY)}catch(e){return null}}
 function renderLogin(){
   if(!loginSent){
+    const inv=invitedRef();
     app.innerHTML=`<div class="hero"><img src="${IMG("hero")}" alt="A, the A's SAT mascot, giving a thumbs up with an SAT book">
-      <h1>Your Saturday Boost,<br>A's SAT</h1>
-      <p class="muted" style="margin:0">SAT words, a few minutes a day. Sign in with your email, no password.</p></div>
+      <h1>${inv?"A friend invited you":"Your Saturday Boost,<br>A's SAT"}</h1>
+      <p class="muted" style="margin:0">${inv?"Learn SAT words together, a few minutes a day. Units 1 to 3 are free.":"SAT words, a few minutes a day. Sign in with your email, no password."}</p></div>
+      ${inv?`<p class="invited">Your friend's invite is saved. You both get the Study buddy badge.</p>`:""}
+      <div class="rolepick" role="group" aria-label="Who is signing in?">
+        <button data-role="student" aria-pressed="${signupRole==="student"}">I'm a student<span>14 or older</span></button>
+        <button data-role="parent" aria-pressed="${signupRole==="parent"}">I'm a parent<span>for my child</span></button></div>
+      ${signupRole==="student"?`<label class="agecheck"><input type="checkbox" id="ageOk" ${ageOk?"checked":""}><span>I'm 14 or older. Under 14? Ask a parent to sign up with their email, then study on their account.</span></label>`:""}
       <label class="flabel" for="em">Email</label><input id="em" class="field" type="email" autocomplete="email" placeholder="you@example.com">
       <button class="btn wide big" id="emGo">Send code</button>
-      <p class="small muted center" id="emMsg" style="margin-top:10px">We'll email you a 6-digit code. Units 1 to 3 are free. One email per student.</p>`;
+      <p class="small muted center" id="emMsg" style="margin-top:10px">We'll email you a 6-digit code. Units 1 to 3 are free. One email per student.</p>
+      <p class="small muted center" style="margin-top:4px">By signing in you agree to the <a href="/legal/terms.html" target="_blank" rel="noopener">Terms</a> and <a href="/legal/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. Purchases are made by a parent or guardian.</p>`;
+    app.querySelectorAll("[data-role]").forEach(b=>b.onclick=()=>{const v=document.getElementById("em").value;signupRole=b.dataset.role;render();document.getElementById("em").value=v});
+    const ag=document.getElementById("ageOk");if(ag)ag.onchange=()=>{ageOk=ag.checked};
     const go=async()=>{const v=document.getElementById("em").value.trim(),msg=document.getElementById("emMsg");
+      if(!signupRole){msg.textContent="First choose: student or parent.";return}
+      if(signupRole==="student"&&!ageOk){msg.textContent="Students need to be 14 or older. If you're younger, ask a parent to sign up.";return}
       if(!/^\S+@\S+\.\S+$/.test(v)){msg.textContent="Type your email address, like you@example.com.";return}
+      try{localStorage.setItem(SIGNUP_KEY,JSON.stringify({role:signupRole,at:new Date().toISOString()}))}catch(e){}
       msg.textContent="Sending…";
       const {error}=await sb.auth.signInWithOtp({email:v,options:{emailRedirectTo:location.origin+location.pathname}});
       if(error){mt("track","error_view",{where:"send_code"});msg.textContent="Couldn't send the code. Check the address and try again.";return}
@@ -1387,6 +1536,7 @@ function renderLogin(){
 }
 const TAB_GROUP={today:"today",progress:"progress",words:"progress",settings:"settings",parent:"settings"};
 function render(){
+  GOALC=null;
   try{mt("setScreen",screenName());if(READY&&!USER&&!loginSent)mt("milestone","login_view")}catch(e){}
   document.body.classList.toggle("sess",!!S&&tab==="today"&&!!USER);
   document.body.classList.toggle("nonav",!READY||!USER);

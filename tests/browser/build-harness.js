@@ -10,7 +10,7 @@ const swap = (a, b) => { if (!html.includes(a)) throw new Error("not found: " + 
 swap('<script src="/config.js"></script>', '<script>window.AS_CONFIG={supabaseUrl:"https://fake.local",supabaseAnonKey:"fake",metricsEnabled:true,vapidPublicKey:"BAcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwc",paddleEnv:"sandbox",paddleClientToken:"",priceProgram:"",priceExtension:"",displayPrices:{en:{},ko:{}}};</script>');
 swap(/<script src="https:\/\/cdn\.jsdelivr\.net\/npm\/@supabase[^"]*"><\/script>/.exec(html)[0], '<script src="/fake-supabase.js"></script>');
 fs.writeFileSync(path.join(out, "app/index.html"), html);
-["app/core.js", "app/units.js", "app/words.js", "app/words-adv.js", "app/satq.js", "app/metrics.js", "app/push.js", "app/report.mjs", "sw.js"].forEach(f => fs.copyFileSync(path.join(root, f), path.join(out, f)));
+["app/core.js", "app/plan.js", "app/units.js", "app/words.js", "app/words-adv.js", "app/satq.js", "app/metrics.js", "app/push.js", "app/report.mjs", "sw.js"].forEach(f => fs.copyFileSync(path.join(root, f), path.join(out, f)));
 fs.copyFileSync(path.join(__dirname, "fake-supabase.js"), path.join(out, "fake-supabase.js"));
 fs.cpSync(path.join(root, "app/img"), path.join(out, "app/img"), { recursive: true });
 console.log("harness written to", out);
