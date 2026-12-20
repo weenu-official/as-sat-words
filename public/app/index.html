@@ -56,6 +56,23 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var
 .friendstrip img{width:46px;height:46px;flex:none}.friendstrip div{flex:1;min-width:0}.friendstrip b{display:block;font-size:16px}.friendstrip span{font-size:13px;color:#3A4370}
 .friendstrip .btn{min-height:40px;padding:8px 14px;font-size:14px;background:#1B2556;color:#FBF5EA;flex:none}
 .friendstrip .ilink{display:block;font-size:12px;word-break:break-all}
+.gintro{position:relative;padding:18px 18px 18px 96px;border-radius:16px;background:linear-gradient(135deg,#FFF3CF,#FBE3A0);color:#1B2556;border:1px solid #F2D27A;margin-bottom:10px}
+.gintro img{position:absolute;left:14px;top:50%;width:68px;height:68px;margin-top:-34px}.gintro b{display:block;font-size:17px}.gintro p{margin:4px 0 0;font-size:14px;color:#3A4370}
+.gform,.gmore{margin-top:10px;border:1px solid var(--rule);border-radius:14px;background:var(--surface);padding:12px 14px}
+.gform summary,.gmore summary{cursor:pointer;font-weight:700}.gform .btn,.gform .field,.gpend .field{box-sizing:border-box;max-width:100%}.gform .field{margin-bottom:4px}
+.gpend{padding:16px;border-radius:16px;background:#1B2556;color:#FBF5EA;margin-bottom:12px}.gpend b{font-size:17px}.gpend p{margin:4px 0 8px;color:#D8DCF0;font-size:14px}.gpend .flabel{color:#FBF5EA}
+.gpend .btn{background:#F2B630;color:#1B2556}.gpend .btn.ghost{background:transparent;color:#FBF5EA;border-color:#4A5590}
+.gchips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}.gchips button{border:1px solid var(--rule);background:var(--surface);border-radius:999px;padding:7px 14px;font:600 14px var(--sans);color:var(--ink);cursor:pointer}
+.gchips button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.group{border:1px solid var(--rule);border-radius:16px;background:var(--surface);padding:14px}
+.ghead{display:flex;align-items:center;gap:10px;margin-bottom:10px}.ghead div{flex:1;min-width:0}.ghead b{display:block;font-size:18px}.ghead span{font-size:13px;color:var(--muted)}
+.ghead .btn{min-height:40px;padding:8px 16px;font-size:14px}.group .ilink{display:block;font-size:12px;word-break:break-all;margin-bottom:6px}
+.board{list-style:none;margin:0;padding:0}.board li{display:flex;align-items:center;gap:10px;padding:10px 4px;border-top:1px solid var(--rule)}
+.board li.me{background:var(--gold-soft);border-radius:12px;border-top-color:transparent}
+.board .rk{width:28px;text-align:center;font-weight:800;font-size:16px;flex:none}.board .who{flex:1;min-width:0}.board .who b{display:block;font-size:15px}.board .who em{font-style:normal;font-size:11px;background:var(--ink);color:var(--bg);border-radius:6px;padding:1px 6px;margin-left:4px;vertical-align:2px}
+.board .who span{font-size:12px;color:var(--muted)}.board .ok{color:#1F7A57;font-style:normal;font-weight:800}
+.board .wk{text-align:right;flex:none}.board .wk b{display:block;font-size:15px}.board .wk span{font-size:11px;color:var(--muted)}
+.board .ch{flex:none;border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:6px 9px;font-size:13px;cursor:pointer;color:var(--ink)}.board .ch:disabled{opacity:.55;cursor:default}.board .ch.mine{cursor:default}
 .steps3{margin:8px 0 0;padding-left:22px;line-height:1.6}.steps3 li{margin-bottom:6px}
 .tabbar button{background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 4px 8px;min-height:56px;font:600 12px var(--sans);color:var(--muted);cursor:pointer}
 .tabbar button svg{width:23px;height:23px}
@@ -676,7 +693,9 @@ function boot(u){   // one boot per user, even if both getSession and onAuthStat
   booting=(async()=>{USER=u;LOADED=false;READY=false;mt("setUser",u.id);surveyChecked=false;render();
     try{const k="as-sat-visits:"+u.id;localStorage.setItem(k,String((+localStorage.getItem(k)||0)+1))}catch(e){}
     await Promise.all([loadProgress(),loadEnt()]);lastRefresh=Date.now();
-    await Promise.all([recordSignup(),claimInvite().then(loadInvites),redeemGift()]);
+    await Promise.all([recordSignup(),claimInvite().then(loadInvites),redeemGift(),loadGroups()]);
+    if(groupPending())tab="friends";
+    publishStats().then(()=>GROUPS[0]?loadBoard(GROUPS[0].id):null).then(()=>{if(tab==="today"&&!S)render()});
     FRESH=!ENG.history().some(e=>e.kind==="answer"||e.kind==="migrated");
     READY=true;render();syncPush().catch(()=>{})})();
   return booting}
@@ -834,7 +853,7 @@ function learnDone(known){
 }
 function next(){S.pos++;S.answered=false;if(S.pos>=S.q.length)pushEvents();render()}
 function endSession(){if(S&&!S.ended)mt("track","session_end",{mode:S.mode==="boss"?"unit_test":"daily",done:false,ms:Date.now()-(S.t0||Date.now()),at_item:S.pos,items:S.q.length,first:S.first,firstOk:S.firstOk});
-  S=null;pushEvents();mt("flush");render()}
+  S=null;pushEvents();mt("flush");render();publishStats().then(()=>{BOARD={};if(GROUPS[0])return loadBoard(GROUPS[0].id)}).then(()=>{if(tab==="today"&&!S)render()})}
 function finishBoss(){
   if(S.done)return;S.done=true;
   const n=Object.values(S.res).filter(Boolean).length,tot=S.q.length;
@@ -1022,8 +1041,8 @@ const LOCK='<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="
 function unlockBarHTML(){const pl=priceLabel("program");
   return `<section class="unlockbar"><b>Free trial · Units 1 to 3</b><p>Unlock all ${PROG_IDX.length} words for 1 year${pl?" · "+pl:""}. A parent or guardian pays, or use a free access code.</p>
     <button class="btn" data-tab-go="parent">Unlock all ${PROG_IDX.length} words</button>${giftFormHTML()}</section>`}
-function friendStripHTML(){const n=INV.friends;
-  return `<section class="friendstrip"><img src="${IMG("cheer")}" alt=""><div><b>Study with friends</b><span>${n?n+" friend"+(n===1?"":"s")+" joined with your link":"Invite a friend. You both earn a badge."}</span><span class="ilink" aria-live="polite"></span></div><button class="btn" data-invite>Invite</button></section>`}
+function friendStripHTML(){if(GROUPS.length)return groupStripHTML();const n=INV.friends;
+  return `<section class="friendstrip"><img src="${IMG("cheer")}" alt=""><div><b>Study with friends</b><span>Start a study group: see each other's study time and cheer each other.</span></div><button class="btn" data-tab-go="friends">Start</button></section>`}
 function unlockCard(title,body){return `<div class="paywall"><b>${title}</b><p>${body}</p>
   <div class="actions"><button class="btn" data-parent-unlock style="flex:1">Unlock all 650 words</button></div>${giftFormHTML()}
   <p class="small muted" style="margin:10px 0 0">1-year program${priceLabel("program")?" · "+priceLabel("program"):""}. Essential 350 + Challenge 300 with a 90-day study plan. Or all 1,100 words for 2 years${priceLabel("bundle")?" · "+priceLabel("bundle"):""}.</p></div>`}
@@ -1331,19 +1350,111 @@ function inviteHTML(){const n=INV.friends;
   return `<section class="invite"><img src="${IMG("cheer")}" alt=""><b>Study with friends</b>
     <p>Send your link. Friends start free with Units 1 to 3, and you both earn the Study buddy badge.</p>
     <button class="btn" id="inviteGo">Invite a friend</button>${n?`<span class="icount">${n} friend${n===1?"":"s"} joined</span>`:""}<span class="ilink" id="inviteOut" aria-live="polite"></span></section>`}
-function renderFriends(){const n=INV.friends,e=new Set(earned());
+/* ---------- study groups: friends see each other's study time, rank by this week, cheer each other ---------- */
+const GROUP_KEY=LS+":group";
+try{const q=new URLSearchParams(location.search).get("group");if(q&&/^[A-Za-z2-9]{6}$/.test(q)){localStorage.setItem(GROUP_KEY,q.toUpperCase());const u=new URL(location.href);u.searchParams.delete("group");history.replaceState(null,"",u.pathname+u.search+u.hash)}}catch(e){}
+let GROUPS=[],GSEL=null,BOARD={},GPEND_NAME=null;
+function groupPending(){try{return localStorage.getItem(GROUP_KEY)}catch(e){return null}}
+function clearGroupPending(){try{localStorage.removeItem(GROUP_KEY)}catch(e){}GPEND_NAME=null}
+async function loadGroups(){if(DEMO||!sb)return;try{const {data}=await sb.rpc("my_groups");GROUPS=Array.isArray(data)?data:[];
+  if(!GROUPS.some(g=>g.id===GSEL))GSEL=GROUPS.length?GROUPS[0].id:null}catch(e){}}
+function weekStartDay(t){const dow=new Date(dayKey(t)+"T00:00:00Z").getUTCDay();return t-((dow+6)%7)}
+async function publishStats(){if(DEMO||!sb||!USER||!ENG||!GROUPS.length)return;const t=dayNum(),mon=weekStartDay(t);
+  try{await sb.rpc("publish_stats",{p_day:dayKey(t),p_today_ms:Math.round(studyMs(dayKey(t),dayKey(t))),p_week_start:dayKey(mon),
+    p_week_ms:Math.round(studyMs(dayKey(mon),dayKey(t))),p_streak:streak(),p_learned:counts().learned})}catch(e){}}
+async function loadBoard(id){if(DEMO||!sb||!id)return;try{const {data}=await sb.rpc("group_board",{p_group:id});if(Array.isArray(data))BOARD[id]=data}catch(e){}}
+function ranked(rows){return rows.slice().sort((a,b)=>(b.week_ms-a.week_ms)||(b.today_ms-a.today_ms)||(b.learned-a.learned))}
+const MEDAL=["🥇","🥈","🥉"];
+function boardHTML(g){const rows=BOARD[g.id];
+  if(!rows)return `<p class="small muted">Loading the group…</p>`;
+  const R=ranked(rows),today=rows.filter(r=>r.today_ms>0).length;
+  return `<p class="small muted" style="margin:0 0 8px">This week's ranking · ${today} of ${rows.length} studied today</p>
+    <ol class="board">${R.map((r,i)=>`<li class="${r.me?"me":""}">
+      <span class="rk">${i<3&&r.week_ms>0?MEDAL[i]:i+1}</span>
+      <span class="who"><b>${esc(r.nick)}${r.me?" <em>me</em>":""}</b><span>${r.today_ms>0?`<i class="ok">✓</i> Today ${fmtMin(r.today_ms)}`:`Not yet today`}${r.streak?` · 🔥 ${r.streak}`:""} · ${r.learned} words</span></span>
+      <span class="wk"><b>${fmtMin(r.week_ms)}</b><span>this week</span></span>
+      ${r.me?`<span class="ch mine" title="Cheers you got today">👏 ${r.cheers}</span>`:`<button class="ch" data-g-cheer="${r.member}" ${r.cheered?"disabled":""} aria-label="Cheer ${esc(r.nick)}">👏 ${r.cheers}</button>`}
+    </li>`).join("")}</ol>`}
+const GROUP_SHARE="Members of this group see your nickname, whether you studied today, your study time, streak and words learned. Never your email, answers or missed words. You can leave anytime.";
+function groupFormsHTML(open){const nick=esc(state.settings.name||"");
+  return `<details class="gform" ${open==="create"?"open":""}><summary>Create a study group</summary>
+      <label class="flabel" for="gName">Group name</label><input id="gName" class="field" maxlength="24" placeholder="e.g. SAT Squad">
+      <label class="flabel" for="gNickC">Your nickname in the group</label><input id="gNickC" class="field" maxlength="16" value="${nick}" placeholder="e.g. Mia">
+      <p class="small muted">${GROUP_SHARE}</p><button class="btn wide" data-g-create>Create and invite friends</button><p class="small gmsg" aria-live="polite"></p></details>
+    <details class="gform" ${open==="join"?"open":""}><summary>Join with a group code</summary>
+      <label class="flabel" for="gCode">Group code</label><input id="gCode" class="field" maxlength="6" autocapitalize="characters" autocomplete="off" placeholder="6 letters">
+      <label class="flabel" for="gNickJ">Your nickname in the group</label><input id="gNickJ" class="field" maxlength="16" value="${nick}" placeholder="e.g. Mia">
+      <p class="small muted">${GROUP_SHARE}</p><button class="btn wide" data-g-join>Join the group</button><p class="small gmsg" aria-live="polite"></p></details>`}
+function pendingHTML(){const code=groupPending();if(!code)return "";
+  return `<section class="gpend"><b>Join “${esc(GPEND_NAME||code)}”</b><p>Your friend invited you to their study group.</p>
+    <label class="flabel" for="gNickP">Your nickname in the group</label><input id="gNickP" class="field" maxlength="16" value="${esc(state.settings.name||"")}" placeholder="e.g. Mia">
+    <p class="small">${GROUP_SHARE}</p>
+    <div class="actions"><button class="btn" data-g-pjoin style="flex:1">Join the group</button><button class="btn ghost" data-g-pskip>Not now</button></div><p class="small gmsg" aria-live="polite"></p></section>`}
+function renderFriends(){const n=INV.friends,e=new Set(earned()),g=GROUPS.find(x=>x.id===GSEL);
   app.innerHTML=`<h1>Friends</h1>
-    <p class="muted" style="margin:0 0 14px">No tutor needed: friends keep each other going, 15 minutes a day.</p>
+    <p class="muted" style="margin:0 0 14px">No tutor needed: study together, see who's on a roll, and cheer each other on.</p>
+    ${pendingHTML()}
+    ${g?`${GROUPS.length>1?`<div class="gchips">${GROUPS.map(x=>`<button data-g-sel="${x.id}" aria-pressed="${x.id===GSEL}">${esc(x.name)}</button>`).join("")}</div>`:""}
+      <section class="group"><div class="ghead"><div><b>${esc(g.name)}</b><span>${g.members} member${g.members===1?"":"s"} · code ${esc(g.code)}</span></div><button class="btn" data-g-invite>Invite</button></div>
+        <span class="ilink" aria-live="polite"></span>
+        ${boardHTML(g)}</section>
+      <details class="gmore"><summary>Group options</summary>
+        <div class="spell" style="margin-top:8px"><input id="gNick" maxlength="16" value="${esc(g.nick||"")}" aria-label="Your nickname"><button class="btn ghost" data-g-nick>Rename me</button></div>
+        <div class="actions" style="flex-wrap:wrap"><button class="btn ghost" data-g-leave>Leave this group</button></div>
+        <p class="small gmsg" aria-live="polite"></p></details>
+      ${GROUPS.length<5?`<details class="gmore"><summary>Another group</summary>${groupFormsHTML()}</details>`:""}`
+    :`${groupPending()?"":`<section class="gintro"><img src="${IMG("cheer")}" alt=""><b>Start a study group</b><p>See each other's study time every day, rank by this week, and send cheers. Friends keep the streak alive.</p></section>`}
+      ${groupFormsHTML(groupPending()?"":"create")}`}
+    <h2>Invite friends to the app</h2>
     ${inviteHTML()}
-    <div class="figs" style="margin-top:14px"><div class="fig"><b>${n}</b><span>friend${n===1?"":"s"} joined with your link</span></div><div class="fig"><b>${INV.joined?"Yes":"–"}</b><span>joined with a friend's link</span></div></div>
-    <h2>How it works</h2>
-    <ol class="steps3"><li><b>Send your link</b> by message or chat.</li><li><b>Your friend signs up</b> with their own email (14 or older, or on a parent's account) and starts free with Units 1 to 3.</li><li><b>You both earn the Study buddy badge.</b> 3 and 5 friends earn more.</li></ol>
     <h2>Friend badges</h2>
     <div class="badges">${badgeList().filter(b=>/^buddy/.test(b.id)).map(b=>`<div class="badge ${e.has(b.id)?"on":""}"><i aria-hidden="true">${b.g}</i><b>${b.n}</b>${e.has(b.id)?"Earned":b.d}</div>`).join("")}</div>
     <p class="small muted" style="margin-top:14px">We never read your contacts or send messages for you. Invites earn badges only.</p>`;
   const ig=document.getElementById("inviteGo");if(ig)ig.onclick=()=>shareInvite(ig);
-  if(!DEMO)loadInvites().then(()=>{if(tab==="friends"&&INV.friends!==n)render()});
+  if(!DEMO){
+    if(groupPending()&&!GPEND_NAME)sb.rpc("group_name",{p_code:groupPending()}).then(({data})=>{if(data){GPEND_NAME=data;if(tab==="friends")render()}}).catch(()=>{});
+    if(g&&!BOARD[g.id])publishStats().then(()=>loadBoard(g.id)).then(()=>{if(tab==="friends")render()});
+  }
 }
+async function groupLink(g){let ref="";try{ref=new URL(await inviteLink()).searchParams.get("ref")||""}catch(e){}
+  return location.origin+"/app/?group="+g.code+(ref?"&ref="+ref:"")}
+async function shareGroup(btn){const g=GROUPS.find(x=>x.id===GSEL);if(!g)return;const url=await groupLink(g);
+  const text=`Join my study group "${g.name}" on A's SAT Words. We track each other's study time every day. Units 1 to 3 are free.`;
+  const out=btn.closest("section").querySelector(".ilink");mt("track","group_invite",{});
+  if(navigator.share){try{await navigator.share({title:"A's SAT Words",text,url});return}catch(e){if(e&&e.name==="AbortError")return}}
+  try{await navigator.clipboard.writeText(text+" "+url);if(out)out.textContent="Link copied: "+url}catch(e){if(out)out.textContent=url}}
+const GMSG={signin:"Please sign in first.",name:"Use 1 to 24 characters for the group name and 1 to 16 for your nickname.",limit:"You can be in up to 5 groups.",
+  unknown:"That group code didn't work. Check it with your friend.",full:"This group is full (30 members).",error:"Couldn't reach the server. Please try again."};
+async function groupAction(btn){const box=btn.closest("section,details"),msg=box&&box.querySelector(".gmsg"),say=t=>{if(msg)msg.textContent=t};
+  const val=id=>{const el=document.getElementById(id);return el?el.value.trim():""};
+  const call=async(fn,args)=>{try{const {data,error}=await sb.rpc(fn,args);return error?{status:"error"}:data}catch(e){return {status:"error"}}};
+  const done=async r=>{if(r&&(r.status==="ok"||r.status==="already")){GSEL=r.id;clearGroupPending();await loadGroups();GSEL=r.id;await publishStats();await loadBoard(r.id);
+      mt("milestone",btn.hasAttribute("data-g-create")?"group_created":"group_joined");render();return true}
+    say(GMSG[(r&&r.status)||"error"]||GMSG.error);return false};
+  if(DEMO){say("Demo mode: study groups need an account.");return}
+  btn.disabled=true;
+  if(btn.hasAttribute("data-g-create")){const r=await call("create_group",{p_name:val("gName"),p_nick:val("gNickC")});
+    if(await done(r)){const b=app.querySelector("[data-g-invite]");if(b)shareGroup(b)}}
+  else if(btn.hasAttribute("data-g-join"))await done(await call("join_group",{p_code:val("gCode").toUpperCase(),p_nick:val("gNickJ")}));
+  else if(btn.hasAttribute("data-g-pjoin"))await done(await call("join_group",{p_code:groupPending(),p_nick:val("gNickP")}));
+  btn.disabled=false}
+async function groupClick(e){
+  const t=e.target;let b;
+  if((b=t.closest("[data-g-create],[data-g-join],[data-g-pjoin]"))){groupAction(b);return true}
+  if(t.closest("[data-g-pskip]")){clearGroupPending();render();return true}
+  if((b=t.closest("[data-g-sel]"))){GSEL=b.dataset.gSel;render();if(!BOARD[GSEL])loadBoard(GSEL).then(render);return true}
+  if((b=t.closest("[data-g-invite]"))){shareGroup(b);return true}
+  if((b=t.closest("[data-g-cheer]"))){b.disabled=true;try{await sb.rpc("cheer_member",{p_member:+b.dataset.gCheer})}catch(x){}await loadBoard(GSEL);render();return true}
+  if(t.closest("[data-g-leave]")){const g=GROUPS.find(x=>x.id===GSEL);if(!g||!confirm(`Leave "${g.name}"? Members will no longer see your progress.`))return true;
+    try{await sb.rpc("leave_group",{p_group:g.id})}catch(x){}delete BOARD[g.id];await loadGroups();render();return true}
+  if((b=t.closest("[data-g-nick]"))){const v=document.getElementById("gNick").value.trim();const m=b.closest("details").querySelector(".gmsg");
+    if(v.length<1||v.length>16){m.textContent=GMSG.name;return true}
+    try{await sb.rpc("set_group_nick",{p_group:GSEL,p_nick:v})}catch(x){}await loadGroups();await loadBoard(GSEL);render();return true}
+  return false}
+function groupStripHTML(){const g=GROUPS[0];if(!g)return "";const rows=BOARD[g.id];
+  if(!rows)return `<section class="friendstrip"><img src="${IMG("cheer")}" alt=""><div><b>${esc(g.name)}</b><span>See how your group is doing</span></div><button class="btn" data-tab-go="friends">Open</button></section>`;
+  const R=ranked(rows),i=R.findIndex(r=>r.me),today=rows.filter(r=>r.today_ms>0).length;
+  return `<section class="friendstrip"><img src="${IMG("cheer")}" alt=""><div><b>${esc(g.name)} · you're #${i+1}</b><span>${today} of ${rows.length} studied today${R[0]&&!R[0].me&&R[0].week_ms>0?` · ${esc(R[0].nick)} leads`:""}</span></div><button class="btn" data-tab-go="friends">Open</button></section>`}
 function friendCardHTML(){ // one-time celebration: you joined through a friend, or a friend joined with your link
   if(INV_NEW==="joined")return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>You joined with a friend's invite.</b><p>Study buddy badge earned. Keep each other going: same 15 minutes a day.</p><button id="friendGo">Let's go</button></div></div>`;
   if(USER&&INV.friends>friendsSeen())return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>${INV.friends-friendsSeen()===1?"A friend":INV.friends-friendsSeen()+" friends"} joined with your link!</b><p>${INV.friends} study buddy${INV.friends===1?"":"s"} so far. Studying together keeps the streak alive.</p><button id="friendGo">Nice</button></div></div>`;
@@ -1566,10 +1677,10 @@ const SIGNUP_KEY=LS+":signup";
 function invitedRef(){try{return localStorage.getItem(REF_KEY)}catch(e){return null}}
 function renderLogin(){
   if(!loginSent){
-    const inv=invitedRef(),gift=giftSaved();
+    const inv=invitedRef(),gift=giftSaved(),grp=groupPending();
     app.innerHTML=`<div class="hero"><img src="${IMG("hero")}" alt="A, the A's SAT mascot, giving a thumbs up with an SAT book">
-      <h1>${gift?"You're invited":inv?"A friend invited you":"Your Saturday Boost,<br>A's SAT"}</h1>
-      <p class="muted" style="margin:0">${gift?"Free access to A's SAT Words is waiting. Sign in with your email, no password.":inv?"Learn SAT words together, a few minutes a day. Units 1 to 3 are free.":"SAT words, a few minutes a day. Sign in with your email, no password."}</p></div>
+      <h1>${gift?"You're invited":grp?"Your friends are waiting":inv?"A friend invited you":"Your Saturday Boost,<br>A's SAT"}</h1>
+      <p class="muted" style="margin:0">${gift?"Free access to A's SAT Words is waiting. Sign in with your email, no password.":grp?"Sign in to join their study group: see each other's study time and cheer each other. Units 1 to 3 are free.":inv?"Learn SAT words together, a few minutes a day. Units 1 to 3 are free.":"SAT words, a few minutes a day. Sign in with your email, no password."}</p></div>
       ${gift?`<p class="invited">Free access code <b>${esc(gift)}</b> saved. It opens as soon as you sign in. No payment needed.</p>`:inv?`<p class="invited">Your friend's invite is saved. You both get the Study buddy badge.</p>`:""}
       <div class="rolepick" role="group" aria-label="Who is signing in?">
         <button data-role="student" aria-pressed="${signupRole==="student"}">I'm a student<span>14 or older</span></button>
@@ -1637,6 +1748,7 @@ app.addEventListener("click",e=>{
   if(e.target.closest("[data-install]")){if(installEvt){const ev=installEvt;installEvt=null;ev.prompt();Promise.resolve(ev.userChoice).finally(()=>{if(onToday())render()})}return}
   const ut=e.target.closest("[data-unittest]");if(ut){startBoss(state.settings.track,+ut.dataset.unittest);return}
   const iv=e.target.closest("[data-invite]");if(iv){shareInvite(iv);return}
+  if(e.target.closest("[data-g-create],[data-g-join],[data-g-pjoin],[data-g-pskip],[data-g-sel],[data-g-invite],[data-g-cheer],[data-g-leave],[data-g-nick]")){groupClick(e);return}
   if(e.target.closest("[data-gift-ok]")){GIFT_NEW=null;render();return}
   const gg=e.target.closest("[data-gift-go]");if(gg){const box=gg.closest(".giftform"),inp=box.querySelector(".giftIn"),m=box.querySelector(".giftMsg"),v=inp.value.trim();
     if(!/^[A-Za-z0-9-]{6,32}$/.test(v)){m.textContent="Type the code you received, like WINTER-FRIENDS.";return}

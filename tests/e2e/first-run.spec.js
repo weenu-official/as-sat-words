@@ -408,7 +408,7 @@ test("easy to find: Today shows unlock, free code and friends; Friends and Paren
   await page.evaluate(() => { const db = __fake.load(); db.promo_codes = [{ code: "TODAY-CODE", kind: "program", days: 365, max_uses: 1, used: 0 }]; __fake.save(db); });
   await signIn(page, "easy@example.com");
   await expect(page.locator(".unlockbar")).toContainText("Free trial");
-  await expect(page.locator(".friendstrip [data-invite]")).toBeVisible();
+  await expect(page.locator(".friendstrip [data-tab-go=\"friends\"]")).toBeVisible();
   await expect(page.locator(".tabbar button")).toHaveText(["Today", "Progress", "Friends", "Parent"]);
   // unlock -> parent tab: sample report and purchase right away, no PIN
   await page.click('.unlockbar [data-tab-go="parent"]');
@@ -418,12 +418,60 @@ test("easy to find: Today shows unlock, free code and friends; Friends and Paren
   await page.click("#pinAsk"); await expect(page.locator("#pin")).toBeVisible();
   // friends tab
   await page.click('.tabbar button[data-tab="friends"]');
-  await expect(page.getByRole("heading", { name: "Friends" })).toBeVisible();
-  await expect(page.locator("#inviteGo")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Friends", exact: true })).toBeVisible();
+  await expect(page.locator("#inviteGo")).toBeVisible(); await expect(page.locator("#gName")).toBeVisible();
   // a free code typed on Today
   await page.click('.tabbar button[data-tab="today"]');
   await page.click(".unlockbar .giftform summary");
   await page.fill(".unlockbar .giftIn", "today-code"); await page.click(".unlockbar [data-gift-go]");
   await expect(page.locator(".levelup")).toContainText("Free access unlocked!");
   await expect(page.locator(".unlockbar")).toHaveCount(0);
+});
+
+test("study group: create, a friend joins by link, both see the ranking with today's study, and cheer each other", async ({ page, context }) => {
+  await signIn(page, "mia@example.com");
+  await page.click('.tabbar button[data-tab="friends"]');
+  await expect(page.locator(".gintro")).toContainText("Start a study group");
+  await page.evaluate(() => { delete navigator.share; });
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]).catch(() => {});
+  await page.fill("#gName", "SAT Squad"); await page.fill("#gNickC", "Mia");
+  await page.click("[data-g-create]");
+  await expect(page.locator(".ghead")).toContainText("SAT Squad");
+  await expect(page.locator(".group .ilink")).toContainText("/app/?group=");
+  const link = (await page.locator(".group .ilink").textContent()).match(/https?:\S+/)[0];
+  expect(link).toContain("ref=");                                        // a group link also counts as a friend invite
+  // Mia studies a little; her numbers are published when the session ends
+  await page.click('.tabbar button[data-tab="today"]'); await page.click("#go");
+  let answered = 0;
+  for (let k = 0; k < 40 && answered < 3; k++) { const r = await step(page); if (r === "answered") answered++; if (r === "none" || r === "end") break; }
+  await page.evaluate(() => { S.ms = 120000; });
+  await page.click("#quit");
+  await expect(page.locator(".friendstrip")).toContainText("SAT Squad · you're #1");
+  await page.click(".gearbtn"); await page.click("#signOut");
+
+  // Leo opens the group link, signs up as a 14+ student, lands on the join card
+  await page.goto(link.replace(/^https?:\/\/[^/]+/, ""));
+  await expect(page.getByRole("heading", { name: "Your friends are waiting" })).toBeVisible();
+  await page.click('[data-role="student"]'); await page.check("#ageOk");
+  await page.fill("#em", "leo@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
+  await expect(page.locator(".gpend")).toContainText("SAT Squad");
+  await expect(page.locator(".gpend")).toContainText("never your email".replace("never", "Never"));
+  await page.fill("#gNickP", "Leo"); await page.click("[data-g-pjoin]");
+  await expect(page.locator(".board li")).toHaveCount(2);
+  await expect(page.locator(".board li").first()).toContainText("Mia");      // Mia studied, so she leads
+  await expect(page.locator(".board li").first()).toContainText("Today");
+  await expect(page.locator(".board li.me")).toContainText("Leo");
+  await expect(page.locator(".board li.me")).toContainText("Not yet today");
+  await page.click(".board li:not(.me) [data-g-cheer]");
+  await expect(page.locator(".board li:not(.me) [data-g-cheer]")).toBeDisabled();
+  await expect(page.locator(".board li:not(.me) [data-g-cheer]")).toContainText("👏 1");
+  // the badge for joining with a friend's link came along
+  await page.click('.tabbar button[data-tab="progress"]');
+  await expect(page.locator(".badge.on", { hasText: "Study buddy" })).toBeVisible();
+  // leave the group: the board is gone
+  await page.click('.tabbar button[data-tab="friends"]');
+  page.once("dialog", d => d.accept());
+  await page.click(".gmore summary >> text=Group options"); await page.click("[data-g-leave]");
+  await expect(page.locator(".board")).toHaveCount(0);
+  await expect(page.locator(".gintro")).toBeVisible();
 });

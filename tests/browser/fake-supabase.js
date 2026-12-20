@@ -91,6 +91,50 @@
       pc.used = (pc.used || 0) + 1; reds.push({ user_id: u.id, code: c }); save(db);
       return { data: { status: "ok", kind: pc.kind, expires_at: exp }, error: null };
     }
+    // study groups: migration 20261222000000_study_groups.sql, same rules (time zones simplified)
+    const G = db.study_groups || (db.study_groups = []), M = db.group_members || (db.group_members = []),
+      ST = db.group_stats || (db.group_stats = []), CH = db.group_cheers || (db.group_cheers = []);
+    const ok = d => ({ data: d, error: null }), today = new Date().toISOString().slice(0, 10);
+    const nickOk = k => k.length >= 1 && k.length <= 16;
+    if (name === "create_group") {
+      const n = String(args.p_name || "").trim(), k = String(args.p_nick || "").trim();
+      if (!n || n.length > 24 || !nickOk(k)) return ok({ status: "name" });
+      if (M.filter(m => m.user_id === u.id).length >= 5) return ok({ status: "limit" });
+      const g = { id: "g" + (G.length + 1) + "-" + Date.now(), name: n, code: ("GRP" + (G.length + 101)).replace(/[01IO]/g, "Z").slice(0, 6).toUpperCase(), owner_id: u.id };
+      G.push(g); M.push({ id: M.length + 1, group_id: g.id, user_id: u.id, nickname: k, joined_at: Date.now() }); save(db);
+      return ok({ status: "ok", id: g.id, code: g.code, name: g.name });
+    }
+    if (name === "join_group") {
+      const k = String(args.p_nick || "").trim(); if (!nickOk(k)) return ok({ status: "name" });
+      const g = G.find(x => x.code === String(args.p_code || "").trim().toUpperCase()); if (!g) return ok({ status: "unknown" });
+      if (M.some(m => m.group_id === g.id && m.user_id === u.id)) return ok({ status: "already", id: g.id, name: g.name, code: g.code });
+      if (M.filter(m => m.user_id === u.id).length >= 5) return ok({ status: "limit" });
+      if (M.filter(m => m.group_id === g.id).length >= 30) return ok({ status: "full" });
+      M.push({ id: M.length + 1, group_id: g.id, user_id: u.id, nickname: k, joined_at: Date.now() }); save(db);
+      return ok({ status: "ok", id: g.id, name: g.name, code: g.code });
+    }
+    if (name === "group_name") { const g = G.find(x => x.code === String(args.p_code || "").toUpperCase()); return ok(g ? g.name : null); }
+    if (name === "leave_group") { db.group_members = M.filter(m => !(m.group_id === args.p_group && m.user_id === u.id)); save(db); return ok(true); }
+    if (name === "set_group_nick") { const m = M.find(x => x.group_id === args.p_group && x.user_id === u.id); if (m) m.nickname = args.p_nick; save(db); return ok(!!m); }
+    if (name === "my_groups") return ok(M.filter(m => m.user_id === u.id).map(m => { const g = G.find(x => x.id === m.group_id);
+      return { id: g.id, name: g.name, code: g.code, nick: m.nickname, members: M.filter(x => x.group_id === g.id).length }; }));
+    if (name === "publish_stats") {
+      if (!M.some(m => m.user_id === u.id)) return ok(false);
+      const r = { user_id: u.id, day: args.p_day, today_ms: args.p_today_ms, week_start: args.p_week_start, week_ms: args.p_week_ms, streak: args.p_streak, learned: args.p_learned };
+      const i = ST.findIndex(s => s.user_id === u.id); if (i < 0) ST.push(r); else ST[i] = r; save(db); return ok(true);
+    }
+    if (name === "group_board") {
+      if (!M.some(m => m.group_id === args.p_group && m.user_id === u.id)) return ok([]);
+      return ok(M.filter(m => m.group_id === args.p_group).map(m => { const s = ST.find(x => x.user_id === m.user_id) || {};
+        return { member: m.id, nick: m.nickname, me: m.user_id === u.id, today_ms: s.today_ms || 0, week_ms: s.week_ms || 0, streak: s.streak || 0, learned: s.learned || 0,
+          cheers: CH.filter(c => c.to_member === m.id && c.day === today).length, cheered: CH.some(c => c.to_member === m.id && c.from_user === u.id && c.day === today) }; }));
+    }
+    if (name === "cheer_member") {
+      const m = M.find(x => x.id === args.p_member); if (!m || !M.some(x => x.group_id === m.group_id && x.user_id === u.id)) return ok("unknown");
+      if (m.user_id === u.id) return ok("self");
+      if (CH.some(c => c.to_member === m.id && c.from_user === u.id && c.day === today)) return ok("already");
+      CH.push({ group_id: m.group_id, from_user: u.id, to_member: m.id, day: today }); save(db); return ok("ok");
+    }
     if (name === "my_invites") return { data: { friends: refs.filter(r => r.inviter_id === u.id).length, joined: refs.some(r => r.invitee_id === u.id) }, error: null };
     return { data: null, error: { message: "unknown function " + name } };
   }

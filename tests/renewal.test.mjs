@@ -129,3 +129,19 @@ test("R12 Paddle is live: production token and the live price IDs", () => {
   for (const id of ["pri_01m3tdc83rxaf13ma9dnqvgzka", "pri_01m9ph1d1h9dz4krk2bhvdd96c", "pri_01m9ph474m546n7ejsf12xv91v"]) assert.ok(c.includes(id), id);
   assert.ok(!/test_|pri_01m9pf/.test(c), "no sandbox values left");
 });
+
+test("R13 study groups: additive migration, members only, nothing shared before joining, no emails or answers, legal text", () => {
+  const m = read("supabase/migrations/20261222000000_study_groups.sql");
+  assert.ok(!/\b(drop table|drop column|truncate)\b/i.test(m), "additive only");
+  assert.match(m, /revoke all on public\.study_groups, public\.group_members, public\.group_stats, public\.group_cheers from anon, authenticated/);
+  assert.match(m, /where m\.group_id = p_group and exists \(select 1 from me\)/, "board only for members of that group");
+  assert.match(m, /not exists \(select 1 from group_members where user_id = uid\) then return false/, "stats stored only while in a group");
+  const board = m.slice(m.indexOf("function public.group_board"), m.indexOf("function public.cheer_member"));
+  assert.ok(!/email|user_id'|answers|missed/.test(board), "the board never returns emails, account ids or answers");
+  assert.match(m, />= 30 then return jsonb_build_object\('status','full'\)/); assert.match(m, />= 5 then return jsonb_build_object\('status','limit'\)/);
+  const app = read("public/app/index.html");
+  assert.match(app, /Never your email, answers or missed words\. You can leave anytime\./, "the join screen says what is shared");
+  const t = read("public/legal/terms.html"), p = read("public/legal/privacy.html");
+  assert.match(t, /스터디 그룹을 만들거나/); assert.match(t, /create a study group/);
+  assert.match(p, /스터디 그룹\(선택\)/); assert.match(p, /Study groups \(optional\)/);
+});
