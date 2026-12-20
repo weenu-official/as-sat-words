@@ -87,6 +87,25 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var
 .raceleague span:nth-child(2){flex:1}
 .board li.up{box-shadow:inset 3px 0 0 #1F7A57}.board li.down{box-shadow:inset 3px 0 0 #B5362F}.board li.up .who span{color:#1F7A57}.board li.down .who span{color:#B5362F}
 .gintro.league{padding-left:18px}
+img[src$="/running.png"]:not(.a){animation:m-run .7s ease-in-out infinite}
+img[src$="/cheer.png"]:not(.a),img[src$="/party.png"]{animation:m-jump 1.1s ease-in-out infinite}
+img[src$="/wink.png"],img[src$="/hearts.png"]{animation:m-tilt 2.4s ease-in-out infinite}
+img[src$="/trophy.png"]{animation:m-lift 1.6s ease-in-out infinite}
+img[src$="/cool.png"]{animation:m-cool 2.8s ease-in-out infinite}
+img[src$="/reading.png"],img[src$="/think.png"]{animation:m-read 3.2s ease-in-out infinite}
+img[src$="/fire.png"]{animation:m-run .5s ease-in-out infinite}
+img[src$="/hero.png"]{animation:m-tilt 3s ease-in-out infinite}
+@keyframes m-run{0%,100%{transform:translate(0,0) rotate(0)}25%{transform:translate(2px,-4px) rotate(-3deg)}75%{transform:translate(-1px,-1px) rotate(2deg)}}
+@keyframes m-jump{0%,60%,100%{transform:translateY(0) scale(1,1)}20%{transform:translateY(0) scale(1.06,.92)}38%{transform:translateY(-10px) scale(.96,1.05)}}
+@keyframes m-tilt{0%,100%{transform:rotate(0)}30%{transform:rotate(-6deg)}60%{transform:rotate(4deg)}}
+@keyframes m-lift{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(3deg)}}
+@keyframes m-cool{0%,70%,100%{transform:translateX(0) rotate(0)}80%{transform:translateX(-2px) rotate(-5deg)}90%{transform:translateX(2px) rotate(5deg)}}
+@keyframes m-read{0%,100%{transform:rotate(0) translateY(0)}50%{transform:rotate(2deg) translateY(-2px)}}
+@media (prefers-reduced-motion:reduce){img[src*="/app/img/"]:not(.a){animation:none!important}}
+.levelup img,.unlockbar img{background:#FBF5EA;border-radius:50%;padding:6px;box-sizing:border-box;box-shadow:0 0 0 3px rgba(242,182,48,.55)}
+.mas-r{float:right;width:64px;height:64px;object-fit:contain;margin:-6px -6px 6px 10px}
+.mas-s{width:40px;height:40px;object-fit:contain;flex:none}.race .rtop{gap:8px;align-items:center}.race .rtop b{flex:1}
+.endhero img{width:96px;height:96px;object-fit:contain;display:block;margin:0 auto 6px}
 .steps3{margin:8px 0 0;padding-left:22px;line-height:1.6}.steps3 li{margin-bottom:6px}
 .tabbar button{background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 4px 8px;min-height:56px;font:600 12px var(--sans);color:var(--muted);cursor:pointer}
 .tabbar button svg{width:23px;height:23px}
@@ -768,7 +787,12 @@ function missedTop(n){return DATA.map((o,i)=>i).filter(i=>{const r=rec(i);return
 const FLAME='<svg viewBox="0 0 24 24" fill="none" stroke="#B5362F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-5 1-8.5z"/></svg>';
 const LOCKI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
 const XI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
-function IMG(n){return "/app/img/"+n+".png"}   // a function, so the loading screen can use it before this line runs
+function IMG(n){return "/app/img/"+n+".png"}
+// A's moods (owner 2026-12-21: use the whole set): hero sign-in · cheer goal done/celebrate · wink friends and gifts
+// trophy wins and records · cool top of a ranking · running plans and races · reading study tips and what's waiting
+// built from the same art: hearts friends joined/cheers · fire streaks · think so close/behind · party new badges and unlocks
+function MASCOT(n,cls){const alt={hero:"giving a thumbs up",cheer:"cheering",wink:"winking",trophy:"holding a trophy",cool:"in sunglasses",running:"running",reading:"reading a book",hearts:"with hearts",fire:"on a streak",think:"thinking",party:"celebrating"}[n]||"";
+  return `<img class="${cls||"mas"}" src="${IMG(n)}" alt="A, the A's SAT mascot, ${alt}">`}   // a function, so the loading screen can use it before this line runs
 const headCls=w=>w.length>12?" xl":w.length>9?" l":"";
 function acc7(){let a=0,c=0;const t=dayNum();for(let k=0;k<7;k++){const L=ENG.dayStats(dayKey(t-k));a+=L.answers;c+=L.correct}return a?Math.round(c/a*100):null}
 
@@ -884,11 +908,11 @@ function renderSessionEnd(){
   const more=dueList().length+newList(5).length>0&&!trialDone();
   let head;
   if(S.mode==="boss"){const b=S.bossResult;
-    head=`<div class="endhero"><h1>${b.stars?"Unit "+(S.unit+1)+" cleared!":"So close"}</h1>
+    head=`<div class="endhero">${MASCOT(b.stars===3?"party":b.stars?"trophy":"think","")}<h1>${b.stars?"Unit "+(S.unit+1)+" cleared!":"So close"}</h1>
     <p class="stars big" aria-label="${b.stars} of 3 stars">${"★".repeat(b.stars)}<span>${"★".repeat(3-b.stars)}</span></p>
     <p class="muted" style="margin:0">${b.n} of ${b.tot} correct. ${b.stars?(b.stars===3?"Perfect score. Every word, nailed.":"Get "+b.tot+"/"+b.tot+" for three stars. Retake it anytime."):"Get "+(b.tot-2)+" or more right to clear the unit. "+(S.testOut?"Words you got right are marked as known; the rest will come up as new words.":"Words you missed are back in your reviews.")}</p></div>`}
   else{const t=dayNum(),todayMs=studyMs(dayKey(t),dayKey(t)),remain=dueList().length+newList().length,dayDone=remain===0||todayMs>=MIN_GOAL_MS,st=streak();
-    head=`<div class="endhero">${dayDone?`<img src="${IMG("cheer")}" alt="">`:""}<h1>${dayDone?"Today's goal is done":"Session complete"}</h1>
+    head=`<div class="endhero">${MASCOT(dayDone?((S.fresh||[]).length?"party":st>=3?"fire":"cheer"):"running","")}<h1>${dayDone?"Today's goal is done":"Session complete"}</h1>
       <p class="muted" style="margin:0">${st?st+"-day streak. ":""}${dayDone?"See you tomorrow.":"Come back later to finish today's goal."}</p></div>
       <div class="figs three"><div class="fig"><b>${Math.max(1,Math.round((S.ms||0)/60000))}</b><span>min studied</span></div><div class="fig"><b>${S.firstOk}/${S.first}</b><span>right first try</span></div><div class="fig"><b>${gained}</b><span>new words</span></div></div>`}
   app.innerHTML=head+
@@ -1053,11 +1077,11 @@ function advCard(){ // what a parent can buy to open Advanced, by account state
     <p class="small muted" style="margin:10px 0 0">1,100-word bundle${priceLabel("bundle")?" · "+priceLabel("bundle"):""} · 2 years of access.</p></div>`}
 const LOCK='<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
 function unlockBarHTML(){const pl=priceLabel("program");
-  return `<section class="unlockbar"><b>Free trial · Units 1 to 3</b><p>Unlock all ${PROG_IDX.length} words for 1 year${pl?" · "+pl:""}. A parent or guardian pays, or use a free access code.</p>
+  return `<section class="unlockbar">${MASCOT("reading","mas-r")}<b>Free trial · Units 1 to 3</b><p>Unlock all ${PROG_IDX.length} words for 1 year${pl?" · "+pl:""}. A parent or guardian pays, or use a free access code.</p>
     <button class="btn" data-tab-go="parent">Unlock all ${PROG_IDX.length} words</button>${giftFormHTML()}</section>`}
 function friendStripHTML(){if(GROUPS.length)return groupStripHTML();const n=INV.friends;
-  return `<section class="friendstrip"><img src="${IMG("cheer")}" alt=""><div><b>Study with friends</b><span>Start a study group: see each other's study time and cheer each other.</span></div><button class="btn" data-tab-go="friends">Start</button></section>`}
-function unlockCard(title,body){return `<div class="paywall"><b>${title}</b><p>${body}</p>
+  return `<section class="friendstrip"><img src="${IMG("wink")}" alt=""><div><b>Study with friends</b><span>Start a study group: see each other's study time and cheer each other.</span></div><button class="btn" data-tab-go="friends">Start</button></section>`}
+function unlockCard(title,body){return `<div class="paywall">${MASCOT("reading","mas-r")}<b>${title}</b><p>${body}</p>
   <div class="actions"><button class="btn" data-parent-unlock style="flex:1">Unlock all 650 words</button></div>${giftFormHTML()}
   <p class="small muted" style="margin:10px 0 0">1-year program${priceLabel("program")?" · "+priceLabel("program"):""}. Essential 350 + Challenge 300 with a 90-day study plan. Or all 1,100 words for 2 years${priceLabel("bundle")?" · "+priceLabel("bundle"):""}.</p></div>`}
 function unitSheet(){
@@ -1269,7 +1293,7 @@ function roadHTML(o){ // o: {key, title, days, stops, p, c, f, msg, adv}
     <div class="ptop"><b>${o.title}</b><span class="pday">${p.over?"Finished":p.notStarted?"Ready":`Day <em>${day}</em> / ${o.days}`}</span></div>
     <div class="road" style="--p:${pct}%" aria-hidden="true"><i class="rail"></i><i class="fill"></i>
       ${[0,...o.stops].map(d=>`<i class="stop ${(!p.notStarted&&day>=d)||p.over?"on":""}" style="left:${d/o.days*100}%"><span>${d?"Day "+d:"Start"}</span></i>`).join("")}
-      <img class="a" src="${IMG("cheer")}" alt=""></div>
+      <img class="a" src="${IMG(cheer||p.over?"cheer":"running")}" alt=""></div>
     <p class="pmsg">${o.msg}</p>
     <div class="pstats"><span><b>${p.studied}</b> study day${p.studied===1?"":"s"}</span><span><b>${c.learned}</b> / ${c.T} words</span>${c.unseen&&!p.notStarted?`<span>finish <b>${fmtDay(f.day).replace(/, \d{4}$/,"")}</b></span>`:""}${p.end!=null?`<span>plan ends ${fmtDay(p.end).replace(/, \d{4}$/,"")}</span>`:""}</div></div>`}
 function plan90HTML(){const R=activeRoad();if(!R)return "";const f=finishFor(dailyNow());
@@ -1279,10 +1303,10 @@ function plan90HTML(){const R=activeRoad();if(!R)return "";const f=finishFor(dai
 function levelUpHTML(){ // one-time cards: Advanced unlocked; Essential 350 done and Challenge starting
   if(!paid())return "";
   if(advOpen()&&!planSeen("advup")){const left=counts(PROG_IDX).unseen;
-    return `<div class="levelup adv"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>Advanced 450: unlocked.</b><p>${left?"450 harder words wait right after your 650. Your road just got longer.":"Your next new words are Advanced. Units 66 to 110, one unit a day."}</p><button id="lvlGo" data-k="advup">Let's go</button></div></div>`}
+    return `<div class="levelup adv">${MASCOT("party","")}<div><b>Advanced 450: unlocked.</b><p>${left?"450 harder words wait right after your 650. Your road just got longer.":"Your next new words are Advanced. Units 66 to 110, one unit a day."}</p><button id="lvlGo" data-k="advup">Let's go</button></div></div>`}
   if(planSeen("levelup"))return "";const e=counts(PROG_IDX.slice(0,ESSENTIAL_UNITS*UNIT)),ch=counts(PROG_IDX.slice(ESSENTIAL_UNITS*UNIT));
   if(e.unseen||ch.unseen<ch.T)return "";
-  return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>Essential 350: done.</b><p>Challenge 300 starts with your next words. Same 15 minutes, harder words.</p><button id="lvlGo" data-k="levelup">Let's go</button></div></div>`}
+  return `<div class="levelup">${MASCOT("trophy","")}<div><b>Essential 350: done.</b><p>Challenge 300 starts with your next words. Same 15 minutes, harder words.</p><button id="lvlGo" data-k="levelup">Let's go</button></div></div>`}
 /* ---------- goal date (plan.js): pick a finish date, the app works out new words a day and the time with reviews ---------- */
 let GOALC=null;   // cleared on every render
 function goalDay(){const t=state.settings.target;return t&&/^\d{4}-\d{2}-\d{2}$/.test(t)?ASCore.dayIndex(t):null}
@@ -1338,7 +1362,7 @@ async function redeemGift(code){const fromLink=!code;code=(code||giftSaved()||""
 function giftCardHTML(){
   if(!GIFT_NEW)try{const s=sessionStorage.getItem(LS+":giftNew");if(s){GIFT_NEW=JSON.parse(s);sessionStorage.removeItem(LS+":giftNew")}}catch(e){}
   if(!GIFT_NEW)return "";const g=GIFT_NEW;
-  if(g.status==="ok")return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>Free access unlocked!</b><p>You're invited: all ${g.kind==="bundle"?"1,100":"650"} words are open until ${dstr(g.expires_at)}. No payment needed.</p><button data-gift-ok>Let's start</button></div></div>`;
+  if(g.status==="ok")return `<div class="levelup">${MASCOT("party","")}<div><b>Free access unlocked!</b><p>You're invited: all ${g.kind==="bundle"?"1,100":"650"} words are open until ${dstr(g.expires_at)}. No payment needed.</p><button data-gift-ok>Let's start</button></div></div>`;
   return `<section class="giftbad"><b>Free access code</b><p>${esc(GIFT_MSG[g.status]||GIFT_MSG.unknown)} Units 1 to 3 stay free.</p><button class="btn ghost" data-gift-ok>OK</button></section>`}
 function giftFormHTML(){if(paid()||DEMO)return "";
   return `<details class="giftform"><summary>Have a free access code?</summary>
@@ -1362,7 +1386,7 @@ async function shareInvite(btn){
   if(navigator.share){try{await navigator.share({title:"A's SAT Words",text,url});if(out)out.textContent=url;return}catch(e){if(e&&e.name==="AbortError")return}}
   try{await navigator.clipboard.writeText(text+" "+url);if(out)out.textContent="Link copied: "+url}catch(e){if(out)out.textContent=url}}
 function inviteHTML(){const n=INV.friends;
-  return `<section class="invite"><img src="${IMG("cheer")}" alt=""><b>Study with friends</b>
+  return `<section class="invite"><img src="${IMG("wink")}" alt=""><b>Study with friends</b>
     <p>Send your link. Friends start free with Units 1 to 3, and you both earn the Study buddy badge.</p>
     <button class="btn" id="inviteGo">Invite a friend</button>${n?`<span class="icount">${n} friend${n===1?"":"s"} joined</span>`:""}<span class="ilink" id="inviteOut" aria-live="polite"></span></section>`}
 /* ---------- study groups: friends see each other's study time, rank by this week, cheer each other ---------- */
@@ -1470,9 +1494,9 @@ async function groupClick(e){
     try{await sb.rpc("set_group_nick",{p_group:GSEL,p_nick:v})}catch(x){}await loadGroups();await loadBoard(GSEL);render();return true}
   return false}
 function groupStripHTML(){const g=GROUPS[0];if(!g)return "";const rows=BOARD[g.id];
-  if(!rows)return `<section class="friendstrip"><img src="${IMG("cheer")}" alt=""><div><b>${esc(g.name)}</b><span>See how your group is doing</span></div><button class="btn" data-tab-go="friends">Open</button></section>`;
+  if(!rows)return `<section class="friendstrip"><img src="${IMG("wink")}" alt=""><div><b>${esc(g.name)}</b><span>See how your group is doing</span></div><button class="btn" data-tab-go="friends">Open</button></section>`;
   const R=ranked(rows),i=R.findIndex(r=>r.me),today=rows.filter(r=>r.today_ms>0).length;
-  return `<section class="friendstrip"><img src="${IMG("cheer")}" alt=""><div><b>${esc(g.name)} · you're #${i+1}</b><span>${today} of ${rows.length} studied today${R[0]&&!R[0].me&&R[0].week_ms>0?` · ${esc(R[0].nick)} leads`:""}</span></div><button class="btn" data-tab-go="friends">Open</button></section>`}
+  return `<section class="friendstrip"><img src="${IMG(i===0&&R[0].week_ms>0?"cool":"running")}" alt=""><div><b>${esc(g.name)} · you're #${i+1}</b><span>${today} of ${rows.length} studied today${R[0]&&!R[0].me&&R[0].week_ms>0?` · ${esc(R[0].nick)} leads`:""}</span></div><button class="btn" data-tab-go="friends">Open</button></section>`}
 /* ---------- race: you vs last week, goal pace, weekly league (owner 2026-12-21) ---------- */
 let LEAGUE=null,FTAB="groups";
 const TIERS=[{n:"Bronze",c:"#B87333"},{n:"Silver",c:"#8E99A8"},{n:"Gold",c:"#D9A400"},{n:"Platinum",c:"#3E9C94"},{n:"Diamond",c:"#5B6EE0"}];
@@ -1502,7 +1526,8 @@ function raceHTML(){if(!ENG||!ENG.studyDays().length)return "";const x=raceNumbe
   if(lr){const me=lr.R[lr.i],third=lr.R[2],T=TIERS[(LEAGUE.tier||1)-1];
     lg=`<button class="raceleague" data-l-open>${tierPill(LEAGUE.tier)}<span><b>#${lr.i+1} of ${lr.n}</b> in your league · ${lr.i<3?(LEAGUE.tier<5?"move-up zone":"top of Diamond"):third?fmtMin(Math.max(60000,third.week_ms-me.week_ms+60000))+" to the top 3":""}</span><span aria-hidden="true">›</span></button>`}
   else lg=`<button class="raceleague" data-l-open><span class="tier" style="--tc:#B87333">League</span><span><b>Weekly league</b> · race students like you</span><span aria-hidden="true">›</span></button>`;
-  return `<section class="race" aria-label="This week's race"><div class="rtop"><b>This week's race</b><span>${left?"Ends in "+left+" day"+(left===1?"":"s"):"Last day of the week"}</span></div>
+  const mood=x.best&&x.thisW>=x.best&&x.thisW>0?"trophy":lr&&lr.i<3&&lr.R[lr.i].week_ms>0?"cool":streak()>=3?"fire":x.lastFull&&diff<0?"think":"running";
+  return `<section class="race" aria-label="This week's race"><div class="rtop">${MASCOT(mood,"mas-s")}<b>This week's race</b><span>${left?"Ends in "+left+" day"+(left===1?"":"s"):"Last day of the week"}</span></div>
     <div class="rrow"><span>This week</span><div class="rbar"><i style="width:${x.thisW/max*100}%"></i></div><b>${fmtMin(x.thisW)}</b></div>
     <div class="rrow last"><span>Last week</span><div class="rbar"><i style="width:${x.lastFull/max*100}%"></i>${x.lastFull?`<em style="left:${x.lastSame/max*100}%" title="Last week by this day"></em>`:""}</div><b>${fmtMin(x.lastFull)}</b></div>
     <p class="rvs">${vs}${best?` <span class="muted">${best}</span>`:""}</p>
@@ -1510,12 +1535,12 @@ function raceHTML(){if(!ENG||!ENG.studyDays().length)return "";const x=raceNumbe
     ${lg}</section>`}
 const LEAGUE_SHARE="League members see your nickname and this week's study time. Never your email, name, answers or missed words. You can leave anytime.";
 function leagueHTML(){
-  if(!LEAGUE||!LEAGUE.joined)return `<section class="gintro league"><b>Weekly league</b><p>Every Monday you race up to 20 students by study time. The top 3 move up: Bronze, Silver, Gold, Platinum, Diamond. No friends needed.</p></section>
+  if(!LEAGUE||!LEAGUE.joined)return `<section class="gintro"><img src="${IMG("trophy")}" alt=""><b>Weekly league</b><p>Every Monday you race up to 20 students by study time. The top 3 move up: Bronze, Silver, Gold, Platinum, Diamond. No friends needed.</p></section>
     <div class="gform"><label class="flabel" for="lNick">Your nickname in the league</label><input id="lNick" class="field" maxlength="16" value="${esc((GROUPS[0]&&GROUPS[0].nick)||state.settings.name||"")}" placeholder="e.g. Mia">
     <p class="small muted">${LEAGUE_SHARE}</p><button class="btn wide" data-l-join>Join this week's league</button><p class="small gmsg" aria-live="polite"></p></div>`;
   const lr=leagueRank();if(!lr)return `<p class="small muted">Loading your league…</p>`;
   const {left}=weekInfo(),n=lr.n,up=LEAGUE.tier<5?TIERS[LEAGUE.tier].n:null;
-  return `<section class="group"><div class="ghead"><div><b>${tierPill(LEAGUE.tier)} league</b><span>${n} student${n===1?"":"s"} · ${left?"ends in "+left+" day"+(left===1?"":"s"):"last day"}${up?" · top 3 move up to "+up:""}</span></div></div>
+  return `<section class="group"><div class="ghead">${MASCOT(lr.i<3&&lr.R[lr.i].week_ms>0?"cool":"running","mas-s")}<div><b>${tierPill(LEAGUE.tier)} league</b><span>${n} student${n===1?"":"s"} · ${left?"ends in "+left+" day"+(left===1?"":"s"):"last day"}${up?" · top 3 move up to "+up:""}</span></div></div>
     <ol class="board">${lr.R.map((r,i)=>{const zone=i<3&&r.week_ms>0&&n>=2&&up?"up":(n>=8&&i>=n-3)||(!r.week_ms&&i>=3)?"down":"";
       return `<li class="${r.me?"me":""} ${zone}"><span class="rk">${i+1}</span><span class="who"><b>${esc(r.nick)}${r.me?" <em>me</em>":""}</b><span>${zone==="up"?"▲ move-up zone":zone==="down"?"▼ move-down zone":""}</span></span><span class="wk"><b>${fmtMin(r.week_ms)}</b><span>this week</span></span></li>`}).join("")}</ol>
     ${n<4?`<p class="small muted" style="margin:10px 0 0">Your league fills up as more students join this week.</p>`:""}</section>
@@ -1534,12 +1559,12 @@ async function leagueClick(e){const t=e.target;let b;
     try{await sb.rpc("leave_league")}catch(x){}LEAGUE={joined:false};render();return true}
   return false}
 function friendCardHTML(){ // one-time celebration: you joined through a friend, or a friend joined with your link
-  if(INV_NEW==="joined")return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>You joined with a friend's invite.</b><p>Study buddy badge earned. Keep each other going: same 15 minutes a day.</p><button id="friendGo">Let's go</button></div></div>`;
-  if(USER&&INV.friends>friendsSeen())return `<div class="levelup"><img src="${IMG("cheer")}" alt="A, the A's SAT mascot, cheering"><div><b>${INV.friends-friendsSeen()===1?"A friend":INV.friends-friendsSeen()+" friends"} joined with your link!</b><p>${INV.friends} study buddy${INV.friends===1?"":"s"} so far. Studying together keeps the streak alive.</p><button id="friendGo">Nice</button></div></div>`;
+  if(INV_NEW==="joined")return `<div class="levelup">${MASCOT("hearts","")}<div><b>You joined with a friend's invite.</b><p>Study buddy badge earned. Keep each other going: same 15 minutes a day.</p><button id="friendGo">Let's go</button></div></div>`;
+  if(USER&&INV.friends>friendsSeen())return `<div class="levelup">${MASCOT("hearts","")}<div><b>${INV.friends-friendsSeen()===1?"A friend":INV.friends-friendsSeen()+" friends"} joined with your link!</b><p>${INV.friends} study buddy${INV.friends===1?"":"s"} so far. Studying together keeps the streak alive.</p><button id="friendGo">Nice</button></div></div>`;
   return ""}
 function whatsNewHTML(){ // one-time "what's new" for people who used the app before the renewal
   if(FRESH)return "";try{if(localStorage.getItem(LS+":new2612"))return ""}catch(e){return ""}
-  return `<section class="whatsnew"><div class="wtop"><img src="${IMG("cheer")}" alt=""><b>New in A's SAT Words</b></div>
+  return `<section class="whatsnew"><div class="wtop"><img src="${IMG("reading")}" alt=""><b>New in A's SAT Words</b></div>
     <ol><li><b>Pick a finish date.</b> The app works out new words a day and the time with reviews.</li><li><b>Advanced 450</b> waits after the 650, for students who want more.</li><li><b>Invite friends</b> and study together.</li></ol>
     <div class="actions"><button class="btn" data-new="goal">Set my goal</button><button class="btn ghost" data-new="ok">Got it</button></div></section>`}
 function renderSettings(){
