@@ -588,3 +588,25 @@ test("report and hide a nickname in the weekly league", async ({ page }) => {
   const r = await page.evaluate(() => __fake.load().ugc_reports);
   expect(r[0]).toMatchObject({ place: "league", nickname: "BadName" });
 });
+
+test("app-store reviewer: the review email asks for a password instead of a code; other emails still get a code", async ({ page }) => {
+  await page.goto("/app/");
+  await page.click('[data-role="parent"]');
+  await page.fill("#em", "AppReview@weenu.com");
+  await page.click("#emGo");
+  await expect(page.getByRole("heading", { name: "Review account" })).toBeVisible();
+  await expect(page.locator("#otp")).toHaveCount(0);
+  await page.fill("#pw", "wrong");
+  await page.click("#pwGo");
+  await expect(page.locator("#pwMsg")).toHaveText(/didn't work/);
+  await page.click("#other");
+  await page.fill("#em", "someone@example.com");
+  await page.click("#emGo");
+  await expect(page.locator("#otp")).toBeVisible();
+  await page.click("#other");
+  await page.fill("#em", "appreview@weenu.com");
+  await page.click("#emGo");
+  await page.fill("#pw", "review-pass");
+  await page.click("#pwGo");
+  await expect(page.locator("#go")).toBeVisible();
+});

@@ -19,6 +19,10 @@ window.AS_CONFIG = {
 
   // iPhone / Android apps: in-app purchase through RevenueCat (public SDK keys, safe to ship). Empty key = buying is off in that app.
   // Product ids must match App Store Connect and Google Play Console, and the RC_PRODUCT_* secrets of revenuecat-webhook.
+  // App Store / Google Play reviewers can't receive the email code. This one account signs in with a
+  // password instead; the owner creates it in Supabase (Authentication > Add user) and gives the
+  // password only to Apple and Google in the review notes. Not a secret by itself.
+  reviewEmail: "appreview@weenu.com",
   iap: { appleKey: "", googleKey: "", products: { program: "asat_program_1y", advanced: "asat_advanced_1y", bundle: "asat_bundle_2y" } },
 
   // Labels shown in the app. Paddle checkout always shows the exact local price and tax.

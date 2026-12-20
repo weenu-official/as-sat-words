@@ -632,7 +632,7 @@ async function refreshFromServer(){
   if(DEMO||!sb||!USER||!READY||Date.now()-lastRefresh<15000)return;lastRefresh=Date.now();
   const was=ENT&&ENT.expires_at;let added=0;
   try{const remote=await fetchEvents();added=ENG.merge(remote);if(!LOADED){LOADED=true}const c=cached(),have=new Set(remote.map(e=>e.id));setCache(remote.concat(c.filter(e=>!have.has(e.id))));syncMode="synced"}catch(e){}
-  await loadEnt();pushEvents();
+  await loadEnt();pushEvents();
   if((added||(ENT&&ENT.expires_at)!==was)&&!S)render()}
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")pushEvents();else refreshFromServer()});
 window.addEventListener("pageshow",e=>{if(e.persisted)refreshFromServer()});
@@ -745,6 +745,7 @@ function showSurvey(trigger){
 }
 /* auth + boot: progress needs a signed-in account (no anonymous progress) */
 let loginSent=null;   // the email a sign-in message was sent to
+let reviewLogin=false;   // the app-store reviewer account signs in with a password (CFG.reviewEmail)
 let booting=null,bootedFor=null;
 function boot(u){   // one boot per user, even if both getSession and onAuthStateChange report the session
   if(booting&&bootedFor===u.id)return booting;bootedFor=u.id;
@@ -1243,7 +1244,7 @@ function renderToday(){
   const trialLine=!paid()&&!trialDone()?`<p class="sub">Free trial · ${counts(PROG_IDX.slice(0,FREE_WORDS)).learned} of 30 words learned (Units 1 to 3)</p>`:"";
   const plan=remain===0?"Today's plan is finished.":`${nw} new word${nw===1?"":"s"}${due?` · ${Math.min(due,40)} review${due===1?"":"s"}`:""} · about ${mins} min${nCheck?` · includes ${nCheck} quick check${nCheck===1?"":"s"}`:""}`;
   app.innerHTML=`<div class="hello"><div><h1>${greet}${state.settings.name?", "+esc(state.settings.name):""}</h1>
-      <div class="meta">${st?`<span>${FLAME}${st}-day streak</span>`:""}<span>This week ${fmtMin(wk.ms)}</span></div></div></div>
+      <div class="meta">${st?`<span>${FLAME}${st}-day streak</span>`:""}<span>Last 7 days ${fmtMin(wk.ms)}</span></div></div></div>
     ${syncMode==="local"&&!DEMO?`<p class="offline">Offline: your answers are saved on this device and sent when you're back online.</p>`:""}
     <section class="goal" aria-label="Today's goal">
       <div class="row"><h2>Today's goal</h2>${dayDone?`<span class="done-tag">✓ Done for today</span>`:`<span class="small muted">${fmtMin(todayMs)} so far</span>`}</div>
@@ -1853,12 +1854,30 @@ function renderLogin(){
       if(signupRole==="student"&&!ageOk){msg.textContent="Students need to be 14 or older. If you're younger, ask a parent to sign up.";return}
       if(!/^\S+@\S+\.\S+$/.test(v)){msg.textContent="Type your email address, like you@example.com.";return}
       try{localStorage.setItem(SIGNUP_KEY,JSON.stringify({role:signupRole,at:new Date().toISOString()}))}catch(e){}
+      if(CFG.reviewEmail&&v.toLowerCase()===CFG.reviewEmail.toLowerCase()){loginSent=v;reviewLogin=true;render();const p=document.getElementById("pw");if(p)p.focus();return}
       msg.textContent="Sending…";
       const {error}=await sb.auth.signInWithOtp({email:v,options:{emailRedirectTo:location.origin+location.pathname}});
       if(error){mt("track","error_view",{where:"send_code"});msg.textContent="Couldn't send the code. Check the address and try again.";return}
       mt("milestone","email_sent");loginSent=v;render();const o=document.getElementById("otp");if(o)o.focus()};
     document.getElementById("emGo").onclick=go;
     document.getElementById("em").addEventListener("keydown",e=>{if(e.key==="Enter")go()});
+    return}
+  if(reviewLogin){
+    app.innerHTML=`<h1>Review account</h1>
+      <p class="muted" style="margin:0">Type the password for <b style="color:var(--ink)">${esc(loginSent)}</b> from the review notes.</p>
+      <label class="flabel" for="pw">Password</label><input id="pw" class="field" type="password" autocomplete="current-password">
+      <button class="btn wide big" id="pwGo">Sign in</button>
+      <p class="small muted center" id="pwMsg" aria-live="polite" style="margin-top:10px"></p>
+      <div class="center"><button class="linkbtn quiet" id="other">Use a different email</button></div>`;
+    const pw=document.getElementById("pw"),pm=document.getElementById("pwMsg");
+    const go=async()=>{if(verifying||USER)return;if(!pw.value){pm.textContent="Type the password.";return}
+      verifying=true;pm.textContent="Checking…";
+      const {error}=await sb.auth.signInWithPassword({email:loginSent,password:pw.value});verifying=false;
+      if(error){pm.textContent="That password didn't work.";return}
+      loginSent=null;reviewLogin=false};
+    document.getElementById("pwGo").onclick=go;
+    pw.addEventListener("keydown",e=>{if(e.key==="Enter")go()});
+    document.getElementById("other").onclick=()=>{loginSent=null;reviewLogin=false;render()};
     return}
   app.innerHTML=`<h1>Check your email</h1>
     <p class="muted" style="margin:0">Type the 6-digit code we sent to <b style="color:var(--ink)">${esc(loginSent)}</b>. You're signed in as soon as you type the last digit.</p>

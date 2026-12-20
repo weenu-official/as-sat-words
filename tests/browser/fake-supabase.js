@@ -180,6 +180,12 @@
       onAuthStateChange(cb) { listeners.push(cb); const s = getSession(); setTimeout(() => cb("INITIAL_SESSION", s), 0); return { data: { subscription: { unsubscribe() {} } } }; },
       async getSession() { return { data: { session: getSession() } }; },
       async signInWithOtp() { return { error: null }; },
+      async signInWithPassword({ email, password }) {
+        if (password !== "review-pass") return { error: { message: "Invalid login credentials" } };
+        const id = "user-" + email.replace(/[^a-z0-9]/gi, "");
+        const s = { user: { id, email } }; localStorage.setItem(sessionKey, JSON.stringify(s));
+        listeners.forEach(cb => cb("SIGNED_IN", s)); return { data: s, error: null };
+      },
       async verifyOtp({ email, token }) {
         if (token !== "123456") return { error: { message: "bad code" } };
         const id = "user-" + email.replace(/[^a-z0-9]/gi, "");

@@ -206,3 +206,12 @@ test("R16 legal text for the store apps: in-app purchase, RevenueCat, report, de
   assert.match(r, /reportaproblem\.apple\.com/); assert.match(r, /6\. 앱에서 산 이용권/);
   for (const d of [t, p, r]) assert.match(d, /2026년 12월 28일/);
 });
+
+test("R17 store prep: reviewer password sign-in only for the configured review email; support page explains deletion", () => {
+  const a = read("public/app/index.html"), c = read("public/config.js"), s = read("public/support.html");
+  assert.match(c, /reviewEmail: "appreview@weenu\.com"/);
+  assert.equal((a.match(/signInWithPassword/g) || []).length, 1);
+  assert.match(a, /CFG\.reviewEmail&&v\.toLowerCase\(\)===CFG\.reviewEmail\.toLowerCase\(\)/);
+  assert.match(s, /id="delete"/); assert.match(s, /Delete my account/); assert.match(s, /asat@weenu\.com/);
+  assert.match(read("public/index.html"), /href="\/support\.html"/);
+});
