@@ -37,7 +37,7 @@ export function reminderDue(profile, now, studiedToday) {
   const t = localParts(now, profile.timezone || "UTC"), at = +m[1] * 60 + +m[2], cur = t.hour * 60 + t.minute;
   return cur >= at && cur < at + 120 ? { kind: "reminder", period: "R" + t.day, day: t.day } : null;
 }
-export const PUSH_TEXT = { title: "A's SAT Words", body: "Today's words are ready. 5 minutes counts." };
+export const PUSH_TEXT = { title: "A's Saturday", body: "Today's words are ready. 5 minutes counts." };
 
 export const recipient = (profile, accountEmail) => {
   const e = (profile.report_email || "").trim();
@@ -101,10 +101,10 @@ export const T = {
     days: "Study days", time: "Time studied", progress: "Words learned", acc: "Accuracy", missed: "Often missed this week",
     answers: "Questions answered", newWords: "New words", none: "No study yet",
     milestones: "This week's milestones", mLearned: "{n} words learned", mStreak: "{n}-day streak", mUnit: "Unit {n} test passed",
-    open: "Open A's SAT Words", minutes: "{m} min", of: "{a} of {b}",
-    footer: "You get this email because reports are on in A's SAT Words (Settings › Parent view).",
+    open: "Open A's Saturday", minutes: "{m} min", of: "{a} of {b}",
+    footer: "You get this email because reports are on in A's Saturday (Settings › Parent view).",
     unsubWeekly: "Stop weekly reports", unsubDaily: "Stop daily summaries", unsubAll: "Stop all report emails",
-    tag: "Your Saturday Boost, A's SAT",
+    tag: "Learn with friends. Cheer from parents. Free Saturday.",
     company: "Weenu Co., Ltd. · 2F, 87 Seongdeokjeong-gil, Seongdong-gu, Seoul, Korea",
     weekdays: ["S", "M", "T", "W", "T", "F", "S"],
     coach: {
@@ -122,10 +122,10 @@ export const T = {
     days: "학습한 날", time: "학습 시간", progress: "익힌 단어", acc: "정답률", missed: "이번 주 자주 틀린 단어",
     answers: "푼 문제", newWords: "새 단어", none: "아직 학습 기록이 없습니다",
     milestones: "이번 주에 이룬 것", mLearned: "단어 {n}개 익힘", mStreak: "{n}일 연속 학습", mUnit: "유닛 {n} 테스트 통과",
-    open: "A's SAT Words 열기", minutes: "{m}분", of: "{b}개 중 {a}개",
-    footer: "A's SAT Words에서 리포트 받기를 설정하셔서 보내 드리는 메일입니다 (설정 › 부모 화면).",
+    open: "A's Saturday 열기", minutes: "{m}분", of: "{b}개 중 {a}개",
+    footer: "A's Saturday에서 리포트 받기를 설정하셔서 보내 드리는 메일입니다 (설정 › 부모 화면).",
     unsubWeekly: "주간 리포트 그만 받기", unsubDaily: "일일 요약 그만 받기", unsubAll: "리포트 메일 모두 그만 받기",
-    tag: "Your Saturday Boost, A's SAT",
+    tag: "Learn with friends. Cheer from parents. Free Saturday.",
     company: "주식회사 위누 · 서울특별시 성동구 성덕정길 87, 2층",
     weekdays: ["일", "월", "화", "수", "목", "금", "토"],
     coach: {
@@ -143,10 +143,10 @@ export const T = {
     days: "学习天数", time: "学习时间", progress: "已掌握单词", acc: "正确率", missed: "本周常错单词",
     answers: "答题数", newWords: "新单词", none: "还没有学习记录",
     milestones: "本周达成", mLearned: "已掌握{n}个单词", mStreak: "连续学习{n}天", mUnit: "通过第{n}单元测试",
-    open: "打开 A's SAT Words", minutes: "{m}分钟", of: "{b}个中的{a}个",
-    footer: "您收到此邮件，是因为在 A's SAT Words 中开启了学习报告（设置 › 家长页面）。",
+    open: "打开 A's Saturday", minutes: "{m}分钟", of: "{b}个中的{a}个",
+    footer: "您收到此邮件，是因为在 A's Saturday 中开启了学习报告（设置 › 家长页面）。",
     unsubWeekly: "停止接收每周报告", unsubDaily: "停止接收每日摘要", unsubAll: "停止接收所有报告邮件",
-    tag: "Your Saturday Boost, A's SAT",
+    tag: "Learn with friends. Cheer from parents. Free Saturday.",
     company: "Weenu Co., Ltd. · 2F, 87 Seongdeokjeong-gil, Seongdong-gu, Seoul, Korea",
     weekdays: ["日", "一", "二", "三", "四", "五", "六"],
     coach: {
@@ -159,7 +159,7 @@ export const T = {
   },
 };
 const fill = (s, v) => s.replace(/\{(\w)\}/g, (_, k) => (v[k] != null ? v[k] : ""));
-const KEEP = ["Your Saturday Boost", "A&#39;s SAT Words", "A&#39;s SAT"];
+const KEEP = ["Learn with friends. Cheer from parents. Free Saturday.", "A&#39;s Saturday"];
 const nt = h => `<span translate="no" class="notranslate">${h}</span>`;
 // escape, then mark the brand and catchphrase (and the name, when given) so mail apps never translate them
 function safe(text, name) {
@@ -201,7 +201,7 @@ export function render({ st, lang, name, links, seed = 0 }) {
 <body style="margin:0;background:#FBF5EA;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:${ink}">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FBF5EA"><tr><td align="center" style="padding:24px 12px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#fff;border:1px solid ${rule};border-radius:14px">
-<tr><td style="padding:22px 22px 6px"><div style="font-size:13px;font-weight:700;color:${muted}">${nt("A's SAT Words")}</div>
+<tr><td style="padding:22px 22px 6px"><div style="font-size:13px;font-weight:700;color:${muted}">${nt("A's Saturday")}</div>
 <h1 style="margin:6px 0 0;font-size:22px;line-height:1.3">${safe(fill(weekly ? L.weekTitle : L.dailyTitle, { n }), n)}</h1></td></tr>
 ${weekly ? `<tr><td style="padding:14px 19px 4px"><table role="presentation" cellpadding="0" cellspacing="0"><tr>${dayCells}</tr></table></td></tr>` : ""}
 <tr><td style="padding:10px 22px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">

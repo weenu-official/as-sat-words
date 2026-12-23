@@ -1,4 +1,4 @@
-# A's SAT Words — project brief for Claude Code
+# A's Saturday (formerly A's SAT Words) — project brief for Claude Code
 
 ## 절대 규칙 (Absolute rules) — 모든 작업에 적용, 다른 규칙보다 우선
 Recorded 2026-11-15 by the owner after the US parent pilot. Where the current code breaks a rule, the gap is tracked in `AUDIT.md` until fixed.
@@ -20,8 +20,8 @@ Working agreement for the stabilization work (Phases 0–4): finish one phase, r
 
 ## What this is
 A paid web app (PWA) for Digital SAT vocabulary: 350 "Basic" words, 15 minutes a day, parent report behind a PIN.
-Brand: **A's SAT** / **A's SAT Words**. Seller of record in Korea: 주식회사 위누 (Weenu Co., Ltd.), contact **asat@weenu.com** (owner 2026-11-28: one address for everything A's SAT: contact, admin, report sender, sign-in emails).
-Story: built by a mom for her daughter "A" (never use the daughter's real name anywhere).
+Brand (owner 2026-12-23): **A's Saturday** · Vocabulary Booster. Rules for the name, slogan and the only allowed SAT® wording are in `docs/brand-and-content-policy.md` (checked by `tests/brand.test.mjs`). Vocabulary only: no SAT question practice. Seller of record in Korea: 주식회사 위누 (Weenu Co., Ltd.), contact **asat@weenu.com** (owner 2026-11-28: one address for everything A's SAT: contact, admin, report sender, sign-in emails).
+Story: built by two students, Aina and Evon, with their mom and AI (owner 2026-12-23: these first names may be used; never a surname, school, age or photo).
 
 ## Stack
 - `public/` static site, no build step. `index.html` = landing (EN / 한국어 / 中文), `app/index.html` = the app (all 350 words embedded as JSON).
@@ -29,10 +29,10 @@ Story: built by a mom for her daughter "A" (never use the daughter's real name a
 - Tests: `npm test` (Node built-in runner, no dependencies). `BUGFIX.md` has the results.
 - E2E: `npm run e2e` (Playwright, Chromium + WebKit at 375px) runs the real app against `tests/browser/fake-supabase.js`, never production.
 - Measurement (Phase 2): `public/app/metrics.js` → `public.analytics_events` (insert-only, device id + account id, no email/typed text/IP) and `public.survey_responses`. Switch: `metricsEnabled` + `metricsFrom` in `public/config.js` (privacy policy update posted 2026-11-28, effective and measurement starts 2026-12-05 KST). Admin dashboard `/admin/` calls `admin_metrics()`; admins are listed in `public.admins` (okmihoagain@gmail.com, asat@weenu.com).
-- Product family (owner, 2026-11-28): one app per subject, not one app with a subject menu. "A's SAT Words" (this app, /app/) now; later "A's SAT Reading", "A's SAT Grammar", "A's SAT Math", each its own simple PWA under sat.weenu.com/<subject>/ with the same 3 tabs. Shared: one Supabase project, one account (same origin, so one sign-in), one brand. Each learning/payment/measurement record must say which app it belongs to (add this in Phase 4 schema work; Words-only data needs no change today). Parent weekly email combines all apps into one report.
+- Product family (owner, 2026-11-28; SAT-named subject apps and question practice are out of scope since 2026-12-23, see docs/brand-and-content-policy.md): one app per subject, not one app with a subject menu. "A's SAT Words" (this app, /app/) now; later "A's SAT Reading", "A's SAT Grammar", "A's SAT Math", each its own simple PWA under sat.weenu.com/<subject>/ with the same 3 tabs. Shared: one Supabase project, one account (same origin, so one sign-in), one brand. Each learning/payment/measurement record must say which app it belongs to (add this in Phase 4 schema work; Words-only data needs no change today). Parent weekly email combines all apps into one report.
 - UI principle (owner, 2026-11-28): used every day, so it must stay simple and never look childish. Mascot only on sign-in and "goal done"; one flat primary button per screen; no highlighter marks or playful decorations.
 - Level names shown to users (owner, 2026-11-28): **Essential 350 · Challenge 300 · Advanced 450** (never "Basic" in user-facing text; internal set ids stay basic/challenge/extra). Program = Essential + Challenge; advanced course = Advanced 450.
-- Brand (owner, 2026-11-28): catchphrase "Your Saturday Boost, A's SAT"; app name stays "A's SAT Words". Mascot "A" art: `G:\공유 드라이브\2. 프로젝트\[AsSAT]\SAT 마스코트 A` (PNG). Colors navy #1B2556, gold #F2B630, cream #FBF5EA.
+- Brand (owner, 2026-12-23, replaces the 2026-11-28 "A's SAT Words" name and "Your Saturday Boost" catchphrase): name "A's Saturday", slogan "Learn with friends. Cheer from parents. Free Saturday." Bundle ID com.weenu.saturday. Storage keys (`as-sat-*`) and the internal question type `sat` keep their names so saved progress survives. Mascot "A" art: `G:\공유 드라이브\2. 프로젝트\[AsSAT]\SAT 마스코트 A` (PNG). Colors navy #1B2556, gold #F2B630, cream #FBF5EA.
 - `public/config.js` = runtime settings. Empty `supabaseUrl` => local demo mode (purchases simulated in localStorage).
 - Supabase: email link + 6-digit code auth, tables `learning_events`, `profiles`, `parent_links`, `progress` (legacy copy), `entitlements`, `payments` (migrations in `supabase/migrations/`, RLS on).
 - Supabase Edge Functions: `paddle-webhook` (verifies Paddle signature, grants/revokes access) and `guarantee` (44-day promise).
@@ -59,7 +59,7 @@ Story: built by a mom for her daughter "A" (never use the daughter's real name a
 ## Content rules
 - Word content lives in `content/words.json` (Phase 4, one entry per word: id, app, set, order, unit, pos, senses, examples, difficulty, roots, synonyms, antonyms, context, status). Run `node scripts/build-content.mjs` to validate it and regenerate `public/app/words.js` (never edit words.js by hand). Rules are in `content/validate.mjs`. Do not edit definitions or example sentences without being asked.
 - Keep the license notices: NAWL (CC BY-SA 4.0), WordNet 3.0 © Princeton (full notice in the app's "Sources and licenses"), and the College Board non-affiliation line in the landing footer.
-- Use "A's SAT" instead of "we/저희/我们" in marketing copy. The mom's letter stays first person.
+- Use "A's Saturday" instead of "we/저희/我们" in marketing copy. The mom's letter stays first person.
 - Word list (owner, 2026-11-28, then narrowed the same day): one ordered list; the program teaches the first 650 (Basic then Challenge), Extra 450 follows as the advanced course. Originally "one list of 1,100 words", source = `G:\공유 드라이브\2. 프로젝트\[AsSAT]\SAT_Vocabulary_Master_List_v0.3.xlsx` (Word List sheet; Basic 350 there is identical to the app). Basic keeps the app's current definitions and sentences.
 - Phase 4 content job (owner, 2026-11-28): first the 300 Challenge words (program), the 450 Extra words before the advanced course opens. Claude writes, for each word, an original learner definition per sense and **10 original example sentences per word** (2 each in History, Science, Literature, Social science, Current affairs), using the Basic pipeline: automated checks (word present once, 15–35 words, no near-duplicates, no 7-word overlap with outside texts), a separate grading pass, and a 5–10% human sample review. WordNet definitions and classic sentences in that workbook are reference only and must not be copied (rule 10).
 
@@ -71,7 +71,7 @@ Story: built by a mom for her daughter "A" (never use the daughter's real name a
 1. Supabase: create or pick the project, apply `supabase/schema.sql` as a migration, deploy both functions
    (`paddle-webhook` with JWT verification OFF, `guarantee` with it ON). Put URL + anon key into `config.js`.
 2. Auth: Site URL = production domain; Redirect URLs include `http://localhost:3000/app/` and `https://<domain>/app/`.
-   Brand the magic-link email as "A's SAT Words".
+   Brand the magic-link email as "A's Saturday".
 3. Local test: `npx serve public -l 3000`, sign in, study, confirm a row appears in `progress`.
 4. Paddle sandbox (owner creates the account at sandbox-vendors.paddle.com): two products/prices with KRW overrides,
    client-side token, notification destination -> `https://<ref>.supabase.co/functions/v1/paddle-webhook`

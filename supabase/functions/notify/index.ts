@@ -21,7 +21,7 @@ const URL_ = Deno.env.get("SUPABASE_URL")!;
 const admin = createClient(URL_, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 const anon = Deno.env.get("SUPABASE_ANON_KEY")!;
 const RESEND = Deno.env.get("RESEND_API_KEY") || "";
-const FROM = "A's SAT Words <asat@weenu.com>";
+const FROM = "A's Saturday <asat@weenu.com>";
 const VPUB = Deno.env.get("VAPID_PUBLIC_KEY") || "", VPRIV = Deno.env.get("VAPID_PRIVATE_KEY") || "";
 if (VPUB && VPRIV) webpush.setVapidDetails("mailto:asat@weenu.com", VPUB, VPRIV);
 const SITE = "https://sat.weenu.com";

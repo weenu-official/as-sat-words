@@ -4,7 +4,7 @@ const { test, expect } = require("@playwright/test");
 
 async function signIn(page, email) {
   await page.goto("/app/");
-  await expect(page.getByRole("heading", { name: /Saturday Boost/ })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /A's Saturday/ })).toBeVisible();
   await page.waitForTimeout(400);                    // stay on the login screen long enough for its screen time to count
   await page.click('[data-role="parent"]');          // who is signing in (a student must also confirm 14+)
   await page.fill("#em", email);

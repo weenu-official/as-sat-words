@@ -10,10 +10,10 @@ export function buildCalendar({ token, time, now = Date.now(), origin = "https:/
   const d = new Date(now), p = n => String(n).padStart(2, "0");
   const day = `${d.getUTCFullYear()}${p(d.getUTCMonth() + 1)}${p(d.getUTCDate())}`;
   const stamp = d.toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
-  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//A's SAT Words//Daily reminder//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
-    "X-WR-CALNAME:A's SAT Words", "REFRESH-INTERVAL;VALUE=DURATION:PT6H", "X-PUBLISHED-TTL:PT6H",
+  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//A's Saturday//Daily reminder//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+    "X-WR-CALNAME:A's Saturday", "REFRESH-INTERVAL;VALUE=DURATION:PT6H", "X-PUBLISHED-TTL:PT6H",
     "BEGIN:VEVENT", `UID:daily-${token.slice(0, 8)}@sat.weenu.com`, `DTSTAMP:${stamp}`, `DTSTART:${day}T${h}${m}00`, "DURATION:PT15M",
-    "RRULE:FREQ=DAILY", "SUMMARY:A's SAT Words: today's words", `DESCRIPTION:5 minutes counts. ${origin}/app/?src=calendar`,
+    "RRULE:FREQ=DAILY", "SUMMARY:A's Saturday: today's words", `DESCRIPTION:5 minutes counts. ${origin}/app/?src=calendar`,
     `URL:${origin}/app/?src=calendar`, "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:Today's words are ready", "TRIGGER:PT0M", "END:VALARM",
     "END:VEVENT", "END:VCALENDAR", ""].join("\r\n");
 }

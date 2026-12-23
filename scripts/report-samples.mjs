@@ -14,7 +14,7 @@ const st = stats({ C, units: UNITS, rows, tz: "America/New_York", day: "2026-12-
 const links = { app: "https://sat.weenu.com/app/?src=email_weekly", unsub: { weekly: "#", daily: "#", all: "#" } };
 mkdirSync("docs/report-samples", { recursive: true });
 for (const lang of ["ko", "en", "zh"]) {
-  const m = render({ st, lang, name: "Evon Go", links, seed: 1 });
+  const m = render({ st, lang, name: "Evon", links, seed: 1 });
   writeFileSync(`docs/report-samples/weekly-${lang}.html`, m.html);
   console.log(lang, "|", m.subject);
 }

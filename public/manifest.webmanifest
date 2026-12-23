@@ -1,14 +1,15 @@
 {
-  "name": "A's SAT Words",
-  "short_name": "SAT Words",
-  "description": "350 Digital SAT words, 15 minutes a day.",
+  "name": "A's Saturday",
+  "short_name": "A's Saturday",
+  "description": "Vocabulary Booster. Learn with friends. Cheer from parents. Free Saturday.",
   "start_url": "/app/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#FBF5EA",
   "theme_color": "#1B2556",
   "icons": [
-    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ]
 }

@@ -1,4 +1,4 @@
-﻿// A's SAT Words: deployment settings. Leave supabaseUrl empty to run in local demo mode.
+﻿// A's Saturday: deployment settings. Leave supabaseUrl empty to run in local demo mode.
 window.AS_CONFIG = {
   supabaseUrl: "https://hlwqsddmuoxmhvhoqrwo.supabase.co",
   supabaseAnonKey: "sb_publishable_uSjRP0MfZAMjJq12fYo_7g_3nVjldnz", // publishable (public) key

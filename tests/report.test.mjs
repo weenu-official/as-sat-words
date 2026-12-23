@@ -133,11 +133,11 @@ test("R12 push reminder: at the chosen local time, once a day, skipped when the 
 
 test("R13 the student's name, English words, brand and catchphrase are marked so mail apps never translate them", () => {
   const st = stats({ C, units: UNITS, rows: week(), tz: "America/New_York", day: "2026-12-04", kind: "weekly" });
-  const ko = render({ st, lang: "ko", name: "Evon Go", links });
+  const ko = render({ st, lang: "ko", name: "Evon", links });
   const nt = x => `<span translate="no" class="notranslate">${x}</span>`;
-  assert.ok(ko.html.includes(nt("Evon Go") + "의 이번 주"), "name in the title");
+  assert.ok(ko.html.includes(nt("Evon") + "의 이번 주"), "name in the title");
   assert.ok(ko.html.includes(nt("w03")), "missed words stay English");
-  assert.ok(ko.html.includes(nt("A&#39;s SAT Words") + " 열기"), "button keeps the brand");
-  assert.ok(ko.html.includes(nt("Your Saturday Boost, A&#39;s SAT")), "catchphrase stays English");
+  assert.ok(ko.html.includes(nt("A&#39;s Saturday") + " 열기"), "button keeps the brand");
+  assert.ok(ko.html.includes(nt("Learn with friends. Cheer from parents. Free Saturday.")), "slogan stays English");
   assert.ok(!ko.html.includes("Weenu Co., Ltd."));
 });

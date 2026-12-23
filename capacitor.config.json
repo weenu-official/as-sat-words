@@ -1,6 +1,6 @@
 {
-  "appId": "com.weenu.asatwords",
-  "appName": "A's SAT Words",
+  "appId": "com.weenu.saturday",
+  "appName": "A's Saturday",
   "webDir": "native-www",
   "backgroundColor": "#FBF5EA",
   "server": { "androidScheme": "https", "iosScheme": "capacitor" },

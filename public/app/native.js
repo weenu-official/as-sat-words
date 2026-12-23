@@ -1,4 +1,4 @@
-/* A's SAT Words: the iPhone / Android app shell (Capacitor). On the web this file does nothing (ASNative.on === false).
+/* A's Saturday: the iPhone / Android app shell (Capacitor). On the web this file does nothing (ASNative.on === false).
    In the store apps:
    - purchases go through Apple / Google in-app purchase via RevenueCat (store rules: no outside checkout inside the app).
      RevenueCat's appUserID is the Supabase user id, and the revenuecat-webhook edge function grants access from that.
@@ -62,7 +62,7 @@ window.ASNative = (function () {
       const perm = await LN.requestPermissions();
       if (perm.display !== "granted") return false;
       const [hour, minute] = String(hhmm || "19:00").split(":").map(Number);
-      await LN.schedule({ notifications: [{ id: 1, title: "A's SAT Words", body: text || "Your 15 minutes are waiting. Keep the streak going!",
+      await LN.schedule({ notifications: [{ id: 1, title: "A's Saturday", body: text || "Your 15 minutes are waiting. Keep the streak going!",
         schedule: { on: { hour, minute }, allowWhileIdle: true } }] });
       return true;
     } catch (e) { return false; }

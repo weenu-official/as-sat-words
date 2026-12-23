@@ -17,7 +17,7 @@ export function onRequestGet({ request }) {
   const ics = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//A's SAT Words//Reminder//EN",
+    "PRODID:-//A's Saturday//Reminder//EN",
     "CALSCALE:GREGORIAN",
     "BEGIN:VEVENT",
     "UID:as-sat-" + d + t + "-" + stamp + "@sat.weenu.com",
@@ -25,13 +25,13 @@ export function onRequestGet({ request }) {
     "DTSTART:" + d + "T" + t + "00", // floating time: fires at this clock time wherever the student is
     "DURATION:PT15M",
     "RRULE:FREQ=DAILY;COUNT=" + DAYS,
-    "SUMMARY:A's SAT Words: 15 minutes",
+    "SUMMARY:A's Saturday: 15 minutes",
     "DESCRIPTION:Today's words are ready. " + app,
     "URL:" + app,
     "TRANSP:TRANSPARENT", // a to-do style reminder, not busy time
     "BEGIN:VALARM",
     "ACTION:DISPLAY",
-    "DESCRIPTION:Time for today's SAT words",
+    "DESCRIPTION:Time for today's words",
     "TRIGGER:PT0M",
     "END:VALARM",
     "END:VEVENT",

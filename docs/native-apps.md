@@ -5,7 +5,7 @@
 ## 구조
 | 항목 | 내용 |
 |---|---|
-| 앱 ID | `com.weenu.asatwords` (iOS·Android 같음) |
+| 앱 ID | `com.weenu.saturday` (iOS·Android 같음) |
 | 앱 이름 | A's SAT Words |
 | 웹 파일 | `node scripts/build-native.mjs` → `native-www/` → `npx cap sync` |
 | 네이티브 프로젝트 | `android/`, `ios/` (Capacitor 9) |

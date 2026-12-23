@@ -1,4 +1,4 @@
-package com.weenu.asatwords;
+package com.weenu.saturday;
 
 import android.content.pm.ActivityInfo;
 import android.os.Bundle;

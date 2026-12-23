@@ -1,12 +1,12 @@
-/* A's SAT Words service worker: shows web push reminders and opens the app when one is tapped.
+/* A's Saturday service worker: shows web push reminders and opens the app when one is tapped.
    It does not cache anything (the app always loads fresh), so it can never serve an old version. */
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));
 self.addEventListener("push", e => {
   let d = {};
   try { d = e.data ? e.data.json() : {}; } catch (x) { d = { body: e.data ? e.data.text() : "" }; }
-  e.waitUntil(self.registration.showNotification(d.title || "A's SAT Words", {
-    body: d.body || "", icon: "/icon-192.png", badge: "/icon-192.png", tag: d.tag || "asat", data: { url: d.url || "/app/?src=push" } }));
+  e.waitUntil(self.registration.showNotification(d.title || "A's Saturday", {
+    body: d.body || "", icon: "/icons/icon-192.png", badge: "/icons/favicon-48.png", tag: d.tag || "asat", data: { url: d.url || "/app/?src=push" } }));
 });
 self.addEventListener("notificationclick", e => {
   e.notification.close();
