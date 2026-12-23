@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>A's Saturday · 4-tab mockup (Today · Words · Team · Me)</title>
+<style>
+:root{--bg:#FBF5EA;--surface:#fff;--ink:#1B2556;--muted:#5F6478;--rule:#E9DFCC;--gold:#F2B630;--gold-soft:#FCE9B8;--ok:#1F7A57;--ok-bg:#E3F2EA;--l1:#C9CEE3;--l3:#4F5B95}
+*{box-sizing:border-box}
+body{margin:0;background:#E8E2D6;font:15px/1.45 "Segoe UI",system-ui,-apple-system,sans-serif;color:var(--ink)}
+.board{display:flex;gap:28px;padding:36px;align-items:flex-start;width:max-content}
+.col{display:flex;flex-direction:column;align-items:center;gap:12px}
+.cap{font-weight:700;font-size:17px}.cap small{display:block;font-weight:500;color:var(--muted);font-size:13px;text-align:center}
+.phone{width:375px;height:780px;background:var(--bg);border-radius:36px;border:10px solid #1d1d22;position:relative;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.scr{position:absolute;inset:0 0 72px 0;overflow:hidden;padding:18px 18px 0}
+.top{display:flex;justify-content:space-between;align-items:center;margin:8px 0 14px}
+.brand{font:700 17px/1 Georgia,serif}.brand i{color:var(--gold);font-style:normal}
+.brand small{display:block;font:600 10px/1.4 "Segoe UI",sans-serif;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+h2{font:700 22px/1.25 Georgia,serif;margin:0 0 12px}
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:16px;margin-bottom:12px}
+.hero{background:var(--ink);color:#fff;border:0}
+.hero .muted{color:#C9CEE3}
+.muted{color:var(--muted);font-size:13px}
+.btn{display:block;text-align:center;background:var(--gold);color:var(--ink);font-weight:800;border-radius:14px;padding:14px;margin-top:12px;font-size:16px}
+.btn.dark{background:var(--ink);color:#fff}.btn.ghost{background:#fff;border:1px solid var(--rule);font-weight:700}
+.big{font:700 34px/1 Georgia,serif}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:10px;text-align:center;font-size:11px;color:var(--muted)}
+.week b{display:grid;place-items:center;height:34px;border-radius:10px;background:#F3EEE3;color:var(--muted);font-size:14px;margin-bottom:3px}
+.week .d b{background:var(--ok-bg);color:var(--ok)}.week .t b{background:var(--gold-soft);color:var(--ink);outline:2px solid var(--gold)}
+.week .s b{background:var(--ink);color:var(--gold)}
+.bar{height:10px;border-radius:6px;background:#EFE6D4;overflow:hidden;margin:8px 0 4px}.bar i{display:block;height:100%;background:var(--l3)}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:#F3EEE3;margin:0 4px 6px 0}
+.pill.on{background:var(--ink);color:#fff}
+.search{background:#fff;border:1px solid var(--rule);border-radius:12px;padding:11px 14px;color:#9AA0B2;margin-bottom:12px}
+.units{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:8px 0 4px}
+.u{aspect-ratio:1;border-radius:12px;background:#fff;border:1px solid var(--rule);display:grid;place-items:center;font-size:12px;font-weight:700;line-height:1.1;text-align:center}
+.u small{display:block;font-size:9px;color:var(--gold);letter-spacing:-1px}
+.u.cur{background:var(--ink);color:#fff;border-color:var(--ink)}.u.lock{color:#C2B9A6;background:#F6F1E7}
+.sec{font-size:12px;font-weight:800;letter-spacing:.05em;color:var(--muted);text-transform:uppercase;margin:14px 0 6px}
+.w{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #F1EADC}
+.w b{font-family:Georgia,serif;font-size:16px}.w span{flex:1;color:var(--muted);font-size:13px}
+.dot{width:10px;height:10px;border-radius:50%}
+.mem{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #F1EADC}
+.av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:19px;background:#F3EEE3}
+.mem .n{flex:1}.mem .n b{display:block}.mem .n span{font-size:12px;color:var(--muted)}
+.me{background:var(--gold-soft)}
+.cheers{display:flex;gap:4px}.cheers i{font-style:normal;font-size:18px;width:32px;height:32px;display:grid;place-items:center;border-radius:10px;background:#F6F1E7}
+.tag{font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--ok-bg);color:var(--ok)}
+.tag.fam{background:#FDE7EC;color:#A23B57}
+.list .it{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid #F1EADC;font-weight:600}
+.list .it span{color:var(--muted);font-weight:500;font-size:13px}
+.tabbar{position:absolute;left:0;right:0;bottom:0;height:72px;background:#fff;border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(4,1fr)}
+.tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px;font-weight:700;color:#9AA0B2}
+.tab svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tab.on{color:var(--ink)}.tab.on::before{content:"";position:absolute;top:0;width:40px;height:3px;background:var(--gold);border-radius:0 0 3px 3px}
+.tab{position:relative}
+.toast{background:#FDE7EC;border-radius:14px;padding:10px 12px;font-size:13px;display:flex;gap:8px;align-items:center;margin-bottom:12px}
+.mascot{width:70px;float:right;margin:-6px -4px 0 8px}
+.parent .scr{inset:0}
+.note{max-width:375px;font-size:13px;color:var(--muted);text-align:center}
+</style></head><body>
+<div class="board">
+
+<!-- TODAY -->
+<div class="col"><div class="cap">1 · Today<small>오늘 할 일 하나만</small></div>
+<div class="phone"><div class="scr">
+  <div class="top"><div class="brand">A<i>'</i>s Saturday<small>Vocabulary Booster</small></div><div class="muted">Thu</div></div>
+  <div class="toast">💌 <span><b>Mom</b> sent you 👏🔥 · <b>Jun</b> studied 20 min</span></div>
+  <div class="card hero"><img class="mascot" src="../../public/app/img/running.png" alt="">
+    <div class="muted">Today's words</div>
+    <div class="big" style="margin:6px 0">10 new · 18 review</div>
+    <div class="muted">About 15 minutes</div>
+    <div class="btn">Start</div></div>
+  <div class="card"><div class="row"><b>Weekdays done → Saturday free</b><span class="muted">3 / 5</span></div>
+    <div class="week"><div class="d"><b>✓</b>Mon</div><div class="d"><b>✓</b>Tue</div><div class="d"><b>✓</b>Wed</div><div class="t"><b>•</b>Thu</div><div><b></b>Fri</div><div class="s"><b>☀</b>Sat</div><div><b></b>Sun</div></div></div>
+  <div class="card"><div class="row"><div><div class="muted">My words</div><b style="font-size:18px">264 of 650</b></div><div style="text-align:right"><div class="muted">Last 7 days</div><b style="font-size:18px">1 h 12 m</b></div></div>
+    <div class="bar"><i style="width:40.6%"></i></div><div class="muted">All 650 by Mar 2</div></div>
+</div>
+<div class="tabbar"><div class="tab on"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Today</div><div class="tab"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Words</div><div class="tab"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c3 .1 5.5 2.2 5.5 5.3"/></svg>Team</div><div class="tab"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>Me</div></div>
+</div><div class="note">버튼은 Start 하나. 할 일, 이번 주(토요일 자유), 응원 소식만.</div></div>
+
+<!-- WORDS -->
+<div class="col"><div class="cap">2 · Words<small>진도 + 단어 목록을 한 화면에</small></div>
+<div class="phone"><div class="scr">
+  <div class="top"><h2 style="margin:0">Words</h2><div class="muted">264 / 650</div></div>
+  <div class="search">🔍 Search a word</div>
+  <div><span class="pill on">Essential 350</span><span class="pill">Challenge 300</span><span class="pill">Advanced 450 🔒</span></div>
+  <div class="bar"><i style="width:75%"></i></div><div class="muted">Essential · 263 of 350 learned</div>
+  <div class="sec">Units</div>
+  <div class="units">
+    <div class="u">1<small>★★★</small></div><div class="u">2<small>★★★</small></div><div class="u">3<small>★★☆</small></div><div class="u">4<small>★★★</small></div><div class="u">5<small>★☆☆</small></div>
+    <div class="u">…</div><div class="u">25<small>★★☆</small></div><div class="u">26<small>★☆☆</small></div><div class="u cur">27<small>now</small></div><div class="u lock">28</div>
+  </div>
+  <div class="sec">Unit 27 words</div>
+  <div><span class="pill on">All</span><span class="pill">Learning</span><span class="pill">Known</span><span class="pill">Tricky</span></div>
+  <div class="w"><i class="dot" style="background:var(--ok)"></i><b>undermine</b><span>to weaken slowly</span></div>
+  <div class="w"><i class="dot" style="background:var(--gold)"></i><b>tenuous</b><span>weak, easily broken</span></div>
+  <div class="w"><i class="dot" style="background:var(--l1)"></i><b>corroborate</b><span>to confirm with proof</span></div>
+  <div class="w"><i class="dot" style="background:var(--l1)"></i><b>pragmatic</b><span>practical, realistic</span></div>
+</div>
+<div class="tabbar"><div class="tab"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Today</div><div class="tab on"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Words</div><div class="tab"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c3 .1 5.5 2.2 5.5 5.3"/></svg>Team</div><div class="tab"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>Me</div></div>
+</div><div class="note">단계 선택 → 유닛 지도 → 그 유닛 단어. 단어를 누르면 뜻·예문. 잠긴 단계를 누르면 구매 안내.</div></div>
+
+<!-- TEAM -->
+<div class="col"><div class="cap">3 · Team<small>친구 + 가족 응원 + 리그</small></div>
+<div class="phone"><div class="scr">
+  <div class="top"><h2 style="margin:0">Team</h2><div class="muted">This week</div></div>
+  <div class="card" style="padding:12px 16px"><div class="row"><div><div class="muted">Weekly league · Silver</div><b style="font-size:18px">#3 of 20</b></div><div class="muted" style="text-align:right">Top 3 move up<br>Sunday night</div></div></div>
+  <div class="sec">Friends</div>
+  <div class="mem me"><div class="av">🦊</div><div class="n"><b>Mia (me)</b><span>1 h 12 m · 5 days</span></div><span class="tag">✓ today</span></div>
+  <div class="mem"><div class="av">🐼</div><div class="n"><b>Jun</b><span>1 h 30 m · 6 days</span></div><div class="cheers"><i>👏</i><i>🔥</i><i>💪</i></div></div>
+  <div class="mem"><div class="av">🐱</div><div class="n"><b>Sora</b><span>48 m · 3 days</span></div><div class="cheers"><i>👏</i><i>🔥</i><i>💪</i></div></div>
+  <div class="sec">Cheering for me</div>
+  <div class="mem"><div class="av">💐</div><div class="n"><b>Mom</b><span>sent 👏🔥 today</span></div><span class="tag fam">Cheer</span></div>
+  <div class="mem"><div class="av">🎩</div><div class="n"><b>Dad</b><span>sent ❤️ yesterday</span></div><span class="tag fam">Cheer</span></div>
+  <div class="row" style="gap:8px"><div class="btn dark" style="flex:1;font-size:14px">+ Invite a friend</div><div class="btn ghost" style="flex:1;font-size:14px">💌 Cheer link</div></div>
+</div>
+<div class="tabbar"><div class="tab"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Today</div><div class="tab"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Words</div><div class="tab on"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c3 .1 5.5 2.2 5.5 5.3"/></svg>Team</div><div class="tab"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>Me</div></div>
+</div><div class="note">친구는 공부 시간 + 이모지 응원. 가족은 "Cheer 링크" 하나로 연결(가입 없음).</div></div>
+
+<!-- ME -->
+<div class="col"><div class="cap">4 · Me<small>내 정보와 설정</small></div>
+<div class="phone"><div class="scr">
+  <div class="top"><h2 style="margin:0">Me</h2></div>
+  <div class="card row"><div class="row" style="justify-content:flex-start"><div class="av" style="width:48px;height:48px;font-size:24px">🦊</div><div><b style="font-size:17px">Mia</b><div class="muted">mia@example.com</div></div></div><span class="muted">Edit</span></div>
+  <div class="card"><div class="muted">My plan</div><b style="font-size:17px">650 words · until Dec 21, 2027</b>
+    <div class="btn" style="padding:11px;font-size:15px">Add Advanced 450</div></div>
+  <div class="card list" style="padding:4px 16px">
+    <div class="it">🎯 Finish date <span>Mar 2 ›</span></div>
+    <div class="it">⏰ Reminder <span>8:00 PM ›</span></div>
+    <div class="it">🎁 Free code <span>›</span></div>
+    <div class="it">🌐 Language <span>English ›</span></div>
+    <div class="it">❓ Help &amp; support <span>›</span></div>
+    <div class="it" style="border:0">⚙️ Account <span>sign out, delete ›</span></div>
+  </div>
+</div>
+<div class="tabbar"><div class="tab"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Today</div><div class="tab"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Words</div><div class="tab"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c3 .1 5.5 2.2 5.5 5.3"/></svg>Team</div><div class="tab on"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>Me</div></div>
+</div><div class="note">설정 톱니바퀴 대신 Me 탭. 구매·코드·알림·계정이 한곳에. (앱에서는 Free code 대신 Restore purchases)</div></div>
+
+<!-- PARENT LINK -->
+<div class="col"><div class="cap">+ Cheer link (가족 화면)<small>링크로 열기 · 가입 없음 · 요약만</small></div>
+<div class="phone parent"><div class="scr">
+  <div class="top"><div class="brand">A<i>'</i>s Saturday<small>Cheer for Mia</small></div></div>
+  <div class="card hero"><img class="mascot" src="../../public/app/img/cheer.png" alt="">
+    <div class="muted">This week</div><div class="big" style="margin:6px 0">4 of 5 days</div><div class="muted">1 h 12 m · 38 new words</div></div>
+  <div class="card"><div class="week"><div class="d"><b>✓</b>Mon</div><div class="d"><b>✓</b>Tue</div><div class="d"><b>✓</b>Wed</div><div class="d"><b>✓</b>Thu</div><div><b></b>Fri</div><div class="s"><b>☀</b>Sat</div><div><b></b>Sun</div></div>
+    <div class="bar" style="margin-top:14px"><i style="width:40.6%"></i></div><div class="muted">264 of 650 words · on track for Mar 2</div></div>
+  <div class="card" style="text-align:center"><b style="font-size:17px">Send a cheer</b>
+    <div class="cheers" style="justify-content:center;gap:10px;margin-top:12px"><i style="width:52px;height:52px;font-size:28px">👏</i><i style="width:52px;height:52px;font-size:28px">🔥</i><i style="width:52px;height:52px;font-size:28px">💪</i><i style="width:52px;height:52px;font-size:28px">❤️</i><i style="width:52px;height:52px;font-size:28px">🌟</i></div>
+    <div class="muted" style="margin-top:12px">Mia sees it on her Today screen.</div></div>
+  <div class="muted" style="text-align:center">Weekly email summary · <u>On</u></div>
+</div></div><div class="note">학생이 보낸 링크로 열림. 이모지 한 번 누르면 끝. 결제는 여기서 부모가 할 수 있게 연결 가능.</div></div>
+
+</div></body></html>
