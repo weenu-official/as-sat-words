@@ -81,7 +81,10 @@ test("R8 landing is about the product (no family story); credits page has roles,
   assert.match(land, /id="features"/); assert.match(land, /href="\/credits\.html"/);
   const cr = read("public/credits.html");
   for (const s of ["September to December 2026", "2026년 9월~12월", "Pilot testing", "Feature design", "asat@weenu.com"]) assert.ok(cr.includes(s), s);
-  assert.ok(!/Aina|Evon/i.test(land + cr + read("docs/credits-record.md")), "no full names in public files or the repo");
+  // owner 2026-12-23: the students' first names are shown on the credits page; never a surname
+  assert.match(cr, /Aina and Evon wanted to study every day/); assert.match(cr, /Aina와 Evon이 엄마와 함께/);
+  assert.ok(!/Aina|Evon/.test(land), "the landing page stays about the product");
+  assert.ok(!/Evon Go|Aina Go|\b(Go|고)\s*(Aina|Evon)/.test(cr + read("docs/credits-record.md")), "no surname");
 });
 
 test("R9 terms and privacy: students 14+ may sign up, guardians pay, invites are badges only; 7 days' notice", () => {

@@ -1,11 +1,11 @@
-# A's SAT Words: student contribution record
+# A's Saturday (formerly A's SAT Words): student contribution record
 
-Kept for the students' portfolios (college applications). Initials only in this repository; the family keeps the
+Kept for the students' portfolios (college applications). First names only in this repository (owner 2026-12-23); the family keeps the
 full-name version. Public page: https://sat.weenu.com/credits.html. Verification: asat@weenu.com (Weenu Co., Ltd.).
 
 | | |
 |---|---|
-| Students | A. and E. (sisters, SAT students, Seoul) |
+| Students | Aina and Evon (sisters, Seoul), with their mother |
 | Period | September to December 2026 (4 months) |
 | Roles (as stated by the family) | Planning, feature design (ideas and features), development with their mother using AI, pilot testing |
 
