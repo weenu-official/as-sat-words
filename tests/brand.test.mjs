@@ -102,3 +102,16 @@ test("B8 brand and content policy is written down", () => {
   const p = read("docs/brand-and-content-policy.md");
   for (const k of ["A's Saturday", "Vocabulary Booster", "문제풀이", "College Board", "KIPRIS", "변호사"]) assert.ok(p.includes(k), k);
 });
+
+test("B6 design v11: one light mode, Jost + Geist, the paper-cut character comes from the brand kit", () => {
+  const a = read("public/app/index.html");
+  assert.doesNotMatch(a, /prefers-color-scheme:\s*dark|data-theme="dark"\]/, "no dark mode (owner 2026-12-29)");
+  assert.match(a, /family=Jost/); assert.match(a, /family=Geist/);
+  assert.doesNotMatch(a, /Montserrat|Source\+Serif/);
+  assert.doesNotMatch(a, /#1B2556/i, "the old navy is gone");
+  assert.match(a, /<script src="\/app\/papercut\.js"><\/script>/);
+  const kit = read("docs/brand/papercut-kit.js").replace(/\r/g, "");
+  assert.ok(read("public/app/papercut.js").includes(kit), "papercut.js carries the current brand kit");
+  const pinkish = (h) => { const [r, g, b] = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)); return r > 180 && b > g + 10 && r > b + 20; };
+  for (const c of kit.match(/#[0-9A-Fa-f]{6}\b/g) || []) assert.ok(!pinkish(c), "no pink in the kit: " + c);
+});
