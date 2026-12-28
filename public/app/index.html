@@ -586,6 +586,25 @@ body:not(.sess) main.wrap{min-height:100vh}.tgrid li.me .who b{font-weight:700}
 .pfoot{font:500 13px/20px var(--sans);color:#857D73;margin:18px 0 0}
 .pexit{font:500 13px var(--sans);color:var(--ink);text-decoration:underline;padding:0;min-height:0}
 .psum+.coach{margin-top:28px}
+/* v11 study screens */
+.sbar.v11{display:flex;align-items:center;gap:8px;margin-top:6px;font:600 14px var(--sans);color:#857D73}.sbar.v11 .iconbtn{width:32px;height:32px;margin-left:-6px}
+.sbar.v11 .sl{flex:1;text-transform:none}.sbar.v11 .sc{font-weight:600;color:#857D73}
+.sprog{height:5px;border-radius:3px;background:#E6DED0;margin:8px 0 26px}.sprog i{height:5px;border-radius:3px;background:var(--gold)}
+.card.learn .head{font-size:40px}.card.learn .shutter{min-height:190px;margin-top:22px}
+.card.learn .defs .def,.card.learn .def{font:500 23px/1.4 var(--sans)}
+.card.learn .hook{margin-top:18px;padding-top:14px;border-top:1.5px solid #EEE8DC;font:500 14.5px/1.5 var(--sans);color:var(--sub)}
+.exout{margin-top:14px;background:#FFFDF8;border-radius:12px;padding:14px 16px}.exout .ex{font:400 16.5px/1.6 var(--sans);color:var(--sub);margin:0;border:0;padding:0}
+.exout .exf{display:block;font:700 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#857D73;margin-bottom:4px}
+.exout .morebtn{margin-top:8px;font-size:13px}
+.sacts{position:fixed;left:0;right:0;bottom:0;max-width:640px;margin:0 auto;padding:18px 20px calc(16px + env(safe-area-inset-bottom,0px));background:linear-gradient(rgba(244,239,228,0),var(--bg) 26%);z-index:3}
+body.sess main.wrap:has(.sacts){padding-bottom:190px}
+.card.learn .hook,.card.learn .cardback .hook{font:500 14.5px/1.5 var(--sans)!important}
+.sacts .btn{min-height:56px;border-radius:12px;font:700 16px var(--sans)}.sacts .two{display:flex;gap:12px}.sacts .two .btn{flex:1}.sacts .two #got{flex:1.3}
+.sacts .cardhint{text-align:center;font:500 13px var(--sans);color:#857D73;margin:0 0 10px}
+.sacts #know{display:block;margin:10px auto 0;font:500 13px var(--sans);color:#857D73}
+.qhead{position:relative}.qchar{position:absolute;right:8px;bottom:-6px;width:86px;height:auto;z-index:2;pointer-events:none}
+.qc.hasch .qaside{margin-right:92px}.qc.hasch .qbody{position:relative;z-index:1}
+.qc.hasch .qhead{min-height:60px}
 a.srow{text-decoration:none;color:var(--ink)}
 details.typeit summary{font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;margin-bottom:6px}
 /* cheer picker */
@@ -1038,7 +1057,12 @@ const dowOf=n=>new Date(n*86400000).getUTCDay();
 const shortDate=n=>new Date(n*86400000).toLocaleDateString("en-US",{timeZone:"UTC",weekday:"short"})+" · "+new Date(n*86400000).toLocaleDateString("en-US",{timeZone:"UTC",month:"short",day:"numeric"});
 const tape=(s,cls)=>`<span class="tape${cls?" "+cls:""}">${s}</span>`;
 const stk=(name,w,alt)=>`<img class="stk" src="${PC.sticker(name)}" width="${w||22}" height="${w||22}" alt="${alt||""}">`;
-function qcard(tab,body,o={}){return `<section class="qc${o.cls?" "+o.cls:""}"${o.label?` aria-label="${o.label}"`:""}><div class="qhead"><span class="qtab">${tab}</span>${o.aside?`<span class="qaside">${o.aside}</span>`:""}</div><div class="qbody">${body}</div></section>`}
+const CHAR_ALT={studying:"reading",done:"celebrating",cheer:"cheering",standing:"standing by"};
+const charImg=p=>`<img class="qchar" src="${PC.pose(p)}" alt="The A's Saturday paper character, ${CHAR_ALT[p]||"standing"}">`;
+/* which pose stands on which card: one character per screen, never on study cards */
+function QCHAR(tab){if(S)return "";if(tab==="Today's plan")return (dueList().length+newList().length)===0?"done":"studying";if(/^Unit \d/.test(tab))return "studying";if(tab==="Progress")return PARENT&&tab==="Progress"&&tabIs("parent")?"cheer":"standing";if(tab==="This week")return "cheer";return ""}
+const tabIs=n=>typeof tab!=="undefined"&&tab===n;
+function qcard(tab,body,o={}){const ch=o.char===undefined?QCHAR(tab):o.char;return `<section class="qc${o.cls?" "+o.cls:""}${ch?" hasch":""}"${o.label?` aria-label="${o.label}"`:""}><div class="qhead"><span class="qtab">${tab}</span>${o.aside?`<span class="qaside">${o.aside}</span>`:""}${ch?charImg(ch):""}</div><div class="qbody">${body}</div></section>`}
 // Mon..Sun of this week: a check sticker on days studied, the sun on a free Saturday, today underlined
 function weekStickers(){const t=dayNum(),days=logDays(),mon=t-((dowOf(t)+6)%7);
   return `<div class="wkst" role="img" aria-label="This week: ${[0,1,2,3,4,5,6].filter(k=>days.has(mon+k)).length} days studied">${["M","T","W","T","F","S","S"].map((d,k)=>{const n=mon+k;
@@ -1180,34 +1204,31 @@ function renderSession(){
   const item=S.q[S.pos],o=DATA[item.i];
   const pct=Math.round(S.pos/S.q.length*100);
   const label=S.mode==="boss"?`Unit ${S.unit+1} ${S.testOut?"test out":"test"}`:"";
-  const top=`<div class="sbar"><button class="iconbtn" id="quit" aria-label="End session">${XI}</button><div class="progress" role="progressbar" aria-label="Session progress" aria-valuemin="0" aria-valuemax="${S.q.length}" aria-valuenow="${S.pos}"><i style="width:${pct}%"></i></div><span class="small muted sc">${label?label+" · ":""}${S.pos+1} / ${S.q.length}</span></div>`;
+  const uN=Math.floor(TRACKS.basic.idx.indexOf(item.i)/UNIT)+1,where=label||((uN>0?"Unit "+uN+" · ":"")+status(item.i));
+  const top=`<div class="sbar v11"><button class="iconbtn" id="quit" aria-label="End session">${XI}</button><span class="sl">${esc(where)}</span><span class="sc">${S.pos+1} / ${S.q.length}</span></div>
+    <div class="progress sprog" role="progressbar" aria-label="Session progress" aria-valuemin="0" aria-valuemax="${S.q.length}" aria-valuenow="${S.pos}"><i style="width:${pct}%"></i></div>`;
   if(item.t==="learn"){
     const s0=o.s[0],u=Math.floor(TRACKS.basic.idx.indexOf(item.i)/UNIT)+1;
-    app.innerHTML=top+`<div class="card learn"><div class="kind"><span>${esc(PN[s0.p]||s0.p)}</span><span>${meterHTML(item.i,u>0?"Unit "+u:"")}</span></div>
+    app.innerHTML=top+`<div class="card learn"><div class="kind"><span>${esc(PN[s0.p]||s0.p)}</span><span>${meterHTML(item.i,"")}</span></div>
       <div class="row" style="align-items:flex-start"><h2 class="head${headCls(o.w)}" style="margin:0">${esc(o.w)}</h2>${spkBtn(o.w)}</div>
-      <div id="face"></div></div>`;
-    const face=document.getElementById("face");
+      <div id="face"></div></div><div id="below"></div><div id="acts" class="sacts"></div>`;
+    const face=document.getElementById("face"),below=document.getElementById("below"),acts=document.getElementById("acts");
     const showFront=()=>{S.revealed=false;
-      face.innerHTML=`<button class="shutter" id="shutter" aria-label="Show meaning"><span><b>What does it mean?</b><small>Say it, then tap or slide to check</small></span><i class="grip" aria-hidden="true"></i></button>${hookHTML(o,true)}
-        <div class="actions stick col"><button class="btn wide" id="reveal">Show meaning</button><button class="linkbtn quiet" id="know">I already know this word</button></div>`;
+      face.innerHTML=`<button class="shutter" id="shutter" aria-label="Show meaning"><span><b>What does it mean?</b><small>Say it, then tap or slide to check</small></span><i class="grip" aria-hidden="true"></i></button>${hookHTML(o,true)}`;below.innerHTML="";
+      acts.innerHTML=`<button class="btn wide" id="reveal">Show meaning</button><button class="linkbtn quiet" id="know">I already know this word</button>`;
       const sh=document.getElementById("shutter");let x0=null;
       sh.onclick=reveal;document.getElementById("reveal").onclick=reveal;document.getElementById("know").onclick=()=>learnDone(true);
       sh.addEventListener("pointerdown",e=>{x0=e.clientX});
       sh.addEventListener("pointermove",e=>{if(x0==null)return;const dx=e.clientX-x0;sh.style.setProperty("--dx",Math.max(0,dx)+"px");if(dx>70){x0=null;reveal()}});
       sh.addEventListener("pointerup",()=>{x0=null;sh.style.setProperty("--dx","0px")});};
     function reveal(){if(S.revealed)return;S.revealed=true;
-      face.innerHTML=`<div class="cardback">${backHTML(o,item.i,0)}${exBlock(item.i)}
-        <details class="typeit"><summary>Type it to help it stick</summary>
-        <div class="tyrow"><input id="ty" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${esc(o.w)}"><span id="tyN" class="tyn" aria-live="polite"></span></div></details>
-        <p class="cardhint">Got it → a quick check soon · Not yet → again in a moment</p>
-        <div class="actions stick two"><button class="btn ghost" id="notyet">Not yet</button><button class="btn" id="got">Got it</button></div></div>`;
+      face.innerHTML=`<div class="cardback">${defsHTML(o)}${pillsHTML(o.s[0])}${hookHTML(o)}</div>`;
+      const x0=o.x.filter(x=>x.src==="own"&&(x.s==null||x.s===0))[0]||o.x[0];
+      below.innerHTML=x0?`<div class="exout cardback">${x0.f?`<span class="exf">${esc(x0.f)}</span>`:""}${exLine(item.i,Object.assign({},x0,{f:""}))}${exBlock(item.i)}</div>`:"";
+      acts.innerHTML=`<p class="cardhint">Got it → a quick check soon · Not yet → again today</p><div class="two"><button class="btn ghost" id="notyet">Not yet</button><button class="btn" id="got">Got it</button></div>`;
       document.getElementById("got").onclick=()=>learnDone(false);
       document.getElementById("notyet").onclick=()=>learnDone(false,true);
-      const ty=document.getElementById("ty"),tyN=document.getElementById("tyN");let typed=0;
-      ty.addEventListener("input",()=>{const v=ty.value.trim().toLowerCase(),w=o.w.toLowerCase();
-        ty.classList.toggle("bad",v.length>0&&!w.startsWith(v));
-        if(v===w){typed++;tyN.textContent="✓ Typed "+typed+"×";ty.classList.add("ok");setTimeout(()=>{if(ty.value.trim().toLowerCase()===w)ty.value="";ty.classList.remove("ok")},500)}});
-      ty.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();e.stopPropagation();if(!ty.value.trim())learnDone(false)}});}
+}
     S.reveal=reveal;showFront();
   }else{
     prepare(item);const s=o.s[item.sk]||o.s[0];
@@ -1788,7 +1809,7 @@ function renderFriends(){const n=INV.friends,e=new Set(earned()),g=GROUPS.find(x
     ${FTAB==="league"&&!groupPending()?leagueHTML():`
     ${pendingHTML()}
     ${g?`${GROUPS.length>1?`<div class="gchips">${GROUPS.map(x=>`<button data-g-sel="${x.id}" aria-pressed="${x.id===GSEL}">${esc(x.name)}</button>`).join("")}</div>`:""}
-      <section class="group qc"><div class="qhead"><span class="qtab">${esc(g.name)}</span></div><div class="qbody">
+      <section class="group qc hasch"><div class="qhead"><span class="qtab">${esc(g.name)}</span>${charImg("cheer")}</div><div class="qbody">
         ${boardHTML(g)}</div><div class="ginv"><span>${g.members} member${g.members===1?"":"s"} · code ${esc(g.code)}</span><button class="linkbtn" data-g-invite>Invite</button></div><span class="ilink" aria-live="polite"></span></section>
         ${cheerListHTML(g)}
       <details class="gmore"><summary>Group options</summary>
