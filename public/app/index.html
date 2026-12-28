@@ -605,6 +605,10 @@ body.sess main.wrap:has(.sacts){padding-bottom:190px}
 .qhead{position:relative}.qchar{position:absolute;right:8px;bottom:-6px;width:86px;height:auto;z-index:2;pointer-events:none}
 .qc.hasch .qaside{margin-right:92px}.qc.hasch .qbody{position:relative;z-index:1}
 .qc.hasch .qhead{min-height:60px}
+.typeit{margin-top:12px;background:#FFFDF8;border-radius:12px;padding:12px 16px}
+.tyhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.tyhead label{font:600 13px var(--sans);color:#857D73;margin:0}
+.tyhead .linkbtn{font:500 13px var(--sans);color:#857D73;text-decoration:underline;padding:0;min-height:0}
+.tyoffmsg{margin:12px 0 0;font:500 13px var(--sans);color:#857D73}.tyoffmsg .linkbtn{font:600 13px var(--sans);color:var(--ink);text-decoration:underline;padding:0;min-height:0}
 a.srow{text-decoration:none;color:var(--ink)}
 details.typeit summary{font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;margin-bottom:6px}
 /* cheer picker */
@@ -1062,6 +1066,19 @@ const charImg=p=>`<img class="qchar" src="${PC.pose(p)}" alt="The A's Saturday p
 /* which pose stands on which card: one character per screen, never on study cards */
 function QCHAR(tab){if(S)return "";if(tab==="Today's plan")return (dueList().length+newList().length)===0?"done":"studying";if(/^Unit \d/.test(tab))return "studying";if(tab==="Progress")return PARENT&&tab==="Progress"&&tabIs("parent")?"cheer":"standing";if(tab==="This week")return "cheer";return ""}
 const tabIs=n=>typeof tab!=="undefined"&&tab===n;
+const TYPE_KEY=LS+":typeit";   // new key, "off" = no typing box on word cards
+const typeOn=()=>{try{return localStorage.getItem(TYPE_KEY)!=="off"}catch(e){return true}};
+const setTypeOn=v=>{try{localStorage.setItem(TYPE_KEY,v?"on":"off")}catch(e){}};
+function typeitHTML(o){return typeOn()?`<div class="typeit" id="tyBox"><div class="tyhead"><label for="ty">Type it to help it stick</label><button class="linkbtn" id="tyOff">Turn off</button></div>
+  <div class="tyrow"><input id="ty" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${esc(o.w)}"><span id="tyN" class="tyn" aria-live="polite"></span></div></div>`:""}
+function wireTypeit(o,done){const ty=document.getElementById("ty");if(!ty)return;const tyN=document.getElementById("tyN");let typed=0;
+  ty.addEventListener("input",()=>{const v=ty.value.trim().toLowerCase(),w=o.w.toLowerCase();
+    ty.classList.toggle("bad",v.length>0&&!w.startsWith(v));
+    if(v===w){typed++;tyN.textContent="✓ Typed "+typed+"×";ty.classList.add("ok");setTimeout(()=>{if(ty.value.trim().toLowerCase()===w)ty.value="";ty.classList.remove("ok")},500)}});
+  ty.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();e.stopPropagation();if(!ty.value.trim())done()}});
+  document.getElementById("tyOff").onclick=()=>{setTypeOn(false);mt("track","typeit_off",{});
+    document.getElementById("tyBox").outerHTML=`<p class="tyoffmsg" id="tyMsg">Typing is off. <button class="linkbtn" id="tyUndo">Undo</button> · You can turn it on in Me › Account.</p>`;
+    document.getElementById("tyUndo").onclick=()=>{setTypeOn(true);document.getElementById("tyMsg").outerHTML=typeitHTML(o);wireTypeit(o,done)}}}
 function qcard(tab,body,o={}){const ch=o.char===undefined?QCHAR(tab):o.char;return `<section class="qc${o.cls?" "+o.cls:""}${ch?" hasch":""}"${o.label?` aria-label="${o.label}"`:""}><div class="qhead"><span class="qtab">${tab}</span>${o.aside?`<span class="qaside">${o.aside}</span>`:""}${ch?charImg(ch):""}</div><div class="qbody">${body}</div></section>`}
 // Mon..Sun of this week: a check sticker on days studied, the sun on a free Saturday, today underlined
 function weekStickers(){const t=dayNum(),days=logDays(),mon=t-((dowOf(t)+6)%7);
@@ -1224,10 +1241,11 @@ function renderSession(){
     function reveal(){if(S.revealed)return;S.revealed=true;
       face.innerHTML=`<div class="cardback">${defsHTML(o)}${pillsHTML(o.s[0])}${hookHTML(o)}</div>`;
       const x0=o.x.filter(x=>x.src==="own"&&(x.s==null||x.s===0))[0]||o.x[0];
-      below.innerHTML=x0?`<div class="exout cardback">${x0.f?`<span class="exf">${esc(x0.f)}</span>`:""}${exLine(item.i,Object.assign({},x0,{f:""}))}${exBlock(item.i)}</div>`:"";
+      below.innerHTML=(x0?`<div class="exout cardback">${x0.f?`<span class="exf">${esc(x0.f)}</span>`:""}${exLine(item.i,Object.assign({},x0,{f:""}))}${exBlock(item.i)}</div>`:"")+typeitHTML(o);
       acts.innerHTML=`<p class="cardhint">Got it → a quick check soon · Not yet → again today</p><div class="two"><button class="btn ghost" id="notyet">Not yet</button><button class="btn" id="got">Got it</button></div>`;
       document.getElementById("got").onclick=()=>learnDone(false);
       document.getElementById("notyet").onclick=()=>learnDone(false,true);
+      wireTypeit(o,()=>learnDone(false));
 }
     S.reveal=reveal;showFront();
   }else{
@@ -1950,6 +1968,8 @@ function renderSettings(){
       ${planHTML()}</details>
     <p class="sect">Reminders</p>
     ${habitHTML()}
+    <p class="sect">Study</p>
+    <label class="opt"><input type="checkbox" id="tyOpt" ${typeOn()?"checked":""} style="width:20px;height:20px;margin:0"> <span><b>Type each new word once</b><br><span class="small muted">Good when you study on the go. Writing on paper at a desk? Turn it off.</span></span></label>
     <h2>Time zone</h2>
     <p class="small muted" style="margin:0">"Today" and study days follow this time zone.</p>
     <select id="tzSel" class="search" style="margin-top:8px" aria-label="Time zone">${tzOptions(tz())}</select>
@@ -1963,6 +1983,7 @@ function renderSettings(){
       <button class="btn danger" id="delGo" disabled>Delete my account</button><p class="small" id="delMsg" aria-live="polite"></p></details>`}`;
   app.querySelectorAll("[data-min]").forEach(b=>b.onclick=async()=>{await saveSettings({minutes:+b.dataset.min,target:""});render()});
   wireGoal();wireAccount();
+  const to=document.getElementById("tyOpt");if(to)to.onchange=()=>setTypeOn(to.checked);
   const ig=document.getElementById("inviteGo");if(ig)ig.onclick=()=>shareInvite(ig);
   if(!DEMO)loadInvites().then(()=>{const c=app.querySelector(".invite .icount"),n=INV.friends;if(n&&!c){const s=document.createElement("span");s.className="icount";s.textContent=n+" friend"+(n===1?"":"s")+" joined";ig&&ig.after(s)}});
 }

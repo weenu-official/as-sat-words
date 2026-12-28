@@ -665,3 +665,23 @@ test("parent cheers: the parent view sends one of three stickers, signed once; t
   await expect(page.locator(".cheersT .mych").first()).toHaveAttribute("title", "Proud of you");
   await expect(page.locator(".cheersT .mych time").first()).toHaveText(/\d{1,2}:\d{2} [AP]M/);
 });
+
+test("typing practice: on by default under the word card, off with one tap, back on from Me › Account", async ({ page }) => {
+  await signIn(page, "typer@example.com");
+  await page.click("#go"); await page.click("#reveal");
+  await expect(page.locator("#ty")).toBeVisible();
+  await page.fill("#ty", (await page.locator("#ty").getAttribute("placeholder")));
+  await expect(page.locator("#tyN")).toContainText("Typed 1");
+  await page.click("#tyOff");
+  await expect(page.locator("#ty")).toHaveCount(0);
+  await expect(page.locator("#tyMsg")).toContainText("Typing is off");
+  await page.click("#got");
+  await page.click("#reveal");                                         // the next new word: no typing box
+  await expect(page.locator("#got")).toBeVisible();
+  await expect(page.locator("#ty")).toHaveCount(0);
+  await page.click("#quit");
+  await openSettings(page);
+  await expect(page.locator("#tyOpt")).not.toBeChecked();
+  await page.check("#tyOpt");
+  expect(await page.evaluate(() => localStorage.getItem(LS + ":typeit"))).toBe("on");
+});
