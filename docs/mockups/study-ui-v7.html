@@ -1,0 +1,166 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>A's Saturday · study UI v7</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700;800&family=Geist:wght@300;400;500;600;700&family=Caveat:wght@500;600&display=swap"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F5EFE1;--ink:#24211F;--sun:#F2C230;--kraft:#D8C29C;--coral:#E7A397;--blue:#A9C0D2;--card:#FFFDF8}
+body{width:1600px;padding:44px;background:#E6E0D5;font-family:Geist,Pretendard,sans-serif;color:var(--ink)}
+h1{font-weight:400;font-size:38px;letter-spacing:-.03em}
+.lede{font:400 14px/1.7 Pretendard,sans-serif;color:#504b46;margin:8px 0 26px;max-width:1240px}
+.sheet{background-color:var(--paper);background-image:linear-gradient(90deg,transparent 58px,#E7B4A8 58px,#E7B4A8 59px,transparent 59px),repeating-linear-gradient(180deg,transparent 0,transparent 27px,#D6DEE4 27px,#D6DEE4 28px);padding:28px 30px 28px 84px;margin-bottom:22px}
+.sheet h2{font-size:20px;font-weight:600;line-height:28px}.sheet h2 em{font-style:normal;color:#8C857C;font-weight:400;margin-right:8px}
+.sheet>p{font:400 13px/28px Pretendard,sans-serif;color:#504b46}
+.flex{display:flex;gap:26px;align-items:flex-end;flex-wrap:wrap;margin-top:10px}
+figure{display:flex;flex-direction:column;align-items:center}
+figcaption{font-family:Caveat,cursive;font-size:21px;color:#6E6862;line-height:28px}
+figure small{font:400 11.5px Pretendard;color:#8C857C}
+.lock{display:flex;align-items:flex-end;gap:0}.lock .wm{margin-left:-4px;line-height:1;padding-bottom:6px}
+.wm{font:500 44px Geist;letter-spacing:-.04em}
+.box{background:var(--card);padding:26px 30px;box-shadow:0 1px 0 #d8cfbf}
+.dark{background:#24211F;color:#F5EFE1}
+.phone{width:330px;height:690px;position:relative;overflow:hidden;box-shadow:0 10px 26px rgba(60,45,25,.16);background-color:var(--paper);background-image:linear-gradient(90deg,transparent 35px,#E7B4A8 35px,#E7B4A8 36px,transparent 36px),repeating-linear-gradient(180deg,transparent 0,transparent 25px,#D6DEE4 25px,#D6DEE4 26px)}
+.ph{position:absolute;left:48px;right:18px}
+.disp{font-weight:300;font-size:30px;letter-spacing:-.04em;line-height:39px}
+.hand{font-family:Caveat,cursive;font-size:19px;color:#6E6862;line-height:26px}
+.btn{background:var(--ink);color:#FBF7EE;font-weight:600;font-size:15px;height:46px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-radius:3px}
+.lab{font-size:10.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#8C857C;line-height:26px}
+.r{display:flex;justify-content:space-between;align-items:center;height:26px;font-size:13px}.r .k{color:#8C857C;font-size:12px}
+.tab{position:absolute;left:0;right:0;bottom:0;height:56px;background:#EFE8D8;border-top:1px solid #D9CFBF;display:grid;grid-template-columns:repeat(4,1fr);align-items:center;text-align:center;font-size:13px;color:#A29A8E}
+.tab b{color:var(--ink);background:linear-gradient(transparent 55%,#F8E08E 55%);padding:0 5px}
+.note{font:400 13px/1.75 Pretendard,sans-serif;color:#504b46;max-width:1240px}
+
+body{width:2000px}figcaption{font:500 12px Geist,Pretendard,sans-serif !important;color:#6E6862 !important;margin-top:4px}.hand{font:400 12px/1.6 Geist,Pretendard,sans-serif !important;color:#8C857C !important}
+</style></head><body><svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="torn" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".08" numOctaves="4" seed="11"/><feDisplacementMap in="SourceGraphic" scale="4.5"/><feDropShadow dx="1.2" dy="2.2" stdDeviation="1.8" flood-color="#5a4630" flood-opacity=".26"/></filter>
+ <filter id="tornS" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".12" numOctaves="3" seed="5"/><feDisplacementMap in="SourceGraphic" scale="2.6"/><feDropShadow dx=".8" dy="1.4" stdDeviation="1.1" flood-color="#5a4630" flood-opacity=".26"/></filter>
+ <filter id="fib"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .4  0 0 0 0 .32  0 0 0 0 .2  0 0 0 .14 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+ <path id="body" d="M100 30c10 0 15 9 20 22l33 108c5 18-3 28-19 29H66c-16-1-24-11-19-29l33-108c5-13 10-22 20-22z"/>
+ <path id="geoA" fill-rule="evenodd" d="M100 40L148 196H122L113 165H87L78 196H52ZM100 92L109 142H91Z"/>
+</defs></svg>
+<script>// A's Saturday paper-cut character and stickers, minimal edition (2026-12-28).
+// Cool, not cute: dash eyes, no smiles or blush, fewer arms, no pink. Needs the SVG defs:
+// filters #torn and #tornS, and path #body (see docs/mockups/brand-kit-v2.html).
+const I = '#24211F', Y = '#F2C230', C = '#FFFDF8', K = '#D8C29C', B = '#A9C0D2';
+const torn = (inner, s = 'torn') => `<g filter="url(#${s})">${inner}</g>`;
+const tape = (x, y, w, a) => `<rect x="${x}" y="${y}" width="${w}" height="15" fill="#E4DCCB" opacity=".85" transform="rotate(${a} ${x + w / 2} ${y + 7})"/>`;
+// arm strip from shoulder (x,y) toward angle a (deg, 0 = right, 90 = down)
+const arm = (x, y, a, l = 40, f = C) => `<rect x="0" y="-6.5" width="${l}" height="13" rx="6.5" fill="${f}" transform="translate(${x} ${y}) rotate(${a})"/>`;
+const ink = (d, w = 2.8) => `<g fill="none" stroke="${I}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${d}</g>`;
+const FACE = {
+  still: ink('<path d="M90 98v11M110 98v11"/>'),                       // default: two dashes
+  focus: ink('<path d="M93 103v9M113 103v9"/>'),                       // looking down at the card
+  side: ink('<path d="M95 99v10M115 99v10"/>'),                        // looking aside
+  flat: ink('<path d="M85 104h10M105 104h10"/>'),                      // deadpan / eyes closed
+  smirk: ink('<path d="M90 98v11M110 98v11M100 120h7"/>'),             // done: tiny one-sided line
+  shades: `<g fill="${I}"><rect x="78" y="96" width="20" height="12" rx="3"/><rect x="102" y="96" width="20" height="12" rx="3"/></g>${ink('<path d="M98 100h4"/>', 2.2)}`,
+};
+const char = (o) => `<svg width="${o.w || 170}" height="${(o.w || 170) * 1.15}" viewBox="0 0 200 230" overflow="visible">
+ ${o.back || ''}${torn((o.arms || '') + `<use href="#body" fill="${C}"/>` + (o.props || ''))}
+ ${tape(72, 22, 50, -6)}${FACE[o.f]}${o.over || ''}</svg>`;
+const DOWN = arm(60, 146, 105, 34) + arm(140, 146, 75, 34);
+const POSES = [
+  ['standing', '시작 화면, 빈 화면', { f: 'still', arms: DOWN }],
+  ['studying', '학습 카드 불러오는 중', { f: 'focus', arms: arm(62, 146, 40, 34) + arm(138, 146, 140, 34), props: `<rect x="64" y="150" width="76" height="50" fill="${K}" transform="rotate(-5 100 175)"/><rect x="74" y="168" width="44" height="4" fill="${I}" transform="rotate(-5 100 175)"/><rect x="74" y="180" width="30" height="4" fill="${I}" opacity=".5" transform="rotate(-5 100 175)"/>` }],
+  ['hmm', '검색 결과 없음', { f: 'side', arms: DOWN, back: torn(`<text x="150" y="74" font-family="Jost" font-weight="800" font-size="60" fill="${Y}">?</text>`, 'tornS') }],
+  ['done', '오늘 끝', { f: 'smirk', arms: arm(60, 146, 105, 34) + arm(138, 126, -82, 50), props: `<rect x="128" y="60" width="22" height="22" rx="6" fill="${C}"/>`, back: torn(`<path d="M150 22l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z" fill="${Y}"/>`, 'tornS') }],
+  ['Saturday', '토요일 · 할 일 없음', { f: 'shades', arms: DOWN, back: torn(`<circle cx="156" cy="46" r="28" fill="${Y}"/>`, 'tornS') }],
+  ['cheer', '응원 받았을 때', { f: 'still', arms: arm(60, 146, 105, 34) + arm(140, 128, -60, 46), props: `<circle cx="164" cy="88" r="12" fill="${Y}"/>`, over: ink('<path d="M176 70l6-6M182 84h8"/>', 2.4) }],
+  ['not yet', '"Not yet" 누른 뒤', { f: 'flat', arms: arm(56, 140, 160, 36) + arm(144, 140, 20, 36) }],
+  ['reminder', '밤 8시 알림', { f: 'flat', arms: DOWN, back: torn(`<path d="M168 30a22 22 0 1 0 14 38a18 18 0 1 1-14-38z" fill="${K}"/>`, 'tornS') }],
+];
+// stickers, 100x100. Pink removed: the heart is kraft and only used for cheers from parents.
+const ST = [
+  ['done', `<rect x="16" y="16" width="68" height="68" fill="${C}"/>`, ink('<path d="M30 52l13 13 28-30"/>', 6)],
+  ['streak', `<path d="M50 8c4 14 22 22 22 44a22 22 0 0 1-44 0c0-12 8-16 10-26 4 6 6 10 6 14 4-8 6-18 6-32z" fill="${Y}"/><path d="M50 50c3 6 10 10 10 18a10 10 0 0 1-20 0c0-6 6-10 10-18z" fill="${I}"/>`, ''],
+  ['bolt', `<path d="M58 6L22 56h24l-8 38 40-54H54z" fill="${Y}"/>`, ''],
+  ['star', `<path d="M50 8l11 26 28 2-21 18 7 28-25-15-25 15 7-28-21-18 28-2z" fill="${Y}"/>`, ''],
+  ['league', `<path d="M28 18h44v18c0 14-10 24-22 24S28 50 28 36z" fill="${Y}"/><rect x="44" y="58" width="12" height="14" fill="${K}"/><rect x="32" y="72" width="36" height="10" fill="${I}"/>`, ''],
+  ['sun', `<circle cx="50" cy="50" r="22" fill="${Y}"/>${[0, 45, 90, 135, 180, 225, 270, 315].map(a => `<rect x="78" y="46" width="14" height="8" rx="2" fill="${K}" transform="rotate(${a} 50 50)"/>`).join('')}`, ''],
+  ['high five', `<path d="M30 58c0-10 4-14 8-14V22c0-5 8-5 8 0v18-24c0-5 8-5 8 0v24-20c0-5 8-5 8 0v22-14c0-5 8-5 8 0v30c0 16-10 26-24 26S30 74 30 58z" fill="${Y}"/>`, ''],
+  ['from parents', `<path d="M50 84C20 64 12 48 14 36c2-14 20-20 36-4 16-16 34-10 36 4 2 12-6 28-36 48z" fill="${K}"/>`, ''],
+  ['words', `<rect x="18" y="22" width="64" height="58" fill="${I}"/><rect x="24" y="28" width="52" height="46" fill="${C}"/>`, `<text x="30" y="58" font-family="Jost" font-weight="800" font-size="22" fill="${I}">Aa</text><path d="M30 66h36" stroke="${B}" stroke-width="2"/>`],
+  ['Free Sat.', `<circle cx="50" cy="50" r="38" fill="${C}"/>`, `<circle cx="50" cy="50" r="33" fill="none" stroke="${I}" stroke-width="2"/><text x="50" y="47" text-anchor="middle" font-family="Jost" font-weight="700" font-size="13" fill="${I}">FREE</text><text x="50" y="62" text-anchor="middle" font-family="Jost" font-weight="700" font-size="11" fill="${I}">SATURDAY</text><circle cx="72" cy="30" r="5" fill="${Y}"/>`],
+];
+const sticker = (s, w = 86, f = 'torn') => `<svg width="${w}" height="${w}" viewBox="0 0 100 100" overflow="visible">${torn(s[1], f)}${s[2]}</svg>`;
+
+// Study UI v7: five readability-first concepts. White cards, heavy word, highlighted key synonyms.
+const INK = '#1E1B19', SUB = '#45403B', MUTE = '#7A7269', KO = '#2C5E91';
+const LABEL = (t, o = {}) => `<span style="display:inline-flex;align-items:center;background:${o.bg||INK};color:${o.fg||'#F5EFE1'};padding:${o.pad||'5px 10px'};border-radius:2px;transform:rotate(${o.rot??-2}deg);box-shadow:0 1px 2px rgba(0,0,0,.25);font:600 ${o.size||11}px/1 Jost;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap">${t}</span>`;
+const PAPER = 'background:#F3EDE0;background-image:none';
+const ph = (inner, cap, sub) => `<figure style="align-items:flex-start;width:330px"><div class="phone" style="${PAPER}">${inner}</div><div style="margin-top:14px;font:600 17px Pretendard,Geist;color:${INK}">${cap}</div><div style="margin-top:6px;font:400 13px/21px Pretendard;color:#4A4540">${sub}</div></figure>`;
+const BOX = (x, y, inner, st = '') => `<div style="position:absolute;left:${x}px;right:${x}px;top:${y}px;${st}">${inner}</div>`;
+const W = (w, s) => `<span style="font:700 ${s}px/1.08 Jost;letter-spacing:-.015em;color:${INK}">${w}</span>`;
+const SPK = (s = 22) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" style="flex:none"><path d="M3 9v6h4l5 4V5L7 9z" fill="${INK}"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" fill="none" stroke="${INK}" stroke-width="2.2" stroke-linecap="round"/></svg>`;
+const PILL = (t) => `<span style="font:700 17px/1 Geist;color:${INK};background:#FFEC9E;padding:4px 6px;border-radius:5px;white-space:nowrap">${t}</span>`;
+const SYN = (arr, n = 2) => arr.map((s, i) => i < n ? PILL(s) : `<span style="font:500 17px Geist;color:${SUB}">${s}</span>`).join(`<span style="color:${MUTE}">, </span>`);
+const CARD = (inner, st = '') => `<div style="background:#fff;border-radius:14px;box-shadow:0 2px 0 rgba(0,0,0,.04),0 8px 22px rgba(60,45,25,.09);padding:20px;${st}">${inner}</div>`;
+const HEAD = (l, r = '') => BOX(20, 18, `<div style="display:flex;justify-content:space-between;align-items:center;height:32px"><span style="font:600 17px Geist;color:${INK}">${l}</span><span style="display:flex;gap:8px;align-items:center">${r}</span></div>`);
+const ICONBTN = (t, on) => `<span style="height:30px;min-width:34px;padding:0 9px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font:700 12px Geist;${on?`background:${INK};color:#fff`:`background:#fff;color:${INK};box-shadow:inset 0 0 0 1.5px #D8CFBF`}">${t}</span>`;
+const PROG = (p) => `<div style="position:absolute;left:20px;right:20px;top:56px;height:6px;border-radius:3px;background:#E3DACA"><div style="width:${p}%;height:6px;border-radius:3px;background:#F2C230"></div></div>`;
+const DEF = (t, s = 18) => `<div style="font:500 ${s}px/1.45 Geist;color:${INK};letter-spacing:-.005em">${t}</div>`;
+const HL = (t) => `<b style="font-weight:700;background:linear-gradient(transparent 55%,#FFE07A 55%)">${t}</b>`;
+
+// 1. Flash card: one word, full attention, swipe
+const flash = () => ph(`${HEAD('Unit 8', `<span style="font:600 14px Geist;color:${MUTE}">3 / 10</span>`)}${PROG(30)}
+ ${BOX(20, 84, CARD(`
+  ${W('undermine', 44)}<div style="display:flex;align-items:center;gap:10px;margin-top:10px">${SPK(24)}<span style="font:italic 500 16px Geist;color:${MUTE}">verb</span></div>
+  <div style="height:1.5px;background:#EEE7DA;margin:22px 0 20px"></div>
+  ${DEF('to weaken something gradually or secretly', 23)}
+  <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:6px 2px;align-items:center">${SYN(['weaken','erode','subvert'])}</div>
+  <div style="margin-top:22px;padding:14px 16px;background:#F7F3EA;border-radius:10px;font:400 16px/1.55 Geist;color:${INK}">Rising groundwater slowly ${HL('undermines')} the foundation of coastal buildings.</div>`, 'padding:24px 22px;height:470px'))}
+ ${BOX(20, 586, `<div style="display:flex;justify-content:space-between;align-items:center;font:700 16px Geist"><span style="height:56px;width:132px;border-radius:12px;background:#fff;box-shadow:inset 0 0 0 2px ${INK};display:flex;align-items:center;justify-content:center;gap:6px;color:${INK}">← Not yet</span><span style="height:56px;width:132px;border-radius:12px;background:${INK};color:#fff;display:flex;align-items:center;justify-content:center;gap:6px">Got it →</span></div>`)}`,
+ '① 플래시 카드', '한 화면에 단어 하나. 단어만 보이다가 탭하면 뜻이 펼쳐집니다. 왼쪽으로 밀면 "다시", 오른쪽은 "외웠음". 처음 외울 때 가장 집중이 잘 되는 방식.');
+
+// 2. Word list: scan a whole unit, Korean opt-in shown ON here
+const LIST = [['prevalent','adj','widespread; common in a particular place or time',['widespread','common','pervasive'],'널리 퍼진, 흔한',1],
+ ['accelerate','verb','to speed up',['quicken','hasten','hurry'],'가속하다, 앞당기다',0],
+ ['coherent','adj','logical and consistent; clearly connected',['consistent','logical','unified'],'일관성 있는, 논리 정연한',0]];
+const list = () => ph(`${HEAD('Unit 8', ICONBTN('Aa')+ICONBTN('KO',1)+ICONBTN('◐'))}${PROG(20)}
+ ${BOX(20, 80, LIST.map(([w,p,d,s,k,done])=>CARD(`
+  <div style="display:flex;justify-content:space-between;align-items:center"><div style="display:flex;align-items:center;gap:10px">${W(w, 30)}${SPK(20)}</div><span style="width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;${done?`background:#F2C230;color:${INK}`:'background:#EEE8DC;color:#fff'};font:800 15px Geist">✓</span></div>
+  <div style="font:500 16px/1.45 Geist;color:${INK};margin-top:10px">${d}</div>
+  <div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:6px 2px;align-items:center">${SYN(s)}</div>
+  <div style="font:600 15px Pretendard;color:${KO};margin-top:10px">${k}</div>`, 'padding:16px 18px;margin-bottom:12px')).join(''))}`,
+ '② 단어장 목록', '한 단원 10개를 위아래로 훑어봅니다. 단어 30px 굵게, 핵심 동의어 2개는 노란 칸. 오른쪽 위에서 한국어 뜻(KO)·글자 크기(Aa)·뜻 가리기(◐)를 켜고 끕니다. 외운 단어는 노란 체크.');
+
+// 3. Cover & recall: meanings hidden under yellow masking tape
+const COV = [['undermine','to weaken something gradually or secretly',['weaken','erode'],0],
+ ['essence','the most important and basic quality of something',['core','heart'],1],
+ ['resentment','bitter anger about being treated unfairly',['bitterness','indignation'],1],
+ ['illustrate','to explain or show clearly by using examples',['demonstrate','exemplify'],1]];
+const TAPE = (r) => `<div style="height:50px;margin-top:10px;background:repeating-linear-gradient(90deg,#F6D35A 0 6px,#F2C230 6px 12px);opacity:.96;transform:rotate(${r}deg);display:flex;align-items:center;justify-content:center;font:700 13px Geist;letter-spacing:.06em;color:#6A5410;box-shadow:0 1px 2px rgba(0,0,0,.12);clip-path:polygon(1% 0,99% 4%,100% 100%,0 96%)">TAP TO PEEL</div>`;
+const cover = () => ph(`${HEAD('Recall · Unit 8', `<span style="font:600 14px Geist;color:${MUTE}">1 of 4 peeled</span>`)}
+ ${BOX(20, 64, `<div style="font:500 14px Geist;color:${SUB}">Say the meaning out loud, then peel.</div>`)}
+ ${BOX(20, 96, COV.map(([w,d,s,hid],i)=>CARD(`
+  <div style="display:flex;align-items:center;gap:10px">${W(w, 28)}${SPK(19)}</div>
+  ${hid?TAPE([-1,.8,-.6][i%3]):`<div style="font:500 16px/1.45 Geist;color:${INK};margin-top:8px">${d}</div><div style="margin-top:8px;display:flex;gap:2px;align-items:center">${SYN(s)}</div><div style="display:flex;gap:8px;margin-top:12px"><span style="flex:1;height:38px;border-radius:9px;box-shadow:inset 0 0 0 1.5px ${INK};display:flex;align-items:center;justify-content:center;font:700 14px Geist">Missed it</span><span style="flex:1;height:38px;border-radius:9px;background:${INK};color:#fff;display:flex;align-items:center;justify-content:center;font:700 14px Geist">I knew it</span></div>`}`, 'padding:14px 18px;margin-bottom:10px')).join(''))}`,
+ '③ 가리고 떠올리기', '뜻이 노란 마스킹테이프로 가려져 있고, 소리 내어 말한 뒤 탭해서 떼어 봅니다. 맞혔는지 스스로 체크. 노트 꾸미기 감성을 그대로 살린, 가장 "외워지는" 방식(능동 회상).');
+
+// 4. Senses + listen mode: every meaning, synonyms with audio; hands-free autoplay bar
+const SEN = [['to be opposite to or inconsistent with something',['negate','counter','conflict']],['to say that what someone said is wrong',['deny','refute','dispute']]];
+const senses = () => ph(`${HEAD('← Unit 8', ICONBTN('Auto ▶')+ICONBTN('KO'))}
+ ${BOX(20, 66, CARD(`
+  <div style="display:flex;justify-content:space-between;align-items:center"><div>${W('contradict', 38)}<div style="display:flex;align-items:center;gap:8px;margin-top:8px">${SPK(20)}<span style="font:italic 500 16px Geist;color:${MUTE}">verb</span></div></div></div>
+  <div style="height:1.5px;background:#EEE7DA;margin:18px -20px 16px"></div>
+  ${SEN.map(([d,s],i)=>`<div style="display:grid;grid-template-columns:20px 1fr 20px;gap:6px;margin-bottom:${i?0:18}px;padding-left:2px;border-left:3px solid #EEE7DA;padding-left:10px">
+   <span style="font:700 18px Geist;color:${INK}">${i+1}.</span>
+   <div><div style="font:600 17px/1.45 Geist;color:${INK}">${d}</div><div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px 2px;align-items:center">${SYN(s, i?2:1)}</div></div>${SPK(20)}</div>`).join('')}
+  <div style="margin-top:18px;font:700 11px Geist;letter-spacing:.1em;color:${MUTE}">EXAMPLE</div>
+  <div style="font:400 16px/1.55 Geist;color:${INK};margin-top:6px">New fossil evidence seemed to ${HL('contradict')} the accepted timeline.</div>`, 'padding:20px'))}
+ <div style="position:absolute;left:0;right:0;bottom:0;height:112px;background:${INK};border-radius:20px 20px 0 0;color:#fff">
+  <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 22px 0;font:600 14px Geist"><span>← Prev</span><span style="color:#B9B1A5">2 / 10</span><span>Next →</span></div>
+  <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 22px 0;font:600 13px Geist;color:#D9D2C6"><span>Gap <b style="background:#3A3532;padding:5px 9px;border-radius:7px;color:#fff">2 s</b></span><span style="width:52px;height:52px;border-radius:50%;background:#F2C230;color:${INK};display:flex;align-items:center;justify-content:center;font:800 18px Geist">❚❚</span><span>Speed <b style="background:#3A3532;padding:5px 9px;border-radius:7px;color:#fff">1.0×</b></span></div></div>`,
+ '④ 뜻 전체 + 듣기 모드', '뜻이 여러 개인 단어를 번호로 나누고, 뜻마다 동의어와 발음 버튼. 아래 듣기 막대를 켜면 단어→뜻→동의어를 읽어 주며 자동으로 넘깁니다(이동 중 복습).');
+
+// 5. Speed match: big word, three big meaning buttons, combo
+const sprint = () => ph(`${HEAD('Sprint', LABEL('5 in a row',{rot:2}))}
+ <div style="position:absolute;left:20px;right:20px;top:56px;height:8px;border-radius:4px;background:#E3DACA"><div style="width:62%;height:8px;border-radius:4px;background:${INK}"></div></div>
+ ${BOX(20, 74, `<div style="display:flex;justify-content:space-between;font:600 13px Geist;color:${MUTE}"><span>6 s left</span><span>7 / 20</span></div>`)}
+ ${BOX(20, 124, `<div style="text-align:center">${W('prevalent', 48)}<div style="display:flex;justify-content:center;align-items:center;gap:8px;margin-top:12px">${SPK(22)}<span style="font:italic 500 16px Geist;color:${MUTE}">adj</span></div></div>`)}
+ ${BOX(20, 268, [['to speed up',0],['widespread; common in a particular place or time',1],['bitter anger about being treated unfairly',0]].map(([t,ok])=>`<div style="min-height:72px;margin-bottom:12px;border-radius:14px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;font:600 17px/1.4 Geist;color:${INK};${ok?`background:#fff;box-shadow:inset 0 0 0 3px ${INK},0 8px 22px rgba(60,45,25,.12)`:'background:#fff;box-shadow:0 2px 8px rgba(60,45,25,.07);opacity:.55'}"><span>${t}</span>${ok?'<span style="width:30px;height:30px;border-radius:50%;background:#F2C230;display:flex;align-items:center;justify-content:center;font:800 16px Geist;flex:none">✓</span>':''}</div>`).join(''))}
+ ${BOX(20, 560, `<div style="text-align:center;font:500 15px Geist;color:${SUB}">${PILL('widespread')} <span style="color:${MUTE}">,</span> ${PILL('pervasive')} <span style="color:${MUTE}">, common</span></div>`)}
+ ${BOX(20, 610, `<div style="height:56px;border-radius:12px;background:${INK};color:#fff;display:flex;align-items:center;justify-content:center;font:700 16px Geist">Next →</div>`)}`,
+ '⑤ 스피드 매칭', '외운 단어로 10초 안에 뜻 고르기. 단어 48px, 보기는 손가락 크기의 큰 카드. 연속 정답 콤보로 지루하지 않게. 복습과 토요일 "5분 게임"에 씁니다.');
+
+document.write(`<h1>A's Saturday — study UI v7 · 가독성 5종</h1>
+<p class="lede">참고하신 앱에서 가져온 원칙만 적용했습니다(모양은 우리 브랜드). <b>① 흰 카드 위 진한 글자</b>(배경과 대비 최대), <b>② 아주 굵은 단어</b>(Jost Bold 28–48px), <b>③ 뜻은 18–23px 중간 굵기</b>, <b>④ 핵심 동의어 1–2개만 노란 칸</b>, <b>⑤ 발음 버튼은 단어 바로 옆</b>, ⑥ 한국어 뜻은 켜면 파란 글씨로 따로 한 줄. 다섯 시안은 같은 규칙을 쓰고, 공부 방식(UX)만 다릅니다. 하나만 고르셔도 되고, 섞어서 "처음 외우기 ①/② → 확인 ③ → 복습 ⑤ · 이동 중 ④"처럼 써도 됩니다.</p>
+<div class="sheet" style="background-image:none;padding-left:40px"><div class="flex" style="align-items:flex-start;flex-wrap:nowrap;gap:26px">${flash()}${list()}${cover()}${senses()}${sprint()}</div></div>
+<p class="note">한국어 뜻(②)은 시안용 예시 번역입니다. 지금 콘텐츠에는 한국어 뜻이 없어 따로 써야 합니다. 단어·뜻·동의어·예문은 앱의 실제 콘텐츠이고, ④의 contradict 예문만 시안용으로 새로 쓴 문장입니다.</p>`);
+</script></body></html>
