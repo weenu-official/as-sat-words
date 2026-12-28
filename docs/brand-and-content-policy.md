@@ -70,4 +70,5 @@
 ## Decoration (notebook styling)
 - **Label-maker tape** (former logo option 04) is a decoration, not a logo: ink tape with cream uppercase letters (cream tape for locked or past items). At most one per screen, only on screen titles, unit, week and stamp positions. Never on study cards.
 - **Paper-cut character** (8 poses) and **paper stickers** (10, replacing emoji) appear only at the start and end of the day, on Saturday and for cheers. Never on study screens. At most about three decorations per screen.
-- Reference: `docs/mockups/brand-kit-v1.html`.
+- **Minimal only (decided 2026-12-28).** One style for everyone (no Full/Minimal switch): no handwriting fonts in the UI, the character has dash eyes and no smile, blush or waving, and there is no pink (the heart sticker is kraft and is used only for cheers from parents). Stickers lean on check, flame, bolt, star and trophy. The character appears only on the Done and Saturday screens and on empty states; there is none on Today, Words or Team.
+- Character and sticker source: `docs/brand/papercut-kit.js`. Reference: `docs/mockups/brand-kit-v2.html` (v1 is superseded).
