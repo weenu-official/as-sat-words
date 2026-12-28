@@ -67,7 +67,7 @@ test("B4 slogan and story appear in English and Korean", () => {
   assert.match(l, /Learn with friends\. Cheer from parents\. Free Saturday\./);
   assert.match(l, /친구와 함께 배우고, 부모님이 응원하고, 토요일은 자유\./);
   assert.match(l, /Study on weekdays, enjoy a free Saturday\./);
-  assert.match(l, /주중에 단어를 끝내고, 토요일은 마음껏\./);
+  assert.match(l, /평일에 공부하고, 토요일은 푹 쉬어요\./);
   for (const f of ["public/index.html", "public/app/index.html"]) assert.doesNotMatch(read(f), /에이즈/);
 });
 

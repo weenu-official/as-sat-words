@@ -7,14 +7,14 @@
 <meta name="description" content="A's Saturday was planned, designed and pilot-tested by two students, Aina and Evon, with their mom, from September to December 2026.">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700;800&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#FBF5EA;--ink:#1B2556;--muted:#5F6478;--rule:#E9DFCC;--gold:#F2B630;--card:#fff;--serif:"Source Serif 4",Georgia,serif;--sans:"Manrope",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
-*{box-sizing:border-box}html[data-lang=en] [lang=ko],html[data-lang=ko] [lang=en]{display:none}
-body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:anywhere}
+:root{--bg:#F5EFE1;--ink:#1C1A18;--muted:#5E574E;--rule:#E6DDCB;--gold:#F5C431;--card:#FFFDF8;--serif:"Jost","Geist",system-ui,sans-serif;--sans:"Geist",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+*{box-sizing:border-box}html[data-lang=en] [lang=ko],html[data-lang=en] [lang=zh],html[data-lang=ko] [lang=en],html[data-lang=ko] [lang=zh],html[data-lang=zh] [lang=en],html[data-lang=zh] [lang=ko]{display:none}
+body{margin:0;background:var(--bg);background-image:repeating-linear-gradient(transparent 0 25px,#DCE3E8 25px 26px);color:var(--ink);font:500 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:anywhere}
 a{color:inherit}.wrap{max-width:720px;margin:0 auto;padding:0 20px}
 header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-header a.home{font:700 19px var(--serif);text-decoration:none}
+header a.home{display:inline-flex;text-decoration:none;box-shadow:0 1px 3px rgba(60,45,25,.18)}header a.home b{background:var(--gold);font:800 21px/1 var(--serif);padding:7px 9px 5px;border-radius:3px 0 0 3px}header a.home span{background:var(--card);font:500 21px/1 var(--serif);padding:7px 11px 5px;border-left:2px solid var(--gold)}
 .lang{display:inline-flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden;background:var(--card)}
 .lang button{border:0;background:none;color:var(--muted);font:700 13px var(--sans);padding:7px 12px;cursor:pointer}
 .lang button[aria-pressed=true]{background:var(--ink);color:#fff}
@@ -31,7 +31,7 @@ h1 .hl{background:linear-gradient(transparent 62%,rgba(242,182,48,.55) 0)}
 .who span{display:block;margin-top:6px;font-size:14px;opacity:.85}
 .who::after{content:"";position:absolute;right:-26px;bottom:-26px;width:90px;height:90px;border-radius:50%;background:rgba(255,255,255,.07)}
 .roles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
-.role{background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:18px}
+.role{background:var(--card);box-shadow:0 1px 2px rgba(60,45,25,.06),0 8px 24px rgba(60,45,25,.08);border-top:5px solid var(--gold);border:1px solid var(--rule);border-radius:18px;padding:18px}
 .role i{font-style:normal;display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#FFF3CF;font-size:19px}
 .role b{display:block;margin-top:10px;font-size:16px}.role p{margin:4px 0 0;font-size:14px;color:var(--muted);line-height:1.5}
 .time{margin:28px 0 0;background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:20px}
@@ -48,39 +48,42 @@ footer{margin:36px 0 40px;font-size:12px;color:var(--muted)}
 </head>
 <body>
 <div class="wrap">
-<header><a class="home" href="/">A's Saturday</a>
-  <div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="ko" aria-pressed="false">한국어</button></div></header>
+<header><a class="home" href="/" aria-label="A's Saturday home"><b>A's</b><span>Saturday</span></a>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="ko" aria-pressed="false">한국어</button><button data-l="zh" aria-pressed="false">中文</button></div></header>
 
 <section class="hero"><div>
-  <p class="kick"><span lang="en">Credits</span><span lang="ko">만든 사람들</span></p>
-  <h1><span lang="en">Made by students <span class="hl">who needed it.</span></span><span lang="ko">필요해서 <span class="hl">직접 만든</span> 학생들.</span></h1>
-  <p class="lede"><span lang="en">Aina and Evon wanted to study every day without a tutor, so they made the app they wished they had, together with their mom.</span><span lang="ko">튜터 없이 매일 공부하고 싶었던 Aina와 Evon이 엄마와 함께, 갖고 싶던 앱을 직접 만들었습니다.</span></p>
-</div><img src="/app/img/cheer.png" alt=""></section>
+  <p class="kick"><span lang="en">Credits</span><span lang="ko">만든 사람들</span><span lang="zh">制作团队</span></p>
+  <h1><span lang="en">Made by students <span class="hl">who needed it.</span></span><span lang="ko">필요해서 <span class="hl">직접 만든</span> 학생들.</span><span lang="zh">由<span class="hl">真正需要它的</span>学生打造。</span></h1>
+  <p class="lede"><span lang="en">Aina and Evon wanted to study every day without a tutor, so they made the app they wished they had, together with their mom.</span><span lang="ko">튜터 없이 매일 공부하고 싶었던 Aina와 Evon이 엄마와 함께, 갖고 싶던 앱을 직접 만들었습니다.</span><span lang="zh">Aina 和 Evon 想在没有家教的情况下每天学习，于是和妈妈一起，做出了她们一直想要的应用。</span></p>
+</div><img src="/app/img/cheer.png" data-pose="cheer" alt=""></section>
 
 <div class="duo">
-  <div class="who"><div class="ini">Aina</div><span lang="en">Student creator</span><span lang="ko">학생 제작자</span></div>
-  <div class="who"><div class="ini">Evon</div><span lang="en">Student creator</span><span lang="ko">학생 제작자</span></div>
+  <div class="who"><div class="ini">Aina</div><span lang="en">Student creator</span><span lang="ko">학생 제작자</span><span lang="zh">学生创作者</span></div>
+  <div class="who"><div class="ini">Evon</div><span lang="en">Student creator</span><span lang="ko">학생 제작자</span><span lang="zh">学生创作者</span></div>
 </div>
 <div class="roles">
-  <div class="role"><i>💡</i><b><span lang="en">Planning</span><span lang="ko">기획</span></b><p><span lang="en">Found the real problem: not the words, but showing up every day.</span><span lang="ko">진짜 문제를 찾았어요. 단어가 아니라 매일 하는 것.</span></p></div>
-  <div class="role"><i>🧩</i><b><span lang="en">Feature design</span><span lang="ko">기능 설계</span></b><p><span lang="en">Short sessions, unit stars, the study plan, studying with friends.</span><span lang="ko">짧은 학습, 유닛 별, 학습 계획, 친구와 함께 공부하기.</span></p></div>
-  <div class="role"><i>🤖</i><b><span lang="en">Built with AI</span><span lang="ko">AI로 개발</span></b><p><span lang="en">Turned the ideas into a working app with their mom, using AI.</span><span lang="ko">엄마와 함께 AI로 아이디어를 실제 앱으로 만들었어요.</span></p></div>
-  <div class="role"><i>🧪</i><b><span lang="en">Pilot testing</span><span lang="ko">파일럿 테스트</span></b><p><span lang="en">Used it daily and sent back what broke and what to fix.</span><span lang="ko">매일 쓰면서 고장 난 곳과 고칠 점을 찾아냈어요.</span></p></div>
+  <div class="role"><i>💡</i><b><span lang="en">Planning</span><span lang="ko">기획</span><span lang="zh">策划</span></b><p><span lang="en">Found the real problem: not the words, but showing up every day.</span><span lang="ko">진짜 문제를 찾았어요. 단어가 아니라 매일 하는 것.</span><span lang="zh">找到了真正的问题：难的不是单词，而是每天坚持。</span></p></div>
+  <div class="role"><i>🧩</i><b><span lang="en">Feature design</span><span lang="ko">기능 설계</span><span lang="zh">功能设计</span></b><p><span lang="en">Short sessions, unit stars, the study plan, studying with friends.</span><span lang="ko">짧은 학습, 유닛 별, 학습 계획, 친구와 함께 공부하기.</span><span lang="zh">短时学习、单元星星、学习计划、和朋友一起学习。</span></p></div>
+  <div class="role"><i>🤖</i><b><span lang="en">Built with AI</span><span lang="ko">AI로 개발</span><span lang="zh">借助 AI 开发</span></b><p><span lang="en">Turned the ideas into a working app with their mom, using AI.</span><span lang="ko">엄마와 함께 AI로 아이디어를 실제 앱으로 만들었어요.</span><span lang="zh">和妈妈一起借助 AI，把想法变成了真正能用的应用。</span></p></div>
+  <div class="role"><i>🧪</i><b><span lang="en">Pilot testing</span><span lang="ko">파일럿 테스트</span><span lang="zh">试点测试</span></b><p><span lang="en">Used it daily and sent back what broke and what to fix.</span><span lang="ko">매일 쓰면서 고장 난 곳과 고칠 점을 찾아냈어요.</span><span lang="zh">每天使用，并反馈哪里出了问题、哪里需要改进。</span></p></div>
 </div>
 
-<div class="time"><b><span lang="en">4 months, start to launch</span><span lang="ko">시작부터 출시까지 4개월</span></b>
-  <div class="bar"><div>SEP<small>2026</small></div><div>OCT</div><div>NOV</div><div>DEC<small><span lang="en">launch</span><span lang="ko">출시</span></small></div></div></div>
+<div class="time"><b><span lang="en">4 months, start to launch</span><span lang="ko">시작부터 출시까지 4개월</span><span lang="zh">从启动到上线，历时 4 个月</span></b>
+  <div class="bar"><div>SEP<small>2026</small></div><div>OCT</div><div>NOV</div><div>DEC<small><span lang="en">launch</span><span lang="ko">출시</span><span lang="zh">上线</span></small></div></div></div>
 
-<div class="verify"><b><span lang="en">Need to verify this credit?</span><span lang="ko">기여 사실 확인이 필요하신가요?</span></b>
+<div class="verify"><b><span lang="en">Need to verify this credit?</span><span lang="ko">기여 사실 확인이 필요하신가요?</span><span lang="zh">需要核实这项署名吗？</span></b>
   <span lang="en">Schools and programs can write to <a href="mailto:asat@weenu.com?subject=A's%20Saturday%20credit%20verification">asat@weenu.com</a>. With the family's consent, Weenu Co., Ltd. confirms the students' full names and roles. Only first names are shown to protect their privacy.</span>
-  <span lang="ko">학교나 기관은 <a href="mailto:asat@weenu.com?subject=A's%20Saturday%20credit%20verification">asat@weenu.com</a>으로 문의해 주세요. 가족의 동의를 받아 주식회사 위누가 학생의 성명과 역할을 확인해 드립니다. 개인정보 보호를 위해 이름만 표기합니다.</span></div>
+  <span lang="ko">학교나 기관은 <a href="mailto:asat@weenu.com?subject=A's%20Saturday%20credit%20verification">asat@weenu.com</a>으로 문의해 주세요. 가족의 동의를 받아 주식회사 위누가 학생의 성명과 역할을 확인해 드립니다. 개인정보 보호를 위해 이름만 표기합니다.</span>
+  <span lang="zh">学校和机构可发送邮件至 <a href="mailto:asat@weenu.com?subject=A's%20Saturday%20credit%20verification">asat@weenu.com</a>。经家庭同意，Weenu Co., Ltd. 可确认学生的全名及其担任的角色。为保护隐私，此处仅显示名字。</span></div>
 
 <footer>A's Saturday · Weenu Co., Ltd. (주식회사 위누) · Planned, built and pilot-tested September to December 2026 · 2026년 9월~12월 · <a href="/">sat.weenu.com</a></footer>
 </div>
 <script>
-(function(){const r=document.documentElement,set=l=>{r.dataset.lang=l;r.lang=l;document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));try{localStorage.setItem("as-lang",l)}catch(e){}};
-let s=null;try{s=localStorage.getItem("as-lang")}catch(e){}set(s==="ko"||(!s&&(navigator.language||"").toLowerCase().startsWith("ko"))?"ko":"en");
+(function(){const r=document.documentElement,set=l=>{r.dataset.lang=l;r.lang=l==="zh"?"zh-Hans":l;document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));try{localStorage.setItem("as-lang",l)}catch(e){}};
+let s=null;try{s=localStorage.getItem("as-lang")}catch(e){}const n=(navigator.language||"").toLowerCase();set(["en","ko","zh"].includes(s)?s:n.startsWith("ko")?"ko":n.startsWith("zh")?"zh":"en");
 document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>set(b.dataset.l))})();
 </script>
+<script src="/app/papercut.js"></script>
+<script>if(window.PC)document.querySelectorAll("[data-pose]").forEach(i=>i.src=PC.pose(i.dataset.pose))</script>
 </body>
 </html>
