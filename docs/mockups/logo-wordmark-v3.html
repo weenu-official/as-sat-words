@@ -1,0 +1,72 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>A's Saturday · wordmark v3 (8 directions)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Geist:wght@400;600&family=Caveat:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F5EFE1;--ink:#24211F;--sun:#F2C230;--card:#FFFDF8}
+body{width:1500px;padding:44px;background:#E6E0D5;font-family:Geist,Pretendard,sans-serif;color:var(--ink)}
+h1{font-weight:400;font-size:38px;letter-spacing:-.03em}
+.lede{font:400 14px/1.7 Pretendard,sans-serif;color:#504b46;margin:8px 0 26px;max-width:1220px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:var(--paper);padding:22px 26px 24px}
+.card .no{font-size:12px;color:#8C857C;font-weight:600;letter-spacing:.06em}
+.card h2{font-size:18px;font-weight:600;letter-spacing:-.02em;margin:2px 0 4px}
+.card p{font:400 12.5px/1.65 Pretendard,sans-serif;color:#504b46}
+.stage{height:190px;display:flex;align-items:center;justify-content:center;margin:14px 0 10px;position:relative;overflow:hidden;
+ background-color:var(--paper);background-image:linear-gradient(90deg,transparent 30px,#E7B4A8 30px,#E7B4A8 31px,transparent 31px),repeating-linear-gradient(180deg,transparent 0,transparent 27px,#D9E0E6 27px,#D9E0E6 28px)}
+.uses{display:flex;gap:12px}.uses>div{flex:1;display:flex;align-items:center;justify-content:center;min-height:70px;padding:10px}
+.dk{background:#24211F;color:#F5EFE1}
+.hdr{background:var(--card);border:1px solid #DED5C5;justify-content:flex-start !important;padding:0 16px !important}
+.d{display:inline-block;border-radius:50%;background:var(--sun);vertical-align:baseline}
+.foot{font:400 13px/1.75 Pretendard,sans-serif;color:#504b46;margin-top:20px;max-width:1220px}
+.j{font-family:Jost;line-height:1;white-space:nowrap}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="torn" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="4" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3.2"/><feDropShadow dx="1" dy="2" stdDeviation="1.4" flood-color="#5a4630" flood-opacity=".3"/></filter>
+ <filter id="tornS" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".14" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="1.6"/><feDropShadow dx=".6" dy="1" stdDeviation=".7" flood-color="#5a4630" flood-opacity=".3"/></filter>
+ <filter id="hl"><feTurbulence type="fractalNoise" baseFrequency=".04 .3" numOctaves="2" seed="2"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter>
+</defs></svg>
+<script>
+const Y='#F2C230';
+// dot that sits at cap height, size relative to font size
+const dot=(s,k=.15,lift=.58)=>`<span class="d" style="width:${s*k}px;height:${s*k}px;margin:0 ${s*.02}px 0 ${s*.025}px;position:relative;top:-${s*lift}px"></span>`;
+const M={
+ // 1 geometric typeface whose A already matches the geometric A
+ geo:(s,c)=>`<span class="j" style="font-size:${s}px;font-weight:700;letter-spacing:-.01em;color:${c}">A${dot(s)}s Saturday</span>`,
+ // 2 stacked, SATURDAY tracked to the exact width of A's
+ stack:(s,c)=>`<span class="stk" style="display:inline-flex;flex-direction:column;align-items:stretch;color:${c}"><span class="j top" style="align-self:center;font-size:${s*1.5}px;font-weight:800;letter-spacing:-.02em;text-align:center">A${dot(s*1.5,.16)}s</span><span class="j sat" style="align-self:center;font-size:${s*.36}px;font-weight:600;margin-top:${s*.12}px;text-align:center">SATURDAY</span></span>`,
+ // 3 paper-cut letters, each slightly rotated, the dot is yellow paper
+ paper:(s,c,small)=>{const f=small?'tornS':'torn';const L="A's Saturday".split('');const rot=[-4,0,3,0,0,-3,2,-2,3,-1,2,-3];
+   return `<span style="display:inline-flex;align-items:baseline;gap:${s*.02}px">${L.map((ch,i)=>ch===' '?`<span style="width:${s*.22}px"></span>`:ch==="'"?`<svg width="${s*.2}" height="${s*.2}" viewBox="0 0 20 20" style="position:relative;top:-${s*.52}px" overflow="visible"><g filter="url(#${f})"><circle cx="10" cy="10" r="8" fill="${Y}"/></g></svg>`:
+   `<svg width="${s*(ch==='A'?.66:ch==='S'?.52:ch==='y'?.5:ch==='t'?.34:ch==='u'||ch==='d'||ch==='a'?.54:ch==='r'?.38:.46)}" height="${s*.95}" viewBox="0 0 ${100*(ch==='A'?.66:ch==='S'?.52:ch==='y'?.5:ch==='t'?.34:ch==='u'||ch==='d'||ch==='a'?.54:ch==='r'?.38:.46)} 95" overflow="visible" style="transform:rotate(${rot[i]}deg);vertical-align:-${s*.2}px"><g filter="url(#${f})"><text x="0" y="75" font-family="Jost" font-weight="800" font-size="100" fill="${c==='#F5EFE1'?'#FFFDF8':'#24211F'}">${ch}</text></g></svg>`).join('')}</span>`},
+ // 4 label-maker tape
+ label:(s,c)=>`<span style="display:inline-flex;align-items:center;background:#24211F;color:#F5EFE1;padding:${s*.18}px ${s*.32}px;border-radius:${s*.06}px;transform:rotate(-2deg);box-shadow:0 2px 4px rgba(0,0,0,.25),inset 0 0 0 1px #000;${c==='#F5EFE1'?'outline:1px solid #6E6862':''}"><span class="j" style="font-size:${s*.62}px;font-weight:600;letter-spacing:.16em;text-shadow:0 1px 0 rgba(255,255,255,.18)">A${dot(s*.62,.17,.5)}S SATURDAY</span></span>`,
+ // 5 editorial: geometric A's + serif italic Saturday
+ edit:(s,c)=>`<span style="white-space:nowrap;color:${c};display:inline-flex;align-items:baseline"><span class="j" style="font-size:${s}px;font-weight:800;letter-spacing:-.02em">A${dot(s,.16)}s</span><span style="font-family:'Instrument Serif';font-style:italic;font-size:${s*1.16}px;margin-left:${s*.18}px;letter-spacing:-.01em;line-height:1">Saturday</span></span>`,
+ // 6 highlighter: no dot, a yellow marker swipe under Saturday
+ marker:(s,c)=>`<span class="j" style="font-size:${s}px;font-weight:700;letter-spacing:-.01em;color:${c};position:relative;display:inline-block">A's <span style="position:relative;display:inline-block"><svg style="position:absolute;left:-${s*.08}px;right:-${s*.08}px;bottom:${s*.02}px;width:calc(100% + ${s*.16}px);height:${s*.42}px;z-index:0" viewBox="0 0 100 20" preserveAspectRatio="none"><path d="M2 12C30 9 70 9 98 11" stroke="${Y}" stroke-width="14" stroke-linecap="round" fill="none" filter="url(#hl)" opacity=".95"/></svg><span style="position:relative">Saturday</span></span></span>`,
+ // 7 sun-circle monogram + name
+ sunmono:(s,c)=>`<span style="display:inline-flex;align-items:center;gap:${s*.28}px;color:${c}"><span style="width:${s*1.2}px;height:${s*1.2}px;border-radius:50%;background:${Y};display:inline-flex;align-items:flex-end;justify-content:center;overflow:hidden"><span class="j" style="font-size:${s*1.12}px;font-weight:800;color:#24211F;line-height:.82;margin-bottom:-${s*.02}px">A</span></span><span class="j" style="font-size:${s*.78}px;font-weight:600;letter-spacing:-.01em">A's Saturday</span></span>`,
+ // 8 notebook tab: name written on an index tab sticking out of a page
+ tab:(s,c)=>`<span style="display:inline-flex;flex-direction:column;align-items:flex-start"><span style="background:${Y};padding:${s*.16}px ${s*.34}px ${s*.12}px;border-radius:${s*.14}px ${s*.14}px 0 0;filter:drop-shadow(0 1px 1px rgba(0,0,0,.15))"><span class="j" style="font-size:${s*.7}px;font-weight:800;color:#24211F;letter-spacing:-.01em">A's</span></span><span style="background:${c==='#F5EFE1'?'#F5EFE1':'#FFFDF8'};padding:${s*.12}px ${s*.34}px;box-shadow:0 1px 3px rgba(0,0,0,.14);border-top:${Math.max(2,s*.05)}px solid ${Y}"><span class="j" style="font-size:${s*.7}px;font-weight:500;color:#24211F;letter-spacing:-.01em">Saturday</span></span></span>`,
+};
+const L=[
+ ['geo','Geometric type','A가 원래 뾰족한 기하 도형인 글꼴(Jost, 푸투라 계열)로 이름 전체를 썼습니다. 그래서 A만 튀지 않고, 아포스트로피만 노란 해 점입니다.'],
+ ['stack','Stacked','"A\'s"를 크게, 아래 SATURDAY를 A\'s와 정확히 같은 너비로 자간을 맞췄습니다. 네모난 덩어리라 아이콘·도장·굿즈로 쓰기 좋습니다.'],
+ ['paper','Paper cut','캐릭터와 같은 종이 오리기로 글자를 한 자씩 오려 붙였습니다. 글자마다 살짝 기울어 손으로 붙인 느낌, 아포스트로피는 노란 종이 점.'],
+ ['label','Label maker','다이어리에 붙이는 라벨 테이프에 찍은 이름. 노트 꾸미기 톤과 잘 맞고, 작게 써도 덩어리로 보입니다.'],
+ ['edit','Editorial','A\'s는 굵은 기하 글꼴, Saturday는 기울인 세리프. 잡지 표지처럼 대비가 있지만 높이를 맞춰 균형을 잡았습니다.'],
+ ['marker','Highlighter','점 대신 Saturday 밑에 노란 형광펜 한 줄. 단어장에 형광펜 치는 동작이 곧 로고입니다.'],
+ ['sunmono','Sun monogram','노란 해 원 안에서 A가 떠오르는 모노그램 + 이름. 모노그램만 떼어 앱 아이콘으로 쓸 수 있습니다.'],
+ ['tab','Index tab','노트 옆에 붙이는 인덱스 탭처럼, 노란 탭에 A\'s, 종이 위에 Saturday. 단어장·다이어리 정체성이 가장 분명합니다.'],
+];
+document.write(`<h1>Wordmark v3 — 8 directions</h1>
+<p class="lede">앞선 로고들은 "A를 따로 그린 뒤 글꼴에 맞추는" 방식이라, 맞추면 평범해지고 안 맞추면 A만 떠 보였습니다. 이번에는 <b>이름 전체를 한 가지 생각으로</b> 만들었습니다: 기하 글꼴 전체, 너비 맞춘 블록, 종이 오리기, 라벨, 형광펜, 인덱스 탭 등. 모두 먹색 + 노랑 하나, 노트 바탕 위에서 봤습니다.</p>
+<div class="grid">${L.map(([k,n,d],i)=>`<div class="card"><span class="no">${String(i+1).padStart(2,'0')}</span><h2>${n}</h2><p>${d}</p>
+<div class="stage">${M[k](58,'#24211F')}</div>
+<div class="uses"><div class="dk">${M[k](28,'#F5EFE1')}</div><div class="hdr">${M[k](18,'#24211F',true)}</div></div></div>`).join('')}</div>
+<p class="foot">마음에 드는 번호와 함께 "어떤 점이 별로였는지"(예: 너무 딱딱함, 너무 평범함, 글꼴 느낌)를 한 줄만 알려 주시면 다음 시안이 훨씬 정확해집니다.</p>`);
+document.fonts.ready.then(()=>{document.querySelectorAll('.stk').forEach(b=>{const top=b.querySelector('.top'),sat=b.querySelector('.sat');const fs=parseFloat(sat.style.fontSize);
+ sat.style.letterSpacing='0px';const w0=sat.getBoundingClientRect().width,wt=top.getBoundingClientRect().width;const ls=(wt-w0)/7;sat.style.letterSpacing=ls+"px";sat.style.marginRight=(-ls)+"px";});document.body.dataset.ready=1;});
+</script>
+</body></html>
