@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>A's Saturday · mockup v2 (Today · Words · Team · Me)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+:root{
+  --paper:#FFFFFF;--ink:#1E1C1D;--gray:#86827F;--rule:#E7E3DF;--soft:#F5F3F0;
+  --sun:#F2C230;--sun-soft:#FBEBB0;--teal:#0F7C8A;--teal-soft:#D9EEF0;--coral:#F2582C;--coral-soft:#FDE3DA;--plum:#5E2A5C;--plum-soft:#EFE3EE;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#EDEAE6;font-family:Geist,Pretendard,system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.board{display:flex;gap:30px;padding:40px;width:max-content;align-items:flex-start}
+.col{display:flex;flex-direction:column;gap:14px;width:375px}
+.cap{font-size:13px;letter-spacing:.02em;display:flex;justify-content:space-between;border-top:1px solid var(--ink);padding-top:8px}
+.cap b{font-weight:600}
+.note{font:400 13px/1.55 Pretendard,sans-serif;color:#5d5956}
+.phone{width:375px;height:800px;background:var(--paper);position:relative;overflow:hidden;outline:1px solid #cfcac4}
+.status{height:34px;display:flex;justify-content:space-between;align-items:center;padding:0 22px;font-size:13px;font-weight:600}
+.scr{position:absolute;top:34px;left:0;right:0;bottom:64px;overflow:hidden}
+.pad{padding:0 20px}
+.head{display:flex;justify-content:space-between;align-items:baseline;padding:10px 20px 14px}
+.mark{font-weight:700;font-size:18px;letter-spacing:-.02em;position:relative;display:inline-block}
+.mark .a{position:relative}
+.mark .a::after{content:"";position:absolute;left:-2px;right:-2px;bottom:2px;height:7px;background:var(--sun);z-index:-1}
+.mark span{position:relative;z-index:1}
+.small{font-size:12px;color:var(--gray)}
+.band{padding:12px 20px 18px;color:var(--ink)}
+.band .lab{display:flex;justify-content:space-between;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+.band.sun{background:var(--sun)}.band.teal{background:var(--teal);color:#fff}.band.coral{background:var(--coral);color:#fff}.band.plum{background:var(--plum);color:#fff}
+.display{font-weight:400;font-size:38px;line-height:1.02;letter-spacing:-.035em}
+.display.md{font-size:30px}
+.btn{display:flex;justify-content:space-between;align-items:center;background:var(--ink);color:#fff;font-weight:600;font-size:16px;padding:16px 20px}
+.btn.line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.sec{display:flex;justify-content:space-between;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);padding:18px 20px 8px;border-bottom:1px solid var(--rule)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;padding:12px 20px 4px}
+.week div{font-size:10px;text-align:center;color:var(--gray);font-weight:500}
+.week b{display:flex;align-items:center;justify-content:center;height:38px;margin-bottom:4px;font-size:13px;background:var(--soft);color:var(--gray)}
+.week .d b{background:var(--ink);color:#fff}
+.week .t b{background:#fff;outline:2px solid var(--ink);outline-offset:-2px;color:var(--ink)}
+.week .s b{background:var(--sun);color:var(--ink);font-size:10px;font-weight:700;letter-spacing:.04em}
+.line{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;border-bottom:1px solid var(--rule);font-size:14px}
+.line .k{color:var(--gray);font-size:13px}
+.num{font-weight:400;font-size:44px;letter-spacing:-.04em;line-height:1}
+.num small{font-size:16px;color:var(--gray);letter-spacing:0;margin-left:4px}
+.bar{height:4px;background:var(--rule);margin:10px 0 6px}.bar i{display:block;height:100%;background:var(--ink)}
+.tabs{display:flex;gap:18px;padding:12px 20px 0;font-size:13px;font-weight:500;color:var(--gray);border-bottom:1px solid var(--rule)}
+.tabs span{padding-bottom:10px}.tabs .on{color:var(--ink);box-shadow:inset 0 -2px 0 var(--ink)}
+.units{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;padding:12px 20px}
+.u{height:42px;background:var(--soft);font-size:12px;font-weight:500;padding:5px 6px;display:flex;flex-direction:column;justify-content:space-between}
+.u i{display:flex;gap:2px}.u i em{display:block;height:3px;flex:1;background:#D4CFC9}
+.u.s1 i em:nth-child(-n+1),.u.s2 i em:nth-child(-n+2),.u.s3 i em{background:var(--teal)}
+.u.cur{background:var(--teal);color:#fff}.u.cur i em{background:rgba(255,255,255,.45)}
+.u.lock{background:#fff;outline:1px dashed #CFC9C2;outline-offset:-1px;color:#B9B3AC}
+.w{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:11px 20px;border-bottom:1px solid var(--rule)}
+.w b{font-size:17px;font-weight:600;letter-spacing:-.01em}
+.w span{font:400 13px Pretendard,sans-serif;color:var(--gray);grid-column:1}
+.w em{grid-row:1/3;grid-column:2;align-self:center;font-style:normal;font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:3px 6px}
+.st-k{background:var(--teal-soft);color:var(--teal)}.st-l{background:var(--sun-soft);color:#7A5B00}.st-n{background:var(--soft);color:var(--gray)}
+.hl{background:linear-gradient(transparent 52%,var(--sun-soft) 52%);padding:0 2px}
+.study .word{font-size:46px;font-weight:700;letter-spacing:-.035em;line-height:1;padding:26px 20px 10px}
+.study .pos{padding:0 20px;font-size:13px;color:var(--gray);display:flex;gap:12px;align-items:center}
+.study .ko{padding:14px 20px 20px;font:500 19px/1.4 Pretendard,sans-serif;border-bottom:1px solid var(--rule)}
+.study .syn{padding:12px 20px 16px;font-size:18px;font-weight:500;line-height:1.7}
+.study .ex{padding:12px 20px 0;font-size:16px;line-height:1.55}
+.study .ex p+p{font:400 13px/1.55 Pretendard,sans-serif;color:var(--gray);margin-top:6px}
+.study .ex b{font-weight:700}
+.two{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr}
+.two div{padding:18px 20px;font-weight:600;font-size:15px}
+.two .no{background:var(--soft)}.two .yes{background:var(--ink);color:#fff;text-align:right}
+.rank{display:grid;grid-template-columns:38px 1fr auto;align-items:center;padding:11px 20px;border-bottom:1px solid var(--rule)}
+.rank .r{font-size:22px;font-weight:400;letter-spacing:-.03em;color:var(--gray)}
+.rank b{display:block;font-size:15px;font-weight:600}.rank span{font-size:12px;color:var(--gray)}
+.rank.me{background:var(--coral-soft)}.rank.me .r{color:var(--coral)}
+.ch{display:flex;gap:3px}.ch i{font-style:normal;width:32px;height:32px;display:flex;align-items:center;justify-content:center;font-size:15px;background:var(--soft)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:16px 20px}
+.pair .btn{font-size:14px;padding:14px 14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--rule)}
+.row2 div{padding:14px 20px}.row2 div+div{border-left:1px solid var(--rule)}
+.tabbar{position:absolute;left:0;right:0;bottom:0;height:64px;background:var(--ink);display:grid;grid-template-columns:repeat(4,1fr)}
+.tab{color:#8F8A86;font-size:12px;font-weight:500;padding:12px 0 0 14px;position:relative;display:flex;flex-direction:column;gap:3px}
+.tab small{font-size:10px;letter-spacing:.06em;opacity:.7}
+.tab.on{color:#fff}.tab.on::before{content:"";position:absolute;left:0;right:0;top:0;height:3px}
+.tab.on.t1::before{background:var(--sun)}.tab.on.t2::before{background:var(--teal)}.tab.on.t3::before{background:var(--coral)}.tab.on.t4::before{background:#B98AB6}
+.tab+.tab{border-left:1px solid #34302F}
+.kr{font-family:Pretendard,sans-serif}
+</style></head><body>
+<div class="board">
+
+<!-- 01 TODAY -->
+<div class="col"><div class="cap"><b>01 Today</b><span>오늘</span></div>
+<div class="phone"><div class="status"><span>8:12</span><span>●●● 5G</span></div><div class="scr">
+  <div class="head"><div class="mark"><span class="a">A's</span> <span>Saturday</span></div><span class="small">Thu, Dec 24</span></div>
+  <div class="band sun"><div class="lab"><span>Today</span><span>About 15 min</span></div>
+    <div class="display">10 new words.<br>18 to review.</div></div>
+  <div class="btn"><span>Start</span><span>→</span></div>
+  <div class="sec"><span>This week</span><span>3 of 5 weekdays</span></div>
+  <div class="week"><div class="d"><b>✓</b>Mon</div><div class="d"><b>✓</b>Tue</div><div class="d"><b>✓</b>Wed</div><div class="t"><b>·</b>Thu</div><div><b></b>Fri</div><div class="s"><b>FREE</b>Sat</div><div><b></b>Sun</div></div>
+  <p class="pad small" style="padding-top:6px">Finish the weekdays. Saturday is yours.</p>
+  <div class="sec"><span>Cheers</span><span>Today</span></div>
+  <div class="line"><span>Mom sent 👏</span><span class="k">7:40 PM</span></div>
+  <div class="line"><span>Jun studied 20 min</span><span class="k">6:15 PM</span></div>
+  <div class="pad" style="padding-top:18px"><div class="num">264<small>/ 650 words</small></div><div class="bar"><i style="width:40.6%"></i></div><span class="small">On track to finish by Mar 2</span></div>
+</div>
+<div class="tabbar"><div class="tab t1 on"><small>01</small>Today</div><div class="tab t2"><small>02</small>Words</div><div class="tab t3"><small>03</small>Team</div><div class="tab t4"><small>04</small>Me</div></div></div>
+<p class="note">할 일은 노란 블록 하나, 버튼도 Start 하나. 이번 주 칸 끝의 토요일이 "FREE"로 비어 있어서, 앱 이름의 이야기가 매일 보입니다.</p></div>
+
+<!-- 02 WORDS -->
+<div class="col"><div class="cap"><b>02 Words</b><span>단어</span></div>
+<div class="phone"><div class="status"><span>8:12</span><span>●●● 5G</span></div><div class="scr">
+  <div class="band teal" style="padding-top:16px"><div class="lab"><span>Words</span><span>Unit 27 now</span></div>
+    <div class="display md">264 of 650<br>words learned</div></div>
+  <div class="tabs"><span class="on">Essential 350</span><span>Challenge 300</span><span>Advanced 450 +</span></div>
+  <div class="units">
+    <div class="u s3">1<i><em></em><em></em><em></em></i></div><div class="u s3">2<i><em></em><em></em><em></em></i></div><div class="u s2">3<i><em></em><em></em><em></em></i></div><div class="u s3">4<i><em></em><em></em><em></em></i></div><div class="u s1">5<i><em></em><em></em><em></em></i></div><div class="u s3">6<i><em></em><em></em><em></em></i></div><div class="u s2">7<i><em></em><em></em><em></em></i></div>
+    <div class="u s3">22<i><em></em><em></em><em></em></i></div><div class="u s2">23<i><em></em><em></em><em></em></i></div><div class="u s3">24<i><em></em><em></em><em></em></i></div><div class="u s2">25<i><em></em><em></em><em></em></i></div><div class="u s1">26<i><em></em><em></em><em></em></i></div><div class="u cur">27<i><em></em><em></em><em></em></i></div><div class="u lock">28<i></i></div>
+  </div>
+  <div class="sec"><span>Unit 27</span><span>Search ⌕</span></div>
+  <div class="w"><b>undermine</b><span>서서히 약화시키다</span><em class="st-k">Known</em></div>
+  <div class="w"><b>tenuous</b><span>빈약한, 약한</span><em class="st-l">Learning</em></div>
+  <div class="w"><b>corroborate</b><span>뒷받침하다, 확증하다</span><em class="st-n">New</em></div>
+  <div class="w"><b>pragmatic</b><span>실용적인</span><em class="st-n">New</em></div>
+  <div class="w"><b>ambivalent</b><span>상반된 감정을 가진</span><em class="st-n">New</em></div>
+</div>
+<div class="tabbar"><div class="tab t1"><small>01</small>Today</div><div class="tab t2 on"><small>02</small>Words</div><div class="tab t3"><small>03</small>Team</div><div class="tab t4"><small>04</small>Me</div></div></div>
+<p class="note">위는 전체 진도, 가운데는 유닛 지도(별 대신 막대 3칸), 아래는 그 유닛의 단어. 단어를 누르면 오른쪽 학습 카드가 열립니다.</p></div>
+
+<!-- STUDY CARD -->
+<div class="col"><div class="cap"><b>Study card</b><span>단어 카드 (Start 후)</span></div>
+<div class="phone study"><div class="status"><span>8:13</span><span>●●● 5G</span></div><div class="scr" style="bottom:0">
+  <div class="head" style="border-bottom:1px solid var(--rule)"><span>← Unit 27</span><span class="small">3 / 10</span></div>
+  <div class="word">undermine</div>
+  <div class="pos"><span>verb</span><span>/ˌʌndərˈmaɪn/</span><span>🔊</span></div>
+  <div class="ko">(서서히) 약화시키다, 훼손하다</div>
+  <div class="sec" style="border:0;padding-bottom:0"><span>Similar</span></div>
+  <div class="syn"><span class="hl">weaken</span>, <span class="hl">erode</span>, sabotage</div>
+  <div class="sec" style="padding-top:6px"><span>In a sentence</span><span>1 / 10</span></div>
+  <div class="ex"><p>Rumors spread online can <b class="hl">undermine</b> public trust in a new vaccine, even among people who once accepted it.</p><p>온라인에 퍼진 소문은 새 백신에 대한 신뢰를 서서히 약화시킬 수 있다.</p></div>
+  <div class="two"><div class="no">Not yet</div><div class="yes">I know it →</div></div>
+</div></div>
+<p class="note">해커스처럼 단어가 가장 크게, 뜻과 비슷한 말을 바로 아래에. 핵심 동의어는 노란 형광 밑줄. 아래 버튼 두 개로만 넘어갑니다.</p></div>
+
+<!-- 03 TEAM -->
+<div class="col"><div class="cap"><b>03 Team</b><span>팀</span></div>
+<div class="phone"><div class="status"><span>8:12</span><span>●●● 5G</span></div><div class="scr">
+  <div class="band coral" style="padding-top:16px"><div class="lab"><span>Team · Weekly league</span><span>Silver</span></div>
+    <div class="display md">You're #3 of 20.<br>Top 3 move up Sunday.</div></div>
+  <div class="sec"><span>Friends this week</span><span>Cheer</span></div>
+  <div class="rank"><span class="r">01</span><div><b>Jun</b><span>1 h 30 m · 6 days</span></div><div class="ch"><i>👏</i><i>🔥</i><i>💪</i></div></div>
+  <div class="rank"><span class="r">02</span><div><b>Sora</b><span>1 h 18 m · 5 days</span></div><div class="ch"><i>👏</i><i>🔥</i><i>💪</i></div></div>
+  <div class="rank me"><span class="r">03</span><div><b>Mia (you)</b><span>1 h 12 m · 5 days</span></div><span class="small">✓ today</span></div>
+  <div class="rank"><span class="r">04</span><div><b>Hana</b><span>48 m · 3 days</span></div><div class="ch"><i>👏</i><i>🔥</i><i>💪</i></div></div>
+  <div class="sec"><span>Cheering for you</span><span>2</span></div>
+  <div class="line"><span>Mom</span><span>👏 🔥 <span class="k">today</span></span></div>
+  <div class="line"><span>Dad</span><span>❤️ <span class="k">yesterday</span></span></div>
+  <div class="pair"><div class="btn"><span>Invite a friend</span><span>+</span></div><div class="btn line"><span>Cheer link</span><span>↗</span></div></div>
+</div>
+<div class="tabbar"><div class="tab t1"><small>01</small>Today</div><div class="tab t2"><small>02</small>Words</div><div class="tab t3 on"><small>03</small>Team</div><div class="tab t4"><small>04</small>Me</div></div></div>
+<p class="note">순위는 큰 숫자 01·02·03으로. 친구에게는 이모지 세 칸, 가족 응원은 아래 목록. "Cheer link" 하나로 가족을 연결합니다.</p></div>
+
+<!-- 04 ME -->
+<div class="col"><div class="cap"><b>04 Me</b><span>나</span></div>
+<div class="phone"><div class="status"><span>8:12</span><span>●●● 5G</span></div><div class="scr">
+  <div class="band plum" style="padding-top:16px"><div class="lab"><span>Me</span><span>Edit</span></div>
+    <div class="display md">Mia</div><p style="font-size:13px;opacity:.75;margin-top:4px">mia@example.com</p></div>
+  <div class="sec"><span>My plan</span><span>Until Dec 21, 2027</span></div>
+  <div class="line"><span>Essential 350 + Challenge 300</span><span class="k">Open</span></div>
+  <div class="line"><span>Advanced 450</span><span class="k">Locked</span></div>
+  <div class="btn" style="margin:12px 20px 0"><span>Add Advanced 450</span><span>+</span></div>
+  <div class="sec"><span>Settings</span><span></span></div>
+  <div class="line"><span>Finish date</span><span class="k">Mar 2 →</span></div>
+  <div class="line"><span>Daily reminder</span><span class="k">8:00 PM →</span></div>
+  <div class="line"><span>Free code</span><span class="k">→</span></div>
+  <div class="line"><span>Language</span><span class="k">English →</span></div>
+  <div class="line"><span>Help &amp; support</span><span class="k">→</span></div>
+  <div class="line"><span>Account</span><span class="k">Sign out, delete →</span></div>
+</div>
+<div class="tabbar"><div class="tab t1"><small>01</small>Today</div><div class="tab t2"><small>02</small>Words</div><div class="tab t3"><small>03</small>Team</div><div class="tab t4 on"><small>04</small>Me</div></div></div>
+<p class="note">설정은 줄 목록 하나로. 아이콘·카드 없이 글자와 구분선만. 앱에서는 Free code 자리에 Restore purchases.</p></div>
+
+<!-- CHEER LINK -->
+<div class="col"><div class="cap"><b>Cheer link</b><span>가족이 보는 화면 · 가입 없음</span></div>
+<div class="phone"><div class="status"><span>9:02</span><span>●●● LTE</span></div><div class="scr" style="bottom:0">
+  <div class="head"><div class="mark"><span class="a">A's</span> <span>Saturday</span></div><span class="small">Cheer for Mia</span></div>
+  <div class="pad" style="padding-top:22px;padding-bottom:22px"><div class="display">Mia studied<br>4 of 5 weekdays.</div></div>
+  <div class="week" style="padding-top:0"><div class="d"><b>✓</b>Mon</div><div class="d"><b>✓</b>Tue</div><div class="d"><b>✓</b>Wed</div><div class="d"><b>✓</b>Thu</div><div><b></b>Fri</div><div class="s"><b>FREE</b>Sat</div><div><b></b>Sun</div></div>
+  <div class="row2" style="border-top:1px solid var(--rule);margin-top:14px"><div><div class="num" style="font-size:30px">1h 12m</div><span class="small">this week</span></div><div><div class="num" style="font-size:30px">38</div><span class="small">new words</span></div></div>
+  <div class="pad" style="padding-top:14px"><div class="small">264 of 650 words · on track for Mar 2</div><div class="bar"><i style="width:40.6%"></i></div></div>
+  <div class="band sun" style="margin-top:20px;padding-bottom:20px"><div class="lab"><span>Send a cheer</span><span>Mia sees it on Today</span></div>
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:4px">
+      <div style="background:#fff;height:58px;display:flex;align-items:center;justify-content:center;font-size:26px">👏</div><div style="background:#fff;height:58px;display:flex;align-items:center;justify-content:center;font-size:26px">🔥</div><div style="background:#fff;height:58px;display:flex;align-items:center;justify-content:center;font-size:26px">💪</div><div style="background:#fff;height:58px;display:flex;align-items:center;justify-content:center;font-size:26px">❤️</div><div style="background:#fff;height:58px;display:flex;align-items:center;justify-content:center;font-size:26px">🌟</div></div></div>
+  <div class="line" style="border:0"><span class="k">Weekly email summary</span><span>On</span></div>
+</div></div>
+<p class="note">가족은 링크만 열면 됩니다. 큰 문장 한 줄로 이번 주를 요약하고, 노란 칸의 이모지를 누르면 끝.</p></div>
+
+</div>
+<div style="padding:0 40px 40px;max-width:1400px;font:400 13px/1.7 Pretendard,sans-serif;color:#5d5956">
+<b style="color:#1E1C1D">디자인 원칙 v2</b> · 글꼴 Geist(영문)+Pretendard(한글), 제목은 굵게 대신 크고 가늘게 · 모서리 둥글림, 그림자, 그라데이션 없음 · 흰 바탕+먹색, 탭마다 색 하나(Today 노랑 · Words 청록 · Team 코랄 · Me 자주) · 01~04 번호 라벨 · 마스코트와 이모지 아바타는 메인 화면에서 빼고 로그인·축하 화면에만 · 강조는 노란 형광 밑줄 하나로 통일
+</div>
+</body></html>
