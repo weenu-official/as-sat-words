@@ -125,3 +125,16 @@ test("B7 word card v11: recall first, then meaning, two key synonyms, roots, one
   // Not yet only moves the quick check sooner: the word's saved record is written exactly as for Got it
   assert.match(a, /ENG\.see\(w\);S\.newCount=\(S\.newCount\|\|0\)\+1;insertLater\(\{i:item\.i,t:"quiz"\},soon\?1:3\)/);
 });
+
+test("B8 tabs Today / Words / Team / Me; Parent and Settings inside Me; cheers are three stickers with text", () => {
+  const a = read("public/app/index.html");
+  const tabs = [...a.match(/<nav class="tabbar"[\s\S]*?<\/nav>/)[0].matchAll(/data-tab="(\w+)"[\s\S]*?<span>(\w+)<\/span>/g)].map((m) => m[1] + ":" + m[2]);
+  assert.deepEqual(tabs, ["today:Today", "words:Words", "friends:Team", "progress:Me"]);
+  assert.match(a, /parent:"progress"/); assert.match(a, /settings:"progress"/);
+  assert.match(a, /\{k:"nice",l:"Nice work",s:"high five"\},\{k:"streak",l:"Keep the streak",s:"streak"\},\{k:"got",l:"You got this",s:"star"\}/);
+  assert.match(a, />Cheer \$\{who\} on</); assert.match(a, /cheered you on · /);
+  assert.doesNotMatch(a, /👏|🔥|🥇|🎉/, "no emoji in the app");
+  const m = read("supabase/migrations/20261229000000_cheer_kind.sql");
+  assert.doesNotMatch(m, /\bdrop\b|\bdelete\b|\btruncate\b/i, "additive only");
+  assert.match(m, /check \(kind in \('nice','streak','got'\)\)/);
+});

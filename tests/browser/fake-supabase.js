@@ -158,6 +158,17 @@
       if (CH.some(c => c.to_member === m.id && c.from_user === u.id && c.day === today)) return ok("already");
       CH.push({ group_id: m.group_id, from_user: u.id, to_member: m.id, day: today }); save(db); return ok("ok");
     }
+    if (name === "cheer_member_kind") {   // migration 20261229000000_cheer_kind.sql
+      if (!["nice", "streak", "got"].includes(args.p_kind)) return ok("bad_kind");
+      const m = M.find(x => x.id === args.p_member); if (!m || !M.some(x => x.group_id === m.group_id && x.user_id === u.id)) return ok("unknown");
+      if (m.user_id === u.id) return ok("self");
+      if (CH.some(c => c.to_member === m.id && c.from_user === u.id && c.day === today)) return ok("already");
+      CH.push({ group_id: m.group_id, from_user: u.id, to_member: m.id, day: today, kind: args.p_kind }); save(db); return ok("ok");
+    }
+    if (name === "my_cheers") {
+      const me = M.find(x => x.group_id === args.p_group && x.user_id === u.id); if (!me) return ok([]);
+      return ok(CH.filter(c => c.to_member === me.id && c.day === today).map(c => ({ nick: (M.find(x => x.group_id === c.group_id && x.user_id === c.from_user) || {}).nickname, kind: c.kind || "nice" })));
+    }
     if (name === "report_nickname") {   // migration 20261223000000_app_store.sql
       (db.ugc_reports || (db.ugc_reports = [])).push({ reporter: u.id, place: args.p_place, nickname: args.p_nick, reason: args.p_reason }); save(db); return { data: true, error: null }; }
     if (name === "my_invites") return { data: { friends: refs.filter(r => r.inviter_id === u.id).length, joined: refs.some(r => r.invitee_id === u.id) }, error: null };

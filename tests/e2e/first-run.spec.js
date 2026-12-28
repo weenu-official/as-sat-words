@@ -17,6 +17,10 @@ async function openPin(page, pin) {
   if (await page.locator("#pinAsk").count()) await page.click("#pinAsk");
   await page.fill("#pin", pin); await page.click("#pinGo");
 }
+// Parent lives inside the Me tab (tabs Today / Words / Team / Me, owner 2026-12-29)
+async function openParent(page) {
+  await page.click('.tabbar button[data-tab="progress"]'); await page.click('.merows [data-tab-go="parent"]');
+}
 // answer the current card the right way, through the real buttons
 async function step(page) {
   const st = await page.evaluate(() => {
@@ -116,16 +120,17 @@ test("every main screen fits a 375px phone without sideways scrolling, and the f
   await expect(page.locator(".card.learn .def").first()).toBeVisible();
   expect(await over()).toBeLessThanOrEqual(0);
   await page.click("#quit");
-  for (const t of ["progress", "friends", "parent"]) { await page.click(`.tabbar button[data-tab="${t}"]`); expect(await over()).toBeLessThanOrEqual(0); }
+  for (const t of ["words", "friends", "progress"]) { await page.click(`.tabbar button[data-tab="${t}"]`); expect(await over()).toBeLessThanOrEqual(0); }
+  await openParent(page); expect(await over()).toBeLessThanOrEqual(0);
   await page.click('.gearbtn'); expect(await over()).toBeLessThanOrEqual(0);
-  await page.click('.tabbar button[data-tab="progress"]'); await page.click('[data-tab-go="words"]');
+  await page.click('.tabbar button[data-tab="words"]');
   await expect(page.getByRole("heading", { name: "All words" })).toBeVisible();
   expect(await over()).toBeLessThanOrEqual(0);
 });
 
 test("parent view: before purchase only a sample report and the purchase options; after purchase the real report", async ({ page }) => {
   await signIn(page, "preview@example.com");
-  await page.click('.tabbar button[data-tab="parent"]');
+  await openParent(page);
   await openPin(page, "1357");
   await expect(page.locator(".ppreview")).toContainText("The parent report");
   await expect(page.locator(".ppreview img")).toHaveAttribute("src", "/app/img/parent-preview.jpg");
@@ -134,7 +139,7 @@ test("parent view: before purchase only a sample report and the purchase options
   await expect(page.locator('[data-buy="program"]')).toBeVisible();
   await page.evaluate(() => { const db = __fake.load(), d = 864e5;
     db.entitlements = [{ user_id: USER.id, program_start: new Date().toISOString(), expires_at: new Date(Date.now() + 365 * d).toISOString() }]; __fake.save(db); });
-  await page.reload(); await page.click('.tabbar button[data-tab="parent"]');
+  await page.reload(); await openParent(page);
   await openPin(page, "1357");
   await expect(page.locator(".psum")).toBeVisible(); await expect(page.locator(".ppreview")).toHaveCount(0);
 });
@@ -144,7 +149,7 @@ test("parent view: report email settings are saved; a blank address falls back t
   await page.evaluate(() => { const db = __fake.load(), d = 864e5;   // the report opens once a parent has paid
     db.entitlements = [{ user_id: USER.id, program_start: new Date().toISOString(), expires_at: new Date(Date.now() + 365 * d).toISOString() }]; __fake.save(db); });
   await page.reload(); await expect(page.locator("#go")).toBeVisible();
-  await page.click('.tabbar button[data-tab="parent"]');
+  await openParent(page);
   await openPin(page, "2468");
   await expect(page.getByRole("heading", { name: "Report emails" })).toBeVisible();
   await expect(page.getByText("Leave blank to use family@example.com.")).toBeVisible();
@@ -204,12 +209,13 @@ test.describe("iPhone Safari tab", () => {
 test("650-word program: the trial shows 65 units with Challenge locked; a paid account gets 1 year and the 90-day plan, no promise", async ({ page }) => {
   await signIn(page, "program650@example.com");
   const over = () => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
-  await page.click('.tabbar button[data-tab="progress"]');
+  await page.click('.tabbar button[data-tab="words"]');
   await expect(page.locator(".ulab").first()).toHaveText(/Essential\s*Units 1–35/);
   await expect(page.locator(".ulab").nth(1)).toHaveText(/Challenge\s*Units 36–65/);
   await expect(page.locator(".units .unit")).toHaveCount(110);                // 65 program units + 45 Advanced, shown locked
   await expect(page.locator('[aria-label="Unit 36, locked"]')).toBeVisible();
   await expect(page.locator('[aria-label="Unit 66, Advanced 450, locked"]')).toBeVisible();
+  await page.click('.tabbar button[data-tab="progress"]');                    // progress is on Me, units on Words
   await expect(page.getByText("650 words learned", { exact: false }).first()).toBeVisible();
   expect(await over()).toBeLessThanOrEqual(0);
   // every Challenge word has a Words in Context passage, with its answer first (the app shuffles the choices)
@@ -228,7 +234,7 @@ test("650-word program: the trial shows 65 units with Challenge locked; a paid a
   await expect(page.locator(".proad .road img.a")).toBeVisible();          // mascot A walks the 90-day road
   await expect(page.locator(".proad .pmsg")).toHaveText("Next stop: Day 30.");
   await expect(page.locator('[aria-label="Unit 36, locked"]')).toHaveCount(0);
-  await page.click('.tabbar button[data-tab="parent"]');
+  await openParent(page);
   await openPin(page, "1357");
   await expect(page.getByText(/650 words: 35\d days left/)).toBeVisible();
   await expect(page.locator("[data-buy]")).toHaveCount(1);
@@ -244,7 +250,7 @@ test("Advanced 450: trial sees program + bundle; a program owner sees Advanced l
   const seed = ent => page.evaluate(e => { const db = __fake.load(), d = 864e5, t = n => new Date(Date.now() + n * d).toISOString();
     db.entitlements = [{ user_id: USER.id, program_start: t(e.start), expires_at: t(e.end), advanced_start: e.adv == null ? null : t(e.adv) }];
     db.survey_responses = [{ user_id: USER.id, answer: "skip" }]; __fake.save(db); }, ent);
-  const parent = async () => { await page.click('.tabbar button[data-tab="parent"]');
+  const parent = async () => { await openParent(page);
     if (await page.locator("#pin").count()) { await openPin(page, "2468"); } };
 
   // free trial: the parent can buy the program or the 2-year bundle, nothing else
@@ -256,7 +262,7 @@ test("Advanced 450: trial sees program + bundle; a program owner sees Advanced l
   // program owner: Advanced units are locked; tapping one explains the add-on
   await seed({ start: -20, end: 345, adv: null });
   await page.reload(); await expect(page.locator("#go")).toBeVisible();
-  await page.click('.tabbar button[data-tab="progress"]');
+  await page.click('.tabbar button[data-tab="words"]');
   await page.click('[aria-label="Unit 70, Advanced 450, locked"]');
   await expect(page.locator(".sheet")).toContainText("Add Advanced 450");
   await expect(page.locator(".sheet")).toContainText("one more year of access to all 1,100 words");
@@ -271,10 +277,11 @@ test("Advanced 450: trial sees program + bundle; a program owner sees Advanced l
   await page.click("#lvlGo");
   await expect(page.locator(".levelup.adv")).toHaveCount(0);
   await expect(page.getByText("of 1,100 words")).toBeVisible();
-  await page.click('.tabbar button[data-tab="progress"]');
+  await page.click('.tabbar button[data-tab="words"]');
   await expect(page.locator(".ulab.adv")).toHaveText(/Advanced\s*Units 66–110/);
   await expect(page.locator(".unit.advl")).toHaveCount(0);
   await expect(page.locator(".units .unit")).toHaveCount(110);
+  await page.click('.tabbar button[data-tab="progress"]');
   await expect(page.locator(".proad .ptop b")).toHaveText("90-day plan");            // the 650 come first
   // the first Advanced word studied starts the 60-day Advanced road
   await page.evaluate(() => { ENG.see(DATA[ADV_IDX[0]].w); render(); });
@@ -364,7 +371,7 @@ test("renewal: a student invites a friend; the friend signs up as a 14+ student 
 
 test("renewal: buying needs the parent or guardian box", async ({ page }) => {
   await signIn(page, "guardian@example.com");
-  await page.click('.tabbar button[data-tab="parent"]');
+  await openParent(page);
   await openPin(page, "1212");
   await page.click('[data-buy="program"]');
   await expect(page.locator("#buyMsg")).toContainText("parent or guardian");
@@ -408,13 +415,13 @@ test("free access code: a gift link opens the program after sign-in, no payment;
   expect(await page.evaluate(() => __fake.load().promo_codes.find(c => c.code === "TYPED-CODE").used)).toBe(1);
 });
 
-test("easy to find: Today shows unlock, free code and friends; Friends and Parent are tabs; buying needs no PIN", async ({ page }) => {
+test("easy to find: Today shows unlock, free code and friends; tabs are Today, Words, Team, Me; Parent is inside Me; buying needs no PIN", async ({ page }) => {
   await page.goto("/app/");
   await page.evaluate(() => { const db = __fake.load(); db.promo_codes = [{ code: "TODAY-CODE", kind: "program", days: 365, max_uses: 1, used: 0 }]; __fake.save(db); });
   await signIn(page, "easy@example.com");
   await expect(page.locator(".unlockbar")).toContainText("Free trial");
   await expect(page.locator(".friendstrip [data-tab-go=\"friends\"]")).toBeVisible();
-  await expect(page.locator(".tabbar button")).toHaveText(["Today", "Progress", "Friends", "Parent"]);
+  await expect(page.locator(".tabbar button")).toHaveText(["Today", "Words", "Team", "Me"]);
   // unlock -> parent tab: sample report and purchase right away, no PIN
   await page.click('.unlockbar [data-tab-go="parent"]');
   await expect(page.locator(".ppreview img")).toBeVisible();
@@ -423,7 +430,7 @@ test("easy to find: Today shows unlock, free code and friends; Friends and Paren
   await page.click("#pinAsk"); await expect(page.locator("#pin")).toBeVisible();
   // friends tab
   await page.click('.tabbar button[data-tab="friends"]');
-  await expect(page.getByRole("heading", { name: "Friends", exact: true })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Team", exact: true })).toBeVisible();
   await expect(page.locator("#inviteGo")).toBeVisible(); await expect(page.locator("#gName")).toBeVisible();
   // a free code typed on Today
   await page.click('.tabbar button[data-tab="today"]');
@@ -467,9 +474,18 @@ test("study group: create, a friend joins by link, both see the ranking with tod
   await expect(page.locator(".board li").first()).toContainText("Today");
   await expect(page.locator(".board li.me")).toContainText("Leo");
   await expect(page.locator(".board li.me")).toContainText("Not yet today");
+  // Cheer Mia on: pick one of three stickers with text, then send (no chat, no typing)
   await page.click(".board li:not(.me) [data-g-cheer]");
+  await expect(page.locator(".cpsheet h2")).toHaveText("Cheer Mia on");
+  await expect(page.locator(".cpopt")).toHaveText(["Nice work", "Keep the streak", "You got this"].map(s => new RegExp(s)));
+  await expect(page.locator("#cheerSend")).toBeDisabled();
+  await page.click('[data-cp-kind="streak"]');
+  await expect(page.locator(".cpsheet")).toContainText("Mia will see: Leo cheered you on · Keep the streak");
+  await page.click("#cheerSend");
+  await expect(page.locator(".cpick")).toHaveCount(0);
   await expect(page.locator(".board li:not(.me) [data-g-cheer]")).toBeDisabled();
-  await expect(page.locator(".board li:not(.me) [data-g-cheer]")).toContainText("👏 1");
+  await expect(page.locator(".board li:not(.me) [data-g-cheer]")).toContainText("Cheered 1");
+  expect((await rowsOf(page, "group_cheers")).map(c => c.kind)).toEqual(["streak"]);
   // the badge for joining with a friend's link came along
   await page.click('.tabbar button[data-tab="progress"]');
   await expect(page.locator(".badge.on", { hasText: "Study buddy" })).toBeVisible();
@@ -544,7 +560,7 @@ test("iPhone app: store prices, no web checkout or code box, in-app purchase ope
   await expect(page.locator(".unlockbar")).toContainText("₩39,000");
   await expect(page.locator(".unlockbar")).not.toContainText("free access code");
   await expect(page.locator(".unlockbar .giftform")).toHaveCount(0);
-  await page.click('.tabbar button[data-tab="parent"]');
+  await openParent(page);
   await expect(page.locator(".acct")).toContainText("Apple");                 // refunds go through Apple in the app
   await expect(page.locator("[data-restore]")).toBeVisible();
   await page.check("#guardianOk");
