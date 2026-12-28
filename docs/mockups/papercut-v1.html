@@ -1,0 +1,139 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>A's Saturday · geometric logo + paper-cut character & stickers</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Caveat:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F5EFE1;--ink:#24211F;--sun:#F2C230;--kraft:#D8C29C;--coral:#E7A397;--blue:#A9C0D2;--card:#FFFDF8}
+body{width:1600px;padding:44px;background:#E6E0D5;font-family:Geist,Pretendard,sans-serif;color:var(--ink)}
+h1{font-weight:400;font-size:38px;letter-spacing:-.03em}
+.lede{font:400 14px/1.7 Pretendard,sans-serif;color:#504b46;margin:8px 0 26px;max-width:1240px}
+.sheet{background-color:var(--paper);background-image:linear-gradient(90deg,transparent 58px,#E7B4A8 58px,#E7B4A8 59px,transparent 59px),repeating-linear-gradient(180deg,transparent 0,transparent 27px,#D6DEE4 27px,#D6DEE4 28px);padding:28px 30px 28px 84px;margin-bottom:22px}
+.sheet h2{font-size:20px;font-weight:600;line-height:28px}.sheet h2 em{font-style:normal;color:#8C857C;font-weight:400;margin-right:8px}
+.sheet>p{font:400 13px/28px Pretendard,sans-serif;color:#504b46}
+.flex{display:flex;gap:26px;align-items:flex-end;flex-wrap:wrap;margin-top:10px}
+figure{display:flex;flex-direction:column;align-items:center}
+figcaption{font-family:Caveat,cursive;font-size:21px;color:#6E6862;line-height:28px}
+figure small{font:400 11.5px Pretendard;color:#8C857C}
+.lock{display:flex;align-items:flex-end;gap:0}.lock .wm{margin-left:-4px;line-height:1;padding-bottom:6px}
+.wm{font:500 44px Geist;letter-spacing:-.04em}
+.box{background:var(--card);padding:26px 30px;box-shadow:0 1px 0 #d8cfbf}
+.dark{background:#24211F;color:#F5EFE1}
+.phone{width:330px;height:690px;position:relative;overflow:hidden;box-shadow:0 10px 26px rgba(60,45,25,.16);background-color:var(--paper);background-image:linear-gradient(90deg,transparent 35px,#E7B4A8 35px,#E7B4A8 36px,transparent 36px),repeating-linear-gradient(180deg,transparent 0,transparent 25px,#D6DEE4 25px,#D6DEE4 26px)}
+.ph{position:absolute;left:48px;right:18px}
+.disp{font-weight:300;font-size:30px;letter-spacing:-.04em;line-height:39px}
+.hand{font-family:Caveat,cursive;font-size:19px;color:#6E6862;line-height:26px}
+.btn{background:var(--ink);color:#FBF7EE;font-weight:600;font-size:15px;height:46px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-radius:3px}
+.lab{font-size:10.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#8C857C;line-height:26px}
+.r{display:flex;justify-content:space-between;align-items:center;height:26px;font-size:13px}.r .k{color:#8C857C;font-size:12px}
+.tab{position:absolute;left:0;right:0;bottom:0;height:56px;background:#EFE8D8;border-top:1px solid #D9CFBF;display:grid;grid-template-columns:repeat(4,1fr);align-items:center;text-align:center;font-size:13px;color:#A29A8E}
+.tab b{color:var(--ink);background:linear-gradient(transparent 55%,#F8E08E 55%);padding:0 5px}
+.note{font:400 13px/1.75 Pretendard,sans-serif;color:#504b46;max-width:1240px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="torn" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".08" numOctaves="4" seed="11"/><feDisplacementMap in="SourceGraphic" scale="4.5"/><feDropShadow dx="1.2" dy="2.2" stdDeviation="1.8" flood-color="#5a4630" flood-opacity=".26"/></filter>
+ <filter id="tornS" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".12" numOctaves="3" seed="5"/><feDisplacementMap in="SourceGraphic" scale="2.6"/><feDropShadow dx=".8" dy="1.4" stdDeviation="1.1" flood-color="#5a4630" flood-opacity=".26"/></filter>
+ <filter id="fib"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .4  0 0 0 0 .32  0 0 0 0 .2  0 0 0 .14 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+ <path id="body" d="M100 30c10 0 15 9 20 22l33 108c5 18-3 28-19 29H66c-16-1-24-11-19-29l33-108c5-13 10-22 20-22z"/>
+ <path id="geoA" fill-rule="evenodd" d="M100 40L148 196H122L113 165H87L78 196H52ZM100 92L109 142H91Z"/>
+</defs></svg>
+
+<script>
+const I='#24211F',Y='#F2C230',C='#FFFDF8',K='#D8C29C',R='#E7A397',B='#A9C0D2';
+const torn=(inner,s='torn')=>`<g filter="url(#${s})">${inner}</g>`;
+const tape=(x,y,w,a)=>`<rect x="${x}" y="${y}" width="${w}" height="15" fill="#EADFC6" opacity=".82" transform="rotate(${a} ${x+w/2} ${y+7})"/>`;
+// arm strip from shoulder (x,y) toward angle a (deg, 0 = right, 90 = down)
+const arm=(x,y,a,l=40,f=C)=>`<rect x="0" y="-6.5" width="${l}" height="13" rx="6.5" fill="${f}" transform="translate(${x} ${y}) rotate(${a})"/>`;
+const ink=(d,w=2.6)=>`<g fill="none" stroke="${I}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${d}</g>`;
+const FACE={
+ dot:`<circle cx="89" cy="104" r="3" fill="${I}"/><circle cx="111" cy="104" r="3" fill="${I}"/>${ink('<path d="M95 116q5 3 10 0"/>')}`,
+ happy:ink('<path d="M84 105q5-6 10 0M106 105q5-6 10 0M93 115q7 6 14 0"/>'),
+ wink:`<circle cx="89" cy="104" r="3" fill="${I}"/>${ink('<path d="M106 105q5-5 10 0M94 115q6 5 12 0"/>')}`,
+ wow:`<circle cx="89" cy="103" r="3.4" fill="${I}"/><circle cx="111" cy="103" r="3.4" fill="${I}"/>${ink('<circle cx="100" cy="118" r="4"/>')}`,
+ think:`<circle cx="92" cy="99" r="3" fill="${I}"/><circle cx="114" cy="99" r="3" fill="${I}"/>${ink('<path d="M95 116h10"/>')}`,
+ oops:ink('<path d="M84 100l7 4-7 4M116 100l-7 4 7 4M94 118q6-4 12 0"/>'),
+ calm:ink('<path d="M84 104q5 4 10 0M106 104q5 4 10 0M95 115q5 3 10 0"/>'),
+ sleepy:ink('<path d="M84 105h10M106 105h10M97 116h6"/>'),
+};
+const char=(o)=>`<svg width="${o.w||170}" height="${(o.w||170)*1.15}" viewBox="0 0 200 230" overflow="visible">
+ ${o.back||''}${torn((o.arms||'')+`<use href="#body" fill="${C}"/>`+(o.props||''))}
+ ${tape(70,22,52,-7)}${FACE[o.f]}${o.over||''}</svg>`;
+const POSES=[
+ ['hi','시작 화면 · 인사',{f:'wink',arms:arm(58,140,115)+arm(140,128,-58),over:ink('<path d="M178 70l9-5M182 84l10 1"/>'),back:torn(`<circle cx="160" cy="40" r="14" fill="${Y}"/>`,'tornS')}],
+ ['studying','학습 카드 불러오는 중',{f:'think',arms:arm(62,146,40,36)+arm(138,146,140,36),props:`<rect x="62" y="150" width="78" height="52" fill="${K}" transform="rotate(-6 100 176)"/>`,over:`<text x="76" y="183" font-family="Caveat" font-size="24" fill="${I}" transform="rotate(-6 100 176)">abc…</text>`}],
+ ['hmm?','검색 결과 없음',{f:'think',arms:arm(58,146,110)+arm(140,140,200,34),back:torn(`<text x="148" y="70" font-family="Georgia" font-weight="700" font-size="64" fill="${Y}">?</text>`,'tornS')}],
+ ['done!','오늘 끝',{f:'happy',arms:arm(62,128,-125)+arm(138,128,-55),back:torn(`<rect x="20" y="30" width="12" height="8" fill="${Y}" transform="rotate(20 26 34)"/><rect x="168" y="22" width="10" height="10" fill="${K}" transform="rotate(-15 173 27)"/><circle cx="40" cy="70" r="5" fill="${R}"/><rect x="160" y="70" width="12" height="7" fill="${I}" transform="rotate(35 166 73)"/><path d="M100 4l5 10 11 1-8 7 3 11-11-6-10 6 3-11-8-7 11-1z" fill="${Y}"/>`,'tornS')}],
+ ['Saturday','토요일 · 할 일 없음',{f:'calm',arms:arm(60,140,120)+arm(140,140,60),back:torn(`<circle cx="156" cy="46" r="28" fill="${Y}"/>`,'tornS'),over:`<g fill="${I}"><rect x="78" y="96" width="20" height="13" rx="5"/><rect x="102" y="96" width="20" height="13" rx="5"/></g>${ink('<path d="M98 101h4"/>',2)}`}],
+ ['cheer','응원 받았을 때',{f:'happy',arms:arm(58,146,115)+arm(140,126,-70,44),props:`<circle cx="156" cy="84" r="13" fill="${Y}"/>`,over:ink('<path d="M150 60l-3-7M160 58l1-8M170 63l5-6"/>')}],
+ ['not yet','"Not yet" 누른 뒤',{f:'oops',arms:arm(58,146,110)+arm(140,128,-100,34),back:torn(`<path d="M150 78c4 7 6 10 6 13a6 6 0 0 1-12 0c0-3 2-6 6-13z" fill="${B}"/>`,'tornS')}],
+ ['reminder','밤 8시 알림',{f:'sleepy',arms:arm(60,146,105)+arm(140,146,75),back:torn(`<path d="M168 30a22 22 0 1 0 14 38a18 18 0 1 1-14-38z" fill="${K}"/>`,'tornS'),over:`<text x="138" y="88" font-family="Caveat" font-size="26" fill="${I}">z z</text>`}],
+];
+// stickers, 100x100
+const ST=[
+ ['high five',`<path d="M30 58c0-10 4-14 8-14V22c0-5 8-5 8 0v18-24c0-5 8-5 8 0v24-20c0-5 8-5 8 0v22-14c0-5 8-5 8 0v30c0 16-10 26-24 26S30 74 30 58z" fill="${Y}"/>`,ink('<path d="M20 26l-6-4M18 38h-7"/>',2)],
+ ['streak',`<path d="M50 8c4 14 22 22 22 44a22 22 0 0 1-44 0c0-12 8-16 10-26 4 6 6 10 6 14 4-8 6-18 6-32z" fill="${Y}"/><path d="M50 50c3 6 10 10 10 18a10 10 0 0 1-20 0c0-6 6-10 10-18z" fill="${I}"/>`,''],
+ ['sun',`<circle cx="50" cy="50" r="22" fill="${Y}"/>${[0,45,90,135,180,225,270,315].map(a=>`<rect x="78" y="46" width="14" height="8" rx="2" fill="${K}" transform="rotate(${a} 50 50)"/>`).join('')}`,''],
+ ['love',`<path d="M50 84C20 64 12 48 14 36c2-14 20-20 36-4 16-16 34-10 36 4 2 12-6 28-36 48z" fill="${R}"/>`,''],
+ ['star',`<path d="M50 8l11 26 28 2-21 18 7 28-25-15-25 15 7-28-21-18 28-2z" fill="${Y}"/>`,''],
+ ['done',`<rect x="16" y="16" width="68" height="68" fill="${C}"/>`,ink('<path d="M30 52l13 13 28-30"/>',5)],
+ ['pencil',`<rect x="14" y="40" width="58" height="20" fill="${Y}" transform="rotate(-30 50 50)"/><path d="M72 40l16 10-16 10z" fill="${K}" transform="rotate(-30 50 50)"/><rect x="8" y="40" width="8" height="20" fill="${R}" transform="rotate(-30 50 50)"/>`,ink('<path d="M84 26l4-3"/>',4)],
+ ['words',`<rect x="18" y="22" width="64" height="58" fill="${I}"/><rect x="24" y="28" width="52" height="46" fill="${C}"/>`,`<text x="30" y="58" font-family="Georgia" font-weight="700" font-size="22" fill="${I}">Aa</text><path d="M30 66h36" stroke="${B}" stroke-width="2"/>`],
+ ['league',`<path d="M28 18h44v18c0 14-10 24-22 24S28 50 28 36z" fill="${Y}"/><rect x="44" y="58" width="12" height="14" fill="${K}"/><rect x="32" y="72" width="36" height="10" fill="${I}"/>`,''],
+ ['Free Sat.',`<circle cx="50" cy="50" r="38" fill="${C}"/>`,`<circle cx="50" cy="50" r="33" fill="none" stroke="${I}" stroke-width="2"/><text x="50" y="47" text-anchor="middle" font-family="Geist" font-weight="700" font-size="13" fill="${I}">FREE</text><text x="50" y="62" text-anchor="middle" font-family="Geist" font-weight="700" font-size="11" fill="${I}">SATURDAY</text><circle cx="72" cy="30" r="5" fill="${Y}"/>`],
+];
+const sticker=(s,w=86,f='torn')=>`<svg width="${w}" height="${w}" viewBox="0 0 100 100" overflow="visible">${torn(s[1],f)}${s[2]}</svg>`;
+const geo=(h,ink=I)=>`<svg height="${h}" width="${h*0.9}" viewBox="40 22 135 178"><use href="#geoA" fill="${ink}"/><circle cx="133" cy="40" r="15" fill="${Y}"/></svg>`;
+const icon=(px)=>`<svg width="${px}" height="${px}" viewBox="0 0 100 100" style="filter:drop-shadow(0 1px 2px rgba(0,0,0,.18))"><clipPath id="q${px}"><rect width="100" height="100" rx="22.5"/></clipPath><g clip-path="url(#q${px})"><rect width="100" height="100" fill="#F5EFE1"/>${px>40?'<line x1="0" y1="85" x2="100" y2="85" stroke="#9FB6C8" stroke-width="1.6"/><line x1="12" y1="0" x2="12" y2="100" stroke="#E7A397" stroke-width="1.6"/>':''}<g transform="translate(-3 -16.5) scale(.52)"><use href="#geoA" fill="${I}"/><circle cx="133" cy="40" r="15" fill="${Y}"/></g></g></svg>`;
+
+document.write(`<h1>Geometric A logo · paper-cut character & stickers</h1>
+<p class="lede">로고는 10종 중 <b>01 기하 도형 A</b>(굵은 A + 노란 원)로, 캐릭터와 응원 이모지는 <b>06 종이 오리기</b>로 통일했습니다. 종이 4색(크림·노랑·크라프트·먹)과 노트 여백선의 연한 빨강·파랑만 쓰고, 표정은 먹펜으로 작게 그렸습니다. 앱 화면은 다이어리 꾸미기처럼 스티커와 마스킹테이프를 "조금만" 붙였습니다.</p>
+
+<div class="sheet"><h2><em>01</em>로고 — Geometric A</h2><p>노란 원은 A's의 아포스트로피 자리. 앱 아이콘은 이미 정한 노트 바탕(C Notebook) 위에 A만 기하 도형으로 바꿨습니다.</p>
+<div class="flex" style="align-items:center;gap:22px">
+ <div class="box lock">${geo(64)}<span class="wm">s Saturday</span></div>
+ <div class="box lock dark">${geo(64,'#F5EFE1')}<span class="wm">s Saturday</span></div>
+ <div class="box lock" style="flex-direction:column;gap:6px">${geo(84)}<span style="font:500 26px Geist;letter-spacing:-.03em">A's Saturday</span><span style="font:600 10px Geist;letter-spacing:.14em;color:#8C857C">VOCABULARY BOOSTER</span></div>
+ <div class="box" style="display:flex;gap:18px;align-items:flex-end">${[120,76,48,32,16].map(p=>`<figure>${icon(p)}<small>${p}px</small></figure>`).join('')}</div>
+</div></div>
+
+<div class="sheet"><h2><em>02</em>캐릭터 — 표정과 동작 8가지</h2><p>크림색 종이를 손으로 찢은 A 몸통, 마스킹테이프로 노트에 붙어 있습니다. 팔은 종이 띠, 소품(카드·해·물음표)도 오린 종이. 얼굴은 먹펜 점과 선뿐이라 과하게 귀엽지 않습니다.</p>
+<div class="flex">${POSES.map(([n,u,o])=>`<figure>${char({...o,w:150})}<figcaption>${n}</figcaption><small>${u}</small></figure>`).join('')}</div></div>
+
+<div class="sheet"><h2><em>03</em>응원·상태 스티커 10종 (이모지 대체)</h2><p>지금 쓰는 이모지(👋🔥☀️❤️⭐ 등)를 같은 종이 스티커로 바꿉니다. 응원 보내기, 연속 학습, 리그, 완료 체크에 씁니다.</p>
+<div class="flex">${ST.map(s=>`<figure>${sticker(s)}<figcaption>${s[0]}</figcaption></figure>`).join('')}</div>
+<div class="flex" style="margin-top:6px;align-items:center"><small style="font:400 12px Pretendard;color:#8C857C;width:120px">작은 크기(22px)</small>${ST.map(s=>sticker(s,22,'tornS')).join('')}</div></div>
+
+<div class="sheet"><h2><em>04</em>노트 꾸미기 — 앱 화면</h2><p>공부하는 화면(단어 카드)에는 꾸미기를 넣지 않고, 하루의 시작·끝·토요일에만 스티커가 붙습니다. 매일 붙는 스티커가 조금씩 달라져(요일별 동작, 받은 응원) 지루하지 않게.</p>
+<div class="flex" style="gap:30px;align-items:flex-start">
+ <div class="phone">
+  <div class="ph" style="top:20px;display:flex;justify-content:space-between;align-items:center;height:26px"><span style="display:flex;align-items:center;gap:6px">${geo(20)}<b style="font:500 16px Geist;letter-spacing:-.03em">s Saturday</b></span><span class="hand">Thu · Dec 24</span></div>
+  <div style="position:absolute;right:6px;top:66px;transform:rotate(6deg)">${char({...POSES[0][2],w:96})}</div>
+  <div class="ph" style="top:78px"><div class="lab">Day 4 of 5</div><div class="disp">Thursday.<br>One more day<br>after this.</div></div>
+  <div class="ph" style="top:234px;display:grid;grid-template-columns:repeat(3,1fr)">${[['10','new'],['18','review'],['15','min']].map(([a,b])=>`<div><div style="font:300 28px Geist;letter-spacing:-.04em;line-height:30px">${a}</div><div class="hand" style="line-height:20px">${b}</div></div>`).join('')}</div>
+  <div class="ph r" style="top:300px"><span>Today starts with <b style="background:linear-gradient(transparent 55%,#F8E08E 55%)">undermine</b></span></div>
+  <div class="ph btn" style="top:338px"><span>Start</span><span>→</span></div>
+  <div class="ph" style="top:404px;display:grid;grid-template-columns:repeat(7,1fr);text-align:center">${['M','T','W','T','F','S','S'].map((d,i)=>`<div style="height:52px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center"><div style="height:28px">${i<3?sticker(ST[4],24,'tornS'):i===5?sticker(ST[2],24,'tornS'):''}</div><span class="lab" style="${i===3?'border:1.4px solid #6E6862;border-radius:50%;width:24px;line-height:22px':''}">${d}</span></div>`).join('')}</div>
+  <div class="ph" style="top:478px"><div class="lab">Cheers</div>
+   <div class="r"><span style="display:flex;align-items:center;gap:8px">${sticker(ST[0],22,'tornS')} Mom</span><span class="k">7:40 PM</span></div>
+   <div class="r"><span style="display:flex;align-items:center;gap:8px">${sticker(ST[1],22,'tornS')} Jun · 12-day streak</span><span class="k">6:15 PM</span></div></div>
+  <div class="tab"><b>Today</b><span>Words</span><span>Team</span><span>Me</span></div>
+ </div>
+ <div class="phone">
+  <div style="position:absolute;left:50%;top:120px;transform:translateX(-50%)">${char({...POSES[3][2],w:150})}</div>
+  <div class="ph" style="top:330px;text-align:center;left:36px"><div class="lab">Thursday · done</div><div class="disp">Four down.<br>One to go.</div><div class="hand">+10 words · 14 min</div></div>
+  <div class="ph" style="top:500px;left:60px;right:30px;background:#FFFDF8;padding:12px 14px;box-shadow:0 4px 12px rgba(70,50,20,.1);transform:rotate(-1.5deg);display:flex;gap:10px;align-items:center">${sticker(ST[1],30,'tornS')}<div style="font-size:13px"><b>Send Jun a cheer?</b><div class="hand" style="line-height:18px">he's on day 12</div></div></div>
+  <div style="position:absolute;left:100px;top:492px">${tape(0,0,46,-12).replace('<rect','<svg width="60" height="30" overflow="visible"><rect')}</svg></div>
+  <div class="ph btn" style="top:600px;left:36px"><span>Back to Today</span><span>→</span></div>
+ </div>
+ <div class="phone">
+  <div class="ph" style="top:20px;display:flex;justify-content:space-between;align-items:center;height:26px"><span style="display:flex;align-items:center;gap:6px">${geo(20)}<b style="font:500 16px Geist;letter-spacing:-.03em">s Saturday</b></span><span class="hand">Sat · Dec 26</span></div>
+  <div style="position:absolute;left:50%;top:84px;transform:translateX(-50%)">${char({...POSES[4][2],w:160})}</div>
+  <div style="position:absolute;right:22px;top:250px;transform:rotate(-12deg)">${sticker(ST[9],80)}</div>
+  <div class="ph" style="top:316px;text-align:center;left:36px"><div class="disp">It's Saturday.<br>Nothing due.</div><div class="hand">you finished all five weekdays.</div></div>
+  <div class="ph" style="top:440px;display:grid;grid-template-columns:repeat(7,1fr)">${['M','T','W','T','F','S','S'].map((d,i)=>`<div style="text-align:center"><div style="height:28px;display:flex;justify-content:center">${i<5?sticker(ST[4],24,'tornS'):i===5?sticker(ST[2],26,'tornS'):''}</div><span class="lab">${d}</span></div>`).join('')}</div>
+  <div class="ph" style="top:520px"><div class="lab">If you feel like it</div><div class="r"><span>Look back at this week's 50 words</span><span class="k">→</span></div><div class="r"><span>5 tricky words, 3 minutes</span><span class="k">→</span></div></div>
+  <div class="tab"><b>Today</b><span>Words</span><span>Team</span><span>Me</span></div>
+ </div>
+</div></div>
+<p class="note"><b>상표 메모</b> · 기하 도형 A는 단순한 알파벳 한 글자라 단독으로는 식별력이 약합니다. 출원은 "A + 노란 원 + s Saturday" 전체 표장으로, 캐릭터는 별도 도형 상표로 검토하세요. 확정되면 앱 아이콘·파비콘·공유 이미지를 이 A로 다시 만들고, 종이 질감은 실제 종이를 오려 스캔한 원화로 바꾸면 더 사람 손 느낌이 납니다.</p>`);
+</script>
+</body></html>
