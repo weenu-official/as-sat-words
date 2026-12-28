@@ -102,7 +102,7 @@ export const T = {
     answers: "Questions answered", newWords: "New words", none: "No study yet",
     milestones: "This week's milestones", mLearned: "{n} words learned", mStreak: "{n}-day streak", mUnit: "Unit {n} test passed",
     open: "Open A's Saturday", minutes: "{m} min", of: "{a} of {b}",
-    footer: "You get this email because reports are on in A's Saturday (Settings › Parent view).",
+    footer: "You get this email because reports are on in A's Saturday (Me › Parent).",
     unsubWeekly: "Stop weekly reports", unsubDaily: "Stop daily summaries", unsubAll: "Stop all report emails",
     tag: "Learn with friends. Cheer from parents. Free Saturday.",
     company: "Weenu Co., Ltd. · 2F, 87 Seongdeokjeong-gil, Seongdong-gu, Seoul, Korea",
@@ -123,7 +123,7 @@ export const T = {
     answers: "푼 문제", newWords: "새 단어", none: "아직 학습 기록이 없습니다",
     milestones: "이번 주에 이룬 것", mLearned: "단어 {n}개 익힘", mStreak: "{n}일 연속 학습", mUnit: "유닛 {n} 테스트 통과",
     open: "A's Saturday 열기", minutes: "{m}분", of: "{b}개 중 {a}개",
-    footer: "A's Saturday에서 리포트 받기를 설정하셔서 보내 드리는 메일입니다 (설정 › 부모 화면).",
+    footer: "A's Saturday에서 리포트 받기를 설정하셔서 보내 드리는 메일입니다 (Me › Parent).",
     unsubWeekly: "주간 리포트 그만 받기", unsubDaily: "일일 요약 그만 받기", unsubAll: "리포트 메일 모두 그만 받기",
     tag: "Learn with friends. Cheer from parents. Free Saturday.",
     company: "주식회사 위누 · 서울특별시 성동구 성덕정길 87, 2층",
@@ -144,7 +144,7 @@ export const T = {
     answers: "答题数", newWords: "新单词", none: "还没有学习记录",
     milestones: "本周达成", mLearned: "已掌握{n}个单词", mStreak: "连续学习{n}天", mUnit: "通过第{n}单元测试",
     open: "打开 A's Saturday", minutes: "{m}分钟", of: "{b}个中的{a}个",
-    footer: "您收到此邮件，是因为在 A's Saturday 中开启了学习报告（设置 › 家长页面）。",
+    footer: "您收到此邮件，是因为在 A's Saturday 中开启了学习报告（Me › Parent）。",
     unsubWeekly: "停止接收每周报告", unsubDaily: "停止接收每日摘要", unsubAll: "停止接收所有报告邮件",
     tag: "Learn with friends. Cheer from parents. Free Saturday.",
     company: "Weenu Co., Ltd. · 2F, 87 Seongdeokjeong-gil, Seongdong-gu, Seoul, Korea",
@@ -193,24 +193,25 @@ export function render({ st, lang, name, links, seed = 0 }) {
     : [[L.time, fill(L.minutes, { m: st.minutes })], [L.answers, String(st.answers)], [L.newWords, String(st.newWords)], [L.acc, st.accuracy == null ? "–" : st.accuracy + "%"]];
   const unsub = weekly ? [[L.unsubWeekly, links.unsub.weekly]] : [[L.unsubDaily, links.unsub.daily]];
   unsub.push([L.unsubAll, links.unsub.all]);
-  const ink = "#1B2556", muted = "#5F6478", rule = "#E9DFCC";
+  const ink = "#1C1A18", muted = "#6E6862", rule = "#EEE8DC", yel = "#F2C230", bg = "#F4EFE4";   // design v11: ink and yellow
   const dayCells = weekly ? st.days.map(x => {
     const wd = L.weekdays[new Date(x.day + "T00:00:00Z").getUTCDay()];
-    return `<td align="center" style="padding:0 3px"><div style="width:30px;height:30px;line-height:30px;border-radius:8px;background:${x.on ? ink : "#EFE6D4"};color:#fff;font-size:14px">${x.on ? "&#10003;" : "&nbsp;"}</div><div style="font-size:11px;color:${muted};margin-top:3px">${esc(wd)}</div></td>`; }).join("") : "";
+    return `<td align="center" style="padding:0 3px"><div style="width:30px;height:30px;line-height:30px;border-radius:8px;background:${x.on ? yel : "#EFE8DA"};color:${ink};font-weight:800;font-size:14px">${x.on ? "&#10003;" : "&nbsp;"}</div><div style="font-size:11px;color:${muted};margin-top:3px">${esc(wd)}</div></td>`; }).join("") : "";
   const html = `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(subject)}</title></head>
-<body style="margin:0;background:#FBF5EA;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:${ink}">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FBF5EA"><tr><td align="center" style="padding:24px 12px">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#fff;border:1px solid ${rule};border-radius:14px">
-<tr><td style="padding:22px 22px 6px"><div style="font-size:13px;font-weight:700;color:${muted}">${nt("A's Saturday")}</div>
-<h1 style="margin:6px 0 0;font-size:22px;line-height:1.3">${safe(fill(weekly ? L.weekTitle : L.dailyTitle, { n }), n)}</h1></td></tr>
+<body style="margin:0;background:${bg};font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:${ink}">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${bg}"><tr><td align="center" style="padding:24px 12px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px"><tr><td align="left"><span style="display:inline-block;background:${yel};color:${ink};font-size:12px;font-weight:700;letter-spacing:.08em;padding:8px 14px 6px;border-radius:10px 10px 0 0">${weekly ? "WEEKLY" : "TODAY"}</span></td></tr></table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#fff;border-top:5px solid ${yel};border-radius:0 16px 16px 16px">
+<tr><td style="padding:20px 22px 6px"><div style="font-size:13px"><span style="display:inline-block;background:${yel};color:${ink};font-weight:800;padding:3px 6px;border-radius:3px 0 0 3px">${nt("A's")}</span><span style="display:inline-block;background:#FFFDF8;color:${ink};padding:3px 7px;border-left:2px solid ${yel}">${nt("Saturday")}</span></div>
+<h1 style="margin:10px 0 0;font-size:22px;line-height:1.3;color:${ink}">${safe(fill(weekly ? L.weekTitle : L.dailyTitle, { n }), n)}</h1></td></tr>
 ${weekly ? `<tr><td style="padding:14px 19px 4px"><table role="presentation" cellpadding="0" cellspacing="0"><tr>${dayCells}</tr></table></td></tr>` : ""}
 <tr><td style="padding:10px 22px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
 ${rows.map(r => `<tr><td style="padding:8px 0;border-bottom:1px solid ${rule};font-size:14px;color:${muted}">${esc(r[0])}</td><td align="right" style="padding:8px 0;border-bottom:1px solid ${rule};font-size:15px;font-weight:700">${esc(r[1])}</td></tr>`).join("")}
 </table></td></tr>
 ${st.milestones.length && weekly ? `<tr><td style="padding:6px 22px"><div style="font-size:13px;font-weight:700">${esc(L.milestones)}</div><div style="font-size:14px;margin-top:4px">${st.milestones.map(m => esc(milestoneText(m, L))).join(" · ")}</div></td></tr>` : ""}
-${st.missed.length ? `<tr><td style="padding:6px 22px"><div style="font-size:13px;font-weight:700">${esc(L.missed)}</div><div style="font-size:15px;margin-top:4px;font-family:Georgia,serif">${nt(st.missed.map(esc).join(", "))}</div></td></tr>` : ""}
+${st.missed.length ? `<tr><td style="padding:6px 22px"><div style="font-size:13px;font-weight:700">${esc(L.missed)}</div><div style="font-size:15px;font-weight:700;margin-top:4px">${nt(st.missed.map(esc).join(", "))}</div></td></tr>` : ""}
 ${coach ? `<tr><td style="padding:10px 22px"><div style="border-top:1px solid ${rule};padding-top:12px;font-size:14px;line-height:1.5">${safe(coach, n)}</div></td></tr>` : ""}
-<tr><td style="padding:10px 22px 22px"><a href="${esc(links.app)}" style="display:inline-block;background:${ink};color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 18px;border-radius:10px">${safe(L.open)}</a></td></tr>
+<tr><td style="padding:10px 22px 22px"><a href="${esc(links.app)}" style="display:inline-block;background:${ink};color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:13px 18px;border-radius:12px">${safe(L.open)} &rarr;</a></td></tr>
 </table>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px"><tr><td style="padding:14px 8px;font-size:12px;line-height:1.6;color:${muted}">
 ${nt(esc(L.tag))}<br>${safe(L.footer)}<br>${unsub.map(u => `<a href="${esc(u[1])}" style="color:${muted}">${esc(u[0])}</a>`).join(" · ")}<br>

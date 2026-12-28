@@ -480,6 +480,60 @@ body.nosample .morebtn{display:none}
 .psum .two>div+div{border-left:1px solid var(--rule);padding-left:14px}
 .coach{margin-top:12px;border-top:1px solid var(--rule);padding-top:12px;font-size:14px;color:var(--muted)}
 .rowlink small{display:block;font-size:13px;font-weight:500;color:var(--muted);margin-top:2px}.merows{margin-top:18px;display:grid;gap:10px}.merows .rowlink{margin:0}
+/* notebook pieces */
+.tape.rot{transform:rotate(-6deg);font-size:13px}
+.qc{margin-top:22px}.qhead{display:flex;justify-content:space-between;align-items:flex-end}
+.qtab{background:var(--gold);color:var(--ink);font:700 12.5px/1 var(--word);letter-spacing:.08em;text-transform:uppercase;padding:10px 14px 8px;border-radius:10px 10px 0 0}
+.qaside{display:inline-flex;align-items:center;gap:4px;font:500 13px var(--sans);color:var(--muted);padding-bottom:6px}.qaside .stk{vertical-align:-4px}
+.qbody{background:#fff;border-top:5px solid var(--gold);border-radius:0 16px 16px 16px;box-shadow:0 10px 28px rgba(70,50,20,.10);padding:18px}
+.qc.goal{padding:0;background:none;box-shadow:none;border:0}
+.drow{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.dayh{font:700 36px/1.1 var(--word);letter-spacing:-.02em;margin:16px 0 4px}.daysub{font:500 17px var(--sans);color:var(--sub);margin:0}.c{text-align:center}
+.pnums{display:grid;grid-template-columns:repeat(3,1fr)}.pnums b{display:block;font:700 30px/1.1 var(--word)}.pnums span{font:500 13px var(--sans);color:var(--muted)}
+.pfirst{font:500 15px var(--sans);color:var(--sub);margin:14px 0}.hlw{color:var(--ink);background:linear-gradient(transparent 58%,var(--mark) 58%)}
+.btn.arrow{display:flex;justify-content:space-between;align-items:center;padding:0 18px;width:100%}
+.qrow{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:48px;background:none;border:0;border-top:1px solid var(--rule);font:600 15px var(--sans);color:var(--ink);cursor:pointer;padding:0}.qrow:first-child{border-top:0}.qrow:disabled{opacity:.5}
+.wkst{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;margin:22px 0 0}.wkst i{display:flex;height:36px;justify-content:center;align-items:center}
+.wkst span{font:600 12px var(--sans);color:var(--muted)}.wkst span.now{color:var(--ink);box-shadow:inset 0 -2px 0 var(--gold);padding:0 3px}
+.cheersT{margin-top:18px}
+.satday{text-align:center}.satday .drow{text-align:left}.satmas{width:150px;height:auto;margin:10px auto 0;display:block}
+/* Words */
+.thead{display:flex;justify-content:space-between;align-items:baseline}.thead h1{margin-bottom:12px}
+.tape.r{transform:rotate(1.5deg);margin-top:18px}.tape.light{background:#FFFDF8;color:#8C857C;transform:rotate(-1.5deg)}
+.un{font:700 24px var(--word)}.ubar{height:6px;border-radius:3px;background:#EEE8DC;margin:10px 0 8px}.ubar i{display:block;height:6px;border-radius:3px;background:var(--gold)}
+.wrow{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:40px;background:none;border:0;border-top:1px solid var(--line);font:700 17px var(--word);color:var(--ink);padding:0;cursor:pointer}
+.wrow .meter em{display:none}
+.urow{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:52px;background:none;border:0;border-bottom:1px solid #D9CFBF;font:700 17px var(--word);color:var(--ink);padding:0;cursor:pointer}
+.urow span{display:inline-flex;align-items:center;gap:8px}.urow.next{border:0;cursor:default}
+.allunits{margin-top:18px}.allunits summary{font:700 17px var(--word);cursor:pointer;padding:8px 0}
+.nowords{text-align:center;margin:18px 0}.nowords img{width:110px;height:auto}.nowords h2{font:700 24px var(--word);margin:8px 0 4px}
+/* Me */
+.bstk{display:flex;align-items:center;gap:10px;margin:18px 0 6px}
+.setrows{margin-top:8px}.srow{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:52px;background:none;border:0;border-bottom:1px solid #D9CFBF;font:500 16px var(--sans);color:var(--ink);padding:0;cursor:pointer}
+.srow .muted{font-size:14px}
+/* Team */
+.tape.r2{transform:rotate(2deg)}
+.pillseg{display:grid;grid-template-columns:1fr 1fr;background:#EDE5D5;border-radius:10px;padding:3px;border:0;margin:4px 0 0}
+.pillseg button{border:0;border-radius:8px;background:none;font:600 14px var(--sans);color:var(--muted);min-height:34px}
+.seg.pillseg button[aria-selected="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.group.qc{background:none;box-shadow:none;border:0;padding:0}
+.group .board{margin:0}.board li{border:0;border-top:1px solid var(--line);background:none}.board li:first-child{border-top:0}
+.board li.me{background:var(--mark);border-radius:8px;border-top-color:transparent}.board li.me+li{border-top-color:transparent}
+.board .who em{font-style:normal;font-weight:700}.board .who .stk{vertical-align:-3px}
+.cheerlist{list-style:none;padding:0;margin:4px 0 0}.cheerlist li{display:flex;justify-content:space-between;align-items:center;min-height:54px;border-bottom:1px solid #D9CFBF}
+.cheerlist li>span b{font:600 16px var(--sans);margin-right:8px}
+.cheerlist .ch{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);border-radius:10px;font:700 14px var(--sans);padding:7px 12px;cursor:pointer}
+.cheerlist .ch:disabled{border-color:var(--rule);color:var(--muted)}.cheerlist .ch em{font-style:normal;color:var(--muted)}
+.lhead{display:flex;align-items:center;gap:14px;background:none;box-shadow:none;border:0;padding:0;margin-top:18px}
+.lhead .tier{background:none!important;color:var(--ink);padding:0;font:inherit;border:0}.lhead .lrank{font:700 48px/1 var(--word)}.lhead div{display:flex;flex-direction:column}.lhead div>span{font-size:13px;color:var(--muted)}.lhead .stk{margin-left:auto}
+.lboard li.cut{display:flex;align-items:center;gap:8px;min-height:28px;font:700 10px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:0}
+.lboard li.cut::before,.lboard li.cut::after{content:"";flex:1;border-top:1.5px dashed #CFC6B6}.lboard li.cut+li{border-top:0}
+/* Parent */
+.psum{background:none;box-shadow:none;border:0;padding:0}.psum .dayh{margin-top:14px}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;row-gap:14px}.pgrid b{display:block;font:700 22px var(--word)}.pgrid span{font:500 13px var(--sans);color:var(--muted)}
+.tricky{font:700 17px var(--word);margin:0}
+/* study screens: no header, the session bar is the top (design v11) */
+body.sess header{display:none}body.sess .wrap{padding-top:8px}
 /* cheer picker */
 .cpick{position:fixed;inset:0;z-index:30}.cpbg{position:absolute;inset:0;background:rgba(28,26,24,.45)}
 .cpsheet{position:absolute;left:0;right:0;bottom:0;max-width:560px;margin:0 auto;background:var(--bg);border-radius:20px 20px 0 0;padding:12px 20px calc(20px + env(safe-area-inset-bottom,0px));animation:fade .2s ease-out both}
@@ -924,6 +978,19 @@ function exLine(i,x){const o=DATA[i];let h=esc(x.e);if(x.c)h=h.replace(bnd(x.c),
 function exBlock(i){const all=xs(i),list=all.slice(0,SHOWN[i]||0);return `<div class="more" data-more="${i}">${list.map(x=>exLine(i,x)).join("")}${(SHOWN[i]||0)<all.length?`<button class="morebtn" data-morebtn="${i}">+ ${list.length?"Another example":"More examples"} <span class="small muted">(${all.length-list.length} left)</span></button>`:""}</div>`}
 function moreExamples(i,box){SHOWN[i]=(SHOWN[i]||0)+1;const t=document.createElement("div");t.innerHTML=exBlock(i);box.replaceWith(t.firstElementChild)}
 
+/* ---------- notebook pieces (design v11) ---------- */
+const WD=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const dowOf=n=>new Date(n*86400000).getUTCDay();
+const shortDate=n=>new Date(n*86400000).toLocaleDateString("en-US",{timeZone:"UTC",weekday:"short"})+" · "+new Date(n*86400000).toLocaleDateString("en-US",{timeZone:"UTC",month:"short",day:"numeric"});
+const tape=(s,cls)=>`<span class="tape${cls?" "+cls:""}">${s}</span>`;
+const stk=(name,w,alt)=>`<img class="stk" src="${PC.sticker(name)}" width="${w||22}" height="${w||22}" alt="${alt||""}">`;
+function qcard(tab,body,o={}){return `<section class="qc${o.cls?" "+o.cls:""}"${o.label?` aria-label="${o.label}"`:""}><div class="qhead"><span class="qtab">${tab}</span>${o.aside?`<span class="qaside">${o.aside}</span>`:""}</div><div class="qbody">${body}</div></section>`}
+// Mon..Sun of this week: a check sticker on days studied, the sun on a free Saturday, today underlined
+function weekStickers(){const t=dayNum(),days=logDays(),mon=t-((dowOf(t)+6)%7);
+  return `<div class="wkst" role="img" aria-label="This week: ${[0,1,2,3,4,5,6].filter(k=>days.has(mon+k)).length} days studied">${["M","T","W","T","F","S","S"].map((d,k)=>{const n=mon+k;
+    const ic=days.has(n)?stk("done",34):(k===5&&n<=t&&!days.has(n))?stk("sun",32):"";
+    return `<div><i>${ic}</i><span class="${n===t?"now":""}">${d}</span></div>`}).join("")}</div>`}
+
 /* ---------- word card pieces (design v11) ---------- */
 const PN={v:"Verb",n:"Noun",adj:"Adjective",adv:"Adverb",prep:"Preposition",conj:"Conjunction"};
 const METER={new:0,learning:1,review:3,mastered:4};
@@ -1356,17 +1423,27 @@ function renderToday(){
   const missed=missedTop(3);
   const trialLine=!paid()&&!trialDone()?`<p class="sub">Free trial · ${counts(PROG_IDX.slice(0,FREE_WORDS)).learned} of 30 words learned (Units 1 to 3)</p>`:"";
   const plan=remain===0?"Today's plan is finished.":`${nw} new word${nw===1?"":"s"}${due?` · ${Math.min(due,40)} review${due===1?"":"s"}`:""} · about ${mins} min${nCheck?` · includes ${nCheck} quick check${nCheck===1?"":"s"}`:""}`;
-  app.innerHTML=`<div class="hello"><div><h1>${greet}${state.settings.name?", "+esc(state.settings.name):""}</h1>
-      <div class="meta">${st?`<span>${FLAME}${st}-day streak</span>`:""}<span>Last 7 days ${fmtMin(wk.ms)}</span></div></div></div>
+  const dw=dowOf(t),wkday=dw>=1&&dw<=5,sat=dw===6&&due===0;
+  const sub=dayDone?(dw===5?"Done. Saturday is free.":"Done for today. See you tomorrow."):wkday?(dw===5?"Last day before Free Saturday.":(5-dw===1?"One more day after this.":(5-dw)+" more days after this.")):dw===0?"A fresh week starts tomorrow.":"Nothing is required today.";
+  const first=nw?DATA[newList()[0]]:null;
+  const nums=remain?`<div class="pnums"><div><b>${nw}</b><span>new</span></div><div><b>${Math.min(due,40)}</b><span>review</span></div><div><b>${mins}</b><span>min</span></div></div>`:`<div class="pnums"><div><b>${L.n||0}</b><span>new today</span></div><div><b>${L.a||0}</b><span>answers</span></div><div><b>${Math.max(1,Math.round(todayMs/60000))}</b><span>min</span></div></div>`;
+  const planBody=nums+`
+      <p class="pfirst">${remain===0?"Today's plan is finished."+(nCheck?"":""):first?`First new word: <b class="hlw">${esc(first.w)}</b>`:`${Math.min(due,40)} words to review`}${nCheck&&remain?` · includes ${nCheck} quick check${nCheck===1?"":"s"}`:""}</p>
+      ${todayMs>0&&!dayDone?`<div class="gbar" role="progressbar" aria-label="Minutes studied today" aria-valuemin="0" aria-valuemax="${state.settings.minutes}" aria-valuenow="${Math.round(todayMs/60000)}"><i style="width:${gp}%"></i>${minAt<100?`<span class="min" style="left:${minAt}%"></span>`:""}</div><p class="sub" style="margin:-4px 0 10px">${fmtMin(todayMs)} so far · 5 minutes counts as done.</p>`:""}
+      ${remain===0?(dayDone?`<p class="done-tag">✓ Done for today</p>`:"")+(trialDone()?"":`<button class="btn ghost wide arrow" id="more"><span>Learn 5 bonus words</span><span aria-hidden="true">→</span></button>`):`<button class="btn start arrow" id="go"><span>${done?"Continue":"Start"}</span><span aria-hidden="true">→</span></button>`}
+      ${trialLine}${goalLine()||planLine()}`;
+  const cheersToday=(GROUPS||[]).flatMap(g=>(MYCHEERS[g.id]||[]));
+  if(!DEMO&&GROUPS&&GROUPS[0]&&!CHEERS_TRIED[GROUPS[0].id]){CHEERS_TRIED[GROUPS[0].id]=1;loadBoard(GROUPS[0].id).then(()=>{if(tab==="today"&&!S)render()})}
+  app.innerHTML=`${sat?`<div class="satday"><div class="drow">${tape("Free Saturday","rot")}<span class="muted small">${shortDate(t)}</span></div>
+      <img class="satmas" src="${PC.pose("Saturday")}" alt="The A's Saturday paper character in sunglasses">
+      <h1 class="dayh c">It's Saturday.<br>Nothing due.</h1><p class="daysub c">${[1,2,3,4,5].every(k=>logDays().has(t-6+k))?"You finished all five weekdays.":"Rest, or warm up if you like."}</p></div>`
+    :`<div class="dayhead"><div class="drow">${tape(wkday?"Day "+dw+" of 5":WD[dw])}<span class="muted small">${shortDate(t)}</span></div>
+      <h1 class="dayh">${WD[dw]}.</h1><p class="daysub">${sub}</p></div>`}
     ${syncMode==="local"&&!DEMO?`<p class="offline">Offline: your answers are saved on this device and sent when you're back online.</p>`:""}
-    <section class="goal" aria-label="Today's goal">
-      <div class="row"><h2>Today's goal</h2>${dayDone?`<span class="done-tag">✓ Done for today</span>`:`<span class="small muted">${fmtMin(todayMs)} so far</span>`}</div>
-      <p class="sub" style="margin-top:-6px">${plan}</p>
-      <div class="gbar" role="progressbar" aria-label="Minutes studied today" aria-valuemin="0" aria-valuemax="${state.settings.minutes}" aria-valuenow="${Math.round(todayMs/60000)}"><i style="width:${gp}%"></i>${remain&&minAt<100?`<span class="min" style="left:${minAt}%"></span>`:""}</div>
-      ${dayDone?"":`<p class="sub" style="margin-top:-6px">5 minutes counts as done.</p>`}
-      ${remain===0?(trialDone()?"":`<button class="btn ghost wide" id="more">Learn 5 bonus words</button>`):`<button class="btn start" id="go">${done?"Continue":"Start"}</button>`}
-      ${trialLine}${goalLine()||planLine()}
-    </section>
+    ${sat?qcard("If you feel like it",`<button class="qrow" id="more"${trialDone()?" disabled":""}><span>5 new words</span><span class="muted">about 3 min →</span></button><button class="qrow" data-tab-go="words"><span>Look back at your words</span><span class="muted">Words →</span></button>`,{cls:"goal",label:"If you feel like it"})
+      :qcard("Today's plan",planBody,{cls:"goal",label:"Today's plan",aside:st?`${stk("streak",18)}${st}-day streak`:""})}
+    ${weekStickers()}
+    ${cheersToday.length?`<div class="cheersT"><p class="sect">Cheers</p>${cheersToday.map(c=>`<p class="mych">${stk((CHEERS.find(x=>x.k===c.kind)||CHEERS[0]).s,20)}<span><b>${esc(shownNick(c.nick||"A friend"))}</b> cheered you on · ${esc(cheerLabel(c.kind))}</span></p>`).join("")}</div>`:""}
     ${!paid()&&!trialDone()?unlockBarHTML():""}
     ${raceHTML()}
     ${(()=>{const ms=todayMilestone();return ms?`<p class="milestone"><span aria-hidden="true">✓</span> ${ms}</p>`:""})()}
@@ -1377,18 +1454,24 @@ function renderToday(){
     ${levelUpHTML()}
     ${testReadyHTML()}
     ${friendStripHTML()}
-    <section class="overall" aria-label="Overall progress">
-      <div class="row"><h2 style="margin:0">Overall progress</h2><span class="small muted">${c.learned} of ${c.T.toLocaleString("en-US")} words</span></div>
-      <div class="obar"><span class="big">${pct<10&&pct>0?pct.toFixed(1):Math.floor(pct)}%</span><div class="stack" role="img" aria-label="${c.m} mastered, ${c.rv} learned"><i style="width:${c.m/c.T*100}%;background:var(--l4)"></i><i style="width:${c.rv/c.T*100}%;background:var(--gold)"></i></div></div>
-      <div class="legend"><span><em style="background:var(--l4)"></em>Mastered ${c.m}</span><span><em style="background:var(--gold)"></em>Learned ${c.rv}</span></div>
-    </section>
-    ${missed.length?`<h2 style="margin-bottom:6px">Often missed</h2><div class="chips missed">${missed.map(i=>`<span class="wchip">${esc(DATA[i].w)}</span>`).join("")}</div>`:""}`;
+`;
   const go=document.getElementById("go");if(go)go.onclick=()=>startSession();
   const lv=document.getElementById("lvlGo");if(lv)lv.onclick=()=>{planMark(lv.dataset.k||"levelup");render()};
   const fg=document.getElementById("friendGo");if(fg)fg.onclick=()=>{INV_NEW=null;try{localStorage.setItem(LS+":friendsSeen:"+USER.id,String(INV.friends))}catch(e){}render()};
   app.querySelectorAll("[data-new]").forEach(b=>b.onclick=()=>{try{localStorage.setItem(LS+":new2612","1")}catch(e){}if(b.dataset.new==="goal")goTab("settings");else render()});
   const more=document.getElementById("more");if(more)more.onclick=()=>startSession(5);
 }
+/* Words (design v11): the unit in progress as a card with memory meters, the last finished units, the next one */
+function unitNowHTML(){const us=unitsOf(),cur=currentUnit(),u=us[cur]||[],st=unitState(state.settings.track,cur),seen=ws=>ws.filter(i=>!ENG.isUnseen(DATA[i].w)).length,sn=seen(u);
+  const lab=cur<ESSENTIAL_UNITS?"Essential · 1–"+ESSENTIAL_UNITS:cur<PROGRAM_UNITS?"Challenge · "+(ESSENTIAL_UNITS+1)+"–"+PROGRAM_UNITS:"Advanced · "+(PROGRAM_UNITS+1)+"–"+us.length;
+  const rows=u.map(i=>`<button class="wrow" data-i="${i}"><span>${esc(DATA[i].w)}</span>${meterHTML(i)}</button>`).join("");
+  const prev=[cur-1,cur-2].filter(n=>n>=0).map(n=>{const s=unitState(state.settings.track,n);return `<button class="urow" data-unit="${n}"><b>Unit ${n+1}</b><span class="muted small">${seen(us[n])} / ${us[n].length}${s.cleared?" "+stk("star",22,s.stars+" stars"):""}</span></button>`}).join("");
+  const nx=cur+1<us.length?`<div class="urow next">${tape("Unit "+(cur+2),"light")}<span class="muted small">${!paid()&&cur+1>=3?"opens with the full program":"opens after Unit "+(cur+1)}</span></div>`:"";
+  return `${tape(lab,"r")}${qcard("Unit "+(cur+1),`<div class="thead"><b class="un">${sn} of ${u.length}</b><span class="muted small">${st.ready?"ready for the unit test":sn?"in progress":"up next"}</span></div>
+    <div class="ubar"><i style="width:${u.length?sn/u.length*100:0}%"></i></div>${rows}${st.ready?`<button class="btn wide" data-unittest="${cur}" style="margin-top:12px">Take the Unit ${cur+1} test</button>`:""}`)}${prev}${nx}`}
+function noWordsHTML(q){let best=null,bd=3;for(const i of TRACKS.basic.idx){const w=DATA[i].w;if(Math.abs(w.length-q.length)>2)continue;const d=editDist(q,w);if(d<bd){bd=d;best=w}}
+  return `<div class="nowords"><img src="${PC.pose("hmm")}" alt="The A's Saturday paper character, thinking"><h2>No words found</h2><p class="muted">Check the spelling and try again.</p>${best?`<p>Did you mean <button class="linkbtn" data-sug="${esc(best)}">${esc(best)}</button>?</p>`:""}</div>`}
+function editDist(a,b){const m=a.length,n=b.length;let p=Array.from({length:n+1},(_,j)=>j);for(let i=1;i<=m;i++){const c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]}
 function wireUnits(){
   app.querySelectorAll("[data-unit]").forEach(b=>b.onclick=()=>{unitOpen=+b.dataset.unit;render();const sh=app.querySelector(".sheet");if(sh)sh.scrollIntoView({block:"nearest",behavior:"smooth"})});
   const cu2=document.getElementById("closeU");if(cu2)cu2.onclick=()=>{unitOpen=null;render()};
@@ -1549,7 +1632,7 @@ async function publishStats(){if(DEMO||!sb||!USER||!ENG||!(GROUPS.length||(LEAGU
 async function loadBoard(id){if(DEMO||!sb||!id)return;try{const {data}=await sb.rpc("group_board",{p_group:id});if(Array.isArray(data))BOARD[id]=data}catch(e){}
   try{const {data,error}=await sb.rpc("my_cheers",{p_group:id});if(!error&&Array.isArray(data))MYCHEERS[id]=data}catch(e){}}   // my_cheers needs migration 20261229000000; without it the line is simply not shown
 /* cheers (design v11): "Cheer Jun on" -> pick one of three stickers that always carry text. No chat, no typing. */
-const MYCHEERS={};
+const MYCHEERS={},CHEERS_TRIED={};
 const CHEERS=[{k:"nice",l:"Nice work",s:"high five"},{k:"streak",l:"Keep the streak",s:"streak"},{k:"got",l:"You got this",s:"star"}];
 const cheerLabel=k=>(CHEERS.find(c=>c.k===k)||CHEERS[0]).l;
 let CPICK=null;
@@ -1584,13 +1667,18 @@ async function reportNick(b){const nick=b.dataset.nick,place=b.dataset.rep;
 function boardHTML(g){const rows=BOARD[g.id];
   if(!rows)return `<p class="small muted">Loading the group…</p>`;
   const R=ranked(rows),today=rows.filter(r=>r.today_ms>0).length;
-  return `<p class="small muted" style="margin:0 0 8px">This week's ranking · ${today} of ${rows.length} studied today</p>
-    <ol class="board">${R.map((r,i)=>`<li class="${r.me?"me":""}">
-      <span class="rk">${i<3&&r.week_ms>0?MEDAL[i]:i+1}</span>
-      <span class="who"><b>${esc(r.me?r.nick:shownNick(r.nick))}${r.me?" <em>me</em>":repBtn("group",r.nick,g.id)}</b><span>${r.today_ms>0?`<i class="ok">✓</i> Today ${fmtMin(r.today_ms)}`:`Not yet today`}${r.streak?` · ${r.streak}-day streak`:""} · ${r.learned} words</span></span>
+  return `<ol class="board">${R.map((r,i)=>`<li class="${r.me?"me":""}">
+      <span class="rk">${i+1}</span>
+      <span class="who"><b>${esc(r.me?r.nick:shownNick(r.nick))}${r.me?" <em>you</em>":repBtn("group",r.nick,g.id)}</b><span>${r.today_ms>0?`${stk("done",16)} Today ${fmtMin(r.today_ms)}`:`Not yet today`}${r.streak?` · ${r.streak}-day streak`:""}</span></span>
       <span class="wk"><b>${fmtMin(r.week_ms)}</b><span>this week</span></span>
-      ${r.me?`<span class="ch mine" title="Cheers you got today">${r.cheers} cheer${r.cheers===1?"":"s"}</span>`:`<button class="ch" data-g-cheer="${r.member}" data-nick="${esc(shownNick(r.nick))}" data-streak="${r.streak||0}" data-today="${r.today_ms>0?1:""}" ${r.cheered?"disabled":""} aria-label="Cheer ${esc(shownNick(r.nick))} on">${r.cheered?"Cheered":"Cheer on"}${r.cheers?` <em>${r.cheers}</em>`:""}</button>`}
-    </li>`).join("")}</ol>`}
+    </li>`).join("")}</ol>
+    <div class="thead small" style="color:var(--sub);margin-top:12px"><span>${today} of ${rows.length} studied today</span><span>ranked by this week</span></div>
+    <div class="ubar"><i style="width:${rows.length?today/rows.length*100:0}%"></i></div>`}
+function cheerListHTML(g){const rows=BOARD[g.id];if(!rows)return "";const others=ranked(rows).filter(r=>!r.me);if(!others.length)return "";
+  return `<p class="sect" style="margin-top:22px">Cheer your team</p><ul class="cheerlist">${others.map(r=>`<li><span><b>${esc(shownNick(r.nick))}</b><span class="muted small">${r.streak?r.streak+"-day streak":r.today_ms>0?"studied today":"not yet today"}</span></span>
+    <button class="ch" data-g-cheer="${r.member}" data-nick="${esc(shownNick(r.nick))}" data-streak="${r.streak||0}" data-today="${r.today_ms>0?1:""}" ${r.cheered?"disabled":""} aria-label="Cheer ${esc(shownNick(r.nick))} on">${stk("high five",16)}${r.cheered?"Cheered":"Cheer on"}${r.cheers?` <em>${r.cheers}</em>`:""}</button></li>`).join("")}</ul>
+    <p class="small muted" style="margin:10px 0 0">Pick a cheer. No chat, no typing.</p>`}
+function isoWeek(n){const d=new Date(n*86400000),day=(d.getUTCDay()+6)%7;d.setUTCDate(d.getUTCDate()-day+3);const y0=new Date(Date.UTC(d.getUTCFullYear(),0,4));return 1+Math.round(((d-y0)/86400000-3+((y0.getUTCDay()+6)%7))/7)}
 const GROUP_SHARE="Members of this group see your nickname, whether you studied today, your study time, streak and words learned. Never your email, answers or missed words. You can leave anytime.";
 function groupFormsHTML(open){const nick=esc(state.settings.name||"");
   return `<details class="gform" ${open==="create"?"open":""}><summary>Create a study group</summary>
@@ -1607,15 +1695,14 @@ function pendingHTML(){const code=groupPending();if(!code)return "";
     <p class="small">${GROUP_SHARE}</p>
     <div class="actions"><button class="btn" data-g-pjoin style="flex:1">Join the group</button><button class="btn ghost" data-g-pskip>Not now</button></div><p class="small gmsg" aria-live="polite"></p></section>`}
 function renderFriends(){const n=INV.friends,e=new Set(earned()),g=GROUPS.find(x=>x.id===GSEL);
-  app.innerHTML=`<h1>Team</h1>
-    <p class="muted" style="margin:0 0 14px">No tutor needed: study together, see who's on a roll, and cheer each other on.</p>
-    <div class="seg" role="tablist"><button role="tab" data-ftab="groups" aria-selected="${FTAB!=="league"||!!groupPending()}">Study groups</button><button role="tab" data-ftab="league" aria-selected="${FTAB==="league"&&!groupPending()}">Weekly league</button></div>
+  app.innerHTML=`<div class="thead"><h1>Team</h1>${tape("Week "+isoWeek(dayNum()),"r2")}</div>
+    <div class="seg pillseg" role="tablist"><button role="tab" data-ftab="groups" aria-selected="${FTAB!=="league"||!!groupPending()}">My team</button><button role="tab" data-ftab="league" aria-selected="${FTAB==="league"&&!groupPending()}">League</button></div>
     ${FTAB==="league"&&!groupPending()?leagueHTML():`
     ${pendingHTML()}
     ${g?`${GROUPS.length>1?`<div class="gchips">${GROUPS.map(x=>`<button data-g-sel="${x.id}" aria-pressed="${x.id===GSEL}">${esc(x.name)}</button>`).join("")}</div>`:""}
-      <section class="group"><div class="ghead"><div><b>${esc(g.name)}</b><span>${g.members} member${g.members===1?"":"s"} · code ${esc(g.code)}</span></div><button class="btn" data-g-invite>Invite</button></div>
-        <span class="ilink" aria-live="polite"></span>
-        ${boardHTML(g)}${myCheersHTML(g)}<p class="small muted" style="margin:10px 0 0">Pick a cheer. No chat, no typing.</p></section>
+      <section class="group qc"><div class="qhead"><span class="qtab">${esc(g.name)}</span><span class="qaside">${g.members} member${g.members===1?"":"s"} · code ${esc(g.code)}</span></div><div class="qbody">
+        ${boardHTML(g)}<div class="ghead"><span class="ilink" aria-live="polite"></span><button class="btn ghost" data-g-invite>Invite</button></div></div></section>
+        ${cheerListHTML(g)}${myCheersHTML(g)}
       <details class="gmore"><summary>Group options</summary>
         <div class="spell" style="margin-top:8px"><input id="gNick" maxlength="16" value="${esc(g.nick||"")}" aria-label="Your nickname"><button class="btn ghost" data-g-nick>Rename me</button></div>
         <div class="actions" style="flex-wrap:wrap"><button class="btn ghost" data-g-leave>Leave this group</button></div>
@@ -1718,10 +1805,10 @@ function leagueHTML(){
     <p class="small muted">${LEAGUE_SHARE}</p><button class="btn wide" data-l-join>Join this week's league</button><p class="small gmsg" aria-live="polite"></p></div>`;
   const lr=leagueRank();if(!lr)return `<p class="small muted">Loading your league…</p>`;
   const {left}=weekInfo(),n=lr.n,up=LEAGUE.tier<5?TIERS[LEAGUE.tier].n:null;
-  return `<section class="group"><div class="ghead">${MASCOT(lr.i<3&&lr.R[lr.i].week_ms>0?"cool":"running","mas-s")}<div><b>${tierPill(LEAGUE.tier)} league</b><span>${n} student${n===1?"":"s"} · ${left?"ends in "+left+" day"+(left===1?"":"s"):"last day"}${up?" · top 3 move up to "+up:""}</span></div></div>
-    <ol class="board">${lr.R.map((r,i)=>{const zone=i<3&&r.week_ms>0&&n>=2&&up?"up":(n>=8&&i>=n-3)||(!r.week_ms&&i>=3)?"down":"";
-      return `<li class="${r.me?"me":""} ${zone}"><span class="rk">${i+1}</span><span class="who"><b>${esc(r.me?r.nick:shownNick(r.nick))}${r.me?" <em>me</em>":repBtn("league",r.nick)}</b><span>${zone==="up"?"▲ move-up zone":zone==="down"?"▼ move-down zone":""}</span></span><span class="wk"><b>${fmtMin(r.week_ms)}</b><span>this week</span></span></li>`}).join("")}</ol>
-    ${n<4?`<p class="small muted" style="margin:10px 0 0">Your league fills up as more students join this week.</p>`:""}</section>
+  return `<section class="group lhead"><b class="lrank">#${lr.i+1}</b><div><b>${tierPill(LEAGUE.tier)} league</b><span>${n} student${n===1?"":"s"} · ${left?"ends in "+left+" day"+(left===1?"":"s"):"last day"}</span></div>${stk("league",40)}</section>
+    ${qcard("This week",`<ol class="board lboard">${lr.R.map((r,i)=>{const zone=i<3&&r.week_ms>0&&n>=2&&up?"up":(n>=8&&i>=n-3)||(!r.week_ms&&i>=3)?"down":"";
+      return `${i===3&&up?`<li class="cut" aria-hidden="true"><span>Top 3 move up to ${up}</span></li>`:""}<li class="${r.me?"me":""} ${zone}"><span class="rk">${i+1}</span><span class="who"><b>${esc(r.me?r.nick:shownNick(r.nick))}${r.me?" (you)":repBtn("league",r.nick)}</b>${zone==="down"?"<span>move-down zone</span>":""}</span><span class="wk"><b>${fmtMin(r.week_ms)}</b></span></li>`}).join("")}</ol>`)}
+    <p class="small muted" style="margin:12px 0 0">Ranked by real study time. Idle time does not count.${n<4?" Your league fills up as more students join this week.":""}</p>
     <details class="gmore"><summary>League options</summary><p class="small muted">Nickname: ${esc(LEAGUE.nick||"")}. No study time last week moves you down one league.</p>
       <div class="actions"><button class="btn ghost" data-l-leave>Leave the league</button></div></details>`}
 async function leagueClick(e){const t=e.target;let b;
@@ -1799,14 +1886,15 @@ function renderWords(){
     if(f==="trouble"){const r=rec(i);return r&&r.w>=2}if(f==="check"){const r=rec(i);return r&&r.check}return status(i)===f});
   const total=list.length;list=list.slice(0,wordsView.limit);
   const chip=(k,l)=>`<button class="chip" data-f="${k}" aria-pressed="${f===k}">${l}</button>`;
-  app.innerHTML=`<h1>Words</h1>
-    ${ql?"":`<h2 style="margin-bottom:4px">Units</h2>
-    <p class="small muted" style="margin:0">Learn 10 words, then take the unit test to earn up to three stars. Already know a unit? Tap it to test out.</p>
-    ${unitMapHTML()}
-    ${unitOpen!=null?unitSheet():""}`}
+  const cT=counts();
+  app.innerHTML=`<div class="thead"><h1>Words</h1><span class="muted small">${cT.learned} / ${cT.T}</span></div>
+    ${ql?"":unitNowHTML()+`<section class="allunits"><h2 style="margin:0">All units</h2>
+    <p class="small muted" style="margin:6px 0 0">Learn 10 words, then take the unit test to earn up to three stars. Already know a unit? Tap it to test out.</p>
+    ${unitMapHTML()}${unitOpen!=null?unitSheet():""}</section>`}
     <h2 style="margin-bottom:8px">All words</h2><input class="search" id="q" type="search" placeholder="Search a word or a definition" value="${esc(q)}" aria-label="Search words">
     <div class="chips">${chip("all","All")}${chip("essential","Essential")}${chip("challenge","Challenge")}${advOpen()?chip("advanced","Advanced"):""}${chip("new","Not started")}${chip("learning","Learning")}${chip("review","Review")}${chip("mastered","Mastered")}${chip("check","Needs a check")}${chip("trouble","Often missed")}</div>
     <p class="small muted" style="margin:6px 0 4px">${total} word${total===1?"":"s"}</p>
+    ${!total?noWordsHTML(ql):""}
     <ul class="list">${list.map(i=>{const o=DATA[i],st=status(i),r=rec(i),open=wordsView.open===i;
       return `<li><button class="item" data-i="${i}" aria-expanded="${open}"><span class="dot ${st==="review"?"learning":st}"></span><span class="wd">${esc(o.w)}</span><span class="pos" style="font-size:15px">${o.s[0].p}.</span><span class="st">${!r?"":(st==="new"?(r.k?"Marked known":"Seen"):st[0].toUpperCase()+st.slice(1))+(r&&r.check?" · check":"")}</span></button>
       ${open?`<div class="detail"><div class="row" style="justify-content:flex-end">${spkBtn(o.w)}</div>${senseHTML(o,i)}${exBlock(i)}</div>`:""}</li>`}).join("")}</ul>
@@ -1816,6 +1904,8 @@ function renderWords(){
   app.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>{wordsView.f=b.dataset.f;wordsView.limit=60;wordsView.open=null;renderWords()});
   app.querySelectorAll(".item").forEach(b=>b.onclick=()=>{const i=+b.dataset.i;wordsView.open=wordsView.open===i?null:i;renderWords()});
   const lm=document.getElementById("lm");if(lm)lm.onclick=()=>{wordsView.limit+=100;renderWords()};
+  app.querySelectorAll(".wrow").forEach(b=>b.onclick=()=>{wordsView.q=DATA[+b.dataset.i].w;wordsView.open=+b.dataset.i;renderWords()});
+  app.querySelectorAll("[data-sug]").forEach(b=>b.onclick=()=>{wordsView.q=b.dataset.sug;renderWords()});
   wireUnits();
 }
 function trackBar(k){const t=TRACKS[k],c=counts(t.idx);return `<div style="margin-top:12px"><div class="row small"><b>${t.name}</b><span class="muted">${c.learned} of ${c.T} learned, ${c.m} mastered</span></div>
@@ -1843,18 +1933,26 @@ function progressHTML(ro){
 }
 function renderProgress(){
   const wk=weekStats();
-  app.innerHTML=`<h1>Me</h1>
+  const c=counts(),p=plan90(),f=finishFor(dailyNow()),eb=earned(),bk=id=>/^s\d/.test(id)?"streak":/^stars|^unit|^u10|perfect/.test(id)?"star":/^buddy/.test(id)?"high five":/^w|^all|half|^m100/.test(id)?"words":"done";
+  const fmt12=s=>{const [h,m]=s.split(":").map(Number);return ((h+11)%12+1)+":"+String(m).padStart(2,"0")+(h<12?" AM":" PM")};
+  app.innerHTML=`<div class="thead"><h1>Me</h1><span class="muted small">${esc(state.settings.name||"")}</span></div>
+    ${qcard("Progress",`<div class="thead"><b class="un" style="font-size:32px">${c.learned}</b><span class="muted small">of ${c.T} words</span></div>
+      <div class="ubar" style="height:8px"><i style="height:8px;width:${c.learned/c.T*100}%"></i></div>
+      <div class="thead small" style="color:var(--sub)"><span>${p?(p.over?"90-day plan finished":"90-day plan · day "+p.day):paid()?"90-day plan":"Free trial · Units 1 to 3"}</span><span>${c.unseen?"finish "+fmtDay(f.day).replace(/, \d{4}$/,""):"every word met"}</span></div>`,{label:"Progress"})}
+    <div class="bstk">${eb.slice(-5).map(id=>stk(bk(id),34)).join("")}<span class="muted small">${eb.length} badge${eb.length===1?"":"s"}</span></div>
+    <div class="setrows">
+      <button class="srow" data-tab-go="settings"><span>Daily reminder</span><span class="muted">${fmt12(remindTime())} ›</span></button>
+      <button class="srow" data-tab-go="parent"><span>Parent</span><span class="muted">Report, purchase ›</span></button>
+      <button class="srow" data-tab-go="settings"><span>Account</span><span class="muted">${esc(((USER&&USER.email)||"").replace(/^(.{3}).*@.*$/,"$1…"))} ›</span></button>
+    </div>
+    <h2 style="margin-top:28px">Details</h2>
     ${journeyHTML()}
     <h2>This week<span class="small muted" style="font-weight:500;margin-left:8px">${wk.days} of 7 days · ${fmtMin(wk.ms)}</span></h2>
     ${weekHTML()}
     <p class="small muted" style="margin-top:8px">One rest day a week won't break your streak.</p>
     ${plan90HTML()}
     ${progressHTML(true)}
-    <div class="merows">
-      <button class="rowlink" data-tab-go="words"><span>Units and all ${TRACKS.basic.idx.length.toLocaleString("en-US")} words</span><span aria-hidden="true">›</span></button>
-      <button class="rowlink" data-tab-go="parent"><span>Parent<small>Weekly report, purchase, family settings</small></span><span aria-hidden="true">›</span></button>
-      <button class="rowlink" data-tab-go="settings"><span>Settings<small>Reminders, account</small></span><span aria-hidden="true">›</span></button>
-    </div>`;
+`;
 }
 function renderParentShop(){
   app.innerHTML=`<h1>Parent</h1>
@@ -1937,12 +2035,14 @@ function renderParent(){
   // same rule-based phrases as the weekly email, in the language the parent chose for reports
   const coach=window.ASReport?esc(ASReport.coachLine({studyDays:wk.days},(PROFILE&&PROFILE.report_lang)||"en",state.settings.name||ASReport.T[(PROFILE&&PROFILE.report_lang)||"en"].student,dayNum()))
     :(wk.days>=1?`${wk.days} study day${wk.days===1?"":"s"} this week.`:"No study yet this week.");
-  app.innerHTML=`<div class="row" style="margin-top:22px"><h1 style="margin:0">${esc(nm())} · this week</h1><button class="btn ghost" id="exitP" style="min-height:40px;padding:6px 12px;font-size:14px">Exit</button></div>
+  const p9=plan90(),a7=acc7(),fin=finishFor(dailyNow());
+  app.innerHTML=`<div class="drow" style="margin-top:14px">${tape(esc(nm())+"'s week")}<button class="btn ghost" id="exitP" style="min-height:40px;padding:6px 12px;font-size:14px">Exit</button></div>
     ${paid()?`    <section class="psum" aria-label="This week">
-      <div class="row"><b>Study days</b><b>${wk.days} of 7</b></div>
-      ${weekHTML()}
-      <div class="two"><div><b>${fmtMin(wk.ms)}</b><span>time studied</span></div><div><b>${Math.floor(c.learned/c.T*100)}%</b><span>${c.learned} of ${c.T} words learned</span></div></div>
-      ${missed.length?`<div style="margin-top:12px"><b class="small">Often missed</b><div class="chips missed">${missed.map(i=>`<span class="wchip">${esc(DATA[i].w)}</span>`).join("")}</div></div>`:""}
+      <h1 class="dayh" style="font-size:30px">${wk.days} day${wk.days===1?"":"s"} this week.</h1><p class="daysub">${fmtMin(wk.ms)} in total</p>
+      ${weekStickers()}
+      ${qcard("Progress",`<div class="pgrid"><div><b>${c.learned} / ${c.T}</b><span>words learned</span></div><div><b>${a7==null?"–":a7+"%"}</b><span>answers correct, 7 days</span></div>
+        <div><b>${p9?(p9.over?"Done":"Day "+p9.day):"–"}</b><span>of 90-day plan</span></div><div><b>${c.unseen?fmtDay(fin.day).replace(/, \d{4}$/,""):"Done"}</b><span>expected finish</span></div></div>`)}
+      ${missed.length?`<p class="sect" style="margin-top:20px">Tricky this week</p><p class="tricky">${missed.map(i=>esc(DATA[i].w)).join(" · ")}</p>`:""}
       <p class="coach">${coach}</p>
     </section>
     <div class="pstatus ${today?"on":""}"><b>${today?"Studied today":"Not studied yet today"}</b>

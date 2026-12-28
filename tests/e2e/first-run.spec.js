@@ -19,7 +19,7 @@ async function openPin(page, pin) {
 }
 // Parent lives inside the Me tab (tabs Today / Words / Team / Me, owner 2026-12-29)
 async function openParent(page) {
-  await page.click('.tabbar button[data-tab="progress"]'); await page.click('.merows [data-tab-go="parent"]');
+  await page.click('.tabbar button[data-tab="progress"]'); await page.click('.setrows [data-tab-go="parent"]');
 }
 // answer the current card the right way, through the real buttons
 async function step(page) {
@@ -276,6 +276,7 @@ test("Advanced 450: trial sees program + bundle; a program owner sees Advanced l
   await expect(page.locator(".levelup.adv")).toContainText("Advanced 450: unlocked.");
   await page.click("#lvlGo");
   await expect(page.locator(".levelup.adv")).toHaveCount(0);
+  await page.click('.tabbar button[data-tab="progress"]');                    // the Me progress card counts all active words
   await expect(page.getByText("of 1,100 words")).toBeVisible();
   await page.click('.tabbar button[data-tab="words"]');
   await expect(page.locator(".ulab.adv")).toHaveText(/Advanced\s*Units 66–110/);
@@ -448,7 +449,7 @@ test("study group: create, a friend joins by link, both see the ranking with tod
   await context.grantPermissions(["clipboard-read", "clipboard-write"]).catch(() => {});
   await page.fill("#gName", "SAT Squad"); await page.fill("#gNickC", "Mia");
   await page.click("[data-g-create]");
-  await expect(page.locator(".ghead")).toContainText("SAT Squad");
+  await expect(page.locator(".group .qtab")).toContainText("SAT Squad");
   await expect(page.locator(".group .ilink")).toContainText("/app/?group=");
   const link = (await page.locator(".group .ilink").textContent()).match(/https?:\S+/)[0];
   expect(link).toContain("ref=");                                        // a group link also counts as a friend invite
@@ -475,7 +476,7 @@ test("study group: create, a friend joins by link, both see the ranking with tod
   await expect(page.locator(".board li.me")).toContainText("Leo");
   await expect(page.locator(".board li.me")).toContainText("Not yet today");
   // Cheer Mia on: pick one of three stickers with text, then send (no chat, no typing)
-  await page.click(".board li:not(.me) [data-g-cheer]");
+  await page.click(".cheerlist [data-g-cheer]");
   await expect(page.locator(".cpsheet h2")).toHaveText("Cheer Mia on");
   await expect(page.locator(".cpopt")).toHaveText(["Nice work", "Keep the streak", "You got this"].map(s => new RegExp(s)));
   await expect(page.locator("#cheerSend")).toBeDisabled();
@@ -483,8 +484,8 @@ test("study group: create, a friend joins by link, both see the ranking with tod
   await expect(page.locator(".cpsheet")).toContainText("Mia will see: Leo cheered you on · Keep the streak");
   await page.click("#cheerSend");
   await expect(page.locator(".cpick")).toHaveCount(0);
-  await expect(page.locator(".board li:not(.me) [data-g-cheer]")).toBeDisabled();
-  await expect(page.locator(".board li:not(.me) [data-g-cheer]")).toContainText("Cheered 1");
+  await expect(page.locator(".cheerlist [data-g-cheer]")).toBeDisabled();
+  await expect(page.locator(".cheerlist [data-g-cheer]")).toContainText("Cheered 1");
   expect((await rowsOf(page, "group_cheers")).map(c => c.kind)).toEqual(["streak"]);
   // the badge for joining with a friend's link came along
   await page.click('.tabbar button[data-tab="progress"]');

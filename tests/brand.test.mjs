@@ -138,3 +138,15 @@ test("B8 tabs Today / Words / Team / Me; Parent and Settings inside Me; cheers a
   assert.doesNotMatch(m, /\bdrop\b|\bdelete\b|\btruncate\b/i, "additive only");
   assert.match(m, /check \(kind in \('nice','streak','got'\)\)/);
 });
+
+test("B9 v11 screens: Today plan card and week stickers, Saturday screen, unit card, no-words screen, parent email in ink and yellow", () => {
+  const a = read("public/app/index.html");
+  assert.match(a, /qcard\("Today's plan"/); assert.match(a, /function weekStickers\(\)/);
+  assert.match(a, /It's Saturday\.<br>Nothing due\./); assert.match(a, /tape\("Free Saturday"/);
+  assert.match(a, /function unitNowHTML\(\)/); assert.match(a, /<h2>No words found<\/h2>/);
+  assert.match(a, /qcard\("This week"/, "league week card"); assert.match(a, /Ranked by real study time\. Idle time does not count\./);
+  assert.match(a, /body\.sess header\{display:none\}/, "study screens have no header");
+  const r = read("supabase/functions/_shared/report.mjs");
+  assert.match(r, /const ink = "#1C1A18"/); assert.match(r, /yel = "#F2C230"/); assert.doesNotMatch(r, /#1B2556/i);
+  assert.doesNotMatch(r, /Settings › Parent view/, "the parent area is in Me › Parent now");
+});
