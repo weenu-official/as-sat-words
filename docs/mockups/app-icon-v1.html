@@ -1,0 +1,56 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>A's Saturday · app icon v1</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#E6E0D5;font-family:Geist,Pretendard,sans-serif;color:#24211F;padding:44px;width:1500px}
+h1{font-weight:400;font-size:38px;letter-spacing:-.03em}
+.lede{font:400 14px/1.7 Pretendard,sans-serif;color:#504b46;margin:8px 0 30px;max-width:1100px}
+.row{display:grid;grid-template-columns:300px 1fr;gap:36px;background:#F5EFE1;padding:30px;margin-bottom:22px;align-items:center}
+.row h2{font-size:20px;font-weight:600}.row h2 em{font-style:normal;color:#8C857C;font-weight:400;margin-right:8px}
+.row p{font:400 13px/1.7 Pretendard,sans-serif;color:#504b46;margin-top:8px}
+.rec{display:inline-block;background:#F2C230;font-size:11px;font-weight:600;padding:2px 8px;margin-top:10px;letter-spacing:.04em}
+.sizes{display:flex;align-items:flex-end;gap:26px}
+.sizes figure{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:11px;color:#8C857C}
+.ico{display:block}
+.home{display:flex;gap:16px;padding:18px 22px;border-radius:18px;align-items:flex-start}
+.home.light{background:linear-gradient(160deg,#dfe7ee,#c9d5df)}.home.dark{background:linear-gradient(160deg,#2b3038,#14171c)}
+.app{display:flex;flex-direction:column;align-items:center;gap:6px;width:64px;font-size:11px}
+.home.light .app{color:#222}.home.dark .app{color:#eee}
+.ph{width:60px;height:60px;border-radius:14px}
+.ph.g1{background:#5b8def}.ph.g2{background:#ef6b5b}.ph.g3{background:#4fbf7a}
+.tab{display:flex;align-items:center;gap:8px;background:#fff;border-radius:8px 8px 0 0;padding:8px 14px;font-size:12px;color:#333;box-shadow:0 0 0 1px #ddd}
+.foot{font:400 13px/1.8 Pretendard,sans-serif;color:#504b46;margin-top:10px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <!-- the mark: serif A, a yellow sun dot as the apostrophe, serif s. 100x100 grid. -->
+ <g id="mk"><text x="11" y="69" font-family="Georgia,serif" font-weight="700" font-size="54">A</text><circle cx="58.5" cy="34" r="6" fill="#F2C230"/><text x="65" y="69" font-family="Georgia,serif" font-weight="700" font-size="54">s</text></g>
+ <g id="mkTight"><text x="6" y="71" font-family="Georgia,serif" font-weight="700" font-size="60">A</text><circle cx="57.5" cy="32" r="7" fill="#F2C230"/><text x="65" y="71" font-family="Georgia,serif" font-weight="700" font-size="60">s</text></g>
+ <clipPath id="sq"><rect width="100" height="100" rx="22.5"/></clipPath>
+</defs></svg>
+
+<h1>App icon v1 — A's + 노란 해 점</h1>
+<p class="lede">아포스트로피(') 자리를 노란 해 점으로 바꾼 <b>"A's"</b>가 아이콘의 전부입니다. 상표 출원은 "A's Saturday" 글자와 노란 점을 함께 하나의 표장으로 하고, 아이콘은 그 일부(A's + 점)를 씁니다. 세 가지 바탕을 실제 크기(1024 → 16px)와 홈 화면에서 비교했습니다.</p>
+
+<script>
+const V={
+ a:{bg:'#24211F',ink:'#F5EFE1',extra:''},
+ b:{bg:'#F5EFE1',ink:'#24211F',extra:''},
+ c:{bg:'#F5EFE1',ink:'#24211F',extra:'<line x1="0" y1="78.5" x2="100" y2="78.5" stroke="#9FB6C8" stroke-width="1.6"/><line x1="11" y1="0" x2="11" y2="100" stroke="#E7A397" stroke-width="1.6"/>'}
+};
+const icon=(k,px,tight)=>{const v=V[k];const small=px<=32;return `<svg class="ico" width="${px}" height="${px}" viewBox="0 0 100 100" style="${px>=48?'filter:drop-shadow(0 1px 2px rgba(0,0,0,.15))':''}"><g clip-path="url(#sq)"><rect width="100" height="100" fill="${v.bg}"/>${small?'':v.extra}<use href="#${tight||small?'mkTight':'mk'}" fill="${v.ink}"/></g></svg>`};
+const rows=[
+ ['a','A','Ink','먹색 바탕 · 크림 글자 · 노란 점','홈 화면에서 가장 또렷하고, 노란 점이 어두운 바탕에서 해처럼 떠 보입니다. 16px 파비콘에서도 점이 살아 있습니다.',true],
+ ['b','B','Paper','크림 노트 바탕 · 먹색 글자 · 노란 점','앱 화면(노트 종이)과 같은 색이라 열었을 때 이어집니다. 밝은 배경화면에서는 조금 묻힐 수 있습니다.',false],
+ ['c','C','Notebook','B + 노트 줄과 빨간 여백선','A\'s가 노트 줄 위에 쓰인 모습. 노트 느낌이 가장 강하지만 선이 늘어 32px 이하에서는 줄을 뺍니다.',false]
+];
+document.write(rows.map(([k,L,name,sub,why,rec])=>`<div class="row"><div><h2><em>${L}</em>${name}</h2><p><b>${sub}</b><br>${why}</p>${rec?'<span class="rec">추천</span>':''}</div>
+<div><div class="sizes">${[[180,'1024 (스토어)'],[120,'180 (iPhone)'],[96,'96'],[64,'Android 48dp'],[48,'48'],[32,'32'],[16,'16 (파비콘)']].map(([p,l])=>`<figure>${icon(k,p)}<span>${l}</span></figure>`).join('')}</div>
+<div style="display:flex;gap:18px;margin-top:22px;align-items:flex-start">
+<div class="home light">${['g1','g2'].map(g=>`<div class="app"><div class="ph ${g}"></div>App</div>`).join('')}<div class="app">${icon(k,60)}A's Saturday</div><div class="app"><div class="ph g3"></div>App</div></div>
+<div class="home dark">${['g1','g2'].map(g=>`<div class="app"><div class="ph ${g}"></div>App</div>`).join('')}<div class="app">${icon(k,60)}A's Saturday</div><div class="app"><div class="ph g3"></div>App</div></div>
+<div style="padding-top:20px"><div class="tab">${icon(k,16)} A's Saturday · Vocabulary Booster</div></div>
+</div></div></div>`).join(''));
+</script>
+<p class="foot"><b>상표 출원용 표장</b>은 아이콘이 아니라 "A's Saturday" 전체(세리프 A's + 노란 점 + Saturday)로 하고, 아이콘은 같은 표장의 일부로 사용합니다. 최종 출원 전 변리사 도형 유사 검색(09·41·16류) 필요. 글꼴은 시안용 Georgia Bold이며, 확정되면 윤곽선(아웃라인)으로 바꿔 글꼴 라이선스 문제가 없도록 합니다.</p>
+</body></html>
