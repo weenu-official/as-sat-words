@@ -184,7 +184,7 @@ test("reminders: one time saved to the account, calendar subscription links, not
   await signIn(page, "remind@example.com");
   await page.evaluate(() => { PROFILE.cal_token = "3f2a1b4c-1111-4222-8333-944455556666"; });
   await openSettings(page);
-  await expect(page.getByRole("heading", { name: "Reminders" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Reminders", exact: true })).toBeVisible();
   await page.fill("#remTime", "07:30"); await page.locator("#remTime").dispatchEvent("change");
   await expect.poll(async () => ((await rowsOf(page, "profiles")).find(p => p.user_id === "user-remindexamplecom") || {}).remind_time).toBe("07:30");
   const cal = page.locator("a[data-cal]").first();
@@ -219,7 +219,7 @@ test("650-word program: the trial shows 65 units with Challenge locked; a paid a
   await expect(page.locator(".units .unit")).toHaveCount(110);                // 65 program units + 45 Advanced, shown locked
   await expect(page.locator('[aria-label="Unit 36, locked"]')).toBeVisible();
   await expect(page.locator('[aria-label="Unit 66, Advanced 450, locked"]')).toBeVisible();
-  await openStats(page);                                                       // details are in Me › Stats, units on Words
+  await openStats(page);                                                       // details are in Settings › Stats, units on Words
   await expect(page.getByText("650 words learned", { exact: false }).first()).toBeVisible();
   expect(await over()).toBeLessThanOrEqual(0);
   // every Challenge word has a Words in Context passage, with its answer first (the app shuffles the choices)
@@ -280,7 +280,7 @@ test("Advanced 450: trial sees program + bundle; a program owner sees Advanced l
   await expect(page.locator(".levelup.adv")).toContainText("Advanced 450: unlocked.");
   await page.click("#lvlGo");
   await expect(page.locator(".levelup.adv")).toHaveCount(0);
-  await page.click('.tabbar button[data-tab="progress"]');                    // the Me progress card counts all active words
+  await page.click('.tabbar button[data-tab="words"]');                       // the progress card is on top of Words
   await expect(page.getByText("of 1,100 words")).toBeVisible();
   await openUnits(page);
   await expect(page.locator(".ulab.adv")).toHaveText(/Advanced\s*Units 66–110/);
@@ -425,7 +425,7 @@ test("easy to find: Today shows unlock and free code; tabs are Today, Words, Tea
   await page.evaluate(() => { const db = __fake.load(); db.promo_codes = [{ code: "TODAY-CODE", kind: "program", days: 365, max_uses: 1, used: 0 }]; __fake.save(db); });
   await signIn(page, "easy@example.com");
   await expect(page.locator(".unlockbar")).toContainText("Free trial");
-  await expect(page.locator(".tabbar button")).toHaveText(["Today", "Words", "Team", "Me"]);
+  await expect(page.locator(".tabbar button")).toHaveText(["Today", "Words", "Team", "Settings"]);
   // unlock -> parent tab: sample report and purchase right away, no PIN
   await page.click('.unlockbar [data-tab-go="parent"]');
   await expect(page.locator(".ppreview img")).toBeVisible();
@@ -507,7 +507,7 @@ test("study group: create, a friend joins by link, both see the ranking with tod
   await expect(page.locator(".gintro")).toBeVisible();
 });
 
-test("race and league: this week vs last week in Me › Stats, join the weekly league, ranking, move up after a top-3 week", async ({ page }) => {
+test("race and league: this week vs last week in Settings › Stats, join the weekly league, ranking, move up after a top-3 week", async ({ page }) => {
   await signIn(page, "racer@example.com");
   // a little study so the race card has a week to show
   await page.click("#go");
@@ -666,7 +666,7 @@ test("parent cheers: the parent view sends one of three stickers, signed once; t
   await expect(page.locator(".cheersT .mych time").first()).toHaveText(/\d{1,2}:\d{2} [AP]M/);
 });
 
-test("typing practice: on by default under the word card, off with one tap, back on from Me › Account", async ({ page }) => {
+test("typing practice: on by default under the word card, off with one tap, back on from Settings", async ({ page }) => {
   await signIn(page, "typer@example.com");
   await page.click("#go"); await page.click("#reveal");
   await expect(page.locator("#ty")).toBeVisible();

@@ -126,10 +126,10 @@ test("B7 word card v11: recall first, then meaning, two key synonyms, roots, one
   assert.match(a, /ENG\.see\(w\);S\.newCount=\(S\.newCount\|\|0\)\+1;insertLater\(\{i:item\.i,t:"quiz"\},soon\?1:3\)/);
 });
 
-test("B8 tabs Today / Words / Team / Me; Parent and Settings inside Me; cheers are three stickers with text", () => {
+test("B8 tabs Today / Words / Team / Settings; Parent inside Settings; cheers are three stickers with text", () => {
   const a = read("public/app/index.html");
   const tabs = [...a.match(/<nav class="tabbar"[\s\S]*?<\/nav>/)[0].matchAll(/data-tab="(\w+)"[\s\S]*?<span>(\w+)<\/span>/g)].map((m) => m[1] + ":" + m[2]);
-  assert.deepEqual(tabs, ["today:Today", "words:Words", "friends:Team", "progress:Me"]);
+  assert.deepEqual(tabs, ["today:Today", "words:Words", "friends:Team", "progress:Settings"]);
   assert.match(a, /parent:"progress"/); assert.match(a, /settings:"progress"/);
   assert.match(a, /\{k:"nice",l:"Nice work",s:"high five"\},\{k:"streak",l:"Keep the streak",s:"streak"\},\{k:"got",l:"You got this",s:"star"\}/);
   assert.match(a, />Cheer \$\{who\} on</); assert.match(a, /cheered you on · /);
@@ -148,7 +148,7 @@ test("B9 v11 screens: Today plan card and week stickers, Saturday screen, unit c
   assert.match(a, /body\.sess header\{display:none\}/, "study screens have no header");
   const r = read("supabase/functions/_shared/report.mjs");
   assert.match(r, /const ink = "#1C1A18"/); assert.match(r, /yel = "#F2C230"/); assert.doesNotMatch(r, /#1B2556/i);
-  assert.doesNotMatch(r, /Settings › Parent view/, "the parent area is in Me › Parent now");
+  assert.doesNotMatch(r, /Settings › Parent view/, "the parent area is in Settings › Parent now");
 });
 
 test("B10 team weekday checks and parent cheers: additive migration, fixed stickers only, no free text", () => {
