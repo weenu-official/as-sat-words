@@ -698,6 +698,7 @@ test("news: a returning student sees the A's Saturday notice once; a new student
   const news = page.locator(".qc.news");
   await expect(news).toContainText("We have a new name: A's Saturday");
   await expect(news).toContainText("Turn it off in Settings");
+  await expect(news).toContainText("Remove it and add the app again");
   await news.getByRole("button", { name: "Got it" }).click();
   await expect(news).toHaveCount(0);
   await page.reload(); await expect(page.locator("#go")).toBeVisible();
