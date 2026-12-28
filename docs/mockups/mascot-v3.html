@@ -1,0 +1,64 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>A's Saturday · mascot v3 (10 styles)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;600&family=Caveat:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F5EFE1;--ink:#24211F;--sun:#F2C230}
+body{width:1560px;padding:44px;background:#E6E0D5;font-family:Geist,Pretendard,sans-serif;color:var(--ink)}
+h1{font-weight:400;font-size:38px;letter-spacing:-.03em}
+.lede{font:400 14px/1.7 Pretendard,sans-serif;color:#504b46;margin:8px 0 28px;max-width:1200px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.card{background:var(--paper);padding:18px 18px 20px;display:flex;flex-direction:column}
+.card .no{font-size:12px;color:#8C857C;font-weight:600;letter-spacing:.06em}
+.card h2{font-size:19px;font-weight:600;letter-spacing:-.02em;margin-top:2px}
+.art{height:290px;display:flex;align-items:center;justify-content:center;margin:10px 0 6px;background-image:repeating-linear-gradient(180deg,transparent 0,transparent 27px,#DCE3E8 27px,#DCE3E8 28px)}
+.mini{display:flex;align-items:center;gap:12px;font-size:11px;color:#8C857C;border-top:1px solid #DDD3C2;padding-top:10px;margin-top:4px}
+.card p{font:400 12.5px/1.65 Pretendard,sans-serif;color:#504b46;margin-top:8px}
+.tags{font-size:11px;color:#6E6862;margin-top:8px;letter-spacing:.02em}
+.foot{font:400 13px/1.75 Pretendard,sans-serif;color:#504b46;margin-top:22px;max-width:1200px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".06" numOctaves="3" seed="2"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+ <filter id="rough2"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="9" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.55 1.12" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in" result="t"/><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="5"/><feDisplacementMap in="t" scale="2.6"/></filter>
+ <filter id="torn"><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="4" seed="11"/><feDisplacementMap in="SourceGraphic" scale="5"/><feDropShadow dx="1.5" dy="2.5" stdDeviation="2" flood-color="#5a4630" flood-opacity=".28"/></filter>
+ <filter id="wash"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="3"/><feDisplacementMap in="SourceGraphic" scale="9"/><feGaussianBlur stdDeviation=".6"/></filter>
+ <pattern id="dots" width="5.2" height="5.2" patternUnits="userSpaceOnUse" patternTransform="rotate(18)"><circle cx="2.6" cy="2.6" r="1.55" fill="#24211F"/></pattern>
+ <pattern id="dotsY" width="5.2" height="5.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)"><circle cx="2.6" cy="2.6" r="2.2" fill="#F2C230"/></pattern>
+ <pattern id="hatch" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)"><line x1="0" y1="0" x2="0" y2="3.4" stroke="#24211F" stroke-width=".9"/></pattern>
+ <pattern id="hatch2" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="3.4" stroke="#24211F" stroke-width=".7"/></pattern>
+ <path id="blob" d="M100 26c10 0 15 9 20 22l34 110c5 18-3 28-19 29H65c-16-1-24-11-19-29l34-110c5-13 10-22 20-22z"/>
+ <clipPath id="blobR"><path d="M100 0H200V220H100z"/></clipPath>
+</defs></svg>
+
+<h1>Mascot v3 — 10 styles</h1>
+<p class="lede">캐릭터를 "귀여운 얼굴"에서 빼고, <b>그래픽 디자인·판화·인쇄·책</b> 쪽 표현으로 넓혀 10가지로 그렸습니다. 공통 규칙은 하나: <b>먹색 + 노랑 하나</b>(로고와 앱 톤). 몇몇은 "A" 모양, 몇몇은 해 점·책갈피처럼 다른 출발점입니다. 각 카드 아래에 아이콘 크기(44px)도 붙였습니다.</p>
+
+<script>
+const I='#24211F',Y='#F2C230',P='#F5EFE1';
+const A=[
+ ['Geometric','기하 도형',`<path fill-rule="evenodd" fill="${I}" d="M100 40L148 196H122L113 165H87L78 196H52ZM100 92L109 142H91Z"/><circle cx="133" cy="40" r="15" fill="${Y}"/><path d="M52 196h-12M148 196h12" stroke="${I}" stroke-width="5" stroke-linecap="square"/>`,
+  '얼굴 없이 굵은 A 하나와 노란 원 하나. 바우하우스 포스터처럼 도형만으로 캐릭터를 만듭니다. 로고와 가장 가깝고 가장 어른스럽습니다.','미니멀 · 포스터 · 브랜드형'],
+ ['One line','한 줄 드로잉',`<circle cx="141" cy="44" r="12" fill="${Y}"/><path d="M14 200H64L100 44L136 192C138 201 147 202 150 196C153 190 147 186 143 190M120 128C108 122 92 122 80 130C76 133 77 138 82 137M100 44C104 34 116 30 128 36" fill="none" stroke="${I}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="101" cy="84" r="3" fill="${I}"/>`,
+  '펜을 떼지 않고 한 줄로 그린 A. 눈은 점 하나. 선이 해 점까지 이어집니다. 잡지 일러스트처럼 가볍고 세련됩니다.','라인 아트 · 에디토리얼'],
+ ['Ink brush','붓 먹',`<g filter="url(#rough)" fill="${I}"><path d="M99 36C91 70 73 140 55 197C62 201 71 200 75 196C85 150 99 92 108 44Z"/><path d="M100 38C111 80 128 150 143 199C148 202 154 199 153 194C139 140 118 78 105 36Z"/><path d="M76 141C94 134 113 133 132 138C113 143 96 144 76 148Z"/></g><circle cx="138" cy="48" r="17" fill="${Y}" filter="url(#wash)" opacity=".92"/>`,
+  '먹붓으로 세 번 그은 A. 붓 끝의 갈라짐과 굵기 변화가 사람 손맛을 줍니다. 얼굴이 없어 차분하고, 노란 해는 수채 번짐.','먹 · 손맛 · 차분함'],
+ ['Linocut','고무판화',`<g filter="url(#rough2)"><use href="#blob" fill="${I}"/><circle cx="144" cy="46" r="16" fill="${Y}"/></g><g stroke="${P}" stroke-width="2.6" stroke-linecap="round" fill="none" filter="url(#rough)"><path d="M88 98v9M112 98v9"/><path d="M72 150c18-6 38-6 56 0M68 164c20-6 44-6 64 0M66 178c22-5 46-5 68 0"/></g><g stroke="${I}" stroke-width="2.6" stroke-linecap="round" filter="url(#rough)"><path d="M144 20v-7M168 46h7M161 29l5-5M127 29l-5-5"/></g>`,
+  '고무판을 파서 찍은 듯한 덩어리 실루엣과 흰 칼자국. 잉크가 덜 묻은 얼룩까지 남겨 인쇄물 느낌이 강합니다.','판화 · 질감 · 따뜻함'],
+ ['Risograph','리소 인쇄',`<g style="mix-blend-mode:multiply"><use href="#blob" fill="url(#dotsY)" transform="translate(7 5)"/><use href="#blob" fill="url(#dots)"/></g><circle cx="146" cy="44" r="14" fill="${Y}" style="mix-blend-mode:multiply"/><ellipse cx="89" cy="102" rx="3.4" ry="5" fill="${I}"/><ellipse cx="111" cy="102" rx="3.4" ry="5" fill="${I}"/>`,
+  '두 색 망점 인쇄(리소그래프). 먹 망점과 노랑 망점이 살짝 어긋나 겹칩니다. 독립 출판물·포스터 느낌, 트렌디합니다.','망점 · 인디 출판 · 트렌디'],
+ ['Paper cut','종이 오리기',`<g filter="url(#torn)"><use href="#blob" fill="#FFFDF8"/><circle cx="146" cy="46" r="16" fill="${Y}"/></g><rect x="78" y="14" width="46" height="16" fill="#E9DDC4" opacity=".85" transform="rotate(-8 100 22)"/><g stroke="${I}" stroke-width="2.4" stroke-linecap="round"><path d="M89 100v8M111 100v8"/></g>`,
+  '종이를 손으로 찢어 노트에 마스킹테이프로 붙인 캐릭터. 그림자까지 있어 실제 다이어리 꾸미기처럼 보입니다.','다꾸 · 콜라주 · 촉감'],
+ ['Engraving','사전 삽화',`<use href="#blob" fill="url(#hatch)" clip-path="url(#blobR)"/><use href="#blob" fill="none" stroke="${I}" stroke-width="1.8"/><path d="M74 170c18-5 34-5 52 0" stroke="${I}" stroke-width="1" fill="url(#hatch2)"/><circle cx="90" cy="104" r="2.4" fill="${I}"/><circle cx="110" cy="104" r="2.4" fill="${I}"/><circle cx="146" cy="46" r="13" fill="${Y}" stroke="${I}" stroke-width="1"/><text x="100" y="212" text-anchor="middle" font-family="Georgia" font-style="italic" font-size="11" fill="${I}">Fig. 1 — A. saturdayensis</text>`,
+  '옛 영어사전의 동판 삽화처럼 가는 빗금으로 그림자를 넣었습니다. "Fig. 1"이라는 캡션까지, 단어장 앱다운 위트.','사전 · 고전 · 위트'],
+ ['Glyph','글자 캐릭터',`<text x="38" y="188" font-family="Georgia" font-weight="700" font-size="178" fill="${I}">A</text><circle cx="168" cy="62" r="11" fill="${Y}"/><g stroke="${I}" stroke-width="4" stroke-linecap="round" fill="none"><path d="M66 189l-8 14h-9M140 189l9 13h9"/></g>`,
+  '로고의 세리프 A 그 자체가 걸어 다닙니다. 얼굴 없이 다리와 해 점만. 로고 = 캐릭터라서 상표로도 한 덩어리가 됩니다.','로고형 · 타이포 · 절제'],
+ ['Sun dot','해 점',`<path d="M24 168H176" stroke="#9FB6C8" stroke-width="2"/><circle cx="100" cy="122" r="46" fill="${Y}"/><circle cx="103" cy="119" r="46" fill="none" stroke="${I}" stroke-width="2.4"/><g stroke="${I}" stroke-width="3" stroke-linecap="round"><path d="M88 110v11M114 110v11"/><path d="M54 64l-7-7M100 52v-10M146 64l7-7"/></g>`,
+  '캐릭터를 로고의 노란 해 점으로. 노트 줄 위에 해가 앉아 있는 모습. 눈 두 줄만으로 표정을 냅니다. 가장 단순하고 기억하기 쉬움.','해 · 심볼 · 단순'],
+ ['Bookmark','책갈피',`<path d="M30 30H170" stroke="#B9AF9F" stroke-width="2"/><path d="M80 22H120V196L100 174L80 196Z" fill="${I}"/><circle cx="92" cy="92" r="3.6" fill="${P}"/><circle cx="108" cy="92" r="3.6" fill="${P}"/><circle cx="140" cy="44" r="12" fill="${Y}"/><path d="M80 196l-6 8M120 196l6 8" stroke="${I}" stroke-width="3.4" stroke-linecap="round"/>`,
+  '"오늘은 여기까지"를 표시하는 책갈피 리본. 아래 V자 홈이 A의 두 다리가 됩니다. 매일 진도를 표시하는 앱의 의미와 연결.','책 · 의미형 · 차분함'],
+];
+const svg=(g,w)=>`<svg width="${w}" height="${w*1.1}" viewBox="0 0 200 220" overflow="visible">${g}</svg>`;
+document.write(`<div class="grid">${A.map(([en,ko,g,d,t],i)=>`<div class="card"><span class="no">${String(i+1).padStart(2,'0')} · ${ko}</span><h2>${en}</h2><div class="art">${svg(g,250)}</div><div class="mini">${svg(g,40)}<span>44px</span></div><p>${d}</p><div class="tags">${t}</div></div>`).join('')}</div>`);
+</script>
+<p class="foot">마음에 드는 번호 1~3개를 고르시면, 그 스타일로 동작(시작·오늘 끝·토요일·응원)과 앱 화면 적용 시안을 이어서 만들겠습니다. 최종 원화는 고른 스타일에 맞춰 실제 손작업(붓·판화·종이)으로 다시 만드는 것을 권합니다.</p>
+</body></html>
