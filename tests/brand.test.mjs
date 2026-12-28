@@ -150,3 +150,13 @@ test("B9 v11 screens: Today plan card and week stickers, Saturday screen, unit c
   assert.match(r, /const ink = "#1C1A18"/); assert.match(r, /yel = "#F2C230"/); assert.doesNotMatch(r, /#1B2556/i);
   assert.doesNotMatch(r, /Settings › Parent view/, "the parent area is in Me › Parent now");
 });
+
+test("B10 team weekday checks and parent cheers: additive migration, fixed stickers only, no free text", () => {
+  const m = read("supabase/migrations/20261230000000_week_days_parent_cheers.sql");
+  assert.doesNotMatch(m, /\bdrop\s+(table|column)|\bdelete\s+from|\btruncate\b|alter\s+column/i, "additive only");
+  assert.match(m, /add column if not exists week_days/); assert.match(m, /check \(kind in \('proud','week','five'\)\)/);
+  assert.match(m, /check \(sender in \('Mom','Dad','Family'\)\)/); assert.doesNotMatch(m, /message|note\s+text|body\s+text/i, "no free text");
+  const a = read("public/app/index.html");
+  assert.match(a, /\["M","T","W","T","F"\]/); assert.match(a, /reached the goal/);
+  assert.match(a, /Proud of you/); assert.match(a, /Great week/); assert.match(a, /High five/); assert.match(a, /Sign your cheer/);
+});

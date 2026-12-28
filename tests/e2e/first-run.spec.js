@@ -464,7 +464,10 @@ test("study group: create, a friend joins by link, both see the ranking with tod
   await page.click("#quit");
   await page.click('.tabbar button[data-tab="friends"]');
   await expect(page.locator(".group .qtab")).toContainText("SAT Squad");
-  await expect(page.locator(".board li.me .rk")).toHaveText("1");
+  // design v11 team card: M T W T F with a check on each day studied; Mia studied today
+  const di = await page.evaluate(() => (dowOf(dayNum()) + 6) % 7);
+  if (di < 5) await expect(page.locator(".tgrid li.me > i").nth(di)).toHaveText("✓");
+  expect((await rowsOf(page, "group_stats"))[0].week_days & (1 << di)).toBeTruthy();   // published for the team
   await openSettings(page); await page.click("#signOut");
 
   // Leo opens the group link, signs up as a 14+ student, lands on the join card
@@ -477,9 +480,10 @@ test("study group: create, a friend joins by link, both see the ranking with tod
   await page.fill("#gNickP", "Leo"); await page.click("[data-g-pjoin]");
   await expect(page.locator(".board li")).toHaveCount(2);
   await expect(page.locator(".board li").first()).toContainText("Mia");      // Mia studied, so she leads
-  await expect(page.locator(".board li").first()).toContainText("Today");
-  await expect(page.locator(".board li.me")).toContainText("Leo");
-  await expect(page.locator(".board li.me")).toContainText("Not yet today");
+  await expect(page.locator(".board li").first()).toHaveAttribute("aria-label", /studied today/);
+  await expect(page.locator(".board li.me")).toContainText("Leo (you)");
+  await expect(page.locator(".board li.me")).toHaveAttribute("aria-label", /not yet today/);
+  await expect(page.locator(".cheerlist li").first()).toContainText("1 day this week");
   // Cheer Mia on: pick one of three stickers with text, then send (no chat, no typing)
   await page.click(".cheerlist [data-g-cheer]");
   await expect(page.locator(".cpsheet h2")).toHaveText("Cheer Mia on");
@@ -637,4 +641,26 @@ test("app-store reviewer: the review email asks for a password instead of a code
   await page.fill("#pw", "review-pass");
   await page.click("#pwGo");
   await expect(page.locator("#go")).toBeVisible();
+});
+
+test("parent cheers: the parent view sends one of three stickers, signed once; the student sees it on Today with the time", async ({ page }) => {
+  await signIn(page, "cheer@example.com");
+  await page.evaluate(() => { const db = __fake.load(); const d = 864e5;
+    db.entitlements = [{ user_id: USER.id, program_start: new Date(Date.now() - 9 * d).toISOString(), expires_at: new Date(Date.now() + 356 * d).toISOString() }]; __fake.save(db); });
+  await page.reload(); await expect(page.locator("#go")).toBeVisible();
+  await openParent(page); await openPin(page, "1357");
+  await expect(page.locator(".pch")).toHaveText([/Proud of you/, /Great week/, /High five/]);
+  await page.click('[data-pcheer="proud"]');
+  await expect(page.locator(".cpsheet h2")).toHaveText("Sign your cheer");
+  await page.click('[data-psender="Mom"]');
+  await expect(page.locator('[data-pcheer="proud"]')).toBeDisabled();
+  await expect(page.locator('[data-pcheer="proud"]')).toContainText("Sent");
+  await page.click('[data-pcheer="five"]');                                  // signed once: no second ask
+  await expect(page.locator('[data-pcheer="five"]')).toBeDisabled();
+  expect((await rowsOf(page, "parent_cheers")).map(c => c.kind + ":" + c.sender).sort()).toEqual(["five:Mom", "proud:Mom"]);
+  await page.click("#exitP");
+  await page.click('.tabbar button[data-tab="today"]');
+  await expect(page.locator(".cheersT .mych")).toHaveCount(2);
+  await expect(page.locator(".cheersT")).toContainText("Mom · Proud of you");
+  await expect(page.locator(".cheersT .mych time").first()).toHaveText(/\d{1,2}:\d{2} [AP]M/);
 });

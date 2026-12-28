@@ -144,12 +144,24 @@
       if (!M.some(m => m.user_id === u.id) && !inLeague) return ok(false);
       if (inLeague) { assign(u.id, args.p_week_start); const w = LW.find(r => r.week_start === args.p_week_start && r.user_id === u.id); if (w) w.week_ms = args.p_week_ms; }
       const r = { user_id: u.id, day: args.p_day, today_ms: args.p_today_ms, week_start: args.p_week_start, week_ms: args.p_week_ms, streak: args.p_streak, learned: args.p_learned };
-      const i = ST.findIndex(s => s.user_id === u.id); if (i < 0) ST.push(r); else ST[i] = r; save(db); return ok(true);
+      const i = ST.findIndex(s => s.user_id === u.id); if (i >= 0 && ST[i].week_start === r.week_start) r.week_days = ST[i].week_days || 0;
+      if (i < 0) ST.push(r); else ST[i] = r; save(db); return ok(true);
     }
+    if (name === "publish_week_days") {   // migration 20261230000000_week_days_parent_cheers.sql
+      const s = ST.find(x => x.user_id === u.id && x.week_start === args.p_week_start); if (!s) return ok(false);
+      s.week_days = Math.max(0, Math.min(127, args.p_days | 0)); save(db); return ok(true);
+    }
+    if (name === "send_parent_cheer") {
+      if (!["proud", "week", "five"].includes(args.p_kind) || !["Mom", "Dad", "Family"].includes(args.p_sender)) return ok("bad");
+      const PC = db.parent_cheers || (db.parent_cheers = []);
+      if (PC.some(c => c.user_id === u.id && c.day === today && c.kind === args.p_kind)) return ok("already");
+      PC.push({ user_id: u.id, day: today, kind: args.p_kind, sender: args.p_sender, sent_at: new Date().toISOString() }); save(db); return ok("ok");
+    }
+    if (name === "my_parent_cheers") return ok((db.parent_cheers || []).filter(c => c.user_id === u.id && c.day === today).map(c => ({ kind: c.kind, sender: c.sender, at: c.sent_at })));
     if (name === "group_board") {
       if (!M.some(m => m.group_id === args.p_group && m.user_id === u.id)) return ok([]);
       return ok(M.filter(m => m.group_id === args.p_group).map(m => { const s = ST.find(x => x.user_id === m.user_id) || {};
-        return { member: m.id, nick: m.nickname, me: m.user_id === u.id, today_ms: s.today_ms || 0, week_ms: s.week_ms || 0, streak: s.streak || 0, learned: s.learned || 0,
+        return { member: m.id, nick: m.nickname, me: m.user_id === u.id, today_ms: s.today_ms || 0, week_ms: s.week_ms || 0, week_days: s.week_days || 0, streak: s.streak || 0, learned: s.learned || 0,
           cheers: CH.filter(c => c.to_member === m.id && c.day === today).length, cheered: CH.some(c => c.to_member === m.id && c.from_user === u.id && c.day === today) }; }));
     }
     if (name === "cheer_member") {
@@ -163,11 +175,11 @@
       const m = M.find(x => x.id === args.p_member); if (!m || !M.some(x => x.group_id === m.group_id && x.user_id === u.id)) return ok("unknown");
       if (m.user_id === u.id) return ok("self");
       if (CH.some(c => c.to_member === m.id && c.from_user === u.id && c.day === today)) return ok("already");
-      CH.push({ group_id: m.group_id, from_user: u.id, to_member: m.id, day: today, kind: args.p_kind }); save(db); return ok("ok");
+      CH.push({ group_id: m.group_id, from_user: u.id, to_member: m.id, day: today, kind: args.p_kind, sent_at: new Date().toISOString() }); save(db); return ok("ok");
     }
     if (name === "my_cheers") {
       const me = M.find(x => x.group_id === args.p_group && x.user_id === u.id); if (!me) return ok([]);
-      return ok(CH.filter(c => c.to_member === me.id && c.day === today).map(c => ({ nick: (M.find(x => x.group_id === c.group_id && x.user_id === c.from_user) || {}).nickname, kind: c.kind || "nice" })));
+      return ok(CH.filter(c => c.to_member === me.id && c.day === today).map(c => ({ nick: (M.find(x => x.group_id === c.group_id && x.user_id === c.from_user) || {}).nickname, kind: c.kind || "nice", at: c.sent_at || null })));
     }
     if (name === "report_nickname") {   // migration 20261223000000_app_store.sql
       (db.ugc_reports || (db.ugc_reports = [])).push({ reporter: u.id, place: args.p_place, nickname: args.p_nick, reason: args.p_reason }); save(db); return { data: true, error: null }; }

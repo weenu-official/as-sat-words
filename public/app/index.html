@@ -529,7 +529,7 @@ body.nosample .morebtn{display:none}
 .lboard li.cut{display:flex;align-items:center;gap:8px;min-height:28px;font:700 10px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:0}
 .lboard li.cut::before,.lboard li.cut::after{content:"";flex:1;border-top:1.5px dashed #CFC6B6}.lboard li.cut+li{border-top:0}
 /* Parent */
-.psum{background:none;box-shadow:none;border:0;padding:0}.psum .dayh{margin-top:14px}
+section.psum{background:none;box-shadow:none;border:0;padding:0}.psum .dayh{margin-top:14px}
 .pgrid{display:grid;grid-template-columns:1fr 1fr;row-gap:14px}.pgrid b{display:block;font:700 22px var(--word)}.pgrid span{font:500 13px var(--sans);color:var(--muted)}
 .tricky{font:700 17px var(--word);margin:0}
 /* study screens: no header, the session bar is the top (design v11) */
@@ -548,6 +548,14 @@ body:not(.nonav) .wrap{padding-top:10px}
 .wordsdone.chips{display:flex;flex-wrap:wrap;gap:6px}
 /* the study card: the memory meter sits on the tab line, outside the card (design v11) */
 .card>.kind>span:last-child:not(:first-child){position:absolute;right:0;top:-26px}
+.tdays,.tgrid li{display:grid;grid-template-columns:1fr repeat(5,26px);align-items:center;gap:2px}
+.tdays{padding:0 8px 4px}.tdays i{font:600 11px var(--sans);color:var(--muted);text-align:center;font-style:normal}.tdays i.now{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:3px}
+.tgrid li{padding:9px 8px;min-height:40px}.tgrid li .who b{font:600 15px var(--sans)}.tgrid li.me .who b{font-weight:700}
+.tgrid li>i{font-style:normal;text-align:center;color:#C9BFAE;font-size:14px}.tgrid li>i.on{color:var(--ink);font-weight:700}
+.mych{display:flex;align-items:center;gap:10px;margin:8px 0}.mych span{flex:1}.mych time{color:var(--muted);font-size:13px}
+.pcheers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.pch{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;background:#fff;border:0;border-radius:12px;padding:14px 6px 12px;box-shadow:0 2px 8px rgba(70,50,20,.08);font:600 13px var(--sans);color:var(--ink);cursor:pointer}
+.pch img{width:30px;height:30px}.pch.sent{opacity:1;box-shadow:inset 0 0 0 2px var(--gold)}.pch em{position:absolute;top:6px;right:8px;font:700 10px var(--sans);font-style:normal;color:var(--ink);background:var(--gold);border-radius:6px;padding:1px 5px}
 a.srow{text-decoration:none;color:var(--ink)}
 details.typeit summary{font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;margin-bottom:6px}
 /* cheer picker */
@@ -1451,7 +1459,10 @@ function renderToday(){
       ${todayMs>0&&!dayDone?`<div class="gbar" role="progressbar" aria-label="Minutes studied today" aria-valuemin="0" aria-valuemax="${state.settings.minutes}" aria-valuenow="${Math.round(todayMs/60000)}"><i style="width:${gp}%"></i>${minAt<100?`<span class="min" style="left:${minAt}%"></span>`:""}</div><p class="sub" style="margin:-4px 0 10px">${fmtMin(todayMs)} so far · 5 minutes counts as done.</p>`:""}
       ${remain===0?(dayDone?`<p class="done-tag">✓ Done for today</p>`:"")+(trialDone()?"":`<button class="btn ghost wide arrow" id="more"><span>Learn 5 bonus words</span><span aria-hidden="true">→</span></button>`):`<button class="btn start arrow" id="go"><span>${done?"Continue":"Start"}</span><span aria-hidden="true">→</span></button>`}
       ${goalLine()||planLine()}`;
-  const cheersToday=(GROUPS||[]).flatMap(g=>(MYCHEERS[g.id]||[]));
+  if(PCHEERS==null&&!DEMO)loadParentCheers().then(()=>{if(tab==="today"&&!S&&PCHEERS.length)render()});
+  const hm=a=>{if(!a)return "";const d=new Date(a);return isNaN(d)?"":d.toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit"})};
+  const cheersToday=[...(PCHEERS||[]).map(c=>{const x=PCHEERS_K.find(y=>y.k===c.kind)||PCHEERS_K[0];return {s:x.s,html:`<b>${esc(c.sender)}</b> · ${x.l}`,at:c.at}}),
+    ...(GROUPS||[]).flatMap(g=>(MYCHEERS[g.id]||[])).map(c=>({s:(CHEERS.find(x=>x.k===c.kind)||CHEERS[0]).s,html:`<b>${esc(shownNick(c.nick||"A friend"))}</b> cheered you on · ${esc(cheerLabel(c.kind))}`,at:c.at}))];
   if(!DEMO&&GROUPS&&GROUPS[0]&&!CHEERS_TRIED[GROUPS[0].id]){CHEERS_TRIED[GROUPS[0].id]=1;loadBoard(GROUPS[0].id).then(()=>{if(tab==="today"&&!S)render()})}
   app.innerHTML=`${sat?`<div class="satday"><div class="drow"><span class="lk sm" role="img" aria-label="A's Saturday"><b>A's</b><span>Saturday</span></span><span class="muted small">${shortDate(t)}</span></div><div style="margin-top:18px">${tape("Free Saturday","rot")}</div>
       <img class="satmas" src="${PC.pose("Saturday")}" alt="The A's Saturday paper character in sunglasses">
@@ -1462,7 +1473,7 @@ function renderToday(){
     ${sat?qcard("If you feel like it",`<button class="qrow" id="more"${trialDone()?" disabled":""}><span>5 new words</span><span class="muted">about 3 min →</span></button><button class="qrow" data-tab-go="words"><span>Look back at your words</span><span class="muted">Words →</span></button>`,{cls:"goal",label:"If you feel like it"})
       :qcard("Today's plan",planBody,{cls:"goal",label:"Today's plan",aside:st?`${stk("streak",18)}${st}-day streak`:""})}
     ${weekStickers()}
-    ${cheersToday.length?`<div class="cheersT"><p class="sect">Cheers</p>${cheersToday.map(c=>`<p class="mych">${stk((CHEERS.find(x=>x.k===c.kind)||CHEERS[0]).s,20)}<span><b>${esc(shownNick(c.nick||"A friend"))}</b> cheered you on · ${esc(cheerLabel(c.kind))}</span></p>`).join("")}</div>`:""}
+    ${cheersToday.length?`<div class="cheersT"><p class="sect">Cheers</p>${cheersToday.map(c=>`<p class="mych">${stk(c.s,20)}<span>${c.html}</span><time>${hm(c.at)}</time></p>`).join("")}</div>`:""}
     ${!paid()&&!trialDone()?unlockBarHTML():""}
     ${(()=>{const ms=todayMilestone();return ms?`<p class="milestone"><span aria-hidden="true">✓</span> ${ms}</p>`:""})()}
     ${!paid()&&trialDone()?unlockCard("You finished the free trial","You learned all 30 trial words. Keep going with the full 650-word program; your progress carries over."):""}
@@ -1647,12 +1658,32 @@ async function loadGroups(){if(DEMO||!sb)return;try{const {data}=await sb.rpc("m
 function weekStartDay(t){const dow=new Date(dayKey(t)+"T00:00:00Z").getUTCDay();return t-((dow+6)%7)}
 async function publishStats(){if(DEMO||!sb||!USER||!ENG||!(GROUPS.length||(LEAGUE&&LEAGUE.joined)))return;const t=dayNum(),mon=weekStartDay(t);
   try{await sb.rpc("publish_stats",{p_day:dayKey(t),p_today_ms:Math.round(studyMs(dayKey(t),dayKey(t))),p_week_start:dayKey(mon),
-    p_week_ms:Math.round(studyMs(dayKey(mon),dayKey(t))),p_streak:streak(),p_learned:counts().learned})}catch(e){}}
+    p_week_ms:Math.round(studyMs(dayKey(mon),dayKey(t))),p_streak:streak(),p_learned:counts().learned})}catch(e){}
+  try{const d=logDays();let bits=0;for(let k=0;k<7;k++)if(d.has(mon+k))bits|=1<<k;await sb.rpc("publish_week_days",{p_week_start:dayKey(mon),p_days:bits})}catch(e){}}   // needs migration 20261230000000; before it, the call fails quietly
 async function loadBoard(id){if(DEMO||!sb||!id)return;try{const {data}=await sb.rpc("group_board",{p_group:id});if(Array.isArray(data))BOARD[id]=data}catch(e){}
   try{const {data,error}=await sb.rpc("my_cheers",{p_group:id});if(!error&&Array.isArray(data))MYCHEERS[id]=data}catch(e){}}   // my_cheers needs migration 20261229000000; without it the line is simply not shown
 /* cheers (design v11): "Cheer Jun on" -> pick one of three stickers that always carry text. No chat, no typing. */
 const MYCHEERS={},CHEERS_TRIED={};
 const CHEERS=[{k:"nice",l:"Nice work",s:"high five"},{k:"streak",l:"Keep the streak",s:"streak"},{k:"got",l:"You got this",s:"star"}];
+const PCHEERS_K=[{k:"proud",l:"Proud of you",s:"from parents"},{k:"week",l:"Great week",s:"star"},{k:"five",l:"High five",s:"high five"}];
+let PCHEERS=null,PSENDER_ASK=null;const PSENDER_KEY=LS+":parentSender";   // new key (nothing renamed)
+async function loadParentCheers(){if(DEMO||!sb){PCHEERS=PCHEERS||[];return}try{const {data,error}=await sb.rpc("my_parent_cheers");PCHEERS=!error&&Array.isArray(data)?data:[]}catch(e){PCHEERS=[]}}
+async function sendParentCheer(kind,sender){try{localStorage.setItem(PSENDER_KEY,sender)}catch(e){}
+  if(DEMO||!sb){(PCHEERS=PCHEERS||[]).unshift({kind,sender,at:new Date().toISOString()});render();return}
+  let r=null;try{r=await sb.rpc("send_parent_cheer",{p_kind:kind,p_sender:sender})}catch(e){}
+  if(!r||r.error){alert("Couldn't send the cheer. Try again later.");return}
+  mt("track","parent_cheer",{kind});await loadParentCheers();render()}
+function parentCheersHTML(){if(PCHEERS==null){loadParentCheers().then(()=>{if(tab==="parent")render()});}
+  const sent=new Set((PCHEERS||[]).map(c=>c.kind));
+  return `<p class="sect" style="margin-top:22px">Send ${esc(nm())} a cheer</p><div class="pcheers">${PCHEERS_K.map(x=>`<button class="pch${sent.has(x.k)?" sent":""}" data-pcheer="${x.k}" ${sent.has(x.k)?"disabled":""}><img src="${PC.sticker(x.s)}" alt=""><span>${x.l}</span>${sent.has(x.k)?`<em>Sent</em>`:""}</button>`).join("")}</div>
+    <p class="small muted" style="margin:10px 0 0">${esc(nm())} sees it on Today. One of each a day.</p>`}
+function parentSenderSheet(){document.querySelectorAll(".cpick.ps").forEach(x=>x.remove());if(!PSENDER_ASK)return;
+  const el=document.createElement("div");el.className="cpick ps";el.innerHTML=`<div class="cpbg" data-cp-close></div><section class="cpsheet" role="dialog" aria-modal="true" aria-labelledby="psT"><i class="cpgrab" aria-hidden="true"></i>
+    <h2 id="psT">Sign your cheer</h2><p class="muted small" style="margin:2px 0 14px">${esc(nm())} will see: <b>${(PCHEERS_K.find(x=>x.k===PSENDER_ASK)||PCHEERS_K[0]).l}</b>, signed with the name you pick.</p>
+    <div class="cpopts">${["Mom","Dad","Family"].map(s=>`<button class="cpopt" data-psender="${s}"><span>${s}</span><i aria-hidden="true">→</i></button>`).join("")}</div></section>`;
+  document.body.appendChild(el);
+  el.addEventListener("click",e=>{if(e.target.closest("[data-cp-close]")){PSENDER_ASK=null;parentSenderSheet();return}
+    const b=e.target.closest("[data-psender]");if(b){const k=PSENDER_ASK;PSENDER_ASK=null;parentSenderSheet();sendParentCheer(k,b.dataset.psender)}})}
 const cheerLabel=k=>(CHEERS.find(c=>c.k===k)||CHEERS[0]).l;
 let CPICK=null;
 function cheerSheet(){document.querySelectorAll(".cpick").forEach(x=>x.remove());if(!CPICK)return;
@@ -1683,18 +1714,26 @@ async function reportNick(b){const nick=b.dataset.nick,place=b.dataset.rep;
   const h=hiddenNames();if(!h.includes(nick)){h.push(nick);try{localStorage.setItem(HIDE_KEY,JSON.stringify(h))}catch(e){}}
   if(!DEMO)try{await sb.rpc("report_nickname",{p_place:place,p_nick:nick,p_week:dayKey(weekStartDay(dayNum())),p_group:b.dataset.grp||null,p_reason:"other"})}catch(e){}
   mt("track","ugc_report",{place});alert("Thanks. We'll review it. The name is hidden on this device.");render()}
+/* the week's study days of a board row: bit k = Monday + k. My own row uses this device's log (always fresh).
+   Before migration 20261230000000 the board has no week_days: only today is known, earlier days stay blank. */
+function rowDays(r){const t=dayNum(),mon=t-((dowOf(t)+6)%7);
+  if(r.me){const d=logDays();let b=0;for(let k=0;k<7;k++)if(d.has(mon+k))b|=1<<k;return {bits:b,known:true}}
+  let b=r.week_days|0;if(r.today_ms>0)b|=1<<((dowOf(t)+6)%7);return {bits:b,known:r.week_days!==undefined}}
+const nDays=b=>{let n=0;for(let k=0;k<7;k++)if(b&(1<<k))n++;return n};
 function boardHTML(g){const rows=BOARD[g.id];
   if(!rows)return `<p class="small muted">Loading the group…</p>`;
-  const R=ranked(rows),today=rows.filter(r=>r.today_ms>0).length;
-  return `<ol class="board">${R.map((r,i)=>`<li class="${r.me?"me":""}">
-      <span class="rk">${i+1}</span>
-      <span class="who"><b>${esc(r.me?r.nick:shownNick(r.nick))}${r.me?" <em>you</em>":repBtn("group",r.nick,g.id)}</b><span>${r.today_ms>0?`${stk("done",16)} Today ${fmtMin(r.today_ms)}`:`Not yet today`}${r.streak?` · ${r.streak}-day streak`:""}</span></span>
-      <span class="wk"><b>${fmtMin(r.week_ms)}</b><span>this week</span></span>
+  const t=dayNum(),di=(dowOf(t)+6)%7,goal=rows.filter(r=>r.today_ms>=MIN_GOAL_MS).length;
+  const R=rows.map(r=>Object.assign({},r,{d:rowDays(r)})).sort((a,b)=>(nDays(b.d.bits)-nDays(a.d.bits))||(b.week_ms-a.week_ms)||(b.learned-a.learned));
+  const cell=(r,k)=>r.d.bits&(1<<k)?`<i class="on" aria-label="studied">✓</i>`:k<di&&r.d.known?`<i aria-label="no study">–</i>`:k===di?`<i aria-label="not yet">–</i>`:`<i></i>`;
+  return `<div class="tdays" aria-hidden="true"><span></span>${["M","T","W","T","F"].map((d,k)=>`<i class="${k===di?"now":""}">${d}</i>`).join("")}</div>
+    <ol class="board tgrid">${R.map(r=>`<li class="${r.me?"me":""}" aria-label="${esc(r.me?r.nick:shownNick(r.nick))}: ${nDays(r.d.bits)} days this week${r.today_ms>0?", studied today":", not yet today"}">
+      <span class="who"><b>${esc(r.me?r.nick:shownNick(r.nick))}${r.me?" (you)":repBtn("group",r.nick,g.id)}</b></span>
+      ${[0,1,2,3,4].map(k=>cell(r,k)).join("")}
     </li>`).join("")}</ol>
-    <div class="thead small" style="color:var(--sub);margin-top:12px"><span>${today} of ${rows.length} studied today</span><span>ranked by this week</span></div>
-    <div class="ubar"><i style="width:${rows.length?today/rows.length*100:0}%"></i></div>`}
+    <div class="thead small" style="color:var(--sub);margin-top:12px"><span>${goal} of ${rows.length} reached the goal</span><span>${di<5?"day "+(di+1)+" of 5":"weekend"}</span></div>
+    <div class="ubar"><i style="width:${rows.length?goal/rows.length*100:0}%"></i></div>`}
 function cheerListHTML(g){const rows=BOARD[g.id];if(!rows)return "";const others=ranked(rows).filter(r=>!r.me);if(!others.length)return "";
-  return `<p class="sect" style="margin-top:22px">Cheer your team</p><ul class="cheerlist">${others.map(r=>`<li><span><b>${esc(shownNick(r.nick))}</b><span class="muted small">${r.streak?r.streak+"-day streak":r.today_ms>0?"studied today":"not yet today"}</span></span>
+  return `<p class="sect" style="margin-top:22px">Cheer your team</p><ul class="cheerlist">${others.map(r=>`<li><span><b>${esc(shownNick(r.nick))}</b><span class="muted small">${r.streak>=3?r.streak+"-day streak":(n=>n===1?"1 day this week":n+" days this week")(nDays(rowDays(r).bits))}</span></span>
     <button class="ch" data-g-cheer="${r.member}" data-nick="${esc(shownNick(r.nick))}" data-streak="${r.streak||0}" data-today="${r.today_ms>0?1:""}" ${r.cheered?"disabled":""} aria-label="Cheer ${esc(shownNick(r.nick))} on">${stk("high five",16)}${r.cheered?"Cheered":"Cheer on"}${r.cheers?` <em>${r.cheers}</em>`:""}</button></li>`).join("")}</ul>
     <p class="small muted" style="margin:10px 0 0">Pick a cheer. No chat, no typing.</p>`}
 function isoWeek(n){const d=new Date(n*86400000),day=(d.getUTCDay()+6)%7;d.setUTCDate(d.getUTCDate()-day+3);const y0=new Date(Date.UTC(d.getUTCFullYear(),0,4));return 1+Math.round(((d-y0)/86400000-3+((y0.getUTCDay()+6)%7))/7)}
@@ -1721,7 +1760,7 @@ function renderFriends(){const n=INV.friends,e=new Set(earned()),g=GROUPS.find(x
     ${g?`${GROUPS.length>1?`<div class="gchips">${GROUPS.map(x=>`<button data-g-sel="${x.id}" aria-pressed="${x.id===GSEL}">${esc(x.name)}</button>`).join("")}</div>`:""}
       <section class="group qc"><div class="qhead"><span class="qtab">${esc(g.name)}</span><span class="qaside">${g.members} member${g.members===1?"":"s"} · code ${esc(g.code)}</span></div><div class="qbody">
         ${boardHTML(g)}<div class="ghead"><span class="ilink" aria-live="polite"></span><button class="btn ghost" data-g-invite>Invite</button></div></div></section>
-        ${cheerListHTML(g)}${myCheersHTML(g)}
+        ${cheerListHTML(g)}
       <details class="gmore"><summary>Group options</summary>
         <div class="spell" style="margin-top:8px"><input id="gNick" maxlength="16" value="${esc(g.nick||"")}" aria-label="Your nickname"><button class="btn ghost" data-g-nick>Rename me</button></div>
         <div class="actions" style="flex-wrap:wrap"><button class="btn ghost" data-g-leave>Leave this group</button></div>
@@ -2066,6 +2105,7 @@ function renderParent(){
         <div><b>${p9?(p9.over?"Done":"Day "+p9.day):"–"}</b><span>of 90-day plan</span></div><div><b>${c.unseen?fmtDay(fin.day).replace(/, \d{4}$/,""):"Done"}</b><span>expected finish</span></div></div>`)}
       ${missed.length?`<p class="sect" style="margin-top:20px">Tricky this week</p><p class="tricky">${missed.map(i=>esc(DATA[i].w)).join(" · ")}</p>`:""}
       <p class="coach">${coach}</p>
+      ${parentCheersHTML()}
     </section>
     <div class="pstatus ${today?"on":""}"><b>${today?"Studied today":"Not studied yet today"}</b>
       <span>${today?`${L.q||L.a||0} questions answered, ${L.n||0} of ${dailyNow()} new words${L.a?`, ${Math.round(L.c/L.a*100)}% correct`:""}`:`Plan: ${state.settings.minutes} minutes and ${dailyNow()} new words a day${st?`. Current streak: ${st} days`:""}`}</span></div>
@@ -2084,6 +2124,8 @@ function renderParent(){
     <p class="small muted" style="margin:0">Round ${ENG.round()}. A new round sets every word back to "new". Nothing is deleted: earlier rounds stay in your history.</p>
     <div class="actions" style="flex-wrap:wrap"><button class="btn ghost" id="roundGo">Start a new round…</button></div>`;
   document.getElementById("exitP").onclick=()=>{PARENT=false;goTab("settings")};
+  app.querySelectorAll("[data-pcheer]").forEach(b=>b.onclick=()=>{let s=null;try{s=localStorage.getItem(PSENDER_KEY)}catch(e){}
+    if(s&&["Mom","Dad","Family"].includes(s))sendParentCheer(b.dataset.pcheer,s);else{PSENDER_ASK=b.dataset.pcheer;parentSenderSheet()}});
   wireReports();
   document.getElementById("nmGo").onclick=()=>{saveSettings({name:document.getElementById("nmIn").value.trim().slice(0,24)});render()};
   document.getElementById("pinReset").onclick=()=>{saveSettings({pin:""});PARENT=false;render()};
