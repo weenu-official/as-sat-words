@@ -1,0 +1,179 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>A's Saturday · study UI v8</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700;800&family=Geist:wght@300;400;500;600;700&family=Caveat:wght@500;600&display=swap"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F5EFE1;--ink:#24211F;--sun:#F2C230;--kraft:#D8C29C;--coral:#E7A397;--blue:#A9C0D2;--card:#FFFDF8}
+body{width:1600px;padding:44px;background:#E6E0D5;font-family:Geist,Pretendard,sans-serif;color:var(--ink)}
+h1{font-weight:400;font-size:38px;letter-spacing:-.03em}
+.lede{font:400 14px/1.7 Pretendard,sans-serif;color:#504b46;margin:8px 0 26px;max-width:1240px}
+.sheet{background-color:var(--paper);background-image:linear-gradient(90deg,transparent 58px,#E7B4A8 58px,#E7B4A8 59px,transparent 59px),repeating-linear-gradient(180deg,transparent 0,transparent 27px,#D6DEE4 27px,#D6DEE4 28px);padding:28px 30px 28px 84px;margin-bottom:22px}
+.sheet h2{font-size:20px;font-weight:600;line-height:28px}.sheet h2 em{font-style:normal;color:#8C857C;font-weight:400;margin-right:8px}
+.sheet>p{font:400 13px/28px Pretendard,sans-serif;color:#504b46}
+.flex{display:flex;gap:26px;align-items:flex-end;flex-wrap:wrap;margin-top:10px}
+figure{display:flex;flex-direction:column;align-items:center}
+figcaption{font-family:Caveat,cursive;font-size:21px;color:#6E6862;line-height:28px}
+figure small{font:400 11.5px Pretendard;color:#8C857C}
+.lock{display:flex;align-items:flex-end;gap:0}.lock .wm{margin-left:-4px;line-height:1;padding-bottom:6px}
+.wm{font:500 44px Geist;letter-spacing:-.04em}
+.box{background:var(--card);padding:26px 30px;box-shadow:0 1px 0 #d8cfbf}
+.dark{background:#24211F;color:#F5EFE1}
+.phone{width:330px;height:690px;position:relative;overflow:hidden;box-shadow:0 10px 26px rgba(60,45,25,.16);background-color:var(--paper);background-image:linear-gradient(90deg,transparent 35px,#E7B4A8 35px,#E7B4A8 36px,transparent 36px),repeating-linear-gradient(180deg,transparent 0,transparent 25px,#D6DEE4 25px,#D6DEE4 26px)}
+.ph{position:absolute;left:48px;right:18px}
+.disp{font-weight:300;font-size:30px;letter-spacing:-.04em;line-height:39px}
+.hand{font-family:Caveat,cursive;font-size:19px;color:#6E6862;line-height:26px}
+.btn{background:var(--ink);color:#FBF7EE;font-weight:600;font-size:15px;height:46px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-radius:3px}
+.lab{font-size:10.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#8C857C;line-height:26px}
+.r{display:flex;justify-content:space-between;align-items:center;height:26px;font-size:13px}.r .k{color:#8C857C;font-size:12px}
+.tab{position:absolute;left:0;right:0;bottom:0;height:56px;background:#EFE8D8;border-top:1px solid #D9CFBF;display:grid;grid-template-columns:repeat(4,1fr);align-items:center;text-align:center;font-size:13px;color:#A29A8E}
+.tab b{color:var(--ink);background:linear-gradient(transparent 55%,#F8E08E 55%);padding:0 5px}
+.note{font:400 13px/1.75 Pretendard,sans-serif;color:#504b46;max-width:1240px}
+
+body{width:2260px}figcaption{font:500 12px Geist,Pretendard,sans-serif !important;color:#6E6862 !important;margin-top:4px}.hand{font:400 12px/1.6 Geist,Pretendard,sans-serif !important;color:#8C857C !important}
+</style></head><body><svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="torn" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".08" numOctaves="4" seed="11"/><feDisplacementMap in="SourceGraphic" scale="4.5"/><feDropShadow dx="1.2" dy="2.2" stdDeviation="1.8" flood-color="#5a4630" flood-opacity=".26"/></filter>
+ <filter id="tornS" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".12" numOctaves="3" seed="5"/><feDisplacementMap in="SourceGraphic" scale="2.6"/><feDropShadow dx=".8" dy="1.4" stdDeviation="1.1" flood-color="#5a4630" flood-opacity=".26"/></filter>
+ <filter id="fib"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .4  0 0 0 0 .32  0 0 0 0 .2  0 0 0 .14 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+ <path id="body" d="M100 30c10 0 15 9 20 22l33 108c5 18-3 28-19 29H66c-16-1-24-11-19-29l33-108c5-13 10-22 20-22z"/>
+ <path id="geoA" fill-rule="evenodd" d="M100 40L148 196H122L113 165H87L78 196H52ZM100 92L109 142H91Z"/>
+</defs></svg>
+<script>// A's Saturday paper-cut character and stickers, minimal edition (2026-12-28).
+// Cool, not cute: dash eyes, no smiles or blush, fewer arms, no pink. Needs the SVG defs:
+// filters #torn and #tornS, and path #body (see docs/mockups/brand-kit-v2.html).
+const I = '#24211F', Y = '#F2C230', C = '#FFFDF8', K = '#D8C29C', B = '#A9C0D2';
+const torn = (inner, s = 'torn') => `<g filter="url(#${s})">${inner}</g>`;
+const tape = (x, y, w, a) => `<rect x="${x}" y="${y}" width="${w}" height="15" fill="#E4DCCB" opacity=".85" transform="rotate(${a} ${x + w / 2} ${y + 7})"/>`;
+// arm strip from shoulder (x,y) toward angle a (deg, 0 = right, 90 = down)
+const arm = (x, y, a, l = 40, f = C) => `<rect x="0" y="-6.5" width="${l}" height="13" rx="6.5" fill="${f}" transform="translate(${x} ${y}) rotate(${a})"/>`;
+const ink = (d, w = 2.8) => `<g fill="none" stroke="${I}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${d}</g>`;
+const FACE = {
+  still: ink('<path d="M90 98v11M110 98v11"/>'),                       // default: two dashes
+  focus: ink('<path d="M93 103v9M113 103v9"/>'),                       // looking down at the card
+  side: ink('<path d="M95 99v10M115 99v10"/>'),                        // looking aside
+  flat: ink('<path d="M85 104h10M105 104h10"/>'),                      // deadpan / eyes closed
+  smirk: ink('<path d="M90 98v11M110 98v11M100 120h7"/>'),             // done: tiny one-sided line
+  shades: `<g fill="${I}"><rect x="78" y="96" width="20" height="12" rx="3"/><rect x="102" y="96" width="20" height="12" rx="3"/></g>${ink('<path d="M98 100h4"/>', 2.2)}`,
+};
+const char = (o) => `<svg width="${o.w || 170}" height="${(o.w || 170) * 1.15}" viewBox="0 0 200 230" overflow="visible">
+ ${o.back || ''}${torn((o.arms || '') + `<use href="#body" fill="${C}"/>` + (o.props || ''))}
+ ${tape(72, 22, 50, -6)}${FACE[o.f]}${o.over || ''}</svg>`;
+const DOWN = arm(60, 146, 105, 34) + arm(140, 146, 75, 34);
+const POSES = [
+  ['standing', '시작 화면, 빈 화면', { f: 'still', arms: DOWN }],
+  ['studying', '학습 카드 불러오는 중', { f: 'focus', arms: arm(62, 146, 40, 34) + arm(138, 146, 140, 34), props: `<rect x="64" y="150" width="76" height="50" fill="${K}" transform="rotate(-5 100 175)"/><rect x="74" y="168" width="44" height="4" fill="${I}" transform="rotate(-5 100 175)"/><rect x="74" y="180" width="30" height="4" fill="${I}" opacity=".5" transform="rotate(-5 100 175)"/>` }],
+  ['hmm', '검색 결과 없음', { f: 'side', arms: DOWN, back: torn(`<text x="150" y="74" font-family="Jost" font-weight="800" font-size="60" fill="${Y}">?</text>`, 'tornS') }],
+  ['done', '오늘 끝', { f: 'smirk', arms: arm(60, 146, 105, 34) + arm(138, 126, -82, 50), props: `<rect x="128" y="60" width="22" height="22" rx="6" fill="${C}"/>`, back: torn(`<path d="M150 22l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z" fill="${Y}"/>`, 'tornS') }],
+  ['Saturday', '토요일 · 할 일 없음', { f: 'shades', arms: DOWN, back: torn(`<circle cx="156" cy="46" r="28" fill="${Y}"/>`, 'tornS') }],
+  ['cheer', '응원 받았을 때', { f: 'still', arms: arm(60, 146, 105, 34) + arm(140, 128, -60, 46), props: `<circle cx="164" cy="88" r="12" fill="${Y}"/>`, over: ink('<path d="M176 70l6-6M182 84h8"/>', 2.4) }],
+  ['not yet', '"Not yet" 누른 뒤', { f: 'flat', arms: arm(56, 140, 160, 36) + arm(144, 140, 20, 36) }],
+  ['reminder', '밤 8시 알림', { f: 'flat', arms: DOWN, back: torn(`<path d="M168 30a22 22 0 1 0 14 38a18 18 0 1 1-14-38z" fill="${K}"/>`, 'tornS') }],
+];
+// stickers, 100x100. Pink removed: the heart is kraft and only used for cheers from parents.
+const ST = [
+  ['done', `<rect x="16" y="16" width="68" height="68" fill="${C}"/>`, ink('<path d="M30 52l13 13 28-30"/>', 6)],
+  ['streak', `<path d="M50 8c4 14 22 22 22 44a22 22 0 0 1-44 0c0-12 8-16 10-26 4 6 6 10 6 14 4-8 6-18 6-32z" fill="${Y}"/><path d="M50 50c3 6 10 10 10 18a10 10 0 0 1-20 0c0-6 6-10 10-18z" fill="${I}"/>`, ''],
+  ['bolt', `<path d="M58 6L22 56h24l-8 38 40-54H54z" fill="${Y}"/>`, ''],
+  ['star', `<path d="M50 8l11 26 28 2-21 18 7 28-25-15-25 15 7-28-21-18 28-2z" fill="${Y}"/>`, ''],
+  ['league', `<path d="M28 18h44v18c0 14-10 24-22 24S28 50 28 36z" fill="${Y}"/><rect x="44" y="58" width="12" height="14" fill="${K}"/><rect x="32" y="72" width="36" height="10" fill="${I}"/>`, ''],
+  ['sun', `<circle cx="50" cy="50" r="22" fill="${Y}"/>${[0, 45, 90, 135, 180, 225, 270, 315].map(a => `<rect x="78" y="46" width="14" height="8" rx="2" fill="${K}" transform="rotate(${a} 50 50)"/>`).join('')}`, ''],
+  ['high five', `<path d="M30 58c0-10 4-14 8-14V22c0-5 8-5 8 0v18-24c0-5 8-5 8 0v24-20c0-5 8-5 8 0v22-14c0-5 8-5 8 0v30c0 16-10 26-24 26S30 74 30 58z" fill="${Y}"/>`, ''],
+  ['from parents', `<path d="M50 84C20 64 12 48 14 36c2-14 20-20 36-4 16-16 34-10 36 4 2 12-6 28-36 48z" fill="${K}"/>`, ''],
+  ['words', `<rect x="18" y="22" width="64" height="58" fill="${I}"/><rect x="24" y="28" width="52" height="46" fill="${C}"/>`, `<text x="30" y="58" font-family="Jost" font-weight="800" font-size="22" fill="${I}">Aa</text><path d="M30 66h36" stroke="${B}" stroke-width="2"/>`],
+  ['Free Sat.', `<circle cx="50" cy="50" r="38" fill="${C}"/>`, `<circle cx="50" cy="50" r="33" fill="none" stroke="${I}" stroke-width="2"/><text x="50" y="47" text-anchor="middle" font-family="Jost" font-weight="700" font-size="13" fill="${I}">FREE</text><text x="50" y="62" text-anchor="middle" font-family="Jost" font-weight="700" font-size="11" fill="${I}">SATURDAY</text><circle cx="72" cy="30" r="5" fill="${Y}"/>`],
+];
+const sticker = (s, w = 86, f = 'torn') => `<svg width="${w}" height="${w}" viewBox="0 0 100 100" overflow="visible">${torn(s[1], f)}${s[2]}</svg>`;
+
+// Study UI v8: v7 concepts + neutral slide shutter (replaces tape) + session-done screen, in light and dark.
+const LIGHT = { name: 'light', bg: '#F3EDE0', card: '#FFFFFF', ink: '#1E1B19', sub: '#45403B', mute: '#7A7269', ko: '#2C5E91', soft: '#F6F2EA', line: '#ECE5D8', track: '#E3DACA',
+  pill: '#FFEC9E', pillInk: '#1E1B19', hl: '#FFE07A', pri: '#1E1B19', priInk: '#FFFFFF', out: '#1E1B19', shut: '#2B2724', shutInk: '#EDE6DA', shadow: '0 2px 0 rgba(0,0,0,.04),0 8px 22px rgba(60,45,25,.09)', btnBg: '#FFFFFF', bar: '#1E1B19' };
+const DARK = { name: 'dark', bg: '#141312', card: '#211F1D', ink: '#F4EFE7', sub: '#CFC7BB', mute: '#9C9388', ko: '#8DB8E6', soft: '#2A2724', line: '#34302C', track: '#34302C',
+  pill: '#F2C230', pillInk: '#141312', hl: '#8C6E12', pri: '#F2C230', priInk: '#141312', out: '#F4EFE7', shut: '#3A3632', shutInk: '#E9E2D6', shadow: '0 1px 0 rgba(255,255,255,.04),0 8px 22px rgba(0,0,0,.45)', btnBg: 'transparent', bar: '#2A2724' };
+
+function kit(T) {
+  const LABEL = (t, o = {}) => `<span style="display:inline-flex;align-items:center;background:${T.name==='dark'?'#F2C230':'#1E1B19'};color:${T.name==='dark'?'#141312':'#F5EFE1'};padding:5px 10px;border-radius:2px;transform:rotate(${o.rot??-2}deg);font:600 11px/1 Jost;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap">${t}</span>`;
+  const BOX = (y, inner, st = '') => `<div style="position:absolute;left:20px;right:20px;top:${y}px;${st}">${inner}</div>`;
+  const W = (w, s) => `<span style="font:700 ${s}px/1.08 Jost;letter-spacing:-.015em;color:${T.ink}">${w}</span>`;
+  const SPK = (s = 22) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" style="flex:none"><path d="M3 9v6h4l5 4V5L7 9z" fill="${T.ink}"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" fill="none" stroke="${T.ink}" stroke-width="2.2" stroke-linecap="round"/></svg>`;
+  const PILL = (t) => `<span style="font:700 17px/1 Geist;color:${T.pillInk};background:${T.pill};padding:4px 6px;border-radius:5px;white-space:nowrap">${t}</span>`;
+  const SYN = (arr, n = 2) => arr.map((s, i) => i < n ? PILL(s) : `<span style="font:500 17px Geist;color:${T.sub}">${s}</span>`).join(`<span style="color:${T.mute}">, </span>`);
+  const CARD = (inner, st = '') => `<div style="background:${T.card};border-radius:14px;box-shadow:${T.shadow};padding:20px;${st}">${inner}</div>`;
+  const HEAD = (l, r = '') => BOX(18, `<div style="display:flex;justify-content:space-between;align-items:center;height:32px"><span style="font:600 17px Geist;color:${T.ink}">${l}</span><span style="display:flex;gap:8px;align-items:center;font:600 14px Geist;color:${T.mute}">${r}</span></div>`);
+  const IB = (t, on) => `<span style="height:30px;min-width:34px;padding:0 9px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font:700 12px Geist;${on?`background:${T.pri};color:${T.priInk}`:`background:${T.card};color:${T.ink};box-shadow:inset 0 0 0 1.5px ${T.line}`}">${t}</span>`;
+  const PROG = (p, h = 6, c = '#F2C230') => `<div style="position:absolute;left:20px;right:20px;top:56px;height:${h}px;border-radius:3px;background:${T.track}"><div style="width:${p}%;height:${h}px;border-radius:3px;background:${c}"></div></div>`;
+  const HL = (t) => T.name === 'dark' ? `<b style="font-weight:700;color:#F2C230">${t}</b>` : `<b style="font-weight:700;background:linear-gradient(transparent 55%,${T.hl} 55%)">${t}</b>`;
+  const BTN = (t, pri, w = '100%') => `<span style="height:56px;width:${w};border-radius:12px;display:flex;align-items:center;justify-content:center;font:700 16px Geist;${pri?`background:${T.pri};color:${T.priInk}`:`background:${T.btnBg};color:${T.out};box-shadow:inset 0 0 0 2px ${T.out}`}">${t}</span>`;
+  const ph = (inner) => `<div class="phone" style="background:${T.bg};background-image:none;${T.name==='dark'?'box-shadow:0 10px 26px rgba(0,0,0,.35)':''}">${inner}</div>`;
+
+  const flash = () => ph(`${HEAD('Unit 8', '3 / 10')}${PROG(30)}
+   ${BOX(84, CARD(`${W('undermine', 44)}<div style="display:flex;align-items:center;gap:10px;margin-top:10px">${SPK(24)}<span style="font:italic 500 16px Geist;color:${T.mute}">verb</span></div>
+    <div style="height:1.5px;background:${T.line};margin:22px 0 20px"></div>
+    <div style="font:500 23px/1.42 Geist;color:${T.ink}">to weaken something gradually or secretly</div>
+    <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:6px 2px;align-items:center">${SYN(['weaken','erode','subvert'])}</div>
+    <div style="margin-top:22px;padding:14px 16px;background:${T.soft};border-radius:10px;font:400 16px/1.55 Geist;color:${T.ink}">Rising groundwater slowly ${HL('undermines')} the foundation of coastal buildings.</div>`, 'padding:24px 22px;height:470px'))}
+   ${BOX(586, `<div style="display:flex;gap:12px">${BTN('← Not yet', 0)}${BTN('Got it →', 1)}</div>`)}`);
+
+  const LIST = [['prevalent','widespread; common in a particular place or time',['widespread','common','pervasive'],'널리 퍼진, 흔한',1],
+   ['accelerate','to speed up',['quicken','hasten','hurry'],'가속하다, 앞당기다',0],
+   ['coherent','logical and consistent; clearly connected',['consistent','logical','unified'],'일관성 있는, 논리 정연한',0]];
+  const list = () => ph(`${HEAD('Unit 8', IB('Aa')+IB('KO',1)+IB(T.name==='dark'?'☾':'☀'))}${PROG(20)}
+   ${BOX(80, LIST.map(([w,d,s,k,done])=>CARD(`
+    <div style="display:flex;justify-content:space-between;align-items:center"><div style="display:flex;align-items:center;gap:10px">${W(w, 30)}${SPK(20)}</div><span style="width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;${done?'background:#F2C230;color:#141312':`background:${T.line};color:${T.card}`};font:800 15px Geist">✓</span></div>
+    <div style="font:500 16px/1.45 Geist;color:${T.ink};margin-top:10px">${d}</div>
+    <div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:6px 2px;align-items:center">${SYN(s)}</div>
+    <div style="font:600 15px Pretendard;color:${T.ko};margin-top:10px">${k}</div>`, 'padding:16px 18px;margin-bottom:12px')).join(''))}`);
+
+  // neutral shutter: a solid panel with a grip; slide right to reveal
+  const SHUT = () => `<div style="height:50px;margin-top:10px;border-radius:10px;background:${T.shut};display:flex;align-items:center;padding:0 6px;gap:10px">
+    <span style="width:38px;height:38px;border-radius:8px;background:#F2C230;display:flex;align-items:center;justify-content:center;flex:none"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M5 3l5 5-5 5" fill="none" stroke="#141312" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <span style="font:600 14px Geist;color:${T.shutInk};letter-spacing:.01em">Slide to reveal</span>
+    <span style="margin-left:auto;margin-right:8px;display:flex;gap:3px">${'<i style="width:3px;height:16px;border-radius:2px;background:rgba(255,255,255,.18);display:block"></i>'.repeat(3)}</span></div>`;
+  const COV = [['undermine','to weaken something gradually or secretly',['weaken','erode'],0],['essence','',[],1],['resentment','',[],1],['illustrate','',[],1]];
+  const cover = () => ph(`${HEAD('Recall · Unit 8', '1 / 4')}
+   ${BOX(62, `<div style="font:500 14px Geist;color:${T.sub}">Say the meaning out loud, then slide.</div>`)}
+   ${BOX(94, COV.map(([w,d,s,hid])=>CARD(`<div style="display:flex;align-items:center;gap:10px">${W(w, 28)}${SPK(19)}</div>
+    ${hid?SHUT():`<div style="font:500 16px/1.45 Geist;color:${T.ink};margin-top:8px">${d}</div><div style="margin-top:8px;display:flex;gap:2px;align-items:center">${SYN(s)}</div><div style="display:flex;gap:8px;margin-top:12px">${BTN('Missed it',0).replace('height:56px','height:40px').replace('16px Geist','14px Geist')}${BTN('I knew it',1).replace('height:56px','height:40px').replace('16px Geist','14px Geist')}</div>`}`, 'padding:14px 18px;margin-bottom:10px')).join(''))}`);
+
+  const SEN = [['to be opposite to or inconsistent with something',['negate','counter','conflict'],1],['to say that what someone said is wrong',['deny','refute','dispute'],2]];
+  const senses = () => ph(`${HEAD('← Unit 8', IB('Auto ▶',1)+IB('KO'))}
+   ${BOX(66, CARD(`${W('contradict', 38)}<div style="display:flex;align-items:center;gap:8px;margin-top:8px">${SPK(20)}<span style="font:italic 500 16px Geist;color:${T.mute}">verb</span></div>
+    <div style="height:1.5px;background:${T.line};margin:18px -20px 16px"></div>
+    ${SEN.map(([d,s,n],i)=>`<div style="display:grid;grid-template-columns:20px 1fr 20px;gap:6px;margin-bottom:${i?0:18}px;border-left:3px solid ${i?T.line:'#F2C230'};padding-left:10px">
+     <span style="font:700 18px Geist;color:${T.ink}">${i+1}.</span><div><div style="font:600 17px/1.45 Geist;color:${T.ink}">${d}</div><div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px 2px;align-items:center">${SYN(s, n)}</div></div>${SPK(20)}</div>`).join('')}
+    <div style="margin-top:18px;font:700 11px Geist;letter-spacing:.1em;color:${T.mute}">EXAMPLE</div>
+    <div style="font:400 16px/1.55 Geist;color:${T.ink};margin-top:6px">New fossil evidence seemed to ${HL('contradict')} the accepted timeline.</div>`))}
+   <div style="position:absolute;left:0;right:0;bottom:0;height:112px;background:${T.bar};border-radius:20px 20px 0 0;color:#fff">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 22px 0;font:600 14px Geist"><span>← Prev</span><span style="color:#B9B1A5">2 / 10</span><span>Next →</span></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 22px 0;font:600 13px Geist;color:#D9D2C6"><span>Gap <b style="background:rgba(255,255,255,.12);padding:5px 9px;border-radius:7px;color:#fff">2 s</b></span><span style="width:52px;height:52px;border-radius:50%;background:#F2C230;color:#141312;display:flex;align-items:center;justify-content:center;font:800 18px Geist">❚❚</span><span>Speed <b style="background:rgba(255,255,255,.12);padding:5px 9px;border-radius:7px;color:#fff">1.0×</b></span></div></div>`);
+
+  const sprint = () => ph(`${HEAD('Sprint', LABEL('5 in a row',{rot:2}))}${PROG(62, 8, T.name==='dark'?'#F2C230':'#1E1B19')}
+   ${BOX(74, `<div style="display:flex;justify-content:space-between;font:600 13px Geist;color:${T.mute}"><span>6 s left</span><span>7 / 20</span></div>`)}
+   ${BOX(124, `<div style="text-align:center">${W('prevalent', 48)}<div style="display:flex;justify-content:center;align-items:center;gap:8px;margin-top:12px">${SPK(22)}<span style="font:italic 500 16px Geist;color:${T.mute}">adj</span></div></div>`)}
+   ${BOX(268, [['to speed up',0],['widespread; common in a particular place or time',1],['bitter anger about being treated unfairly',0]].map(([t,ok])=>`<div style="min-height:72px;margin-bottom:12px;border-radius:14px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;font:600 17px/1.4 Geist;color:${T.ink};background:${T.card};${ok?`box-shadow:inset 0 0 0 3px ${T.name==='dark'?'#F2C230':T.ink},${T.shadow}`:`box-shadow:${T.shadow};opacity:.5`}"><span>${t}</span>${ok?'<span style="width:30px;height:30px;border-radius:50%;background:#F2C230;color:#141312;display:flex;align-items:center;justify-content:center;font:800 16px Geist;flex:none">✓</span>':''}</div>`).join(''))}
+   ${BOX(560, `<div style="text-align:center">${PILL('widespread')}<span style="color:${T.mute}">, </span>${PILL('pervasive')}<span style="font:500 15px Geist;color:${T.mute}">, common</span></div>`)}
+   ${BOX(610, BTN('Next →', 1))}`);
+
+  // session done: numbers first, friend nudge, one clear next step
+  const done = () => ph(`${HEAD('Session done', '')}
+   ${BOX(66, LABEL('Done · 4 / 5'))}
+   ${BOX(108, `<div style="font:700 64px/1 Jost;letter-spacing:-.03em;color:${T.ink}">+10</div><div style="font:600 20px Geist;color:${T.ink};margin-top:6px">words today</div>`)}
+   ${BOX(226, CARD(`<div style="display:grid;grid-template-columns:repeat(3,1fr);text-align:center">${[['9/10','correct'],['7','best streak'],['6 m','time']].map(([a,b],i)=>`<div style="${i?`border-left:1.5px solid ${T.line}`:''}"><div style="font:700 26px Jost;color:${T.ink}">${a}</div><div style="font:500 12.5px Geist;color:${T.mute};margin-top:2px">${b}</div></div>`).join('')}</div>`, 'padding:16px 10px'))}
+   ${BOX(338, CARD(`<div style="display:flex;align-items:center;gap:14px"><span style="font:700 34px Jost;color:${T.ink}">#2</span><div><div style="font:600 16px Geist;color:${T.ink}">You passed Jun</div><div style="font:500 13px Geist;color:${T.mute};margin-top:2px">Silver league · 12 min ahead of #3</div></div><span style="margin-left:auto;font:800 18px Geist;color:#F2C230">▲</span></div>`, 'padding:16px 18px'))}
+   ${BOX(436, `<div style="display:flex;justify-content:space-between;font:600 14px Geist;color:${T.ink}"><span>12-day streak</span><span style="color:${T.mute}">next: 14</span></div><div style="display:flex;gap:4px;margin-top:10px">${Array.from({length:14},(_, i)=>`<i style="flex:1;height:10px;border-radius:3px;display:block;background:${i<12?'#F2C230':T.track}"></i>`).join('')}</div>`)}
+   ${BOX(540, BTN('5 more words', 1))}
+   ${BOX(606, BTN('Done for today', 0))}`);
+
+  return [flash, list, cover, senses, sprint, done].map(f => f());
+}
+
+const CAP = [['① 플래시 카드','단어 하나에 집중. 탭하면 뜻이 펼쳐지고 좌우로 넘겨 "다시/외웠음".'],
+ ['② 단어장 목록','단원 전체 훑어보기. KO·글자 크기·라이트/다크를 오른쪽 위에서 바로 전환.'],
+ ['③ 가림막 (새로)','테이프 대신 단색 가림막. 소리 내어 말한 뒤 노란 손잡이를 밀어서 열고, 맞혔는지 체크.'],
+ ['④ 뜻 전체 + 듣기','뜻 번호별 동의어와 발음. 자동 재생으로 이동 중 복습.'],
+ ['⑤ 스피드 매칭','10초 뜻 고르기. 정답 때 짧은 진동과 "딩" 소리(끌 수 있음), 연속 정답 기록.'],
+ ['⑥ 마무리 (새로)','"+10" 큰 숫자, 정답률·최고 연속·시간, 리그 순위 변화, 연속 학습 막대. 다음 행동은 버튼 두 개만.']];
+const row = (T) => `<div style="display:flex;gap:22px;align-items:flex-start">${kit(T).map(p => `<div style="width:330px">${p}</div>`).join('')}</div>`;
+const caps = `<div style="display:flex;gap:22px;margin-top:14px">${CAP.map(([a,b]) => `<div style="width:330px"><div style="font:600 16px Pretendard;color:#1E1B19">${a}</div><div style="font:400 13px/21px Pretendard;color:#4A4540;margin-top:4px">${b}</div></div>`).join('')}</div>`;
+document.write(`<h1>A's Saturday — study UI v8 · 가림막 + 다크 모드</h1>
+<p class="lede">v7 다섯 가지에 <b>③ 단색 가림막</b>(마스킹테이프 대체)과 <b>⑥ 마무리 화면</b>을 더하고, 같은 화면을 <b>라이트/다크</b> 두 가지로 만들었습니다. 다크 모드는 먹색 배경(#141312)에 짙은 회색 카드, 흰 글씨, 노란 강조. 노란색이 버튼·핵심 동의어·진행 막대에만 쓰여 눈에 확 띕니다. 처음 시작할 때 고르고, 설정에서 "시스템 따라가기"도 됩니다.</p>
+<div class="sheet" style="background-image:none;padding:28px 34px"><h2><em>Light</em></h2>${row(LIGHT)}</div>
+<div class="sheet" style="background:#0C0B0A;background-image:none;padding:28px 34px"><h2 style="color:#F4EFE7"><em>Dark</em></h2>${row(DARK)}</div>
+${caps}
+<p class="note" style="margin-top:22px">②의 한국어 뜻은 시안용 예시 번역입니다(콘텐츠에 아직 없음). 이름 Jun은 시안용 가짜 이름입니다.</p>`);
+</script></body></html>
