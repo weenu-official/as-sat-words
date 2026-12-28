@@ -1,0 +1,80 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>A's Saturday · mascot v2 (pen line)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;600&family=Caveat:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F5EFE1;--ink:#24211F;--sun:#F2C230}
+body{width:1500px;padding:44px;background:#E6E0D5;font-family:Geist,Pretendard,sans-serif;color:var(--ink)}
+h1{font-weight:400;font-size:38px;letter-spacing:-.03em}
+.lede{font:400 14px/1.7 Pretendard,sans-serif;color:#504b46;margin:8px 0 26px;max-width:1180px}
+.sheet{background-color:var(--paper);background-image:linear-gradient(90deg,transparent 58px,#E7B4A8 58px,#E7B4A8 59px,transparent 59px),repeating-linear-gradient(180deg,transparent 0,transparent 27px,#D6DEE4 27px,#D6DEE4 28px);padding:28px 30px 26px 84px;margin-bottom:22px}
+.sheet h2{font-size:20px;font-weight:600;line-height:28px}.sheet h2 em{font-style:normal;color:#8C857C;font-weight:400;margin-right:8px}
+.sheet p{font:400 13px/28px Pretendard,sans-serif;color:#504b46}
+.poses{display:flex;gap:18px;margin-top:8px;align-items:flex-end;flex-wrap:wrap}
+figure{display:flex;flex-direction:column;align-items:center}
+figcaption{font-family:Caveat,cursive;font-size:22px;color:#6E6862;line-height:28px}
+.row{display:flex;gap:40px;align-items:flex-end}
+.phone{width:300px;height:620px;position:relative;overflow:hidden;box-shadow:0 10px 26px rgba(60,45,25,.16);background-color:var(--paper);background-image:linear-gradient(90deg,transparent 31px,#E7B4A8 31px,#E7B4A8 32px,transparent 32px),repeating-linear-gradient(180deg,transparent 0,transparent 21px,#D6DEE4 21px,#D6DEE4 22px)}
+.phone .in{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:30px}
+.mk{font:700 22px Georgia,serif}.mk i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--sun);vertical-align:top;margin:3px 1px 0}.mk em{font:400 21px Geist;font-style:normal;letter-spacing:-.03em;margin-left:2px}
+.hand{font-family:Caveat,cursive;font-size:21px;color:#6E6862;text-align:center;line-height:1.25}
+.disp{font-weight:300;font-size:28px;letter-spacing:-.04em;text-align:center;line-height:1.2}
+.card{background:#FFFDF8;box-shadow:0 1px 1px rgba(0,0,0,.06),0 6px 16px rgba(70,50,20,.1);padding:14px 16px;display:flex;gap:12px;align-items:center;width:100%;transform:rotate(-.6deg)}
+.card b{font-size:14px}.card span{font-size:12px;color:#8C857C;display:block}
+.sizes{display:flex;gap:26px;align-items:flex-end}
+.note{font:400 13px/1.75 Pretendard,sans-serif;color:#504b46;max-width:1180px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="wob" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="1.3"/></filter>
+ <path id="bd" d="M58 14C66 13.2 70 20 74 30C80 46 88 66 93 84C97 98 91 106.5 79 107C66 107.8 50 107.8 38 107C26 106.2 20 99 24 86C29 68 38 46 44 30C48 20 51 14.6 58 14Z"/>
+</defs></svg>
+
+<h1>Mascot v2 — 펜 선</h1>
+<p class="lede">먹색 펜 한 줄로 그린 "A" 캐릭터입니다. 옛 캐릭터의 노란 띠는 <b>형광펜으로 그은 A의 가로획</b>이 되었고(앱의 형광펜 표시와 같은 색), 머리 옆의 <b>노란 해 점</b>은 로고 A's의 아포스트로피 자리입니다. 선에는 아주 약한 흔들림을 넣어 손으로 그은 느낌을 냈습니다. 손은 작은 먹점, 발은 짧은 타원입니다.</p>
+
+<script>
+const INK='#24211F',SUN='#F2C230';
+const E=(x,y)=>`<ellipse cx="${x}" cy="${y}" rx="2.4" ry="3.3" fill="${INK}" stroke="none"/>`;
+const H=(x,y,r=4.2)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${'#F5EFE1'}"/>`;
+const feet=`<path d="M42 107c-2.4 5 1 8.2 7 8.2s8.4-3 6.4-8.2M62 107c-2.4 5 1 8.2 7 8.2s8.4-3 6.4-8.2"/>`;
+const bar=`<path d="M35 77C49 72.5 67 72.5 83 76" stroke="${SUN}" stroke-width="9" stroke-linecap="round" fill="none" opacity=".92"/>`;
+const sun=(x,y,r)=>`<ellipse cx="${x+1.2}" cy="${y+1}" rx="${r*1.06}" ry="${r*.96}" fill="${SUN}" transform="rotate(-14 ${x} ${y})"/>`;
+const rays=(x,y,r)=>[0,45,90,135,180,225,270,315].map(a=>{const c=Math.cos(a*Math.PI/180),s=Math.sin(a*Math.PI/180);return `<path d="M${(x+c*(r+3.5)).toFixed(1)} ${(y+s*(r+3.5)).toFixed(1)}L${(x+c*(r+8)).toFixed(1)} ${(y+s*(r+8)).toFixed(1)}"/>`}).join('');
+const POSE={
+ hi:{y:`${sun(90,22,6)}`,ink:`${E(50,56)}<path d="M62 56.5q4-3.4 8 0"/><path d="M51 65q7 6.5 14 0"/>
+   <path d="M35 72c-6 4-9 9-9.5 14.5"/><path d="M81 68c7-6 11-14 12-22"/><path d="M100 36.5l4.5-2.2M101.5 44.5l4.6 1"/>`,hands:[[25.5,90],[93,42]]},
+ study:{y:`${sun(87,20,5.2)}`,ink:`${E(51,59)}${E(66,59)}<circle cx="58.5" cy="67.5" r="2.2"/>
+   <path d="M80 73c6 2 9 8 8 14"/><path d="M85 97l15-27M100 70l2.5 1.6M85 97l-.6 4.4 3.2-2.6"/>
+   <path d="M36 73c-6 2-10 6-12 11"/><path d="M8 84l18-4 3 14-18 4z"/><path d="M17 82l3 14"/>`,hands:[[88,90],[24,86]]},
+ think:{y:`<circle cx="95.5" cy="40" r="3.3" fill="${SUN}"/>`,ink:`<ellipse cx="53" cy="53.5" rx="2.4" ry="3.3" fill="${INK}" stroke="none"/><ellipse cx="68" cy="53.5" rx="2.4" ry="3.3" fill="${INK}" stroke="none"/><path d="M53 67h10"/>
+   <path d="M81 74c-2 4-6 4-11 1"/><path d="M36 73c-6 3-9 8-9.5 13.5"/><path d="M90 22c0-6.5 10-6.5 10 0c0 4.5-5 4.5-5 10.5"/>`,hands:[[69,73],[26.5,89]]},
+ done:{y:`${sun(58,1,6)}`,ink:`<path d="M46 57q4-4.4 8 0M62 57q4-4.4 8 0"/><path d="M50 64q8 9 16 0z" fill="${INK}"/>
+   <path d="M36 68c-7-6-11-15-11-24"/><path d="M80 68c7-6 11-15 11-24"/><path d="M12 32l5 5M17 32l-5 5M101 30l5 5M106 30l-5 5"/>`,hands:[[25,40],[91,40]]},
+ sat:{y:`${sun(102,14,9)}`,ink:`<path d="M46 56q4 3.4 8 0M62 56q4 3.4 8 0"/><path d="M52 65q6 4 12 0"/>
+   <path d="M37 66c-9-4-12-15-4-22"/><path d="M79 66c9-4 12-15 4-22"/>${rays(102,14,9)}<path d="M8 121h104" stroke-dasharray="0"/>`,hands:[[35,42],[81,42]]},
+ cheer:{y:`${sun(22,24,5.6)}`,ink:`<path d="M46 57q4-4.4 8 0M62 57q4-4.4 8 0"/><path d="M50 64q8 9 16 0z" fill="${INK}"/>
+   <path d="M80 66c6-6 9-14 9-24"/><path d="M83 30l-2-5M89.5 28.5v-5.5M96 30l2-5"/><path d="M36 74c-7 0-11 4-12 9"/>`,hands:[[89,37,5.4],[23,86]]},
+};
+function draw(k,size,wob=true){const p=POSE[k];
+ const hands=p.hands.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${(r||4.2)*0.8}" fill="${INK}" stroke="none"/>`).join('');
+ return `<svg width="${size}" height="${size*1.08}" viewBox="0 0 120 130" overflow="visible">${bar}${p.y}
+  <g fill="none" stroke="${INK}" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" ${wob?'filter="url(#wob)"':''}>
+   <use href="#bd"/>${feet}${p.ink}${hands}</g></svg>`}
+const NAME={hi:'hi!',study:'studying',think:'hmm?',done:'done for today',sat:'free Saturday',cheer:'cheer'};
+const USE={hi:'시작 화면, 공유 이미지',study:'학습 카드 로딩',think:'단어 검색 결과 없음',done:'오늘 끝 화면',sat:'토요일 화면',cheer:'응원 받았을 때'};
+document.write(`<div class="sheet"><h2><em>01</em>표정과 동작 6가지</h2><p>모든 동작이 같은 몸통·눈·손·발을 공유해서 누가 그려도 같은 캐릭터로 보입니다. 노란색은 형광펜 가로획 + 해 점(또는 물음표의 점) 두 곳뿐.</p>
+<div class="poses">${Object.keys(POSE).map(k=>`<figure>${draw(k,185)}<figcaption>${NAME[k]}</figcaption><span style="font:400 12px Pretendard;color:#8C857C">${USE[k]}</span></figure>`).join('')}</div></div>`);
+document.write(`<div class="sheet"><h2><em>02</em>앱 안에서</h2><p>캐릭터는 하루에 한두 번만 나옵니다(시작, 오늘 끝, 토요일, 응원). 공부하는 화면에는 나오지 않아 거슬리지 않습니다.</p>
+<div class="row" style="margin-top:10px">
+<div class="phone"><div class="in">${draw('hi',170)}<div class="mk" style="margin-top:6px">A<i></i>s <em>Saturday</em></div><div class="hand">Study on weekdays,<br>enjoy a free Saturday.</div></div></div>
+<div class="phone"><div class="in">${draw('done',150)}<div class="disp">Four down.<br>One to go.</div><div class="hand">+10 words · 14 min</div></div></div>
+<div class="phone"><div class="in">${draw('sat',160)}<div class="disp">It's Saturday.<br>Nothing due.</div><div class="hand">go enjoy it.</div></div></div>
+<div class="phone"><div class="in" style="justify-content:flex-start;padding-top:90px"><div class="card">${draw('cheer',54,false)}<div><b>Mom sent a high five</b><span>7:40 PM · for finishing Unit 27</span></div></div>
+<div class="card" style="transform:rotate(.5deg)">${draw('think',54,false)}<div><b>No words match "ubiq"</b><span>try another spelling</span></div></div></div></div>
+</div></div>`);
+document.write(`<div class="sheet"><h2><em>03</em>작은 크기</h2><p>32px 이하에서는 흔들림 필터를 끄고 선을 굵게 해서 또렷하게 씁니다.</p>
+<div class="sizes" style="margin-top:8px">${[[160,1],[96,1],[64,0],[40,0],[28,0]].map(([s,w])=>`<figure>${draw('hi',s,!!w)}<figcaption>${s}px</figcaption></figure>`).join('')}
+<figure style="margin-left:40px"><img src="../../public/app/img/hero.png" style="height:150px"><figcaption>before</figcaption></figure></div></div>`);
+</script>
+<p class="note">이 시안은 방향 확정용입니다. 확정되면 같은 비율(몸통·눈 간격·손 크기)을 지켜 손으로 다시 그린 원화를 받거나, 이 SVG를 다듬어 앱·스토어·공유 이미지에 넣겠습니다. 캐릭터 도형도 로고와 함께 상표 출원할 수 있습니다.</p>
+</body></html>
