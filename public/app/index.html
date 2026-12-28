@@ -615,6 +615,24 @@ label.srow{cursor:pointer}.srow small{display:block;font:500 12.5px var(--sans);
 .sw i{width:46px;height:28px;border-radius:14px;background:#DDD3C3;position:relative;transition:background .15s}.sw i::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:left .15s}
 .sw input:checked+i{background:var(--ink)}.sw input:checked+i::after{left:21px}.sw input:focus-visible+i{outline:2px solid var(--gold);outline-offset:2px}
 .wprog{margin:-6px 0 18px}
+/* the paper character moves a little (owner 2026-12-30): slow, small, paper-like; it pivots on its feet */
+@keyframes pc-sway{0%,100%{transform:rotate(0)}50%{transform:rotate(2.5deg)}}
+@keyframes pc-read{0%,100%{transform:translateY(0) rotate(0)}40%{transform:translateY(-2px) rotate(-2deg)}70%{transform:translateY(0) rotate(1.5deg)}}
+@keyframes pc-hop{0%,62%,100%{transform:translateY(0) rotate(0) scale(1,1)}68%{transform:translateY(0) scale(1.04,.95)}76%{transform:translateY(-8px) rotate(-3deg) scale(.98,1.03)}84%{transform:translateY(0) rotate(0) scale(1.03,.97)}90%{transform:none}}
+@keyframes pc-tilt{0%,100%{transform:rotate(0)}35%{transform:rotate(-7deg)}65%{transform:rotate(4deg)}}
+@keyframes pc-cool{0%,72%,100%{transform:rotate(0)}80%{transform:rotate(-4deg) translateX(-2px)}90%{transform:rotate(3deg) translateX(1px)}}
+.qchar,.setchar,.endmas,.satmas,.nowords img{transform-origin:50% 92%;will-change:transform}
+.pc-standing{animation:pc-sway 4.2s ease-in-out infinite}
+.pc-studying{animation:pc-read 3.4s ease-in-out infinite}
+.pc-done,.pc-cheer,.endmas{animation:pc-hop 3.6s ease-in-out infinite}
+.pc-cheer{animation-delay:.8s}
+.pc-hmm,.nowords img{animation:pc-tilt 3.2s ease-in-out infinite}
+.satmas{animation:pc-cool 4.5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.qchar,.setchar,.endmas,.satmas,.nowords img{animation:none!important}}
+.qtab,.qaside{white-space:nowrap}
+.qc.hasch.hasaside .qaside{margin-right:0}.qc.hasch.hasaside .qhead{min-height:0}
+.qc.hasch.hasaside .qchar{bottom:calc(100% - 2px);right:14px;width:80px}
+.taperow{display:flex;justify-content:space-between;align-items:center;margin-top:22px}.taperow .qaside{padding:0}
 a.srow{text-decoration:none;color:var(--ink)}
 details.typeit summary{font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;margin-bottom:6px}
 /* cheer picker */
@@ -672,7 +690,7 @@ h1{font-family:var(--word);font-weight:700;font-size:28px;letter-spacing:-.02em}
 .card>.kind>span:last-child:not(:first-child){margin-left:auto}
 .friendstrip,.gintro,.invite{background:var(--surface);border:0;border-top:5px solid var(--gold);box-shadow:var(--lift)}
 .friendstrip .btn,.invite .btn{background:var(--ink);color:#fff}
-.unlockbar{background:var(--ink);border-radius:16px}.unlockbar .btn{background:var(--gold);color:var(--ink)}
+.unlockbar{background:#fff;color:var(--ink);border-top:5px solid var(--gold)}.unlockbar .btn{background:var(--ink);color:#fff}.unlockbar p,.unlockbar .small{color:var(--sub)}
 .whatsnew{border:0;border-top:5px solid var(--gold);box-shadow:var(--lift)}
 .levelup{background:var(--ink)}
 .board li.me{background:var(--mark)}
@@ -1068,7 +1086,7 @@ const shortDate=n=>new Date(n*86400000).toLocaleDateString("en-US",{timeZone:"UT
 const tape=(s,cls)=>`<span class="tape${cls?" "+cls:""}">${s}</span>`;
 const stk=(name,w,alt)=>`<img class="stk" src="${PC.sticker(name)}" width="${w||22}" height="${w||22}" alt="${alt||""}">`;
 const CHAR_ALT={studying:"reading",done:"celebrating",cheer:"cheering",standing:"standing by"};
-const charImg=p=>`<img class="qchar" src="${PC.pose(p)}" alt="The A's Saturday paper character, ${CHAR_ALT[p]||"standing"}">`;
+const charImg=p=>`<img class="qchar pc-${p.replace(/\s/g,"")}" src="${PC.pose(p)}" alt="The A's Saturday paper character, ${CHAR_ALT[p]||"standing"}">`;
 /* which pose stands on which card: one character per screen, never on study cards */
 function QCHAR(tab){if(S)return "";if(tab==="Today's plan")return (dueList().length+newList().length)===0?"done":"studying";if(/^Unit \d/.test(tab))return "studying";if(tab==="Progress")return PARENT&&tab==="Progress"&&tabIs("parent")?"cheer":"standing";if(tab==="This week")return "cheer";return ""}
 const tabIs=n=>typeof tab!=="undefined"&&tab===n;
@@ -1085,7 +1103,7 @@ function wireTypeit(o,done){const ty=document.getElementById("ty");if(!ty)return
   document.getElementById("tyOff").onclick=()=>{setTypeOn(false);mt("track","typeit_off",{});
     document.getElementById("tyBox").outerHTML=`<p class="tyoffmsg" id="tyMsg">Typing is off. <button class="linkbtn" id="tyUndo">Undo</button> · Turn it back on in Settings.</p>`;
     document.getElementById("tyUndo").onclick=()=>{setTypeOn(true);document.getElementById("tyMsg").outerHTML=typeitHTML(o);wireTypeit(o,done)}}}
-function qcard(tab,body,o={}){const ch=o.char===undefined?QCHAR(tab):o.char;return `<section class="qc${o.cls?" "+o.cls:""}${ch?" hasch":""}"${o.label?` aria-label="${o.label}"`:""}><div class="qhead"><span class="qtab">${tab}</span>${o.aside?`<span class="qaside">${o.aside}</span>`:""}${ch?charImg(ch):""}</div><div class="qbody">${body}</div></section>`}
+function qcard(tab,body,o={}){const ch=o.char===undefined?QCHAR(tab):o.char;return `<section class="qc${o.cls?" "+o.cls:""}${ch?" hasch":""}${ch&&o.aside?" hasaside":""}"${o.label?` aria-label="${o.label}"`:""}><div class="qhead"><span class="qtab">${tab}</span>${o.aside?`<span class="qaside">${o.aside}</span>`:""}${ch?charImg(ch):""}</div><div class="qbody">${body}</div></section>`}
 // Mon..Sun of this week: a check sticker on days studied, the sun on a free Saturday, today underlined
 function weekStickers(){const t=dayNum(),days=logDays(),mon=t-((dowOf(t)+6)%7);
   return `<div class="wkst" role="img" aria-label="This week: ${[0,1,2,3,4,5,6].filter(k=>days.has(mon+k)).length} days studied">${["M","T","W","T","F","S","S"].map((d,k)=>{const n=mon+k;
@@ -1542,11 +1560,11 @@ function renderToday(){
   app.innerHTML=`${sat?`<div class="satday"><div class="drow"><span class="lk sm" role="img" aria-label="A's Saturday"><b>A's</b><span>Saturday</span></span><span class="muted small">${shortDate(t)}</span></div><div style="margin-top:18px">${tape("Free Saturday","rot")}</div>
       <img class="satmas" src="${PC.pose("Saturday")}" alt="The A's Saturday paper character in sunglasses">
       <h1 class="dayh c">It's Saturday.<br>Nothing due.</h1><p class="daysub c">${[1,2,3,4,5].every(k=>logDays().has(t-6+k))?"You finished all five weekdays.":"Rest, or warm up if you like."}</p></div>`
-    :`<div class="dayhead"><div class="drow"><span class="lk sm" role="img" aria-label="A's Saturday"><b>A's</b><span>Saturday</span></span><span class="muted small">${shortDate(t)}</span></div><div style="margin-top:22px">${tape(wkday?"Day "+dw+" of 5":WD[dw])}</div>
+    :`<div class="dayhead"><div class="drow"><span class="lk sm" role="img" aria-label="A's Saturday"><b>A's</b><span>Saturday</span></span><span class="muted small">${shortDate(t)}</span></div><div class="taperow">${tape(wkday?"Day "+dw+" of 5":WD[dw])}${st?`<span class="qaside">${stk("streak",18)}${st}-day streak</span>`:""}</div>
       <h1 class="dayh">${WD[dw]}.</h1><p class="daysub">${sub}</p></div>`}
     ${syncMode==="local"&&!DEMO?`<p class="offline">Offline: your answers are saved on this device and sent when you're back online.</p>`:""}
     ${sat?qcard("If you feel like it",`<button class="qrow" id="more"${trialDone()?" disabled":""}><span>5 new words</span><span class="muted">about 3 min →</span></button><button class="qrow" data-tab-go="words"><span>Look back at your words</span><span class="muted">Words →</span></button>`,{cls:"goal",label:"If you feel like it"})
-      :qcard("Today's plan",planBody,{cls:"goal",label:"Today's plan",aside:st?`${stk("streak",18)}${st}-day streak`:""})}
+      :qcard("Today's plan",planBody,{cls:"goal",label:"Today's plan"})}
     ${weekStickers()}
     ${cheersToday.length?`<div class="cheersT"><p class="sect">Cheers</p>${cheersToday.map(c=>`<p class="mych" title="${esc(c.title)}">${stk(c.s,20,c.title)}<span>${c.html}</span><time>${hm(c.at)}</time></p>`).join("")}</div>`:""}
     ${!paid()&&!trialDone()?unlockBarHTML():""}
@@ -1580,7 +1598,7 @@ function renderUnits(){
     <p class="small muted" style="margin:0">Learn 10 words, then take the unit test to earn up to three stars. Already know a unit? Tap it to test out.</p>
     ${unitMapHTML()}${unitOpen!=null?unitSheet():""}`;wireUnits()}
 function noWordsHTML(q){let best=null,bd=3;for(const i of TRACKS.basic.idx){const w=DATA[i].w;if(Math.abs(w.length-q.length)>2)continue;const d=editDist(q,w);if(d<bd){bd=d;best=w}}
-  return `<div class="nowords"><img src="${PC.pose("hmm")}" alt="The A's Saturday paper character, thinking"><h2>No words found</h2><p class="muted">Check the spelling and try again.</p>${best?`<p>Did you mean <button class="linkbtn" data-sug="${esc(best)}">${esc(best)}</button>?</p>`:""}</div>`}
+  return `<div class="nowords"><img class="pc-hmm" src="${PC.pose("hmm")}" alt="The A's Saturday paper character, thinking"><h2>No words found</h2><p class="muted">Check the spelling and try again.</p>${best?`<p>Did you mean <button class="linkbtn" data-sug="${esc(best)}">${esc(best)}</button>?</p>`:""}</div>`}
 function editDist(a,b){const m=a.length,n=b.length;let p=Array.from({length:n+1},(_,j)=>j);for(let i=1;i<=m;i++){const c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]}
 function wireUnits(){
   app.querySelectorAll("[data-unit]").forEach(b=>b.onclick=()=>{unitOpen=+b.dataset.unit;render();const sh=app.querySelector(".sheet");if(sh)sh.scrollIntoView({block:"nearest",behavior:"smooth"})});
@@ -2074,7 +2092,7 @@ function progressHTML(ro){
 }
 function renderProgress(){
   const fmt12=s=>{const [h,m]=s.split(":").map(Number);return ((h+11)%12+1)+":"+String(m).padStart(2,"0")+(h<12?" AM":" PM")},eb=earned();
-  app.innerHTML=`<div class="thead sethead"><h1>Settings</h1><img class="setchar" src="${PC.pose("standing")}" alt="The A's Saturday paper character, standing by"></div>
+  app.innerHTML=`<div class="thead sethead"><h1>Settings</h1><img class="setchar pc-standing" src="${PC.pose("standing")}" alt="The A's Saturday paper character, standing by"></div>
     <div class="setrows">
       <button class="srow" data-tab-go="settings"><span>Daily reminder</span><span class="muted">${fmt12(remindTime())} ›</span></button>
       <label class="srow"><span>Type each new word<small>Off if you write on paper</small></span><span class="sw"><input type="checkbox" id="tyQuick" ${typeOn()?"checked":""} aria-label="Type each new word"><i aria-hidden="true"></i></span></label>
