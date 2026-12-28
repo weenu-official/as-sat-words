@@ -1,0 +1,63 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>A's Saturday · mascot redraw v1</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;600&family=Caveat:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1500px;padding:44px;background:#E6E0D5;font-family:Geist,Pretendard,sans-serif;color:#24211F}
+h1{font-weight:400;font-size:38px;letter-spacing:-.03em}
+.lede{font:400 14px/1.7 Pretendard,sans-serif;color:#504b46;margin:8px 0 28px;max-width:1150px}
+.sheet{background-color:#F5EFE1;background-image:linear-gradient(90deg,transparent 58px,#E7B4A8 58px,#E7B4A8 59px,transparent 59px),repeating-linear-gradient(180deg,transparent 0,transparent 27px,#D6DEE4 27px,#D6DEE4 28px);padding:28px 30px 30px 84px;margin-bottom:22px}
+.sheet h2{font-size:20px;font-weight:600;line-height:28px}.sheet h2 em{font-style:normal;color:#8C857C;font-weight:400;margin-right:8px}
+.sheet p{font:400 13px/28px Pretendard,sans-serif;color:#504b46}
+.poses{display:flex;gap:30px;margin-top:14px;align-items:flex-end}
+figure{display:flex;flex-direction:column;align-items:center}
+figcaption{font-family:Caveat,cursive;font-size:21px;color:#6E6862;line-height:28px}
+.rec{display:inline-block;background:#F2C230;font-size:11px;font-weight:600;padding:2px 8px;letter-spacing:.04em;margin-left:10px;vertical-align:middle}
+.cmp{display:flex;gap:40px;align-items:center}
+.old{width:220px;height:220px;object-fit:contain}
+.ink{fill:none;stroke:#24211F;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.pencil{fill:none;stroke:#5E5952;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <path id="body" d="M50 10c7.5 0 11 6 14.5 15.5L84 82c3.6 11-1.6 17.5-11.5 17.5H27.5C17.6 99.5 12.4 93 16 82l19.5-56.5C39 16 42.5 10 50 10z"/>
+ <path id="body2" d="M50.8 11.2c7 .3 10.4 6.2 13.6 15.1l19.2 56.4c3.2 10.4-2 16.4-11.2 16.6l-44.6.2c-9.6-.3-14.3-6.4-11.1-16.5l19.6-56C39.4 17.3 43.4 10.9 50.8 11.2z"/>
+</defs></svg>
+
+<h1>Mascot redraw v1 — 노트 위 펜 그림</h1>
+<p class="lede">지금 캐릭터의 <b>"A" 모양 몸통</b>은 그대로 두고, 남색·광택·그림자를 빼서 앱 톤(크림 노트, 먹색 선, 노란 점 하나)에 맞췄습니다. 몸통 옆에 떠 있는 <b>노란 해 점</b>은 로고 A's의 아포스트로피와 같은 자리라서, 캐릭터 자체가 로고처럼 읽힙니다. 같은 캐릭터를 세 가지 그리는 방식으로 비교합니다.</p>
+
+<script>
+const S={ink:'#24211F',sun:'#F2C230'};
+// face & limbs per pose, drawn in a 120x120 box, body in 10..100
+const face={
+ open:`<circle cx="42" cy="52" r="2.8" fill="${S.ink}" stroke="none"/><circle cx="58" cy="52" r="2.8" fill="${S.ink}" stroke="none"/><path d="M44 62q6 5.5 12 0"/>`,
+ wink:`<circle cx="42" cy="52" r="2.8" fill="${S.ink}" stroke="none"/><path d="M54.5 52.5q3.5-3 7 0"/><path d="M44 62q6 6 12 0"/>`,
+ happy:`<path d="M38.5 53q3.5-4 7 0M54.5 53q3.5-4 7 0"/><path d="M43 61q7 8 14 0"/>`,
+ calm:`<path d="M38.5 52q3.5 3 7 0M54.5 52q3.5 3 7 0"/><path d="M45 62.5q5 3 10 0"/>`,
+};
+const feet=`<path d="M34 99.5c-1 4 2 6 7 6s6-2 5-6M54 99.5c-1 4 2 6 7 6s6-2 5-6"/>`;
+const P={
+ hello:{f:face.wink,x:`<path d="M24 64c-6-2-9-8-9-14"/><path d="M11 46c1.5-3 6-3 7.5 0M76 64c5 3 8 7 9 11"/>`,sun:[78,24,7]},
+ study:{f:face.open,x:`<path d="M24 66c-5 1-8 4-9 8M76 66c6-1 10-6 11-12"/><path d="M84 60l8-22M88 37l4 2M84 60l-1.5 4.5 3.5-3"/>`,sun:[74,22,6.5]},
+ done:{f:face.happy,x:`<path d="M26 58c-6-5-9-13-9-22M74 58c6-5 9-13 9-22"/><path d="M14 33l3 3M86 33l-3 3"/>`,sun:[50,0,7]},
+ sat:{f:face.calm,x:`<path d="M27 60c-8-1-10-9-4-13M73 60c8-1 10-9 4-13"/>`,sun:[90,14,11],rays:true},
+ five:{f:face.happy,x:`<path d="M75 60c6-6 9-14 9-23"/><path d="M79 33c0-4 2.5-6 5-6s5 2 5 6M24 66c-5 1-8 4-9 8"/><path d="M80 24l-2-4M85 22v-4M90 24l2-4"/>`,sun:[22,24,6.5]},
+};
+const blob=(x,y,r)=>`<ellipse cx="${x+1.6}" cy="${y+1.4}" rx="${r*1.08}" ry="${r*.95}" fill="${S.sun}" stroke="none" transform="rotate(-12 ${x} ${y})"/>`;
+const rays=(x,y,r)=>[0,45,90,135,180,225,270,315].map(a=>{const c=Math.cos(a*Math.PI/180),s=Math.sin(a*Math.PI/180);return `<path d="M${(x+c*(r+4)).toFixed(1)} ${(y+s*(r+4)).toFixed(1)}L${(x+c*(r+8)).toFixed(1)} ${(y+s*(r+8)).toFixed(1)}"/>`}).join('');
+function draw(pose,style,size){const p=P[pose],[sx,sy,sr]=p.sun;let g='';
+ if(style==='pen'){g=`${blob(sx,sy,sr)}<g class="ink"><use href="#body"/>${p.f}${p.x}${feet}${p.rays?rays(sx,sy,sr):''}</g>`}
+ if(style==='pencil'){g=`<circle cx="${sx}" cy="${sy}" r="${sr}" fill="${S.sun}" opacity=".85"/><g class="pencil"><use href="#body"/><use href="#body2"/>${p.f}${p.x}${feet}${p.rays?rays(sx,sy,sr):''}</g>`}
+ if(style==='sticker'){g=`<g style="filter:drop-shadow(0 2px 2px rgba(60,45,25,.22))"><use href="#body" fill="#fff" stroke="#fff" stroke-width="9" stroke-linejoin="round"/><circle cx="${sx}" cy="${sy}" r="${sr+4}" fill="#fff"/></g><use href="#body" fill="#FFFDF6"/><circle cx="${sx}" cy="${sy}" r="${sr}" fill="${S.sun}"/><g class="ink"><use href="#body"/>${p.f}${p.x}${feet}${p.rays?rays(sx,sy,sr):''}</g>`}
+ return `<svg width="${size}" height="${size}" viewBox="-6 -14 120 128" overflow="visible">${g}</svg>`}
+const names={hello:'hi!',study:'studying',done:'done for today',sat:'Saturday',five:'cheer'};
+const rows=[['pen','A','펜 선 + 노란 점','응원 아이콘과 같은 방식: 먹색 펜 한 줄, 노란색은 해 점 한 곳만 살짝 어긋나게. 가장 가볍고 노트 화면과 잘 붙습니다.',true],
+ ['pencil','B','연필 스케치','연필로 두 번 그은 듯한 선. 손으로 그린 느낌이 가장 강하지만, 작은 크기에서는 흐려 보일 수 있습니다.',false],
+ ['sticker','C','스티커','흰 테두리를 두른 스티커처럼 노트 위에 붙어 있는 모양. 귀엽고 눈에 띄지만 노트 톤보다는 조금 무거워집니다.',false]];
+document.write(rows.map(([st,L,t,d,rec])=>`<div class="sheet"><h2><em>${L}</em>${t}${rec?'<span class="rec">추천</span>':''}</h2><p>${d}</p>
+<div class="poses">${Object.keys(P).map((k,i)=>`<figure>${draw(k,st,i===0?190:150)}<figcaption>${names[k]}</figcaption></figure>`).join('')}</div></div>`).join(''));
+</script>
+<div class="sheet"><h2><em>vs</em>지금 캐릭터와 비교</h2>
+<div class="cmp"><figure><img class="old" src="../../public/app/img/hero.png"><figcaption>now</figcaption></figure><span style="font-size:28px;color:#8C857C">→</span><figure><script>document.write(draw('hello','pen',220))</script><figcaption>A · pen</figcaption></figure>
+<p style="max-width:520px">몸통의 A 모양, 윙크, 엄지 척 같은 성격은 살리고 남색 덩어리·광택·책 소품은 덜어냈습니다. 확정되면 화가가 손으로 다시 그린 원화(선 굵기 흔들림 포함)로 바꾸는 것을 권합니다. 캐릭터도 상표(도형)로 함께 출원할 수 있습니다.</p></div></div>
+</body></html>
