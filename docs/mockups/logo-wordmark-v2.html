@@ -1,0 +1,68 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>A's Saturday · wordmark v2 (geometric A, balanced)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F5EFE1;--ink:#24211F;--sun:#F2C230}
+body{width:1500px;padding:44px;background:#E6E0D5;font-family:Geist,Pretendard,sans-serif;color:var(--ink)}
+h1{font-weight:400;font-size:38px;letter-spacing:-.03em}
+.lede{font:400 14px/1.7 Pretendard,sans-serif;color:#504b46;margin:8px 0 26px;max-width:1220px}
+.before{display:flex;gap:30px;align-items:center;background:var(--paper);padding:22px 30px;margin-bottom:22px}
+.before p{font:400 13px/1.7 Pretendard;color:#504b46;max-width:520px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:var(--paper);padding:24px 28px}
+.card .no{font-size:12px;color:#8C857C;font-weight:600;letter-spacing:.06em}
+.card h2{font-size:18px;font-weight:600;letter-spacing:-.02em;margin:2px 0 4px}
+.card p{font:400 12.5px/1.65 Pretendard,sans-serif;color:#504b46}
+.stage{height:150px;display:flex;align-items:center;justify-content:center;background:#FFFDF8;margin:14px 0 10px}
+.uses{display:flex;gap:12px;align-items:stretch}
+.uses>div{flex:1;display:flex;align-items:center;justify-content:center;min-height:64px;padding:8px 0}
+.dk{background:#24211F;color:#F5EFE1}
+.hdr{background:var(--paper);border:1px solid #DED5C5;justify-content:flex-start !important;padding:0 14px}
+.wm{display:inline-flex;align-items:baseline;white-space:nowrap;line-height:1}
+.wm svg{display:inline-block;overflow:visible}
+.wm .d{display:inline-block;border-radius:50%;background:var(--sun)}
+.rec{display:inline-block;background:var(--sun);font-size:11px;font-weight:600;padding:2px 8px;margin-left:8px;vertical-align:middle}
+.foot{font:400 13px/1.75 Pretendard,sans-serif;color:#504b46;margin-top:20px;max-width:1220px}
+</style></head><body>
+<script>
+// Stem thickness per Geist weight, in em (eyeballed against Geist's own strokes); A width = Geist "A" ink width; cap height .71em.
+const T={300:.068,400:.082,500:.098,600:.114,700:.132}, W={300:.605,400:.625,500:.65,600:.67,700:.69}, CAP=.71;
+function geoA(size,wt,col){const h=CAP*size,w=W[wt]*size,t=T[wt]*size;
+ // legs as a stroked "Λ" clipped to the cap band: flat top, flat feet sitting on the baseline
+ const k=t/2, apexY=-t*0.9, id='c'+Math.random().toString(36).slice(2);
+ const cb=h*0.64;
+ const slope=(w/2-k)/(h-apexY); const xl=k+(h-cb)*slope, xr=w-k-(h-cb)*slope;
+ return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><clipPath id="${id}"><rect x="-${t}" y="0" width="${w+2*t}" height="${h}"/></clipPath>
+  <g clip-path="url(#${id})" fill="none" stroke="${col}" stroke-width="${t}" stroke-linejoin="miter" stroke-miterlimit="10"><path d="M${k} ${h+t} L${w/2} ${apexY} L${w-k} ${h+t}"/>
+  <path d="M${xl} ${cb}H${xr}" stroke-width="${t*0.86}"/></g></svg>`;}
+function wm(o){const s=o.size,wt=o.wt,col=o.col||'#24211F',caps=o.caps,d=(o.dot||1)*T[wt]*s*1.35,ls=o.ls||(-.03);
+ const satWt=o.satWt||wt, gap=o.gap??.22;
+ const dot=`<span class="d" style="width:${d}px;height:${d}px;margin:0 ${s*.035}px 0 ${s*.03}px;position:relative;top:-${CAP*s-d}px"></span>`;
+ const S=caps?'S':'s', SAT=caps?'SATURDAY':'Saturday';
+ return `<span class="wm" style="font-family:Geist;font-size:${s}px;font-weight:${wt};letter-spacing:${ls}em;color:${col}">${geoA(s,wt,col)}${dot}<span>${S}</span><span style="margin-left:${gap}em;font-weight:${satWt}">${SAT}</span></span>`;}
+function stacked(o){const s=o.size,col=o.col||'#24211F';const big=s*1.9;
+ return `<span style="display:inline-flex;flex-direction:column;align-items:center;gap:${s*.32}px"><span class="wm">${geoA(big,700,col)}<span class="d" style="width:${T[700]*big*1.35}px;height:${T[700]*big*1.35}px;margin:0 0 0 ${big*.03}px;position:relative;top:-${CAP*big-T[700]*big*1.35}px"></span></span>${wm({...o})}</span>`;}
+function badge(o){const s=o.size,col=o.col||'#24211F',sq=s*1.35;
+ return `<span style="display:inline-flex;align-items:center;gap:${s*.34}px"><span style="width:${sq}px;height:${sq}px;border-radius:${sq*.225}px;background:#F5EFE1;box-shadow:inset 0 0 0 1px #DED5C5;position:relative;display:inline-flex;align-items:center;justify-content:center;overflow:hidden">
+ <span style="position:absolute;left:0;right:0;top:${sq*.83}px;height:1.2px;background:#9FB6C8"></span><span style="position:absolute;top:0;bottom:0;left:${sq*.12}px;width:1.2px;background:#E7A397"></span>
+ <span class="wm" style="position:relative;margin-top:${sq*.05}px">${geoA(s*.95,700,'#24211F')}<span class="d" style="width:${T[700]*s*1.3}px;height:${T[700]*s*1.3}px;margin:0 0 0 2px;position:relative;top:-${CAP*s*.95-T[700]*s*1.3}px"></span></span></span>
+ <span style="display:inline-flex;flex-direction:column;gap:${s*.12}px">${wm({...o,size:s*.62})}<span style="font:600 ${s*.17}px Geist;letter-spacing:.16em;color:${o.sub||'#8C857C'}">VOCABULARY BOOSTER</span></span></span>`;}
+const L=[
+ ['Balanced · Semibold','A와 글자 굵기·높이를 완전히 맞춘 기본형. A의 획 두께와 높이를 Geist Semibold의 대문자와 똑같이 그렸습니다.',o=>wm({...o,wt:600}),true],
+ ['Balanced · Regular','같은 구조의 가벼운 버전. 앱 머리글처럼 작은 곳에서 부드럽게 읽힙니다.',o=>wm({...o,wt:400})],
+ ['Weight contrast','"A\'s"는 Bold, "Saturday"는 Regular. 같은 높이라 균형은 유지하면서 A\'s가 한눈에 들어옵니다.',o=>wm({...o,wt:700,satWt:400,gap:.2})],
+ ['All caps','모두 대문자 + 넓은 자간. 포스터·스티커·굿즈용. A가 다른 대문자와 같은 높이라 가장 단정합니다.',o=>wm({...o,wt:600,caps:true,ls:.06,size:o.size*.82,gap:.32})],
+ ['Stacked','큰 A 심볼 위, 브랜드명 아래. 시작 화면·공유 이미지·스토어용.',o=>stacked({...o,wt:600,size:o.size*.62})],
+ ['Icon + wordmark','앱 아이콘(노트 바탕 + A)을 왼쪽에 두고 이름과 부제를 붙인 형태. 웹사이트 머리글·이메일·문서용.',o=>badge({...o,wt:600})],
+];
+document.write(`<h1>Wordmark v2 — geometric A, balanced</h1>
+<p class="lede">이전 시안은 A가 다른 글자보다 훨씬 크고 굵어서 "A" 하나만 떠 보였습니다. 이번에는 <b>A를 Geist 글꼴의 대문자 높이(0.71em)·획 두께·너비에 맞춰 직접 그렸고</b>, 평평한 꼭대기와 노란 해 점만 남겨 기하 도형 느낌을 유지했습니다. 이름 전체가 한 덩어리로 읽힙니다.</p>
+<div class="before"><div style="background:#FFFDF8;padding:16px 22px;display:flex;align-items:flex-end"><svg height="64" width="58" viewBox="40 22 135 178"><path fill-rule="evenodd" fill="#24211F" d="M100 40L148 196H122L113 165H87L78 196H52ZM100 92L109 142H91Z"/><circle cx="133" cy="40" r="15" fill="#F2C230"/></svg><span style="font:500 44px Geist;letter-spacing:-.04em;margin-left:-4px;line-height:1;padding-bottom:6px">s Saturday</span></div><span style="font-size:26px;color:#8C857C">→</span><div style="background:#FFFDF8;padding:22px 26px">${wm({size:56,wt:600})}</div>
+<p><b>이전</b> A 높이가 글자의 1.5배, 획은 2배 → <b>이번</b> A와 글자가 같은 높이·굵기. 노란 점은 획 두께의 1.35배로, 마침표보다 조금 큰 "해".</p></div>
+<div class="grid">${L.map(([n,d,f,rec],i)=>`<div class="card"><span class="no">${String(i+1).padStart(2,'0')}</span><h2>${n}${rec?'<span class="rec">추천</span>':''}</h2><p>${d}</p>
+<div class="stage">${f({size:64})}</div>
+<div class="uses"><div class="dk">${f({size:30,col:'#F5EFE1',sub:'#B9AF9F'})}</div><div class="hdr">${f({size:18})}</div></div></div>`).join('')}</div>
+<p class="foot">A는 글꼴 글자가 아니라 직접 그린 도형이라 상표 출원 때 그대로 윤곽선으로 쓸 수 있습니다(나머지 글자도 확정 후 윤곽선 변환). 고르시면 앱 아이콘(노트 바탕 + 이 A), 파비콘, 공유 이미지, 앱 머리글에 함께 적용하겠습니다.</p>`);
+</script>
+</body></html>
