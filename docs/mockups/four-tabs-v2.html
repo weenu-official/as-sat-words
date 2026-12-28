@@ -84,7 +84,41 @@ body{background:#EDEAE6;font-family:Geist,Pretendard,system-ui,sans-serif;color:
 .tab.on.t1::before{background:var(--sun)}.tab.on.t2::before{background:var(--teal)}.tab.on.t3::before{background:var(--coral)}.tab.on.t4::before{background:#B98AB6}
 .tab+.tab{border-left:1px solid #34302F}
 .kr{font-family:Pretendard,sans-serif}
+.ic{fill:none;stroke:var(--ink);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;overflow:visible;flex:none}
+.ch i{background:#fff;outline:1px solid var(--rule);outline-offset:-1px}
+.withic{display:inline-flex;align-items:center;gap:4px}
+.tile{background:#fff;height:70px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.tile span{font-size:9px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.sheet{display:flex;gap:30px;padding:0 40px 40px;align-items:stretch}
+.panel{background:#fff;outline:1px solid #cfcac4;padding:22px 24px}
+.panel h4{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);margin-bottom:18px;display:flex;justify-content:space-between;gap:20px}
+.cheerset{display:flex;gap:26px}.cheerset div{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12px;font-weight:500}
+.logos{display:flex;gap:34px;align-items:flex-end}.logos>div{display:flex;flex-direction:column;gap:12px}
+.logos .cap2{font-size:12px;color:var(--gray);border-top:1px solid var(--rule);padding-top:8px}
+.lgA{font:700 30px Geist,sans-serif;letter-spacing:-.03em}.lgA .a{position:relative;z-index:0}.lgA .a::after{content:"";position:absolute;left:-3px;right:-3px;bottom:4px;height:11px;background:var(--sun);z-index:-1}
+.lgB{display:flex;align-items:baseline;gap:8px}.lgB .a{font:700 34px Georgia,serif;position:relative;z-index:0;padding:0 2px}.lgB .a::after{content:"";position:absolute;left:-4px;right:-4px;bottom:5px;height:11px;background:var(--sun);z-index:-1}.lgB .s{font:400 30px Geist,sans-serif;letter-spacing:-.03em}
+.lgC .a{font:700 46px/1 Georgia,serif;position:relative;z-index:0;display:inline-block;padding:0 3px}.lgC .a::after{content:"";position:absolute;left:-5px;right:-5px;bottom:6px;height:14px;background:var(--sun);z-index:-1}.lgC .s{display:block;font:600 12px Geist,sans-serif;letter-spacing:.34em;margin-top:8px}
+.appic{width:84px;height:84px;border-radius:19px;overflow:hidden}
+
 </style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="c-five" viewBox="0 0 40 40"><ellipse cx="22" cy="24" rx="9" ry="8" fill="#F2C230" stroke="none" opacity=".55"/>
+ <path d="M15.5 34.5c-4-3.2-5.6-7.6-5.3-12.4l.2-6.6c.1-1.7 2.8-1.6 2.8.1l.1 5.6.2-11.3c0-1.8 2.9-1.8 2.9 0l-.1 10.4.4-12.2c.1-1.8 2.9-1.7 2.9.1l-.3 12.1.6-10.2c.1-1.7 2.8-1.6 2.8.2l-.6 12.4 2.1-3.9c.9-1.6 3.4-.7 2.8 1.1l-2.9 8.6c-1.4 4.3-3.4 6.6-6.4 7.8"/>
+ <path d="M29.5 7.5l2.4-2.6M31.8 11.6l3.4-.8M7.4 8.6L5.2 6"/></symbol>
+<symbol id="c-flame" viewBox="0 0 40 40"><ellipse cx="22" cy="27" rx="8" ry="7" fill="#F2C230" stroke="none" opacity=".55"/>
+ <path d="M19.8 34.6c-6.4-.2-9.6-5.2-8.4-10.6.9-4 4.1-6.1 4-11.4 3.6 2.2 5.4 5.3 5.6 8.6 1.6-1.4 2.6-3.5 2.4-6.4 4.9 4.1 7.3 9.5 5.8 14.2-1.2 3.6-4.6 5.7-9.4 5.6z"/>
+ <path d="M20.2 31.4c-2.3-.1-3.5-2-3-4 .4-1.6 1.6-2.5 1.7-4.6 2.4 1.5 4.2 3.6 3.7 6-.3 1.6-1 2.6-2.4 2.6z"/></symbol>
+<symbol id="c-heart" viewBox="0 0 40 40"><ellipse cx="23" cy="22" rx="9" ry="8" fill="#F2C230" stroke="none" opacity=".55"/>
+ <path d="M20.3 33.2C10.8 27 6.4 21.4 7.6 15.6c.9-4.4 6.4-6.6 9.9-3.4 1.1 1 2 2.3 2.6 3.6.8-1.6 1.8-2.9 3.1-3.8 3.8-2.7 9.1-.4 9.4 4.4.4 5.7-4.4 10.9-12.3 16.8z"/>
+ <path d="M11.6 16.2c.3-1.6 1.4-2.7 3-3"/></symbol>
+<symbol id="c-star" viewBox="0 0 40 40"><ellipse cx="22" cy="22" rx="8" ry="8" fill="#F2C230" stroke="none" opacity=".55"/>
+ <path d="M19.6 6.2c.9 7.6 3.6 11.4 12.9 13.5-9 1.6-12 5.4-12.8 14.2-1.1-8.6-4.3-12.4-13.1-14 8.9-1.9 12-5.9 13-13.7z"/>
+ <path d="M31.6 5.6v5M29.1 8.1h5"/></symbol>
+<symbol id="c-sun" viewBox="0 0 40 40"><ellipse cx="22" cy="22" rx="8" ry="7.5" fill="#F2C230" stroke="none" opacity=".55"/>
+ <path d="M20.2 13.4c4.6-.2 7.6 2.9 7.4 7.1-.2 4.4-3.6 7-7.6 6.8-4.2-.2-6.9-3.4-6.6-7.3.3-3.7 3-6.4 6.8-6.6z"/>
+ <path d="M20 5.4v3.8M20 31v3.6M5.6 20.4h3.8M30.8 19.8h3.6M9.6 9.8l2.6 2.6M27.8 27.6l2.5 2.6M30.4 9.4l-2.6 2.8M12.1 27.9l-2.6 2.5"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.2h3.4L12 5.4v13.2l-4.6-3.8H4z"/><path d="M15.4 9.2c1.4 1.6 1.4 4 0 5.6M18 6.8c2.8 3 2.8 7.4 0 10.4"/></symbol>
+</defs></svg>
 <div class="board">
 
 <!-- 01 TODAY -->
@@ -98,7 +132,7 @@ body{background:#EDEAE6;font-family:Geist,Pretendard,system-ui,sans-serif;color:
   <div class="week"><div class="d"><b>✓</b>Mon</div><div class="d"><b>✓</b>Tue</div><div class="d"><b>✓</b>Wed</div><div class="t"><b>·</b>Thu</div><div><b></b>Fri</div><div class="s"><b>FREE</b>Sat</div><div><b></b>Sun</div></div>
   <p class="pad small" style="padding-top:6px">Finish the weekdays. Saturday is yours.</p>
   <div class="sec"><span>Cheers</span><span>Today</span></div>
-  <div class="line"><span>Mom sent 👏</span><span class="k">7:40 PM</span></div>
+  <div class="line"><span class="withic">Mom sent <svg class="ic " width="22" height="22"><use href="#c-five"/></svg></span><span class="k">7:40 PM</span></div>
   <div class="line"><span>Jun studied 20 min</span><span class="k">6:15 PM</span></div>
   <div class="pad" style="padding-top:18px"><div class="num">264<small>/ 650 words</small></div><div class="bar"><i style="width:40.6%"></i></div><span class="small">On track to finish by Mar 2</span></div>
 </div>
@@ -130,7 +164,7 @@ body{background:#EDEAE6;font-family:Geist,Pretendard,system-ui,sans-serif;color:
 <div class="phone study"><div class="status"><span>8:13</span><span>●●● 5G</span></div><div class="scr" style="bottom:0">
   <div class="head" style="border-bottom:1px solid var(--rule)"><span>← Unit 27</span><span class="small">3 / 10</span></div>
   <div class="word">undermine</div>
-  <div class="pos"><span>verb</span><span>/ˌʌndərˈmaɪn/</span><span>🔊</span></div>
+  <div class="pos"><span>verb</span><span>/ˌʌndərˈmaɪn/</span><span><svg class="ic " width="18" height="18"><use href="#i-sound"/></svg></span></div>
   <div class="ko" style="font-family:Geist,sans-serif;font-weight:400;font-size:20px;letter-spacing:-.01em">to weaken something gradually or secretly</div>
   <div class="sec" style="border:0;padding-bottom:0"><span>Similar</span><span>Opposite: strengthen</span></div>
   <div class="syn"><span class="hl">weaken</span>, <span class="hl">erode</span>, subvert</div>
@@ -145,7 +179,7 @@ body{background:#EDEAE6;font-family:Geist,Pretendard,system-ui,sans-serif;color:
 <div class="phone study"><div class="status"><span>8:13</span><span>●●● 5G</span></div><div class="scr" style="bottom:0">
   <div class="head" style="border-bottom:1px solid var(--rule)"><span>← Unit 27</span><span class="small">3 / 10</span></div>
   <div class="word">undermine</div>
-  <div class="pos"><span>verb</span><span>/ˌʌndərˈmaɪn/</span><span>🔊</span></div>
+  <div class="pos"><span>verb</span><span>/ˌʌndərˈmaɪn/</span><span><svg class="ic " width="18" height="18"><use href="#i-sound"/></svg></span></div>
   <div class="ko" style="font-family:Geist,sans-serif;font-weight:400;font-size:20px;letter-spacing:-.01em">to weaken something gradually or secretly<span class="kr" style="display:block;font-size:15px;color:var(--gray);margin-top:6px">서서히 약화시키다, 훼손하다</span></div>
   <div class="sec" style="border:0;padding-bottom:0"><span>Similar</span><span>Opposite: strengthen</span></div>
   <div class="syn"><span class="hl">weaken</span>, <span class="hl">erode</span>, subvert</div>
@@ -161,17 +195,17 @@ body{background:#EDEAE6;font-family:Geist,Pretendard,system-ui,sans-serif;color:
   <div class="band coral" style="padding-top:16px"><div class="lab"><span>Team · Weekly league</span><span>Silver</span></div>
     <div class="display md">You're #3 of 20.<br>Top 3 move up Sunday.</div></div>
   <div class="sec"><span>Friends this week</span><span>Cheer</span></div>
-  <div class="rank"><span class="r">01</span><div><b>Jun</b><span>1 h 30 m · 6 days</span></div><div class="ch"><i>👏</i><i>🔥</i><i>💪</i></div></div>
-  <div class="rank"><span class="r">02</span><div><b>Sora</b><span>1 h 18 m · 5 days</span></div><div class="ch"><i>👏</i><i>🔥</i><i>💪</i></div></div>
+  <div class="rank"><span class="r">01</span><div><b>Jun</b><span>1 h 30 m · 6 days</span></div><div class="ch"><i><svg class="ic " width="24" height="24"><use href="#c-five"/></svg></i><i><svg class="ic " width="24" height="24"><use href="#c-flame"/></svg></i><i><svg class="ic " width="24" height="24"><use href="#c-sun"/></svg></i></div></div>
+  <div class="rank"><span class="r">02</span><div><b>Sora</b><span>1 h 18 m · 5 days</span></div><div class="ch"><i><svg class="ic " width="24" height="24"><use href="#c-five"/></svg></i><i><svg class="ic " width="24" height="24"><use href="#c-flame"/></svg></i><i><svg class="ic " width="24" height="24"><use href="#c-sun"/></svg></i></div></div>
   <div class="rank me"><span class="r">03</span><div><b>Mia (you)</b><span>1 h 12 m · 5 days</span></div><span class="small">✓ today</span></div>
-  <div class="rank"><span class="r">04</span><div><b>Hana</b><span>48 m · 3 days</span></div><div class="ch"><i>👏</i><i>🔥</i><i>💪</i></div></div>
+  <div class="rank"><span class="r">04</span><div><b>Hana</b><span>48 m · 3 days</span></div><div class="ch"><i><svg class="ic " width="24" height="24"><use href="#c-five"/></svg></i><i><svg class="ic " width="24" height="24"><use href="#c-flame"/></svg></i><i><svg class="ic " width="24" height="24"><use href="#c-sun"/></svg></i></div></div>
   <div class="sec"><span>Cheering for you</span><span>2</span></div>
-  <div class="line"><span>Mom</span><span>👏 🔥 <span class="k">today</span></span></div>
-  <div class="line"><span>Dad</span><span>❤️ <span class="k">yesterday</span></span></div>
+  <div class="line"><span>Mom</span><span class="withic"><svg class="ic " width="22" height="22"><use href="#c-five"/></svg><svg class="ic " width="22" height="22"><use href="#c-flame"/></svg><span class="k">today</span></span></div>
+  <div class="line"><span>Dad</span><span class="withic"><svg class="ic " width="22" height="22"><use href="#c-heart"/></svg><span class="k">yesterday</span></span></div>
   <div class="pair"><div class="btn"><span>Invite a friend</span><span>+</span></div><div class="btn line"><span>Cheer link</span><span>↗</span></div></div>
 </div>
 <div class="tabbar"><div class="tab t1"><small>01</small>Today</div><div class="tab t2"><small>02</small>Words</div><div class="tab t3 on"><small>03</small>Team</div><div class="tab t4"><small>04</small>Me</div></div></div>
-<p class="note">순위는 큰 숫자 01·02·03으로. 친구에게는 이모지 세 칸, 가족 응원은 아래 목록. "Cheer link" 하나로 가족을 연결합니다.</p></div>
+<p class="note">순위는 큰 숫자 01·02·03으로. 친구에게는 손그림 응원 아이콘 세 칸, 가족 응원은 아래 목록. "Cheer link" 하나로 가족을 연결합니다.</p></div>
 
 <!-- 04 ME -->
 <div class="col"><div class="cap"><b>04 Me</b><span>나</span></div>
@@ -202,14 +236,24 @@ body{background:#EDEAE6;font-family:Geist,Pretendard,system-ui,sans-serif;color:
   <div class="row2" style="border-top:1px solid var(--rule);margin-top:14px"><div><div class="num" style="font-size:30px">1h 12m</div><span class="small">this week</span></div><div><div class="num" style="font-size:30px">38</div><span class="small">new words</span></div></div>
   <div class="pad" style="padding-top:14px"><div class="small">264 of 650 words · on track for Mar 2</div><div class="bar"><i style="width:40.6%"></i></div></div>
   <div class="band sun" style="margin-top:20px;padding-bottom:20px"><div class="lab"><span>Send a cheer</span><span>Mia sees it on Today</span></div>
-    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:4px">
-      <div style="background:#fff;height:58px;display:flex;align-items:center;justify-content:center;font-size:26px">👏</div><div style="background:#fff;height:58px;display:flex;align-items:center;justify-content:center;font-size:26px">🔥</div><div style="background:#fff;height:58px;display:flex;align-items:center;justify-content:center;font-size:26px">💪</div><div style="background:#fff;height:58px;display:flex;align-items:center;justify-content:center;font-size:26px">❤️</div><div style="background:#fff;height:58px;display:flex;align-items:center;justify-content:center;font-size:26px">🌟</div></div></div>
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:4px"><div class="tile"><svg class="ic " width="34" height="34"><use href="#c-five"/></svg><span>Nice</span></div><div class="tile"><svg class="ic " width="34" height="34"><use href="#c-flame"/></svg><span>On fire</span></div><div class="tile"><svg class="ic " width="34" height="34"><use href="#c-sun"/></svg><span>Free Sat</span></div><div class="tile"><svg class="ic " width="34" height="34"><use href="#c-heart"/></svg><span>Love</span></div><div class="tile"><svg class="ic " width="34" height="34"><use href="#c-star"/></svg><span>Star</span></div></div></div>
   <div class="line" style="border:0"><span class="k">Weekly email summary</span><span>On</span></div>
 </div></div>
-<p class="note">가족은 링크만 열면 됩니다. 큰 문장 한 줄로 이번 주를 요약하고, 노란 칸의 이모지를 누르면 끝.</p></div>
+<p class="note">가족은 링크만 열면 됩니다. 큰 문장 한 줄로 이번 주를 요약하고, 노란 칸의 응원 아이콘을 누르면 끝.</p></div>
 
 </div>
+<div class="sheet">
+<div class="panel"><h4><span>Cheers · 손그림 선 아이콘</span><span>선 하나 + 노란 형광 얼룩</span></h4>
+<div class="cheerset"><div><svg class="ic " width="64" height="64"><use href="#c-five"/></svg><span>Nice</span></div><div><svg class="ic " width="64" height="64"><use href="#c-flame"/></svg><span>On fire</span></div><div><svg class="ic " width="64" height="64"><use href="#c-sun"/></svg><span>Free Sat</span></div><div><svg class="ic " width="64" height="64"><use href="#c-heart"/></svg><span>Love</span></div><div><svg class="ic " width="64" height="64"><use href="#c-star"/></svg><span>Star</span></div></div></div>
+<div class="panel"><h4><span>Logo options</span><span>앱 아이콘과 함께</span></h4>
+<div class="logos">
+ <div><img class="appic" src="../../public/icons/icon-512.png" alt=""><span class="cap2">App icon (now)</span></div>
+ <div><div class="lgA"><span class="a">A's</span> Saturday</div><span class="cap2">A · 시안 v2 (Geist)</span></div>
+ <div><div class="lgB"><span class="a">A's</span><span class="s">Saturday</span></div><span class="cap2">B · 아이콘의 세리프 A's + Geist (추천)</span></div>
+ <div><div class="lgC"><span class="a">A's</span><span class="s">SATURDAY</span></div><span class="cap2">C · 세로 스택 (아이콘·스플래시용)</span></div>
+</div></div>
+</div>
 <div style="padding:0 40px 40px;max-width:1400px;font:400 13px/1.7 Pretendard,sans-serif;color:#5d5956">
-<b style="color:#1E1C1D">디자인 원칙 v2</b> · 기본 사용자 = 미국 SAT 등 학업 시험 준비생(영어 정의 우선), 한국어 뜻은 선택 기능 · 글꼴 Geist(영문)+Pretendard(한글), 제목은 굵게 대신 크고 가늘게 · 모서리 둥글림, 그림자, 그라데이션 없음 · 흰 바탕+먹색, 탭마다 색 하나(Today 노랑 · Words 청록 · Team 코랄 · Me 자주) · 01~04 번호 라벨 · 마스코트와 이모지 아바타는 메인 화면에서 빼고 로그인·축하 화면에만 · 강조는 노란 형광 밑줄 하나로 통일
+<b style="color:#1E1C1D">디자인 원칙 v2</b> · 기본 사용자 = 미국 SAT 등 학업 시험 준비생(영어 정의 우선), 한국어 뜻은 선택 기능 · 글꼴 Geist(영문)+Pretendard(한글), 제목은 굵게 대신 크고 가늘게 · 모서리 둥글림, 그림자, 그라데이션 없음 · 흰 바탕+먹색, 탭마다 색 하나(Today 노랑 · Words 청록 · Team 코랄 · Me 자주) · 01~04 번호 라벨 · 마스코트는 로그인·축하 화면에만, 이모지 대신 손그림 선 아이콘(선 하나 + 노란 형광 얼룩) · 강조는 노란 형광 밑줄 하나로 통일
 </div>
 </body></html>
