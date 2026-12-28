@@ -1,0 +1,191 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>A's Saturday · icon in app</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Caveat:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+:root{--paper:#F5EFE1;--ink:#24211F;--pencil:#6E6862;--gray:#8C857C;--rule:#D6DEE4;--margin:#E7B4A8;--sun:#F2C230;--hl:#F8E08E;--card:#FFFDF8;--L:28px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#DCD6CC;font-family:Geist,Pretendard,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.top{padding:40px 40px 0;max-width:1500px}.top h1{font-weight:400;font-size:40px;letter-spacing:-.035em}.top p{font:400 14px/1.65 Pretendard,sans-serif;color:#504b46;margin-top:8px}
+.board{display:flex;gap:28px;padding:30px 40px 40px;width:max-content;align-items:flex-start}
+.col{width:375px;display:flex;flex-direction:column;gap:12px}
+.cap{display:flex;justify-content:space-between;border-top:1px solid var(--ink);padding-top:8px;font-size:13px}.cap b{font-weight:600}
+.note{font:400 13px/1.6 Pretendard,sans-serif;color:#504b46}
+/* paper: cream + grain + fibers, ruled lines every 28px, red margin line */
+.phone{width:375px;height:800px;position:relative;overflow:hidden;box-shadow:0 1px 0 #c8c0b4,0 10px 28px rgba(60,45,25,.14);
+  background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22180%22%20height%3D%22180%22%3E%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%22.85%22%20numOctaves%3D%223%22%20stitchTiles%3D%22stitch%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%20.35%20%200%200%200%200%20.29%20%200%200%200%200%20.2%20%200%200%200%20.09%200%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20filter%3D%22url(%23n)%22%2F%3E%3C%2Fsvg%3E"),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22420%22%20height%3D%22420%22%3E%3Cfilter%20id%3D%22f%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%22.012%20.06%22%20numOctaves%3D%222%22%20seed%3D%227%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%20.55%20%200%200%200%200%20.45%20%200%200%200%200%20.3%20%200%200%200%20.05%200%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20filter%3D%22url(%23f)%22%2F%3E%3C%2Fsvg%3E"),
+    linear-gradient(90deg,transparent 39px,var(--margin) 39px,var(--margin) 40px,transparent 40px),
+    repeating-linear-gradient(180deg,transparent 0,transparent calc(var(--L) - 1px),var(--rule) calc(var(--L) - 1px),var(--rule) var(--L));
+  background-position:0 0,0 0,0 0,0 6px}
+.status{height:34px;display:flex;justify-content:space-between;align-items:center;padding:0 22px;font-size:13px;font-weight:600;background:var(--paper)}
+.scr{position:absolute;top:34px;left:0;right:0;bottom:62px;overflow:hidden}.scr.full{bottom:0}
+.head{display:flex;justify-content:space-between;align-items:center;height:56px;padding:0 20px 0 52px}
+.mk{font:700 19px Georgia,serif;letter-spacing:-.01em}.mk i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sun);vertical-align:top;margin:3px 1px 0}
+.mk em{font:400 18px Geist,sans-serif;font-style:normal;letter-spacing:-.03em;margin-left:2px}
+.date{font-family:Caveat,cursive;font-size:20px;color:var(--pencil)}
+.small{font-size:12px;color:var(--gray)}
+.hand{font-family:Caveat,cursive;font-size:19px;line-height:var(--L);color:var(--pencil);padding-left:52px}
+.center .hand,.card+.hand{padding-left:0}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--gray);line-height:var(--L)}
+.display{font-weight:300;font-size:34px;line-height:calc(var(--L) * 1.5);letter-spacing:-.04em}
+.h2{font-weight:400;font-size:28px;letter-spacing:-.035em}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;padding:0 20px 12px 52px}
+.ic{fill:none;stroke:var(--ink);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;overflow:visible;flex:none}
+.pen{stroke:var(--pencil);stroke-width:1.5}
+.todo{display:grid;grid-template-columns:repeat(3,1fr);margin:0 20px 0 52px;height:calc(var(--L) * 2)}
+.todo div{display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:4px}
+.todo b{font-weight:400;font-size:30px;letter-spacing:-.04em;line-height:1}.todo span{font-family:Caveat,cursive;font-size:17px;color:var(--pencil);line-height:1}
+.r{display:flex;justify-content:space-between;align-items:center;height:var(--L);padding:0 20px 0 52px;font-size:14px;margin-top:var(--L)}
+.r+.r{margin-top:0}
+.r.lab{font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--gray)}
+.r .k{color:var(--gray);font-size:13px}.r b{font-weight:600;margin-left:6px}
+.hl{background:linear-gradient(100deg,transparent 2%,var(--hl) 4%,var(--hl) 94%,transparent 97%);background-size:100% 62%;background-repeat:no-repeat;background-position:0 78%;padding:0 3px}
+.btn{display:flex;justify-content:space-between;align-items:center;margin:var(--L) 20px 0 52px;height:calc(var(--L) * 2);background:var(--ink);color:#FBF7EE;font-weight:600;font-size:16px;padding:0 18px;border-radius:3px}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);padding:0 20px 0 52px;margin-top:var(--L)}
+.week div{height:calc(var(--L) * 2);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;position:relative}
+.week div span{font-size:11px;font-weight:600;color:var(--gray);height:var(--L);line-height:var(--L)}
+.week .ic{position:absolute;top:6px}
+.week .circ{top:auto;bottom:-1px}
+.week .s .ic{stroke:#B3AA9E}
+.withic{display:inline-flex;align-items:center;gap:6px}
+.card{margin:6px 18px 0 30px;background:var(--card);position:relative;transform:rotate(-.6deg);box-shadow:0 1px 1px rgba(0,0,0,.06),0 6px 18px rgba(70,50,20,.10);
+  background-image:linear-gradient(180deg,transparent 54px,#E6A397 54px,#E6A397 55.5px,transparent 55.5px),repeating-linear-gradient(180deg,transparent 0,transparent 27px,#DCE5EB 27px,#DCE5EB 28px);background-position:0 0,0 83px;padding:0 0 18px}
+.word{font-weight:600;font-size:44px;letter-spacing:-.04em;line-height:56px;padding:0 20px;height:56px;display:flex;align-items:flex-end}
+.pos{display:flex;gap:12px;align-items:center;padding:0 20px;font-size:13px;color:var(--gray);height:28px;margin-top:6px}
+.def{font-size:19px;line-height:28px;letter-spacing:-.01em;padding:0 20px;min-height:56px}
+.cl{font-size:15px;line-height:28px;padding:0 20px}
+.cl.ex{font-size:15px}.cl b{font-weight:600}
+.lab2{font-family:Caveat,cursive;font-size:18px;color:#C2695A;margin-right:8px}
+.two{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr}.two div{padding:20px;font-weight:600}
+.two .no{background:#EDE6D6}.two .yes{background:var(--ink);color:#FBF7EE;text-align:right}
+.center{display:flex;flex-direction:column;align-items:center;padding:20px 20px 0 40px}
+.stampbig{transform:rotate(-11deg);opacity:.92}
+.lv{display:flex;gap:18px;padding:0 20px 0 52px;height:var(--L);font-size:14px;color:var(--gray)}.lv .on{color:var(--ink);background:linear-gradient(transparent 55%,var(--hl) 55%)}
+.units{display:grid;grid-template-columns:repeat(7,1fr);gap:0;padding:0 20px 0 52px;margin-top:var(--L)}
+.u{height:var(--L);font-size:12px;font-weight:500;display:flex;align-items:center;gap:4px;border-left:1px solid #CFC6B8;padding-left:4px}
+.u i{display:flex;gap:1px;flex:1;padding-right:4px}.u em{flex:1;height:3px;background:#D8D0C2}.u em.on{background:var(--ink)}
+.u:nth-child(7n+1){border-left:0}
+.u.cur{background:var(--hl)}.u.lock{color:#B3AA9E}
+.vocab .vw{display:grid;grid-template-columns:118px 1fr auto;align-items:center;height:var(--L);padding:0 20px 0 52px}
+.vw b{font-weight:600;font-size:15px}.vw span{font-size:13px;color:var(--pencil)}
+.vw.l b{background:linear-gradient(transparent 55%,var(--hl) 55%);width:max-content}
+.vw .ic{stroke:var(--pencil);stroke-width:1.6}
+.league{display:flex;align-items:center;gap:14px;padding:0 20px 0 52px;height:calc(var(--L) * 2)}
+.league .big{font-weight:300;font-size:50px;letter-spacing:-.05em;line-height:1}.league b{display:block;font-weight:500;line-height:var(--L)}.league .hand{padding:0;line-height:1}
+.rank{display:grid;grid-template-columns:24px 1fr auto;align-items:center;height:calc(var(--L) * 2);padding:0 20px 0 52px;margin-top:0}
+.rank:first-of-type{margin-top:var(--L)}
+.rank .rn{font-family:Caveat,cursive;font-size:22px;color:var(--pencil)}.rank b{display:block;font-weight:600;font-size:15px;line-height:var(--L)}.rank span{font-size:12px;color:var(--gray);line-height:1}
+.rank.me b{background:linear-gradient(transparent 55%,var(--hl) 55%);width:max-content}.rank .hand{padding:0;font-size:19px;color:var(--pencil)}
+.ch{display:flex;gap:6px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 20px 0 52px}.pair .btn{margin:var(--L) 0 0;font-size:14px;padding:0 14px}
+.who{padding:0 20px 0 52px;height:calc(var(--L) * 3);display:flex;flex-direction:column;justify-content:flex-end}.who b{font-weight:300;font-size:36px;letter-spacing:-.04em;line-height:1.2}.who span{font-size:13px;color:var(--gray);line-height:var(--L)}
+.tabbar{position:absolute;left:0;right:0;bottom:0;height:62px;background:#EFE8D8;border-top:1px solid #D9CFBF;display:grid;grid-template-columns:repeat(4,1fr)}
+.tab{display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:500;color:#A29A8E}
+.tab.on{color:var(--ink);font-weight:600}.tab.on span{background:linear-gradient(100deg,transparent 2%,var(--hl) 6%,var(--hl) 92%,transparent 98%);background-size:100% 60%;background-repeat:no-repeat;background-position:0 85%;padding:0 6px}
+.foot{padding:0 40px 40px;max-width:1500px;font:400 13px/1.75 Pretendard,sans-serif;color:#504b46}.foot b{color:var(--ink)}
+.brand{display:flex;gap:40px;align-items:center;padding:0 40px 30px}
+.brand .bx{background:var(--paper);padding:22px 30px;display:flex;align-items:center;gap:22px;box-shadow:0 1px 0 #c8c0b4}
+.brand small{font-size:12px;color:#6d665e;display:block;margin-top:6px}
+
+body{padding:40px}
+section{margin-bottom:46px}section h2{font-weight:500;font-size:26px;letter-spacing:-.03em;border-top:1px solid var(--ink);padding-top:10px;margin-bottom:16px}
+.phones{display:flex;gap:28px}.c{display:flex;flex-direction:column;gap:10px;font-size:13px}.c b{font-weight:600}
+.homep{background:none !important;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+.homep.lt{background:linear-gradient(165deg,#e9eef2 0%,#cbd6df 55%,#b9c7d3 100%) !important}
+.homep.dk{background:linear-gradient(165deg,#3a4150 0%,#1d2129 60%,#121419 100%) !important}
+.hstat{height:44px;display:flex;justify-content:space-between;align-items:center;padding:0 26px;font-size:14px;font-weight:600}
+.dk .hstat,.dk .hc span{color:#f1f1f1}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);row-gap:24px;padding:26px 18px 0}
+.hc{display:flex;flex-direction:column;align-items:center;gap:6px}.hc i{width:62px;height:62px;border-radius:14px;display:block;opacity:.9}
+.hc span{font-size:11px;color:#1d1d1d}
+.dock{position:absolute;left:12px;right:12px;bottom:14px;height:86px;border-radius:28px;background:rgba(255,255,255,.35);display:flex;justify-content:space-around;align-items:center}
+.dk .dock{background:rgba(255,255,255,.12)}.dock i{width:62px;height:62px;border-radius:14px;display:block;opacity:.9}
+.splash{position:absolute;top:34px;left:0;right:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:60px}
+.lede{font:400 14px/1.7 Pretendard,sans-serif;color:#504b46;margin:6px 0 30px}
+</style></head><body><svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="pl1" viewBox="0 0 60 80"><ellipse cx="34" cy="59" rx="9" ry="7" fill="#F2C230" stroke="none" opacity=".5"/><path d="M17.5 62.5c4.2-.5 19.7-.6 25.3.2l-2.6 13.1c-6.3.5-13.4.4-20-.1z"/><path d="M30.2 62.4C29.4 55.5 31.2 55.5 30 49"/><path d="M30 58c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/></symbol>
+<symbol id="pl2" viewBox="0 0 60 80"><ellipse cx="27" cy="50" rx="9" ry="7" fill="#F2C230" stroke="none" opacity=".5"/><path d="M17.5 62.5c4.2-.5 19.7-.6 25.3.2l-2.6 13.1c-6.3.5-13.4.4-20-.1z"/><path d="M30.2 62.4C29.4 51 31.2 51 30 40"/><path d="M30 58c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/><path d="M30.2 49c2.4-4.9 7.2-6.8 11.7-5.9-1.1 4.7-5.7 7-11.7 5.9z"/></symbol>
+<symbol id="pl3" viewBox="0 0 60 80"><ellipse cx="34" cy="41" rx="9" ry="7" fill="#F2C230" stroke="none" opacity=".5"/><path d="M17.5 62.5c4.2-.5 19.7-.6 25.3.2l-2.6 13.1c-6.3.5-13.4.4-20-.1z"/><path d="M30.2 62.4C29.4 46.5 31.2 46.5 30 31"/><path d="M30 58c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/><path d="M30.2 49c2.4-4.9 7.2-6.8 11.7-5.9-1.1 4.7-5.7 7-11.7 5.9z"/><path d="M30 40c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/></symbol>
+<symbol id="pl4" viewBox="0 0 60 80"><ellipse cx="27" cy="32" rx="9" ry="7" fill="#F2C230" stroke="none" opacity=".5"/><path d="M17.5 62.5c4.2-.5 19.7-.6 25.3.2l-2.6 13.1c-6.3.5-13.4.4-20-.1z"/><path d="M30.2 62.4C29.4 42 31.2 42 30 22"/><path d="M30 58c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/><path d="M30.2 49c2.4-4.9 7.2-6.8 11.7-5.9-1.1 4.7-5.7 7-11.7 5.9z"/><path d="M30 40c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/><path d="M30.2 31c2.4-4.9 7.2-6.8 11.7-5.9-1.1 4.7-5.7 7-11.7 5.9z"/></symbol>
+<symbol id="pl5" viewBox="0 0 60 80"><ellipse cx="34" cy="23" rx="9" ry="7" fill="#F2C230" stroke="none" opacity=".5"/><path d="M17.5 62.5c4.2-.5 19.7-.6 25.3.2l-2.6 13.1c-6.3.5-13.4.4-20-.1z"/><path d="M30.2 62.4C29.4 37.5 31.2 37.5 30 13"/><path d="M30 58c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/><path d="M30.2 49c2.4-4.9 7.2-6.8 11.7-5.9-1.1 4.7-5.7 7-11.7 5.9z"/><path d="M30 40c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/><path d="M30.2 31c2.4-4.9 7.2-6.8 11.7-5.9-1.1 4.7-5.7 7-11.7 5.9z"/><path d="M30 22c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/><circle cx="30" cy="9" r="3.6" fill="#F2C230" stroke="none"/><path d="M30 9m-3.6 0a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0-7.2 0M30 1v2.8M30 17v-1M22.4 9h2.6M35 9h2.6M24.6 3.5999999999999996l1.9 1.9M35.4 3.5999999999999996l-1.9 1.9"/></symbol>
+<symbol id="sunbig" viewBox="0 0 120 120"><ellipse cx="64" cy="64" rx="27" ry="25" fill="#F2C230" stroke="none" opacity=".6"/><path d="M60.4 40.6c11.8-.4 19.8 7.6 19.4 18.4-.4 11.2-9.4 18-19.8 17.6-10.8-.4-18-8.8-17.4-18.8.6-9.6 7.8-16.8 17.8-17.2z"/><path d="M60 16v11M60.4 92v11M16 60h11M93 59.4h11M28.4 28.6l7.8 7.6M84 83.6l7.4 7.8M91.6 28.2l-7.6 8M36.2 84.2l-7.8 7.2"/></symbol>
+<symbol id="c-five" viewBox="0 0 40 40"><ellipse cx="22" cy="24" rx="9" ry="8" fill="#F2C230" stroke="none" opacity=".55"/><path d="M15.5 34.5c-4-3.2-5.6-7.6-5.3-12.4l.2-6.6c.1-1.7 2.8-1.6 2.8.1l.1 5.6.2-11.3c0-1.8 2.9-1.8 2.9 0l-.1 10.4.4-12.2c.1-1.8 2.9-1.7 2.9.1l-.3 12.1.6-10.2c.1-1.7 2.8-1.6 2.8.2l-.6 12.4 2.1-3.9c.9-1.6 3.4-.7 2.8 1.1l-2.9 8.6c-1.4 4.3-3.4 6.6-6.4 7.8"/><path d="M29.5 7.5l2.4-2.6M31.8 11.6l3.4-.8M7.4 8.6L5.2 6"/></symbol>
+<symbol id="c-flame" viewBox="0 0 40 40"><ellipse cx="22" cy="27" rx="8" ry="7" fill="#F2C230" stroke="none" opacity=".55"/><path d="M19.8 34.6c-6.4-.2-9.6-5.2-8.4-10.6.9-4 4.1-6.1 4-11.4 3.6 2.2 5.4 5.3 5.6 8.6 1.6-1.4 2.6-3.5 2.4-6.4 4.9 4.1 7.3 9.5 5.8 14.2-1.2 3.6-4.6 5.7-9.4 5.6z"/><path d="M20.2 31.4c-2.3-.1-3.5-2-3-4 .4-1.6 1.6-2.5 1.7-4.6 2.4 1.5 4.2 3.6 3.7 6-.3 1.6-1 2.6-2.4 2.6z"/></symbol>
+<symbol id="c-sun" viewBox="0 0 40 40"><ellipse cx="22" cy="22" rx="8" ry="7.5" fill="#F2C230" stroke="none" opacity=".55"/><path d="M20.2 13.4c4.6-.2 7.6 2.9 7.4 7.1-.2 4.4-3.6 7-7.6 6.8-4.2-.2-6.9-3.4-6.6-7.3.3-3.7 3-6.4 6.8-6.6z"/><path d="M20 5.4v3.8M20 31v3.6M5.6 20.4h3.8M30.8 19.8h3.6M9.6 9.8l2.6 2.6M27.8 27.6l2.5 2.6M30.4 9.4l-2.6 2.8M12.1 27.9l-2.6 2.5"/></symbol>
+<symbol id="c-heart" viewBox="0 0 40 40"><ellipse cx="23" cy="22" rx="9" ry="8" fill="#F2C230" stroke="none" opacity=".55"/><path d="M20.3 33.2C10.8 27 6.4 21.4 7.6 15.6c.9-4.4 6.4-6.6 9.9-3.4 1.1 1 2 2.3 2.6 3.6.8-1.6 1.8-2.9 3.1-3.8 3.8-2.7 9.1-.4 9.4 4.4.4 5.7-4.4 10.9-12.3 16.8z"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.2h3.4L12 5.4v13.2l-4.6-3.8H4z"/><path d="M15.4 9.2c1.4 1.6 1.4 4 0 5.6M18 6.8c2.8 3 2.8 7.4 0 10.4"/></symbol>
+<symbol id="stamp" viewBox="0 0 130 130"><defs><path id="stampr" d="M65 65 m-47 0 a47 47 0 1 1 94 0 a47 47 0 1 1 -94 0"/></defs>
+ <circle cx="65" cy="65" r="60" fill="none" stroke="#1E1C1D" stroke-width="2.6"/><circle cx="65" cy="65" r="36" fill="none" stroke="#1E1C1D" stroke-width="1.3"/>
+ <text font-family="Geist" font-weight="600" font-size="10.5" fill="#1E1C1D" stroke="none"><textPath href="#stampr" textLength="288" lengthAdjust="spacing">FREE SATURDAY · VOCABULARY BOOSTER · </textPath></text>
+ <rect x="45" y="68" width="42" height="9" fill="#F2C230" stroke="none"/><text x="44" y="76" font-family="Georgia" font-weight="700" font-size="28" fill="#1E1C1D" stroke="none">A's</text></symbol><symbol id="chk" viewBox="0 0 24 24"><path d="M4.5 12.8c1.6 1.4 3 3.1 4.2 5 2.6-5.2 6-9.3 10.6-12.6"/></symbol>
+<symbol id="circ" viewBox="0 0 60 40"><path d="M31 4.5C17 3.8 5.2 9.6 5 19.6c-.2 9.8 11.6 16 25.6 15.8 14.2-.2 24.8-6.4 24.4-16.2C54.6 10 43.6 3.6 27.4 5.8"/></symbol></defs></svg><svg width="0" height="0" style="position:absolute"><defs>
+ <g id="mk"><text x="11" y="69" font-family="Georgia,serif" font-weight="700" font-size="54">A</text><circle cx="58.5" cy="34" r="6" fill="#F2C230"/><text x="65" y="69" font-family="Georgia,serif" font-weight="700" font-size="54">s</text></g>
+ <clipPath id="sq"><rect width="100" height="100" rx="22.5"/></clipPath></defs></svg>
+<h1 style="font-weight:400;font-size:38px;letter-spacing:-.03em">App icon × app — 세 시안 비교</h1>
+<p class="lede">같은 앱(v4 노트 디자인)에 아이콘 A·B·C를 얹었습니다. 홈 화면에서 눈에 띄는지 → 눌렀을 때 시작 화면 → 열린 Today 화면으로 이어지는 흐름을 보고 고르시면 됩니다.</p>
+<section><h2>A Ink</h2><div class="phones">
+  <div class="c"><b>홈 화면 · 밝은 배경</b><div class="phone homep lt"><div class="hstat"><span>8:12</span><span>●●● 5G</span></div><div class="grid"><div class="hc"><i style="background:#5b8def"></i><span>App</span></div><div class="hc"><i style="background:#ef6b5b"></i><span>App</span></div><div class="hc"><i style="background:#4fbf7a"></i><span>App</span></div><div class="hc"><i style="background:#f0a33c"></i><span>App</span></div><div class="hc"><i style="background:#9a6bea"></i><span>App</span></div><div class="hc"><svg width="62" height="62" viewBox="0 0 100 100" style="display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.18))"><g clip-path="url(#sq)"><rect width="100" height="100" fill="#24211F"/><use href="#mk" fill="#F5EFE1"/></g></svg><span>A's Saturday</span></div><div class="hc"><i style="background:#e0577f"></i><span>App</span></div><div class="hc"><i style="background:#7c8a99"></i><span>App</span></div><div class="hc"><i style="background:#5fa35a"></i><span>App</span></div><div class="hc"><i style="background:#d96c3b"></i><span>App</span></div><div class="hc"><i style="background:#4c6edb"></i><span>App</span></div><div class="hc"><i style="background:#b1873f"></i><span>App</span></div><div class="hc"><i style="background:#47a6e8"></i><span>App</span></div><div class="hc"><i style="background:#c05bd1"></i><span>App</span></div><div class="hc"><i style="background:#6a7f3a"></i><span>App</span></div><div class="hc"><i style="background:#e3b23c"></i><span>App</span></div></div>
+  <div class="dock"><i style="background:#5b8def"></i><i style="background:#3cb8c9"></i><i style="background:#4c6edb"></i><i style="background:#e3b23c"></i></div></div></div>
+  <div class="c"><b>홈 화면 · 어두운 배경</b><div class="phone homep dk"><div class="hstat"><span>8:12</span><span>●●● 5G</span></div><div class="grid"><div class="hc"><i style="background:#5b8def"></i><span>App</span></div><div class="hc"><i style="background:#ef6b5b"></i><span>App</span></div><div class="hc"><i style="background:#4fbf7a"></i><span>App</span></div><div class="hc"><i style="background:#f0a33c"></i><span>App</span></div><div class="hc"><i style="background:#9a6bea"></i><span>App</span></div><div class="hc"><svg width="62" height="62" viewBox="0 0 100 100" style="display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.18))"><g clip-path="url(#sq)"><rect width="100" height="100" fill="#24211F"/><use href="#mk" fill="#F5EFE1"/></g></svg><span>A's Saturday</span></div><div class="hc"><i style="background:#e0577f"></i><span>App</span></div><div class="hc"><i style="background:#7c8a99"></i><span>App</span></div><div class="hc"><i style="background:#5fa35a"></i><span>App</span></div><div class="hc"><i style="background:#d96c3b"></i><span>App</span></div><div class="hc"><i style="background:#4c6edb"></i><span>App</span></div><div class="hc"><i style="background:#b1873f"></i><span>App</span></div><div class="hc"><i style="background:#47a6e8"></i><span>App</span></div><div class="hc"><i style="background:#c05bd1"></i><span>App</span></div><div class="hc"><i style="background:#6a7f3a"></i><span>App</span></div><div class="hc"><i style="background:#e3b23c"></i><span>App</span></div></div>
+  <div class="dock"><i style="background:#5b8def"></i><i style="background:#3cb8c9"></i><i style="background:#4c6edb"></i><i style="background:#e3b23c"></i></div></div></div>
+  <div class="c"><b>앱을 열 때 (시작 화면)</b><div class="phone"><div class="status"><span>8:12</span><span>●●● 5G</span></div>
+  <div class="splash"><svg width="116" height="116" viewBox="0 0 100 100" style="display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.18))"><g clip-path="url(#sq)"><rect width="100" height="100" fill="#24211F"/><use href="#mk" fill="#F5EFE1"/></g></svg><div class="mk" style="font-size:26px;margin-top:22px">A<i style="width:8px;height:8px;margin:4px 1px 0"></i>s <em style="font-size:25px">Saturday</em></div><p class="hand" style="padding:0;margin-top:4px">Study on weekdays, enjoy a free Saturday.</p></div></div></div>
+  <div class="c"><b>열린 뒤 Today</b><div class="phone "><div class="status"><span>8:12</span><span>●●● 5G</span></div><div class="scr">
+  <div class="head"><span class="mk">A<i></i>s <em>Saturday</em></span><span class="date">Thu · Dec 24</span></div>
+  <div class="hero">
+    <div><p class="eyebrow">Day 4 of 5</p><h1 class="display">Thursday.<br>One more day<br>after this.</h1></div>
+    <svg class="ic plant" width="70" height="94"><use href="#pl4"/></svg>
+  </div>
+  <div class="todo"><div><b>10</b><span>new</span></div><div><b>18</b><span>review</span></div><div><b>15</b><span>min</span></div></div>
+  <p class="r">Today starts with <b class="hl">undermine</b></p>
+  <div class="btn"><span>Start</span><span>→</span></div>
+  <div class="week"><div class=""><svg class="ic " width="20" height="20"><use href="#chk"/></svg><span>M</span></div><div class=""><svg class="ic " width="20" height="20"><use href="#chk"/></svg><span>T</span></div><div class=""><svg class="ic " width="20" height="20"><use href="#chk"/></svg><span>W</span></div><div class="t"><svg class="ic pen circ" width="44" height="30"><use href="#circ"/></svg><span>T</span></div><div class=""><span>F</span></div><div class="s"><svg class="ic " width="22" height="22"><use href="#c-sun"/></svg><span>S</span></div><div class=""><span>S</span></div></div>
+  <p class="hand" style="margin-top:2px">← finish these, Saturday is free</p>
+  <p class="r lab">Cheers</p>
+  <p class="r"><span class="withic"><svg class="ic " width="22" height="22"><use href="#c-five"/></svg> Mom</span><span class="k">7:40 PM</span></p>
+  <p class="r"><span class="withic"><svg class="ic " width="22" height="22"><use href="#c-flame"/></svg> Jun · 20 min today</span><span class="k">6:15 PM</span></p>
+</div><div class="tabbar"><div class="tab on"><span>Today</span></div><div class="tab"><span>Words</span></div><div class="tab"><span>Team</span></div><div class="tab"><span>Me</span></div></div></div></div></div></section><section><h2>B Paper</h2><div class="phones">
+  <div class="c"><b>홈 화면 · 밝은 배경</b><div class="phone homep lt"><div class="hstat"><span>8:12</span><span>●●● 5G</span></div><div class="grid"><div class="hc"><i style="background:#5b8def"></i><span>App</span></div><div class="hc"><i style="background:#ef6b5b"></i><span>App</span></div><div class="hc"><i style="background:#4fbf7a"></i><span>App</span></div><div class="hc"><i style="background:#f0a33c"></i><span>App</span></div><div class="hc"><i style="background:#9a6bea"></i><span>App</span></div><div class="hc"><svg width="62" height="62" viewBox="0 0 100 100" style="display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.18))"><g clip-path="url(#sq)"><rect width="100" height="100" fill="#F5EFE1"/><use href="#mk" fill="#24211F"/></g></svg><span>A's Saturday</span></div><div class="hc"><i style="background:#e0577f"></i><span>App</span></div><div class="hc"><i style="background:#7c8a99"></i><span>App</span></div><div class="hc"><i style="background:#5fa35a"></i><span>App</span></div><div class="hc"><i style="background:#d96c3b"></i><span>App</span></div><div class="hc"><i style="background:#4c6edb"></i><span>App</span></div><div class="hc"><i style="background:#b1873f"></i><span>App</span></div><div class="hc"><i style="background:#47a6e8"></i><span>App</span></div><div class="hc"><i style="background:#c05bd1"></i><span>App</span></div><div class="hc"><i style="background:#6a7f3a"></i><span>App</span></div><div class="hc"><i style="background:#e3b23c"></i><span>App</span></div></div>
+  <div class="dock"><i style="background:#5b8def"></i><i style="background:#3cb8c9"></i><i style="background:#4c6edb"></i><i style="background:#e3b23c"></i></div></div></div>
+  <div class="c"><b>홈 화면 · 어두운 배경</b><div class="phone homep dk"><div class="hstat"><span>8:12</span><span>●●● 5G</span></div><div class="grid"><div class="hc"><i style="background:#5b8def"></i><span>App</span></div><div class="hc"><i style="background:#ef6b5b"></i><span>App</span></div><div class="hc"><i style="background:#4fbf7a"></i><span>App</span></div><div class="hc"><i style="background:#f0a33c"></i><span>App</span></div><div class="hc"><i style="background:#9a6bea"></i><span>App</span></div><div class="hc"><svg width="62" height="62" viewBox="0 0 100 100" style="display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.18))"><g clip-path="url(#sq)"><rect width="100" height="100" fill="#F5EFE1"/><use href="#mk" fill="#24211F"/></g></svg><span>A's Saturday</span></div><div class="hc"><i style="background:#e0577f"></i><span>App</span></div><div class="hc"><i style="background:#7c8a99"></i><span>App</span></div><div class="hc"><i style="background:#5fa35a"></i><span>App</span></div><div class="hc"><i style="background:#d96c3b"></i><span>App</span></div><div class="hc"><i style="background:#4c6edb"></i><span>App</span></div><div class="hc"><i style="background:#b1873f"></i><span>App</span></div><div class="hc"><i style="background:#47a6e8"></i><span>App</span></div><div class="hc"><i style="background:#c05bd1"></i><span>App</span></div><div class="hc"><i style="background:#6a7f3a"></i><span>App</span></div><div class="hc"><i style="background:#e3b23c"></i><span>App</span></div></div>
+  <div class="dock"><i style="background:#5b8def"></i><i style="background:#3cb8c9"></i><i style="background:#4c6edb"></i><i style="background:#e3b23c"></i></div></div></div>
+  <div class="c"><b>앱을 열 때 (시작 화면)</b><div class="phone"><div class="status"><span>8:12</span><span>●●● 5G</span></div>
+  <div class="splash"><svg width="116" height="116" viewBox="0 0 100 100" style="display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.18))"><g clip-path="url(#sq)"><rect width="100" height="100" fill="#F5EFE1"/><use href="#mk" fill="#24211F"/></g></svg><div class="mk" style="font-size:26px;margin-top:22px">A<i style="width:8px;height:8px;margin:4px 1px 0"></i>s <em style="font-size:25px">Saturday</em></div><p class="hand" style="padding:0;margin-top:4px">Study on weekdays, enjoy a free Saturday.</p></div></div></div>
+  <div class="c"><b>열린 뒤 Today</b><div class="phone "><div class="status"><span>8:12</span><span>●●● 5G</span></div><div class="scr">
+  <div class="head"><span class="mk">A<i></i>s <em>Saturday</em></span><span class="date">Thu · Dec 24</span></div>
+  <div class="hero">
+    <div><p class="eyebrow">Day 4 of 5</p><h1 class="display">Thursday.<br>One more day<br>after this.</h1></div>
+    <svg class="ic plant" width="70" height="94"><use href="#pl4"/></svg>
+  </div>
+  <div class="todo"><div><b>10</b><span>new</span></div><div><b>18</b><span>review</span></div><div><b>15</b><span>min</span></div></div>
+  <p class="r">Today starts with <b class="hl">undermine</b></p>
+  <div class="btn"><span>Start</span><span>→</span></div>
+  <div class="week"><div class=""><svg class="ic " width="20" height="20"><use href="#chk"/></svg><span>M</span></div><div class=""><svg class="ic " width="20" height="20"><use href="#chk"/></svg><span>T</span></div><div class=""><svg class="ic " width="20" height="20"><use href="#chk"/></svg><span>W</span></div><div class="t"><svg class="ic pen circ" width="44" height="30"><use href="#circ"/></svg><span>T</span></div><div class=""><span>F</span></div><div class="s"><svg class="ic " width="22" height="22"><use href="#c-sun"/></svg><span>S</span></div><div class=""><span>S</span></div></div>
+  <p class="hand" style="margin-top:2px">← finish these, Saturday is free</p>
+  <p class="r lab">Cheers</p>
+  <p class="r"><span class="withic"><svg class="ic " width="22" height="22"><use href="#c-five"/></svg> Mom</span><span class="k">7:40 PM</span></p>
+  <p class="r"><span class="withic"><svg class="ic " width="22" height="22"><use href="#c-flame"/></svg> Jun · 20 min today</span><span class="k">6:15 PM</span></p>
+</div><div class="tabbar"><div class="tab on"><span>Today</span></div><div class="tab"><span>Words</span></div><div class="tab"><span>Team</span></div><div class="tab"><span>Me</span></div></div></div></div></div></section><section><h2>C Notebook</h2><div class="phones">
+  <div class="c"><b>홈 화면 · 밝은 배경</b><div class="phone homep lt"><div class="hstat"><span>8:12</span><span>●●● 5G</span></div><div class="grid"><div class="hc"><i style="background:#5b8def"></i><span>App</span></div><div class="hc"><i style="background:#ef6b5b"></i><span>App</span></div><div class="hc"><i style="background:#4fbf7a"></i><span>App</span></div><div class="hc"><i style="background:#f0a33c"></i><span>App</span></div><div class="hc"><i style="background:#9a6bea"></i><span>App</span></div><div class="hc"><svg width="62" height="62" viewBox="0 0 100 100" style="display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.18))"><g clip-path="url(#sq)"><rect width="100" height="100" fill="#F5EFE1"/><line x1="0" y1="78.5" x2="100" y2="78.5" stroke="#9FB6C8" stroke-width="1.6"/><line x1="11" y1="0" x2="11" y2="100" stroke="#E7A397" stroke-width="1.6"/><use href="#mk" fill="#24211F"/></g></svg><span>A's Saturday</span></div><div class="hc"><i style="background:#e0577f"></i><span>App</span></div><div class="hc"><i style="background:#7c8a99"></i><span>App</span></div><div class="hc"><i style="background:#5fa35a"></i><span>App</span></div><div class="hc"><i style="background:#d96c3b"></i><span>App</span></div><div class="hc"><i style="background:#4c6edb"></i><span>App</span></div><div class="hc"><i style="background:#b1873f"></i><span>App</span></div><div class="hc"><i style="background:#47a6e8"></i><span>App</span></div><div class="hc"><i style="background:#c05bd1"></i><span>App</span></div><div class="hc"><i style="background:#6a7f3a"></i><span>App</span></div><div class="hc"><i style="background:#e3b23c"></i><span>App</span></div></div>
+  <div class="dock"><i style="background:#5b8def"></i><i style="background:#3cb8c9"></i><i style="background:#4c6edb"></i><i style="background:#e3b23c"></i></div></div></div>
+  <div class="c"><b>홈 화면 · 어두운 배경</b><div class="phone homep dk"><div class="hstat"><span>8:12</span><span>●●● 5G</span></div><div class="grid"><div class="hc"><i style="background:#5b8def"></i><span>App</span></div><div class="hc"><i style="background:#ef6b5b"></i><span>App</span></div><div class="hc"><i style="background:#4fbf7a"></i><span>App</span></div><div class="hc"><i style="background:#f0a33c"></i><span>App</span></div><div class="hc"><i style="background:#9a6bea"></i><span>App</span></div><div class="hc"><svg width="62" height="62" viewBox="0 0 100 100" style="display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.18))"><g clip-path="url(#sq)"><rect width="100" height="100" fill="#F5EFE1"/><line x1="0" y1="78.5" x2="100" y2="78.5" stroke="#9FB6C8" stroke-width="1.6"/><line x1="11" y1="0" x2="11" y2="100" stroke="#E7A397" stroke-width="1.6"/><use href="#mk" fill="#24211F"/></g></svg><span>A's Saturday</span></div><div class="hc"><i style="background:#e0577f"></i><span>App</span></div><div class="hc"><i style="background:#7c8a99"></i><span>App</span></div><div class="hc"><i style="background:#5fa35a"></i><span>App</span></div><div class="hc"><i style="background:#d96c3b"></i><span>App</span></div><div class="hc"><i style="background:#4c6edb"></i><span>App</span></div><div class="hc"><i style="background:#b1873f"></i><span>App</span></div><div class="hc"><i style="background:#47a6e8"></i><span>App</span></div><div class="hc"><i style="background:#c05bd1"></i><span>App</span></div><div class="hc"><i style="background:#6a7f3a"></i><span>App</span></div><div class="hc"><i style="background:#e3b23c"></i><span>App</span></div></div>
+  <div class="dock"><i style="background:#5b8def"></i><i style="background:#3cb8c9"></i><i style="background:#4c6edb"></i><i style="background:#e3b23c"></i></div></div></div>
+  <div class="c"><b>앱을 열 때 (시작 화면)</b><div class="phone"><div class="status"><span>8:12</span><span>●●● 5G</span></div>
+  <div class="splash"><svg width="116" height="116" viewBox="0 0 100 100" style="display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.18))"><g clip-path="url(#sq)"><rect width="100" height="100" fill="#F5EFE1"/><line x1="0" y1="78.5" x2="100" y2="78.5" stroke="#9FB6C8" stroke-width="1.6"/><line x1="11" y1="0" x2="11" y2="100" stroke="#E7A397" stroke-width="1.6"/><use href="#mk" fill="#24211F"/></g></svg><div class="mk" style="font-size:26px;margin-top:22px">A<i style="width:8px;height:8px;margin:4px 1px 0"></i>s <em style="font-size:25px">Saturday</em></div><p class="hand" style="padding:0;margin-top:4px">Study on weekdays, enjoy a free Saturday.</p></div></div></div>
+  <div class="c"><b>열린 뒤 Today</b><div class="phone "><div class="status"><span>8:12</span><span>●●● 5G</span></div><div class="scr">
+  <div class="head"><span class="mk">A<i></i>s <em>Saturday</em></span><span class="date">Thu · Dec 24</span></div>
+  <div class="hero">
+    <div><p class="eyebrow">Day 4 of 5</p><h1 class="display">Thursday.<br>One more day<br>after this.</h1></div>
+    <svg class="ic plant" width="70" height="94"><use href="#pl4"/></svg>
+  </div>
+  <div class="todo"><div><b>10</b><span>new</span></div><div><b>18</b><span>review</span></div><div><b>15</b><span>min</span></div></div>
+  <p class="r">Today starts with <b class="hl">undermine</b></p>
+  <div class="btn"><span>Start</span><span>→</span></div>
+  <div class="week"><div class=""><svg class="ic " width="20" height="20"><use href="#chk"/></svg><span>M</span></div><div class=""><svg class="ic " width="20" height="20"><use href="#chk"/></svg><span>T</span></div><div class=""><svg class="ic " width="20" height="20"><use href="#chk"/></svg><span>W</span></div><div class="t"><svg class="ic pen circ" width="44" height="30"><use href="#circ"/></svg><span>T</span></div><div class=""><span>F</span></div><div class="s"><svg class="ic " width="22" height="22"><use href="#c-sun"/></svg><span>S</span></div><div class=""><span>S</span></div></div>
+  <p class="hand" style="margin-top:2px">← finish these, Saturday is free</p>
+  <p class="r lab">Cheers</p>
+  <p class="r"><span class="withic"><svg class="ic " width="22" height="22"><use href="#c-five"/></svg> Mom</span><span class="k">7:40 PM</span></p>
+  <p class="r"><span class="withic"><svg class="ic " width="22" height="22"><use href="#c-flame"/></svg> Jun · 20 min today</span><span class="k">6:15 PM</span></p>
+</div><div class="tabbar"><div class="tab on"><span>Today</span></div><div class="tab"><span>Words</span></div><div class="tab"><span>Team</span></div><div class="tab"><span>Me</span></div></div></div></div></div></section>
+</body></html>
