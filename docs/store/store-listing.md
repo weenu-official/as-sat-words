@@ -23,19 +23,19 @@
 
 ## 2. 한국어 등록 문구
 
-**부제 (Apple, 30자):** 친구와 함께, 하루 10분 영단어 (18)
+**부제 (Apple, 30자):** 친구와 함께, 하루 15분 영단어 (18)
 
-**짧은 설명 (Google, 80자):** 친구와 함께 배우고, 부모님이 응원하고, 토요일은 자유. 하루 10분 학술 영단어 650개. (51)
+**짧은 설명 (Google, 80자):** 친구와 함께 배우고, 부모님이 응원하고, 토요일은 자유. 하루 15분 학술 영단어 650개. (51)
 
-**프로모션 텍스트 (Apple, 170자):** 평일에 공부하고, 토요일은 푹 쉬어요. 1~3유닛(30단어)은 무료입니다.
+**프로모션 텍스트 (Apple, 170자):** 평일에 끝내고, 토요일은 쉬는 날. 1~3유닛(30단어)은 무료입니다.
 
 **키워드 (Apple, 100자):** 영단어,단어장,보카,영어단어,단어암기,유학,미국대학,학술어휘,어휘,플래시카드,스터디그룹
 
 **설명:**
 ```
-A's Saturday는 친구와 함께 배우고, 부모님이 응원하고, 토요일은 쉬는 영단어 앱입니다. 과학·역사·문학 지문에 자주 나오는 학술 단어 650개를 하루 10분씩, 월요일부터 금요일까지 익힙니다.
+A's Saturday는 친구와 함께 배우고, 부모님이 응원하고, 토요일은 쉬는 영단어 앱입니다. 과학·역사·문학 지문에 자주 나오는 학술 단어 650개를 하루 15분씩, 월요일부터 금요일까지 익힙니다.
 
-■ 하루 10분, 하루 한 유닛
+■ 하루 15분, 하루 한 유닛
 · 하루 10개 새 단어와 복습. 5분만 해도 오늘 공부한 것으로 칩니다.
 · 단어 카드 한 장에 쉬운 뜻, 어원, 비슷한 말, 실제 예문.
 · 새 단어를 한 번 따라 써 볼 수 있습니다. 종이에 쓰며 외운다면 한 번에 끌 수 있습니다.
@@ -73,7 +73,7 @@ SAT®는 College Board의 등록 상표이며, College Board는 이 서비스와
 
 **Subtitle (Apple, 30):** Vocabulary with friends (23)
 
-**Short description (Google, 80):** Learn with friends. Cheer from parents. Free Saturday. 650 words, 10 min a day. (79)
+**Short description (Google, 80):** Learn with friends. Cheer from parents. Free Saturday. 650 words, 15 min a day. (79)
 
 **Promotional text (Apple, 170):** Study on weekdays, enjoy a free Saturday. Units 1 to 3 (30 words) are free.
 
@@ -81,9 +81,9 @@ SAT®는 College Board의 등록 상표이며, College Board는 이 서비스와
 
 **Description:**
 ```
-A's Saturday is a vocabulary app where you learn with friends, parents cheer you on, and Saturday is free. Learn 650 academic words that keep coming back in science, history and literature passages, 10 minutes a day, Monday to Friday.
+A's Saturday is a vocabulary app where you learn with friends, parents cheer you on, and Saturday is free. Learn 650 academic words that keep coming back in science, history and literature passages, 15 minutes a day, Monday to Friday.
 
-TEN MINUTES A DAY
+15 MINUTES A DAY
 • About ten new words a day plus reviews. Five minutes counts as done.
 • One clear card per word: a plain meaning, word roots, similar words and real example sentences.
 • Type each new word once to help it stick. Study on paper? Turn it off with one tap.

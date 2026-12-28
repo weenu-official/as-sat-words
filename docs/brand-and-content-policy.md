@@ -16,7 +16,7 @@
 | 이름 | **A's Saturday** (한국어 화면에서도 영문 표기. 한글 음역 금지, 특히 "에이즈"는 다른 뜻으로 읽히므로 절대 쓰지 않음) |
 | 부제 | Vocabulary Booster |
 | 슬로건 | EN: Learn with friends. Cheer from parents. Free Saturday. / KO: 친구와 함께 배우고, 부모님이 응원하고, 토요일은 자유. |
-| 스토리 | EN: Study on weekdays, enjoy a free Saturday. / KO: 평일에 공부하고, 토요일은 푹 쉬어요. |
+| 스토리 | EN: Study on weekdays, enjoy a free Saturday. / KO: 평일에 끝내고, 토요일은 쉬는 날. |
 | 부모 기능 | "Cheer" (응원). 감시나 모니터링 표현을 쓰지 않는다. |
 | 단계 이름 | Essential 350 · Challenge 300 · Advanced 450. "Basic"은 쓰지 않는다. |
 | 학생 크레딧 | 함께 만든 두 학생의 이름(Aina, Evon)은 쓸 수 있다(소유자 2026-12-23). 성(姓), 학교, 나이, 사진은 쓰지 않는다. |
