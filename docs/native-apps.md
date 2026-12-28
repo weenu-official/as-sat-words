@@ -1,4 +1,4 @@
-# A's SAT Words 아이폰·안드로이드 앱
+# A's Saturday 아이폰·안드로이드 앱
 
 2026-12-21 시작. 웹앱(`public/app/`)을 그대로 앱에 넣는 방식(Capacitor)이라, 기능과 진행도는 웹과 같은 계정·같은 DB를 씁니다.
 
@@ -6,7 +6,7 @@
 | 항목 | 내용 |
 |---|---|
 | 앱 ID | `com.weenu.saturday` (iOS·Android 같음) |
-| 앱 이름 | A's SAT Words |
+| 앱 이름 | A's Saturday |
 | 웹 파일 | `node scripts/build-native.mjs` → `native-www/` → `npx cap sync` |
 | 네이티브 프로젝트 | `android/`, `ios/` (Capacitor 9) |
 | 아이콘·시작 화면 | `assets/` 원본(마스코트 원화) → `npx capacitor-assets generate` |
@@ -19,8 +19,8 @@
 - **구매 복원:** 설정·부모 화면에 "Restore purchases" 버튼이 있습니다(Apple 필수).
 - **환불:** 앱에서 산 것은 Apple / Google이 환불합니다. 환불되면 RevenueCat이 알려 주고 이용 기간을 되돌립니다.
 - **알림:** 매일 정해진 시간에 기기 알림을 보냅니다(서버 없이 기기에서).
-- **계정 삭제:** 설정 > Delete my account (Apple·Google 필수). 웹에도 같이 생깁니다.
-- **신고·숨기기:** 그룹·리그에서 다른 학생 닉네임 옆 ⋯ 버튼(Apple 1.2, Google UGC 정책 필수). 신고는 `ugc_reports` 표에 쌓이고, 사장님이 대시보드에서 확인합니다.
+- **계정 삭제:** Settings 탭 > Account > Delete my account (Apple·Google 필수). 웹에도 같이 생깁니다.
+- **신고·숨기기:** 팀·리그에서 다른 학생 닉네임 옆 ⋯ 버튼(Apple 1.2, Google UGC 정책 필수). 신고는 `ugc_reports` 표에 쌓이고, 사장님이 대시보드에서 확인합니다.
 - **화면:** 휴대폰은 세로 고정, 아이패드·갤럭시탭은 회전 가능. 900px 이상이면 오늘 화면이 2단, 가로 태블릿은 왼쪽 탭 막대.
 
 ## 상품 (세 스토어에서 같은 ID로 만듭니다)

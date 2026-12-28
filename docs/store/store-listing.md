@@ -1,14 +1,14 @@
 # 스토어 등록 자료 (App Store · Google Play)
 
-준비일: 2026-12-21. 계정이 생기면 이 문서의 값을 그대로 붙여 넣습니다.
+준비일: 2026-12-21. 새 이름(A's Saturday)과 v11 디자인으로 다시 씀: 2026-12-29. 계정이 생기면 이 문서의 값을 그대로 붙여 넣습니다.
 글자 수 제한 안에 맞춰 두었습니다(괄호 안 숫자 = 글자 수).
 
 ## 1. 공통 정보
 
 | 항목 | 값 |
 |---|---|
-| 앱 이름 | A's SAT Words (13) |
-| 번들 ID / 패키지 이름 | com.weenu.asatwords |
+| 앱 이름 | A's Saturday (12) |
+| 번들 ID / 패키지 이름 | com.weenu.saturday |
 | 판매자 | 주식회사 위누 (Weenu Co., Ltd.) |
 | 카테고리 | 교육 (Education). 보조 카테고리(Apple): 참고 (Reference) |
 | 지원 URL | https://sat.weenu.com/support.html |
@@ -19,39 +19,39 @@
 | 문의 이메일 | asat@weenu.com |
 | 저작권 표기 (Apple) | © 2026 Weenu Co., Ltd. |
 
-**상표 주의:** 이름에 "SAT"가 들어 있어 Apple 심사 지침 5.2.1(타사 상표)에 걸릴 수 있습니다. 설명 맨 끝에 College Board와 관계없다는 문구를 넣어 두었습니다. 그래도 거절되면 이름 뒤에 설명을 붙이는 방식(예: "A's Words: SAT Vocabulary")으로 바꿉니다.
+**상표 규칙 (docs/brand-and-content-policy.md):** 앱 이름, 부제, 짧은 설명, 프로모션 텍스트, 키워드, 스크린샷에는 SAT를 쓰지 않습니다. 설명 본문에만 정해진 문장 한 번과 맨 끝 비제휴 고지를 둡니다. 한국어 문구에서도 이름은 영문 "A's Saturday"로만 씁니다.
 
 ## 2. 한국어 등록 문구
 
-**부제 (Apple, 30자):** 하루 10분 SAT 영단어 (14)
+**부제 (Apple, 30자):** 친구와 함께, 하루 10분 영단어 (18)
 
-**짧은 설명 (Google, 80자):** 하루 10분, 실전형 문제로 익히는 SAT 단어 650개. 친구와 같이, 부모님은 리포트로. (51)
+**짧은 설명 (Google, 80자):** 친구와 함께 배우고, 부모님이 응원하고, 토요일은 자유. 하루 10분 학술 영단어 650개. (51)
 
-**프로모션 텍스트 (Apple, 170자):** 90일 계획으로 SAT 단어 650개를 끝내세요. 1~3유닛(30단어)은 무료입니다.
+**프로모션 텍스트 (Apple, 170자):** 주중에 단어를 끝내고, 토요일은 마음껏. 1~3유닛(30단어)은 무료입니다.
 
-**키워드 (Apple, 100자):** SAT,영단어,단어장,보카,디지털SAT,유학,미국대학,PSAT,영어단어,단어암기,Words in Context
+**키워드 (Apple, 100자):** 영단어,단어장,보카,영어단어,단어암기,유학,미국대학,학술어휘,어휘,플래시카드,스터디그룹
 
 **설명:**
 ```
-지금의 SAT는 희귀한 단어를 묻지 않습니다. 과학, 역사, 문학 지문에 반복해서 나오는 학술 단어를 묻습니다. A's SAT Words는 그 단어 650개를 하루 10분씩, 90일 계획으로 익히게 해 줍니다.
+A's Saturday는 친구와 함께 배우고, 부모님이 응원하고, 토요일은 쉬는 영단어 앱입니다. 과학·역사·문학 지문에 자주 나오는 학술 단어 650개를 하루 10분씩, 월요일부터 금요일까지 익힙니다.
 
-■ 하루 10분, 딱 1유닛
+■ 하루 10분, 하루 한 유닛
 · 하루 10개 새 단어와 복습. 5분만 해도 오늘 공부한 것으로 칩니다.
-· 쉬운 정의와 함께, 단어마다 역사·과학·문학·사회과학·시사 분야 예문 10개.
-· 시험일을 넣으면 하루 분량과 예상 완료일을 맞춰 줍니다.
+· 단어 카드 한 장에 쉬운 뜻, 어원, 비슷한 말, 실제 예문.
+· 새 단어를 한 번 따라 써 볼 수 있습니다. 종이에 쓰며 외운다면 한 번에 끌 수 있습니다.
+· 목표일을 고르면 하루 분량과 예상 완료일을 맞춰 줍니다.
 
-■ 실전형 문제
-· 모든 단어를 Digital SAT의 Words in Context 형식 문제로 확인합니다.
-· 틀리면 어떤 단서를 놓쳤는지 짧은 해설이 나옵니다.
-· 맞힌 날이 쌓여야 "외운 단어"가 됩니다. 한 번 맞힌 것으로 끝내지 않습니다.
+■ 토요일은 자유
+· 주중에 다 하면 토요일에는 해야 할 공부가 없습니다. 원하면 가볍게 더 할 수 있습니다.
 
-■ 친구와 같이
-· 스터디 그룹: 친구를 초대해 서로의 공부 시간과 연속 학습일을 보고 응원합니다.
-· 주간 리그: 친구가 없어도, 비슷한 속도의 학생들과 매주 공부 시간으로 겨룹니다.
-· 닉네임만 보입니다. 불쾌한 닉네임은 신고하고 숨길 수 있습니다.
+■ 친구와 함께
+· 팀: 친구를 초대하면 이번 주 누가 어느 요일에 공부했는지 보이고, 응원 스티커를 보낼 수 있습니다.
+· 주간 리그: 함께할 친구가 없어도, 비슷한 속도의 학생들과 매주 실제 공부 시간으로 겨룹니다.
+· 닉네임만 보입니다. 채팅은 없고, 불쾌한 닉네임은 신고하고 숨길 수 있습니다.
 
-■ 부모님은 리포트로
-· 공부한 날, 공부 시간, 자주 틀린 단어를 한 화면에서 봅니다.
+■ 부모님은 응원으로
+· 한 주의 공부한 날, 공부 시간, 진도를 한 화면에서 봅니다.
+· "Proud of you" 같은 응원을 한 번에 보내면 아이의 Today 화면에 보입니다.
 · 원하면 매주 리포트 메일을 받습니다.
 
 ■ 이용 방법
@@ -61,43 +61,45 @@
 · 비밀번호 없이 이메일로 받은 6자리 코드로 로그인합니다.
 · 14세 미만 학생은 부모님 계정으로 공부합니다.
 
+SAT® 시험을 준비하는 학생을 위한 단어 학습입니다.
+
 이용약관: https://sat.weenu.com/legal/terms.html
 개인정보처리방침: https://sat.weenu.com/legal/privacy.html
 
-SAT는 College Board의 등록 상표이며, College Board는 이 앱과 관련이 없고 이 앱을 보증하지 않습니다.
+SAT®는 College Board의 등록 상표이며, College Board는 이 서비스와 제휴하지 않았고 이 서비스를 보증하지 않습니다.
 ```
 
 ## 3. English listing
 
-**Subtitle (Apple, 30):** SAT vocab, 10 minutes a day (27)
+**Subtitle (Apple, 30):** Vocabulary with friends (23)
 
-**Short description (Google, 80):** 650 SAT words in 10 minutes a day, with real SAT-style questions and friends. (77)
+**Short description (Google, 80):** Learn with friends. Cheer from parents. Free Saturday. 650 words, 10 min a day. (79)
 
-**Promotional text (Apple, 170):** Finish 650 SAT words on a 90-day plan. Units 1 to 3 (30 words) are free.
+**Promotional text (Apple, 170):** Study on weekdays, enjoy a free Saturday. Units 1 to 3 (30 words) are free.
 
-**Keywords (Apple, 100):** SAT,vocabulary,vocab,words,digital SAT,PSAT,test prep,flashcards,reading,English,college
+**Keywords (Apple, 100):** vocabulary,vocab,words,flashcards,academic,English,reading,college,study group,league,streak
 
 **Description:**
 ```
-Today's SAT doesn't test rare words. It tests the academic words that keep coming back in science, history and literature passages. A's SAT Words helps you learn 650 of them, 10 minutes a day, on a 90-day plan.
+A's Saturday is a vocabulary app where you learn with friends, parents cheer you on, and Saturday is free. Learn 650 academic words that keep coming back in science, history and literature passages, 10 minutes a day, Monday to Friday.
 
-HOW IT WORKS
+TEN MINUTES A DAY
 • About ten new words a day plus reviews. Five minutes counts as done.
-• Plain definitions, and ten fresh example sentences per word from history, science, literature, social science and current affairs.
-• Add your test date and the app sets your daily amount and expected finish date.
+• One clear card per word: a plain meaning, word roots, similar words and real example sentences.
+• Type each new word once to help it stick. Study on paper? Turn it off with one tap.
+• Pick a finish date and the app sets your daily amount.
 
-REAL SAT-STYLE PRACTICE
-• Every word is checked with a Words in Context question in the Digital SAT format.
-• Miss one and a short explanation shows the clue you missed.
-• A word counts as learned only after you get it right on several days, not just once.
+SATURDAY IS FREE
+• Finish on weekdays and nothing is due on Saturday. Warm up if you like.
 
-STUDY WITH FRIENDS
-• Study groups: invite friends, see each other's study time and streaks, and send cheers.
-• Weekly league: no friends studying yet? Race students at your pace each week.
-• Only nicknames are shown. You can report and hide any nickname.
+LEARN WITH FRIENDS
+• Team: invite friends, see who studied each weekday, and send a cheer sticker.
+• Weekly league: no friends studying yet? Race students at your pace by real study time.
+• Only nicknames are shown. There is no chat, and you can report and hide any nickname.
 
-FOR PARENTS
-• See study days, study time and often-missed words on one screen.
+CHEER FROM PARENTS
+• See the week on one page: study days, study time and progress.
+• Send a cheer like "Proud of you" in one tap. It shows on your student's Today screen.
 • Get a weekly report email if you want one.
 
 PRICING
@@ -107,10 +109,12 @@ PRICING
 • Sign in with a 6-digit code sent to your email. No password.
 • Students under 14 study on a parent's account.
 
+Vocabulary practice for students preparing for the SAT® exam.
+
 Terms: https://sat.weenu.com/legal/terms.html
 Privacy: https://sat.weenu.com/legal/privacy.html
 
-SAT is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this app.
+SAT® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this product.
 ```
 
 ## 4. 앱 내 상품 (App Store Connect · Google Play Console)
@@ -145,7 +149,7 @@ RevenueCat이 수집하는 항목(구입 내역, 사용자 ID, 기기 정보)도
 
 - 데이터 수집: **예** / 제3자와 공유: **아니요** (Supabase·RevenueCat 등은 회사를 대신해 처리하는 서비스 제공자라 "공유"에 해당하지 않습니다)
 - 전송 중 암호화: **예** (HTTPS)
-- 삭제 요청 방법 제공: **예**. 앱 안 설정 > Delete my account, 그리고 https://sat.weenu.com/support.html#delete
+- 삭제 요청 방법 제공: **예**. 앱 안 Settings > Account > Delete my account, 그리고 https://sat.weenu.com/support.html#delete
 
 | 카테고리 > 유형 | 필수/선택 | 목적 |
 |---|---|---|
@@ -174,10 +178,10 @@ Sign-in: this app signs users in with a 6-digit code sent by email (no passwords
 2. Type appreview@weenu.com and tap "Send code".
 3. A password field appears. Type the password above and tap "Sign in".
 
-The review account already has full access (all 1,100 words) so you can see every feature. To test in-app purchase in the sandbox, sign in with any new email (a 6-digit code is emailed), then Parent tab > choose a pass. "Restore purchases" is on the same screen. Passes are non-renewing (1 or 2 years of access) and nothing renews automatically. After a purchase, the Parent tab asks the parent to set a 4-digit PIN for the parent area.
+The review account already has full access (all 1,100 words) so you can see every feature. To test in-app purchase in the sandbox, sign in with any new email (a 6-digit code is emailed), then Settings > Parent > choose a pass. "Restore purchases" is on the same screen. Passes are non-renewing (1 or 2 years of access) and nothing renews automatically. After a purchase, the parent area asks the parent to set a 4-digit PIN for the parent area.
 
-Account deletion: gear icon (top right) > Delete my account > type DELETE > confirm.
-User-generated content: only nicknames and study-group names are shown. The "..." button next to any nickname in a study group or the weekly league reports it and hides it on the device; reports are reviewed by us.
+Account deletion: Settings tab > Account > Delete my account > type DELETE > confirm.
+User-generated content: only nicknames and team names are shown, and cheers are fixed stickers (no chat). The "..." button next to any nickname in a team or the weekly league reports it and hides it on the device; reports are reviewed by us.
 Purchases made on our website (sat.weenu.com) also unlock the same account in the app; the app itself only offers in-app purchase and does not link to web payment.
 Contact: asat@weenu.com
 ```
@@ -196,12 +200,13 @@ Contact: asat@weenu.com
 
 | 파일 | 용도 | 크기 |
 |---|---|---|
-| screenshots/{ko,en}/iphone-6.9/1~5 | App Store iPhone 6.9" | 1290 × 2796 |
-| screenshots/{ko,en}/ipad-13/1~5 | App Store iPad 13" | 2048 × 2732 |
-| screenshots/{ko,en}/android-phone/1~5 | Google Play 휴대폰 | 1080 × 1920 |
-| screenshots/{ko,en}/android-tablet/1~5 | Google Play 10" 태블릿 | 1600 × 2560 |
+| screenshots/{ko,en}/iphone-6.9/1~6 | App Store iPhone 6.9" | 1290 × 2796 |
+| screenshots/{ko,en}/ipad-13/1~6 | App Store iPad 13" | 2048 × 2732 |
+| screenshots/{ko,en}/android-phone/1~6 | Google Play 휴대폰 | 1080 × 1920 |
+| screenshots/{ko,en}/android-tablet/1~6 | Google Play 10" 태블릿 | 1600 × 2560 |
 | feature-graphic-{ko,en}.png | Google Play 그래픽 이미지 | 1024 × 500 |
 | play-icon-512.png | Google Play 앱 아이콘 | 512 × 512 |
 | (Xcode 안의 AppIcon) | App Store 아이콘 | 1024 × 1024, 앱 빌드에 포함 |
 
+스크린샷 6장: 1 Today, 2 단어 카드, 3 팀, 4 리그, 5 부모 화면, 6 토요일. 실제 앱 화면(시험용 가짜 서버)을 찍고 위에 제목을 얹었습니다.
 스크린샷의 학생 "Mia"와 친구들, 학습 기록은 화면을 보여 주기 위한 예시 데이터입니다. 실제 회원 정보는 쓰지 않았습니다.

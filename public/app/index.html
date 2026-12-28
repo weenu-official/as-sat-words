@@ -1021,6 +1021,7 @@ function newList(extra=0){const left=Math.max(0,dailyNow()-tl().n)+extra;const o
   for(const i of idx){if(out.length>=left)break;if(ENG.isUnseen(DATA[i].w))out.push(i)}return out}
 function trialDone(){return !paid()&&TRACKS.basic.idx.slice(0,FREE_WORDS).every(i=>!ENG.isUnseen(DATA[i].w))}
 const nm=()=>state.settings.name||"Your student";
+const nmIn=()=>state.settings.name||"your student";   // the same name inside a sentence
 // learned = review or mastered (rule 4: only answers count); started = answered at least once
 function counts(list=TRACKS.basic.idx){const ws=list.map(i=>DATA[i].w);const c=ENG?ENG.counts(ws):{new:ws.length,learning:0,review:0,mastered:0,started:0,needsCheck:0};
   const unseen=ENG?ws.filter(w=>ENG.isUnseen(w)).length:ws.length;
@@ -1775,7 +1776,7 @@ async function sendParentCheer(kind,sender){try{localStorage.setItem(PSENDER_KEY
   mt("track","parent_cheer",{kind});await loadParentCheers();render()}
 function parentCheersHTML(){if(PCHEERS==null){loadParentCheers().then(()=>{if(tab==="parent")render()});}
   const sent=new Set((PCHEERS||[]).map(c=>c.kind));
-  return `<p class="sect">Send ${esc(nm())} a cheer</p><div class="pcheers">${PCHEERS_K.map(x=>`<button class="pch${sent.has(x.k)?" sent":""}" data-pcheer="${x.k}" ${sent.has(x.k)?"disabled":""}><img src="${PC.sticker(x.s)}" alt=""><span>${x.l}</span>${sent.has(x.k)?`<em aria-label="Sent">✓</em>`:""}</button>`).join("")}</div>
+  return `<p class="sect">Send ${esc(nmIn())} a cheer</p><div class="pcheers">${PCHEERS_K.map(x=>`<button class="pch${sent.has(x.k)?" sent":""}" data-pcheer="${x.k}" ${sent.has(x.k)?"disabled":""}><img src="${PC.sticker(x.s)}" alt=""><span>${x.l}</span>${sent.has(x.k)?`<em aria-label="Sent">✓</em>`:""}</button>`).join("")}</div>
     `}
 function parentSenderSheet(){document.querySelectorAll(".cpick.ps").forEach(x=>x.remove());if(!PSENDER_ASK)return;
   const el=document.createElement("div");el.className="cpick ps";el.innerHTML=`<div class="cpbg" data-cp-close></div><section class="cpsheet" role="dialog" aria-modal="true" aria-labelledby="psT"><i class="cpgrab" aria-hidden="true"></i>
@@ -2157,7 +2158,7 @@ function accountHTML(){
   return `<section class="acct"><h2 style="margin-top:0">Plan</h2><div class="pstatus on">${status}</div>
     ${actions?`<div class="actions" style="flex-wrap:wrap"><label class="gcheck"><input type="checkbox" id="guardianOk"><span>I'm the parent or guardian, and I'm the one paying.</span></label>${actions}<p class="small" id="buyMsg" style="margin:0;flex-basis:100%;color:var(--bad)" aria-live="polite"></p></div>`:""}
     ${giftFormHTML()}
-    ${INV.friends?`<p class="small muted" style="margin:10px 0 0">${INV.friends} friend${INV.friends===1?"":"s"} joined with ${esc(nm())}'s invite link.</p>`:""}
+    ${INV.friends?`<p class="small muted" style="margin:10px 0 0">${INV.friends} friend${INV.friends===1?"":"s"} joined with ${esc(nmIn())}'s invite link.</p>`:""}
     ${window.ASNative&&ASNative.on?`<p class="small" style="margin:10px 0 0"><button class="linkbtn" data-restore>Restore purchases</button></p>`:""}
     ${PROMO&&!DEMO&&!(window.ASNative&&ASNative.on)?`<p class="small" style="margin:10px 0 0">Promo code <b>${esc(PROMO)}</b> will be applied at checkout. <button class="linkbtn" data-promo-clear>Remove</button></p>`:""}
     ${window.ASNative&&ASNative.on?`<p class="small muted" style="margin:12px 0 0"><b>Refunds:</b> purchases made in this app are refunded by ${ASNative.platform==="ios"?"Apple (reportaproblem.apple.com)":"Google Play (Order history)"}.</p>`:`<p class="small muted" style="margin:12px 0 0"><b>Refunds:</b> within 7 days of purchase if units beyond the free trial (Unit 4 and up) haven't been used. Email <a href="mailto:asat@weenu.com?subject=A's%20SAT%20Words%20refund">asat@weenu.com</a> from your account email. <a href="/legal/refund.html" target="_blank" rel="noopener">Refund policy</a></p>`}
@@ -2209,7 +2210,7 @@ function renderParent(){
         <div><b>${p9?(p9.over?"Done":"Day "+p9.day):"–"}</b><span>of 90-day plan</span></div><div><b>${c.unseen?fmtDay(fin.day).replace(/, \d{4}$/,""):"Done"}</b><span>expected finish</span></div></div>`)}
       ${missed.length?`<p class="sect" style="margin-top:20px">Tricky this week</p><p class="tricky">${missed.map(i=>esc(DATA[i].w)).join(" · ")}</p>`:""}
       ${parentCheersHTML()}
-      <p class="pfoot">Only you and ${esc(nm())} see this page. Other students are never shown.<br>Reports and family settings are below.</p>
+      <p class="pfoot">Only you and ${esc(nmIn())} see this page. Other students are never shown.<br>Reports and family settings are below.</p>
     </section>
     <p class="coach">${coach}</p>
     <div class="pstatus ${today?"on":""}"><b>${today?"Studied today":"Not studied yet today"}</b>
@@ -2333,7 +2334,8 @@ const WIDE=window.matchMedia("(min-width:900px)");
 function wideToday(){if(!WIDE.matches)return;const kids=[...app.children];if(kids.length<3)return;
   const a=document.createElement("div"),b=document.createElement("div"),c=document.createElement("div");c.className="tcols";a.className="tmain";b.className="tside";
   const side=e=>e.matches(".race,.unlockbar,.whatsnew,.levelup,.giftbad,.friendstrip,.testready,.paywall");
-  kids.slice(1).forEach(e=>(side(e)?b:a).appendChild(e));if(!b.children.length)return;c.append(a,b);app.appendChild(c);app.classList.add("wide")}
+  if(!kids.slice(1).some(side))return;   // nothing for the side column: keep the single column (moving first lost the page)
+  kids.slice(1).forEach(e=>(side(e)?b:a).appendChild(e));c.append(a,b);app.appendChild(c);app.classList.add("wide")}
 WIDE.addEventListener("change",()=>{if(READY&&!S)render()});
 window.ASNativeBack=()=>{if(S){if(confirm("Stop this session?")){endSession();S=null;render()}return true}if(tab!=="today"){goTab("today");return true}return false};
 function goTab(t){if(t!=="parent")PINASK=false;if(t!==tab){mt("tabChange",t);try{history.pushState({tab:t},"")}catch(e){}}tab=t;render();window.scrollTo(0,0)}

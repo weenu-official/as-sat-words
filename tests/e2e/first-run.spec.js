@@ -703,3 +703,13 @@ test("news: a returning student sees the A's Saturday notice once; a new student
   await page.reload(); await expect(page.locator("#go")).toBeVisible();
   await expect(page.locator(".qc.news")).toHaveCount(0);           // once only
 });
+
+test("tablet: a paid student's Today keeps the plan card at 900px and wider", async ({ page }) => {
+  await page.setViewportSize({ width: 1032, height: 1376 });
+  await signIn(page, "tablet.paid@example.com");
+  await page.evaluate(() => { const db = __fake.load(), d = 864e5;
+    db.entitlements = [{ user_id: USER.id, program_start: new Date(Date.now() - 3 * d).toISOString(), expires_at: new Date(Date.now() + 360 * d).toISOString() }]; __fake.save(db); });
+  await page.reload();
+  await expect(page.locator("#go")).toBeVisible();                 // before the fix, the whole page below the day heading was lost
+  await expect(page.getByText("Today's plan", { exact: false }).first()).toBeVisible();
+});
