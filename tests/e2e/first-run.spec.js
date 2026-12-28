@@ -21,6 +21,10 @@ async function openPin(page, pin) {
 async function openParent(page) {
   await page.click('.tabbar button[data-tab="progress"]'); await page.click('.setrows [data-tab-go="parent"]');
 }
+// Settings, all units and stats are one tap inside their tabs (design v11)
+async function openSettings(page) { await page.click('.tabbar button[data-tab="progress"]'); await page.click('.setrows [data-tab-go="settings"]'); }
+async function openUnits(page) { await page.click('.tabbar button[data-tab="words"]'); await page.click('[data-tab-go="units"]'); }
+async function openStats(page) { await page.click('.tabbar button[data-tab="progress"]'); await page.click('.setrows [data-tab-go="stats"]'); }
 // answer the current card the right way, through the real buttons
 async function step(page) {
   const st = await page.evaluate(() => {
@@ -122,8 +126,8 @@ test("every main screen fits a 375px phone without sideways scrolling, and the f
   await page.click("#quit");
   for (const t of ["words", "friends", "progress"]) { await page.click(`.tabbar button[data-tab="${t}"]`); expect(await over()).toBeLessThanOrEqual(0); }
   await openParent(page); expect(await over()).toBeLessThanOrEqual(0);
-  await page.click('.gearbtn'); expect(await over()).toBeLessThanOrEqual(0);
-  await page.click('.tabbar button[data-tab="words"]');
+  await openSettings(page); expect(await over()).toBeLessThanOrEqual(0);
+  await page.click('.tabbar button[data-tab="words"]'); await page.click("#wbGo");
   await expect(page.getByRole("heading", { name: "All words" })).toBeVisible();
   expect(await over()).toBeLessThanOrEqual(0);
 });
@@ -179,7 +183,7 @@ test("reminders: one time saved to the account, calendar subscription links, not
     Notification.requestPermission = async () => { window.__asked++; perm = "denied"; return perm; }; });
   await signIn(page, "remind@example.com");
   await page.evaluate(() => { PROFILE.cal_token = "3f2a1b4c-1111-4222-8333-944455556666"; });
-  await page.click('.gearbtn');
+  await openSettings(page);
   await expect(page.getByRole("heading", { name: "Reminders" })).toBeVisible();
   await page.fill("#remTime", "07:30"); await page.locator("#remTime").dispatchEvent("change");
   await expect.poll(async () => ((await rowsOf(page, "profiles")).find(p => p.user_id === "user-remindexamplecom") || {}).remind_time).toBe("07:30");
@@ -199,7 +203,7 @@ test.describe("iPhone Safari tab", () => {
   test.use({ userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile/15E148 Safari/604.1" });
   test("shows the Add to Home Screen steps instead of a notification button", async ({ page }) => {
     await signIn(page, "iphone@example.com");
-    await page.click('.gearbtn');
+    await openSettings(page);
     await expect(page.getByText("On iPhone and iPad, add the app to your Home Screen first")).toBeVisible();
     await expect(page.locator("[data-push-on]")).toHaveCount(0);
     await expect(page.getByText("Tap Add to Home Screen")).toBeVisible();
@@ -209,13 +213,13 @@ test.describe("iPhone Safari tab", () => {
 test("650-word program: the trial shows 65 units with Challenge locked; a paid account gets 1 year and the 90-day plan, no promise", async ({ page }) => {
   await signIn(page, "program650@example.com");
   const over = () => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
-  await page.click('.tabbar button[data-tab="words"]');
+  await openUnits(page);
   await expect(page.locator(".ulab").first()).toHaveText(/Essential\s*Units 1–35/);
   await expect(page.locator(".ulab").nth(1)).toHaveText(/Challenge\s*Units 36–65/);
   await expect(page.locator(".units .unit")).toHaveCount(110);                // 65 program units + 45 Advanced, shown locked
   await expect(page.locator('[aria-label="Unit 36, locked"]')).toBeVisible();
   await expect(page.locator('[aria-label="Unit 66, Advanced 450, locked"]')).toBeVisible();
-  await page.click('.tabbar button[data-tab="progress"]');                    // progress is on Me, units on Words
+  await openStats(page);                                                       // details are in Me › Stats, units on Words
   await expect(page.getByText("650 words learned", { exact: false }).first()).toBeVisible();
   expect(await over()).toBeLessThanOrEqual(0);
   // every Challenge word has a Words in Context passage, with its answer first (the app shuffles the choices)
@@ -229,7 +233,7 @@ test("650-word program: the trial shows 65 units with Challenge locked; a paid a
   await page.reload();
   await expect(page.locator("#go")).toBeVisible();
   await expect(page.getByText(/90-day plan · Day 10 · /)).toBeVisible();
-  await page.click('.tabbar button[data-tab="progress"]');
+  await openStats(page);
   await expect(page.locator(".proad .pday")).toHaveText(/Day\s*10\s*\/\s*90/);
   await expect(page.locator(".proad .road img.a")).toBeVisible();          // mascot A walks the 90-day road
   await expect(page.locator(".proad .pmsg")).toHaveText("Next stop: Day 30.");
@@ -262,7 +266,7 @@ test("Advanced 450: trial sees program + bundle; a program owner sees Advanced l
   // program owner: Advanced units are locked; tapping one explains the add-on
   await seed({ start: -20, end: 345, adv: null });
   await page.reload(); await expect(page.locator("#go")).toBeVisible();
-  await page.click('.tabbar button[data-tab="words"]');
+  await openUnits(page);
   await page.click('[aria-label="Unit 70, Advanced 450, locked"]');
   await expect(page.locator(".sheet")).toContainText("Add Advanced 450");
   await expect(page.locator(".sheet")).toContainText("one more year of access to all 1,100 words");
@@ -278,11 +282,11 @@ test("Advanced 450: trial sees program + bundle; a program owner sees Advanced l
   await expect(page.locator(".levelup.adv")).toHaveCount(0);
   await page.click('.tabbar button[data-tab="progress"]');                    // the Me progress card counts all active words
   await expect(page.getByText("of 1,100 words")).toBeVisible();
-  await page.click('.tabbar button[data-tab="words"]');
+  await openUnits(page);
   await expect(page.locator(".ulab.adv")).toHaveText(/Advanced\s*Units 66–110/);
   await expect(page.locator(".unit.advl")).toHaveCount(0);
   await expect(page.locator(".units .unit")).toHaveCount(110);
-  await page.click('.tabbar button[data-tab="progress"]');
+  await openStats(page);
   await expect(page.locator(".proad .ptop b")).toHaveText("90-day plan");            // the 650 come first
   // the first Advanced word studied starts the 60-day Advanced road
   await page.evaluate(() => { ENG.see(DATA[ADV_IDX[0]].w); render(); });
@@ -302,7 +306,7 @@ test("Advanced 450: trial sees program + bundle; a program owner sees Advanced l
 test("renewal: a goal date sets new words a day and minutes with reviews; the Today line follows it", async ({ page }) => {
   await signIn(page, "goal@example.com");
   const over = () => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
-  await page.click('.gearbtn');
+  await openSettings(page);
   await expect(page.locator(".goalcard .gdate")).toHaveText("When do you want to finish?");
   await page.click('.gchip:has-text("90 days")');
   await expect(page.locator(".goalcard .gdate")).toContainText("Finish by");
@@ -324,7 +328,7 @@ test("renewal: a goal date sets new words a day and minutes with reviews; the To
   await page.click('.tabbar button[data-tab="today"]');
   await expect(page.getByText(/^Goal .* · D-\d+ · \d+ new words a day/)).toBeVisible();
   // choosing minutes removes the goal
-  await page.click('.gearbtn');
+  await openSettings(page);
   await page.click(".manual summary");
   await page.click('[data-min="20"]');
   await expect(page.locator(".goalcard .gdate")).toHaveText("When do you want to finish?");
@@ -338,7 +342,7 @@ test("renewal: a student invites a friend; the friend signs up as a 14+ student 
   await page.click("#inviteGo");
   await expect(page.locator("#inviteOut")).toContainText("/app/?ref=");
   const link = (await page.locator("#inviteOut").textContent()).match(/https?:\S+/)[0];
-  await page.click('.gearbtn'); await page.click("#signOut");
+  await openSettings(page); await page.click("#signOut");
 
   // the friend opens the link: invited header, must choose student and confirm 14+
   await page.goto(link.replace(/^https?:\/\/[^/]+/, ""));
@@ -356,11 +360,11 @@ test("renewal: a student invites a friend; the friend signs up as a 14+ student 
   const prof = await page.evaluate(() => __fake.load().profiles.find(p => p.user_id === USER.id));
   expect(prof.signup_role).toBe("student"); expect(prof.age_confirmed_at).toBeTruthy();
   await page.click("#friendGo");
-  await page.click('.tabbar button[data-tab="progress"]');
+  await openStats(page);
   await expect(page.locator(".badge.on", { hasText: "Study buddy" })).toBeVisible();
 
   // the inviter sees the celebration and the badge
-  await page.click('.gearbtn'); await page.click("#signOut");
+  await openSettings(page); await page.click("#signOut");
   await page.evaluate(() => localStorage.setItem("as-sat-survey:user-inviterexamplecom", "1"));   // the survey has its own test
   await page.click('[data-role="parent"]'); await page.fill("#em", "inviter@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
   await expect(page.locator(".levelup")).toContainText("A friend joined with your link!");
@@ -398,7 +402,7 @@ test("free access code: a gift link opens the program after sign-in, no payment;
   expect(Math.round((Date.parse(ent.expires_at) - Date.now()) / 864e5)).toBe(365);
   await page.click("[data-gift-ok]");
   await expect(page.locator(".levelup")).toHaveCount(0);
-  await page.click('.gearbtn');
+  await openSettings(page);
   await expect(page.locator(".giftform")).toHaveCount(0);           // paid: nothing to enter
   await page.click("#signOut");
 
@@ -406,7 +410,7 @@ test("free access code: a gift link opens the program after sign-in, no payment;
   await page.evaluate(() => localStorage.setItem("as-sat-survey:user-typedexamplecom", "1"));
   await page.click('[data-role="parent"]'); await page.fill("#em", "typed@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
   await expect(page.locator("#go")).toBeVisible();
-  await page.click('.gearbtn');
+  await openSettings(page);
   await page.click(".giftform summary");
   await page.fill(".giftIn", "ONE-SEAT"); await page.click("[data-gift-go]");
   await expect(page.locator(".giftMsg")).toHaveText("This code has already been used up.");
@@ -416,12 +420,11 @@ test("free access code: a gift link opens the program after sign-in, no payment;
   expect(await page.evaluate(() => __fake.load().promo_codes.find(c => c.code === "TYPED-CODE").used)).toBe(1);
 });
 
-test("easy to find: Today shows unlock, free code and friends; tabs are Today, Words, Team, Me; Parent is inside Me; buying needs no PIN", async ({ page }) => {
+test("easy to find: Today shows unlock and free code; tabs are Today, Words, Team, Me; Parent is inside Me; buying needs no PIN", async ({ page }) => {
   await page.goto("/app/");
   await page.evaluate(() => { const db = __fake.load(); db.promo_codes = [{ code: "TODAY-CODE", kind: "program", days: 365, max_uses: 1, used: 0 }]; __fake.save(db); });
   await signIn(page, "easy@example.com");
   await expect(page.locator(".unlockbar")).toContainText("Free trial");
-  await expect(page.locator(".friendstrip [data-tab-go=\"friends\"]")).toBeVisible();
   await expect(page.locator(".tabbar button")).toHaveText(["Today", "Words", "Team", "Me"]);
   // unlock -> parent tab: sample report and purchase right away, no PIN
   await page.click('.unlockbar [data-tab-go="parent"]');
@@ -459,8 +462,10 @@ test("study group: create, a friend joins by link, both see the ranking with tod
   for (let k = 0; k < 40 && answered < 3; k++) { const r = await step(page); if (r === "answered") answered++; if (r === "none" || r === "end") break; }
   await page.evaluate(() => { S.ms = 120000; });
   await page.click("#quit");
-  await expect(page.locator(".friendstrip")).toContainText("SAT Squad · you're #1");
-  await page.click(".gearbtn"); await page.click("#signOut");
+  await page.click('.tabbar button[data-tab="friends"]');
+  await expect(page.locator(".group .qtab")).toContainText("SAT Squad");
+  await expect(page.locator(".board li.me .rk")).toHaveText("1");
+  await openSettings(page); await page.click("#signOut");
 
   // Leo opens the group link, signs up as a 14+ student, lands on the join card
   await page.goto(link.replace(/^https?:\/\/[^/]+/, ""));
@@ -488,7 +493,7 @@ test("study group: create, a friend joins by link, both see the ranking with tod
   await expect(page.locator(".cheerlist [data-g-cheer]")).toContainText("Cheered 1");
   expect((await rowsOf(page, "group_cheers")).map(c => c.kind)).toEqual(["streak"]);
   // the badge for joining with a friend's link came along
-  await page.click('.tabbar button[data-tab="progress"]');
+  await openStats(page);
   await expect(page.locator(".badge.on", { hasText: "Study buddy" })).toBeVisible();
   // leave the group: the board is gone
   await page.click('.tabbar button[data-tab="friends"]');
@@ -498,13 +503,14 @@ test("study group: create, a friend joins by link, both see the ranking with tod
   await expect(page.locator(".gintro")).toBeVisible();
 });
 
-test("race and league: this week vs last week on Today, join the weekly league, ranking, move up after a top-3 week", async ({ page }) => {
+test("race and league: this week vs last week in Me › Stats, join the weekly league, ranking, move up after a top-3 week", async ({ page }) => {
   await signIn(page, "racer@example.com");
   // a little study so the race card has a week to show
   await page.click("#go");
   let answered = 0;
   for (let k = 0; k < 40 && answered < 3; k++) { const r = await step(page); if (r === "answered") answered++; if (r === "none" || r === "end") break; }
   await page.click("#quit");
+  await openStats(page);
   await expect(page.locator(".race")).toContainText("This week's race");
   await expect(page.locator(".race")).toContainText("Your first week here");
   await expect(page.locator(".race .pace")).toContainText("after two study days");
@@ -523,7 +529,7 @@ test("race and league: this week vs last week on Today, join the weekly league, 
   await expect(page.locator(".board li")).toHaveCount(2);                       // Leo is in Silver too
   await expect(page.locator(".board li").first()).toContainText("Leo");
   await expect(page.locator(".board li.me")).toContainText("Racer");
-  await page.click('.tabbar button[data-tab="today"]');
+  await openStats(page);
   await expect(page.locator(".race .raceleague")).toContainText("#2 of 2");
   // leave: nobody sees Racer any more
   await page.click(".race [data-l-open]");
@@ -571,7 +577,7 @@ test("iPhone app: store prices, no web checkout or code box, in-app purchase ope
   expect(await page.evaluate(() => __nat.purchased)).toEqual(["asat_program_1y"]);
   expect(await page.evaluate(() => typeof Paddle)).toBe("undefined");      // the web checkout never loaded
   // daily notification on the device
-  await page.click(".gearbtn");
+  await openSettings(page);
   await page.click("[data-natrem='1']");
   await expect(page.locator("[data-natrem='0']")).toBeVisible();
   const sch = await page.evaluate(() => __nat.scheduled[0].notifications[0].schedule.on);
@@ -582,7 +588,7 @@ test("delete my account: typed DELETE and a confirm, then the account's data is 
   await signIn(page, "bye@example.com");
   await page.click("#go"); for (let k = 0; k < 6; k++) { const r = await step(page); if (r === "none" || r === "end") break; } await page.click("#quit");
   await page.evaluate(() => { const db = __fake.load(); (db.payments || (db.payments = [])).push({ transaction_id: "t1", user_id: USER.id, kind: "program" }); __fake.save(db); });
-  await page.click(".gearbtn");
+  await openSettings(page);
   await page.click("details.danger summary");
   await expect(page.locator("#delGo")).toBeDisabled();
   await page.fill("#delType", "delete");
