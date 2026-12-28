@@ -115,3 +115,13 @@ test("B6 design v11: one light mode, Jost + Geist, the paper-cut character comes
   const pinkish = (h) => { const [r, g, b] = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)); return r > 180 && b > g + 10 && r > b + 20; };
   for (const c of kit.match(/#[0-9A-Fa-f]{6}\b/g) || []) assert.ok(!pinkish(c), "no pink in the kit: " + c);
 });
+
+test("B7 word card v11: recall first, then meaning, two key synonyms, roots, one example; Not yet keeps the same record", () => {
+  const a = read("public/app/index.html");
+  assert.match(a, /id="shutter"/); assert.match(a, /id="reveal">Show meaning</);
+  assert.match(a, /id="notyet">Not yet<\/button><button class="btn" id="got">Got it</);
+  assert.match(a, /sy\.slice\(0,3\)\.map\(\(w,k\)=>`<span class="pill\$\{k<2\?" k":""\}/, "only the first two synonyms are highlighted");
+  assert.match(a, /function hookHTML\(o,front\)\{const ro=o\.ro/, "the memory hook comes from the word's roots");
+  // Not yet only moves the quick check sooner: the word's saved record is written exactly as for Got it
+  assert.match(a, /ENG\.see\(w\);S\.newCount=\(S\.newCount\|\|0\)\+1;insertLater\(\{i:item\.i,t:"quiz"\},soon\?1:3\)/);
+});

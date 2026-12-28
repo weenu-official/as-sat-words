@@ -479,6 +479,30 @@ body.nosample .morebtn{display:none}
 .psum .two b{display:block;font-size:22px;font-weight:700}.psum .two span{font-size:12px;color:var(--muted)}
 .psum .two>div+div{border-left:1px solid var(--rule);padding-left:14px}
 .coach{margin-top:12px;border-top:1px solid var(--rule);padding-top:12px;font-size:14px;color:var(--muted)}
+/* word card pieces */
+.meter{display:inline-flex;gap:4px;align-items:center;font:600 12px var(--sans);color:var(--muted);text-transform:none;letter-spacing:0}
+.meter i{width:16px;height:6px;border-radius:3px;background:#DDD5C7}.meter i.on{background:var(--ink)}.meter em{font-style:normal;margin-left:5px}.meter em.pre{margin:0 8px 0 0}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 2px}.pill{font:700 16px/1.2 var(--sans);padding:6px 10px;border-radius:7px;background:var(--bg);color:var(--sub)}.pill.k{background:var(--mark);color:var(--ink)}
+.hook{margin:14px 0 0;font-size:16px;line-height:1.5;color:var(--sub)}.hook b{color:var(--ink);font-weight:700}
+.cardhint{font-size:14px;color:var(--muted);margin:12px 0 0;line-height:1.45}.cardhint b{color:var(--ink)}
+.exc{margin-top:16px;background:#FBF8F1;border-radius:12px;padding:14px 16px;font-weight:400}.exc .ex{border:0;padding:0;margin:0;color:var(--ink)}
+.shutter{--dx:0px;display:flex;align-items:center;justify-content:center;text-align:center;width:100%;margin:18px 0 0;min-height:190px;border:0;border-radius:14px;cursor:pointer;touch-action:pan-y;position:relative;overflow:hidden;color:var(--sub);font:500 18px var(--sans);
+  background:repeating-linear-gradient(135deg,#F2EDE3 0 14px,#EAE4D8 14px 28px);transform:translateX(var(--dx));transition:transform .15s}
+.shutter b{display:block;font-weight:600;color:var(--ink)}.shutter small{display:block;font-size:14px;color:var(--muted);margin-top:6px}
+.shutter .grip{position:absolute;left:12px;top:50%;width:6px;height:36px;margin-top:-18px;border-radius:3px;background:#D5CCBC}
+.cardback{animation:fade .3s ease-out both}
+.actions.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fbword{margin-top:18px}.fbword .meter{margin:2px 0 4px}
+.card.learn .head{margin-top:2px}
+/* done screen */
+body.sess.ending{background-image:repeating-linear-gradient(180deg,transparent 0,transparent 27px,var(--line) 27px,var(--line) 28px)}
+body.sess.ending main.wrap{background-image:linear-gradient(90deg,transparent 7px,var(--margin) 7px,var(--margin) 8px,transparent 8px)}
+.tape{display:inline-block;background:var(--ink);color:#FBF5EA;font:600 11px/1 var(--word);text-transform:uppercase;letter-spacing:.16em;padding:7px 10px 6px;transform:rotate(-2deg);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.endtop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-top:18px}
+.endtop .plus{font:700 64px/1 var(--word);letter-spacing:-.03em;margin:14px 0 2px}.endtop .endsub{font:600 20px var(--sans);margin:0}
+.endmas{width:96px;height:auto;flex:none}
+.endh{font-size:22px;margin:20px 0 2px}
+.wordsdone .chips{display:flex;flex-wrap:wrap;gap:8px}.wordsdone .wchip{background:var(--bg);border:1.5px solid transparent;border-radius:8px;padding:6px 10px;font-size:15px}.wordsdone .wchip.miss{background:#fff;border-color:var(--ink)}
 /* ===== design v11 (2026-12-29): notebook paper, white cards with a yellow index tab, Jost words ===== */
 body{background-color:var(--bg);background-image:repeating-linear-gradient(180deg,transparent 0,transparent 27px,var(--line) 27px,var(--line) 28px);background-attachment:local}
 main.wrap{background-image:linear-gradient(90deg,transparent 7px,var(--margin) 7px,var(--margin) 8px,transparent 8px);background-repeat:repeat-y}
@@ -889,6 +913,21 @@ function exLine(i,x){const o=DATA[i];let h=esc(x.e);if(x.c)h=h.replace(bnd(x.c),
 function exBlock(i){const all=xs(i),list=all.slice(0,SHOWN[i]||0);return `<div class="more" data-more="${i}">${list.map(x=>exLine(i,x)).join("")}${(SHOWN[i]||0)<all.length?`<button class="morebtn" data-morebtn="${i}">+ ${list.length?"Another example":"More examples"} <span class="small muted">(${all.length-list.length} left)</span></button>`:""}</div>`}
 function moreExamples(i,box){SHOWN[i]=(SHOWN[i]||0)+1;const t=document.createElement("div");t.innerHTML=exBlock(i);box.replaceWith(t.firstElementChild)}
 
+/* ---------- word card pieces (design v11) ---------- */
+const PN={v:"Verb",n:"Noun",adj:"Adjective",adv:"Adverb",prep:"Preposition",conj:"Conjunction"};
+const METER={new:0,learning:1,review:3,mastered:4};
+function meterHTML(i,pre){const st=status(i),n=METER[st]||0;
+  return `<span class="meter" aria-label="Memory: ${st}">${pre?`<em class="pre">${esc(pre)}</em>`:""}${[0,1,2,3].map(k=>`<i class="${k<n?"on":""}"></i>`).join("")}<em>${st}</em></span>`}
+function pillsHTML(s){const sy=(s&&s.sy)||[];if(!sy.length)return "";
+  return `<div class="pills" aria-label="Synonyms">${sy.slice(0,3).map((w,k)=>`<span class="pill${k<2?" k":""}">${esc(w)}</span>`).join("")}</div>`}
+const rootName=p=>String(p).split(" (")[0].trim();
+function hookHTML(o,front){const ro=o.ro||[];if(!ro.length)return "";
+  return front?`<p class="cardhint">Hint: ${ro.map(r=>`<b>${esc(rootName(r.part))}</b>`).join(" + ")}</p>`
+    :`<p class="hook">${ro.map(r=>`<b>${esc(rootName(r.part))}</b> ${esc(r.meaning)}`).join(" + ")}</p>`}
+function excHTML(o,i,sk){const x=o.x.filter(x=>x.src==="own"&&(sk==null||x.s==null||x.s===sk))[0]||o.x[0];return x?`<div class="exc">${exLine(i,x)}</div>`:""}
+function defsHTML(o){return o.s.map((s,k)=>`<div class="def">${o.s.length>1?(k+1)+". ":""}<span class="pos" style="margin:0 6px 0 0">${s.p}.</span>${esc(s.d)}</div>`).join("")}
+function backHTML(o,i,sk){const s=o.s[sk||0]||o.s[0];return defsHTML(o)+pillsHTML(s)+hookHTML(o)+excHTML(o,i,sk)}
+
 /* ---------- word rendering ---------- */
 function senseHTML(o,i,compact){
   const defs=o.s.map((s,k)=>`<div class="def">${o.s.length>1?(k+1)+". ":""}<span class="pos" style="margin:0 6px 0 0">${s.p}.</span>${esc(s.d)}</div>`).join("");
@@ -955,12 +994,12 @@ function grade(item,ok){
   if(!ok&&(item.tries||0)<2)insertLater({i,t:"quiz",retry:true,tries:(item.tries||0)+1},4);
 }
 // Learn it / Enter / Next only record that the card was seen; "I know this" asks one check question right away
-function learnDone(known){
+function learnDone(known,soon){
   const item=S.q[S.pos],w=DATA[item.i].w;
   if(known){ENG.claimKnown(w);insertLater({i:item.i,t:"quiz",check:true},0);next();return}
-  ENG.see(w);S.newCount=(S.newCount||0)+1;insertLater({i:item.i,t:"quiz"},3);next();
+  ENG.see(w);S.newCount=(S.newCount||0)+1;insertLater({i:item.i,t:"quiz"},soon?1:3);next();
 }
-function next(){S.pos++;S.answered=false;if(S.pos>=S.q.length)pushEvents();render()}
+function next(){S.pos++;S.answered=false;S.revealed=false;if(S.pos>=S.q.length)pushEvents();render()}
 function endSession(){if(S&&!S.ended)mt("track","session_end",{mode:S.mode==="boss"?"unit_test":"daily",done:false,ms:Date.now()-(S.t0||Date.now()),at_item:S.pos,items:S.q.length,first:S.first,firstOk:S.firstOk});
   S=null;pushEvents();mt("flush");render();publishStats().then(()=>{BOARD={};return Promise.all([GROUPS[0]?loadBoard(GROUPS[0].id):null,LEAGUE&&LEAGUE.joined?loadLeague():null])}).then(()=>{if(tab==="today"&&!S)render()})}
 function finishBoss(){
@@ -971,6 +1010,7 @@ function finishBoss(){
   S.bossResult={n,tot,stars};
 }
 function renderSessionEnd(){
+  document.body.classList.add("ending");
   if(!S.ended){S.ended=true;S.ms=Date.now()-(S.t0||Date.now());if(S.mode==="boss")finishBoss();
     mt("track","session_end",{mode:S.mode==="boss"?"unit_test":"daily",done:true,ms:S.ms,items:S.q.length,first:S.first,firstOk:S.firstOk});mt("flush");ENG.endSession(undefined,{first:S.first,firstOk:S.firstOk,mode:S.mode});S.fresh=earned().filter(x=>!S.before.badges.includes(x))}
   const gained=S.newCount||0;
@@ -983,11 +1023,14 @@ function renderSessionEnd(){
     <p class="stars big" aria-label="${b.stars} of 3 stars">${"★".repeat(b.stars)}<span>${"★".repeat(3-b.stars)}</span></p>
     <p class="muted" style="margin:0">${b.n} of ${b.tot} correct. ${b.stars?(b.stars===3?"Perfect score. Every word, nailed.":"Get "+b.tot+"/"+b.tot+" for three stars. Retake it anytime."):"Get "+(b.tot-2)+" or more right to clear the unit. "+(S.testOut?"Words you got right are marked as known; the rest will come up as new words.":"Words you missed are back in your reviews.")}</p></div>`}
   else{const t=dayNum(),todayMs=studyMs(dayKey(t),dayKey(t)),remain=dueList().length+newList().length,dayDone=remain===0||todayMs>=MIN_GOAL_MS,st=streak();
-    head=`<div class="endhero">${MASCOT(dayDone?((S.fresh||[]).length?"party":st>=3?"fire":"cheer"):"running","")}<h1>${dayDone?"Today's goal is done":"Session complete"}</h1>
-      <p class="muted" style="margin:0">${st?st+"-day streak. ":""}${dayDone?"See you tomorrow.":"Come back later to finish today's goal."}</p></div>
-      <div class="figs three"><div class="fig"><b>${Math.max(1,Math.round((S.ms||0)/60000))}</b><span>min studied</span></div><div class="fig"><b>${S.firstOk}/${S.first}</b><span>right first try</span></div><div class="fig"><b>${gained}</b><span>new words</span></div></div>`}
+    const words=[...new Set(S.q.map(x=>x.i))],miss=new Set(S.missed||[]),min=Math.max(1,Math.round((S.ms||0)/60000));
+    head=`<div class="endtop"><div><span class="tape">${dayDone?"Done":"Saved"}${st?" · "+st+"-day streak":""}</span>
+      <p class="plus">${gained?"+"+gained:S.firstOk+"/"+S.first}</p><p class="endsub">${gained?(gained===1?"new word":"new words")+" today":"right first try"}</p>
+      <p class="muted small" style="margin:2px 0 0">${S.firstOk} of ${S.first} right first try · ${min} min</p></div>${MASCOT(dayDone?"cheer":"running","endmas")}</div>
+      <h1 class="endh">${dayDone?"Today's goal is done":"Session complete"}</h1><p class="muted" style="margin:0">${dayDone?"See you tomorrow.":"Come back later to finish today's goal."}</p>
+      <div class="card wordsdone"><div class="kind"><span>Today's words</span></div><div class="chips">${words.map(i=>`<span class="wchip${miss.has(i)?" miss":""}">${esc(DATA[i].w)}</span>`).join("")}</div>${miss.size?`<p class="cardhint">Outlined = missed today. It comes back in your reviews.</p>`:""}</div>`}
   app.innerHTML=head+
-    (missed.length?`<h2 style="margin-bottom:6px">To review</h2><div class="chips missed">${missed.map(i=>`<span class="wchip">${esc(DATA[i].w)}</span>`).join("")}</div>`:"")+
+    (S.mode==="boss"&&missed.length?`<h2 style="margin-bottom:6px">To review</h2><div class="chips missed">${missed.map(i=>`<span class="wchip">${esc(DATA[i].w)}</span>`).join("")}</div>`:"")+
     (fresh.length?`<h2>New badge${fresh.length>1?"s":""}</h2><div class="badges">${BADGES.filter(b=>fresh.includes(b.id)).map(b=>`<div class="badge on new"><i aria-hidden="true">${b.g}</i><b>${b.n}</b>${b.d}</div>`).join("")}</div>`:"")+
     `<button class="btn wide" id="home" style="margin-top:24px">${S.mode==="boss"?"Back to today":"Done for today"}</button>`+
     (S.mode!=="boss"&&more?`<button class="btn ghost wide" id="more2" style="margin-top:10px">Keep going (5 more words)</button>`:"")+
@@ -996,6 +1039,7 @@ function renderSessionEnd(){
   const m2=document.getElementById("more2");if(m2)m2.onclick=()=>{endSession();startSession(5)};
 }
 function renderSession(){
+  document.body.classList.remove("ending");
   if(S.pos>=S.q.length){renderSessionEnd();return}
   if(FRESH)mt("milestone","first_card",{type:S.q[S.pos].t},true);
   const item=S.q[S.pos],o=DATA[item.i];
@@ -1003,19 +1047,33 @@ function renderSession(){
   const label=S.mode==="boss"?`Unit ${S.unit+1} ${S.testOut?"test out":"test"}`:"";
   const top=`<div class="sbar"><button class="iconbtn" id="quit" aria-label="End session">${XI}</button><div class="progress" role="progressbar" aria-label="Session progress" aria-valuemin="0" aria-valuemax="${S.q.length}" aria-valuenow="${S.pos}"><i style="width:${pct}%"></i></div><span class="small muted sc">${label?label+" · ":""}${S.pos+1} / ${S.q.length}</span></div>`;
   if(item.t==="learn"){
-    app.innerHTML=top+`<div class="card"><div class="kind"><span>New word</span><span>Unit ${Math.floor(TRACKS.basic.idx.indexOf(item.i)/UNIT)+1}</span></div>
-      <div class="row" style="align-items:flex-start"><h2 class="head${headCls(o.w)}" style="margin:0"><span class="hl go">${esc(o.w)}</span></h2>${spkBtn(o.w)}</div>
-      ${senseHTML(o,item.i)}${exBlock(item.i)}
-      <div class="typeit"><label for="ty">Type it once to help it stick <span class="muted" style="font-weight:400">(optional)</span></label>
+    const s0=o.s[0],u=Math.floor(TRACKS.basic.idx.indexOf(item.i)/UNIT)+1;
+    app.innerHTML=top+`<div class="card learn"><div class="kind"><span>${esc(PN[s0.p]||s0.p)}</span><span>${meterHTML(item.i,u>0?"Unit "+u:"")}</span></div>
+      <div class="row" style="align-items:flex-start"><h2 class="head${headCls(o.w)}" style="margin:0">${esc(o.w)}</h2>${spkBtn(o.w)}</div>
+      <div id="face"></div></div>`;
+    const face=document.getElementById("face");
+    const showFront=()=>{S.revealed=false;
+      face.innerHTML=`<button class="shutter" id="shutter" aria-label="Show meaning"><span><b>What does it mean?</b><small>Say it, then tap or slide to check</small></span><i class="grip" aria-hidden="true"></i></button>${hookHTML(o,true)}
+        <div class="actions stick col"><button class="btn wide" id="reveal">Show meaning</button><button class="linkbtn quiet" id="know">I already know this word</button></div>`;
+      const sh=document.getElementById("shutter");let x0=null;
+      sh.onclick=reveal;document.getElementById("reveal").onclick=reveal;document.getElementById("know").onclick=()=>learnDone(true);
+      sh.addEventListener("pointerdown",e=>{x0=e.clientX});
+      sh.addEventListener("pointermove",e=>{if(x0==null)return;const dx=e.clientX-x0;sh.style.setProperty("--dx",Math.max(0,dx)+"px");if(dx>70){x0=null;reveal()}});
+      sh.addEventListener("pointerup",()=>{x0=null;sh.style.setProperty("--dx","0px")});};
+    function reveal(){if(S.revealed)return;S.revealed=true;
+      face.innerHTML=`<div class="cardback">${backHTML(o,item.i,0)}${exBlock(item.i)}
+        <div class="typeit"><label for="ty">Type it once to help it stick <span class="muted" style="font-weight:400">(optional)</span></label>
         <div class="tyrow"><input id="ty" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${esc(o.w)}"><span id="tyN" class="tyn" aria-live="polite"></span></div></div>
-      <div class="actions stick col"><button class="btn wide" id="got">Next</button><button class="linkbtn quiet" id="know">I already know this word</button></div></div>`;
-    document.getElementById("got").onclick=()=>learnDone(false);
-    document.getElementById("know").onclick=()=>learnDone(true);
-    const ty=document.getElementById("ty"),tyN=document.getElementById("tyN");let typed=0;
-    ty.addEventListener("input",()=>{const v=ty.value.trim().toLowerCase(),w=o.w.toLowerCase();
-      ty.classList.toggle("bad",v.length>0&&!w.startsWith(v));
-      if(v===w){typed++;tyN.textContent="✓ Typed "+typed+"×";ty.classList.add("ok");setTimeout(()=>{if(ty.value.trim().toLowerCase()===w)ty.value="";ty.classList.remove("ok")},500)}});
-    ty.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();e.stopPropagation();if(!ty.value.trim())learnDone(false)}});
+        <p class="cardhint">Got it → a quick check in a few cards · Not yet → it comes back after the next card</p>
+        <div class="actions stick two"><button class="btn ghost" id="notyet">Not yet</button><button class="btn" id="got">Got it</button></div></div>`;
+      document.getElementById("got").onclick=()=>learnDone(false);
+      document.getElementById("notyet").onclick=()=>learnDone(false,true);
+      const ty=document.getElementById("ty"),tyN=document.getElementById("tyN");let typed=0;
+      ty.addEventListener("input",()=>{const v=ty.value.trim().toLowerCase(),w=o.w.toLowerCase();
+        ty.classList.toggle("bad",v.length>0&&!w.startsWith(v));
+        if(v===w){typed++;tyN.textContent="✓ Typed "+typed+"×";ty.classList.add("ok");setTimeout(()=>{if(ty.value.trim().toLowerCase()===w)ty.value="";ty.classList.remove("ok")},500)}});
+      ty.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();e.stopPropagation();if(!ty.value.trim())learnDone(false)}});}
+    S.reveal=reveal;showFront();
   }else{
     prepare(item);const s=o.s[item.sk]||o.s[0];
     const labels={meaning:"What does it mean?",reverse:"Which word fits the definition?",context:"Words in context",spell:"Spell the word",sat:"Passage practice"};
@@ -1060,7 +1118,7 @@ function answer(item,ok){
   S.answered=true;grade(item,ok);const o=DATA[item.i];
   document.getElementById("fb").innerHTML=`<div class="verdict ${ok?"ok":"no"}">${ok?"Correct":(item.type==="meaning"?"Not quite. The correct meaning is highlighted.":"Not quite. The answer is “"+esc(item.type==="sat"?item.sq.o[0]:o.w)+"”.")}</div>
     ${item.type==="sat"?`<p class="small" style="margin:12px 0 0"><b>Why:</b> ${esc(item.sq.why)}</p>`:""}
-    <div style="margin-top:18px"><div class="row" style="align-items:flex-start"><div class="head" style="font-size:30px"><span class="hl go">${esc(o.w)}</span></div>${spkBtn(o.w)}</div>${senseHTML(o,item.i,true)}${exBlock(item.i)}</div>
+    <div class="fbword"><div class="row" style="align-items:flex-start"><div class="head" style="font-size:32px">${esc(o.w)}</div>${spkBtn(o.w)}</div>${meterHTML(item.i)}${backHTML(o,item.i,item.sk)}${exBlock(item.i)}</div>
     <p class="hint keys">Press Enter to continue</p><div class="actions stick"><button class="btn wide" id="nx">Next</button></div>`;
   document.getElementById("nx").onclick=next;if(!ok)speak(o.w);
 }
@@ -1068,7 +1126,7 @@ document.addEventListener("keydown",e=>{
   if(!S||tab!=="today")return;if(e.target.tagName==="INPUT")return;
   if(e.target.closest&&e.target.closest("[data-morebtn],[data-say],#know"))return;
   const item=S.q[S.pos];if(!item)return;
-  if(e.key==="Enter"){if(item.t==="learn"){e.preventDefault();learnDone(false)}else if(S.answered){e.preventDefault();next()}return}
+  if(e.key==="Enter"){if(item.t==="learn"){e.preventDefault();if(!S.revealed&&S.reveal)S.reveal();else learnDone(false)}else if(S.answered){e.preventDefault();next()}return}
   if(!S.answered&&/^[1-4a-d]$/i.test(e.key)){const b=app.querySelectorAll(".opt")["1234".indexOf(e.key)>=0?+e.key-1:"abcd".indexOf(e.key.toLowerCase())];if(b)b.click()}
 });
 

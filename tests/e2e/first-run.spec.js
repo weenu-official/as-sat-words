@@ -29,7 +29,7 @@ async function step(page) {
   });
   if (st.none) return "none";
   if (st.end) { await page.click("#home"); return "end"; }
-  if (st.learn) { await page.click("#got"); return "learn"; }
+  if (st.learn) { if (await page.locator("#reveal").count()) await page.click("#reveal"); await page.click("#got"); return "learn"; }
   if (st.answered) { await page.click("#nx"); return "next"; }
   if (st.type === "spell") { await page.fill("#sp", st.word); await page.click("#chk"); }
   else await page.click(`.opt[data-k="${st.key}"]`);
@@ -107,8 +107,13 @@ test("every main screen fits a 375px phone without sideways scrolling, and the f
   const over = () => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   expect(await over()).toBeLessThanOrEqual(0);
   await page.click("#go");                            // tap 2: START
-  await expect(page.locator("#got")).toBeVisible();   // first new word card
-  await expect(page.locator("#got")).toHaveText("Next");
+  await expect(page.locator(".card.learn .head")).toBeVisible();   // first new word card: the word, meaning hidden (recall first)
+  await expect(page.locator("#reveal")).toHaveText("Show meaning");
+  expect(await over()).toBeLessThanOrEqual(0);
+  await page.click("#reveal");                        // the back: meaning, key synonyms, roots, one example
+  await expect(page.locator("#got")).toHaveText("Got it");
+  await expect(page.locator("#notyet")).toHaveText("Not yet");
+  await expect(page.locator(".card.learn .def").first()).toBeVisible();
   expect(await over()).toBeLessThanOrEqual(0);
   await page.click("#quit");
   for (const t of ["progress", "friends", "parent"]) { await page.click(`.tabbar button[data-tab="${t}"]`); expect(await over()).toBeLessThanOrEqual(0); }
