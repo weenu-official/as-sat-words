@@ -1,0 +1,165 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>A's Saturday · screens v3</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+:root{--paper:#FAF8F4;--ink:#1E1C1D;--gray:#8A8580;--rule:#E8E3DC;--soft:#F1EDE6;--sun:#F2C230;--sun-soft:#FBEAB0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#E9E5DF;font-family:Geist,Pretendard,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.top{padding:40px 40px 0;max-width:1500px}.top h1{font-weight:400;font-size:40px;letter-spacing:-.035em}.top p{font:400 14px/1.65 Pretendard,sans-serif;color:#57534f;margin-top:8px}
+.board{display:flex;gap:28px;padding:30px 40px 40px;width:max-content;align-items:flex-start}
+.col{width:375px;display:flex;flex-direction:column;gap:12px}
+.cap{display:flex;justify-content:space-between;border-top:1px solid var(--ink);padding-top:8px;font-size:13px}.cap b{font-weight:600}
+.note{font:400 13px/1.6 Pretendard,sans-serif;color:#57534f}
+.phone{width:375px;height:800px;background:var(--paper);position:relative;overflow:hidden;outline:1px solid #cdc7bf}
+.status{height:34px;display:flex;justify-content:space-between;align-items:center;padding:0 22px;font-size:13px;font-weight:600}
+.scr{position:absolute;top:34px;left:0;right:0;bottom:62px;overflow:hidden}.scr.full{bottom:0}
+.head{display:flex;justify-content:space-between;align-items:center;padding:12px 20px 10px}
+.mk{font:700 19px Georgia,serif;letter-spacing:-.01em;position:relative}.mk i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sun);vertical-align:top;margin:3px 1px 0}
+.mk em{font:400 18px Geist,sans-serif;font-style:normal;letter-spacing:-.03em;margin-left:2px}
+.small{font-size:12px;color:var(--gray)}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--gray);margin-bottom:10px}
+.display{font-weight:300;font-size:36px;line-height:1.04;letter-spacing:-.04em}
+.h2{font-weight:400;font-size:28px;letter-spacing:-.035em}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;padding:22px 20px 18px}
+.plant{margin-bottom:-4px}
+.ic{fill:none;stroke:var(--ink);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;overflow:visible;flex:none}
+.todo{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:0 20px}
+.todo div{padding:12px 0}.todo div+div{padding-left:14px;border-left:1px solid var(--rule)}
+.todo b{font-weight:400;font-size:28px;letter-spacing:-.04em;display:block;line-height:1}.todo span{font-size:12px;color:var(--gray)}
+.first{padding:14px 20px;font-size:14px;color:var(--gray)}.first b{color:var(--ink);font-weight:600;font-size:16px}
+.hlw,.hl{background:linear-gradient(transparent 55%,var(--sun-soft) 55%);padding:0 2px}
+.btn{display:flex;justify-content:space-between;align-items:center;margin:0 20px;background:var(--ink);color:#fff;font-weight:600;font-size:16px;padding:16px 18px}
+.btn.ghost{background:transparent;color:var(--ink);outline:1px solid var(--ink);outline-offset:-1px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;padding:16px 20px 4px}
+.week div{height:52px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;border-bottom:1px solid var(--rule);padding-bottom:4px}
+.week div span{font-size:10px;font-weight:600;color:#B5AFA8}
+.week .d span{color:var(--ink)}
+.week .t{border-bottom:2px solid var(--ink)}.week .t span{color:var(--ink)}
+.week .s{border-bottom:2px solid var(--sun)}.week .s .ic{stroke:#B5AFA8}.week .s.now .ic{stroke:var(--ink)}
+.sec{display:flex;justify-content:space-between;font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--gray);padding:18px 20px 8px;border-bottom:1px solid var(--rule)}
+.line{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;border-bottom:1px solid var(--rule);font-size:14px}
+.line .k{color:var(--gray);font-size:13px}
+.withic{display:inline-flex;align-items:center;gap:6px}
+.seg{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;padding:8px 20px 0}.seg i{height:3px;background:var(--rule)}.seg .f{background:var(--ink)}.seg .c{background:var(--sun)}
+.word{font-weight:600;font-size:48px;letter-spacing:-.04em;line-height:1;padding:30px 20px 10px}
+.pos{display:flex;gap:12px;align-items:center;padding:0 20px;font-size:13px;color:var(--gray)}
+.def{font-size:20px;line-height:1.35;letter-spacing:-.01em;padding:16px 20px 20px}
+.syn{font-size:17px;font-weight:500;padding:12px 20px 4px}
+.ex{font-size:16px;line-height:1.6;padding:12px 20px}.ex b{font-weight:600}
+.two{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr}.two div{padding:20px;font-weight:600}
+.two .no{background:var(--soft)}.two .yes{background:var(--ink);color:#fff;text-align:right}
+.center{display:flex;flex-direction:column;align-items:center;padding:40px 20px 10px}
+.lv{display:flex;gap:18px;padding:6px 20px 0;border-bottom:1px solid var(--rule);font-size:14px;color:var(--gray)}.lv span{padding-bottom:10px}.lv .on{color:var(--ink);box-shadow:inset 0 -2px 0 var(--ink)}
+.units{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;padding:14px 20px}
+.u{height:44px;padding:5px 6px;font-size:12px;font-weight:500;display:flex;flex-direction:column;justify-content:space-between;background:#fff;outline:1px solid var(--rule);outline-offset:-1px}
+.u i{display:flex;gap:2px}.u em{flex:1;height:3px;background:var(--rule)}.u em.on{background:var(--ink)}
+.u.cur{background:var(--ink);color:#fff;outline:0}.u.cur em{background:#5a5557}.u.lock{background:transparent;outline-style:dashed;color:#B5AFA8}
+.w{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:11px 20px;border-bottom:1px solid var(--rule)}
+.w b{font-size:17px;font-weight:600;letter-spacing:-.01em}.w span{font-size:13px;color:var(--gray);grid-column:1}
+.w em{grid-row:1/3;grid-column:2;align-self:center;font-style:normal;font-size:11px;font-weight:600;color:var(--gray)}.w em.k{color:var(--ink)}.w em.l{background:var(--sun-soft);padding:2px 6px;color:var(--ink)}
+.league{display:flex;align-items:center;gap:14px;padding:10px 20px 16px;border-bottom:1px solid var(--rule)}
+.league .big{font-weight:300;font-size:56px;letter-spacing:-.05em;line-height:1}.league b{display:block;font-weight:500}.league span{font-size:12px;color:var(--gray)}
+.rank{display:grid;grid-template-columns:36px 1fr auto;align-items:center;padding:11px 20px;border-bottom:1px solid var(--rule)}
+.rank .r{font-weight:300;font-size:20px;color:var(--gray)}.rank b{display:block;font-weight:600;font-size:15px}.rank span{font-size:12px;color:var(--gray)}
+.rank.me{background:#fff}.rank.me .r{color:var(--ink)}
+.ch{display:flex;gap:6px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:16px 20px}.pair .btn{margin:0;font-size:14px;padding:14px}
+.who{padding:14px 20px 18px}.who b{display:block;font-weight:300;font-size:36px;letter-spacing:-.04em}.who span{font-size:13px;color:var(--gray)}
+.tabbar{position:absolute;left:0;right:0;bottom:0;height:62px;background:var(--paper);border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(4,1fr)}
+.tab{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;color:#A9A39C;position:relative}
+.tab.on{color:var(--ink);font-weight:600}.tab.on::after{content:"";position:absolute;bottom:14px;width:5px;height:5px;border-radius:50%;background:var(--sun)}
+.foot{padding:0 40px 40px;max-width:1500px;font:400 13px/1.75 Pretendard,sans-serif;color:#57534f}.foot b{color:var(--ink)}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="pl1" viewBox="0 0 60 80"><ellipse cx="34" cy="59" rx="9" ry="7" fill="#F2C230" stroke="none" opacity=".5"/><path d="M17.5 62.5c4.2-.5 19.7-.6 25.3.2l-2.6 13.1c-6.3.5-13.4.4-20-.1z"/><path d="M30.2 62.4C29.4 55.5 31.2 55.5 30 49"/><path d="M30 58c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/></symbol>
+<symbol id="pl2" viewBox="0 0 60 80"><ellipse cx="27" cy="50" rx="9" ry="7" fill="#F2C230" stroke="none" opacity=".5"/><path d="M17.5 62.5c4.2-.5 19.7-.6 25.3.2l-2.6 13.1c-6.3.5-13.4.4-20-.1z"/><path d="M30.2 62.4C29.4 51 31.2 51 30 40"/><path d="M30 58c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/><path d="M30.2 49c2.4-4.9 7.2-6.8 11.7-5.9-1.1 4.7-5.7 7-11.7 5.9z"/></symbol>
+<symbol id="pl3" viewBox="0 0 60 80"><ellipse cx="34" cy="41" rx="9" ry="7" fill="#F2C230" stroke="none" opacity=".5"/><path d="M17.5 62.5c4.2-.5 19.7-.6 25.3.2l-2.6 13.1c-6.3.5-13.4.4-20-.1z"/><path d="M30.2 62.4C29.4 46.5 31.2 46.5 30 31"/><path d="M30 58c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/><path d="M30.2 49c2.4-4.9 7.2-6.8 11.7-5.9-1.1 4.7-5.7 7-11.7 5.9z"/><path d="M30 40c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/></symbol>
+<symbol id="pl4" viewBox="0 0 60 80"><ellipse cx="27" cy="32" rx="9" ry="7" fill="#F2C230" stroke="none" opacity=".5"/><path d="M17.5 62.5c4.2-.5 19.7-.6 25.3.2l-2.6 13.1c-6.3.5-13.4.4-20-.1z"/><path d="M30.2 62.4C29.4 42 31.2 42 30 22"/><path d="M30 58c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/><path d="M30.2 49c2.4-4.9 7.2-6.8 11.7-5.9-1.1 4.7-5.7 7-11.7 5.9z"/><path d="M30 40c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/><path d="M30.2 31c2.4-4.9 7.2-6.8 11.7-5.9-1.1 4.7-5.7 7-11.7 5.9z"/></symbol>
+<symbol id="pl5" viewBox="0 0 60 80"><ellipse cx="34" cy="23" rx="9" ry="7" fill="#F2C230" stroke="none" opacity=".5"/><path d="M17.5 62.5c4.2-.5 19.7-.6 25.3.2l-2.6 13.1c-6.3.5-13.4.4-20-.1z"/><path d="M30.2 62.4C29.4 37.5 31.2 37.5 30 13"/><path d="M30 58c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/><path d="M30.2 49c2.4-4.9 7.2-6.8 11.7-5.9-1.1 4.7-5.7 7-11.7 5.9z"/><path d="M30 40c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/><path d="M30.2 31c2.4-4.9 7.2-6.8 11.7-5.9-1.1 4.7-5.7 7-11.7 5.9z"/><path d="M30 22c-2.6-4.8-7.4-6.6-11.8-5.6 1.2 4.6 5.8 6.8 11.8 5.6z"/><circle cx="30" cy="9" r="3.6" fill="#F2C230" stroke="none"/><path d="M30 9m-3.6 0a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0-7.2 0M30 1v2.8M30 17v-1M22.4 9h2.6M35 9h2.6M24.6 3.5999999999999996l1.9 1.9M35.4 3.5999999999999996l-1.9 1.9"/></symbol>
+<symbol id="sunbig" viewBox="0 0 120 120"><ellipse cx="64" cy="64" rx="27" ry="25" fill="#F2C230" stroke="none" opacity=".6"/><path d="M60.4 40.6c11.8-.4 19.8 7.6 19.4 18.4-.4 11.2-9.4 18-19.8 17.6-10.8-.4-18-8.8-17.4-18.8.6-9.6 7.8-16.8 17.8-17.2z"/><path d="M60 16v11M60.4 92v11M16 60h11M93 59.4h11M28.4 28.6l7.8 7.6M84 83.6l7.4 7.8M91.6 28.2l-7.6 8M36.2 84.2l-7.8 7.2"/></symbol>
+<symbol id="c-five" viewBox="0 0 40 40"><ellipse cx="22" cy="24" rx="9" ry="8" fill="#F2C230" stroke="none" opacity=".55"/><path d="M15.5 34.5c-4-3.2-5.6-7.6-5.3-12.4l.2-6.6c.1-1.7 2.8-1.6 2.8.1l.1 5.6.2-11.3c0-1.8 2.9-1.8 2.9 0l-.1 10.4.4-12.2c.1-1.8 2.9-1.7 2.9.1l-.3 12.1.6-10.2c.1-1.7 2.8-1.6 2.8.2l-.6 12.4 2.1-3.9c.9-1.6 3.4-.7 2.8 1.1l-2.9 8.6c-1.4 4.3-3.4 6.6-6.4 7.8"/><path d="M29.5 7.5l2.4-2.6M31.8 11.6l3.4-.8M7.4 8.6L5.2 6"/></symbol>
+<symbol id="c-flame" viewBox="0 0 40 40"><ellipse cx="22" cy="27" rx="8" ry="7" fill="#F2C230" stroke="none" opacity=".55"/><path d="M19.8 34.6c-6.4-.2-9.6-5.2-8.4-10.6.9-4 4.1-6.1 4-11.4 3.6 2.2 5.4 5.3 5.6 8.6 1.6-1.4 2.6-3.5 2.4-6.4 4.9 4.1 7.3 9.5 5.8 14.2-1.2 3.6-4.6 5.7-9.4 5.6z"/><path d="M20.2 31.4c-2.3-.1-3.5-2-3-4 .4-1.6 1.6-2.5 1.7-4.6 2.4 1.5 4.2 3.6 3.7 6-.3 1.6-1 2.6-2.4 2.6z"/></symbol>
+<symbol id="c-sun" viewBox="0 0 40 40"><ellipse cx="22" cy="22" rx="8" ry="7.5" fill="#F2C230" stroke="none" opacity=".55"/><path d="M20.2 13.4c4.6-.2 7.6 2.9 7.4 7.1-.2 4.4-3.6 7-7.6 6.8-4.2-.2-6.9-3.4-6.6-7.3.3-3.7 3-6.4 6.8-6.6z"/><path d="M20 5.4v3.8M20 31v3.6M5.6 20.4h3.8M30.8 19.8h3.6M9.6 9.8l2.6 2.6M27.8 27.6l2.5 2.6M30.4 9.4l-2.6 2.8M12.1 27.9l-2.6 2.5"/></symbol>
+<symbol id="c-heart" viewBox="0 0 40 40"><ellipse cx="23" cy="22" rx="9" ry="8" fill="#F2C230" stroke="none" opacity=".55"/><path d="M20.3 33.2C10.8 27 6.4 21.4 7.6 15.6c.9-4.4 6.4-6.6 9.9-3.4 1.1 1 2 2.3 2.6 3.6.8-1.6 1.8-2.9 3.1-3.8 3.8-2.7 9.1-.4 9.4 4.4.4 5.7-4.4 10.9-12.3 16.8z"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.2h3.4L12 5.4v13.2l-4.6-3.8H4z"/><path d="M15.4 9.2c1.4 1.6 1.4 4 0 5.6M18 6.8c2.8 3 2.8 7.4 0 10.4"/></symbol>
+</defs></svg>
+<div class="top"><h1>Screens v3 — calm enough for every day</h1>
+<p>매일 여는 앱이라 화면은 조용하게(종이색 · 먹색 · 노랑 하나), 대신 <b>매일 조금씩 달라지게</b> 했습니다. 월요일 새싹이 금요일 꽃이 되고, 토요일엔 해가 뜹니다. 오늘의 첫 단어와 요일 문장이 바뀌어서 같은 화면을 봐도 매일 새롭습니다. (로고는 01 Sun dot을 임시로 넣었습니다.)</p></div>
+<div class="board">
+<div class="col"><div class="cap"><b>01 Today</b><span>목요일</span></div><div class="phone"><div class="status"><span>8:12</span><span>●●● 5G</span></div><div class="scr">
+  <div class="head"><span class="mk">A<i></i>s <em>Saturday</em></span><span class="small">Thursday</span></div>
+  <div class="hero">
+    <div><p class="eyebrow">Day 4 of 5</p><h1 class="display">Thursday.<br>One more day<br>after this.</h1></div>
+    <svg class="ic plant" width="74" height="98"><use href="#pl4"/></svg>
+  </div>
+  <div class="todo"><div><b>10</b><span>new</span></div><div><b>18</b><span>review</span></div><div><b>15</b><span>min</span></div></div>
+  <div class="first">Today starts with <b class="hlw">undermine</b></div>
+  <div class="btn"><span>Start</span><span>→</span></div>
+  <div class="week"><div class="d"><svg class="ic " width="22" height="30"><use href="#pl1"/></svg><span>M</span></div><div class="d"><svg class="ic " width="22" height="30"><use href="#pl2"/></svg><span>T</span></div><div class="d"><svg class="ic " width="22" height="30"><use href="#pl3"/></svg><span>W</span></div><div class="t"><span>T</span></div><div class=""><span>F</span></div><div class="s"><svg class="ic " width="22" height="22"><use href="#c-sun"/></svg><span>S</span></div><div class=""><span>S</span></div></div>
+  <div class="sec"><span>Cheers</span></div>
+  <div class="line"><span class="withic"><svg class="ic " width="22" height="22"><use href="#c-five"/></svg> Mom</span><span class="k">7:40 PM</span></div>
+  <div class="line"><span class="withic"><svg class="ic " width="22" height="22"><use href="#c-flame"/></svg> Jun · 20 min today</span><span class="k">6:15 PM</span></div>
+</div><div class="tabbar"><div class="tab on">Today</div><div class="tab">Words</div><div class="tab">Team</div><div class="tab">Me</div></div></div><p class="note">요일마다 문장이 바뀝니다(월 "Fresh week." ~ 금 "Last one. Then Saturday."). 오른쪽 화분은 이번 주 공부한 만큼 자랍니다. 할 일은 숫자 세 개, 버튼 하나.</p></div>
+<div class="col"><div class="cap"><b>02 Study card</b><span>학습 중</span></div><div class="phone"><div class="status"><span>8:13</span><span>●●● 5G</span></div><div class="scr full">
+  <div class="seg"><i class="f"></i><i class="f"></i><i class="c"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div>
+  <div class="head" style="padding-top:12px"><span class="small">← Unit 27</span><span class="small">3 / 10</span></div>
+  <div class="word">undermine</div>
+  <div class="pos"><span>verb</span><span>/ˌʌndərˈmaɪn/</span><svg class="ic " width="18" height="18"><use href="#i-sound"/></svg></div>
+  <p class="def">to weaken something gradually or secretly</p>
+  <div class="sec"><span>Similar</span><span>Opposite · strengthen</span></div>
+  <p class="syn"><span class="hl">weaken</span>, <span class="hl">erode</span>, subvert</p>
+  <div class="sec"><span>Science</span><span>2 / 10</span></div>
+  <p class="ex">Rising groundwater slowly <b class="hl">undermines</b> the foundation of coastal buildings, eroding the soil beneath them.</p>
+  <div class="two"><div class="no">Not yet</div><div class="yes">I know it</div></div>
+</div></div><p class="note">위의 10칸 막대로 남은 개수만 조용히 보여 줍니다. 단어·정의·비슷한 말·예문 순서로만. 효과음·팝업 없음.</p></div>
+<div class="col"><div class="cap"><b>03 Done</b><span>오늘 끝</span></div><div class="phone"><div class="status"><span>8:27</span><span>●●● 5G</span></div><div class="scr full">
+  <div class="center">
+    <svg class="ic" width="120" height="160"><use href="#pl4"/></svg>
+    <p class="eyebrow" style="margin-top:18px">Thursday · done</p>
+    <h1 class="display" style="text-align:center">Four down.<br>One to go.</h1>
+    <p class="small" style="margin-top:12px">+10 words · 14 min · 12-day streak</p>
+  </div>
+  <div class="week"><div class="d"><svg class="ic " width="22" height="30"><use href="#pl1"/></svg><span>M</span></div><div class="d"><svg class="ic " width="22" height="30"><use href="#pl2"/></svg><span>T</span></div><div class="d"><svg class="ic " width="22" height="30"><use href="#pl3"/></svg><span>W</span></div><div class="d"><svg class="ic " width="22" height="30"><use href="#pl4"/></svg><span>T</span></div><div class=""><span>F</span></div><div class="s"><svg class="ic " width="22" height="22"><use href="#c-sun"/></svg><span>S</span></div><div class=""><span>S</span></div></div>
+  <div class="line" style="margin-top:14px"><span class="withic"><svg class="ic " width="22" height="22"><use href="#c-flame"/></svg> Send Jun a cheer?</span><span class="k">Send →</span></div>
+  <div class="btn" style="margin:16px 20px 0"><span>Back to Today</span><span>→</span></div>
+</div></div><p class="note">끝내면 화분이 한 단계 자라는 모습 하나로 축하합니다. 색종이·배지 팝업 없이, 친구 응원 한 줄만 권합니다.</p></div>
+<div class="col"><div class="cap"><b>04 Saturday</b><span>토요일</span></div><div class="phone"><div class="status"><span>10:30</span><span>●●● 5G</span></div><div class="scr">
+  <div class="head"><span class="mk">A<i></i>s <em>Saturday</em></span><span class="small">Saturday</span></div>
+  <div class="center" style="padding-top:22px">
+    <svg class="ic" width="150" height="150"><use href="#sunbig"/></svg>
+    <h1 class="display" style="text-align:center;margin-top:10px">It's Saturday.<br>Nothing due.</h1>
+    <p class="small" style="margin-top:12px;text-align:center">You finished all five weekdays.<br>Go enjoy it.</p>
+  </div>
+  <div class="week"><div class="d"><svg class="ic " width="22" height="30"><use href="#pl1"/></svg><span>M</span></div><div class="d"><svg class="ic " width="22" height="30"><use href="#pl2"/></svg><span>T</span></div><div class="d"><svg class="ic " width="22" height="30"><use href="#pl3"/></svg><span>W</span></div><div class="d"><svg class="ic " width="22" height="30"><use href="#pl4"/></svg><span>T</span></div><div class="d"><svg class="ic " width="22" height="30"><use href="#pl5"/></svg><span>F</span></div><div class="s now"><svg class="ic " width="22" height="22"><use href="#c-sun"/></svg><span>S</span></div><div class=""><span>S</span></div></div>
+  <div class="sec"><span>If you feel like it</span></div>
+  <div class="line"><span>Look back at this week's 50 words</span><span class="k">→</span></div>
+  <div class="line"><span>5 tricky words, 3 minutes</span><span class="k">→</span></div>
+</div><div class="tabbar"><div class="tab on">Today</div><div class="tab">Words</div><div class="tab">Team</div><div class="tab">Me</div></div></div><p class="note">토요일엔 할 일이 0. 앱 이름의 약속을 지키는 화면입니다. 복습은 원하면만(작게, 아래쪽).</p></div>
+<div class="col"><div class="cap"><b>05 Words</b><span>단어</span></div><div class="phone"><div class="status"><span>8:12</span><span>●●● 5G</span></div><div class="scr">
+  <div class="head"><h2 class="h2">Words</h2><span class="small">264 / 650</span></div>
+  <div class="lv"><span class="on">Essential</span><span>Challenge</span><span>Advanced +</span></div>
+  <div class="units"><div class="u "><span>1</span><i><em class="on"></em><em class="on"></em><em class="on"></em></i></div><div class="u "><span>2</span><i><em class="on"></em><em class="on"></em><em class="on"></em></i></div><div class="u "><span>3</span><i><em class="on"></em><em class="on"></em><em class=""></em></i></div><div class="u "><span>4</span><i><em class="on"></em><em class="on"></em><em class="on"></em></i></div><div class="u "><span>5</span><i><em class="on"></em><em class=""></em><em class=""></em></i></div><div class="u "><span>6</span><i><em class="on"></em><em class="on"></em><em class="on"></em></i></div><div class="u "><span>7</span><i><em class="on"></em><em class="on"></em><em class=""></em></i></div><div class="u "><span>22</span><i><em class="on"></em><em class="on"></em><em class="on"></em></i></div><div class="u "><span>23</span><i><em class="on"></em><em class="on"></em><em class=""></em></i></div><div class="u "><span>24</span><i><em class="on"></em><em class="on"></em><em class="on"></em></i></div><div class="u "><span>25</span><i><em class="on"></em><em class="on"></em><em class=""></em></i></div><div class="u "><span>26</span><i><em class="on"></em><em class=""></em><em class=""></em></i></div><div class="u cur"><span>27</span><i><em class=""></em><em class=""></em><em class=""></em></i></div><div class="u lock"><span>28</span><i><em class=""></em><em class=""></em><em class=""></em></i></div></div>
+  <div class="sec"><span>Unit 27</span><span>Search</span></div>
+  <div class="w"><b>undermine</b><span>to weaken gradually</span><em class="k">Known</em></div><div class="w"><b>tenuous</b><span>very weak or slight</span><em class="l">Learning</em></div><div class="w"><b>corroborate</b><span>to confirm with evidence</span></div><div class="w"><b>pragmatic</b><span>practical and realistic</span></div><div class="w"><b>ambivalent</b><span>having mixed feelings</span></div>
+</div><div class="tabbar"><div class="tab">Today</div><div class="tab on">Words</div><div class="tab">Team</div><div class="tab">Me</div></div></div><p class="note">유닛 진도는 막대 세 칸(먹색), 지금 유닛만 검게. 상태는 글자로만 표시하고 "Learning"에만 노란 형광.</p></div>
+<div class="col"><div class="cap"><b>06 Team</b><span>팀</span></div><div class="phone"><div class="status"><span>8:12</span><span>●●● 5G</span></div><div class="scr">
+  <div class="head"><h2 class="h2">Team</h2><span class="small">This week</span></div>
+  <div class="league"><span class="big">#3</span><div><b>of 20 in Silver</b><span>Top 3 move up on Sunday night</span></div></div>
+  <div class="rank "><span class="r">01</span><div><b>Jun</b><span>1 h 30 m · 6 days</span></div><div class="ch"><svg class="ic " width="24" height="24"><use href="#c-five"/></svg><svg class="ic " width="24" height="24"><use href="#c-flame"/></svg><svg class="ic " width="24" height="24"><use href="#c-sun"/></svg></div></div><div class="rank "><span class="r">02</span><div><b>Sora</b><span>1 h 18 m · 5 days</span></div><div class="ch"><svg class="ic " width="24" height="24"><use href="#c-five"/></svg><svg class="ic " width="24" height="24"><use href="#c-flame"/></svg><svg class="ic " width="24" height="24"><use href="#c-sun"/></svg></div></div><div class="rank me"><span class="r">03</span><div><b>Mia (you)</b><span>1 h 12 m · 5 days</span></div><span class="small">today ✓</span></div><div class="rank "><span class="r">04</span><div><b>Hana</b><span>48 m · 3 days</span></div><div class="ch"><svg class="ic " width="24" height="24"><use href="#c-five"/></svg><svg class="ic " width="24" height="24"><use href="#c-flame"/></svg><svg class="ic " width="24" height="24"><use href="#c-sun"/></svg></div></div>
+  <div class="sec"><span>Cheering for you</span></div>
+  <div class="line"><span>Mom</span><span class="withic"><svg class="ic " width="20" height="20"><use href="#c-five"/></svg><svg class="ic " width="20" height="20"><use href="#c-flame"/></svg><span class="k">today</span></span></div>
+  <div class="line"><span>Dad</span><span class="withic"><svg class="ic " width="20" height="20"><use href="#c-heart"/></svg><span class="k">yesterday</span></span></div>
+  <div class="pair"><div class="btn"><span>Invite a friend</span><span>+</span></div><div class="btn ghost"><span>Cheer link</span><span>↗</span></div></div>
+</div><div class="tabbar"><div class="tab">Today</div><div class="tab">Words</div><div class="tab on">Team</div><div class="tab">Me</div></div></div><p class="note">리그 순위는 큰 숫자 하나. 친구 줄마다 손그림 응원 세 개. 화려한 색 블록은 뺐습니다.</p></div>
+<div class="col"><div class="cap"><b>07 Me</b><span>나</span></div><div class="phone"><div class="status"><span>8:12</span><span>●●● 5G</span></div><div class="scr">
+  <div class="head"><h2 class="h2">Me</h2><span class="small">Edit</span></div>
+  <div class="who"><b>Mia</b><span>mia@example.com</span></div>
+  <div class="sec"><span>My plan</span><span>until Dec 21, 2027</span></div>
+  <div class="line"><span>Essential + Challenge · 650</span><span class="k">Open</span></div>
+  <div class="line"><span>Advanced 450</span><span class="k">Add →</span></div>
+  <div class="sec"><span>Settings</span></div>
+  <div class="line"><span>Finish date</span><span class="k">Mar 2 →</span></div><div class="line"><span>Daily reminder</span><span class="k">8:00 PM →</span></div><div class="line"><span>Korean meanings</span><span class="k">Off →</span></div><div class="line"><span>Free code</span><span class="k"> →</span></div><div class="line"><span>Help & support</span><span class="k"> →</span></div><div class="line"><span>Account</span><span class="k">Sign out, delete →</span></div>
+</div><div class="tabbar"><div class="tab">Today</div><div class="tab">Words</div><div class="tab">Team</div><div class="tab on">Me</div></div></div><p class="note">목록 하나. Korean meanings는 기본 꺼짐.</p></div>
+</div>
+<div class="foot"><b>지루하지 않게</b> · 요일별 문장, 자라는 화분(월~금 5단계 + 토요일 해), 오늘의 첫 단어 예고, 토요일 전용 화면 · <b>거슬리지 않게</b> · 색은 노랑 하나, 탭바도 밝게(검은 바 제거), 팝업·배지·효과음 없음, 숫자는 꼭 필요한 세 개만, 버튼은 화면당 하나 · <b>사람 손맛</b> · 손그림 선 아이콘과 화분 두들, 가는 제목 글씨, 세리프 A's</div>
+</body></html>
