@@ -59,3 +59,10 @@
 - `public/index.html` 의 og:url, og:image, twitter:image
 - `public/support.html`, `public/credits.html` 의 안내 문구
 - 대시보드: Supabase Auth Site URL·Redirect URLs, Paddle 승인 도메인, Cloudflare Pages 사용자 도메인
+
+## App icon (decided 2026-12-28)
+- Chosen: **C Notebook**. "A's" in serif bold, the apostrophe replaced by a yellow sun dot (#F2C230), on cream notebook paper (#F5EFE1) with a blue ruled line (#9FB6C8) under the letters and a red margin line (#E7A397) on the left.
+- Master: `docs/brand/app-icon-1024.png`. Native sources: `assets/icon-only.png`, `icon-foreground.png`, `icon-background.png` (run `node_modules/.bin/capacitor-assets generate`, then revert its manifest/XML/Contents.json side effects and delete the root `icons/` folder it creates).
+- At 48px and below (favicons) the lines are dropped; the mark stays A's + sun dot.
+- Trademark: file "A's Saturday" (wordmark + sun dot) as one composite mark; the icon is part of it. Before filing, convert the Georgia glyphs to outlines or redraw the letters, and get a figurative similarity search (classes 09, 41, 16). "Saturday" alone conflicts with existing Korean filings (e.g. a published "Saturday" mark in class 09).
+- Logo 05 (Free Saturday stamp) is kept for in-app use (end-of-week stamp, stickers), not as the registered mark.

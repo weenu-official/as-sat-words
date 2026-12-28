@@ -36,7 +36,7 @@ h1{font-weight:400;font-size:38px;letter-spacing:-.03em}
 const V={
  a:{bg:'#24211F',ink:'#F5EFE1',extra:''},
  b:{bg:'#F5EFE1',ink:'#24211F',extra:''},
- c:{bg:'#F5EFE1',ink:'#24211F',extra:'<line x1="0" y1="78.5" x2="100" y2="78.5" stroke="#9FB6C8" stroke-width="1.6"/><line x1="11" y1="0" x2="11" y2="100" stroke="#E7A397" stroke-width="1.6"/>'}
+ c:{bg:'#F5EFE1',ink:'#24211F',extra:'<line x1="0" y1="78.5" x2="100" y2="78.5" stroke="#9FB6C8" stroke-width="1.6"/><line x1="6.5" y1="0" x2="6.5" y2="100" stroke="#E7A397" stroke-width="1.6"/>'}
 };
 const icon=(k,px,tight)=>{const v=V[k];const small=px<=32;return `<svg class="ico" width="${px}" height="${px}" viewBox="0 0 100 100" style="${px>=48?'filter:drop-shadow(0 1px 2px rgba(0,0,0,.15))':''}"><g clip-path="url(#sq)"><rect width="100" height="100" fill="${v.bg}"/>${small?'':v.extra}<use href="#${tight||small?'mkTight':'mk'}" fill="${v.ink}"/></g></svg>`};
 const rows=[
