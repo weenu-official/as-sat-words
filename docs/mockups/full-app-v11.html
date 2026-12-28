@@ -1,0 +1,289 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>A's Saturday · full app v11</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700;800&family=Geist:wght@300;400;500;600;700&family=Caveat:wght@500;600&display=swap"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F5EFE1;--ink:#24211F;--sun:#F2C230;--kraft:#D8C29C;--coral:#E7A397;--blue:#A9C0D2;--card:#FFFDF8}
+body{width:1600px;padding:44px;background:#E6E0D5;font-family:Geist,Pretendard,sans-serif;color:var(--ink)}
+h1{font-weight:400;font-size:38px;letter-spacing:-.03em}
+.lede{font:400 14px/1.7 Pretendard,sans-serif;color:#504b46;margin:8px 0 26px;max-width:1240px}
+.sheet{background-color:var(--paper);background-image:linear-gradient(90deg,transparent 58px,#E7B4A8 58px,#E7B4A8 59px,transparent 59px),repeating-linear-gradient(180deg,transparent 0,transparent 27px,#D6DEE4 27px,#D6DEE4 28px);padding:28px 30px 28px 84px;margin-bottom:22px}
+.sheet h2{font-size:20px;font-weight:600;line-height:28px}.sheet h2 em{font-style:normal;color:#8C857C;font-weight:400;margin-right:8px}
+.sheet>p{font:400 13px/28px Pretendard,sans-serif;color:#504b46}
+.flex{display:flex;gap:26px;align-items:flex-end;flex-wrap:wrap;margin-top:10px}
+figure{display:flex;flex-direction:column;align-items:center}
+figcaption{font-family:Caveat,cursive;font-size:21px;color:#6E6862;line-height:28px}
+figure small{font:400 11.5px Pretendard;color:#8C857C}
+.lock{display:flex;align-items:flex-end;gap:0}.lock .wm{margin-left:-4px;line-height:1;padding-bottom:6px}
+.wm{font:500 44px Geist;letter-spacing:-.04em}
+.box{background:var(--card);padding:26px 30px;box-shadow:0 1px 0 #d8cfbf}
+.dark{background:#24211F;color:#F5EFE1}
+.phone{width:330px;height:690px;position:relative;overflow:hidden;box-shadow:0 10px 26px rgba(60,45,25,.16);background-color:var(--paper);background-image:linear-gradient(90deg,transparent 35px,#E7B4A8 35px,#E7B4A8 36px,transparent 36px),repeating-linear-gradient(180deg,transparent 0,transparent 25px,#D6DEE4 25px,#D6DEE4 26px)}
+.ph{position:absolute;left:48px;right:18px}
+.disp{font-weight:300;font-size:30px;letter-spacing:-.04em;line-height:39px}
+.hand{font-family:Caveat,cursive;font-size:19px;color:#6E6862;line-height:26px}
+.btn{background:var(--ink);color:#FBF7EE;font-weight:600;font-size:15px;height:46px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-radius:3px}
+.lab{font-size:10.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#8C857C;line-height:26px}
+.r{display:flex;justify-content:space-between;align-items:center;height:26px;font-size:13px}.r .k{color:#8C857C;font-size:12px}
+.tab{position:absolute;left:0;right:0;bottom:0;height:56px;background:#EFE8D8;border-top:1px solid #D9CFBF;display:grid;grid-template-columns:repeat(4,1fr);align-items:center;text-align:center;font-size:13px;color:#A29A8E}
+.tab b{color:var(--ink);background:linear-gradient(transparent 55%,#F8E08E 55%);padding:0 5px}
+.note{font:400 13px/1.75 Pretendard,sans-serif;color:#504b46;max-width:1240px}
+
+body{width:1960px}figcaption{font:500 12px Geist,Pretendard,sans-serif !important;color:#6E6862 !important;margin-top:4px}.hand{font:400 12px/1.6 Geist,Pretendard,sans-serif !important;color:#8C857C !important}
+</style></head><body><svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="torn" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".08" numOctaves="4" seed="11"/><feDisplacementMap in="SourceGraphic" scale="4.5"/><feDropShadow dx="1.2" dy="2.2" stdDeviation="1.8" flood-color="#5a4630" flood-opacity=".26"/></filter>
+ <filter id="tornS" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".12" numOctaves="3" seed="5"/><feDisplacementMap in="SourceGraphic" scale="2.6"/><feDropShadow dx=".8" dy="1.4" stdDeviation="1.1" flood-color="#5a4630" flood-opacity=".26"/></filter>
+ <filter id="fib"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .4  0 0 0 0 .32  0 0 0 0 .2  0 0 0 .14 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+ <path id="body" d="M100 30c10 0 15 9 20 22l33 108c5 18-3 28-19 29H66c-16-1-24-11-19-29l33-108c5-13 10-22 20-22z"/>
+ <path id="geoA" fill-rule="evenodd" d="M100 40L148 196H122L113 165H87L78 196H52ZM100 92L109 142H91Z"/>
+</defs></svg>
+<script>// A's Saturday paper-cut character and stickers, minimal edition (2026-12-28).
+// Cool, not cute: dash eyes, no smiles or blush, fewer arms, no pink. Needs the SVG defs:
+// filters #torn and #tornS, and path #body (see docs/mockups/brand-kit-v2.html).
+const I = '#24211F', Y = '#F2C230', C = '#FFFDF8', K = '#D8C29C', B = '#A9C0D2';
+const torn = (inner, s = 'torn') => `<g filter="url(#${s})">${inner}</g>`;
+const tape = (x, y, w, a) => `<rect x="${x}" y="${y}" width="${w}" height="15" fill="#E4DCCB" opacity=".85" transform="rotate(${a} ${x + w / 2} ${y + 7})"/>`;
+// arm strip from shoulder (x,y) toward angle a (deg, 0 = right, 90 = down)
+const arm = (x, y, a, l = 40, f = C) => `<rect x="0" y="-6.5" width="${l}" height="13" rx="6.5" fill="${f}" transform="translate(${x} ${y}) rotate(${a})"/>`;
+const ink = (d, w = 2.8) => `<g fill="none" stroke="${I}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${d}</g>`;
+const FACE = {
+  still: ink('<path d="M90 98v11M110 98v11"/>'),                       // default: two dashes
+  focus: ink('<path d="M93 103v9M113 103v9"/>'),                       // looking down at the card
+  side: ink('<path d="M95 99v10M115 99v10"/>'),                        // looking aside
+  flat: ink('<path d="M85 104h10M105 104h10"/>'),                      // deadpan / eyes closed
+  smirk: ink('<path d="M90 98v11M110 98v11M100 120h7"/>'),             // done: tiny one-sided line
+  shades: `<g fill="${I}"><rect x="78" y="96" width="20" height="12" rx="3"/><rect x="102" y="96" width="20" height="12" rx="3"/></g>${ink('<path d="M98 100h4"/>', 2.2)}`,
+};
+const char = (o) => `<svg width="${o.w || 170}" height="${(o.w || 170) * 1.15}" viewBox="0 0 200 230" overflow="visible">
+ ${o.back || ''}${torn((o.arms || '') + `<use href="#body" fill="${C}"/>` + (o.props || ''))}
+ ${tape(72, 22, 50, -6)}${FACE[o.f]}${o.over || ''}</svg>`;
+const DOWN = arm(60, 146, 105, 34) + arm(140, 146, 75, 34);
+const POSES = [
+  ['standing', '시작 화면, 빈 화면', { f: 'still', arms: DOWN }],
+  ['studying', '학습 카드 불러오는 중', { f: 'focus', arms: arm(62, 146, 40, 34) + arm(138, 146, 140, 34), props: `<rect x="64" y="150" width="76" height="50" fill="${K}" transform="rotate(-5 100 175)"/><rect x="74" y="168" width="44" height="4" fill="${I}" transform="rotate(-5 100 175)"/><rect x="74" y="180" width="30" height="4" fill="${I}" opacity=".5" transform="rotate(-5 100 175)"/>` }],
+  ['hmm', '검색 결과 없음', { f: 'side', arms: DOWN, back: torn(`<text x="150" y="74" font-family="Jost" font-weight="800" font-size="60" fill="${Y}">?</text>`, 'tornS') }],
+  ['done', '오늘 끝', { f: 'smirk', arms: arm(60, 146, 105, 34) + arm(138, 126, -82, 50), props: `<rect x="128" y="60" width="22" height="22" rx="6" fill="${C}"/>`, back: torn(`<path d="M150 22l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z" fill="${Y}"/>`, 'tornS') }],
+  ['Saturday', '토요일 · 할 일 없음', { f: 'shades', arms: DOWN, back: torn(`<circle cx="156" cy="46" r="28" fill="${Y}"/>`, 'tornS') }],
+  ['cheer', '응원 받았을 때', { f: 'still', arms: arm(60, 146, 105, 34) + arm(140, 128, -60, 46), props: `<circle cx="164" cy="88" r="12" fill="${Y}"/>`, over: ink('<path d="M176 70l6-6M182 84h8"/>', 2.4) }],
+  ['not yet', '"Not yet" 누른 뒤', { f: 'flat', arms: arm(56, 140, 160, 36) + arm(144, 140, 20, 36) }],
+  ['reminder', '밤 8시 알림', { f: 'flat', arms: DOWN, back: torn(`<path d="M168 30a22 22 0 1 0 14 38a18 18 0 1 1-14-38z" fill="${K}"/>`, 'tornS') }],
+];
+// stickers, 100x100. Pink removed: the heart is kraft and only used for cheers from parents.
+const ST = [
+  ['done', `<rect x="16" y="16" width="68" height="68" fill="${C}"/>`, ink('<path d="M30 52l13 13 28-30"/>', 6)],
+  ['streak', `<path d="M50 8c4 14 22 22 22 44a22 22 0 0 1-44 0c0-12 8-16 10-26 4 6 6 10 6 14 4-8 6-18 6-32z" fill="${Y}"/><path d="M50 50c3 6 10 10 10 18a10 10 0 0 1-20 0c0-6 6-10 10-18z" fill="${I}"/>`, ''],
+  ['bolt', `<path d="M58 6L22 56h24l-8 38 40-54H54z" fill="${Y}"/>`, ''],
+  ['star', `<path d="M50 8l11 26 28 2-21 18 7 28-25-15-25 15 7-28-21-18 28-2z" fill="${Y}"/>`, ''],
+  ['league', `<path d="M28 18h44v18c0 14-10 24-22 24S28 50 28 36z" fill="${Y}"/><rect x="44" y="58" width="12" height="14" fill="${K}"/><rect x="32" y="72" width="36" height="10" fill="${I}"/>`, ''],
+  ['sun', `<circle cx="50" cy="50" r="22" fill="${Y}"/>${[0, 45, 90, 135, 180, 225, 270, 315].map(a => `<rect x="78" y="46" width="14" height="8" rx="2" fill="${K}" transform="rotate(${a} 50 50)"/>`).join('')}`, ''],
+  ['high five', `<path d="M30 58c0-10 4-14 8-14V22c0-5 8-5 8 0v18-24c0-5 8-5 8 0v24-20c0-5 8-5 8 0v22-14c0-5 8-5 8 0v30c0 16-10 26-24 26S30 74 30 58z" fill="${Y}"/>`, ''],
+  ['from parents', `<path d="M50 84C20 64 12 48 14 36c2-14 20-20 36-4 16-16 34-10 36 4 2 12-6 28-36 48z" fill="${K}"/>`, ''],
+  ['words', `<rect x="18" y="22" width="64" height="58" fill="${I}"/><rect x="24" y="28" width="52" height="46" fill="${C}"/>`, `<text x="30" y="58" font-family="Jost" font-weight="800" font-size="22" fill="${I}">Aa</text><path d="M30 66h36" stroke="${B}" stroke-width="2"/>`],
+  ['Free Sat.', `<circle cx="50" cy="50" r="38" fill="${C}"/>`, `<circle cx="50" cy="50" r="33" fill="none" stroke="${I}" stroke-width="2"/><text x="50" y="47" text-anchor="middle" font-family="Jost" font-weight="700" font-size="13" fill="${I}">FREE</text><text x="50" y="62" text-anchor="middle" font-family="Jost" font-weight="700" font-size="11" fill="${I}">SATURDAY</text><circle cx="72" cy="30" r="5" fill="${Y}"/>`],
+];
+const sticker = (s, w = 86, f = 'torn') => `<svg width="${w}" height="${w}" viewBox="0 0 100 100" overflow="visible">${torn(s[1], f)}${s[2]}</svg>`;
+
+// Study UI v10: B (one white card) + D (index tab) = the "word card". Built for memorizing.
+const Q = { ink: '#1C1A18', sub: '#46413C', mute: '#857D73', y: '#F2C230', yl: '#FFE98A', bg: '#F4EFE4', line: '#EEE8DC' };
+const qBox = (y, inner, st = '') => `<div style="position:absolute;left:22px;right:22px;top:${y}px;${st}">${inner}</div>`;
+const qSpk = (s = 22) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" style="flex:none"><path d="M3 9v6h4l5 4V5L7 9z" fill="${Q.ink}"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" fill="none" stroke="${Q.ink}" stroke-width="2.2" stroke-linecap="round"/></svg>`;
+// memory meter: the app's real word states new → learning → review → mastered
+const qMeter = (n, label) => `<span style="display:inline-flex;align-items:center;gap:6px;font:600 12px Geist;color:${Q.mute}">${[0,1,2,3].map(i=>`<i style="display:block;width:16px;height:6px;border-radius:3px;background:${i<n?Q.ink:'#DDD5C7'}"></i>`).join('')}<span style="margin-left:2px">${label}</span></span>`;
+// THE WORD CARD: yellow index tab (part of speech) + white card with yellow top edge, rounded like B
+const qCard = (tab, inner, o = {}) => `<div>
+  <div style="display:flex;justify-content:space-between;align-items:flex-end"><span style="display:inline-block;background:${Q.y};padding:7px 14px 6px;border-radius:10px 10px 0 0;font:700 13px Jost;letter-spacing:.08em;color:${Q.ink}">${tab}</span>${o.right||''}</div>
+  <div style="background:#fff;border-top:5px solid ${Q.y};border-radius:0 16px 16px 16px;box-shadow:0 10px 28px rgba(70,50,20,.10);padding:${o.pad||'24px 22px'};${o.st||''}">${inner}</div></div>`;
+const qWord = (w, s = 44) => `<span style="font:700 ${s}px/1.05 Jost;letter-spacing:-.02em;color:${Q.ink}">${w}</span>`;
+const qPill = (t, on = 1) => `<span style="font:${on?700:500} 16px Geist;padding:6px 10px;border-radius:7px;${on?`background:${Q.yl};color:${Q.ink}`:`background:${Q.bg};color:${Q.sub}`}">${t}</span>`;
+const qTop = (l, r, p) => `<div style="position:absolute;left:22px;right:22px;top:20px;display:flex;justify-content:space-between;font:600 14px Geist;color:${Q.mute}"><span>${l}</span><span>${r}</span></div>${p==null?'':`<div style="position:absolute;left:22px;right:22px;top:48px;height:5px;border-radius:3px;background:#E6DED0"><div style="width:${p}%;height:5px;border-radius:3px;background:${Q.y}"></div></div>`}`;
+const qBtn = (t, pri, h = 56) => `<span style="flex:${pri?1.3:1};height:${h}px;border-radius:12px;display:flex;align-items:center;justify-content:center;font:700 ${h>48?16:14}px Geist;${pri?`background:${Q.ink};color:#fff`:`background:#fff;color:${Q.ink};box-shadow:inset 0 0 0 2px ${Q.ink}`}">${t}</span>`;
+const qPh = (inner) => `<div class="phone" style="background:${Q.bg};background-image:none">${inner}</div>`;
+const HLX = (t) => `<b style="color:${Q.ink};background:linear-gradient(transparent 58%,${Q.yl} 58%)">${t}</b>`;
+
+// 1. front: recall first. Only the word. The meaning space is empty on purpose.
+const s1 = () => qPh(`${qTop('Unit 8 · new', '3 / 10', 30)}
+ ${qBox(92, qCard('VERB', `<div style="display:flex;justify-content:space-between;align-items:center">${qWord('undermine', 40)}${qSpk(26)}</div>
+   <div style="height:190px;margin-top:22px;border-radius:12px;background:repeating-linear-gradient(135deg,#FBF8F2 0 10px,#F6F1E7 10px 20px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px">
+    <span style="font:600 17px Geist;color:${Q.sub}">What does it mean?</span><span style="font:500 14px Geist;color:${Q.mute}">Say it, then tap to check</span></div>
+   <div style="margin-top:16px;font:500 14px Geist;color:${Q.mute}">Hint: <b style="color:${Q.ink}">under</b> + <b style="color:${Q.ink}">mine</b> (to dig)</div>`, { right: qMeter(0, 'new') }))}
+ ${qBox(606, `<div style="display:flex">${qBtn('Show meaning', 1)}</div>`)}`);
+
+// 2. back: meaning big, two key synonyms, memory hook, one example, honest self-check
+const s2 = () => qPh(`${qTop('Unit 8 · new', '3 / 10', 30)}
+ ${qBox(76, qCard('VERB', `<div style="display:flex;justify-content:space-between;align-items:center">${qWord('undermine', 42)}${qSpk(26)}</div>
+   <div style="font:500 23px/1.4 Geist;color:${Q.ink};margin-top:18px">to weaken something gradually or secretly</div>
+   <div style="display:flex;gap:6px;margin-top:18px">${qPill('weaken')}${qPill('erode')}${qPill('subvert',0)}</div>
+   <div style="margin-top:18px;padding-top:14px;border-top:1.5px solid ${Q.line};font:500 14.5px/1.5 Geist;color:${Q.sub}"><b style="color:${Q.ink}">under</b> beneath + <b style="color:${Q.ink}">mine</b> to dig → dig beneath it and it gives way.</div>`, { right: qMeter(1, 'learning') }))}
+ ${qBox(432, `<div style="background:#FFFDF8;border-radius:12px;padding:14px 16px;font:400 16.5px/1.6 Geist;color:${Q.sub}"><span style="font:700 11px Geist;letter-spacing:.1em;color:${Q.mute};display:block;margin-bottom:4px">SCIENCE</span>Rising groundwater slowly ${HLX('undermines')} the foundation of coastal buildings.</div>`)}
+ ${qBox(574, `<div style="text-align:center;font:500 13px Geist;color:${Q.mute};margin-bottom:10px">Got it → back in 2 days · Not yet → again today</div><div style="display:flex;gap:12px">${qBtn('Not yet', 0)}${qBtn('Got it', 1)}</div>`)}`);
+
+// 3. list: the same card, small; meanings behind a shutter for quick recall
+const L3 = [['ADJ','prevalent','widespread; common in a particular place or time',['widespread','common'],3,'review',0],
+ ['VERB','accelerate','',[],1,'learning',1],['ADJ','coherent','',[],1,'learning',1]];
+const qShut = `<div style="height:46px;margin-top:12px;border-radius:10px;background:#2B2724;display:flex;align-items:center;padding:0 5px;gap:10px"><span style="width:36px;height:36px;border-radius:8px;background:${Q.y};display:flex;align-items:center;justify-content:center"><svg width="15" height="15" viewBox="0 0 16 16"><path d="M5 3l5 5-5 5" fill="none" stroke="#141312" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font:600 14px Geist;color:#EDE6DA">Slide to reveal</span></div>`;
+const s3 = () => qPh(`${qTop('Recall · Unit 8', '1 / 10', null)}
+ ${qBox(54, `<div style="font:500 14px Geist;color:${Q.sub}">Say the meaning, then slide.</div>`)}
+ ${qBox(88, L3.map(([t,w,d,s,n,lab,hid])=>`<div style="margin-bottom:14px">${qCard(t, `<div style="display:flex;justify-content:space-between;align-items:center">${qWord(w, 28)}${qSpk(20)}</div>
+   ${hid?qShut:`<div style="font:500 16.5px/1.45 Geist;color:${Q.ink};margin-top:8px">${d}</div><div style="display:flex;gap:6px;margin-top:10px">${s.map(x=>qPill(x)).join('')}</div><div style="display:flex;gap:8px;margin-top:12px">${qBtn('Missed it',0,40)}${qBtn('I knew it',1,40)}</div>`}`, { right: qMeter(n, lab), pad: '14px 16px' })}</div>`).join(''))}`);
+
+// 4. context question: the card holds the sentence; options are big
+const s4 = () => qPh(`${qTop('Words in context', '1 / 5', 20)}
+ ${qBox(76, qCard('FILL THE BLANK', `<div style="font:500 20px/1.5 Geist;color:${Q.ink}">Rumors spread by a jealous rival began to <span style="display:inline-block;min-width:110px;border-bottom:2.5px solid ${Q.ink};text-align:center;font-weight:700;background:linear-gradient(transparent 55%,${Q.yl} 55%)">undermine</span> the young manager's authority.</div>`, { pad: '20px 20px' }))}
+ ${qBox(300, [['publicize'],['imitate'],['undermine',1],['centralize']].map(([o,ok])=>`<div style="height:48px;margin-bottom:8px;border-radius:12px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;font:${ok?700:500} 18px Geist;color:${Q.ink};background:#fff;box-shadow:${ok?`inset 0 0 0 2.5px ${Q.ink},0 6px 16px rgba(70,50,20,.10)`:'0 1px 3px rgba(70,50,20,.08)'};${ok?'':'opacity:.6'}">${o}${ok?`<span style="width:28px;height:28px;border-radius:50%;background:${Q.y};display:flex;align-items:center;justify-content:center;font:800 15px Geist">✓</span>`:''}</div>`).join(''))}
+ ${qBox(532, `<div style="font:500 15px/1.5 Geist;color:${Q.sub}"><b style="color:${Q.ink}">Why:</b> losing trust little by little = authority weakened gradually.</div>`)}
+ ${qBox(606, `<div style="display:flex">${qBtn('Next', 1)}</div>`)}`);
+
+// 5. done: the words you just learned, as tabs; numbers; when they come back
+const s5 = () => qPh(`${qTop('Session done', '', null)}
+ ${qBox(58, `<div style="font:700 60px/1 Jost;letter-spacing:-.03em;color:${Q.ink}">+10</div><div style="font:600 19px Geist;color:${Q.ink};margin-top:6px">words today · 9 of 10 right</div>`)}
+ ${qBox(176, qCard('TODAY\'S WORDS', `<div style="display:flex;flex-wrap:wrap;gap:6px">${['prevalent','comprehension','accelerate','coherent','resentment','rationality','contradict','illustrate','essence','undermine'].map((w,i)=>`<span style="font:700 15px Jost;padding:6px 10px;border-radius:7px;${i===6?`background:#fff;box-shadow:inset 0 0 0 2px ${Q.ink}`:`background:${Q.bg}`};color:${Q.ink}">${w}</span>`).join('')}</div>
+   <div style="font:500 13px Geist;color:${Q.mute};margin-top:12px">Outlined = missed once. It comes back first tomorrow.</div>`, { pad: '18px 18px' }))}
+ ${qBox(506, `<div style="display:flex;justify-content:space-between;font:600 14px Geist;color:${Q.sub};padding:0 4px"><span>Next review <b style="color:${Q.ink}">in 2 days</b></span><span><b style="color:${Q.ink}">12</b>-day streak · <b style="color:${Q.ink}">#2</b></span></div>`)}
+ ${qBox(556, `<div style="display:flex">${qBtn('5 more words', 1)}</div>`)}
+ ${qBox(622, `<div style="display:flex">${qBtn('Done for today', 0)}</div>`)}`);
+
+
+// Full app v11: notebook screens (ruled paper, paper-cut character, stickers, label tape) + clean study screens (word card).
+// Shared parts with the word card: white rounded card + yellow index tab, Jost Bold headings, ink buttons r12.
+const zLINE = (s) => `<div style="display:inline-flex;align-items:stretch;box-shadow:0 1px 3px rgba(60,45,25,.16)"><span style="background:#F2C230;padding:${s*.16}px ${s*.28}px;border-radius:${s*.14}px 0 0 ${s*.14}px;font:800 ${s}px/1 Jost;color:#24211F">A's</span><span style="background:#FFFDF8;padding:${s*.16}px ${s*.3}px;border-left:${s*.06}px solid #F2C230;font:500 ${s}px/1 Jost;color:#24211F">Saturday</span></div>`;
+const zLAB = (t, o = {}) => `<span style="display:inline-flex;align-items:center;background:${o.bg||'#24211F'};color:${o.fg||'#F5EFE1'};padding:${o.pad||'5px 10px'};border-radius:2px;transform:rotate(${o.rot??-2}deg);box-shadow:0 1px 2px rgba(0,0,0,.25);font:600 ${o.size||11}px/1 Jost;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap">${t}</span>`;
+const NOTE = 'background-color:#F5EFE1;background-image:linear-gradient(90deg,transparent 35px,#E7B4A8 35px,#E7B4A8 36px,transparent 36px),repeating-linear-gradient(180deg,transparent 0,transparent 25px,#DCE3E8 25px,#DCE3E8 26px)';
+const zPh = (inner, note = true) => `<div class="phone" style="${note ? NOTE : `background:${Q.bg};background-image:none`}">${inner}</div>`;
+const zB = (y, inner, st = '', l = 48, r = 18) => `<div style="position:absolute;left:${l}px;right:${r}px;top:${y}px;${st}">${inner}</div>`;
+const zH = (t, s = 30) => `<span style="font:700 ${s}px/1.1 Jost;letter-spacing:-.02em;color:${Q.ink}">${t}</span>`;
+const zM = 'font:500 13px Geist;color:' + Q.mute;
+const zTabs = (a) => `<div class="tab" style="height:58px;background:#FFFDF8;border-top:1px solid #E3D9C8;font:600 13px Geist">${[['Today'],['Words'],['Team'],['Me']].map(([t])=>t===a?`<b style="color:${Q.ink};background:none;box-shadow:inset 0 -3px 0 ${Q.y};padding:6px 4px">${t}</b>`:`<span style="color:#A29A8E">${t}</span>`).join('')}</div>`;
+const zBtn = (t, pri = 1, h = 50) => `<div style="height:${h}px;border-radius:12px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;font:700 15px Geist;${pri?`background:${Q.ink};color:#fff`:`background:#fff;color:${Q.ink};box-shadow:inset 0 0 0 2px ${Q.ink}`}"><span>${t}</span><span>→</span></div>`;
+const zSt = (k, w = 22) => sticker(ST[k], w, 'tornS');
+const zWeek = (done, sat) => `<div style="display:grid;grid-template-columns:repeat(7,1fr);text-align:center">${['M','T','W','T','F','S','S'].map((d,i)=>`<div><div style="height:28px;display:flex;justify-content:center;align-items:center">${i<done?zSt(0,22):i===5&&sat?zSt(5,24):''}</div><span style="font:600 11px Geist;color:${i===done&&!sat?Q.ink:Q.mute};${i===done&&!sat?`box-shadow:inset 0 -2px 0 ${Q.y}`:''}">${d}</span></div>`).join('')}</div>`;
+
+// ---------- notebook screens ----------
+const today = () => zPh(`
+ ${zB(14, `<div style="display:flex;justify-content:space-between;align-items:center;height:38px">${zLINE(13)}<span style="${zM}">Thu · Dec 24</span></div>`)}
+ ${zB(68, zLAB('Day 4 of 5'))}
+ ${zB(102, `${zH('Thursday.', 34)}<div style="font:500 17px Geist;color:${Q.sub};margin-top:4px">One more day after this.</div>`)}
+ ${zB(178, qCard("TODAY'S PLAN", `<div style="display:grid;grid-template-columns:repeat(3,1fr)">${[['10','new'],['18','review'],['15','min']].map(([a,b])=>`<div>${zH(a,28)}<div style="${zM};margin-top:2px">${b}</div></div>`).join('')}</div>
+   <div style="font:500 14px Geist;color:${Q.sub};margin:14px 0 14px">Starts with <b style="color:${Q.ink};background:linear-gradient(transparent 58%,${Q.yl} 58%)">undermine</b></div>${zBtn('Start')}`, { pad: '16px 18px', right: `<span style="${zM};margin-bottom:4px">${zSt(1,18)}12-day streak</span>` }))}
+ ${zB(420, zWeek(3, false))}
+ ${zB(492, `<div style="font:700 11px Geist;letter-spacing:.1em;color:${Q.mute};line-height:26px">CHEERS</div>
+   ${[[7,'Mom','7:40 PM'],[2,'Jun sent a bolt','6:15 PM']].map(([k,n,t])=>`<div style="height:26px;display:flex;justify-content:space-between;align-items:center;font:500 14px Geist;color:${Q.ink}"><span style="display:flex;align-items:center;gap:8px">${zSt(k,20)}${n}</span><span style="${zM}">${t}</span></div>`).join('')}`)}
+ ${zTabs('Today')}`);
+
+const words = () => zPh(`
+ ${zB(18, `<div style="display:flex;justify-content:space-between;align-items:center">${zH('Words', 30)}<span style="${zM}">264 / 650</span></div>`)}
+ ${zB(64, `<div style="height:36px;border-radius:10px;background:#fff;box-shadow:inset 0 0 0 1.5px #DDD3C3;display:flex;align-items:center;padding:0 12px;${zM}">Search 650 words</div>`)}
+ ${zB(116, zLAB('Essential · 1–35', {rot:1.5}))}
+ ${zB(150, qCard('UNIT 27', `<div style="display:flex;justify-content:space-between;align-items:baseline">${zH('6 of 10', 22)}<span style="${zM}">in progress</span></div>
+   <div style="height:6px;border-radius:3px;background:#EEE8DC;margin:10px 0 12px"><div style="width:60%;height:6px;border-radius:3px;background:${Q.y}"></div></div>
+   ${[['undermine',2],['tenuous',1],['corroborate',1],['pragmatic',0]].map(([w,n])=>`<div style="display:flex;justify-content:space-between;align-items:center;height:30px;border-top:1px solid ${Q.line}"><span style="font:700 16px Jost;color:${Q.ink}">${w}</span>${qMeter(n,'')}</div>`).join('')}`, { pad: '14px 16px' }))}
+ ${zB(440, [['Unit 26','10 / 10',3],['Unit 25','10 / 10',3]].map(([u,c,k])=>`<div style="height:52px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #D9CFBF"><span style="font:700 16px Jost;color:${Q.ink}">${u}</span><span style="display:flex;align-items:center;gap:8px;${zM}">${c}${zSt(k,22)}</span></div>`).join(''))}
+ ${zB(552, `<div style="display:flex;justify-content:space-between;align-items:center;height:40px">${zLAB('Unit 28',{rot:-1.5,bg:'#FFFDF8',fg:'#8C857C'})}<span style="${zM}">opens after Unit 27</span></div>`)}
+ ${zTabs('Words')}`);
+
+const ROWS = [['1','Jun','1 h 30 m'],['2','Mia','1 h 12 m','you'],['3','Sora','1 h 08 m'],['line','Top 3 move up'],['4','Hana','48 m'],['5','Leo','41 m']];
+const league = () => zPh(`
+ ${zB(18, `<div style="display:flex;justify-content:space-between;align-items:center">${zH('Team', 30)}${zLAB('Week 52',{rot:2})}</div>`)}
+ ${zB(66, `<div style="display:grid;grid-template-columns:1fr 1fr;height:34px;border-radius:10px;background:#EDE5D5;padding:3px;font:600 13px Geist;text-align:center"><span style="line-height:28px;color:${Q.mute}">My team</span><span style="line-height:28px;background:#fff;border-radius:8px;color:${Q.ink};box-shadow:0 1px 2px rgba(0,0,0,.08)">League</span></div>`)}
+ ${zB(118, `<div style="display:flex;align-items:center;gap:14px">${zH('#2', 46)}<div><div style="font:600 15px Geist;color:${Q.ink}">Silver league</div><div style="${zM}">ends Sunday 9 PM</div></div><span style="margin-left:auto">${zSt(4,40)}</span></div>`)}
+ ${zB(190, qCard('THIS WEEK', ROWS.map(r=>r[0]==='line'?`<div style="height:26px;display:flex;align-items:center;gap:8px;font:700 10px Geist;letter-spacing:.1em;color:${Q.mute}"><span style="flex:1;border-top:1.5px dashed #CFC6B6"></span>TOP 3 MOVE UP<span style="flex:1;border-top:1.5px dashed #CFC6B6"></span></div>`:`<div style="height:42px;display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;${r[3]?`background:${Q.yl};margin:0 -10px;padding:0 10px;border-radius:8px`:''}"><span style="font:700 15px Jost;color:${Q.mute}">${r[0]}</span><span style="font:${r[3]?700:600} 15px Geist;color:${Q.ink}">${r[1]}${r[3]?' (you)':''}</span><span style="font:600 13px Geist;color:${Q.sub}">${r[2]}</span></div>`).join(''), { pad: '10px 16px' }))}
+ ${zB(560, `<div style="${zM};line-height:20px">Ranked by real study time. Idle time does not count.</div>`)}
+ ${zTabs('Team')}`);
+
+const MEM = [['Jun',[1,1,1,1,0]],['Sora',[1,1,0,1,0]],['Mia',[1,1,1,1,0]],['Hana',[1,0,1,0,0]]];
+const myteam = () => zPh(`
+ ${zB(18, `<div style="display:flex;justify-content:space-between;align-items:center">${zH('Team', 30)}${zLAB('Week 52',{rot:2})}</div>`)}
+ ${zB(66, `<div style="display:grid;grid-template-columns:1fr 1fr;height:34px;border-radius:10px;background:#EDE5D5;padding:3px;font:600 13px Geist;text-align:center"><span style="line-height:28px;background:#fff;border-radius:8px;color:${Q.ink};box-shadow:0 1px 2px rgba(0,0,0,.08)">My team</span><span style="line-height:28px;color:${Q.mute}">League</span></div>`)}
+ ${zB(122, qCard('ROOM 204 CREW', `<div style="display:grid;grid-template-columns:1fr repeat(5,26px);row-gap:6px;align-items:center">
+   <span></span>${['M','T','W','T','F'].map(d=>`<span style="text-align:center;font:600 11px Geist;color:${Q.mute}">${d}</span>`).join('')}
+   ${MEM.map(([n,d])=>`<span style="font:${n==='Mia'?700:600} 15px Geist;color:${Q.ink}">${n}${n==='Mia'?' (you)':''}</span>${d.map(x=>`<span style="display:flex;justify-content:center">${x?zSt(0,18):`<span style="color:#CFC6B6">–</span>`}</span>`).join('')}`).join('')}</div>
+   <div style="display:flex;justify-content:space-between;font:600 13px Geist;color:${Q.sub};margin-top:14px"><span>3 of 4 reached the goal</span><span>4 days</span></div>
+   <div style="height:6px;border-radius:3px;background:#EEE8DC;margin-top:8px"><div style="width:75%;height:6px;border-radius:3px;background:${Q.y}"></div></div>`, { pad: '14px 16px' }))}
+ ${zB(392, `<div style="font:700 11px Geist;letter-spacing:.1em;color:${Q.mute};line-height:26px">CHEER A FRIEND</div>
+   ${[['Hana','2 days this week'],['Sora','3-day streak']].map(([n,d])=>`<div style="height:52px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #D9CFBF"><span><b style="font:600 15px Geist;color:${Q.ink}">${n}</b><span style="${zM};margin-left:8px">${d}</span></span><span style="display:flex;gap:6px">${[2,3,6].map(k=>`<span style="width:34px;height:32px;border-radius:8px;background:#fff;box-shadow:0 1px 3px rgba(70,50,20,.12);display:flex;align-items:center;justify-content:center">${zSt(k,18)}</span>`).join('')}</span></div>`).join('')}`)}
+ ${zB(522, `<div style="${zM}">Stickers only. No chat.</div>`)}
+ ${zTabs('Team')}`);
+
+const me = () => zPh(`
+ ${zB(18, `<div style="display:flex;justify-content:space-between;align-items:center">${zH('Me', 30)}<span style="${zM}">Mia</span></div>`)}
+ ${zB(70, qCard('PROGRESS', `<div style="display:flex;justify-content:space-between;align-items:baseline">${zH('264', 30)}<span style="${zM}">of 650 words</span></div>
+   <div style="height:8px;border-radius:4px;background:#EEE8DC;margin:10px 0"><div style="width:41%;height:8px;border-radius:4px;background:${Q.y}"></div></div>
+   <div style="display:flex;justify-content:space-between;font:500 13px Geist;color:${Q.sub}"><span>90-day plan · day 41</span><span>finish Mar 3</span></div>`, { pad: '14px 16px' }))}
+ ${zB(222, `<div style="display:flex;gap:10px;align-items:center">${[1,3,4,8].map(k=>zSt(k,34)).join('')}<span style="${zM};margin-left:4px">4 badges</span></div>`)}
+ ${zB(282, [['Korean meaning','Off'],['Text size','Large'],['Daily reminder','8:00 PM'],['Sound and vibration','On'],['Parent link','Shared'],['Account','mia@…']].map(([a,b])=>`<div style="height:52px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #D9CFBF;font:500 15px Geist;color:${Q.ink}"><span>${a}</span><span style="${zM}">${b} ›</span></div>`).join(''))}
+ ${zTabs('Me')}`);
+
+// ---------- clean study screens (word card, no ruled lines) ----------
+const study1 = () => s1(); const study2 = () => s2();
+
+const done = () => zPh(`
+ ${zB(14, `<div style="display:flex;justify-content:space-between;align-items:center;height:38px">${zLINE(13)}<span style="${zM}">Thu · Dec 24</span></div>`)}
+ <div style="position:absolute;right:14px;top:56px">${char({...POSES[3][2], w:104})}</div>
+ ${zB(70, zLAB('Done · 4 / 5'))}
+ ${zB(106, `${zH('+10', 56)}<div style="font:600 17px Geist;color:${Q.ink};margin-top:6px">words today</div><div style="${zM};margin-top:2px">9 of 10 right · 14 min</div>`)}
+ ${zB(222, qCard("TODAY'S WORDS", `<div style="display:flex;flex-wrap:wrap;gap:6px">${['prevalent','comprehension','accelerate','coherent','resentment','rationality','contradict','illustrate','essence','undermine'].map((w,i)=>`<span style="font:700 14px Jost;padding:5px 9px;border-radius:7px;${i===6?`background:#fff;box-shadow:inset 0 0 0 2px ${Q.ink}`:`background:${Q.bg}`};color:${Q.ink}">${w}</span>`).join('')}</div><div style="${zM};margin-top:10px">Outlined = comes back first tomorrow.</div>`, { pad: '14px 16px' }))}
+ ${zB(494, `<div style="background:#fff;border-radius:12px;padding:9px 14px;box-shadow:0 2px 8px rgba(70,50,20,.08);display:flex;gap:10px;align-items:center">${zSt(2,26)}<div style="font:500 13.5px Geist;color:${Q.ink}"><b>Send Jun a bolt?</b><div style="${zM}">he is on day 12</div></div></div>`)}
+ ${zB(560, zBtn('5 more words'))}
+ ${zB(620, zBtn('Done for today', 0))}`);
+
+const saturday = () => zPh(`
+ ${zB(14, `<div style="display:flex;justify-content:space-between;align-items:center;height:38px">${zLINE(13)}<span style="${zM}">Sat · Dec 26</span></div>`)}
+ <div style="position:absolute;left:50%;top:80px;transform:translateX(-50%)">${char({...POSES[4][2], w:150})}</div>
+ <div style="position:absolute;right:24px;top:92px">${zLAB('Free Saturday',{rot:-8,size:13})}</div>
+ ${zB(286, `<div style="text-align:center">${zH("It's Saturday.", 30)}<br>${zH('Nothing due.', 30)}<div style="${zM};margin-top:8px">You finished all five weekdays.</div></div>`, '', 36, 18)}
+ ${zB(400, zWeek(5, true))}
+ ${zB(470, qCard('IF YOU FEEL LIKE IT', [["Last 50 words",'look back'],['Sprint: 20 words','3 min']].map(([a,b],i)=>`<div style="height:44px;display:flex;justify-content:space-between;align-items:center;${i?`border-top:1px solid ${Q.line}`:''};font:600 15px Geist;color:${Q.ink}"><span>${a}</span><span style="${zM}">${b} →</span></div>`).join(''), { pad: '6px 16px' }))}
+ ${zTabs('Today')}`);
+
+const parent = () => zPh(`
+ ${zB(14, `<div style="display:flex;justify-content:space-between;align-items:center;height:38px">${zLINE(13)}<span style="${zM}">Parent view</span></div>`)}
+ ${zB(66, zLAB("Mia's week",{rot:-1.5}))}
+ ${zB(100, `${zH('5 days this week.', 26)}<div style="font:500 16px Geist;color:${Q.sub};margin-top:4px">72 minutes in total</div>`)}
+ ${zB(168, zWeek(5, true))}
+ ${zB(234, qCard('PROGRESS', `<div style="display:grid;grid-template-columns:1fr 1fr;row-gap:12px">${[['264 / 650','words learned'],['86%','answers correct'],['Day 41','of 90-day plan'],['Mar 3','expected finish']].map(([a,b])=>`<div>${zH(a,21)}<div style="${zM};margin-top:2px">${b}</div></div>`).join('')}</div>`, { pad: '14px 16px' }))}
+ ${zB(408, `<div style="font:700 11px Geist;letter-spacing:.1em;color:${Q.mute};line-height:26px">TRICKY THIS WEEK</div><div style="font:700 16px Jost;color:${Q.ink};line-height:26px">tenuous · ambivalent · corroborate</div>`)}
+ ${zB(478, `<div style="font:700 11px Geist;letter-spacing:.1em;color:${Q.mute};line-height:26px">SEND MIA A CHEER</div><div style="display:flex;gap:8px;margin-top:4px">${[[7,'Proud of you'],[3,'Great week'],[6,'High five']].map(([k,t])=>`<div style="flex:1;height:64px;border-radius:12px;background:#fff;box-shadow:0 2px 8px rgba(70,50,20,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font:600 11.5px Geist;color:${Q.ink}">${zSt(k,26)}${t}</div>`).join('')}</div>`)}
+ ${zB(590, `<div style="${zM};line-height:20px">Private link. Other students are never shown.<br><u>Email settings</u> · <u>Turn off this link</u></div>`)}`);
+
+const email = () => zPh(`
+ <div style="position:absolute;left:0;right:0;top:0;height:74px;background:#fff;border-bottom:1px solid #E3D9C8;padding:12px 16px;font:400 12px/18px Pretendard;color:${Q.mute}"><b style="color:${Q.ink};font-size:13.5px">Mia의 이번 주: 5일, 72분</b><br>A's Saturday · 받는 사람: 나<br>일요일 오후 7:00</div>
+ <div style="position:absolute;left:18px;right:18px;top:96px;font-family:Pretendard,Geist,sans-serif">${qCard('WEEKLY', `
+  <div style="display:flex;justify-content:space-between;align-items:center">${zLINE(11)}${zSt(3,22)}</div>
+  <div style="font:700 19px/28px Pretendard;color:${Q.ink};margin-top:12px">Mia가 이번 주 5일 공부했어요</div>
+  <div style="display:flex;gap:5px;margin:10px 0 8px">${['월','화','수','목','금','토','일'].map((d,i)=>`<div style="text-align:center;font-size:10.5px;color:${Q.mute}"><div style="width:30px;height:30px;line-height:30px;border-radius:8px;background:${i<5?Q.y:'#EFE8DA'};color:${Q.ink};font:800 14px Geist">${i<5?'✓':''}</div>${d}</div>`).join('')}</div>
+  ${[['공부한 날','5 / 7'],['공부 시간','72분'],['배운 단어','264 / 650'],['정답률','86%']].map(([a,b])=>`<div style="display:flex;justify-content:space-between;height:34px;align-items:center;border-bottom:1px solid ${Q.line};font-size:13px"><span style="color:${Q.sub}">${a}</span><b style="color:${Q.ink}">${b}</b></div>`).join('')}
+  <div style="font-size:12.5px;margin-top:10px;color:${Q.ink}"><b>헷갈린 단어</b> · tenuous, ambivalent</div>
+  <div style="font-size:12.5px;line-height:20px;margin-top:8px;color:${Q.sub}">평일 5일을 모두 채우고 토요일은 쉬었어요.</div>
+  <div style="margin-top:12px;height:44px;border-radius:12px;background:${Q.ink};color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font:700 14px Pretendard"><span>Mia 화면 열기</span><span>→</span></div>`, { pad: '16px' })}
+  <div style="font-size:10.5px;line-height:17px;color:${Q.mute};margin-top:12px">주식회사 위누 · asat@weenu.com<br>주간 리포트 끄기 · 모든 메일 끄기</div></div>`, false).replace(`background:${Q.bg};background-image:none`, `background:#F4EFE4;background-image:none`);
+
+const cell = (f, n, d) => `<div style="width:330px">${f()}<div style="margin-top:12px;font:700 15px Pretendard;color:${Q.ink}">${n}</div><div style="font:400 12.5px/20px Pretendard;color:#4A4540;margin-top:3px">${d}</div></div>`;
+document.write(`<h1>A's Saturday — full app v11</h1>
+<p class="lede"><b>노트 화면</b>(줄노트 배경, 종이 오리기 캐릭터, 스티커, 라벨 테이프)과 <b>공부 화면</b>(줄 없는 크림 배경 + 단어 카드)을 같은 부품으로 이었습니다. 두 화면이 공유하는 것: <b>흰 카드 + 노란 인덱스 탭</b>(모든 카드), <b>Jost Bold 제목</b>, <b>먹색 둥근 버튼</b>, <b>노랑은 진행·핵심어·내 줄에만</b>. 그래서 노트에서 공부로 들어갈 때 배경 줄만 사라지고, 카드와 글자는 그대로 이어집니다.</p>
+<div class="sheet" style="background-image:none;padding:26px 30px"><h2><em>01</em>탭 화면 (노트)</h2>
+<div style="display:flex;gap:24px;align-items:flex-start;margin-top:14px">
+ ${cell(today,'Today','오늘 계획 카드 하나에 숫자 세 개와 Start. 요일 스티커, 응원 목록.')}
+ ${cell(words,'Words','진행 중인 단원이 카드로. 단어마다 기억 막대(공부 화면과 같은 것). 끝난 단원은 별 스티커.')}
+ ${cell(league,'Team · League','순위표도 같은 카드. 내 줄은 노란 형광. 트로피 스티커.')}
+ ${cell(myteam,'Team · My team','친구 4명의 요일 체크(스티커)와 팀 목표. 응원은 스티커만.')}
+ ${cell(me,'Me','진행 카드, 배지 스티커, 설정(한국어 뜻, 글자 크기, 알림, 소리).')}
+</div></div>
+<div class="sheet" style="background-image:none;padding:26px 30px"><h2><em>02</em>공부 → 마무리 → 토요일</h2>
+<div style="display:flex;gap:24px;align-items:flex-start;margin-top:14px">
+ ${cell(study1,'공부 · 앞면','줄노트를 걷어 내고 단어 카드만. 먼저 떠올리기.')}
+ ${cell(study2,'공부 · 뒷면','뜻 23px, 핵심 동의어, 어원 연상, 예문 하나.')}
+ ${cell(done,'마무리 (노트로 복귀)','다시 노트 배경. 해냈다 캐릭터, 오늘 단어 카드, 친구에게 번개.')}
+ ${cell(saturday,'토요일','선글라스 캐릭터와 FREE SATURDAY 라벨. 할 일 없음, 원하면 복습.')}
+ ${cell(()=>zPh(`${zB(40, `<div style="text-align:center;margin-top:40px">${char({...POSES[2][2], w:120})}</div>`)}${zB(300, `<div style="text-align:center">${zH('No words found', 24)}<div style="${zM};margin-top:8px">Check the spelling and try again.</div></div>`, '', 36, 18)}${zB(400, `<div style="height:40px;border-radius:10px;background:#fff;box-shadow:inset 0 0 0 1.5px #DDD3C3;display:flex;align-items:center;padding:0 12px;font:500 14px Geist;color:${Q.ink}">undermien</div>`)}${zB(456, `<div style="${zM}">Did you mean <b style="color:${Q.ink}">undermine</b>?</div>`)}${zTabs('Words')}`),'빈 화면','검색 결과 없음 같은 순간에만 "갸웃" 캐릭터.')}
+</div></div>
+<div class="sheet" style="background-image:none;padding:26px 30px"><h2><em>03</em>부모</h2>
+<div style="display:flex;gap:24px;align-items:flex-start;margin-top:14px">
+ ${cell(parent,'부모 화면 (링크)','같은 노트와 카드. 숫자 네 개, 헷갈린 단어, 스티커 응원 세 가지.')}
+ ${cell(email,'부모 주간 메일','메일도 같은 탭 카드. 남색을 먹색과 노랑으로.')}
+ <div style="width:690px;font:400 14px/26px Pretendard;color:#3C3834;padding-top:8px">
+  <b>화면별 규칙</b><br>
+  · <b>노트 배경</b>: Today, Words, Team, Me, 마무리, 토요일, 빈 화면, 부모 화면<br>
+  · <b>줄 없는 배경 + 단어 카드</b>: 외우는 흐름(앞면, 뒷면, 가림막, 문맥 문제)만<br>
+  · <b>캐릭터</b>: 마무리(해냈다), 토요일(선글라스), 빈 화면(갸웃), 알림(졸림)에만. 탭 화면과 공부 화면에는 없음<br>
+  · <b>스티커</b>: 요일 체크, 응원, 배지, 리그 트로피. 이모지 대신 전부 스티커<br>
+  · <b>라벨 테이프</b>: 화면당 하나(Day 4 of 5, Week 52, Done, Free Saturday)<br>
+  · <b>카드</b>: 어디서나 흰 카드 + 노란 탭. 탭 글씨만 화면에 맞게(TODAY'S PLAN, UNIT 27, THIS WEEK, VERB…)</div>
+</div></div>
+<p class="note">Mia, Jun, Sora, Hana, Leo는 시안용 가짜 이름입니다.</p>`);
+</script></body></html>
