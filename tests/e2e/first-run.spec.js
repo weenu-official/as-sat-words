@@ -685,3 +685,21 @@ test("typing practice: on by default under the word card, off with one tap, back
   await page.check("#tyOpt");
   expect(await page.evaluate(() => localStorage.getItem(LS + ":typeit"))).toBe("on");
 });
+
+test("news: a returning student sees the A's Saturday notice once; a new student never does", async ({ page }) => {
+  await signIn(page, "news.student@example.com");
+  await expect(page.locator(".qc.news")).toHaveCount(0);           // brand new: nothing to explain
+  await page.click("#go");
+  let answered = 0;
+  for (let k = 0; k < 60 && answered < 2; k++) { const r = await step(page); if (r === "answered") answered++; if (r === "none" || r === "end") break; }
+  await page.click("#quit");
+  await expect.poll(() => flushed(page)).toBe(0);
+  await page.reload(); await expect(page.locator("#go")).toBeVisible();
+  const news = page.locator(".qc.news");
+  await expect(news).toContainText("We have a new name: A's Saturday");
+  await expect(news).toContainText("Turn it off in Settings");
+  await news.getByRole("button", { name: "Got it" }).click();
+  await expect(news).toHaveCount(0);
+  await page.reload(); await expect(page.locator("#go")).toBeVisible();
+  await expect(page.locator(".qc.news")).toHaveCount(0);           // once only
+});

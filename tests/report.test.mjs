@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
-import { due, reminderDue, localParts, recipient, langOf, stats, render, coachLine, T, LANGS } from "../supabase/functions/_shared/report.mjs";
+import { due, reminderDue, newsDue, NEWS, localParts, recipient, langOf, stats, render, coachLine, T, LANGS } from "../supabase/functions/_shared/report.mjs";
 const require = createRequire(import.meta.url);
 const C = require("../public/app/core.js");
 const W = Array.from({ length: 30 }, (_, i) => "w" + String(i + 1).padStart(2, "0"));
@@ -140,4 +140,15 @@ test("R13 the student's name, English words, brand and catchphrase are marked so
   assert.ok(ko.html.includes(nt("A&#39;s Saturday") + " 열기"), "button keeps the brand");
   assert.ok(ko.html.includes(nt("Learn with friends. Cheer from parents. Free Saturday.")), "slogan stays English");
   assert.ok(!ko.html.includes("Weenu Co., Ltd."));
+});
+
+test("R20 news push: once per account, 16:00 to 19:59 local, only between the from and until days, only with reminders on", () => {
+  const p = { push_reminder: true, timezone: "Asia/Seoul" };
+  assert.deepEqual(newsDue(p, at("2026-12-30T07:00:00Z")), { kind: "milestone", period: NEWS.id }, "16:00 Seoul on the first day");
+  assert.equal(newsDue(p, at("2026-12-30T06:59:00Z")), null, "15:59: too early");
+  assert.equal(newsDue(p, at("2026-12-30T11:00:00Z")), null, "20:00: the reminder's hour, not the news");
+  assert.equal(newsDue(p, at("2026-12-29T08:00:00Z")), null, "before the from day");
+  assert.equal(newsDue(p, at("2027-01-07T08:00:00Z")), null, "after the until day");
+  assert.equal(newsDue({ ...p, push_reminder: false }, at("2026-12-30T08:00:00Z")), null, "reminders turned off: no news push");
+  assert.ok(!/SAT®|에이/.test(NEWS.title + NEWS.body) && NEWS.title.length <= 40, "short, plain text");
 });

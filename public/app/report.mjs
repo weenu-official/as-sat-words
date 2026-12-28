@@ -39,6 +39,18 @@ export function reminderDue(profile, now, studiedToday) {
 }
 export const PUSH_TEXT = { title: "A's Saturday", body: "Today's words are ready. 5 minutes counts." };
 
+// One-time news push to devices that turned on reminders: once per account, in the late afternoon of the
+// student's own day (16:00 to 19:59, before the usual 20:00 reminder), only between the from and until days.
+export const NEWS = { id: "news-2026-12-saturday", from: "2026-12-30", until: "2027-01-06",
+  title: "A new name: A's Saturday", body: "Same words, same progress. New look, weekday checks for your team, and cheers from parents.",
+  url: "/app/?src=push_news" };
+export function newsDue(profile, now, news = NEWS) {
+  if (!profile.push_reminder || !news) return null;
+  const t = localParts(now, profile.timezone || "UTC");
+  if (t.day < news.from || t.day > news.until || t.hour < 16 || t.hour >= 20) return null;
+  return { kind: "milestone", period: news.id };   // notification_log allows these kinds; the period makes it once per account
+}
+
 export const recipient = (profile, accountEmail) => {
   const e = (profile.report_email || "").trim();
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e) ? e : accountEmail;

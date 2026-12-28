@@ -6,7 +6,7 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
 import "../_shared/core.js";
 import "../_shared/units.js";
-import { due, reminderDue, localParts, PUSH_TEXT, recipient, langOf, stats, render } from "../_shared/report.mjs";
+import { due, reminderDue, newsDue, NEWS, localParts, PUSH_TEXT, recipient, langOf, stats, render } from "../_shared/report.mjs";
 import webpush from "npm:web-push@3.6.7";
 
 const C = (globalThis as any).ASCore;
@@ -130,6 +130,21 @@ Deno.serve(async (req) => {
     if (byUser.size) {
       const { data: profs } = await admin.from("profiles").select("user_id,timezone,remind_time,push_reminder").in("user_id", [...byUser.keys()]);
       for (const p of profs ?? []) {
+        // the one-time news push (see NEWS in _shared/report.mjs); it does not replace the daily reminder
+        const nd = newsDue(p, now);
+        if (nd && !(await admin.from("notification_log").insert({ user_id: p.user_id, channel: "push", kind: nd.kind, period: nd.period })).error) {
+          let sent = 0, err = "";
+          for (const s of byUser.get(p.user_id)!) {
+            try {
+              await webpush.sendNotification({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } },
+                JSON.stringify({ title: NEWS.title, body: NEWS.body, url: NEWS.url, tag: "news" }), { TTL: 12 * 3600 });
+              sent++;
+            } catch (e: any) { err = String(e?.statusCode || e?.message || e).slice(0, 200); }
+          }
+          await admin.from("notification_log").update(sent ? { status: "sent", sent_at: new Date().toISOString() } : { status: "failed", error: err })
+            .eq("user_id", p.user_id).eq("channel", "push").eq("kind", nd.kind).eq("period", nd.period);
+          result[sent ? "news_sent" : "news_failed"] = (result[sent ? "news_sent" : "news_failed"] || 0) + 1;
+        }
         const day = localParts(now, p.timezone || "UTC").day;
         const { count } = await admin.from("learning_events").select("id", { count: "exact", head: true })
           .eq("user_id", p.user_id).eq("local_day", day).in("kind", ["answer", "seen", "claim_known"]);

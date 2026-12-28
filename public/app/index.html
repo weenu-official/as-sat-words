@@ -633,6 +633,7 @@ label.srow{cursor:pointer}.srow small{display:block;font:500 12.5px var(--sans);
 .qc.hasch.hasaside .qaside{margin-right:0}.qc.hasch.hasaside .qhead{min-height:0}
 .qc.hasch.hasaside .qchar{bottom:calc(100% - 2px);right:14px;width:80px}
 .taperow{display:flex;justify-content:space-between;align-items:center;margin-top:22px}.taperow .qaside{padding:0}
+.qc.news .newsh{margin:0 0 8px;font-size:15px}.qc.news .newsl{margin:0 0 14px;padding-left:18px;font-size:14px;color:var(--sub)}.qc.news .newsl li{margin:5px 0}.qc.news .btn{min-height:42px;width:100%}
 a.srow{text-decoration:none;color:var(--ink)}
 details.typeit summary{font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;margin-bottom:6px}
 /* cheer picker */
@@ -1562,6 +1563,7 @@ function renderToday(){
       <h1 class="dayh c">It's Saturday.<br>Nothing due.</h1><p class="daysub c">${[1,2,3,4,5].every(k=>logDays().has(t-6+k))?"You finished all five weekdays.":"Rest, or warm up if you like."}</p></div>`
     :`<div class="dayhead"><div class="drow"><span class="lk sm" role="img" aria-label="A's Saturday"><b>A's</b><span>Saturday</span></span><span class="muted small">${shortDate(t)}</span></div><div class="taperow">${tape(wkday?"Day "+dw+" of 5":WD[dw])}${st?`<span class="qaside">${stk("streak",18)}${st}-day streak</span>`:""}</div>
       <h1 class="dayh">${WD[dw]}.</h1><p class="daysub">${sub}</p></div>`}
+    ${newsHTML()}
     ${syncMode==="local"&&!DEMO?`<p class="offline">Offline: your answers are saved on this device and sent when you're back online.</p>`:""}
     ${sat?qcard("If you feel like it",`<button class="qrow" id="more"${trialDone()?" disabled":""}><span>5 new words</span><span class="muted">about 3 min →</span></button><button class="qrow" data-tab-go="words"><span>Look back at your words</span><span class="muted">Words →</span></button>`,{cls:"goal",label:"If you feel like it"})
       :qcard("Today's plan",planBody,{cls:"goal",label:"Today's plan"})}
@@ -1577,7 +1579,7 @@ function renderToday(){
   const go=document.getElementById("go");if(go)go.onclick=()=>startSession();
   const lv=document.getElementById("lvlGo");if(lv)lv.onclick=()=>{planMark(lv.dataset.k||"levelup");render()};
   const fg=document.getElementById("friendGo");if(fg)fg.onclick=()=>{INV_NEW=null;try{localStorage.setItem(LS+":friendsSeen:"+USER.id,String(INV.friends))}catch(e){}render()};
-  app.querySelectorAll("[data-new]").forEach(b=>b.onclick=()=>{try{localStorage.setItem(LS+":new2612","1")}catch(e){}if(b.dataset.new==="goal")goTab("settings");else render()});
+  const nk=document.getElementById("newsOk");if(nk)nk.onclick=()=>{try{localStorage.setItem(NEWS_KEY,"1")}catch(e){}render()};
   const more=document.getElementById("more");if(more)more.onclick=()=>startSession(5);
 }
 /* Words (design v11): the unit in progress as a card with memory meters, the last finished units, the next one */
@@ -1983,11 +1985,14 @@ function friendCardHTML(){ // one-time celebration: you joined through a friend,
   if(INV_NEW==="joined")return `<div class="levelup">${MASCOT("hearts","")}<div><b>You joined with a friend's invite.</b><p>Study buddy badge earned. Keep each other going: same 15 minutes a day.</p><button id="friendGo">Let's go</button></div></div>`;
   if(USER&&INV.friends>friendsSeen())return `<div class="levelup">${MASCOT("hearts","")}<div><b>${INV.friends-friendsSeen()===1?"A friend":INV.friends-friendsSeen()+" friends"} joined with your link!</b><p>${INV.friends} study buddy${INV.friends===1?"":"s"} so far. Studying together keeps the streak alive.</p><button id="friendGo">Nice</button></div></div>`;
   return ""}
-function whatsNewHTML(){ // one-time "what's new" for people who used the app before the renewal
-  if(FRESH)return "";try{if(localStorage.getItem(LS+":new2612"))return ""}catch(e){return ""}
-  return `<section class="whatsnew"><div class="wtop"><img src="${IMG("reading")}" alt=""><b>New in A's Saturday</b></div>
-    <ol><li><b>Pick a finish date.</b> The app works out new words a day and the time with reviews.</li><li><b>Advanced 450</b> waits after the 650, for students who want more.</li><li><b>Invite friends</b> and study together.</li></ol>
-    <div class="actions"><button class="btn" data-new="goal">Set my goal</button><button class="btn ghost" data-new="ok">Got it</button></div></section>`}
+const NEWS_KEY=LS+":news-saturday";   // new key: the one-time notice about the A's Saturday renewal
+function newsHTML(){ // shown once to people who used the app before the renewal, until they tap Got it
+  if(FRESH||DEMO)return "";try{if(localStorage.getItem(NEWS_KEY))return ""}catch(e){return ""}
+  return qcard("What's new",`<p class="newsh">We have a new name: <b>A's Saturday</b>. Your words and progress are all here.</p>
+    <ul class="newsl"><li>Four tabs: Today, Words, Team, Settings.</li><li>Study Monday to Friday. Saturday is free.</li>
+    <li>Typing each new word is on. Study on paper? Turn it off in Settings.</li>
+    <li>Team shows who studied each weekday. Parents can send a cheer from Settings › Parent.</li></ul>
+    <button class="btn ghost" id="newsOk">Got it</button>`,{cls:"news",label:"What's new",char:false})}
 function renderSettings(){
   app.innerHTML=`<h1>Goal, reminders and account</h1>
     <p class="sect">Goal</p>
