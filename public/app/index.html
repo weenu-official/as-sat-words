@@ -556,6 +556,36 @@ body:not(.nonav) .wrap{padding-top:10px}
 .pcheers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
 .pch{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;background:#fff;border:0;border-radius:12px;padding:14px 6px 12px;box-shadow:0 2px 8px rgba(70,50,20,.08);font:600 13px var(--sans);color:var(--ink);cursor:pointer}
 .pch img{width:30px;height:30px}.pch.sent{opacity:1;box-shadow:inset 0 0 0 2px var(--gold)}.pch em{position:absolute;top:6px;right:8px;font:700 10px var(--sans);font-style:normal;color:var(--ink);background:var(--gold);border-radius:6px;padding:1px 5px}
+/* v11 notebook page: ruled every 26px, red margin at 35px, writing starts at 48px */
+body{background-image:repeating-linear-gradient(180deg,transparent 0,transparent 25px,#DCE3E8 25px,#DCE3E8 26px)}
+body:not(.sess) main.wrap{padding-left:48px;padding-right:18px;background-image:linear-gradient(90deg,transparent 35px,#E7B4A8 35px,#E7B4A8 36px,transparent 36px)}
+body.sess.ending main.wrap{padding-left:48px;padding-right:18px;background-image:linear-gradient(90deg,transparent 35px,#E7B4A8 35px,#E7B4A8 36px,transparent 36px)}
+@media (min-width:700px){body:not(.sess) main.wrap{padding-left:64px;background-image:linear-gradient(90deg,transparent 47px,#E7B4A8 47px,#E7B4A8 48px,transparent 48px)}}
+.tabbar{background:#FFFDF8;border-top:1px solid #E3D9C8;padding-top:0}
+.tabbar button svg{display:none}
+.tabbar button{min-height:58px;justify-content:center;font:600 13px var(--sans);color:#A29A8E}
+.tabbar button[aria-current="page"]{color:var(--ink);font-weight:600}
+.tabbar button[aria-current="page"] span{box-shadow:inset 0 -3px 0 var(--gold);padding:6px 4px}
+.thead h1,main h1{font:700 30px/1.1 var(--word);letter-spacing:-.02em}
+.dayh{font-size:34px}.dayh.ph1{font-size:26px;margin:14px 0 4px}.daysub{font-size:17px}
+.sect{font:700 11px/26px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#857D73;margin:22px 0 2px}
+.wkst{margin-top:18px}.wkst i{height:28px}.wkst i img{width:22px;height:auto}.wkst span{font:600 11px var(--sans);color:#857D73}
+.cheersT{margin-top:16px}.cheersT .mych{min-height:26px;margin:0;font:500 14px var(--sans)}.cheersT .mych img{width:20px}.cheersT time{font:500 13px var(--sans);color:#857D73}
+.qtab{font-size:13px;padding:7px 14px 6px}.qbody{padding:16px 18px}
+.tgrid li{padding:6px 0;min-height:34px;border:0!important;background:none!important}
+body:not(.sess) main.wrap{min-height:100vh}.tgrid li.me .who b{font-weight:700}
+.tdays{padding:0 0 2px}.tgrid li>i{display:flex;justify-content:center;color:#CFC6B6}.tgrid li>i img{width:18px}
+.tgrid .rep{opacity:.45;font-size:13px}
+.ginv{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font:500 13px var(--sans);color:#857D73}.ginv .linkbtn{font:600 13px var(--sans);color:var(--ink);text-decoration:underline}
+.group .ilink{margin-top:6px}
+.cheerlist li{min-height:52px}.cheerlist li>span b{font:600 15px var(--sans)}.cheerlist .ch{height:34px;padding:0 12px;font:700 13px var(--sans);border-radius:10px}
+.psum .qc{margin-top:18px}.psum .pgrid b{font:700 21px var(--word)}
+.tricky{font:700 16px/26px var(--word)}
+.pcheers{gap:8px;margin-top:4px}.pch{height:64px;padding:0;justify-content:center;gap:3px;font:600 11.5px var(--sans)}.pch img{width:26px;height:26px}
+.pch.sent{box-shadow:inset 0 0 0 2px var(--ink)}.pch em{top:5px;right:5px;width:18px;height:18px;border-radius:50%;padding:0;display:flex;align-items:center;justify-content:center;font:800 10px var(--sans)}
+.pfoot{font:500 13px/20px var(--sans);color:#857D73;margin:18px 0 0}
+.pexit{font:500 13px var(--sans);color:var(--ink);text-decoration:underline;padding:0;min-height:0}
+.psum+.coach{margin-top:28px}
 a.srow{text-decoration:none;color:var(--ink)}
 details.typeit summary{font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;margin-bottom:6px}
 /* cheer picker */
@@ -1461,8 +1491,8 @@ function renderToday(){
       ${goalLine()||planLine()}`;
   if(PCHEERS==null&&!DEMO)loadParentCheers().then(()=>{if(tab==="today"&&!S&&PCHEERS.length)render()});
   const hm=a=>{if(!a)return "";const d=new Date(a);return isNaN(d)?"":d.toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit"})};
-  const cheersToday=[...(PCHEERS||[]).map(c=>{const x=PCHEERS_K.find(y=>y.k===c.kind)||PCHEERS_K[0];return {s:x.s,html:`<b>${esc(c.sender)}</b> · ${x.l}`,at:c.at}}),
-    ...(GROUPS||[]).flatMap(g=>(MYCHEERS[g.id]||[])).map(c=>({s:(CHEERS.find(x=>x.k===c.kind)||CHEERS[0]).s,html:`<b>${esc(shownNick(c.nick||"A friend"))}</b> cheered you on · ${esc(cheerLabel(c.kind))}`,at:c.at}))];
+  const cheersToday=[...(PCHEERS||[]).map(c=>{const x=PCHEERS_K.find(y=>y.k===c.kind)||PCHEERS_K[0];return {s:x.s,html:esc(c.sender),title:x.l,at:c.at}}),
+    ...(GROUPS||[]).flatMap(g=>(MYCHEERS[g.id]||[])).map(c=>({s:(CHEERS.find(x=>x.k===c.kind)||CHEERS[0]).s,html:`${esc(shownNick(c.nick||"A friend"))} cheered you on`,title:cheerLabel(c.kind),at:c.at}))];
   if(!DEMO&&GROUPS&&GROUPS[0]&&!CHEERS_TRIED[GROUPS[0].id]){CHEERS_TRIED[GROUPS[0].id]=1;loadBoard(GROUPS[0].id).then(()=>{if(tab==="today"&&!S)render()})}
   app.innerHTML=`${sat?`<div class="satday"><div class="drow"><span class="lk sm" role="img" aria-label="A's Saturday"><b>A's</b><span>Saturday</span></span><span class="muted small">${shortDate(t)}</span></div><div style="margin-top:18px">${tape("Free Saturday","rot")}</div>
       <img class="satmas" src="${PC.pose("Saturday")}" alt="The A's Saturday paper character in sunglasses">
@@ -1473,7 +1503,7 @@ function renderToday(){
     ${sat?qcard("If you feel like it",`<button class="qrow" id="more"${trialDone()?" disabled":""}><span>5 new words</span><span class="muted">about 3 min →</span></button><button class="qrow" data-tab-go="words"><span>Look back at your words</span><span class="muted">Words →</span></button>`,{cls:"goal",label:"If you feel like it"})
       :qcard("Today's plan",planBody,{cls:"goal",label:"Today's plan",aside:st?`${stk("streak",18)}${st}-day streak`:""})}
     ${weekStickers()}
-    ${cheersToday.length?`<div class="cheersT"><p class="sect">Cheers</p>${cheersToday.map(c=>`<p class="mych">${stk(c.s,20)}<span>${c.html}</span><time>${hm(c.at)}</time></p>`).join("")}</div>`:""}
+    ${cheersToday.length?`<div class="cheersT"><p class="sect">Cheers</p>${cheersToday.map(c=>`<p class="mych" title="${esc(c.title)}">${stk(c.s,20,c.title)}<span>${c.html}</span><time>${hm(c.at)}</time></p>`).join("")}</div>`:""}
     ${!paid()&&!trialDone()?unlockBarHTML():""}
     ${(()=>{const ms=todayMilestone();return ms?`<p class="milestone"><span aria-hidden="true">✓</span> ${ms}</p>`:""})()}
     ${!paid()&&trialDone()?unlockCard("You finished the free trial","You learned all 30 trial words. Keep going with the full 650-word program; your progress carries over."):""}
@@ -1675,8 +1705,8 @@ async function sendParentCheer(kind,sender){try{localStorage.setItem(PSENDER_KEY
   mt("track","parent_cheer",{kind});await loadParentCheers();render()}
 function parentCheersHTML(){if(PCHEERS==null){loadParentCheers().then(()=>{if(tab==="parent")render()});}
   const sent=new Set((PCHEERS||[]).map(c=>c.kind));
-  return `<p class="sect" style="margin-top:22px">Send ${esc(nm())} a cheer</p><div class="pcheers">${PCHEERS_K.map(x=>`<button class="pch${sent.has(x.k)?" sent":""}" data-pcheer="${x.k}" ${sent.has(x.k)?"disabled":""}><img src="${PC.sticker(x.s)}" alt=""><span>${x.l}</span>${sent.has(x.k)?`<em>Sent</em>`:""}</button>`).join("")}</div>
-    <p class="small muted" style="margin:10px 0 0">${esc(nm())} sees it on Today. One of each a day.</p>`}
+  return `<p class="sect">Send ${esc(nm())} a cheer</p><div class="pcheers">${PCHEERS_K.map(x=>`<button class="pch${sent.has(x.k)?" sent":""}" data-pcheer="${x.k}" ${sent.has(x.k)?"disabled":""}><img src="${PC.sticker(x.s)}" alt=""><span>${x.l}</span>${sent.has(x.k)?`<em aria-label="Sent">✓</em>`:""}</button>`).join("")}</div>
+    `}
 function parentSenderSheet(){document.querySelectorAll(".cpick.ps").forEach(x=>x.remove());if(!PSENDER_ASK)return;
   const el=document.createElement("div");el.className="cpick ps";el.innerHTML=`<div class="cpbg" data-cp-close></div><section class="cpsheet" role="dialog" aria-modal="true" aria-labelledby="psT"><i class="cpgrab" aria-hidden="true"></i>
     <h2 id="psT">Sign your cheer</h2><p class="muted small" style="margin:2px 0 14px">${esc(nm())} will see: <b>${(PCHEERS_K.find(x=>x.k===PSENDER_ASK)||PCHEERS_K[0]).l}</b>, signed with the name you pick.</p>
@@ -1724,7 +1754,7 @@ function boardHTML(g){const rows=BOARD[g.id];
   if(!rows)return `<p class="small muted">Loading the group…</p>`;
   const t=dayNum(),di=(dowOf(t)+6)%7,goal=rows.filter(r=>r.today_ms>=MIN_GOAL_MS).length;
   const R=rows.map(r=>Object.assign({},r,{d:rowDays(r)})).sort((a,b)=>(nDays(b.d.bits)-nDays(a.d.bits))||(b.week_ms-a.week_ms)||(b.learned-a.learned));
-  const cell=(r,k)=>r.d.bits&(1<<k)?`<i class="on" aria-label="studied">✓</i>`:k<di&&r.d.known?`<i aria-label="no study">–</i>`:k===di?`<i aria-label="not yet">–</i>`:`<i></i>`;
+  const cell=(r,k)=>r.d.bits&(1<<k)?`<i class="on">${stk("done",18,"studied")}</i>`:k<di&&r.d.known?`<i aria-label="no study">–</i>`:k===di?`<i aria-label="not yet">–</i>`:`<i></i>`;
   return `<div class="tdays" aria-hidden="true"><span></span>${["M","T","W","T","F"].map((d,k)=>`<i class="${k===di?"now":""}">${d}</i>`).join("")}</div>
     <ol class="board tgrid">${R.map(r=>`<li class="${r.me?"me":""}" aria-label="${esc(r.me?r.nick:shownNick(r.nick))}: ${nDays(r.d.bits)} days this week${r.today_ms>0?", studied today":", not yet today"}">
       <span class="who"><b>${esc(r.me?r.nick:shownNick(r.nick))}${r.me?" (you)":repBtn("group",r.nick,g.id)}</b></span>
@@ -1758,8 +1788,8 @@ function renderFriends(){const n=INV.friends,e=new Set(earned()),g=GROUPS.find(x
     ${FTAB==="league"&&!groupPending()?leagueHTML():`
     ${pendingHTML()}
     ${g?`${GROUPS.length>1?`<div class="gchips">${GROUPS.map(x=>`<button data-g-sel="${x.id}" aria-pressed="${x.id===GSEL}">${esc(x.name)}</button>`).join("")}</div>`:""}
-      <section class="group qc"><div class="qhead"><span class="qtab">${esc(g.name)}</span><span class="qaside">${g.members} member${g.members===1?"":"s"} · code ${esc(g.code)}</span></div><div class="qbody">
-        ${boardHTML(g)}<div class="ghead"><span class="ilink" aria-live="polite"></span><button class="btn ghost" data-g-invite>Invite</button></div></div></section>
+      <section class="group qc"><div class="qhead"><span class="qtab">${esc(g.name)}</span></div><div class="qbody">
+        ${boardHTML(g)}</div><div class="ginv"><span>${g.members} member${g.members===1?"":"s"} · code ${esc(g.code)}</span><button class="linkbtn" data-g-invite>Invite</button></div><span class="ilink" aria-live="polite"></span></section>
         ${cheerListHTML(g)}
       <details class="gmore"><summary>Group options</summary>
         <div class="spell" style="margin-top:8px"><input id="gNick" maxlength="16" value="${esc(g.nick||"")}" aria-label="Your nickname"><button class="btn ghost" data-g-nick>Rename me</button></div>
@@ -2097,16 +2127,18 @@ function renderParent(){
   const coach=window.ASReport?esc(ASReport.coachLine({studyDays:wk.days},(PROFILE&&PROFILE.report_lang)||"en",state.settings.name||ASReport.T[(PROFILE&&PROFILE.report_lang)||"en"].student,dayNum()))
     :(wk.days>=1?`${wk.days} study day${wk.days===1?"":"s"} this week.`:"No study yet this week.");
   const p9=plan90(),a7=acc7(),fin=finishFor(dailyNow());
-  app.innerHTML=`<div class="drow" style="margin-top:14px">${tape(esc(nm())+"'s week")}<button class="btn ghost" id="exitP" style="min-height:40px;padding:6px 12px;font-size:14px">Exit</button></div>
+  app.innerHTML=`<div class="drow"><span class="lk sm" role="img" aria-label="A's Saturday"><b>A's</b><span>Saturday</span></span><span class="muted small">Parent view · <button class="linkbtn pexit" id="exitP">Exit</button></span></div>
+    <div style="margin-top:20px">${tape(esc(nm())+"'s week","r")}</div>
     ${paid()?`    <section class="psum" aria-label="This week">
-      <h1 class="dayh" style="font-size:30px">${wk.days} day${wk.days===1?"":"s"} this week.</h1><p class="daysub">${fmtMin(wk.ms)} in total</p>
+      <h1 class="dayh ph1">${wk.days} day${wk.days===1?"":"s"} this week.</h1><p class="daysub">${Math.round(wk.ms/60000)} minutes in total</p>
       ${weekStickers()}
       ${qcard("Progress",`<div class="pgrid"><div><b>${c.learned} / ${c.T}</b><span>words learned</span></div><div><b>${a7==null?"–":a7+"%"}</b><span>answers correct, 7 days</span></div>
         <div><b>${p9?(p9.over?"Done":"Day "+p9.day):"–"}</b><span>of 90-day plan</span></div><div><b>${c.unseen?fmtDay(fin.day).replace(/, \d{4}$/,""):"Done"}</b><span>expected finish</span></div></div>`)}
       ${missed.length?`<p class="sect" style="margin-top:20px">Tricky this week</p><p class="tricky">${missed.map(i=>esc(DATA[i].w)).join(" · ")}</p>`:""}
-      <p class="coach">${coach}</p>
       ${parentCheersHTML()}
+      <p class="pfoot">Only you and ${esc(nm())} see this page. Other students are never shown.<br>Reports and family settings are below.</p>
     </section>
+    <p class="coach">${coach}</p>
     <div class="pstatus ${today?"on":""}"><b>${today?"Studied today":"Not studied yet today"}</b>
       <span>${today?`${L.q||L.a||0} questions answered, ${L.n||0} of ${dailyNow()} new words${L.a?`, ${Math.round(L.c/L.a*100)}% correct`:""}`:`Plan: ${state.settings.minutes} minutes and ${dailyNow()} new words a day${st?`. Current streak: ${st} days`:""}`}</span></div>
 `:parentPreviewHTML()}
@@ -2217,7 +2249,7 @@ function render(){
   document.querySelectorAll(".tabbar button,.gearbtn").forEach(b=>b.setAttribute("aria-current",b.dataset.tab===TAB_GROUP[tab]?"page":"false"));
   if(!READY){app.innerHTML=`<div class="loading"><p class="muted">Loading…</p></div>`;return}
   if(!USER){renderLogin();return}
-  if(tab==="parent"){if(S){S=null}PARENT?renderParent():(paid()||PINASK)?renderParentGate():renderParentShop();backToMe();return}
+  if(tab==="parent"){if(S){S=null}if(PARENT)renderParent();else{(paid()||PINASK)?renderParentGate():renderParentShop();backToMe()}return}
   app.classList.remove("wide");
   if(tab==="today"&&S)renderSession();else if(tab==="today"){renderToday();wideToday()}else if(tab==="words")renderWords();else if(tab==="units")renderUnits();else if(tab==="stats")renderStats();else if(tab==="settings"){renderSettings();backToMe()}else if(tab==="friends")renderFriends();else renderProgress();
 }

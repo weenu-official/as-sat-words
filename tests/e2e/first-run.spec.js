@@ -466,7 +466,7 @@ test("study group: create, a friend joins by link, both see the ranking with tod
   await expect(page.locator(".group .qtab")).toContainText("SAT Squad");
   // design v11 team card: M T W T F with a check on each day studied; Mia studied today
   const di = await page.evaluate(() => (dowOf(dayNum()) + 6) % 7);
-  if (di < 5) await expect(page.locator(".tgrid li.me > i").nth(di)).toHaveText("✓");
+  if (di < 5) await expect(page.locator(".tgrid li.me > i").nth(di).locator('img[alt="studied"]')).toBeVisible();
   expect((await rowsOf(page, "group_stats"))[0].week_days & (1 << di)).toBeTruthy();   // published for the team
   await openSettings(page); await page.click("#signOut");
 
@@ -654,13 +654,14 @@ test("parent cheers: the parent view sends one of three stickers, signed once; t
   await expect(page.locator(".cpsheet h2")).toHaveText("Sign your cheer");
   await page.click('[data-psender="Mom"]');
   await expect(page.locator('[data-pcheer="proud"]')).toBeDisabled();
-  await expect(page.locator('[data-pcheer="proud"]')).toContainText("Sent");
+  await expect(page.locator('[data-pcheer="proud"] [aria-label="Sent"]')).toBeVisible();
   await page.click('[data-pcheer="five"]');                                  // signed once: no second ask
   await expect(page.locator('[data-pcheer="five"]')).toBeDisabled();
   expect((await rowsOf(page, "parent_cheers")).map(c => c.kind + ":" + c.sender).sort()).toEqual(["five:Mom", "proud:Mom"]);
   await page.click("#exitP");
   await page.click('.tabbar button[data-tab="today"]');
   await expect(page.locator(".cheersT .mych")).toHaveCount(2);
-  await expect(page.locator(".cheersT")).toContainText("Mom · Proud of you");
+  await expect(page.locator(".cheersT .mych").first()).toContainText("Mom");
+  await expect(page.locator(".cheersT .mych").first()).toHaveAttribute("title", "Proud of you");
   await expect(page.locator(".cheersT .mych time").first()).toHaveText(/\d{1,2}:\d{2} [AP]M/);
 });
