@@ -77,7 +77,7 @@ test("R7 sign-up asks student or parent; students confirm 14+; purchases need th
 test("R8 landing is about the product (no family story); credits page has roles, period and verification, initials only", () => {
   const land = read("public/index.html");
   assert.ok(!/her daughter|my daughter|딸|女儿|id="story"/.test(land), "no family story on the landing page");
-  assert.match(land, /친구들과 <span class="hl">하루 15분<\/span>이면 충분해요\./);
+  assert.match(land, /<h1><span lang="en">Learn with friends\. Cheer from parents\. <span class="hl">Free Saturday\.<\/span>/);   // 2026-12-29 landing renewal: the slogan is the headline
   assert.match(land, /id="features"/); assert.match(land, /href="\/credits\.html"/);
   const cr = read("public/credits.html");
   for (const s of ["September to December 2026", "2026년 9월~12월", "Pilot testing", "Feature design", "asat@weenu.com"]) assert.ok(cr.includes(s), s);
@@ -104,7 +104,7 @@ test("R10 parent report is paid: emails only for active entitlements; landing an
   assert.match(n, /Report emails come with the program\./, "test email refused without paid access");
   const land = read("public/index.html");
   assert.ok(!/class="brand"[^>]*>A's SAT Words <span>650/.test(land), "no 650 next to the brand");
-  assert.match(land, /<figure class="psample">[\s\S]*?\/app\/img\/parent-preview\.jpg[\s\S]*?보호자 결제하고 리포트 받기/);
+  assert.match(land, /보호자가 프로그램을 결제하면 열려요[\s\S]*?보호자 결제하고 부모 화면 열기[\s\S]*?\/img\/site\/parent\.webp/);   // parent row: real screen, paid note, purchase link
   const app = read("public/app/index.html");
   assert.match(app, /:parentPreviewHTML\(\)\}/); assert.match(app, /Unlock it in Plan below\./);
   const rp = app.indexOf("${reportsHTML()}"), gate = app.lastIndexOf("${paid()?", rp);

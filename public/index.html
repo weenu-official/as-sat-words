@@ -23,167 +23,108 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
-<meta name="theme-color" content="#17212D">
+<meta name="theme-color" content="#F5EFE1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700;800&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#F4F5F7;--surface:#FFFFFF;--ink:#17212D;--muted:#5E6A78;--rule:#DADFE5;
-  --mark:#F3D34B;--accent:#1D3C8F;--accent-ink:#FFFFFF;--l0:#E4E7EC;--l2:#8EA4DA;--l4:#1D3C8F;
-  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
-  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
-  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
-}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10151C;--surface:#18202A;--ink:#E7EBF0;--muted:#97A3B1;--rule:#2B3542;--mark:rgba(243,211,75,.4);--accent:#8EA8F2;--accent-ink:#10151C;--l0:#222C38;--l2:#3E5896;--l4:#8EA8F2}}
-:root[data-theme="dark"]{--bg:#10151C;--surface:#18202A;--ink:#E7EBF0;--muted:#97A3B1;--rule:#2B3542;--mark:rgba(243,211,75,.4);--accent:#8EA8F2;--accent-ink:#10151C;--l0:#222C38;--l2:#3E5896;--l4:#8EA8F2}
-*,*::before,*::after{box-sizing:inherit}
-html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+:root{--paper:#F5EFE1;--rule:#DCE3E8;--margin:#E7B4A8;--ink:#1C1A18;--sub:#5E574E;--gold:#F5C431;--card:#FFFDF8;--lift:0 1px 2px rgba(60,45,25,.06),0 8px 24px rgba(60,45,25,.08);
+  --word:"Jost",system-ui,sans-serif;--sans:"Geist",system-ui,-apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic","PingFang SC","Microsoft YaHei",sans-serif;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:border-box}
 html[data-lang="en"] [lang="ko"],html[data-lang="en"] [lang="zh"],html[data-lang="ko"] [lang="en"],html[data-lang="ko"] [lang="zh"],html[data-lang="zh"] [lang="en"],html[data-lang="zh"] [lang="ko"]{display:none!important}
-a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);border-bottom:1px solid var(--rule)}
-.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
-.brand{font-family:var(--serif);font-weight:700;font-size:21px;text-decoration:none;white-space:nowrap}
-.brand span{color:var(--muted);font-weight:400}
-.navr{display:flex;align-items:center;gap:10px}
-.lang{display:inline-flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden}
-.lang button{border:0;background:transparent;color:var(--muted);font:600 13px var(--sans);padding:6px 11px;cursor:pointer}
-.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:14px 22px;font:700 16px var(--sans);cursor:pointer;background:var(--accent);color:var(--accent-ink);text-decoration:none;min-height:48px}
-.btn.sm{padding:9px 14px;min-height:38px;font-size:14px}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--rule)}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.hl{background-image:linear-gradient(var(--mark),var(--mark));background-repeat:no-repeat;background-position:0 88%;background-size:100% 36%;padding:0 3px}
-/* hero */
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:64px}
-.eyebrow{font-size:14px;font-weight:700;color:var(--muted);margin:0 0 14px}
-h1{font-family:var(--serif);font-weight:700;font-size:clamp(34px,5.2vw,56px);line-height:1.08;letter-spacing:-.02em;margin:0}
-.lede{font-size:19px;color:var(--muted);margin:22px 0 10px;max-width:34em}
-.slogan{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 28px}
-.ctas{display:flex;gap:12px;flex-wrap:wrap}
-.fine{font-size:14px;color:var(--muted);margin-top:14px}
-/* phone card mock */
-.mock{background:var(--surface);border:1px solid var(--rule);border-radius:22px;padding:22px 22px 18px;box-shadow:0 18px 40px -24px rgba(23,33,45,.35)}
-.mock .top{display:flex;justify-content:space-between;align-items:flex-end}
-.mock b.big{font-family:var(--serif);font-size:52px;line-height:1;display:block}
-.mock b.dd{font-family:var(--serif);font-size:30px;line-height:1;display:block;text-align:right}
-.mock small{font-size:12px;color:var(--muted)}
-.trk{position:relative;height:12px;border-radius:6px;background:var(--l0);margin:26px 0 30px}
-.trk i{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:var(--l2);width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
-.trk em{position:absolute;top:50%;width:20px;height:20px;border-radius:50%;background:var(--mark);border:3px solid var(--ink);transform:translate(-50%,-50%);left:0;transition:left 1.4s cubic-bezier(.2,.8,.2,1)}
-.trk span{position:absolute;top:18px;font-size:11px;color:var(--muted);transform:translateX(-50%)}
-.mock .word{border-top:1px solid var(--rule);padding-top:14px}
-.mock .word>b{font-family:var(--serif);font-size:26px}.mock .word p b{font-weight:700}
-.mock .word p{font-family:var(--serif);margin:6px 0 0;font-size:15px;line-height:1.5;border-left:3px solid var(--rule);padding-left:10px}
-.mock .field{font-size:11px;color:var(--muted);margin-top:4px;padding-left:13px}
-@media (prefers-reduced-motion:reduce){.trk i,.trk em{transition:none}}
-/* sections */
-section{padding:72px 0;border-top:1px solid var(--rule)}
-h2{font-family:var(--serif);font-weight:700;font-size:clamp(28px,3.6vw,38px);line-height:1.15;letter-spacing:-.015em;margin:0 0 16px}
-.kicker{font-size:14px;font-weight:700;color:var(--muted);margin:0 0 10px}
-.sub{color:var(--muted);max-width:40em;margin:0}
-.letter{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
-.letter .body p{font-family:var(--serif);font-size:20px;line-height:1.65;margin:0 0 18px}
-.letter .sig{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:18px}
+html{scroll-behavior:smooth;overflow-x:clip}body{overflow-x:clip}
+body{margin:0;color:var(--ink);font:16px/1.6 var(--sans);background:var(--paper);background-image:repeating-linear-gradient(transparent 0 25px,var(--rule) 25px 26px);-webkit-font-smoothing:antialiased}
 html[lang="ko"] body{word-break:keep-all;overflow-wrap:break-word}
-.why{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:36px;align-items:start}
-.why h3{font-size:19px;margin:0 0 8px}.why>div>p{color:var(--muted);margin:0 0 24px}
-.sample{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:24px}
-.sample .lab{font-size:13px;font-weight:700;color:var(--muted);margin:0 0 12px}
-.sample .psg{font-family:var(--serif);font-size:17px;line-height:1.6;margin:0}
-.sample .blank{display:inline-block;min-width:4.5em;border-bottom:2px solid var(--ink);height:1em;vertical-align:-2px}
-.sample .ask{font-size:14px;color:var(--muted);margin:12px 0}
-.sample ol{list-style:none;padding:0;margin:0;display:grid;gap:8px}
-.sample li{border:1px solid var(--rule);border-radius:10px;padding:10px 12px;font-family:var(--serif);font-weight:700;display:flex;gap:10px;align-items:baseline}
-.sample li span{font-family:var(--sans);font-weight:700;font-size:13px;color:var(--muted)}
-.sample li.ok{border:2px solid var(--ink);background:var(--mark)}.sample li.ok span{color:inherit}
-.sample .cap{font-size:14px;color:var(--muted);margin:14px 0 0}
-@media (max-width:860px){.why{grid-template-columns:1fr;gap:28px}}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:36px;border-top:1px solid var(--rule)}
-.grid3>div{padding:26px 26px 6px 0}.grid3>div+div{padding-left:26px;border-left:1px solid var(--rule)}
-.grid3 b.n{font-family:var(--serif);font-size:44px;line-height:1;display:block;margin-bottom:10px}
-.grid3 h3{font-size:18px;margin:0 0 8px}.grid3 p{color:var(--muted);margin:0;font-size:16px}
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:32px}
-.step{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:20px}
-.step::before{counter-increment:s;content:counter(s);font-family:var(--serif);font-weight:700;font-size:28px;display:block;margin-bottom:8px}
-.step h3{font-size:17px;margin:0 0 6px}.step p{margin:0;color:var(--muted);font-size:15px}
-.psample{margin:0;position:relative;background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:14px}
-.psample img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--rule)}
-.psample .tag{position:absolute;top:24px;right:24px;font:800 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;background:#F2C14E;color:#1B2556;border-radius:999px;padding:4px 10px}
-.psample figcaption{font-size:14px;color:var(--muted);margin:12px 2px}
-.psample .btn{width:100%}
-.parent{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-ul.checks{list-style:none;padding:0;margin:18px 0 0}
-ul.checks li{padding:10px 0 10px 30px;border-top:1px solid var(--rule);position:relative}
-ul.checks li::before{content:"";position:absolute;left:4px;top:18px;width:12px;height:7px;border-left:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(-45deg)}
-.promise{background:var(--ink);color:var(--bg);border-radius:22px;padding:44px;display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center}
-.promise .num{font-family:var(--serif);font-weight:700;font-size:96px;line-height:.9}
-.promise .num small{display:block;font-size:16px;font-family:var(--sans);font-weight:600;opacity:.7;margin-top:8px}
-.promise h2{color:var(--bg)}.promise p{margin:0;opacity:.82}
-.lroad{grid-column:1/-1;position:relative;height:96px;margin:8px 18px 0}
-.lroad .rail{position:absolute;left:0;right:0;bottom:30px;height:6px;border-radius:3px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.28) 0 12px,transparent 12px 20px)}
-.lroad .fill{position:absolute;left:0;bottom:30px;height:6px;border-radius:3px;background:#F2B630;width:0;transition:width 2.4s cubic-bezier(.3,.7,.2,1)}
-.lroad .stop{position:absolute;bottom:24px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--ink);border:3px solid rgba(255,255,255,.45);transition:background .3s,border-color .3s}
-.lroad .stop span{position:absolute;top:24px;left:50%;transform:translateX(-50%);font-size:12px;font-weight:700;white-space:nowrap;opacity:.85}
-.lroad .s3 span{left:auto;right:-6px;transform:none}.lroad .s1 span{left:-6px;transform:none}
-.lroad .a{position:absolute;bottom:34px;left:0;width:52px;height:52px;margin-left:-26px;transition:left 2.4s cubic-bezier(.3,.7,.2,1)}
-.lroad.go .fill{width:100%}.lroad.go .a{left:100%;animation:lhop .45s ease-in-out 5 alternate}
-.lroad.go .stop{background:#F2B630;border-color:#FBF5EA}
-.lroad.go .s2{transition-delay:.9s}.lroad.go .s3{transition-delay:2.3s}
-@keyframes lhop{from{transform:translateY(0)}to{transform:translateY(-10px)}}
-@media (prefers-reduced-motion:reduce){.lroad .fill,.lroad .a{transition:none}.lroad.go .a{animation:none}}
-.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px;align-items:stretch}
-.card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:26px;display:flex;flex-direction:column}
-.card.main{border:2px solid var(--ink)}
-.card .tag{font-size:12px;font-weight:700;background:var(--mark);color:#17212D;border-radius:999px;padding:3px 10px;align-self:flex-start;margin-bottom:12px}
-.card h3{font-size:19px;margin:0}
-.card .price{font-family:var(--serif);font-weight:700;font-size:40px;line-height:1.1;margin:14px 0 2px}
-.card .was{font-size:14px;color:var(--muted)}
-.card ul{padding-left:18px;margin:16px 0 22px;color:var(--muted);font-size:15px;flex:1}
-.faq details{border-top:1px solid var(--rule);padding:16px 0}
-.faq summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-.faq summary::after{content:"+";font-weight:400;font-size:22px;line-height:1}
-.faq details[open] summary::after{content:"–"}
-.faq p{color:var(--muted);margin:10px 0 0}
-.final{text-align:center}
-.final h2{max-width:18em;margin:0 auto 18px}
-footer{border-top:1px solid var(--rule);padding:36px 0 48px;font-size:13px;color:var(--muted)}
-footer .row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
-footer a{margin-right:14px}
-@media (max-width:860px){
-  .hero,.letter,.parent{grid-template-columns:1fr;gap:36px}.hero{padding-top:44px;padding-bottom:48px}
-  .grid3{grid-template-columns:1fr}.grid3>div+div{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
-  .steps{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}
-  .promise{grid-template-columns:1fr;padding:30px;gap:18px}.promise .num{font-size:72px}
-  section{padding:56px 0}
+body::before{content:"";position:fixed;top:0;bottom:0;left:max(18px,calc(50% - 560px));width:2px;background:var(--margin);opacity:.7;pointer-events:none}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px 0 44px}
+.lk{display:inline-flex;align-items:stretch;box-shadow:0 1px 3px rgba(60,45,25,.18);text-decoration:none}
+.lk b{background:var(--gold);font:800 19px/1 var(--word);padding:6px 9px 5px;border-radius:3px 0 0 3px}
+.lk span{background:var(--card);font:500 19px/1 var(--word);padding:6px 11px 5px;border-left:2px solid var(--gold)}
+.tape{display:inline-block;background:var(--ink);color:#fff;font:700 12px/1 var(--word);letter-spacing:.16em;text-transform:uppercase;padding:8px 12px 7px;transform:rotate(-1.5deg);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.tape.y{background:var(--gold);color:var(--ink);transform:rotate(1deg)}
+header{position:sticky;top:0;z-index:5;background:rgba(245,239,225,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.navr{display:flex;align-items:center;gap:10px}
+.lang{display:flex;gap:2px}.lang button{border:0;background:none;font:500 13px var(--sans);color:var(--sub);padding:6px 7px;cursor:pointer;border-radius:6px}
+.lang button[aria-pressed="true"]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:14px;background:var(--ink);color:#fff;text-decoration:none;font:600 17px var(--sans);padding:15px 22px;border-radius:12px;border:2px solid var(--ink)}
+.btn::after{content:"→"}.btn.sm{white-space:nowrap;font-size:14px;padding:9px 14px;border-radius:10px}.btn.sm::after{content:none}
+.btn.ghost{background:var(--card);color:var(--ink)}
+.btn:focus-visible,.lang button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+h1,h2,h3{font-family:var(--word);letter-spacing:-.01em;margin:0}
+html[lang="ko"] h1,html[lang="ko"] h2,html[lang="ko"] h3,html[lang="zh-Hans"] h1,html[lang="zh-Hans"] h2,html[lang="zh-Hans"] h3{font-family:var(--sans);letter-spacing:-.02em}
+.hl{background:linear-gradient(transparent 60%,var(--gold) 60%,var(--gold) 92%,transparent 92%)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:56px 0 40px}
+.hero h1{font-size:clamp(38px,5.4vw,60px);line-height:1.08;font-weight:800;margin:22px 0 18px}
+.hero .sub{font-size:19px;color:var(--sub);margin:0 0 26px;max-width:30em}
+.fine{font-size:14px;color:var(--sub);margin:14px 0 0}
+.stage{position:relative;justify-self:center;width:min(330px,80vw)}
+.phone{width:100%;border-radius:34px;overflow:hidden;border:3px solid var(--ink);box-shadow:var(--lift),0 30px 60px rgba(60,45,25,.14);background:var(--paper)}
+.phone img{display:block;width:100%;height:auto}
+.stage .c1,.stage .c2{position:absolute;transform-origin:50% 92%}
+.stage .c1{width:96px;left:-70px;bottom:40px;animation:hop 3.6s ease-in-out infinite}
+.stage .c2{width:120px;right:-74px;top:30px;animation:cool 4.5s ease-in-out infinite}
+@keyframes hop{0%,62%,100%{transform:none}76%{transform:translateY(-10px) rotate(-3deg)}88%{transform:translateY(0) rotate(1deg)}}
+@keyframes cool{0%,100%{transform:rotate(0)}50%{transform:rotate(3deg) translateY(-3px)}}
+@keyframes sway{0%,100%{transform:rotate(0)}50%{transform:rotate(2.5deg)}}
+/* week */
+section{padding:56px 0}
+.sec-h{margin:0 0 26px}.sec-h h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;font-weight:800;margin-top:14px}
+.sec-h p{color:var(--sub);font-size:17px;margin:10px 0 0;max-width:34em}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;max-width:640px}
+.day{background:var(--card);border-radius:14px;box-shadow:var(--lift);padding:14px 6px 12px;text-align:center;border-top:5px solid var(--gold)}
+.day b{display:block;font:700 15px var(--word)}.day img{width:34px;height:34px;margin:8px auto 4px;display:block}.day small{font-size:12px;color:var(--sub)}
+.day.free{border-top-color:var(--ink);background:#FFF6D6}.day.off{opacity:.55;border-top-color:var(--rule)}
+/* feature rows */
+.rows{display:grid;gap:56px;padding-top:24px}
+.row{display:grid;grid-template-columns:1fr 280px;gap:34px;align-items:center;background:var(--card);border-radius:20px;box-shadow:var(--lift);padding:30px 34px;position:relative;border-top:6px solid var(--gold)}
+.row:nth-child(even){grid-template-columns:280px 1fr}.row:nth-child(even) .txt{order:2}
+.row .tab{position:absolute;top:-30px;left:26px;background:var(--gold);font:700 12px/1 var(--word);letter-spacing:.14em;text-transform:uppercase;padding:9px 14px 8px;border-radius:8px 8px 0 0}
+.row h3{font-size:28px;font-weight:800;line-height:1.15;margin:4px 0 12px}
+.row p{color:var(--sub);margin:0 0 10px;font-size:17px}
+.row .shot{border-radius:22px;overflow:hidden;border:2px solid var(--ink);max-height:420px;background:var(--paper)}
+.row .shot img{display:block;width:100%;height:auto}
+.row .note{font-size:14px}.row .btn.sm2{font-size:15px;padding:11px 16px;margin-top:6px}
+/* words */
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.lv{background:var(--card);border-radius:16px;box-shadow:var(--lift);padding:22px;border-top:5px solid var(--gold)}
+.lv b{font:800 32px/1 var(--word)}.lv h3{font-size:19px;margin:8px 0 6px}.lv p{margin:0;color:var(--sub);font-size:15px}
+.lv .w{display:inline-block;margin:10px 6px 0 0;padding:3px 9px;border-radius:6px;background:#FFF6D6;font:600 14px var(--word)}
+.lv.opt{border-top-color:var(--ink)}
+/* pricing */
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+.card{background:var(--card);border-radius:18px;box-shadow:var(--lift);padding:24px;position:relative;border-top:5px solid var(--rule)}
+.card.main{border-top-color:var(--gold);box-shadow:var(--lift),0 0 0 2px var(--ink)}
+.card .tag{position:absolute;top:-14px;right:18px}
+.card h3{font-size:20px}.price{font:800 40px/1.1 var(--word);margin:12px 0 2px}.was{font-size:14px;color:var(--sub);min-height:22px}
+.card ul{list-style:none;padding:0;margin:16px 0 20px;font-size:15px}.card li{padding:6px 0 6px 24px;position:relative;border-top:1px solid var(--rule)}
+.card li::before{content:"✓";position:absolute;left:2px;font-weight:700}
+.card .btn{width:100%;font-size:16px}
+/* faq */
+.faq details{background:var(--card);border-radius:14px;box-shadow:var(--lift);margin:0 0 10px;padding:0 20px}
+.faq summary{cursor:pointer;font-weight:600;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";font:700 20px var(--word)}.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 16px;color:var(--sub)}
+.final{text-align:center;padding:70px 0}.final img{width:110px;display:block;margin:0 auto 10px;transform-origin:50% 92%;animation:sway 4.2s ease-in-out infinite}
+.final h2{font-size:clamp(28px,3.8vw,42px);font-weight:800;line-height:1.15;margin:0 0 10px}.final p{color:var(--sub);margin:0 0 24px}
+footer{border-top:1px solid var(--rule);background:var(--card);font-size:13px;color:var(--sub);padding:30px 0 40px}
+footer .frow{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}footer .links a{margin-right:14px;white-space:nowrap}
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr;padding-top:34px}.stage{margin-top:10px}
+  .row,.row:nth-child(even){grid-template-columns:1fr;padding:26px 22px}.row:nth-child(even) .txt{order:0}.row .shot{max-width:280px;justify-self:center;max-height:380px}
+  .levels,.prices{grid-template-columns:1fr}.week{gap:6px}.day{padding:10px 2px}.day img{width:26px;height:26px}
+  .wrap{padding:0 18px 0 30px}body::before{left:14px}.lang button{padding:6px 3px;font-size:12px}.navr{gap:6px}.lk b,.lk span{font-size:16px}.btn.sm{padding:8px 11px;font-size:13px}
+  .stage{width:min(260px,64vw)}.stage .c1{width:70px;left:-46px;bottom:20px}.stage .c2{width:84px;right:-48px;top:10px}.rows{gap:48px}
 }
-@media (max-width:520px){.steps{grid-template-columns:1fr}.navr .btn{display:none}.letter .body p{font-size:18px}}
-.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
-.feat>div{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:22px}
-.feat .n{display:block;font:700 34px var(--serif);color:var(--accent);line-height:1}
-.feat h3{font-size:17px;margin:12px 0 6px}.feat p{margin:0;font-size:15px;color:var(--muted)}
-@media (max-width:860px){.feat{grid-template-columns:1fr 1fr}}@media (max-width:520px){.feat{grid-template-columns:1fr}}
-.series{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
-.ser{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:24px;display:flex;flex-direction:column}
-.ser.now{border:2px solid var(--ink)}
-.ser .st{font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;align-self:flex-start;margin-bottom:12px;border:1px solid var(--rule);color:var(--muted)}
-.ser.now .st{background:var(--mark);border-color:var(--mark);color:#17212D}
-.ser h3{font-family:var(--serif);font-size:26px;margin:0}
-.ser .meta{font-size:14px;color:var(--muted);margin:4px 0 14px}
-.ser p{margin:0 0 12px;font-size:15px;color:var(--muted)}
-.ser .wds{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 16px}
-.ser .wds span.w{font-family:var(--serif);font-weight:600;font-size:14px;padding:3px 9px;border:1px solid var(--rule);border-radius:999px;color:var(--ink)}
-.ser dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:0 0 18px;font-size:14px}
-.ser dt{color:var(--muted)}.ser dd{margin:0;font-weight:600}
-.ser .btn{margin-top:auto}
-@media (max-width:860px){.series{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.stage .c1,.stage .c2,.final img{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header><div class="wrap bar">
-  <a class="brand" href="#top">A's Saturday</a>
+  <a class="lk" href="#top" aria-label="A's Saturday"><b>A's</b><span>Saturday</span></a>
   <div class="navr">
     <div class="lang" role="group" aria-label="Language"><button data-setlang="en" aria-pressed="true">EN</button><button data-setlang="ko" aria-pressed="false">한국어</button><button data-setlang="zh" aria-pressed="false">中文</button></div>
     <a class="btn sm" href="/app/"><span lang="en">Try free</span><span lang="ko">무료 체험</span><span lang="zh">免费试用</span></a>
@@ -193,189 +134,120 @@ footer a{margin-right:14px}
 <main id="top">
 <div class="wrap hero">
   <div>
-    <p class="eyebrow">Vocabulary Booster</p>
-    <h1><span lang="en">No tutor needed. <span class="hl">15 minutes a day</span> with friends is enough.</span><span lang="ko">튜터 없이도, 친구들과 <span class="hl">하루 15분</span>이면 충분해요.</span><span lang="zh">不用家教，和朋友<span class="hl">每天15分钟</span>就够了。</span></h1>
-    <p class="lede"><span lang="en">650 academic words, practiced in short passages. Pick a finish date and the app plans every day, reviews included. Study on weekdays, enjoy a free Saturday.</span><span lang="ko">학술 단어 650개를 짧은 지문 속에서 연습합니다. 목표일을 고르면 복습까지 포함해 매일의 학습량을 앱이 정해 줍니다. 주중에 단어를 끝내고, 토요일은 마음껏.</span><span lang="zh">在短文中练习650个学术词汇。选好完成日期，应用会安排每天的学习量，包括复习。平日学单词，周六尽情玩。</span></p>
-    <p class="slogan"><span lang="en">Learn with friends. Cheer from parents. Free Saturday.</span><span lang="ko">친구와 함께 배우고, 부모님이 응원하고, 토요일은 자유.</span><span lang="zh">和朋友一起学，父母来加油，周六自由。</span></p>
-    <div class="ctas">
-      <a class="btn" href="/app/"><span lang="en">Start free with 30 words</span><span lang="ko">30단어 무료로 시작하기</span><span lang="zh">免费开始：先学30个单词</span></a>
-      <a class="btn ghost" href="#features"><span lang="en">See the features</span><span lang="ko">기능 보기</span><span lang="zh">查看功能</span></a>
-    </div>
-    <p class="fine"><span lang="en">Just an email, no password, no app store. Start on any phone, tablet or laptop, and pick up where you left off on any of them.</span><span lang="ko">이메일 하나면 돼요. 비밀번호도 설치도 필요 없고, 휴대폰·태블릿·노트북 어디서든 이어서 공부할 수 있습니다.</span><span lang="zh">只需一个邮箱，无需密码，无需下载。手机、平板、电脑都能开始，并在任何设备上继续学习。</span></p>
+    <span class="tape">Vocabulary Booster</span>
+    <h1><span lang="en">Learn with friends. Cheer from parents. <span class="hl">Free Saturday.</span></span><span lang="ko">친구와 함께 배우고, 부모님이 응원하고, <span class="hl">토요일은 자유.</span></span><span lang="zh">和朋友一起学，爸妈来加油，<span class="hl">周六自由。</span></span></h1>
+    <p class="sub"><span lang="en">650 academic words, 15 minutes a day. Study on weekdays, enjoy a free Saturday.</span><span lang="ko">하루 15분, 학술 영단어 650개. 주중에 단어를 끝내고, 토요일은 마음껏.</span><span lang="zh">每天15分钟，650个学术词汇。工作日学完，周六尽情休息。</span></p>
+    <a class="btn" href="/app/"><span lang="en">Start free with 30 words</span><span lang="ko">30단어 무료로 시작하기</span><span lang="zh">免费开始：先学30个单词</span></a>
+    <p class="fine"><span lang="en">Just an email. No password, nothing to install.</span><span lang="ko">이메일 하나면 돼요. 비밀번호도 설치도 필요 없어요.</span><span lang="zh">只需邮箱，无需密码，无需安装。</span></p>
   </div>
-  <div class="mock" aria-hidden="true">
-    <div class="top"><div><b class="big" id="pct">0%</b><small><span lang="en">264 of 650 words learned</span><span lang="ko">650단어 중 264단어 학습</span><span lang="zh">已学650个单词中的264个</span></small></div>
-      <div><b class="dd">D-39</b><small><span lang="en">All 650 by Mar 2</span><span lang="ko">3월 2일 완주 예정</span><span lang="zh">预计3月2日学完全部650个</span></small></div></div>
-    <div class="trk"><i id="fill"></i><em id="dot"></em><span style="left:30.8%">200</span><span style="left:53.8%">350</span><span style="left:76.9%">500</span></div>
-    <div class="word"><small><span lang="en">Words in context</span><span lang="ko">문맥 속 단어</span><span lang="zh">语境中的单词</span></small><br><b>undermine</b>
-      <p>Rumors spread online can <b>undermine</b> public trust in a new vaccine, gradually weakening confidence even among people who once accepted it.</p>
-      <div class="field">Current affairs</div></div>
+  <div class="stage" aria-hidden="true">
+    <img class="c2" data-pose="Saturday" alt="">
+    <div class="phone"><img src="/img/site/today.webp" width="600" height="1298" alt=""></div>
+    <img class="c1" data-pose="cheer" alt="">
   </div>
 </div>
 
+<section id="week"><div class="wrap">
+  <div class="sec-h"><span class="tape y"><span lang="en">Your week</span><span lang="ko">일주일</span><span lang="zh">一周</span></span>
+    <h2><span lang="en">Five short days. Then Saturday is yours.</span><span lang="ko">짧게 닷새, 그리고 토요일은 내 것.</span><span lang="zh">五天短短的学习，周六属于你。</span></h2></div>
+  <div class="week" role="img" aria-label="Monday to Friday: one unit a day. Saturday: free.">
+    <div class="day"><b>M</b><img data-stk="done" alt=""><small>15 min</small></div>
+    <div class="day"><b>T</b><img data-stk="done" alt=""><small>15 min</small></div>
+    <div class="day"><b>W</b><img data-stk="done" alt=""><small>15 min</small></div>
+    <div class="day"><b>T</b><img data-stk="done" alt=""><small>15 min</small></div>
+    <div class="day"><b>F</b><img data-stk="done" alt=""><small>15 min</small></div>
+    <div class="day free"><b>S</b><img data-stk="sun" alt=""><small><span lang="en">Free</span><span lang="ko">자유</span><span lang="zh">自由</span></small></div>
+    <div class="day off"><b>S</b><img data-stk="star" alt=""><small><span lang="en">Rest</span><span lang="ko">휴식</span><span lang="zh">休息</span></small></div>
+  </div>
+</div></section>
 
 <section id="features"><div class="wrap">
-  <p class="kicker"><span lang="en">Built to keep you going</span><span lang="ko">끝까지 가게 만드는 기능</span><span lang="zh">让你坚持到底的功能</span></p>
-  <h2><span lang="en">Your date. Your pace. Your friends.</span><span lang="ko">내 목표일, 내 속도, 내 친구들.</span><span lang="zh">你的日期，你的节奏，你的朋友。</span></h2>
-  <div class="feat">
-    <div><b class="n">D-60</b><h3><span lang="en">Goal date planner</span><span lang="ko">목표일 플래너</span><span lang="zh">目标日期规划</span></h3><p><span lang="en">Pick a finish date. The app sets new words a day and shows the minutes it takes, reviews included.</span><span lang="ko">끝낼 날짜를 고르면 하루 새 단어 수와 복습을 포함한 학습 시간을 앱이 정해 줍니다.</span><span lang="zh">选好完成日期，应用会设定每天的新词数量，并显示包含复习在内的学习时间。</span></p></div>
-    <div><b class="n">+1</b><h3><span lang="en">Study with friends</span><span lang="ko">친구와 함께</span><span lang="zh">和朋友一起学</span></h3><p><span lang="en">Send an invite link. Friends start free, and you keep each other's streaks alive.</span><span lang="ko">초대 링크를 보내면 친구는 무료로 시작하고, 서로의 연속 학습을 지켜 줍니다.</span><span lang="zh">发送邀请链接，朋友免费开始，互相保持连续学习。</span></p></div>
-    <div><b class="n">1,350</b><h3><span lang="en">Passage questions</span><span lang="ko">지문형 문제</span><span lang="zh">短文练习题</span></h3><p><span lang="en">Every word is practiced in context: a short passage and four close choices.</span><span lang="ko">모든 단어를 문맥 속에서, 짧은 지문과 헷갈리는 보기 네 개로 연습합니다.</span><span lang="zh">每个单词都在语境中练习：一段短文和四个相近选项。</span></p></div>
-    <div><b class="n">1,100</b><h3><span lang="en">Three levels</span><span lang="ko">세 단계</span><span lang="zh">三个级别</span></h3><p><span lang="en">Essential 350 and Challenge 300 in the program; Advanced 450 when you want more.</span><span lang="ko">프로그램에 Essential 350과 Challenge 300, 더 원하면 Advanced 450.</span><span lang="zh">课程包含Essential 350和Challenge 300，想要更多还有Advanced 450。</span></p></div>
+  <div class="rows">
+    <div class="row"><span class="tab"><span lang="en">Every weekday</span><span lang="ko">매일</span><span lang="zh">每个工作日</span></span>
+      <div class="txt"><h3><span lang="en">One unit, fifteen minutes</span><span lang="ko">하루 한 유닛, 15분</span><span lang="zh">一天一个单元，15分钟</span></h3>
+        <p><span lang="en">Ten new words on clear cards: a plain meaning, word roots and real examples. Then quick reviews.</span><span lang="ko">쉬운 뜻, 어원, 실제 예문이 담긴 카드로 새 단어 10개. 이어서 짧은 복습.</span><span lang="zh">用清晰的卡片学10个新词：简单释义、词根和真实例句，然后快速复习。</span></p>
+        <p><span lang="en">Missed words come back tomorrow. Known words come back weeks later.</span><span lang="ko">틀린 단어는 다음 날, 아는 단어는 몇 주 뒤에 다시 나와요.</span><span lang="zh">答错的词第二天再出现，会了的词几周后再复习。</span></p></div>
+      <div class="shot"><img src="/img/site/study.webp" width="600" height="1298" loading="lazy" alt="A word card in A's Saturday: exemplify, with its meanings, similar words and an example"></div></div>
+    <div class="row"><span class="tab"><span lang="en">Team</span><span lang="ko">팀</span><span lang="zh">小组</span></span>
+      <div class="txt"><h3><span lang="en">Learn with friends</span><span lang="ko">친구와 함께 배워요</span><span lang="zh">和朋友一起学</span></h3>
+        <p><span lang="en">See who studied each weekday and send a cheer sticker. No chat, just cheers.</span><span lang="ko">누가 어느 요일에 공부했는지 보고 응원 스티커를 보내요. 채팅 없이 응원만.</span><span lang="zh">看看谁每天都学了，发个加油贴纸。没有聊天，只有加油。</span></p>
+        <p><span lang="en">No friends studying yet? Join the weekly league and race students at your pace.</span><span lang="ko">함께할 친구가 없어도 괜찮아요. 주간 리그에서 비슷한 속도의 학생들과 겨뤄요.</span><span lang="zh">还没有朋友一起学？加入每周联赛，和同样节奏的同学比一比。</span></p></div>
+      <div class="shot"><img src="/img/site/team.webp" width="600" height="1298" loading="lazy" alt="The Team tab: a weekday check grid for four friends and Cheer on buttons"></div></div>
+    <div class="row"><span class="tab"><span lang="en">Parents</span><span lang="ko">부모님</span><span lang="zh">家长</span></span>
+      <div class="txt"><h3><span lang="en">Cheer, not nag</span><span lang="ko">잔소리 대신 응원</span><span lang="zh">加油，而不是唠叨</span></h3>
+        <p><span lang="en">See the week on one page and send a cheer in one tap. Get a weekly report email if you want one.</span><span lang="ko">한 주를 한 화면에서 보고, 한 번에 응원을 보내요. 원하면 매주 리포트 메일도 받아요.</span><span lang="zh">一页看清整周，一键发送加油。需要的话，每周还能收到报告邮件。</span></p>
+        <p class="note"><span lang="en">The parent page and report emails open when a parent or guardian buys the program.</span><span lang="ko">부모 화면과 리포트 메일은 보호자가 프로그램을 결제하면 열려요.</span><span lang="zh">家长购买课程后，即可使用家长页面和报告邮件。</span></p>
+        <a class="btn ghost sm2" href="/app/"><span lang="en">Unlock the parent page</span><span lang="ko">보호자 결제하고 부모 화면 열기</span><span lang="zh">家长付费，开启家长页面</span></a></div>
+      <div class="shot"><img src="/img/site/parent.webp" width="600" height="1298" loading="lazy" alt="The parent page: 4 days this week, progress and three cheer buttons"></div></div>
+    <div class="row"><span class="tab"><span lang="en">Saturday</span><span lang="ko">토요일</span><span lang="zh">周六</span></span>
+      <div class="txt"><h3><span lang="en">Saturday is free</span><span lang="ko">토요일은 자유</span><span lang="zh">周六自由</span></h3>
+        <p><span lang="en">Finish on weekdays and nothing is due on Saturday. Rest, or warm up if you like.</span><span lang="ko">주중에 끝내면 토요일에는 할 공부가 없어요. 쉬거나, 원하면 가볍게 더 해요.</span><span lang="zh">工作日学完，周六就没有任务。休息一下，想学也可以轻松学一点。</span></p></div>
+      <div class="shot"><img src="/img/site/saturday.webp" width="600" height="1298" loading="lazy" alt="Saturday in the app: It's Saturday. Nothing due."></div></div>
   </div>
 </div></section>
 
-<section id="why"><div class="wrap">
-  <p class="kicker"><span lang="en">Why it works</span><span lang="ko">왜 효과가 있나요</span><span lang="zh">为什么有效</span></p>
-  <h2><span lang="en">Knowing a definition isn't enough. You need to know which word fits.</span><span lang="ko">뜻을 아는 것만으로는 부족합니다. 어떤 단어가 맞는지 알아야 합니다.</span><span lang="zh">只知道释义还不够，要知道哪个词最合适。</span></h2>
-  <p class="sub"><span lang="en">Reading tests, essays and textbooks all ask the same thing: choose the precise word for the sentence in front of you.</span><span lang="ko">독해 시험, 에세이, 교과서 모두 같은 것을 요구합니다. 눈앞의 문장에 딱 맞는 단어를 고르는 힘입니다.</span><span lang="zh">阅读测试、写作和教科书都要求同一件事：为眼前的句子选出准确的词。</span></p>
-  <div class="why">
-    <div>
-      <h3><span lang="en">Why these 650 words</span><span lang="ko">왜 이 650단어인가</span><span lang="zh">为什么是这650个词</span></h3>
-      <p><span lang="en">Strong readers don't need rare words. They need the academic words that return again and again in science, history and literature passages. Essential 350 are the ones worth knowing cold; Challenge 300 are the harder words that make a passage tough. The list is reviewed every term.</span><span lang="ko">잘 읽는 학생에게 필요한 건 희귀한 단어가 아닙니다. 과학, 역사, 문학 지문에 반복해서 나오는 학술 단어입니다. Essential 350은 그중 확실히 알아야 하는 단어이고, Challenge 300은 지문을 어렵게 만드는 더 어려운 단어입니다. 리스트는 매 학기 점검합니다.</span><span lang="zh">会读书的学生不需要生僻词，而需要在科学、历史、文学短文中反复出现的学术词汇。Essential 350是其中必须熟练掌握的词，Challenge 300是让短文变难的进阶词汇。词表每学期复核一次。</span></p>
-      <h3><span lang="en">Why practice in passages</span><span lang="ko">왜 지문 속에서 연습하나</span><span lang="zh">为什么要在短文中练习</span></h3>
-      <p><span lang="en">All four answer choices are words a student half-knows. A memorized definition isn't enough; you have to read which word the passage calls for. That is exactly what A's Saturday practices.</span><span lang="ko">보기 네 개는 모두 어렴풋이 아는 단어입니다. 뜻을 외운 것만으로는 고를 수 없고, 지문이 어떤 단어를 요구하는지 읽어내야 합니다. A's Saturday는 바로 그 연습을 합니다.</span><span lang="zh">四个选项都是学生似懂非懂的单词。只背释义选不出来，必须读出短文需要哪个词。A's Saturday练的正是这一点。</span></p>
-    </div>
-    <div class="sample">
-      <p class="lab"><span lang="en">Passage practice · from Unit 1</span><span lang="ko">지문 연습 · 1유닛 문제</span><span lang="zh">短文练习 · 第1单元</span></p>
-      <p class="psg">Archivists at the museum spent months copying thousands of handwritten shipping records. Although the work was <i class="blank"></i>, requiring the same careful steps for every page, it revealed trade routes that historians had long overlooked.</p>
-      <p class="ask">Which choice completes the text with the most logical and precise word or phrase?</p>
-      <ol><li><span>A</span>lucrative</li><li class="ok"><span>B</span>tedious</li><li><span>C</span>atypical</li><li><span>D</span>infallible</li></ol>
-      <p class="cap"><span lang="en">A wrong answer comes with a short explanation of the clue. Every word has questions like this: 1,350 in all.</span><span lang="ko">틀리면 어떤 단서를 놓쳤는지 짧은 해설이 나옵니다. 모든 단어에 이런 문제가 있으며, 총 1,350문제입니다.</span><span lang="zh">答错时会显示简短解析，指出错过的线索。每个单词都配有这样的题目，共1,350道。</span></p>
-    </div>
-  </div>
-</div></section>
-
-<section><div class="wrap">
-  <p class="kicker"><span lang="en">What's different</span><span lang="ko">무엇이 다른가요</span><span lang="zh">有什么不同</span></p>
-  <h2><span lang="en">Fewer words. The right words. In real context.</span><span lang="ko">더 적게, 더 정확하게, 실제 문맥 속에서.</span><span lang="zh">更少的单词，更对的单词，放在真实语境里。</span></h2>
-  <p class="sub"><span lang="en">Many vocabulary lists are long lists of rare words. A's Saturday started over with the words students actually meet in academic reading.</span><span lang="ko">많은 단어장은 희귀 단어를 길게 나열합니다. A's Saturday는 학생들이 실제 학술 글에서 만나는 단어로 처음부터 다시 만들었습니다.</span><span lang="zh">很多词汇书只是罗列生僻词。A's Saturday从学生在学术阅读中真正遇到的词出发，从头做起。</span></p>
-  <div class="grid3">
-    <div><b class="n">650</b><h3><span lang="en">The right words</span><span lang="ko">꼭 필요한 단어</span><span lang="zh">选对单词</span></h3><p><span lang="en">Chosen from academic word research and word-frequency data. Rare words that seldom appear were left out.</span><span lang="ko">학술 어휘 연구와 단어 빈도 데이터를 바탕으로 골랐습니다. 거의 나오지 않는 희귀 단어는 뺐습니다.</span><span lang="zh">根据学术词汇研究和词频数据挑选。很少出现的生僻词已被剔除。</span></p></div>
-    <div><b class="n">6,500</b><h3><span lang="en">Original sentences</span><span lang="ko">새로 쓴 예문</span><span lang="zh">原创例句</span></h3><p><span lang="en">Ten per word across history, science, literature, social science and current affairs, each written with a context clue, like the test's Words in Context questions.</span><span lang="ko">단어마다 역사, 과학, 문학, 사회과학, 시사 분야 예문 10개. 시험의 Words in Context 문제처럼 문맥 단서를 담았습니다.</span><span lang="zh">每个单词10句，涵盖历史、科学、文学、社会科学和时事，每句都带有语境线索，就像考试中的Words in Context题目。</span></p></div>
-    <div><b class="n">15<small style="font-size:18px"> min</small></b><h3><span lang="en">Built to finish</span><span lang="ko">끝까지 가는 설계</span><span lang="zh">为坚持到底而设计</span></h3><p><span lang="en">Short daily sessions, units of ten, unit tests and stars. Words she already knows can be skipped, so time goes to the words that matter.</span><span lang="ko">짧은 하루 학습, 10단어 유닛, 유닛 테스트와 별점. 이미 아는 단어는 건너뛰어 꼭 필요한 단어에만 시간을 씁니다.</span><span lang="zh">简短的每日学习、10词一个单元、单元测试和星星奖励。已经认识的单词可以跳过，时间只花在真正需要的单词上。</span></p></div>
-  </div>
-</div></section>
-
-<section><div class="wrap">
-  <p class="kicker"><span lang="en">A day with A's Saturday</span><span lang="ko">하루 학습은 이렇게</span><span lang="zh">用A's Saturday的一天</span></p>
-  <h2><span lang="en">Fifteen minutes, then back to life.</span><span lang="ko">15분이면 끝납니다.</span><span lang="zh">十五分钟，然后回到生活。</span></h2>
-  <div class="steps">
-    <div class="step"><h3><span lang="en">Learn new words</span><span lang="ko">새 단어 배우기</span><span lang="zh">学习新单词</span></h3><p><span lang="en">Ten a day on the 15-minute plan, exactly one unit, each with a clear definition and example sentences.</span><span lang="ko">15분 플랜 기준 하루 10개, 딱 1유닛. 쉬운 정의와 예문이 함께 나옵니다.</span><span lang="zh">15分钟计划每天学10个，正好一个单元，每个都有清晰释义和例句。</span></p></div>
-    <div class="step"><h3><span lang="en">Answer in context</span><span lang="ko">문맥 속에서 풀기</span><span lang="zh">在语境中作答</span></h3><p><span lang="en">Short passages with four close answer choices.</span><span lang="ko">짧은 지문과 헷갈리는 보기 네 개로 풉니다.</span><span lang="zh">短文加四个相近的选项。</span></p></div>
-    <div class="step"><h3><span lang="en">Review at the right time</span><span lang="ko">잊기 전에 복습</span><span lang="zh">在对的时间复习</span></h3><p><span lang="en">Missed words come back tomorrow. Known words come back days and weeks later.</span><span lang="ko">틀린 단어는 다음 날, 맞힌 단어는 며칠에서 몇 주 뒤에 다시 나옵니다.</span><span lang="zh">答错的单词明天再出现，答对的单词几天或几周后再复习。</span></p></div>
-    <div class="step"><h3><span lang="en">See the finish line</span><span lang="ko">결승선 보기</span><span lang="zh">看见终点线</span></h3><p><span lang="en">Your goal date, D-day, streak, badges and unit stars.</span><span lang="ko">목표일과 D-day, 연속 학습일, 배지와 유닛 별.</span><span lang="zh">目标日期、倒计时、连续学习天数、徽章和单元星星。</span></p></div>
-  </div>
-</div></section>
-
-<section><div class="wrap parent">
-  <div>
-    <p class="kicker"><span lang="en">For parents</span><span lang="ko">부모님을 위해</span><span lang="zh">给家长</span></p>
-    <h2><span lang="en">A report, not a nag.</span><span lang="ko">잔소리 대신, 리포트.</span><span lang="zh">是报告，不是唠叨。</span></h2>
-    <p class="sub"><span lang="en">When a parent or guardian buys the program, the report and weekly or daily email summaries open, behind a PIN.</span><span lang="ko">보호자가 프로그램을 결제하면 PIN으로 보호되는 리포트와 주간·일일 이메일 요약이 열립니다.</span><span lang="zh">家长购买课程后，即可查看PIN码保护的报告，并收到每周或每日邮件摘要。</span></p>
-    <ul class="checks">
-      <li><span lang="en">Studied today or not, with questions answered and accuracy</span><span lang="ko">오늘 공부했는지, 푼 문제 수와 정답률</span><span lang="zh">今天是否学习，答题数量和正确率</span></li>
-      <li><span lang="en">Days to finish, streak and this week at a glance</span><span lang="ko">완주까지 남은 날, 연속 학습일, 이번 주 기록</span><span lang="zh">距离学完的天数、连续学习天数和本周记录</span></li>
-      <li><span lang="en">The words your child misses most</span><span lang="ko">자녀가 가장 자주 틀리는 단어</span><span lang="zh">孩子最常答错的单词</span></li>
-    </ul>
-  </div>
-  <figure class="psample">
-    <span class="tag"><span lang="en">Sample</span><span lang="ko">예시</span><span lang="zh">示例</span></span>
-    <img src="/app/img/parent-preview.jpg" alt="Sample parent report: 5 of 7 study days, 47 minutes this week, 32 percent of 650 words learned, often missed words" width="750" height="1280" loading="lazy">
-    <figcaption><span lang="en">A sample report for a made-up student. Yours opens when a parent or guardian buys the program.</span><span lang="ko">가상의 학생으로 만든 예시입니다. 보호자가 프로그램을 결제하면 우리 아이의 실제 리포트가 열립니다.</span><span lang="zh">这是一位虚构学生的示例报告。家长购买课程后，即可查看孩子的真实报告。</span></figcaption>
-    <a class="btn" href="/app/"><span lang="en">Unlock the parent report</span><span lang="ko">보호자 결제하고 리포트 받기</span><span lang="zh">购买并查看家长报告</span></a>
-  </figure>
-</div></section>
-
-<section><div class="wrap">
-  <div class="promise" id="plan90">
-    <div class="num">90<small><span lang="en">day study plan</span><span lang="ko">일 학습 계획</span><span lang="zh">天学习计划</span></small></div>
-    <div>
-      <h2><span lang="en">A clear plan, and a whole year to finish it.</span><span lang="ko">분명한 계획, 그리고 넉넉한 1년.</span><span lang="zh">清晰的计划，和整整一年的时间。</span></h2>
-      <p><span lang="en">Ten new words a day takes 65 study days, so the 650 words fit in a 90-day plan with rest days. The app shows which day of the plan she is on and when she will finish. Access lasts a full year, so a busy month never means starting over.</span><span lang="ko">하루 새 단어 10개면 65일 공부로 650단어를 마칩니다. 쉬는 날을 넣어도 90일 계획 안에 들어옵니다. 앱이 계획의 몇 번째 날인지, 언제 끝날지 보여 줍니다. 이용 기간은 1년이라 바쁜 달이 있어도 처음부터 다시 할 필요가 없습니다.</span><span lang="zh">每天10个新单词，65个学习日即可学完650个单词，加上休息日也在90天计划之内。应用会显示学到计划的第几天、预计何时完成。使用期为一整年，忙碌的月份也不必从头再来。</span></p>
-    </div>
-    <div class="lroad" aria-hidden="true"><i class="rail"></i><i class="fill"></i>
-      <i class="stop s1" style="left:0"><span><span lang="en">Essential</span><span lang="ko">Essential</span><span lang="zh">Essential</span></span></i>
-      <i class="stop s2" style="left:45%"><span><span lang="en">Challenge</span><span lang="ko">Challenge</span><span lang="zh">Challenge</span></span></i>
-      <i class="stop s3" style="left:100%"><span><span lang="en">Day 90</span><span lang="ko">90일 완주</span><span lang="zh">第90天</span></span></i>
-      <img class="a" src="/app/img/cheer.png" alt=""></div>
+<section id="words"><div class="wrap">
+  <div class="sec-h"><span class="tape y"><span lang="en">The words</span><span lang="ko">단어</span><span lang="zh">词汇</span></span>
+    <h2><span lang="en">The words that keep coming back</span><span lang="ko">계속 다시 나오는 단어들</span><span lang="zh">反复出现的那些词</span></h2>
+    <p><span lang="en">Academic words from science, history and literature reading. Ten original example sentences and passage questions for every word.</span><span lang="ko">과학, 역사, 문학 글에 자주 나오는 학술 단어. 단어마다 새로 쓴 예문 10개와 지문 문제가 있어요.</span><span lang="zh">来自科学、历史和文学阅读的学术词汇。每个词都有10个原创例句和短文练习题。</span></p></div>
+  <div class="levels">
+    <div class="lv"><b>350</b><h3>Essential</h3><p><span lang="en">Core words. Units 1 to 35.</span><span lang="ko">꼭 알아야 할 핵심 단어. 1~35유닛.</span><span lang="zh">核心词汇。第1–35单元。</span></p><span class="w">undermine</span><span class="w">plausible</span><span class="w">mitigate</span></div>
+    <div class="lv"><b>300</b><h3>Challenge</h3><p><span lang="en">Harder words for tough passages. Units 36 to 65.</span><span lang="ko">어려운 지문을 위한 단어. 36~65유닛.</span><span lang="zh">应对难题的进阶词汇。第36–65单元。</span></p><span class="w">refute</span><span class="w">pragmatic</span><span class="w">underscore</span></div>
+    <div class="lv opt"><b>450</b><h3>Advanced</h3><p><span lang="en">More range, when you want it. Units 66 to 110.</span><span lang="ko">더 넓게 읽고 싶을 때. 66~110유닛.</span><span lang="zh">想要更多时的拓展词汇。第66–110单元。</span></p><span class="w">vindicate</span><span class="w">pristine</span><span class="w">fortitude</span></div>
   </div>
 </div></section>
 
 <section id="pricing"><div class="wrap">
-  <p class="kicker"><span lang="en">Pricing</span><span lang="ko">가격</span><span lang="zh">价格</span></p>
-  <h2><span lang="en">Pay once. No subscription.</span><span lang="ko">한 번 결제, 자동 결제 없음.</span><span lang="zh">一次付款，不自动续费。</span></h2>
+  <div class="sec-h"><span class="tape y"><span lang="en">Pricing</span><span lang="ko">가격</span><span lang="zh">价格</span></span>
+    <h2><span lang="en">Pay once. No subscription.</span><span lang="ko">한 번 결제, 자동 결제 없음.</span><span lang="zh">一次付费，无需订阅。</span></h2></div>
   <div class="prices">
     <div class="card"><h3><span lang="en">Free trial</span><span lang="ko">무료 체험</span><span lang="zh">免费试用</span></h3>
       <div class="price"><span lang="en">$0</span><span lang="ko">0원</span><span lang="zh">$0</span></div><div class="was">&nbsp;</div>
-      <ul><li><span lang="en">Units 1 to 3 (30 words)</span><span lang="ko">1~3유닛 (30단어)</span><span lang="zh">第1至3单元（30个单词）</span></li><li><span lang="en">Every feature, no time limit</span><span lang="ko">모든 기능, 기간 제한 없음</span><span lang="zh">全部功能，不限时间</span></li></ul>
+      <ul><li><span lang="en">Units 1 to 3 (30 words)</span><span lang="ko">1~3유닛 (30단어)</span><span lang="zh">第1–3单元（30个单词）</span></li><li><span lang="en">Every feature, no time limit</span><span lang="ko">모든 기능, 기간 제한 없음</span><span lang="zh">全部功能，不限时间</span></li></ul>
       <a class="btn ghost" href="/app/"><span lang="en">Start free</span><span lang="ko">무료로 시작</span><span lang="zh">免费开始</span></a></div>
-    <div class="card main"><span class="tag"><span lang="en">Launch price</span><span lang="ko">출시 기념가</span><span lang="zh">上线优惠价</span></span><h3><span lang="en">1-year program</span><span lang="ko">1년 프로그램</span><span lang="zh">一年课程</span></h3>
+    <div class="card main"><span class="tape tag"><span lang="en">Launch price</span><span lang="ko">출시 기념가</span><span lang="zh">首发价</span></span><h3><span lang="en">1-year program</span><span lang="ko">1년 프로그램</span><span lang="zh">1年课程</span></h3>
       <div class="price"><span lang="en">$29</span><span lang="ko">39,000원</span><span lang="zh">$29</span></div><div class="was"><span lang="en">Regular $39 · one-time payment</span><span lang="ko">정가 49,000원 · 1회 결제</span><span lang="zh">原价 $39 · 一次性付款</span></div>
-      <ul><li><span lang="en">650 words (Essential 350 + Challenge 300), 6,500 sentences and 1,350 passage questions</span><span lang="ko">650단어(Essential 350 + Challenge 300), 예문 6,500개, 실전형 문제 1,350개</span><span lang="zh">650个单词（Essential 350 + Challenge 300）、6,500个例句和1,350道短文练习题</span></li><li><span lang="en">Parent report behind a PIN</span><span lang="ko">부모 PIN으로 보호되는 리포트</span><span lang="zh">PIN码保护的家长报告</span></li><li><span lang="en">90-day study plan, 1 year of access</span><span lang="ko">90일 학습 계획, 1년 이용</span><span lang="zh">90天学习计划，一年使用期</span></li></ul>
+      <ul><li><span lang="en">650 words (Essential 350 + Challenge 300)</span><span lang="ko">650단어 (Essential 350 + Challenge 300)</span><span lang="zh">650个单词（Essential 350 + Challenge 300）</span></li><li><span lang="en">6,500 sentences and 1,350 passage questions</span><span lang="ko">예문 6,500개, 지문 문제 1,350개</span><span lang="zh">6,500个例句和1,350道短文题</span></li><li><span lang="en">Parent page, cheers and report emails</span><span lang="ko">부모 화면, 응원, 리포트 메일</span><span lang="zh">家长页面、加油和报告邮件</span></li><li><span lang="en">90-day study plan, 1 year of access</span><span lang="ko">90일 학습 계획, 1년 이용</span><span lang="zh">90天学习计划，可用1年</span></li></ul>
       <a class="btn" href="/app/"><span lang="en">Try free, then unlock</span><span lang="ko">무료 체험 후 결제</span><span lang="zh">先免费试用，再解锁</span></a></div>
-    <div class="card"><span class="tag"><span lang="en">All three levels</span><span lang="ko">세 단계 모두</span><span lang="zh">全部三个级别</span></span><h3><span lang="en">1,100-word bundle</span><span lang="ko">1,100단어 묶음</span><span lang="zh">1,100词套装</span></h3>
-      <div class="price"><span lang="en">$59</span><span lang="ko">79,000원</span><span lang="zh">$59</span></div><div class="was"><span lang="en">2 years · one-time payment</span><span lang="ko">2년 이용 · 1회 결제</span><span lang="zh">两年使用期 · 一次性付款</span></div>
-      <ul><li><span lang="en">Everything in the program, plus Advanced 450</span><span lang="ko">프로그램 전체 + Advanced 450</span><span lang="zh">包含课程全部内容，另加Advanced 450</span></li><li><span lang="en">1,100 words in 110 units</span><span lang="ko">110유닛, 1,100단어</span><span lang="zh">110个单元，1,100个单词</span></li><li><span lang="en">90-day plan, then a 60-day Advanced plan</span><span lang="ko">90일 계획에 이어 Advanced 60일 계획</span><span lang="zh">90天计划，之后是60天Advanced计划</span></li><li><span lang="en">2 years of access</span><span lang="ko">2년 이용</span><span lang="zh">两年使用期</span></li></ul>
+    <div class="card"><span class="tape tag"><span lang="en">All three levels</span><span lang="ko">세 단계 모두</span><span lang="zh">全部三个级别</span></span><h3><span lang="en">1,100-word bundle</span><span lang="ko">1,100단어 묶음</span><span lang="zh">1,100词套装</span></h3>
+      <div class="price"><span lang="en">$59</span><span lang="ko">79,000원</span><span lang="zh">$59</span></div><div class="was"><span lang="en">2 years · one-time payment</span><span lang="ko">2년 이용 · 1회 결제</span><span lang="zh">可用2年 · 一次性付款</span></div>
+      <ul><li><span lang="en">Everything in the program, plus Advanced 450</span><span lang="ko">프로그램 전체 + Advanced 450</span><span lang="zh">课程全部内容 + Advanced 450</span></li><li><span lang="en">1,100 words in 110 units</span><span lang="ko">110유닛, 1,100단어</span><span lang="zh">110个单元，1,100个单词</span></li><li><span lang="en">2 years of access</span><span lang="ko">2년 이용</span><span lang="zh">可用2年</span></li></ul>
       <a class="btn ghost" href="/app/"><span lang="en">Try free, then choose</span><span lang="ko">무료 체험 후 선택</span><span lang="zh">先免费试用，再选择</span></a></div>
   </div>
-  <p class="fine"><span lang="en">Already have the program? Add Advanced 450 for $29 in the parent area: it opens units 66 to 110 and adds one more year of access to all 1,100 words.</span><span lang="ko">이미 프로그램을 구매하셨나요? 부모 화면에서 Advanced 450을 39,000원에 추가할 수 있습니다. 66~110유닛이 열리고 1,100단어 전체의 이용 기간이 1년 늘어납니다.</span><span lang="zh">已经购买课程？可在家长区以$29添加Advanced 450：开放第66至110单元，并将全部1,100个单词的使用期延长一年。</span></p>
-  <p class="fine"><span lang="en">Secure checkout by Paddle, the authorized reseller for A's Saturday. Local taxes are calculated at checkout.</span><span lang="ko">결제는 A's Saturday의 판매 대행사 Paddle이 안전하게 처리하며, 국가별 세금은 결제 화면에서 계산됩니다.</span><span lang="zh">由A's Saturday的授权经销商Paddle提供安全支付，各国税费在结账时计算。</span></p>
-</div></section>
-
-<section id="series"><div class="wrap">
-  <p class="kicker"><span lang="en">The series</span><span lang="ko">시리즈</span><span lang="zh">系列</span></p>
-  <h2><span lang="en">Three levels, one road.</span><span lang="ko">세 단계, 하나의 길.</span><span lang="zh">三个级别，一条路。</span></h2>
-  <p class="sub"><span lang="en">A's Saturday covers 1,100 words in three levels. The program includes Essential 350 and Challenge 300. Advanced 450 comes with the bundle or as an add-on, and your progress carries over.</span><span lang="ko">A's Saturday는 총 1,100단어를 세 단계로 나눕니다. 프로그램에는 Essential 350과 Challenge 300이 들어 있습니다. Advanced 450은 묶음 상품이나 추가 구매로 이용할 수 있으며, 학습 기록은 그대로 이어집니다.</span><span lang="zh">A's Saturday共分三个级别，涵盖1,100个单词。课程包含Essential 350和Challenge 300。Advanced 450可通过套装或单独加购获得，学习记录会完整保留。</span></p>
-  <div class="series">
-    <div class="ser now"><span class="st"><span lang="en">Available now</span><span lang="ko">지금 이용 가능</span><span lang="zh">现已上线</span></span>
-      <h3>Essential 350</h3><div class="meta"><span lang="en">Core words for every student</span><span lang="ko">모든 학생을 위한 핵심 단어</span><span lang="zh">每位学生都需要的核心词汇</span></div>
-      <p><span lang="en">The words that show up most in academic reading and writing. Start here.</span><span lang="ko">학술 지문과 글에 가장 많이 나오는 단어입니다. 여기서 시작하세요.</span><span lang="zh">学术阅读和写作中最常出现的单词。从这里开始。</span></p>
-      <div class="wds"><span class="w">undermine</span><span class="w">plausible</span><span class="w">mitigate</span><span class="w">implicit</span><span class="w">corroborate</span></div>
-      <dl><dt><span lang="en">Words</span><span lang="ko">단어 수</span><span lang="zh">单词数</span></dt><dd>350</dd><dt><span lang="en">On 15 min a day</span><span lang="ko">하루 15분이면</span><span lang="zh">每天15分钟</span></dt><dd><span lang="en">35 days</span><span lang="ko">35일</span><span lang="zh">35天</span></dd><dt><span lang="en">Includes</span><span lang="ko">포함</span><span lang="zh">包含</span></dt><dd><span lang="en">Units 1 to 35 of the program</span><span lang="ko">프로그램의 1~35유닛</span><span lang="zh">课程第1至35单元</span></dd></dl>
-      <a class="btn" href="/app/"><span lang="en">Start free</span><span lang="ko">무료로 시작</span><span lang="zh">免费开始</span></a></div>
-    <div class="ser now"><span class="st"><span lang="en">Available now</span><span lang="ko">지금 이용 가능</span><span lang="zh">现已上线</span></span>
-      <h3>Challenge 300</h3><div class="meta"><span lang="en">For students aiming at the top scores</span><span lang="ko">고득점을 노리는 학생을 위해</span><span lang="zh">面向冲刺高分的学生</span></div>
-      <p><span lang="en">Harder words, with a focus on how authors argue and what tone they take: the vocabulary behind the toughest reading questions.</span><span lang="ko">더 어려운 단어로 구성되며, 글쓴이의 논증 방식과 어조를 나타내는 단어에 집중합니다. 가장 어려운 독해 문제의 바탕이 되는 어휘입니다.</span><span lang="zh">难度更高，重点是表达作者论证方式和语气的词汇，也就是最难阅读题背后的词汇。</span></p>
-      <div class="wds"><span class="w">hypothesize</span><span class="w">underscore</span><span class="w">pragmatic</span><span class="w">paradoxical</span><span class="w">refute</span></div>
-      <dl><dt><span lang="en">Words</span><span lang="ko">단어 수</span><span lang="zh">单词数</span></dt><dd>300</dd><dt><span lang="en">On 15 min a day</span><span lang="ko">하루 15분이면</span><span lang="zh">每天15分钟</span></dt><dd><span lang="en">30 days</span><span lang="ko">30일</span><span lang="zh">30天</span></dd><dt><span lang="en">Best after</span><span lang="ko">추천 시점</span><span lang="zh">建议时间</span></dt><dd><span lang="en">Essential 350 (units 36 to 65)</span><span lang="ko">Essential 350 다음 (36~65유닛)</span><span lang="zh">Essential 350之后（第36至65单元）</span></dd></dl>
-      <a class="btn" href="/app/"><span lang="en">Start free</span><span lang="ko">무료로 시작</span><span lang="zh">免费开始</span></a></div>
-    <div class="ser now"><span class="st"><span lang="en">Available now · add-on or bundle</span><span lang="ko">지금 이용 가능 · 추가 구매 또는 묶음</span><span lang="zh">现已上线 · 加购或套装</span></span>
-      <h3>Advanced 450</h3><div class="meta"><span lang="en">For readers who want more range</span><span lang="ko">어휘의 폭을 넓히고 싶은 학생을 위해</span><span lang="zh">面向希望扩大词汇量的学生</span></div>
-      <p><span lang="en">Optional words for wider reading in literature and history, useful beyond the test in essays and classic texts.</span><span lang="ko">문학과 역사 글을 폭넓게 읽기 위한 선택 단어입니다. 시험뿐 아니라 에세이와 고전 읽기에도 도움이 됩니다.</span><span lang="zh">用于更广泛阅读文学和历史文章的选修词汇，不仅对考试有用，对写作和阅读经典也有帮助。</span></p>
-      <div class="wds"><span class="w">egregious</span><span class="w">nefarious</span><span class="w">pristine</span><span class="w">vindicate</span><span class="w">fortitude</span></div>
-      <dl><dt><span lang="en">Words</span><span lang="ko">단어 수</span><span lang="zh">单词数</span></dt><dd>450</dd><dt><span lang="en">On 15 min a day</span><span lang="ko">하루 15분이면</span><span lang="zh">每天15分钟</span></dt><dd><span lang="en">45 days</span><span lang="ko">45일</span><span lang="zh">45天</span></dd><dt><span lang="en">Best after</span><span lang="ko">추천 시점</span><span lang="zh">建议时间</span></dt><dd><span lang="en">the 650 (units 66 to 110, 60-day plan)</span><span lang="ko">650단어 다음 (66~110유닛, 60일 계획)</span><span lang="zh">650个单词之后（第66至110单元，60天计划）</span></dd></dl>
-      <a class="btn ghost" href="#pricing"><span lang="en">See prices</span><span lang="ko">가격 보기</span><span lang="zh">查看价格</span></a></div>
-  </div>
+  <p class="fine"><span lang="en">Already have the program? Add Advanced 450 for $29 in the parent area: it opens units 66 to 110 and adds one more year of access.</span><span lang="ko">이미 프로그램을 구매하셨나요? 부모 화면에서 Advanced 450을 39,000원에 추가하면 66~110유닛이 열리고 이용 기간이 1년 늘어납니다.</span><span lang="zh">已购买课程？可在家长页面以 $29 加购 Advanced 450：开放第66–110单元，并延长1年使用期。</span></p>
+  <p class="fine"><span lang="en">Secure checkout by Paddle, the authorized reseller for A's Saturday. Local taxes are calculated at checkout.</span><span lang="ko">결제는 A's Saturday의 판매 대행사 Paddle이 안전하게 처리하며, 국가별 세금은 결제 화면에서 계산됩니다.</span><span lang="zh">由 A's Saturday 的授权经销商 Paddle 安全结账，当地税费在结账时计算。</span></p>
 </div></section>
 
 <section class="faq"><div class="wrap">
-  <p class="kicker">FAQ</p>
-  <h2><span lang="en">Questions parents ask</span><span lang="ko">자주 묻는 질문</span><span lang="zh">家长常见问题</span></h2>
-  <details><summary><span lang="en">Who is it for?</span><span lang="ko">누구를 위한 앱인가요?</span><span lang="zh">适合谁？</span></summary><p><span lang="en">Vocabulary practice for students preparing for the SAT® exam. Every word is practiced in short passages with four close choices, plus ten example sentences.</span><span lang="ko">SAT® 시험을 준비하는 학생을 위한 단어 학습입니다. 단어마다 짧은 지문 문제(헷갈리는 보기 네 개)와 예문 10개로 연습합니다.</span><span lang="zh">为准备SAT®考试的学生提供的词汇练习。每个单词都配有短文练习（四个相近选项）和10个例句。</span></p></details>
-  <details><summary><span lang="en">My child already knows many words. Is it still useful?</span><span lang="ko">이미 아는 단어가 많은데 도움이 될까요?</span><span lang="zh">孩子已经认识很多单词，还有用吗？</span></summary><p><span lang="en">That's why "I know this" and unit test-outs exist. Known words are skipped, so strong readers finish sooner.</span><span lang="ko">그래서 "I know this"와 유닛 테스트아웃 기능이 있습니다. 아는 단어는 건너뛰기 때문에 영어를 잘하는 학생은 더 빨리 끝냅니다.</span><span lang="zh">正因如此才有“I know this”和单元测试跳过功能。认识的单词会被跳过，英语好的学生能更快学完。</span></p></details>
-  <details><summary><span lang="en">Do we need to install anything?</span><span lang="ko">설치가 필요한가요?</span><span lang="zh">需要安装什么吗？</span></summary><p><span lang="en">No. Open it in your browser and add it to the home screen. It works like an app on iPhone, Android and computers.</span><span lang="ko">아니요. 브라우저에서 열고 홈 화면에 추가하면 아이폰, 안드로이드, 컴퓨터에서 앱처럼 쓸 수 있습니다.</span><span lang="zh">不需要。在浏览器中打开并添加到主屏幕，就能在iPhone、安卓手机和电脑上像应用一样使用。</span></p></details>
-  <details><summary><span lang="en">Can I get a refund?</span><span lang="ko">환불이 되나요?</span><span lang="zh">可以退款吗？</span></summary><p><span lang="en">Yes, within 7 days of purchase if units beyond the free trial haven't been used. See the refund policy for details.</span><span lang="ko">네. 결제 후 7일 이내이고 무료 체험 이후의 유닛을 사용하지 않았다면 환불됩니다. 자세한 내용은 환불 정책을 확인해 주세요.</span><span lang="zh">可以。购买后7天内，且未使用免费试用以外的单元，即可退款。详情请见退款政策。</span></p></details>
-  <details><summary><span lang="en">What comes after the 650 words?</span><span lang="ko">650단어를 끝내면 그다음은요?</span><span lang="zh">学完650个单词之后呢？</span></summary><p><span lang="en">Keep reviewing for the rest of the year, or go on to Advanced 450: add it in the parent area for $29 and you get units 66 to 110 plus one more year of access to everything. Your streak, stars and word history carry over.</span><span lang="ko">남은 이용 기간 동안 계속 복습하거나 Advanced 450으로 넘어가면 됩니다. 부모 화면에서 39,000원에 추가하면 66~110유닛이 열리고 전체 이용 기간이 1년 늘어납니다. 연속 학습일, 별, 단어 기록은 그대로 이어집니다.</span><span lang="zh">可以在剩余的使用期内继续复习，也可以进入Advanced 450：在家长区以$29加购，即可开放第66至110单元，并将全部内容的使用期延长一年。连续学习天数、星星和单词记录都会保留。</span></p></details>
-  <details><summary><span lang="en">Is there a subscription?</span><span lang="ko">자동 결제가 있나요?</span><span lang="zh">有自动续费吗？</span></summary><p><span lang="en">No. The program, the bundle and the Advanced add-on are one-time payments. Nothing renews automatically.</span><span lang="ko">없습니다. 프로그램, 묶음, Advanced 추가 구매 모두 1회 결제이며 자동으로 갱신되지 않습니다.</span><span lang="zh">没有。课程、套装和Advanced加购都是一次性付款，不会自动续费。</span></p></details>
+  <div class="sec-h"><span class="tape y">FAQ</span>
+    <h2><span lang="en">Questions parents ask</span><span lang="ko">자주 묻는 질문</span><span lang="zh">家长常见问题</span></h2></div>
+  <details><summary><span lang="en">Who is it for?</span><span lang="ko">누구를 위한 앱인가요?</span><span lang="zh">适合谁？</span></summary><p><span lang="en">Vocabulary practice for students preparing for the SAT® exam. Students 14 and older can sign up on their own; younger students study on a parent's account.</span><span lang="ko">SAT® 시험을 준비하는 학생을 위한 단어 학습입니다. 만 14세 이상은 직접 가입할 수 있고, 14세 미만은 부모님 계정으로 공부합니다.</span><span lang="zh">为准备SAT®考试的学生提供的词汇练习。14岁及以上的学生可自行注册，未满14岁的学生使用家长账号学习。</span></p></details>
+  <details><summary><span lang="en">Do we need to install anything?</span><span lang="ko">설치가 필요한가요?</span><span lang="zh">需要安装吗？</span></summary><p><span lang="en">No. Open it in your browser and add it to the home screen. It works like an app on iPhone, Android and computers.</span><span lang="ko">아니요. 브라우저에서 열고 홈 화면에 추가하면 아이폰, 안드로이드, 컴퓨터에서 앱처럼 쓸 수 있어요.</span><span lang="zh">不需要。在浏览器中打开并添加到主屏幕，即可在iPhone、安卓和电脑上像应用一样使用。</span></p></details>
+  <details><summary><span lang="en">My child already knows many words.</span><span lang="ko">이미 아는 단어가 많아요.</span><span lang="zh">孩子已经认识很多单词。</span></summary><p><span lang="en">Known words can be skipped, so strong readers finish sooner.</span><span lang="ko">아는 단어는 건너뛸 수 있어서, 영어를 잘하는 학생은 더 빨리 끝내요.</span><span lang="zh">已会的单词可以跳过，基础好的学生会更快完成。</span></p></details>
+  <details><summary><span lang="en">Is there a subscription?</span><span lang="ko">자동 결제가 있나요?</span><span lang="zh">有自动续费吗？</span></summary><p><span lang="en">No. Every purchase is a one-time payment. Nothing renews automatically.</span><span lang="ko">없어요. 모든 구매는 1회 결제이며 자동으로 갱신되지 않아요.</span><span lang="zh">没有。所有购买都是一次性付款，不会自动续费。</span></p></details>
+  <details><summary><span lang="en">Can I get a refund?</span><span lang="ko">환불이 되나요?</span><span lang="zh">可以退款吗？</span></summary><p><span lang="en">Yes, within 7 days of purchase if units beyond the free trial haven't been used. See the <a href="/legal/refund.html">refund policy</a>.</span><span lang="ko">네. 결제 후 7일 이내이고 무료 체험 이후의 유닛을 사용하지 않았다면 환불돼요. <a href="/legal/refund.html">환불 정책</a>을 확인해 주세요.</span><span lang="zh">可以。购买后7天内、且未使用免费试用以外的单元即可退款。详见<a href="/legal/refund.html">退款政策</a>。</span></p></details>
 </div></section>
 
 <section class="final"><div class="wrap">
-  <h2><span lang="en">Start with 30 words tonight. See how far 15 minutes goes.</span><span lang="ko">오늘 밤 30단어로 시작해 보세요. 15분의 힘을 확인해 보세요.</span><span lang="zh">今晚就从30个单词开始，看看15分钟能走多远。</span></h2>
-  <a class="btn" href="/app/"><span lang="en">Start free</span><span lang="ko">무료로 시작하기</span><span lang="zh">免费开始</span></a>
+  <img data-pose="standing" alt="">
+  <h2><span lang="en">Learn with friends. Cheer from parents. Free Saturday.</span><span lang="ko">친구와 함께 배우고, 부모님이 응원하고, 토요일은 자유.</span><span lang="zh">和朋友一起学，爸妈来加油，周六自由。</span></h2>
+  <p><span lang="en">Study on weekdays, enjoy a free Saturday.</span><span lang="ko">주중에 단어를 끝내고, 토요일은 마음껏.</span><span lang="zh">工作日学完，周六尽情休息。</span></p>
+  <a class="btn" href="/app/"><span lang="en">Start free with 30 words</span><span lang="ko">30단어 무료로 시작하기</span><span lang="zh">免费开始：先学30个单词</span></a>
 </div></section>
 </main>
 
+
 <footer><div class="wrap">
-  <div class="row">
+  <div class="frow">
     <div><b style="color:var(--ink)">A's Saturday</b><br>
       <span lang="en">Weenu Co., Ltd. · CEO: Miho Heo · 2F, 87 Seongdeokjeong-gil, Seongdong-gu, Seoul, Republic of Korea · Business registration no. 119-81-98826 · Mail-order business no. 2016-Seoul Seongdong-00123 · <a href="mailto:asat@weenu.com">asat@weenu.com</a></span>
       <span lang="ko">상호 주식회사 위누 · 대표 허미호 · 서울특별시 성동구 성덕정길 87, 2층 (성수동2가) · 사업자등록번호 119-81-98826 · 통신판매업 신고 제2016-서울성동-00123호 · 문의 <a href="mailto:asat@weenu.com">asat@weenu.com</a></span><span lang="zh">Weenu Co., Ltd.（주식회사 위누） · 代表：Miho Heo · 2F, 87 Seongdeokjeong-gil, Seongdong-gu, Seoul, 韩国 · 营业执照号 119-81-98826 · 通信销售业申报号 2016-서울성동-00123 · <a href="mailto:asat@weenu.com">asat@weenu.com</a></span></div>
-    <div><a href="/credits.html"><span lang="en">Credits</span><span lang="ko">만든 사람들</span><span lang="zh">制作人员</span></a><a href="/legal/terms.html"><span lang="en">Terms</span><span lang="ko">이용약관</span><span lang="zh">使用条款</span></a><a href="/legal/privacy.html"><span lang="en">Privacy</span><span lang="ko">개인정보처리방침</span><span lang="zh">隐私政策</span></a><a href="/legal/refund.html"><span lang="en">Refunds</span><span lang="ko">환불 정책</span><span lang="zh">退款政策</span></a><a href="/support.html"><span lang="en">Support</span><span lang="ko">고객 지원</span><span lang="zh">客户支持</span></a></div>
+    <div class="links"><a href="/credits.html"><span lang="en">Credits</span><span lang="ko">만든 사람들</span><span lang="zh">制作人员</span></a><a href="/legal/terms.html"><span lang="en">Terms</span><span lang="ko">이용약관</span><span lang="zh">使用条款</span></a><a href="/legal/privacy.html"><span lang="en">Privacy</span><span lang="ko">개인정보처리방침</span><span lang="zh">隐私政策</span></a><a href="/legal/refund.html"><span lang="en">Refunds</span><span lang="ko">환불 정책</span><span lang="zh">退款政策</span></a><a href="/support.html"><span lang="en">Support</span><span lang="ko">고객 지원</span><span lang="zh">客户支持</span></a></div>
   </div>
   <p style="margin-top:18px">SAT® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this product. <span lang="en">Word list adapted in part from the New Academic Word List (CC BY-SA 4.0). Definitions written with reference to WordNet 3.0, © Princeton University.</span><span lang="ko">단어 목록 일부는 New Academic Word List(CC BY-SA 4.0)를 참고했으며, 정의는 WordNet 3.0(© Princeton University)을 참고해 작성했습니다.</span><span lang="zh">部分单词表改编自New Academic Word List（CC BY-SA 4.0）。释义参考WordNet 3.0（© Princeton University）编写。</span></p>
 </div></footer>
 
+<script src="/app/papercut.js"></script>
 <script>
 (function(){
   const root=document.documentElement;
@@ -384,16 +256,8 @@ footer a{margin-right:14px}
   const nl=(navigator.language||"").toLowerCase();
   setLang(saved&&["en","ko","zh"].includes(saved)?saved:(nl.startsWith("ko")?"ko":nl.startsWith("zh")?"zh":"en"));
   document.querySelectorAll("[data-setlang]").forEach(b=>b.onclick=()=>setLang(b.dataset.setlang));
-  // the 90-day road: mascot A walks it once the section is on screen
-  const road=document.querySelector(".lroad");
-  if(road){if(!("IntersectionObserver" in window))road.classList.add("go");else{const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){road.classList.add("go");io.disconnect()}},{threshold:.6});io.observe(road)}}
-  // animate the progress mock once it is on screen
-  const pct=document.getElementById("pct"),fill=document.getElementById("fill"),dot=document.getElementById("dot");
-  const target=264/650*100;
-  function run(){fill.style.width=target+"%";dot.style.left=target+"%";const t0=performance.now();
-    (function tick(t){const k=Math.min(1,(t-t0)/1400);pct.textContent=Math.round(target*(1-Math.pow(1-k,3)))+"%";if(k<1)requestAnimationFrame(tick)})(t0)}
-  if(matchMedia("(prefers-reduced-motion: reduce)").matches){fill.style.width=target+"%";dot.style.left=target+"%";pct.textContent=Math.round(target)+"%"}
-  else setTimeout(run,300);
+  // the paper-cut character and stickers from the app (public/app/papercut.js)
+  if(window.PC){document.querySelectorAll("[data-pose]").forEach(i=>i.src=PC.pose(i.dataset.pose));document.querySelectorAll("[data-stk]").forEach(i=>i.src=PC.sticker(i.dataset.stk))}
 })();
 </script>
 <!-- measurement: a random device id and page events only (no email, no IP, nothing typed). See /app/metrics.js -->
