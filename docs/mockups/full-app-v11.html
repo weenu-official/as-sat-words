@@ -163,7 +163,7 @@ const today = () => zPh(`
    <div style="font:500 14px Geist;color:${Q.sub};margin:14px 0 14px">Starts with <b style="color:${Q.ink};background:linear-gradient(transparent 58%,${Q.yl} 58%)">undermine</b></div>${zBtn('Start')}`, { pad: '16px 18px', right: `<span style="${zM};margin-bottom:4px">${zSt(1,18)}12-day streak</span>` }))}
  ${zB(420, zWeek(3, false))}
  ${zB(492, `<div style="font:700 11px Geist;letter-spacing:.1em;color:${Q.mute};line-height:26px">CHEERS</div>
-   ${[[7,'Mom','7:40 PM'],[2,'Jun sent a bolt','6:15 PM']].map(([k,n,t])=>`<div style="height:26px;display:flex;justify-content:space-between;align-items:center;font:500 14px Geist;color:${Q.ink}"><span style="display:flex;align-items:center;gap:8px">${zSt(k,20)}${n}</span><span style="${zM}">${t}</span></div>`).join('')}`)}
+   ${[[7,'Mom','7:40 PM'],[1,'Jun cheered you on','6:15 PM']].map(([k,n,t])=>`<div style="height:26px;display:flex;justify-content:space-between;align-items:center;font:500 14px Geist;color:${Q.ink}"><span style="display:flex;align-items:center;gap:8px">${zSt(k,20)}${n}</span><span style="${zM}">${t}</span></div>`).join('')}`)}
  ${zTabs('Today')}`);
 
 const words = () => zPh(`
@@ -195,9 +195,9 @@ const myteam = () => zPh(`
    ${MEM.map(([n,d])=>`<span style="font:${n==='Mia'?700:600} 15px Geist;color:${Q.ink}">${n}${n==='Mia'?' (you)':''}</span>${d.map(x=>`<span style="display:flex;justify-content:center">${x?zSt(0,18):`<span style="color:#CFC6B6">–</span>`}</span>`).join('')}`).join('')}</div>
    <div style="display:flex;justify-content:space-between;font:600 13px Geist;color:${Q.sub};margin-top:14px"><span>3 of 4 reached the goal</span><span>4 days</span></div>
    <div style="height:6px;border-radius:3px;background:#EEE8DC;margin-top:8px"><div style="width:75%;height:6px;border-radius:3px;background:${Q.y}"></div></div>`, { pad: '14px 16px' }))}
- ${zB(392, `<div style="font:700 11px Geist;letter-spacing:.1em;color:${Q.mute};line-height:26px">CHEER A FRIEND</div>
-   ${[['Hana','2 days this week'],['Sora','3-day streak']].map(([n,d])=>`<div style="height:52px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #D9CFBF"><span><b style="font:600 15px Geist;color:${Q.ink}">${n}</b><span style="${zM};margin-left:8px">${d}</span></span><span style="display:flex;gap:6px">${[2,3,6].map(k=>`<span style="width:34px;height:32px;border-radius:8px;background:#fff;box-shadow:0 1px 3px rgba(70,50,20,.12);display:flex;align-items:center;justify-content:center">${zSt(k,18)}</span>`).join('')}</span></div>`).join('')}`)}
- ${zB(522, `<div style="${zM}">Stickers only. No chat.</div>`)}
+ ${zB(392, `<div style="font:700 11px Geist;letter-spacing:.1em;color:${Q.mute};line-height:26px">CHEER YOUR TEAM</div>
+   ${[['Hana','2 days this week'],['Sora','3-day streak']].map(([n,d])=>`<div style="height:52px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #D9CFBF"><span><b style="font:600 15px Geist;color:${Q.ink}">${n}</b><span style="${zM};margin-left:8px">${d}</span></span><span style="height:34px;padding:0 12px;border-radius:10px;background:#fff;box-shadow:inset 0 0 0 1.5px ${Q.ink};display:flex;align-items:center;gap:6px;font:700 13px Geist;color:${Q.ink}">${zSt(6,16)}Cheer on</span></div>`).join('')}`)}
+ ${zB(522, `<div style="${zM}">Pick a cheer. No chat, no typing.</div>`)}
  ${zTabs('Team')}`);
 
 const me = () => zPh(`
@@ -218,7 +218,7 @@ const done = () => zPh(`
  ${zB(70, zLAB('Done · 4 / 5'))}
  ${zB(106, `${zH('+10', 56)}<div style="font:600 17px Geist;color:${Q.ink};margin-top:6px">words today</div><div style="${zM};margin-top:2px">9 of 10 right · 14 min</div>`)}
  ${zB(222, qCard("TODAY'S WORDS", `<div style="display:flex;flex-wrap:wrap;gap:6px">${['prevalent','comprehension','accelerate','coherent','resentment','rationality','contradict','illustrate','essence','undermine'].map((w,i)=>`<span style="font:700 14px Jost;padding:5px 9px;border-radius:7px;${i===6?`background:#fff;box-shadow:inset 0 0 0 2px ${Q.ink}`:`background:${Q.bg}`};color:${Q.ink}">${w}</span>`).join('')}</div><div style="${zM};margin-top:10px">Outlined = comes back first tomorrow.</div>`, { pad: '14px 16px' }))}
- ${zB(494, `<div style="background:#fff;border-radius:12px;padding:9px 14px;box-shadow:0 2px 8px rgba(70,50,20,.08);display:flex;gap:10px;align-items:center">${zSt(2,26)}<div style="font:500 13.5px Geist;color:${Q.ink}"><b>Send Jun a bolt?</b><div style="${zM}">he is on day 12</div></div></div>`)}
+ ${zB(494, `<div style="background:#fff;border-radius:12px;padding:9px 14px;box-shadow:0 2px 8px rgba(70,50,20,.08);display:flex;gap:10px;align-items:center">${zSt(6,26)}<div style="font:500 13.5px Geist;color:${Q.ink}"><b>Cheer Jun on</b><div style="${zM}">Jun is on a 12-day streak</div></div><span style="margin-left:auto;font:700 16px Geist">→</span></div>`)}
  ${zB(560, zBtn('5 more words'))}
  ${zB(620, zBtn('Done for today', 0))}`);
 
@@ -253,6 +253,14 @@ const email = () => zPh(`
   <div style="margin-top:12px;height:44px;border-radius:12px;background:${Q.ink};color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font:700 14px Pretendard"><span>Mia 화면 열기</span><span>→</span></div>`, { pad: '16px' })}
   <div style="font-size:10.5px;line-height:17px;color:${Q.mute};margin-top:12px">주식회사 위누 · asat@weenu.com<br>주간 리포트 끄기 · 모든 메일 끄기</div></div>`, false).replace(`background:${Q.bg};background-image:none`, `background:#F4EFE4;background-image:none`);
 
+const CHEERS = [[6,'Nice work'],[1,'Keep the streak'],[3,'You got this']];
+const picker = () => zPh(`<div style="position:absolute;inset:0;background:rgba(28,26,24,.45)"></div>
+ <div style="position:absolute;left:0;right:0;bottom:0;height:430px;background:#FFFDF8;border-radius:22px 22px 0 0;padding:14px 22px 0">
+  <div style="width:40px;height:5px;border-radius:3px;background:#DDD3C3;margin:0 auto 18px"></div>
+  ${zH('Cheer Jun on', 26)}<div style="${zM};margin-top:6px">Jun is on a 12-day streak</div>
+  <div style="margin-top:18px">${CHEERS.map(([k,t],i)=>`<div style="height:58px;margin-bottom:10px;border-radius:14px;background:#fff;display:flex;align-items:center;gap:14px;padding:0 16px;font:700 17px Geist;color:${Q.ink};box-shadow:${i===1?`inset 0 0 0 2.5px ${Q.ink},0 6px 16px rgba(70,50,20,.10)`:'0 1px 4px rgba(70,50,20,.10)'}">${zSt(k,30)}${t}${i===1?`<span style="margin-left:auto;width:26px;height:26px;border-radius:50%;background:${Q.y};display:flex;align-items:center;justify-content:center;font:800 14px Geist">✓</span>`:''}</div>`).join('')}</div>
+  <div style="margin-top:8px">${zBtn('Send cheer')}</div>
+  <div style="${zM};text-align:center;margin-top:12px">Jun will see: <b style="color:${Q.ink}">Mia cheered you on · Keep the streak</b></div></div>`);
 const cell = (f, n, d) => `<div style="width:330px">${f()}<div style="margin-top:12px;font:700 15px Pretendard;color:${Q.ink}">${n}</div><div style="font:400 12.5px/20px Pretendard;color:#4A4540;margin-top:3px">${d}</div></div>`;
 document.write(`<h1>A's Saturday — full app v11</h1>
 <p class="lede"><b>노트 화면</b>(줄노트 배경, 종이 오리기 캐릭터, 스티커, 라벨 테이프)과 <b>공부 화면</b>(줄 없는 크림 배경 + 단어 카드)을 같은 부품으로 이었습니다. 두 화면이 공유하는 것: <b>흰 카드 + 노란 인덱스 탭</b>(모든 카드), <b>Jost Bold 제목</b>, <b>먹색 둥근 버튼</b>, <b>노랑은 진행·핵심어·내 줄에만</b>. 그래서 노트에서 공부로 들어갈 때 배경 줄만 사라지고, 카드와 글자는 그대로 이어집니다.</p>
@@ -272,16 +280,18 @@ document.write(`<h1>A's Saturday — full app v11</h1>
  ${cell(saturday,'토요일','선글라스 캐릭터와 FREE SATURDAY 라벨. 할 일 없음, 원하면 복습.')}
  ${cell(()=>zPh(`${zB(40, `<div style="text-align:center;margin-top:40px">${char({...POSES[2][2], w:120})}</div>`)}${zB(300, `<div style="text-align:center">${zH('No words found', 24)}<div style="${zM};margin-top:8px">Check the spelling and try again.</div></div>`, '', 36, 18)}${zB(400, `<div style="height:40px;border-radius:10px;background:#fff;box-shadow:inset 0 0 0 1.5px #DDD3C3;display:flex;align-items:center;padding:0 12px;font:500 14px Geist;color:${Q.ink}">undermien</div>`)}${zB(456, `<div style="${zM}">Did you mean <b style="color:${Q.ink}">undermine</b>?</div>`)}${zTabs('Words')}`),'빈 화면','검색 결과 없음 같은 순간에만 "갸웃" 캐릭터.')}
 </div></div>
-<div class="sheet" style="background-image:none;padding:26px 30px"><h2><em>03</em>부모</h2>
+<div class="sheet" style="background-image:none;padding:26px 30px"><h2><em>03</em>응원 · 부모</h2>
 <div style="display:flex;gap:24px;align-items:flex-start;margin-top:14px">
  ${cell(parent,'부모 화면 (링크)','같은 노트와 카드. 숫자 네 개, 헷갈린 단어, 스티커 응원 세 가지.')}
  ${cell(email,'부모 주간 메일','메일도 같은 탭 카드. 남색을 먹색과 노랑으로.')}
- <div style="width:690px;font:400 14px/26px Pretendard;color:#3C3834;padding-top:8px">
+ ${cell(picker,'응원 고르기 (새로)','Cheer Jun on을 누르면 아래에서 올라오는 창. 스티커마다 뜻을 글로 함께. 받는 친구에게는 "Mia cheered you on".')}
+ <div style="width:330px;font:400 13.5px/24px Pretendard;color:#3C3834;padding-top:8px">
   <b>화면별 규칙</b><br>
   · <b>노트 배경</b>: Today, Words, Team, Me, 마무리, 토요일, 빈 화면, 부모 화면<br>
   · <b>줄 없는 배경 + 단어 카드</b>: 외우는 흐름(앞면, 뒷면, 가림막, 문맥 문제)만<br>
   · <b>캐릭터</b>: 마무리(해냈다), 토요일(선글라스), 빈 화면(갸웃), 알림(졸림)에만. 탭 화면과 공부 화면에는 없음<br>
   · <b>스티커</b>: 요일 체크, 응원, 배지, 리그 트로피. 이모지 대신 전부 스티커<br>
+  · <b>응원</b>: 버튼은 "Cheer ___ on", 스티커는 항상 글과 함께(Nice work, Keep the streak, You got this). 친구는 he/she 대신 이름으로<br>
   · <b>라벨 테이프</b>: 화면당 하나(Day 4 of 5, Week 52, Done, Free Saturday)<br>
   · <b>카드</b>: 어디서나 흰 카드 + 노란 탭. 탭 글씨만 화면에 맞게(TODAY'S PLAN, UNIT 27, THIS WEEK, VERB…)</div>
 </div></div>
