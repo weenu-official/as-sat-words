@@ -67,3 +67,12 @@ test("G7 app: students never see a buy button in the store app; guardian account
   assert.doesNotMatch(G, /startSession|onEvent\(|learning_events/);   // a guardian never writes progress
   assert.doesNotMatch(HTML + G, /에이즈/);
 });
+test("G8 legal pages: guardian accounts posted 12-29, effective 2027-01-05 (7 days), students don't pay, in all three languages", () => {
+  const t = read("public/legal/terms.html"), p = read("public/legal/privacy.html"), r = read("public/legal/refund.html");
+  for (const x of [t, p, r]) { assert.match(x, /Effective January 5, 2027 \(posted December 29, 2026/); assert.match(x, /2027년 1월 5일 \(게시일: 2026년 12월 29일/); assert.match(x, /2027年1月5日/); }
+  assert.match(t, /Students don't pay\./); assert.match(t, /학생은 결제하지 않습니다\./); assert.match(t, /学生无需付款。/);
+  assert.match(p, /Guardian connection \(optional\)/); assert.match(p, /보호자 연결\(선택\)/); assert.match(p, /监护人关联（可选）/);
+  assert.match(p, /pending requests are deleted after 90 days/); assert.match(p, /잠금 해제 요청과 앱 결제 시작 기록: 30일/);
+  assert.match(p, /리포트 메일, 보호자 연결 안내 메일, 잠금 해제 요청 메일 발송/);
+  assert.doesNotMatch(t + p + r, /에이즈/);
+});
