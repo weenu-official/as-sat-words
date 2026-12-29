@@ -93,9 +93,9 @@ test("R9 terms and privacy: students 14+ may sign up, guardians pay, invites are
   const t = read("public/legal/terms.html"), p = read("public/legal/privacy.html");
   assert.match(t, /만 14세 이상인 학생 본인/); assert.match(t, /유료 이용권은 부모 또는 법정대리인이 구매합니다/);
   assert.match(t, /금전이나 이용 기간을 주지 않습니다/); assert.match(t, /students? aged 14 or older/i);
-  assert.match(t, /시행일: 2026년 12월 28일 \(게시일: 2026년 12월 21일/);
-  assert.match(t, /리포트 이메일\(주간·일일\)은 유료 이용 기간 중에 제공/); assert.match(t, /report emails come with paid access/);
-  assert.match(p, /시행일: 2026년 12월 28일 \(게시일: 2026년 12월 21일/);
+  assert.match(t, /시행일: 2027년 1월 5일 \(게시일: 2026년 12월 29일/);   // guardian accounts: posted 12-29, effective 7 days later
+  assert.match(t, /리포트 이메일\(주간·일일\)은 학생 계정의 유료 이용 기간 중에 제공/); assert.match(t, /report emails are available while the student's account has paid access/);
+  assert.match(p, /시행일: 2027년 1월 5일 \(게시일: 2026년 12월 29일/);
   assert.match(p, /초대한 계정과 초대받은 계정의 연결/); assert.match(p, /Sign-up and invites:/);
 });
 
