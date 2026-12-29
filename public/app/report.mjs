@@ -235,3 +235,42 @@ ${esc(L.company)} · asat@weenu.com
     "", L.open + ": " + links.app, "", L.footer, ...unsub.map(u => `${u[0]}: ${u[1]}`), L.company + " · asat@weenu.com"].join("\n");
   return { subject, html, text };
 }
+
+/* ---------------------------------------------------------------- guardian accounts (owner 2026-12-29) */
+// What a connected guardian sees: numbers only, never answer-by-answer records. Same stats() as the report emails.
+export function summaryOf({ st, ent, name, day, now, dayIndex, localDay, planDays = 90 }) {
+  const paid = !!(ent && ent.expires_at && Date.parse(ent.expires_at) > now);
+  let plan = null;
+  if (paid && ent.program_start) {
+    const d = dayIndex(day) - dayIndex(localDay(Date.parse(ent.program_start))) + 1;
+    plan = { day: Math.max(1, d), over: d > planDays };
+  }
+  const base = { name: name || "", paid, expiresAt: (ent && ent.expires_at) || null, advanced: !!(ent && ent.advanced_start),
+    studiedToday: !!(st.days.length && st.days[st.days.length - 1].on), days: st.days };
+  if (!paid) return base;   // free trial: the guardian sees only whether the child studied today (owner default 2026-12-29)
+  return { ...base, studyDays: st.studyDays, minutes: st.minutes, learned: st.learned, total: st.total,
+    accuracy: st.accuracy, missed: st.missed, streak: st.streak, plan };
+}
+
+// Two short emails. No prices and no payment links (store rules): they only say to open the app.
+const GM = {
+  link: {
+    en: v => ({ s: `${v.label} wants to see your progress`, b: `${v.label} asked to connect to your A's Saturday account. They would see your study days, minutes and tricky words, and could send cheers. They can't study or change anything.\n\nOpen A's Saturday to allow it or say not now.` }),
+  },
+  unlock: {
+    en: v => ({ s: `${v.name || "Your child"} asked you to unlock A's Saturday`, b: `${v.name || "Your child"} asked you to unlock more words on A's Saturday.\n\nOpen A's Saturday and sign in with this email to see the request.` }),
+    ko: v => ({ s: `${v.name || "자녀"}가 A's Saturday 잠금 해제를 부탁했어요`, b: `${v.name || "자녀"}가 A's Saturday에서 단어를 더 열어 달라고 부탁했어요.\n\nA's Saturday를 열고 이 이메일로 로그인하면 요청을 볼 수 있어요.` }),
+    zh: v => ({ s: `${v.name || "您的孩子"}请您解锁 A's Saturday`, b: `${v.name || "您的孩子"}请您在 A's Saturday 上解锁更多单词。\n\n打开 A's Saturday，用这个邮箱登录即可查看请求。` }),
+  },
+};
+export function mailText(kind, lang, v) {
+  const set = GM[kind] || GM.unlock, f = set[lang] || set.en, m = f(v);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const html = `<!doctype html><html><body style="margin:0;background:#F4EFE4;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1C1A18">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#fff;border-top:5px solid #F2C230;border-radius:16px">
+<tr><td style="padding:22px"><h1 style="margin:0 0 12px;font-size:20px">${esc(m.s)}</h1>${m.b.split("\n\n").map(p => `<p style="font-size:15px;line-height:1.5;margin:0 0 12px">${esc(p)}</p>`).join("")}
+<a href="${esc(v.link)}" style="display:inline-block;background:#1C1A18;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:13px 18px;border-radius:12px">Open A's Saturday &rarr;</a></td></tr></table>
+<p style="font-size:12px;color:#6E6862">Weenu Co., Ltd. · asat@weenu.com</p></td></tr></table></body></html>`;
+  return { subject: m.s, text: m.b + "\n\n" + v.link, html };
+}

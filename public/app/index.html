@@ -728,6 +728,18 @@ h1{font-family:var(--word);font-weight:700;font-size:28px;letter-spacing:-.02em}
 .buyopt{width:100%;justify-content:space-between;text-align:left;padding:12px 16px;min-height:64px}
 .buyopt span{display:flex;flex-direction:column;gap:2px}.buyopt b{font:700 16px var(--sans)}.buyopt small{font:500 13px var(--sans);opacity:.75}
 .buyopt em{font:700 16px var(--word);font-style:normal;white-space:nowrap}
+/* guardian accounts (2026-12-29) */
+body.guard .tabbar button[data-tab="words"]{display:none}body.guard .tabbar .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gkids{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.gkid{font:700 14px var(--sans);padding:8px 14px;border-radius:999px;background:#fff;border:1.5px solid var(--rule);color:var(--ink);cursor:pointer;min-height:40px}
+.gkid.on{background:var(--ink);color:#fff;border-color:var(--ink)}.gkid.add{border-style:dashed;color:var(--muted)}
+.gwait{display:flex;gap:12px;align-items:flex-start;padding:14px;margin-top:14px;border-top:5px solid var(--gold)}.gwait .dot{width:10px;height:10px;border-radius:50%;background:var(--gold);flex:none;margin-top:6px;box-shadow:0 0 0 5px rgba(245,196,49,.25)}
+.gwait p{margin:4px 0 6px}.gnote{padding:14px;margin-top:18px}.gnote .btn{min-height:44px}
+.gask{padding:14px;margin-top:14px;border-top:5px solid var(--gold)}.gask .ask{display:flex;gap:10px;align-items:flex-start}.gask .ask img{width:42px;height:42px;flex:none}
+.gask .ask b{display:block;font:700 15px var(--sans)}.gask .ask p{margin:2px 0 0;font-size:13px;color:var(--sub);line-height:1.4}
+.gask .two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.gask .btn{min-height:46px}
+.gasked{margin:4px 0 0;color:var(--ok);font-weight:600}.ginvite{background:var(--bg,#F5EFE1);border-radius:12px;padding:12px;margin-top:4px}.ginvite p{margin:4px 0 8px!important}
+.gparent{display:block;margin-top:10px;font-size:13px;color:var(--sub)}
+.frow{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--rule)}.frow:last-child{border-bottom:0}.frow em{font-style:normal;font-size:12px;color:var(--muted)}
 </style>
 <script src="/config.js"></script>
 <script src="/app/native.js"></script>
@@ -740,6 +752,7 @@ h1{font-family:var(--word);font-weight:700;font-size:28px;letter-spacing:-.02em}
 <script src="/app/plan.js"></script>
 <script src="/app/metrics.js"></script>
 <script src="/app/push.js"></script>
+<script src="/app/guardian.js"></script>
 <script type="module">import * as R from "/app/report.mjs";window.ASReport=R;if(typeof tab!=="undefined"&&tab==="parent"&&PARENT)render();</script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 </head>
@@ -855,7 +868,8 @@ function buildEngine(evs){ENG=ASCore.createEngine({tz:tz(),units:window.AS_UNITS
 async function recordSignup(){ // who signed up (student 14+ or parent): written once, from the choice on the login screen
   if(DEMO||!PROFILE||PROFILE.signup_role)return;let s=null;try{s=JSON.parse(localStorage.getItem(SIGNUP_KEY))}catch(e){}
   if(!s||(s.role!=="student"&&s.role!=="parent"))return;
-  const row={signup_role:s.role,age_confirmed_at:s.role==="student"?s.at:null};
+  // from 2026-12-29 "I'm a parent" makes a guardian account (role parent): no studying, connects to a child's account
+  const row={signup_role:s.role,age_confirmed_at:s.role==="student"?s.at:null,...(s.role==="parent"?{role:"parent"}:{})};
   try{const {error}=await sb.from("profiles").update(row).eq("user_id",USER.id);if(!error){Object.assign(PROFILE,row);localStorage.removeItem(SIGNUP_KEY)}}catch(e){}}
 async function loadProgress(){
   if(DEMO){let evs=[];try{evs=JSON.parse(localStorage.getItem("as-sat-demo-events")||"[]")}catch(e){}
@@ -962,7 +976,7 @@ function screenName(){if(!READY)return "loading";if(!USER)return loginSent?"logi
 const SURVEY_OPTS=["Signing in (email and code)","Knowing what to tap","Questions too hard or too easy","Not enough time","It was slow or had errors"];
 let surveyChecked=false;
 function maybeSurvey(){
-  if(surveyChecked||!MT||!USER||!ENG||!LOADED||S||DEMO)return;surveyChecked=true;
+  if(surveyChecked||!MT||!USER||!ENG||!LOADED||S||DEMO||GUARD.on())return;surveyChecked=true;   // the survey asks about studying: not for guardian accounts
   const seenKey="as-sat-survey:"+USER.id;let shownHere=false;try{shownHere=!!localStorage.getItem(seenKey)}catch(e){}
   const today=ENG.todayIndex(),days=[...logDays()].filter(d=>d<today);
   let visits=0;try{visits=+localStorage.getItem("as-sat-visits:"+USER.id)||0}catch(e){}
@@ -1002,13 +1016,14 @@ function boot(u){   // one boot per user, even if both getSession and onAuthStat
     try{const k="as-sat-visits:"+u.id;localStorage.setItem(k,String((+localStorage.getItem(k)||0)+1));localStorage.setItem(KNOWN_KEY,"1")}catch(e){}
     await Promise.all([loadProgress(),loadEnt()]);lastRefresh=Date.now();
     await Promise.all([recordSignup(),claimInvite().then(loadInvites),redeemGift(),loadGroups(),loadLeague()]);
+    await GUARD.loadStudent();GUARD.tabs();
     if(window.ASNative&&ASNative.on)ASNative.setup(USER.id).then(ok=>{if(ok&&!S)render()});   // store prices for the buy buttons
     if(groupPending())tab="friends";
     publishStats().then(()=>Promise.all([GROUPS[0]?loadBoard(GROUPS[0].id):null,LEAGUE&&LEAGUE.joined?loadLeague():null])).then(()=>{if(tab==="today"&&!S)render()});
     FRESH=!ENG.history().some(e=>e.kind==="answer"||e.kind==="migrated");
     READY=true;render();syncPush().catch(()=>{})})();
   return booting}
-function signedOut(){mt("setUser",null);TOKEN=null;USER=null;ENG=null;PROFILE=null;LOADED=false;booting=null;bootedFor=null;PARENT=false;S=null;tab="today";READY=true;render()}
+function signedOut(){GUARD.reset();mt("setUser",null);TOKEN=null;USER=null;ENG=null;PROFILE=null;LOADED=false;booting=null;bootedFor=null;PARENT=false;S=null;tab="today";READY=true;render()}
 (async()=>{
   if(DEMO){await boot({id:"demo",email:"demo@example.com"});return}
   sb=window.supabase.createClient(CFG.supabaseUrl,CFG.supabaseAnonKey);DB=sb;
@@ -1416,19 +1431,22 @@ function advTeaserHTML(from){ // Advanced units shown locked until Advanced 450 
   for(let n=from;n<all;n++)h+=`<button class="unit lock advl" data-unit="${n}" aria-label="Unit ${n+1}, Advanced 450, locked"><b>${n+1}</b><span class="stars">${LOCK}</span></button>`;return h}
 function advCard(){ // what a parent can buy to open Advanced, by account state
   if(paid())return `<div class="paywall"><b>Add Advanced 450</b><p>Units 66 to 110: 450 harder words. Adding it also gives one more year of access to all 1,100 words.</p>
-    <div class="actions"><button class="btn" data-parent-unlock style="flex:1">I'm a parent: add Advanced 450</button></div>
+    <div class="actions" style="flex-wrap:wrap">${GUARD.legacy()?`<button class="btn" data-parent-unlock style="flex:1">I'm a parent: add Advanced 450</button>`:askBlock("advanced")}</div>
     <p class="small muted" style="margin:10px 0 0">Advanced 450${priceLabel("advanced")?" · "+priceLabel("advanced"):""} · +1 year for everything.</p></div>`;
   return `<div class="paywall"><b>All 1,100 words, 2 years</b><p>Advanced 450 comes with the 1,100-word bundle: Essential 350 + Challenge 300 + Advanced 450.</p>
-    <div class="actions"><button class="btn" data-parent-unlock style="flex:1">I'm a parent: see the options</button></div>
+    <div class="actions" style="flex-wrap:wrap">${GUARD.legacy()?`<button class="btn" data-parent-unlock style="flex:1">I'm a parent: see the options</button>`:askBlock("bundle")}</div>
     <p class="small muted" style="margin:10px 0 0">1,100-word bundle${priceLabel("bundle")?" · "+priceLabel("bundle"):""} · 2 years of access.</p></div>`}
 const LOCK='<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+// students never pay (owner 2026-12-29): they ask a connected guardian. Old family accounts (the parent's email) keep the parent screen.
+function askBlock(kind,label){if(GUARD.legacy())return `<button class="btn" data-tab-go="parent">${label}</button>`;
+  return GUARD.askHTML(kind)+(window.ASNative&&ASNative.on?"":`<button class="linkbtn quiet gparent" data-tab-go="parent">A parent here on this device? See plans</button>`)}
 function unlockBarHTML(){const pl=priceLabel("program");
   return `<section class="unlockbar">${MASCOT("reading","mas-r")}<b>Free trial · Units 1 to 3</b><p>Unlock all ${PROG_IDX.length} words for 1 year${pl?" · "+pl:""}. A parent or guardian pays${window.ASNative&&ASNative.on?"":", or use a free access code"}.</p>
-    <button class="btn" data-tab-go="parent">Unlock all ${PROG_IDX.length} words</button>${giftFormHTML()}</section>`}
+    ${askBlock("program","Unlock all "+PROG_IDX.length+" words")}${giftFormHTML()}</section>`}
 function friendStripHTML(){if(GROUPS.length)return groupStripHTML();const n=INV.friends;
   return `<section class="friendstrip"><img src="${IMG("wink")}" alt=""><div><b>Study with friends</b><span>Start a study group: see each other's study time and cheer each other.</span></div><button class="btn" data-tab-go="friends">Start</button></section>`}
 function unlockCard(title,body){return `<div class="paywall">${MASCOT("reading","mas-r")}<b>${title}</b><p>${body}</p>
-  <div class="actions"><button class="btn" data-parent-unlock style="flex:1">Unlock all 650 words</button></div>${giftFormHTML()}
+  <div class="actions" style="flex-wrap:wrap">${GUARD.legacy()?`<button class="btn" data-parent-unlock style="flex:1">Unlock all 650 words</button>`:askBlock("program")}</div>${giftFormHTML()}
   <p class="small muted" style="margin:10px 0 0">1-year program${priceLabel("program")?" · "+priceLabel("program"):""}. Essential 350 + Challenge 300 with a 90-day study plan. Or all 1,100 words for 2 years${priceLabel("bundle")?" · "+priceLabel("bundle"):""}.</p></div>`}
 function unitSheet(){
   const track=state.settings.track,n=unitOpen;
@@ -1581,6 +1599,7 @@ function renderToday(){
       <h1 class="dayh c">It's Saturday.<br>Nothing due.</h1><p class="daysub c">${[1,2,3,4,5].every(k=>logDays().has(t-6+k))?"You finished all five weekdays.":"Rest, or warm up if you like."}</p></div>`
     :`<div class="dayhead"><div class="drow"><span class="lk sm" role="img" aria-label="A's Saturday"><b>A's</b><span>Saturday</span></span><span class="muted small">${shortDate(t)}</span></div><div class="taperow">${tape(wkday?"Day "+dw+" of 5":WD[dw])}${st?`<span class="qaside">${stk("streak",18)}${st}-day streak</span>`:""}</div>
       <h1 class="dayh">${WD[dw]}.</h1><p class="daysub">${sub}</p></div>`}
+    ${GUARD.requestCardHTML()}
     ${newsHTML()}
     ${syncMode==="local"&&!DEMO?`<p class="offline">Offline: your answers are saved on this device and sent when you're back online.</p>`:""}
     ${sat?qcard("If you feel like it",`<button class="qrow" id="more"${trialDone()?" disabled":""}><span>5 new words</span><span class="muted">about 3 min →</span></button><button class="qrow" data-tab-go="words"><span>Look back at your words</span><span class="muted">Words →</span></button>`,{cls:"goal",label:"If you feel like it"})
@@ -1595,6 +1614,7 @@ function renderToday(){
     ${levelUpHTML()}
 `;
   const go=document.getElementById("go");if(go)go.onclick=()=>startSession();
+  GUARD.wireStudent();
   const lv=document.getElementById("lvlGo");if(lv)lv.onclick=()=>{planMark(lv.dataset.k||"levelup");render()};
   const fg=document.getElementById("friendGo");if(fg)fg.onclick=()=>{INV_NEW=null;try{localStorage.setItem(LS+":friendsSeen:"+USER.id,String(INV.friends))}catch(e){}render()};
   const nk=document.getElementById("newsOk");if(nk)nk.onclick=()=>{try{localStorage.setItem(NEWS_KEY,"1")}catch(e){}render()};
@@ -2121,6 +2141,7 @@ function renderProgress(){
       <button class="srow" data-tab-go="settings"><span>Daily reminder</span><span class="muted">${fmt12(remindTime())} ›</span></button>
       <label class="srow"><span>Type each new word<small>Off if you write on paper</small></span><span class="sw"><input type="checkbox" id="tyQuick" ${typeOn()?"checked":""} aria-label="Type each new word"><i aria-hidden="true"></i></span></label>
       <button class="srow" data-tab-go="parent"><span>Parent</span><span class="muted">Report, purchase ›</span></button>
+      <button class="srow" data-tab-go="family"><span>Family</span><span class="muted">${GUARD.guardianCount()?GUARD.guardianCount()+" connected":"Who can see my progress"} ›</span></button>
       <button class="srow" data-tab-go="stats"><span>Stats and badges</span><span class="muted">${eb.length} badge${eb.length===1?"":"s"} ›</span></button>
       <button class="srow" data-tab-go="settings"><span>Account</span><span class="muted">${esc(((USER&&USER.email)||"").replace(/^(.{3}).*@.*$/,"$1…"))} ›</span></button>
       <a class="srow" href="/"><span>About A's Saturday</span><span class="muted">›</span></a>
@@ -2186,7 +2207,7 @@ function accountHTML(){
     actions=`<button class="btn buyopt" data-buy="program"><span><b>${PROG_IDX.length} words · 1 year</b><small>Essential 350 + Challenge 300, 90-day plan</small></span><em>${priceLabel("program")||""}</em></button>
       <button class="btn ghost buyopt" data-buy="bundle"><span><b>All 1,100 words · 2 years</b><small>Adds Advanced 450, the hardest words</small></span><em>${priceLabel("bundle")||""}</em></button>`}
   return `<section class="acct"><h2 style="margin-top:0">Plan</h2><div class="pstatus on">${status}</div>
-    ${actions?`<div class="actions" style="flex-wrap:wrap"><label class="gcheck"><input type="checkbox" id="guardianOk"><span>I'm the parent or guardian, and I'm the one paying.</span></label>${actions}<p class="small" id="buyMsg" style="margin:0;flex-basis:100%;color:var(--bad)" aria-live="polite"></p></div>`:""}
+    ${actions&&window.ASNative&&ASNative.on&&!GUARD.legacy()?`<div class="actions" style="flex-wrap:wrap">${GUARD.askHTML(adv()?"":paid()?"advanced":"program")}</div>`:actions?`<div class="actions" style="flex-wrap:wrap"><label class="gcheck"><input type="checkbox" id="guardianOk"><span>I'm the parent or guardian, and I'm the one paying.</span></label>${actions}<p class="small" id="buyMsg" style="margin:0;flex-basis:100%;color:var(--bad)" aria-live="polite"></p></div>`:""}
     ${giftFormHTML()}
     ${INV.friends?`<p class="small muted" style="margin:10px 0 0">${INV.friends} friend${INV.friends===1?"":"s"} joined with ${esc(nmIn())}'s invite link.</p>`:""}
     ${window.ASNative&&ASNative.on?`<p class="small" style="margin:10px 0 0"><button class="linkbtn" data-restore>Restore purchases</button></p>`:""}
@@ -2297,7 +2318,8 @@ function renderLogin(){
       ${gift?`<p class="invited">Free access code <b>${esc(gift)}</b> saved. It opens as soon as you sign in. No payment needed.</p>`:inv?`<p class="invited">Your friend's invite is saved. You both get the Study buddy badge.</p>`:""}
       <div class="rolepick" role="group" aria-label="Who is signing up?">
         <button data-role="student" aria-pressed="${signupRole==="student"}">I'm a student<span>14 or older</span></button>
-        <button data-role="parent" aria-pressed="${signupRole==="parent"}">I'm a parent<span>for my child</span></button></div>
+        <button data-role="parent" aria-pressed="${signupRole==="parent"}">I'm a parent<span>see my child's study</span></button></div>
+      ${signupRole==="parent"?`<p class="small muted" style="margin:10px 2px 0">Sign up with <b style="color:var(--ink)">your own email</b>. Next, you'll connect your child's account. You can't study or change progress here.</p>`:""}
       ${signupRole==="student"?`<label class="agecheck"><input type="checkbox" id="ageOk" ${ageOk?"checked":""}><span>I'm 14 or older. Under 14? Ask a parent to sign up with their email, then study on their account.</span></label>`:""}
       <label class="flabel" for="em">Email</label><input id="em" class="field" type="email" autocomplete="email" placeholder="you@example.com">
       <button class="btn wide big" id="emGo">Send code</button>
@@ -2312,8 +2334,8 @@ function renderLogin(){
       if(mode==="new"&&!signupRole){msg.textContent="First choose: student or parent.";return}
       if(mode==="new"&&signupRole==="student"&&!ageOk){msg.textContent="Students need to be 14 or older. If you're younger, ask a parent to sign up.";return}
       if(!/^\S+@\S+\.\S+$/.test(v)){msg.textContent="Type your email address, like you@example.com.";return}
+      if(CFG.reviewEmail&&v.toLowerCase()===CFG.reviewEmail.toLowerCase()){try{localStorage.removeItem(SIGNUP_KEY)}catch(e){}loginSent=v;reviewLogin=true;render();const p=document.getElementById("pw");if(p)p.focus();return}   // the reviewer's account is a study account: no role is recorded
       if(mode==="new")try{localStorage.setItem(SIGNUP_KEY,JSON.stringify({role:signupRole,at:new Date().toISOString()}))}catch(e){}
-      if(CFG.reviewEmail&&v.toLowerCase()===CFG.reviewEmail.toLowerCase()){loginSent=v;reviewLogin=true;render();const p=document.getElementById("pw");if(p)p.focus();return}
       msg.textContent="Sending…";
       // "Welcome back" never creates an account: a typo in the email can't start an empty second account
       const {error}=await sb.auth.signInWithOtp({email:v,options:{emailRedirectTo:location.origin+location.pathname,shouldCreateUser:mode==="new"}});
@@ -2363,7 +2385,7 @@ function renderLogin(){
     msg.textContent=error?"Couldn't send. Wait a minute and try again.":"New code sent. Use the newest email."};
   document.getElementById("other").onclick=()=>{loginSent=null;render()};
 }
-const TAB_GROUP={today:"today",words:"words",units:"words",friends:"friends",progress:"progress",stats:"progress",settings:"progress",parent:"progress"};   // Parent and Settings live inside Me
+const TAB_GROUP={today:"today",words:"words",units:"words",friends:"friends",progress:"progress",stats:"progress",settings:"progress",parent:"progress",family:"progress"};   // Parent and Settings live inside Me
 let PINASK=false;   // parent tab: before purchase it opens on the sample and the purchase; the PIN only guards family settings
 function render(){
   GOALC=null;
@@ -2373,6 +2395,8 @@ function render(){
   document.querySelectorAll(".tabbar button,.gearbtn").forEach(b=>b.setAttribute("aria-current",b.dataset.tab===TAB_GROUP[tab]?"page":"false"));
   if(!READY){app.innerHTML=`<div class="loading"><p class="muted">Loading…</p></div>`;return}
   if(!USER){renderLogin();return}
+  if(GUARD.on()){GUARD.render();return}   // guardian account: the child's summary, Plan and Settings only
+  if(tab==="family"){GUARD.renderFamily();backToMe();return}
   if(tab==="parent"){if(S){S=null}if(PARENT)renderParent();else{(paid()||PINASK)?renderParentGate():renderParentShop();backToMe()}return}
   app.classList.remove("wide");
   if(tab==="today"&&S)renderSession();else if(tab==="today"){renderToday();wideToday()}else if(tab==="words")renderWords();else if(tab==="units")renderUnits();else if(tab==="stats")renderStats();else if(tab==="settings"){renderSettings();backToMe()}else if(tab==="friends")renderFriends();else renderProgress();
@@ -2414,6 +2438,7 @@ app.addEventListener("click",e=>{
   if(e.target.closest("[data-push-off]")){pushOff();return}
   if(e.target.closest("[data-cal]")){HABIT.set=true;saveHabit();return}   // the link itself opens the calendar
   const tg=e.target.closest("[data-tab-go]");if(tg){goTab(tg.dataset.tabGo);return}
+  const ga=e.target.closest("[data-gask]");if(ga){GUARD.ask(ga.dataset.gask||"program");return}const gi=e.target.closest("[data-ginvite]");if(gi){GUARD.invite(gi);return}
   const pu=e.target.closest("[data-parent-unlock]");if(pu){goTab("parent");return}const bu=e.target.closest("[data-buy]");if(bu){buy(bu.dataset.buy);return}const s=e.target.closest("[data-say]");if(s){e.stopPropagation();speak(s.dataset.say);return}const m=e.target.closest("[data-morebtn]");if(m){e.stopPropagation();moreExamples(+m.dataset.morebtn,m.closest(".more"))}});
 render();
 

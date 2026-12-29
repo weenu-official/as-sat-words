@@ -6,7 +6,7 @@
 // Rules live in ../_shared/iap.mjs (which event does what) and ../_shared/access.mjs (how long), both unit-tested.
 import { createClient } from "npm:@supabase/supabase-js@2";
 import { grant, refund } from "../_shared/access.mjs";
-import { rcDecision } from "../_shared/iap.mjs";
+import { rcDecision, pickIntent } from "../_shared/iap.mjs";
 
 const AUTH = Deno.env.get("RC_WEBHOOK_AUTH") ?? "";
 const PRODUCTS = {
@@ -36,11 +36,27 @@ Deno.serve(async (req) => {
     if (seen) return new Response("duplicate", { status: 200 });
     const { data: user } = await admin.auth.admin.getUserById(d.userId);
     if (!user?.user) return new Response("no such user", { status: 200 });
-    const { data: ent } = await admin.from("entitlements").select("*").eq("user_id", d.userId).maybeSingle();
+    // a guardian account bought a gift for a connected child: give it to the child of the newest intent (see iap.mjs)
+    let target = d.userId, payerId: string | null = null;
+    const { data: prof } = await admin.from("profiles").select("role").eq("user_id", d.userId).maybeSingle();
+    if (prof?.role === "parent") {
+      payerId = d.userId;
+      const { data: intents } = await admin.from("purchase_intents").select("*").eq("guardian_id", d.userId)
+        .gte("created_at", new Date(Date.now() - 3600e3).toISOString());
+      const it = pickIntent(intents ?? [], d.kind, Date.now());
+      const { data: link } = it ? await admin.from("parent_links").select("student_id").eq("parent_id", d.userId).eq("student_id", it.student_id).maybeSingle() : { data: null };
+      if (!it || !link) {   // nothing to give it to: record the payment, grant nothing, the owner checks it in RevenueCat
+        await admin.from("payments").insert({ transaction_id: d.txId, user_id: null, payer_id: payerId, kind: d.kind, currency: d.currency, total: d.total, status: "unmatched", raw: body });
+        return new Response("gift without intent", { status: 200 });
+      }
+      target = it.student_id;
+      await admin.from("purchase_intents").update({ used_tx: d.txId }).eq("id", it.id);
+    }
+    const { data: ent } = await admin.from("entitlements").select("*").eq("user_id", target).maybeSingle();
     const now = new Date();
-    const { error } = await admin.from("entitlements").upsert({ user_id: d.userId, ...grant(ent, d.kind, now.getTime()), updated_at: now.toISOString() });
+    const { error } = await admin.from("entitlements").upsert({ user_id: target, ...grant(ent, d.kind, now.getTime()), updated_at: now.toISOString() });
     if (error) return new Response("db error", { status: 500 });   // RevenueCat retries on non-2xx
-    await admin.from("payments").insert({ transaction_id: d.txId, user_id: d.userId, kind: d.kind, currency: d.currency, total: d.total, raw: body });
+    await admin.from("payments").insert({ transaction_id: d.txId, user_id: target, kind: d.kind, currency: d.currency, total: d.total, raw: body, ...(payerId ? { payer_id: payerId } : {}) });
   }
 
   if (d.action === "refund") {

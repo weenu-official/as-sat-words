@@ -6,7 +6,7 @@ async function signIn(page, email) {
   await page.goto("/app/");
   await expect(page.getByRole("heading", { name: /A's Saturday/ })).toBeVisible();
   await page.waitForTimeout(400);                    // stay on the login screen long enough for its screen time to count
-  await page.click('[data-role="parent"]');          // who is signing in (a student must also confirm 14+)
+  await page.click('[data-role="student"]'); await page.check("#ageOk");   // a studying account (from 2026-12-29 "parent" makes a guardian account)
   await page.fill("#em", email);
   await page.click("#emGo");
   await page.fill("#otp", "123456");               // the 6th digit signs in by itself: no extra tap
@@ -395,7 +395,7 @@ test("free access code: a gift link opens the program after sign-in, no payment;
   await expect(page.getByRole("heading", { name: "You're invited" })).toBeVisible();
   await expect(page.locator(".invited")).toContainText("WINTER-FRIENDS");
   expect(page.url()).not.toContain("gift=");
-  await page.click('[data-role="parent"]'); await page.fill("#em", "gift.family@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
+  await page.click('[data-role="student"]'); await page.check("#ageOk"); await page.fill("#em", "gift.family@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
   await expect(page.locator(".levelup")).toContainText("Free access unlocked!");
   await expect(page.locator(".levelup")).toContainText("650 words");
   expect(await page.evaluate(() => paid())).toBe(true);
@@ -410,7 +410,7 @@ test("free access code: a gift link opens the program after sign-in, no payment;
   // typing a code in Settings: used-up code, then a good one
   await page.evaluate(() => localStorage.setItem("as-sat-survey:user-typedexamplecom", "1"));
   await page.click("#toNew");                                       // a new account on a device that signed in before
-  await page.click('[data-role="parent"]'); await page.fill("#em", "typed@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
+  await page.click('[data-role="student"]'); await page.check("#ageOk"); await page.fill("#em", "typed@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
   await expect(page.locator("#go")).toBeVisible();
   await openSettings(page);
   await page.click(".giftform summary");
@@ -576,6 +576,12 @@ test("iPhone app: store prices, no web checkout or code box, in-app purchase ope
   await openParent(page);
   await expect(page.locator(".acct")).toContainText("Apple");                 // refunds go through Apple in the app
   await expect(page.locator("[data-restore]")).toBeVisible();
+  // owner 2026-12-29: a student never pays in the app; the student asks a parent (a guardian account pays for them)
+  await expect(page.locator("[data-buy]")).toHaveCount(0);
+  await expect(page.locator(".acct [data-gask]")).toBeVisible();
+  // an old family account (made with the parent's email before guardian accounts) still buys here, as before
+  await page.evaluate(() => { const db = __fake.load(); db.profiles.find(p => p.user_id === USER.id).signup_role = "parent"; __fake.save(db); });
+  await page.reload(); await openParent(page);
   await page.check("#guardianOk");
   await page.click('[data-buy="program"]');
   await expect(page.locator("#app")).toContainText("Parent area", { timeout: 15000 });   // paid: the parent area asks for a PIN next, same as on the web
@@ -750,4 +756,75 @@ test("parent sample report is drawn with the current app parts, not a picture", 
   await expect(page.locator(".psample .wkst")).toBeVisible();
   await expect(page.locator(".psample .qc")).toContainText("Day 23");
   await expect(page.locator(".ppreview img[src*='parent-preview']")).toHaveCount(0);
+});
+
+// owner 2026-12-29 (mockup docs/mockups/parent-account-v1.html): guardian accounts
+test("guardian account: parent signs up with their own email, child allows, parent sees a summary only, cheers, can't study; child asks to unlock and can remove", async ({ page }) => {
+  // the child studies a little first
+  await signIn(page, "mia@example.com");
+  await page.click("#go"); for (let k = 0; k < 8; k++) { const r = await step(page); if (r === "none" || r === "end") break; } await page.click("#quit").catch(() => {});
+  await openSettings(page); await page.click("#signOut");
+
+  // the parent: Start free -> I'm a parent -> own email
+  await page.click("#toNew");
+  await page.click('[data-role="parent"]');
+  await expect(page.locator("#app")).toContainText("your own email");
+  await page.fill("#em", "grandma@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
+  await expect(page.getByRole("heading", { name: "Connect your child" })).toBeVisible();
+  await expect(page.locator('.tabbar button[data-tab="words"]')).toBeHidden();      // no studying in a guardian account
+  await expect(page.locator("#go")).toHaveCount(0);
+  await page.fill("#gEm", "mia@example.com");
+  await page.click('[data-glabel="Other"]'); await page.fill("#gOther", "Grandma");
+  await page.click("#gSend");
+  await expect(page.locator(".gwait")).toContainText("mia@example.com");
+  expect(await page.evaluate(() => __fake.calls.includes("guardian link_sent"))).toBe(true);
+  await page.click('.tabbar button[data-tab="progress"]'); await page.click("#signOut");
+
+  // the child: Welcome back -> Allow card on Today -> Allow -> Family lists Grandma
+  await page.fill("#em", "mia@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
+  await expect(page.locator(".gask")).toContainText("Grandma wants to see your progress");
+  await page.click("[data-gallow]");
+  await expect(page.locator(".gask")).toHaveCount(0);
+  // students never pay: they ask
+  await page.click(".unlockbar [data-gask]");
+  await expect(page.locator(".unlockbar")).toContainText("Asked Grandma");
+  expect(await page.evaluate(() => __fake.load().unlock_requests.length)).toBe(1);
+  await page.click('.tabbar button[data-tab="progress"]'); await page.click('.setrows [data-tab-go="family"]');
+  await expect(page.locator(".frow")).toContainText("Grandma");
+  await openSettings(page); await page.click("#signOut");
+
+  // the guardian again: summary (free trial: only today), the child's ask, a cheer signed Grandma, plans for the child
+  await page.fill("#em", "grandma@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
+  await expect(page.locator("#app")).toContainText("studied today");
+  await expect(page.locator(".gask")).toContainText("asked you to unlock");
+  await page.click('[data-gcheer="proud"]');
+  await expect(page.locator("#gcMsg")).toContainText("Sent");
+  expect(await page.evaluate(() => __fake.load().parent_cheers.map(c => c.sender))).toEqual(["Grandma"]);
+  await page.click('.tabbar button[data-tab="friends"]');
+  await expect(page.locator('[data-gbuy="program"]')).toBeVisible();
+  // paid (the webhook gives the access to the child): the guardian sees the numbers
+  await page.evaluate(() => { const db = __fake.load(), kid = db.parent_links[0].student_id, d = 864e5;
+    db.entitlements = [{ user_id: kid, program_start: new Date().toISOString(), expires_at: new Date(Date.now() + 365 * d).toISOString() }]; __fake.save(db); });
+  await page.reload();
+  await expect(page.locator(".pgrid")).toContainText("words learned");
+  await expect(page.locator(".pgrid")).toContainText("Day 1");
+  await page.click('.tabbar button[data-tab="progress"]'); await page.click("#signOut");
+
+  // the child removes Grandma; the guardian no longer sees the child
+  await page.fill("#em", "mia@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
+  await page.click('.tabbar button[data-tab="progress"]'); await page.click('.setrows [data-tab-go="family"]');
+  page.once("dialog", d => d.accept());
+  await page.click("[data-gunlink]");
+  await expect(page.locator(".frow")).toHaveCount(0);
+  expect(await page.evaluate(() => __fake.load().parent_links.length)).toBe(0);
+});
+
+test("guardian request to an email without an account says sent, and a student account can't send requests", async ({ page }) => {
+  await signIn(page, "kid.only@example.com");
+  expect(await page.evaluate(async () => (await sb.rpc("request_guardian_link", { p_email: "x@example.com", p_label: "Mom" })).data)).toBe("not_guardian");
+  await openSettings(page); await page.click("#signOut");
+  await page.click("#toNew"); await page.click('[data-role="parent"]');
+  await page.fill("#em", "dad@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
+  await page.fill("#gEm", "nobody.here@example.com"); await page.click("#gSend");
+  await expect(page.locator(".gwait")).toContainText("nobody.here@example.com");
 });

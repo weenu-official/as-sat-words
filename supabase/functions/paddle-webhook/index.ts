@@ -51,8 +51,11 @@ Deno.serve(async (req) => {
 
     const { error } = await admin.from("entitlements").upsert(row);
     if (error) return new Response("db error", { status: 500 }); // Paddle retries on non-2xx
+    // a guardian account paying for a connected child (owner 2026-12-29): access goes to the child, the payer is kept
+    const payer: string | undefined = tx.custom_data?.payer_id;
+    const payerId = payer && payer !== userId && /^[0-9a-f-]{36}$/i.test(payer) ? payer : null;
     await admin.from("payments").insert({ transaction_id: tx.id, user_id: userId, kind, currency: tx.currency_code,
-      total: tx.details?.totals?.grand_total ?? null, raw: ev });
+      total: tx.details?.totals?.grand_total ?? null, raw: ev, ...(payerId ? { payer_id: payerId } : {}) });
   }
 
   // Approved full refund -> end access that the refunded purchase granted.

@@ -40,11 +40,13 @@ async function events(uid: string) {
 }
 
 // claim the slot first (unique key = dedupe), then send; a failed send frees the slot so the next hour can retry
+// p.log_user: whose log row this is (a guardian's copy of a child's report is logged on the guardian, period + child id)
 async function sendOne(p: any, kind: string, day: string, period: string, logKind = kind) {
-  const { error: claim } = await admin.from("notification_log").insert({ user_id: p.user_id, channel: "email", kind: logKind, period });
+  const logUser = p.log_user || p.user_id;
+  const { error: claim } = await admin.from("notification_log").insert({ user_id: logUser, channel: "email", kind: logKind, period });
   if (claim) return claim.code === "23505" ? "duplicate" : "log-error";
   try {
-    const { data: u } = await admin.auth.admin.getUserById(p.user_id);
+    const { data: u } = p.log_user ? { data: null } : await admin.auth.admin.getUserById(p.user_id);
     const to = recipient(p, u?.user?.email || "");
     if (!to) throw new Error("no address");
     const lang = langOf(p), reportKind = kind === "daily" ? "daily" : "weekly";
@@ -61,14 +63,14 @@ async function sendOne(p: any, kind: string, day: string, period: string, logKin
     const body = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(`resend ${r.status}: ${JSON.stringify(body).slice(0, 200)}`);
     await admin.from("notification_log").update({ status: "sent", provider_id: body.id ?? null, sent_at: new Date().toISOString() })
-      .eq("user_id", p.user_id).eq("channel", "email").eq("kind", logKind).eq("period", period);
+      .eq("user_id", logUser).eq("channel", "email").eq("kind", logKind).eq("period", period);
     return "sent";
   } catch (e) {
     const msg = String((e as Error).message || e).slice(0, 300);
     if (logKind === "test") await admin.from("notification_log").update({ status: "failed", error: msg })
-      .eq("user_id", p.user_id).eq("channel", "email").eq("kind", logKind).eq("period", period);
+      .eq("user_id", logUser).eq("channel", "email").eq("kind", logKind).eq("period", period);
     else await admin.from("notification_log").delete()   // free the slot: retried next hour inside the window
-      .eq("user_id", p.user_id).eq("channel", "email").eq("kind", logKind).eq("period", period);
+      .eq("user_id", logUser).eq("channel", "email").eq("kind", logKind).eq("period", period);
     console.error("notify", p.user_id, kind, msg);
     return "failed: " + msg;
   }
@@ -122,6 +124,27 @@ Deno.serve(async (req) => {
       const k = r.startsWith("failed") ? "failed" : r; result[k] = (result[k] || 0) + 1;
     }
   }
+  // guardian accounts (owner 2026-12-29): connected guardians get the child's report in their own language,
+  // on the child's schedule and time zone, while the child has paid access. Logged on the guardian (period + child id).
+  const { data: links } = await admin.from("parent_links")
+    .select("parent_id,student_id,report_lang,weekly_report,daily_summary,unsub_token").or("weekly_report.eq.true,daily_summary.eq.true");
+  if (links?.length) {
+    let paidKids: Set<string>;
+    try { paidKids = await activeIds([...new Set(links.map((l) => l.student_id))]); } catch (e) { paidKids = new Set(); }
+    for (const l of links.filter((l) => paidKids.has(l.student_id))) {
+      const [{ data: kid }, { data: g }] = await Promise.all([
+        admin.from("profiles").select("timezone,student_name").eq("user_id", l.student_id).maybeSingle(),
+        admin.auth.admin.getUserById(l.parent_id)]);
+      if (!g?.user?.email) continue;
+      const p = { user_id: l.student_id, log_user: l.parent_id, timezone: kid?.timezone, student_name: kid?.student_name || "",
+        report_email: g.user.email, report_lang: l.report_lang, weekly_report: l.weekly_report, daily_summary: l.daily_summary, unsub_token: l.unsub_token };
+      for (const d of due(p, now)) {
+        const r = await sendOne(p, d.kind, d.day, d.period + ":" + l.student_id.slice(0, 8));
+        const k = "guardian_" + (r.startsWith("failed") ? "failed" : r); result[k] = (result[k] || 0) + 1;
+      }
+    }
+  }
+  await admin.rpc("guardian_cleanup");   // privacy policy: old pending requests, intents and asks are deleted
   // phone reminders: families with a push subscription, at their reminder time, only if not studied yet today
   if (VPUB && VPRIV) {
     const { data: subs } = await admin.from("push_subscriptions").select("id,user_id,endpoint,p256dh,auth");

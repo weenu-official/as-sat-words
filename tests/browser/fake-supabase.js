@@ -158,6 +158,50 @@
       PC.push({ user_id: u.id, day: today, kind: args.p_kind, sender: args.p_sender, sent_at: new Date().toISOString() }); save(db); return ok("ok");
     }
     if (name === "my_parent_cheers") return ok((db.parent_cheers || []).filter(c => c.user_id === u.id && c.day === today).map(c => ({ kind: c.kind, sender: c.sender, at: c.sent_at })));
+    // guardian accounts: migration 20270101000000_guardian_accounts.sql, same rules
+    const GR = db.guardian_requests || (db.guardian_requests = []), PL = db.parent_links || (db.parent_links = []);
+    const UR = db.unlock_requests || (db.unlock_requests = []), PI = db.purchase_intents || (db.purchase_intents = []);
+    const users = db.users || (db.users = []), emailOf = id => (users.find(x => x.id === id) || {}).email || "";
+    const prof = id => (db.profiles || []).find(p => p.user_id === id) || {};
+    const myEmail = (u.email || "").toLowerCase(), linked = (g, s) => PL.some(l => l.parent_id === g && l.student_id === s);
+    if (name === "request_guardian_link") {
+      const e = String(args.p_email || "").trim().toLowerCase(), l = String(args.p_label || "").trim();
+      if (prof(u.id).role !== "parent") return ok("not_guardian");
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e) || l.length < 1 || l.length > 20) return ok("bad");
+      if (e === myEmail) return ok("self");
+      if (PL.some(x => x.parent_id === u.id && emailOf(x.student_id).toLowerCase() === e)) return ok("already");
+      const ex = GR.find(r => r.guardian_id === u.id && r.student_email === e && r.status === "pending");
+      if (ex) { ex.label = l; ex.created_at = new Date().toISOString(); }
+      else GR.push({ id: "gr-" + Math.random().toString(36).slice(2, 10), guardian_id: u.id, student_email: e, label: l, status: "pending", created_at: new Date().toISOString() });
+      save(db); return ok("sent");
+    }
+    if (name === "cancel_guardian_request") { const r = GR.find(r => r.id === args.p_id && r.guardian_id === u.id && r.status === "pending"); if (!r) return ok(null); r.status = "canceled"; save(db); return ok(true); }
+    if (name === "my_children") return ok({
+      children: PL.filter(l => l.parent_id === u.id).map(l => ({ id: l.student_id, name: prof(l.student_id).student_name || "Your child", label: l.label, weekly: l.weekly_report !== false, daily: !!l.daily_summary, lang: l.report_lang || "en" })),
+      pending: GR.filter(r => r.guardian_id === u.id && r.status === "pending").map(r => ({ id: r.id, email: r.student_email, at: r.created_at })) });
+    if (name === "set_guardian_reports") { const l = PL.find(l => l.parent_id === u.id && l.student_id === args.p_student); if (!l) return ok(null);
+      if (args.p_weekly != null) l.weekly_report = args.p_weekly; if (args.p_daily != null) l.daily_summary = args.p_daily; if (["en", "ko", "zh"].includes(args.p_lang)) l.report_lang = args.p_lang; save(db); return ok(true); }
+    if (name === "send_guardian_cheer") { const l = PL.find(l => l.parent_id === u.id && l.student_id === args.p_student); if (!l) return ok("unknown");
+      if (!["proud", "week", "five"].includes(args.p_kind)) return ok("bad");
+      const PC = db.parent_cheers || (db.parent_cheers = []);
+      if (PC.some(c => c.user_id === args.p_student && c.day === today && c.kind === args.p_kind)) return ok("already");
+      PC.push({ user_id: args.p_student, day: today, kind: args.p_kind, sender: l.label, sent_at: new Date().toISOString() }); save(db); return ok("ok"); }
+    if (name === "my_guardian_requests") return ok(GR.filter(r => r.status === "pending" && r.student_email === myEmail).map(r => ({ id: r.id, label: r.label, email: emailOf(r.guardian_id), at: r.created_at })));
+    if (name === "answer_guardian_request") { const r = GR.find(r => r.id === args.p_id && r.status === "pending" && r.student_email === myEmail); if (!r) return ok("unknown");
+      if (r.guardian_id === u.id) return ok("self");
+      r.status = args.p_allow ? "accepted" : "declined";
+      if (args.p_allow) { const l = PL.find(l => l.parent_id === r.guardian_id && l.student_id === u.id);
+        if (l) l.label = r.label; else PL.push({ parent_id: r.guardian_id, student_id: u.id, label: r.label, weekly_report: true, daily_summary: false, report_lang: "en", created_at: new Date().toISOString() }); }
+      save(db); return ok(args.p_allow ? "ok" : "declined"); }
+    if (name === "my_guardians") return ok(PL.filter(l => l.student_id === u.id).map(l => ({ id: l.parent_id, label: l.label, email: emailOf(l.parent_id), since: l.created_at })));
+    if (name === "remove_guardian_link") { const n = PL.length; db.parent_links = PL.filter(l => !((l.student_id === u.id && l.parent_id === args.p_other) || (l.parent_id === u.id && l.student_id === args.p_other))); save(db); return ok(db.parent_links.length < n ? true : null); }
+    if (name === "request_unlock") { if (!["program", "bundle", "advanced"].includes(args.p_kind)) return ok("bad");
+      if (!PL.some(l => l.student_id === u.id)) return ok("no_guardian");
+      if (UR.some(r => r.student_id === u.id && r.kind === args.p_kind && r.day === today)) return ok("already");
+      UR.push({ student_id: u.id, kind: args.p_kind, day: today, created_at: new Date().toISOString() }); save(db); return ok("sent"); }
+    if (name === "my_unlock_requests") { const out = {}; UR.filter(r => linked(u.id, r.student_id)).forEach(r => { if (!out[r.student_id] || out[r.student_id].at < r.created_at) out[r.student_id] = { student: r.student_id, kind: r.kind, at: r.created_at }; }); return ok(Object.values(out)); }
+    if (name === "start_guardian_purchase") { if (!["program", "bundle", "advanced"].includes(args.p_kind)) return ok("bad"); if (!linked(u.id, args.p_student)) return ok("unknown");
+      PI.push({ guardian_id: u.id, student_id: args.p_student, kind: args.p_kind, created_at: new Date().toISOString() }); save(db); return ok("ok"); }
     if (name === "group_board") {
       if (!M.some(m => m.group_id === args.p_group && m.user_id === u.id)) return ok([]);
       return ok(M.filter(m => m.group_id === args.p_group).map(m => { const s = ST.find(x => x.user_id === m.user_id) || {};
@@ -189,6 +233,20 @@
   window.supabase = { createClient() { return {
     from: q, rpc,
     functions: { invoke: async (fn, opts) => {
+      if (fn === "guardian") {   // supabase/functions/guardian: the summary is computed with the same report.mjs
+        const s = getSession(); if (!s) return { data: null, error: { message: "signin" } };
+        const b = (opts && opts.body) || {}, db = load();
+        window.__fake.calls.push("guardian " + b.action);
+        if (b.action !== "summary") return { data: { ok: true, sent: 0 }, error: null };
+        if (!(db.parent_links || []).some(l => l.parent_id === s.user.id && l.student_id === b.student)) return { data: null, error: { message: "not connected" } };
+        for (let k = 0; k < 100 && !window.ASReport; k++) await new Promise(r => setTimeout(r, 20));   // report.mjs is a module: it may load after the first render
+        const p = (db.profiles || []).find(x => x.user_id === b.student) || {}, ent = (db.entitlements || []).find(x => x.user_id === b.student) || null;
+        const tz = p.timezone || "UTC", C = window.ASCore, day = C.localDay(Date.now(), tz);
+        const units = ent && ent.advanced_start ? window.AS_UNITS : window.AS_UNITS.slice(0, window.AS_PROGRAM_UNITS);
+        const rows = (db.learning_events || []).filter(r => r.user_id === b.student).sort((a, c) => String(a.at).localeCompare(String(c.at)));
+        const st = window.ASReport.stats({ C, units, rows, tz, day, kind: "weekly" });
+        return { data: window.ASReport.summaryOf({ st, ent, name: p.student_name || "", day, now: Date.now(), dayIndex: C.dayIndex, localDay: t => C.localDay(t, tz) }), error: null };
+      }
       if (fn !== "delete-account") return { data: {}, error: null };
       const s = getSession(); if (!s) return { data: null, error: { message: "signin" } };
       if (!opts || !opts.body || opts.body.confirm !== "DELETE") return { data: { ok: false }, error: { message: "confirm" } };
@@ -219,6 +277,7 @@
         if (token !== "123456") return { error: { message: "bad code" } };
         const id = "user-" + email.replace(/[^a-z0-9]/gi, "");
         const s = { user: { id, email } }; localStorage.setItem(sessionKey, JSON.stringify(s));
+        const db = load(), us = db.users || (db.users = []); if (!us.some(x => x.id === id)) { us.push({ id, email }); save(db); }
         listeners.forEach(cb => cb("SIGNED_IN", s)); return { data: s, error: null };
       },
       async signOut() { localStorage.removeItem(sessionKey); listeners.forEach(cb => cb("SIGNED_OUT", null)); return { error: null }; },

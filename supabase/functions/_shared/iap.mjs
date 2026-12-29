@@ -23,3 +23,11 @@ export function rcDecision(body, products) {
   if (ev.type === "CANCELLATION") return { action: "refund", userId, kind, txId };
   return { action: "ignore", why: "event " + ev.type };
 }
+
+// Store-app gift (owner 2026-12-29): a guardian account buys for a connected child. Before buying, the guardian's app
+// records an intent (guardian, student, kind). The webhook gives the access to the newest unused intent of the same kind
+// from the last hour; without one it grants nothing and leaves the payment for the owner to check.
+export function pickIntent(intents, kind, nowMs, maxAgeMs = 3600e3) {
+  return (intents || []).filter(i => i && i.kind === kind && !i.used_tx && nowMs - Date.parse(i.created_at) <= maxAgeMs && nowMs - Date.parse(i.created_at) >= -60e3)
+    .sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at))[0] || null;
+}
