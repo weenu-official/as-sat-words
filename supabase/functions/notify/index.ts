@@ -109,6 +109,10 @@ Deno.serve(async (req) => {
     return r === "sent" ? json({ ok: true }) : json({ error: r }, 500);
   }
 
+  // scheduled run: only the notify-hourly cron job, which sends the Vault secret (migration 20270102000000)
+  const { data: okSecret } = await admin.rpc("notify_secret_ok", { p: req.headers.get("x-cron-secret") ?? "" });
+  if (okSecret !== true) return json({ error: "forbidden" }, 403);
+
   // scheduled run: everyone with a report turned on
   const now = Date.now(), result: Record<string, number> = {};
   const { data: list, error } = await admin.from("profiles")

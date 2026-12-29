@@ -76,3 +76,13 @@ test("G8 legal pages: guardian accounts posted 12-29, effective 2027-01-05 (7 da
   assert.match(p, /리포트 메일, 보호자 연결 안내 메일, 잠금 해제 요청 메일 발송/);
   assert.doesNotMatch(t + p + r, /에이즈/);
 });
+test("G9 notify: the scheduled run needs the cron secret from Vault; the secret is made in the database, never written in git", () => {
+  const m = read("supabase/migrations/20270102000000_notify_cron_secret.sql"), n = read("supabase/functions/notify/index.ts");
+  assert.match(m, /vault\.create_secret\(replace\(gen_random_uuid\(\)/);
+  assert.match(m, /'x-cron-secret', \(select decrypted_secret from vault\.decrypted_secrets where name = 'notify_cron_secret'\)/);
+  assert.match(m, /revoke all on function public\.notify_secret_ok\(text\) from public, anon, authenticated/);
+  assert.doesNotMatch(m, /[0-9a-f]{32}/i, "no literal secret");
+  const gate = n.indexOf('admin.rpc("notify_secret_ok"'), run = n.indexOf('from("profiles")\n    .select("user_id,timezone');
+  assert.ok(gate > 0 && run > gate, "secret check comes before the scheduled run");
+  assert.match(n, /if \(okSecret !== true\) return json\(\{ error: "forbidden" \}, 403\)/);
+});
