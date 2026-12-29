@@ -7,8 +7,10 @@ const GUARD = (function () {
   let kids = null, pending = [], asks = [], cur = null, sum = {}, sumAt = {}, tried = {}, label = "Mom", other = "", msg = "", busy = false;
   let reqs = null, guards = null, askState = null;   // student side
   const KEY = () => "as-sat-guard:" + USER.id;          // new key: which child the guardian looked at last
-  const on = () => !!(PROFILE && PROFILE.role === "parent");
-  const legacy = () => !!(PROFILE && PROFILE.signup_role === "parent" && PROFILE.role !== "parent");   // old family account: the parent's email, the child studies on it
+  // before CFG.guardianFrom (the terms' effective date) everything works as before: no guardian accounts, students buy in the parent area
+  const live = () => !CFG.guardianFrom || Date.now() >= Date.parse(CFG.guardianFrom);
+  const on = () => live() && !!(PROFILE && PROFILE.role === "parent");
+  const legacy = () => !live() || !!(PROFILE && PROFILE.signup_role === "parent" && PROFILE.role !== "parent");   // old family account: the parent's email, the child studies on it
   const rpc = async (n, a) => { try { const { data, error } = await sb.rpc(n, a || {}); return error ? null : data; } catch (e) { return null; } };
   const fn = async body => { try { const { data, error } = await sb.functions.invoke("guardian", { body }); return error ? null : data; } catch (e) { return null; } };
   const KINDS = { program: "all 650 words", bundle: "all 1,100 words", advanced: "Advanced 450" };
@@ -181,7 +183,7 @@ const GUARD = (function () {
 
   /* ---------------- student side ---------------- */
   async function loadStudent() {
-    if (on()) return;
+    if (on() || !live()) return;
     reqs = (await rpc("my_guardian_requests")) || [];
     guards = (await rpc("my_guardians")) || [];
   }
@@ -235,6 +237,6 @@ const GUARD = (function () {
       await rpc("remove_guardian_link", { p_other: x.id }); guards = null; renderFamily(); });
   }
   function reset() { kids = null; pending = []; asks = []; cur = null; sum = {}; tried = {}; reqs = null; guards = null; askState = null; GUARD._adding = false; tabs(); }
-  return { on, legacy, render: renderG, loadStudent, requestCardHTML, wireStudent, askHTML, ask: askParent, invite, renderFamily, reset, tabs,
+  return { live, on, legacy, render: renderG, loadStudent, requestCardHTML, wireStudent, askHTML, ask: askParent, invite, renderFamily, reset, tabs,
     guardianCount: () => (guards || []).length, _adding: false };
 })();

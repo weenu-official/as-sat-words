@@ -61,7 +61,6 @@ test("G6 migration: additive, RLS on new tables, linked parents lose raw event a
 test("G7 app: students never see a buy button in the store app; guardian accounts can't study", () => {
   assert.match(HTML, /actions&&window\.ASNative&&ASNative\.on&&!GUARD\.legacy\(\)/);
   assert.match(HTML, /if\(GUARD\.on\(\)\)\{GUARD\.render\(\);return\}/);
-  assert.match(HTML, /s\.role==="parent"\?\{role:"parent"\}/);
   assert.match(G, /customData: \{ user_id: cur, payer_id: USER\.id, kind \}/);
   assert.match(G, /start_guardian_purchase/);
   assert.doesNotMatch(G, /startSession|onEvent\(|learning_events/);   // a guardian never writes progress
@@ -85,4 +84,11 @@ test("G9 notify: the scheduled run needs the cron secret from Vault; the secret 
   const gate = n.indexOf('admin.rpc("notify_secret_ok"'), run = n.indexOf('from("profiles")\n    .select("user_id,timezone');
   assert.ok(gate > 0 && run > gate, "secret check comes before the scheduled run");
   assert.match(n, /if \(okSecret !== true\) return json\(\{ error: "forbidden" \}, 403\)/);
+});
+test("G10 guardian accounts open on the terms' effective date (config), and the app checks it everywhere it matters", () => {
+  assert.match(read("public/config.js"), /guardianFrom: "2027-01-05T00:00:00\+09:00"/);
+  assert.match(G, /const live = \(\) => !CFG\.guardianFrom \|\| Date\.now\(\) >= Date\.parse\(CFG\.guardianFrom\)/);
+  assert.match(G, /const on = \(\) => live\(\) &&/); assert.match(G, /const legacy = \(\) => !live\(\) \|\|/);
+  assert.match(HTML, /s\.role==="parent"&&GUARD\.live\(\)\?\{role:"parent"\}/);
+  assert.match(HTML, /\$\{GUARD\.live\(\)\?`<button class="srow" data-tab-go="family">/);
 });

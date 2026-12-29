@@ -828,3 +828,18 @@ test("guardian request to an email without an account says sent, and a student a
   await page.fill("#gEm", "nobody.here@example.com"); await page.click("#gSend");
   await expect(page.locator(".gwait")).toContainText("nobody.here@example.com");
 });
+
+test("before the terms' effective date (CFG.guardianFrom) nothing changes: 'I'm a parent' makes a study account, students buy as before, no Family row", async ({ page }) => {
+  await page.addInitScript(() => { let v; Object.defineProperty(window, "AS_CONFIG", { configurable: true, get: () => v, set: x => { v = Object.assign(x, { guardianFrom: "2099-01-01T00:00:00Z" }); } }); });
+  await page.goto("/app/");
+  await expect(page.locator('[data-role="parent"]')).toContainText("for my child");
+  await page.click('[data-role="parent"]');
+  await expect(page.locator("#app")).not.toContainText("your own email");
+  await page.fill("#em", "early.parent@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
+  await expect(page.locator("#go")).toBeVisible();                       // a study account, as before
+  expect(await page.evaluate(() => __fake.load().profiles.find(p => p.user_id === USER.id).role || null)).not.toBe("parent");
+  await expect(page.locator(".unlockbar [data-gask]")).toHaveCount(0);
+  await expect(page.locator('.unlockbar [data-tab-go="parent"]')).toBeVisible();
+  await page.click('.tabbar button[data-tab="progress"]');
+  await expect(page.locator('.setrows [data-tab-go="family"]')).toHaveCount(0);
+});

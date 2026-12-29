@@ -873,7 +873,7 @@ async function recordSignup(){ // who signed up (student 14+ or parent): written
   if(DEMO||!PROFILE||PROFILE.signup_role)return;let s=null;try{s=JSON.parse(localStorage.getItem(SIGNUP_KEY))}catch(e){}
   if(!s||(s.role!=="student"&&s.role!=="parent"))return;
   // from 2026-12-29 "I'm a parent" makes a guardian account (role parent): no studying, connects to a child's account
-  const row={signup_role:s.role,age_confirmed_at:s.role==="student"?s.at:null,...(s.role==="parent"?{role:"parent"}:{})};
+  const row={signup_role:s.role,age_confirmed_at:s.role==="student"?s.at:null,...(s.role==="parent"&&GUARD.live()?{role:"parent"}:{})};
   try{const {error}=await sb.from("profiles").update(row).eq("user_id",USER.id);if(!error){Object.assign(PROFILE,row);localStorage.removeItem(SIGNUP_KEY)}}catch(e){}}
 async function loadProgress(){
   if(DEMO){let evs=[];try{evs=JSON.parse(localStorage.getItem("as-sat-demo-events")||"[]")}catch(e){}
@@ -2148,7 +2148,7 @@ function renderProgress(){
       <button class="srow" data-tab-go="settings"><span>Daily reminder</span><span class="muted">${fmt12(remindTime())} ›</span></button>
       <label class="srow"><span>Type each new word<small>Off if you write on paper</small></span><span class="sw"><input type="checkbox" id="tyQuick" ${typeOn()?"checked":""} aria-label="Type each new word"><i aria-hidden="true"></i></span></label>
       <button class="srow" data-tab-go="parent"><span>Parent</span><span class="muted">Report, purchase ›</span></button>
-      <button class="srow" data-tab-go="family"><span>Family</span><span class="muted">${GUARD.guardianCount()?GUARD.guardianCount()+" connected":"Who can see my progress"} ›</span></button>
+      ${GUARD.live()?`<button class="srow" data-tab-go="family"><span>Family</span><span class="muted">${GUARD.guardianCount()?GUARD.guardianCount()+" connected":"Who can see my progress"} ›</span></button>`:""}
       <button class="srow" data-tab-go="stats"><span>Stats and badges</span><span class="muted">${eb.length} badge${eb.length===1?"":"s"} ›</span></button>
       <button class="srow" data-tab-go="settings"><span>Account</span><span class="muted">${esc(((USER&&USER.email)||"").replace(/^(.{3}).*@.*$/,"$1…"))} ›</span></button>
       <a class="srow" href="/"><span>About A's Saturday</span><span class="muted">›</span></a>
@@ -2325,8 +2325,8 @@ function renderLogin(){
       ${gift?`<p class="invited">Free access code <b>${esc(gift)}</b> saved. It opens as soon as you sign in. No payment needed.</p>`:inv?`<p class="invited">Your friend's invite is saved. You both get the Study buddy badge.</p>`:""}
       <div class="rolepick" role="group" aria-label="Who is signing up?">
         <button data-role="student" aria-pressed="${signupRole==="student"}">I'm a student<span>14 or older</span></button>
-        <button data-role="parent" aria-pressed="${signupRole==="parent"}">I'm a parent<span>see my child's study</span></button></div>
-      ${signupRole==="parent"?`<p class="small muted" style="margin:10px 2px 0">Sign up with <b style="color:var(--ink)">your own email</b>. Next, you'll connect your child's account. You can't study or change progress here.</p>`:""}
+        <button data-role="parent" aria-pressed="${signupRole==="parent"}">I'm a parent<span>${GUARD.live()?"see my child's study":"for my child"}</span></button></div>
+      ${signupRole==="parent"&&GUARD.live()?`<p class="small muted" style="margin:10px 2px 0">Sign up with <b style="color:var(--ink)">your own email</b>. Next, you'll connect your child's account. You can't study or change progress here.</p>`:""}
       ${signupRole==="student"?`<label class="agecheck"><input type="checkbox" id="ageOk" ${ageOk?"checked":""}><span>I'm 14 or older. Under 14? Ask a parent to sign up with their email, then study on their account.</span></label>`:""}
       <label class="flabel" for="em">Email</label><input id="em" class="field" type="email" autocomplete="email" placeholder="you@example.com">
       <button class="btn wide big" id="emGo">Send code</button>
