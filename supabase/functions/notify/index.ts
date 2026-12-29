@@ -197,5 +197,5 @@ Deno.serve(async (req) => {
     }
   }
   console.log("notify run", JSON.stringify({ checked: list?.length ?? 0, ...result }));
-  return json({ ok: true });   // anyone can call this URL; the work it does is the same as the hourly run, so it reveals nothing
+  return json({ ok: true });   // only the notify-hourly cron job gets here (x-cron-secret checked above)
 });
