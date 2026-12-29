@@ -137,7 +137,7 @@ test("parent view: before purchase only a sample report and the purchase options
   await openParent(page);
   await openPin(page, "1357");
   await expect(page.locator(".ppreview")).toContainText("The parent report");
-  await expect(page.locator(".ppreview img")).toHaveAttribute("src", "/app/img/parent-preview.jpg");
+  await expect(page.locator(".ppreview .psample")).toContainText("212 / 650");
   await expect(page.locator(".psum")).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Report emails" })).toHaveCount(0);
   await expect(page.locator('[data-buy="program"]')).toBeVisible();
@@ -260,7 +260,7 @@ test("Advanced 450: trial sees program + bundle; a program owner sees Advanced l
   // free trial: the parent can buy the program or the 2-year bundle, nothing else
   await parent();
   await expect(page.locator('[data-buy="program"]')).toBeVisible();
-  await expect(page.locator('[data-buy="bundle"]')).toContainText("All 1,100 words, 2 years");
+  await expect(page.locator('[data-buy="bundle"]')).toContainText("All 1,100 words · 2 years");
   await expect(page.locator("[data-buy]")).toHaveCount(2);
 
   // program owner: Advanced units are locked; tapping one explains the add-on
@@ -366,7 +366,8 @@ test("renewal: a student invites a friend; the friend signs up as a 14+ student 
   // the inviter sees the celebration and the badge
   await openSettings(page); await page.click("#signOut");
   await page.evaluate(() => localStorage.setItem("as-sat-survey:user-inviterexamplecom", "1"));   // the survey has its own test
-  await page.click('[data-role="parent"]'); await page.fill("#em", "inviter@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
+  await expect(page.getByRole("heading", { name: "Welcome back" })).toBeVisible();   // this device signed in before: email only
+  await page.fill("#em", "inviter@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
   await expect(page.locator(".levelup")).toContainText("A friend joined with your link!");
   await page.click("#friendGo");
   await expect(page.locator(".levelup")).toHaveCount(0);
@@ -408,6 +409,7 @@ test("free access code: a gift link opens the program after sign-in, no payment;
 
   // typing a code in Settings: used-up code, then a good one
   await page.evaluate(() => localStorage.setItem("as-sat-survey:user-typedexamplecom", "1"));
+  await page.click("#toNew");                                       // a new account on a device that signed in before
   await page.click('[data-role="parent"]'); await page.fill("#em", "typed@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
   await expect(page.locator("#go")).toBeVisible();
   await openSettings(page);
@@ -428,7 +430,7 @@ test("easy to find: Today shows unlock and free code; tabs are Today, Words, Tea
   await expect(page.locator(".tabbar button")).toHaveText(["Today", "Words", "Team", "Settings"]);
   // unlock -> parent tab: sample report and purchase right away, no PIN
   await page.click('.unlockbar [data-tab-go="parent"]');
-  await expect(page.locator(".ppreview img")).toBeVisible();
+  await expect(page.locator(".ppreview .psample")).toBeVisible();
   await expect(page.locator('[data-buy="program"]')).toBeVisible();
   await expect(page.locator("#pin")).toHaveCount(0);
   await page.click("#pinAsk"); await expect(page.locator("#pin")).toBeVisible();
@@ -713,4 +715,39 @@ test("tablet: a paid student's Today keeps the plan card at 900px and wider", as
   await page.reload();
   await expect(page.locator("#go")).toBeVisible();                 // before the fix, the whole page below the day heading was lost
   await expect(page.getByText("Today's plan", { exact: false }).first()).toBeVisible();
+});
+
+// owner 2026-12-29: after deleting and reinstalling the web app, getting back into the old account must be obvious
+test("returning user: 'Already have an account?' signs in with the old email, no role step, and never creates an account", async ({ page }) => {
+  await signIn(page, "old.family@example.com");
+  await page.evaluate(() => sb.auth.signOut());
+  await expect(page.getByRole("heading", { name: "Welcome back" })).toBeVisible();   // this device signed in before
+  await page.evaluate(() => Object.keys(localStorage).filter(k => k !== "__fakedb").forEach(k => localStorage.removeItem(k)));
+  await page.reload();                                                                // like a reinstall: nothing of the app on the device
+  await expect(page.locator("#toBack")).toBeVisible();
+  await page.click("#toBack");
+  await expect(page.getByRole("heading", { name: "Welcome back" })).toBeVisible();
+  await expect(page.locator("[data-role]")).toHaveCount(0);
+  await page.fill("#em", "typo.family@example.com"); await page.click("#emGo");      // a typo: no empty second account
+  await expect(page.locator("#emMsg")).toContainText("No account uses");
+  await page.fill("#em", "old.family@example.com"); await page.click("#emGo");
+  await page.fill("#otp", "123456");
+  await expect(page.locator("#go")).toBeVisible();
+});
+
+test("free access code: a wide code box and a small Apply button", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await signIn(page, "code.box@example.com");
+  await page.click(".unlockbar .giftform summary");
+  const inp = await page.locator(".unlockbar .giftIn").boundingBox(), btn = await page.locator(".unlockbar [data-gift-go]").boundingBox();
+  expect(inp.width).toBeGreaterThan(btn.width * 1.8);
+  expect(btn.width).toBeLessThan(120);
+});
+
+test("parent sample report is drawn with the current app parts, not a picture", async ({ page }) => {
+  await signIn(page, "sample.look@example.com");
+  await openParent(page);
+  await expect(page.locator(".psample .wkst")).toBeVisible();
+  await expect(page.locator(".psample .qc")).toContainText("Day 23");
+  await expect(page.locator(".ppreview img[src*='parent-preview']")).toHaveCount(0);
 });

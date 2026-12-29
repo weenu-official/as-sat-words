@@ -202,7 +202,13 @@
     auth: {
       onAuthStateChange(cb) { listeners.push(cb); const s = getSession(); setTimeout(() => cb("INITIAL_SESSION", s), 0); return { data: { subscription: { unsubscribe() {} } } }; },
       async getSession() { return { data: { session: getSession() } }; },
-      async signInWithOtp() { return { error: null }; },
+      async signInWithOtp({ email, options }) {   // like Supabase: shouldCreateUser:false refuses an email with no account
+        if (options && options.shouldCreateUser === false) {
+          const id = "user-" + email.replace(/[^a-z0-9]/gi, ""), db = load();
+          if (!(db.profiles || []).some(r => r.user_id === id)) return { error: { code: "otp_disabled", message: "Signups not allowed for otp" } };
+        }
+        return { error: null };
+      },
       async signInWithPassword({ email, password }) {
         if (password !== "review-pass") return { error: { message: "Invalid login credentials" } };
         const id = "user-" + email.replace(/[^a-z0-9]/gi, "");

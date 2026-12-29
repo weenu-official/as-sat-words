@@ -68,7 +68,9 @@ test("R6 the migration only adds; invite tables are closed to clients and checke
 test("R7 sign-up asks student or parent; students confirm 14+; purchases need the guardian box", () => {
   const app = read("public/app/index.html");
   assert.match(app, /data-role="student"/); assert.match(app, /data-role="parent"/);
-  assert.match(app, /if\(signupRole==="student"&&!ageOk\)/);
+  assert.match(app, /if\(mode==="new"&&signupRole==="student"&&!ageOk\)/);
+  // returning users (owner 2026-12-29): "Welcome back" asks only the email and never creates an account
+  assert.match(app, /Already have an account\?/); assert.match(app, /shouldCreateUser:mode==="new"/);
   assert.match(app, /id="guardianOk"/);
   assert.match(app, /const gk=document\.getElementById\("guardianOk"\);if\(gk&&!gk\.checked\)/);
   assert.ok(!/navigator\.contacts|contacts\.select\(/.test(app), "the app never reads the address book");

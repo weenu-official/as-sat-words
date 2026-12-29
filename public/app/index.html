@@ -67,7 +67,7 @@ details.danger{margin-top:22px;padding:12px 14px;border:1px solid #E7B7B2;border
 .gearbtn svg{width:22px;height:22px}.gearbtn[aria-current="page"]{background:var(--gold-soft)}body.nonav .gearbtn{display:none}
 .unlockbar{margin-top:14px;padding:16px;border-radius:16px;background:#1C1A18;color:#FBF5EA}
 .unlockbar b{display:block;font-size:17px}.unlockbar p{margin:4px 0 12px;font-size:14px;color:#D9D2C6}
-.unlockbar .btn{width:100%;background:#F2B630;color:#1C1A18}
+.unlockbar>.btn{width:100%;background:#F2B630;color:#1C1A18}
 .unlockbar .giftform summary{color:#FBF5EA}.unlockbar .giftMsg{color:#FFD7D2}
 .friendstrip{display:flex;align-items:center;gap:12px;margin-top:14px;padding:12px 14px;border-radius:16px;background:linear-gradient(135deg,#FFF3CF,#FBE3A0);border:1px solid #F2D27A;color:#1C1A18}
 .friendstrip img{width:46px;height:46px;flex:none}.friendstrip div{flex:1;min-width:0}.friendstrip b{display:block;font-size:16px}.friendstrip span{font-size:13px;color:#46413C}
@@ -377,7 +377,8 @@ body.nosample .morebtn{display:none}
 .giftform .spell{margin-top:8px;max-width:420px}.giftform .giftIn{text-transform:uppercase;letter-spacing:.06em}
 .giftbad{margin-top:14px;padding:14px 16px;border-radius:14px;border:1px solid var(--rule);background:var(--surface)}.giftbad p{margin:4px 0 10px;font-size:14px;color:var(--muted)}
 .ppreview .pp-list{margin:0 0 12px;padding-left:20px;font-size:14px;line-height:1.6}
-.ppreview img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--rule);box-shadow:0 10px 24px rgba(60,45,25,.12)}
+.psample{margin:4px 0 14px;padding:14px 12px 16px;border-radius:14px;background:var(--bg,#F5EFE1);border:1px solid var(--rule);pointer-events:none;user-select:none}
+.psample .dayh{margin-top:12px}.psample .qc{margin-top:16px}.psample .pgrid{column-gap:12px}.psample .pgrid b{font:700 18px var(--word)}.psample .pch{height:60px;cursor:default}
 .whatsnew{margin-top:14px;padding:18px;border-radius:16px;background:var(--surface);border:2px solid var(--gold);animation:fade .4s ease-out both}
 .whatsnew .wtop{display:flex;align-items:center;gap:12px}.whatsnew img{width:52px;height:52px;animation:ajump .7s ease-out .3s 2}
 .whatsnew b{font-size:17px}.whatsnew ol{margin:10px 0 12px;padding-left:20px;font-size:14px}.whatsnew li{margin:4px 0}
@@ -540,7 +541,7 @@ body:not(.nonav) .wrap{padding-top:10px}
 .lk.sm{display:inline-flex;align-items:stretch;box-shadow:0 1px 3px rgba(60,45,25,.18)}.lk.sm b{background:var(--gold);font:800 17px/1 var(--word);padding:5px 8px 4px;border-radius:3px 0 0 3px}.lk.sm span{background:#FFFDF8;font:500 17px/1 var(--word);padding:5px 10px 4px;border-left:2px solid var(--gold)}
 @media (min-width:900px){.lk.sm b,.lk.sm span{font-size:19px}}
 .unlockbar{background:#fff;color:var(--ink);border-radius:16px;box-shadow:var(--lift);padding:14px 16px}.unlockbar .mas-r{display:none}.unlockbar b{font:700 16px var(--word)}.unlockbar p{color:var(--sub);margin:4px 0 10px;font-size:14px}
-.unlockbar .btn{background:var(--ink);color:#fff;display:flex;justify-content:space-between;padding:0 18px}.unlockbar .btn::after{content:"→"}
+.unlockbar>.btn{background:var(--ink);color:#fff;display:flex;justify-content:space-between;padding:0 18px}.unlockbar>.btn::after{content:"→"}
 .unlockbar .giftform summary{color:var(--ink)}
 .substats{margin-top:6px}
 .cheerrow{display:flex;align-items:center;gap:12px;width:100%;margin-top:14px;background:#fff;border:0;border-radius:12px;padding:10px 14px;box-shadow:0 2px 8px rgba(70,50,20,.08);text-align:left;cursor:pointer;color:var(--ink)}
@@ -692,7 +693,7 @@ h1{font-family:var(--word);font-weight:700;font-size:28px;letter-spacing:-.02em}
 .card>.kind>span:last-child:not(:first-child){margin-left:auto}
 .friendstrip,.gintro,.invite{background:var(--surface);border:0;border-top:5px solid var(--gold);box-shadow:var(--lift)}
 .friendstrip .btn,.invite .btn{background:var(--ink);color:#fff}
-.unlockbar{background:#fff;color:var(--ink);border-top:5px solid var(--gold)}.unlockbar .btn{background:var(--ink);color:#fff}.unlockbar p,.unlockbar .small{color:var(--sub)}
+.unlockbar{background:#fff;color:var(--ink);border-top:5px solid var(--gold)}.unlockbar>.btn{background:var(--ink);color:#fff}.unlockbar p,.unlockbar .small{color:var(--sub)}
 .whatsnew{border:0;border-top:5px solid var(--gold);box-shadow:var(--lift)}
 .levelup{background:var(--ink)}
 .board li.me{background:var(--mark)}
@@ -713,6 +714,20 @@ h1{font-family:var(--word);font-weight:700;font-size:28px;letter-spacing:-.02em}
 .fig b,.gstats b,.jtop b,.overall .big{font-family:var(--word);font-weight:700}
 .sect{color:var(--muted);letter-spacing:.1em;font-size:12px}
 .chip[aria-pressed="true"],.seg button[aria-pressed="true"],.seg button[aria-selected="true"],.gchips button[aria-pressed="true"]{background:var(--ink);color:#fff}
+/* simpler forms (2026-12-29): the free code box is a wide field with a small button; login has a clear way back to an account */
+.giftform{margin:12px 0 4px}.giftform summary{font:600 14px var(--sans);color:var(--sub);list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}
+.giftform summary::-webkit-details-marker{display:none}.giftform summary::after{content:"›";font-size:18px;transition:transform .15s}.giftform[open] summary::after{transform:rotate(90deg)}
+.giftform .spell{display:flex;gap:8px;margin-top:6px;max-width:420px}
+.giftform .spell .giftIn{flex:1 1 auto;min-width:0;height:50px;padding:0 14px;font:600 18px var(--word);border:1.5px solid var(--rule);border-radius:12px;background:#fff;color:var(--ink)}
+.giftform .spell .giftIn:focus{outline:none;border-color:var(--ink)}
+.giftform .spell .btn{flex:0 0 auto;width:auto;min-height:50px;padding:0 18px;font-size:15px;background:var(--ink);color:#fff;border:0}
+.giftform .spell .btn::after{content:none}
+.loginswap{margin-top:24px;padding-top:18px;border-top:1px dashed var(--rule);text-align:center}
+.loginswap span{display:block;font:600 14px var(--sans);color:var(--muted);margin-bottom:8px}
+.loginswap .btn{min-height:50px}
+.buyopt{width:100%;justify-content:space-between;text-align:left;padding:12px 16px;min-height:64px}
+.buyopt span{display:flex;flex-direction:column;gap:2px}.buyopt b{font:700 16px var(--sans)}.buyopt small{font:500 13px var(--sans);opacity:.75}
+.buyopt em{font:700 16px var(--word);font-style:normal;white-space:nowrap}
 </style>
 <script src="/config.js"></script>
 <script src="/app/native.js"></script>
@@ -745,6 +760,7 @@ h1{font-family:var(--word);font-weight:700;font-size:28px;letter-spacing:-.02em}
 <script>
 const DATA=(window.AS_DATA||[]).concat(window.AS_DATA_ADV||[]);   // content/words.json -> scripts/build-content.mjs -> /app/words.js (+ words-adv.js for Advanced owners)
 const LS="as-sat-words-v1";
+const KNOWN_KEY=LS+":known";   // new key: this device has signed in before, so the login screen opens on "Welcome back"
 const INT=[0,1,2,4,7,15,30,60];
 const MASTER=5, UNIT=10;
 const app=document.getElementById("app");
@@ -983,7 +999,7 @@ let booting=null,bootedFor=null;
 function boot(u){   // one boot per user, even if both getSession and onAuthStateChange report the session
   if(booting&&bootedFor===u.id)return booting;bootedFor=u.id;
   booting=(async()=>{USER=u;LOADED=false;READY=false;mt("setUser",u.id);surveyChecked=false;render();
-    try{const k="as-sat-visits:"+u.id;localStorage.setItem(k,String((+localStorage.getItem(k)||0)+1))}catch(e){}
+    try{const k="as-sat-visits:"+u.id;localStorage.setItem(k,String((+localStorage.getItem(k)||0)+1));localStorage.setItem(KNOWN_KEY,"1")}catch(e){}
     await Promise.all([loadProgress(),loadEnt()]);lastRefresh=Date.now();
     await Promise.all([recordSignup(),claimInvite().then(loadInvites),redeemGift(),loadGroups(),loadLeague()]);
     if(window.ASNative&&ASNative.on)ASNative.setup(USER.id).then(ok=>{if(ok&&!S)render()});   // store prices for the buy buttons
@@ -2124,8 +2140,8 @@ function renderStats(){const wk=weekStats(),eb=earned();
 function renderParentShop(){
   app.innerHTML=`<h1>Parent</h1>
     <p class="muted" style="margin:0">Follow ${kidName()}'s study every week, without nagging.</p>
+    ${parentPreviewHTML()}
     ${accountHTML()}
-    ${parentPreviewHTML(false)}
     <button class="rowlink" id="pinAsk"><span>Family settings · parent PIN</span><span aria-hidden="true">›</span></button>`;
   document.getElementById("pinAsk").onclick=()=>{PINASK=true;render()};
 }
@@ -2142,11 +2158,22 @@ function renderParentGate(){
   document.getElementById("pinGo").onclick=go;inp.addEventListener("keydown",e=>{if(e.key==="Enter")go()});
 }
 const kidName=()=>state.settings.name?esc(state.settings.name):"your child";
-function parentPreviewHTML(below){ // before purchase: what the report looks like (a sample, not this student's data)
+function parentPreviewHTML(){ // before purchase: what the report looks like, drawn with the same parts as the real report (a made-up student, not this one)
+  const done=[0,1,3,4,5];
+  const week=`<div class="wkst" aria-hidden="true">${["M","T","W","T","F","S","S"].map((d,k)=>`<div><i>${done.includes(k)?stk("done",34):""}</i><span class="${k===5?"now":""}">${d}</span></div>`).join("")}</div>`;
   return `<section class="ppreview"><div class="row"><b>The parent report</b><span class="tag">Sample</span></div>
-    <p>This is a sample for a made-up student. When a parent or guardian buys, ${kidName()}'s own report opens here:</p>
-    <ul class="pp-list"><li>Study days, time and accuracy, every week</li><li>The words ${kidName()} misses most</li><li>Plan progress and unit stars</li><li>Weekly or daily report emails</li></ul>
-    <img src="${IMG("parent-preview").replace(".png",".jpg")}" alt="Sample parent report: 5 of 7 study days, 47 minutes this week, 32 percent of 650 words learned, often missed words" width="660" loading="lazy">${below===false?"":`<p class="small" style="margin:10px 0 0"><b>Unlock it in Plan below.</b></p>`}</section>`}
+    <p>What you'll see each week for ${kidName()}. This sample is a made-up student, Sam.</p>
+    <div class="psample" role="img" aria-label="Sample parent report: Sam studied 5 days this week, 47 minutes in total, 212 of 650 words learned, 86 percent correct, day 23 of the 90-day plan" inert>
+      ${tape("Sam's week","r")}
+      <h1 class="dayh ph1">5 days this week.</h1><p class="daysub">47 minutes in total</p>
+      ${week}
+      ${qcard("Progress",`<div class="pgrid"><div><b>212 / 650</b><span>words learned</span></div><div><b>86%</b><span>answers correct, 7 days</span></div>
+        <div><b>Day 23</b><span>of 90-day plan</span></div><div><b>Mar 14</b><span>expected finish</span></div></div>`,{char:"cheer"})}
+      <p class="sect" style="margin-top:18px">Tricky this week</p><p class="tricky">implicit · arbitrary · corroborate</p>
+      <p class="sect" style="margin-top:18px">Send Sam a cheer</p><div class="pcheers">${PCHEERS_K.map(x=>`<span class="pch"><img src="${PC.sticker(x.s)}" alt=""><span>${x.l}</span></span>`).join("")}</div>
+    </div>
+    <ul class="pp-list"><li>Study days, time and accuracy, every week</li><li>The words ${kidName()} misses most</li><li>Weekly or daily report emails</li><li>Cheers from you, right in the app</li></ul>
+    <p class="small" style="margin:10px 0 0"><b>Unlock it in Plan below.</b></p></section>`}
 function accountHTML(){
   let status,actions="";const pl=k=>priceLabel(k)?" · "+priceLabel(k):"";
   if(adv()){status=`<b>All 1,100 words active</b><span>Program + Advanced 450: ${daysLeft()} days left, until ${dstr(ENT.expires_at)}.</span>`}
@@ -2155,8 +2182,9 @@ function accountHTML(){
       <p class="small muted" style="margin:4px 0 0;flex-basis:100%">Opens Units 66 to 110 (450 harder words) and adds one more year to all 1,100 words: access until ${dstr(new Date(Date.parse(ENT.expires_at)+365*864e5).toISOString())}.</p>`}
   else if(ENT&&ENT.expires_at){status=`<b>Access ended ${dstr(ENT.expires_at)}</b><span>Progress is saved in this account. Pick up where you left off.</span>`;
     actions=`<button class="btn" data-buy="program">650 words, 1 year${pl("program")}</button><button class="btn ghost" data-buy="advanced">All 1,100 words, 1 year${pl("advanced")}</button>`}
-  else{status=`<b>Free trial</b><span>Units 1 to 3 (30 words). The program opens all ${PROG_IDX.length} words (Essential 350 + Challenge 300) for 1 year with a 90-day study plan. The bundle adds Advanced 450: all 1,100 words for 2 years.</span>`;
-    actions=`<button class="btn" data-buy="program">Unlock the 1-year program${pl("program")}</button><button class="btn ghost" data-buy="bundle">All 1,100 words, 2 years${pl("bundle")}</button>`}
+  else{status=`<b>Free trial</b><span>Units 1 to 3 (30 words) are open. Pick a plan to open the rest.</span>`;
+    actions=`<button class="btn buyopt" data-buy="program"><span><b>${PROG_IDX.length} words · 1 year</b><small>Essential 350 + Challenge 300, 90-day plan</small></span><em>${priceLabel("program")||""}</em></button>
+      <button class="btn ghost buyopt" data-buy="bundle"><span><b>All 1,100 words · 2 years</b><small>Adds Advanced 450, the hardest words</small></span><em>${priceLabel("bundle")||""}</em></button>`}
   return `<section class="acct"><h2 style="margin-top:0">Plan</h2><div class="pstatus on">${status}</div>
     ${actions?`<div class="actions" style="flex-wrap:wrap"><label class="gcheck"><input type="checkbox" id="guardianOk"><span>I'm the parent or guardian, and I'm the one paying.</span></label>${actions}<p class="small" id="buyMsg" style="margin:0;flex-basis:100%;color:var(--bad)" aria-live="polite"></p></div>`:""}
     ${giftFormHTML()}
@@ -2246,32 +2274,52 @@ let verifying=false;
 let signupRole=null,ageOk=false;
 const SIGNUP_KEY=LS+":signup";
 function invitedRef(){try{return localStorage.getItem(REF_KEY)}catch(e){return null}}
+let loginMode=null;   // "new" (sign up: who is signing in, 14+) or "back" (an account that already exists: email only)
 function renderLogin(){
   if(!loginSent){
     const inv=invitedRef(),gift=giftSaved(),grp=groupPending();
-    app.innerHTML=`<div class="hero"><img src="${IMG("hero")}" alt="A, the A's Saturday mascot, giving a thumbs up with a book">
+    let known=false;try{known=!!localStorage.getItem(KNOWN_KEY)}catch(e){}
+    const mode=loginMode||(known&&!inv&&!grp?"back":"new");
+    if(mode==="back"){
+      app.innerHTML=`<div class="hero"><img src="${IMG("hero")}" alt="A, the A's Saturday mascot, giving a thumbs up with a book">
+        <h1>Welcome back</h1>
+        <p class="muted" style="margin:0">Type the email you used before. Your words, stars and plan are saved in your account and come right back.</p></div>
+        ${gift?`<p class="invited">Free access code <b>${esc(gift)}</b> saved. It opens as soon as you sign in.</p>`:""}
+        <label class="flabel" for="em">Email</label><input id="em" class="field" type="email" autocomplete="email" placeholder="you@example.com">
+        <button class="btn wide big" id="emGo">Send code</button>
+        <p class="small muted center" id="emMsg" aria-live="polite" style="margin-top:10px">We'll email you a 6-digit code. No password.</p>
+        <div class="loginswap"><span>New here?</span><button class="btn ghost wide" id="toNew">Start free</button></div>`;
+      document.getElementById("toNew").onclick=()=>{loginMode="new";render()};
+    }else{
+      app.innerHTML=`<div class="hero"><img src="${IMG("hero")}" alt="A, the A's Saturday mascot, giving a thumbs up with a book">
       <h1>${gift?"You're invited":grp?"Your friends are waiting":inv?"A friend invited you":"A's Saturday"}</h1>${!gift&&!grp&&!inv?`<p class="tagline">Vocabulary Booster</p><p class="slogan">Learn with friends. Cheer from parents. Free Saturday.</p>`:""}
-      <p class="muted" style="margin:0">${gift?"Free access to A's Saturday is waiting. Sign in with your email, no password.":grp?"Sign in to join their study group: see each other's study time and cheer each other. Units 1 to 3 are free.":inv?"Learn vocabulary together, a few minutes a day. Units 1 to 3 are free.":"Study on weekdays, enjoy a free Saturday. Sign in with your email, no password."}</p></div>
+      <p class="muted" style="margin:0">${gift?"Free access to A's Saturday is waiting. Sign in with your email, no password.":grp?"Sign in to join their study group: see each other's study time and cheer each other. Units 1 to 3 are free.":inv?"Learn vocabulary together, a few minutes a day. Units 1 to 3 are free.":"Units 1 to 3 are free. Sign up with your email, no password."}</p></div>
       ${gift?`<p class="invited">Free access code <b>${esc(gift)}</b> saved. It opens as soon as you sign in. No payment needed.</p>`:inv?`<p class="invited">Your friend's invite is saved. You both get the Study buddy badge.</p>`:""}
-      <div class="rolepick" role="group" aria-label="Who is signing in?">
+      <div class="rolepick" role="group" aria-label="Who is signing up?">
         <button data-role="student" aria-pressed="${signupRole==="student"}">I'm a student<span>14 or older</span></button>
         <button data-role="parent" aria-pressed="${signupRole==="parent"}">I'm a parent<span>for my child</span></button></div>
       ${signupRole==="student"?`<label class="agecheck"><input type="checkbox" id="ageOk" ${ageOk?"checked":""}><span>I'm 14 or older. Under 14? Ask a parent to sign up with their email, then study on their account.</span></label>`:""}
       <label class="flabel" for="em">Email</label><input id="em" class="field" type="email" autocomplete="email" placeholder="you@example.com">
       <button class="btn wide big" id="emGo">Send code</button>
-      <p class="small muted center" id="emMsg" style="margin-top:10px">We'll email you a 6-digit code. Units 1 to 3 are free. One email per student.</p>
-      <p class="small muted center" style="margin-top:4px">By signing in you agree to the <a href="/legal/terms.html" target="_blank" rel="noopener">Terms</a> and <a href="/legal/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. Purchases are made by a parent or guardian.</p>`;
-    app.querySelectorAll("[data-role]").forEach(b=>b.onclick=()=>{const v=document.getElementById("em").value;signupRole=b.dataset.role;render();document.getElementById("em").value=v});
-    const ag=document.getElementById("ageOk");if(ag)ag.onchange=()=>{ageOk=ag.checked};
+      <p class="small muted center" id="emMsg" aria-live="polite" style="margin-top:10px">We'll email you a 6-digit code. One email per student.</p>
+      <div class="loginswap"><span>Already have an account?</span><button class="btn ghost wide" id="toBack">Sign in</button></div>
+      <p class="small muted center" style="margin-top:14px">By signing up you agree to the <a href="/legal/terms.html" target="_blank" rel="noopener">Terms</a> and <a href="/legal/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. Purchases are made by a parent or guardian.</p>`;
+      app.querySelectorAll("[data-role]").forEach(b=>b.onclick=()=>{const v=document.getElementById("em").value;signupRole=b.dataset.role;render();document.getElementById("em").value=v});
+      const ag=document.getElementById("ageOk");if(ag)ag.onchange=()=>{ageOk=ag.checked};
+      document.getElementById("toBack").onclick=()=>{const v=document.getElementById("em").value;loginMode="back";render();document.getElementById("em").value=v;document.getElementById("em").focus()};
+    }
     const go=async()=>{const v=document.getElementById("em").value.trim(),msg=document.getElementById("emMsg");
-      if(!signupRole){msg.textContent="First choose: student or parent.";return}
-      if(signupRole==="student"&&!ageOk){msg.textContent="Students need to be 14 or older. If you're younger, ask a parent to sign up.";return}
+      if(mode==="new"&&!signupRole){msg.textContent="First choose: student or parent.";return}
+      if(mode==="new"&&signupRole==="student"&&!ageOk){msg.textContent="Students need to be 14 or older. If you're younger, ask a parent to sign up.";return}
       if(!/^\S+@\S+\.\S+$/.test(v)){msg.textContent="Type your email address, like you@example.com.";return}
-      try{localStorage.setItem(SIGNUP_KEY,JSON.stringify({role:signupRole,at:new Date().toISOString()}))}catch(e){}
+      if(mode==="new")try{localStorage.setItem(SIGNUP_KEY,JSON.stringify({role:signupRole,at:new Date().toISOString()}))}catch(e){}
       if(CFG.reviewEmail&&v.toLowerCase()===CFG.reviewEmail.toLowerCase()){loginSent=v;reviewLogin=true;render();const p=document.getElementById("pw");if(p)p.focus();return}
       msg.textContent="Sending…";
-      const {error}=await sb.auth.signInWithOtp({email:v,options:{emailRedirectTo:location.origin+location.pathname}});
-      if(error){mt("track","error_view",{where:"send_code"});msg.textContent="Couldn't send the code. Check the address and try again.";return}
+      // "Welcome back" never creates an account: a typo in the email can't start an empty second account
+      const {error}=await sb.auth.signInWithOtp({email:v,options:{emailRedirectTo:location.origin+location.pathname,shouldCreateUser:mode==="new"}});
+      if(error){mt("track","error_view",{where:"send_code"});
+        const none=mode==="back"&&(error.code==="otp_disabled"||/signups not allowed|not found/i.test(error.message||""));
+        msg.innerHTML=none?`No account uses <b>${esc(v)}</b>. Check the spelling, or tap Start free below.`:"Couldn't send the code. Check the address and try again.";return}
       mt("milestone","email_sent");loginSent=v;render();const o=document.getElementById("otp");if(o)o.focus()};
     document.getElementById("emGo").onclick=go;
     document.getElementById("em").addEventListener("keydown",e=>{if(e.key==="Enter")go()});
