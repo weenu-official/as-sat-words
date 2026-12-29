@@ -1,4 +1,4 @@
--- NOT APPLIED YET: applying to production needs the owner's approval (and the terms/privacy notice, 7 days before launch).
+-- Applied to production 2026-12-29 (owner approved). The app features stay off until the app deploy; terms/privacy notice 7 days before launch.
 -- Guardian accounts (owner 2026-12-29, mockup docs/mockups/parent-account-v1.html):
 -- a parent signs in with their OWN email, asks to connect a child by the child's email, the child taps Allow,
 -- and from then on the guardian sees a read-only summary of that child, sends cheers and can pay for the child.
