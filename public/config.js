@@ -8,8 +8,8 @@ window.AS_CONFIG = {
   vapidPublicKey: "BGmSGfo91D5rKWasEuSXuREzGKeYGri0QV83jOIfKjTRaJ-TFs9hFnJmq_eRGPO-D-8wSmxq9PxUEmSAk9lwHpU",
 
   metricsEnabled: true,
-  metricsFrom: "2026-12-05T00:00:00+09:00",
-  guardianFrom: "2027-01-05T00:00:00+09:00",   // guardian accounts open when the terms and privacy changes (posted 2026-12-29) take effect   // privacy policy update takes effect; nothing is recorded before this
+  metricsFrom: "2026-12-05T00:00:00+09:00",   // privacy policy update takes effect; nothing is recorded before this
+  guardianFrom: "2026-12-29T00:00:00+09:00",   // guardian accounts: owner chose to open them on the posting day (terms re-posted effective 2026-12-29)
 
   paddleEnv: "production",    // live since the 2026-12 cutover ("sandbox" for testing)
   paddleClientToken: "live_96ed188e862dc60d5e2224c0c05", // Paddle > Developer tools > Authentication > client-side token

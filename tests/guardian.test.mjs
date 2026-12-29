@@ -66,9 +66,9 @@ test("G7 app: students never see a buy button in the store app; guardian account
   assert.doesNotMatch(G, /startSession|onEvent\(|learning_events/);   // a guardian never writes progress
   assert.doesNotMatch(HTML + G, /에이즈/);
 });
-test("G8 legal pages: guardian accounts posted 12-29, effective 2027-01-05 (7 days), students don't pay, in all three languages", () => {
+test("G8 legal pages: guardian accounts posted and effective 2026-12-29 (owner chose same day), students don't pay, in all three languages", () => {
   const t = read("public/legal/terms.html"), p = read("public/legal/privacy.html"), r = read("public/legal/refund.html");
-  for (const x of [t, p, r]) { assert.match(x, /Effective January 5, 2027 \(posted December 29, 2026/); assert.match(x, /2027년 1월 5일 \(게시일: 2026년 12월 29일/); assert.match(x, /2027年1月5日/); }
+  for (const x of [t, p, r]) { assert.match(x, /Effective December 29, 2026 \(posted December 29, 2026/); assert.match(x, /2026년 12월 29일 \(게시일: 2026년 12월 29일/); assert.match(x, /自?2026年12月29日/); assert.doesNotMatch(x, /2027/); }
   assert.match(t, /Students don't pay\./); assert.match(t, /학생은 결제하지 않습니다\./); assert.match(t, /学生无需付款。/);
   assert.match(p, /Guardian connection \(optional\)/); assert.match(p, /보호자 연결\(선택\)/); assert.match(p, /监护人关联（可选）/);
   assert.match(p, /pending requests are deleted after 90 days/); assert.match(p, /잠금 해제 요청과 앱 결제 시작 기록: 30일/);
@@ -85,8 +85,8 @@ test("G9 notify: the scheduled run needs the cron secret from Vault; the secret 
   assert.ok(gate > 0 && run > gate, "secret check comes before the scheduled run");
   assert.match(n, /if \(okSecret !== true\) return json\(\{ error: "forbidden" \}, 403\)/);
 });
-test("G10 guardian accounts open on the terms' effective date (config), and the app checks it everywhere it matters", () => {
-  assert.match(read("public/config.js"), /guardianFrom: "2027-01-05T00:00:00\+09:00"/);
+test("G10 guardian accounts open on the date in config (the terms' effective date), and the app checks it everywhere it matters", () => {
+  assert.match(read("public/config.js"), /guardianFrom: "2026-12-29T00:00:00\+09:00"/);
   assert.match(G, /const live = \(\) => !CFG\.guardianFrom \|\| Date\.now\(\) >= Date\.parse\(CFG\.guardianFrom\)/);
   assert.match(G, /const on = \(\) => live\(\) &&/); assert.match(G, /const legacy = \(\) => !live\(\) \|\|/);
   assert.match(HTML, /s\.role==="parent"&&GUARD\.live\(\)\?\{role:"parent"\}/);
