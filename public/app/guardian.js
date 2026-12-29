@@ -14,13 +14,17 @@ const GUARD = (function () {
   const KINDS = { program: "all 650 words", bundle: "all 1,100 words", advanced: "Advanced 450" };
 
   /* ---------------- guardian side ---------------- */
-  async function load() {
-    const d = await rpc("my_children");
-    kids = (d && d.children) || []; pending = (d && d.pending) || [];
-    asks = (await rpc("my_unlock_requests")) || [];
-    let last = null; try { last = localStorage.getItem(KEY()); } catch (e) {}
-    cur = (kids.find(k => k.id === last) || kids[0] || {}).id || null;
-    if (cur) await loadSum(cur);
+  let loading = null;   // renders that start while loading wait for the same load, and see it only when it is complete
+  function load() {
+    if (!loading) loading = (async () => {
+      const d = await rpc("my_children"), a = await rpc("my_unlock_requests");
+      const k = (d && d.children) || [];
+      let last = null; try { last = localStorage.getItem(KEY()); } catch (e) {}
+      const c = (k.find(x => x.id === last) || k[0] || {}).id || null;
+      if (c) await loadSum(c);
+      pending = (d && d.pending) || []; asks = a || []; cur = c; kids = k;
+    })().finally(() => { loading = null; });
+    return loading;
   }
   async function loadSum(id, force) {
     if (!force && sum[id] && Date.now() - (sumAt[id] || 0) < 60000) return;
@@ -54,6 +58,7 @@ const GUARD = (function () {
       <button class="linkbtn" data-gcancel="${esc(p.id)}">Cancel request</button></div></section>`).join("");
   }
   function homeHTML() {
+    if (!kids.some(x => x.id === cur)) cur = kids[0].id;
     const k = kids.find(x => x.id === cur), s = sum[cur], ask = asks.find(a => a.student === cur);
     const done = s && s.days ? s.days : [];
     const week = `<div class="wkst" aria-label="Last 7 days: ${done.filter(d => d.on).length} study days">${done.map(d => { const wd = "SMTWTFS"[new Date(d.day + "T00:00:00Z").getUTCDay()];
@@ -82,9 +87,9 @@ const GUARD = (function () {
     const pl = kk => priceLabel(kk) ? `<em>${priceLabel(kk)}</em>` : "<em></em>";
     const status = s.paid ? `<b>${s.advanced ? "All 1,100 words active" : "650 words active"}</b><span>On ${esc(k.name)}'s account until ${dstr(s.expiresAt)}.</span>`
       : `<b>Free trial</b><span>${esc(k.name)} has Units 1 to 3 (30 words). Pick a plan to open the rest on ${esc(k.name)}'s account.</span>`;
-    const opts = s.paid ? (s.advanced ? "" : `<button class="btn buyopt" data-gbuy="advanced"><span><b>Add Advanced 450 · +1 year</b><small>Units 66 to 110, the hardest words</small></span>${pl("advanced")}</button>`)
-      : `<button class="btn buyopt" data-gbuy="program"><span><b>650 words · 1 year</b><small>Essential 350 + Challenge 300, 90-day plan</small></span>${pl("program")}</button>
-         <button class="btn ghost buyopt" data-gbuy="bundle"><span><b>All 1,100 words · 2 years</b><small>Adds Advanced 450, the hardest words</small></span>${pl("bundle")}</button>`;
+    const opts = s.paid ? (s.advanced ? "" : `<button class="btn buyopt wait" data-gbuy="advanced"><span><b>Add Advanced 450 · +1 year</b><small>Units 66 to 110, the hardest words</small></span>${pl("advanced")}</button>`)
+      : `<button class="btn buyopt wait" data-gbuy="program"><span><b>650 words · 1 year</b><small>Essential 350 + Challenge 300, 90-day plan</small></span>${pl("program")}</button>
+         <button class="btn buyopt wait" data-gbuy="bundle"><span><b>All 1,100 words · 2 years</b><small>Adds Advanced 450, the hardest words</small></span>${pl("bundle")}</button>`;
     return `<h1>Plan</h1>${chips()}<section class="acct"><div class="pstatus on">${status}</div>
       ${opts ? `<div class="actions" style="flex-wrap:wrap"><label class="gcheck"><input type="checkbox" id="guardianOk"><span>I'm ${esc(k.name)}'s parent or guardian, and I'm the one paying.</span></label>${opts}
       <p class="small" id="buyMsg" style="margin:0;flex-basis:100%;color:var(--bad)" aria-live="polite"></p></div>` : ""}

@@ -728,6 +728,10 @@ h1{font-family:var(--word);font-weight:700;font-size:28px;letter-spacing:-.02em}
 .buyopt{width:100%;justify-content:space-between;text-align:left;padding:12px 16px;min-height:64px}
 .buyopt span{display:flex;flex-direction:column;gap:2px}.buyopt b{font:700 16px var(--sans)}.buyopt small{font:500 13px var(--sans);opacity:.75}
 .buyopt em{font:700 16px var(--word);font-style:normal;white-space:nowrap}
+/* plans are two equal choices (a dark one looked "selected" and the other "not selectable"); dimmed until the payer box is ticked */
+.btn.buyopt{background:#fff;color:var(--ink);border:2px solid var(--ink);box-shadow:none}
+.btn.buyopt::after{content:"›";font:700 22px var(--sans);margin-left:10px;line-height:1}
+.btn.buyopt.wait{opacity:.45}
 /* guardian accounts (2026-12-29) */
 body.guard .tabbar button[data-tab="words"]{display:none}body.guard .tabbar .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
 .gkids{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.gkid{font:700 14px var(--sans);padding:8px 14px;border-radius:999px;background:#fff;border:1.5px solid var(--rule);color:var(--ink);cursor:pointer;min-height:40px}
@@ -936,6 +940,9 @@ function loadPaddle(){
 }
 function priceLabel(kind){if(window.ASNative&&ASNative.on)return ASNative.price(kind);const ko=(navigator.language||"").toLowerCase().startsWith("ko");const P=CFG.displayPrices||{};
   return (ko?(P.ko||{}):(P.en||{}))[kind]||""}
+// the payer box: ticking it clears the reminder and wakes the plan buttons
+document.addEventListener("change",e=>{if(!e.target||e.target.id!=="guardianOk")return;const m=document.getElementById("buyMsg");if(m&&e.target.checked)m.textContent="";
+  document.querySelectorAll(".buyopt").forEach(b=>b.classList.toggle("wait",!e.target.checked))});
 async function buy(kind){
   const gk=document.getElementById("guardianOk");if(gk&&!gk.checked){const m=document.getElementById("buyMsg");if(m)m.textContent="Please tick the box: a parent or guardian makes the purchase.";gk.focus();return}
   if(DEMO){const now=Date.now(),e=ENT||{},act=paid(),base=act?Date.parse(e.expires_at):now,D={program:365,advanced:365,bundle:730}[kind]||PROGRAM_DAYS;   // same rules as _shared/access.mjs
@@ -2204,8 +2211,8 @@ function accountHTML(){
   else if(ENT&&ENT.expires_at){status=`<b>Access ended ${dstr(ENT.expires_at)}</b><span>Progress is saved in this account. Pick up where you left off.</span>`;
     actions=`<button class="btn" data-buy="program">650 words, 1 year${pl("program")}</button><button class="btn ghost" data-buy="advanced">All 1,100 words, 1 year${pl("advanced")}</button>`}
   else{status=`<b>Free trial</b><span>Units 1 to 3 (30 words) are open. Pick a plan to open the rest.</span>`;
-    actions=`<button class="btn buyopt" data-buy="program"><span><b>${PROG_IDX.length} words · 1 year</b><small>Essential 350 + Challenge 300, 90-day plan</small></span><em>${priceLabel("program")||""}</em></button>
-      <button class="btn ghost buyopt" data-buy="bundle"><span><b>All 1,100 words · 2 years</b><small>Adds Advanced 450, the hardest words</small></span><em>${priceLabel("bundle")||""}</em></button>`}
+    actions=`<button class="btn buyopt wait" data-buy="program"><span><b>${PROG_IDX.length} words · 1 year</b><small>Essential 350 + Challenge 300, 90-day plan</small></span><em>${priceLabel("program")||""}</em></button>
+      <button class="btn buyopt wait" data-buy="bundle"><span><b>All 1,100 words · 2 years</b><small>Adds Advanced 450, the hardest words</small></span><em>${priceLabel("bundle")||""}</em></button>`}
   return `<section class="acct"><h2 style="margin-top:0">Plan</h2><div class="pstatus on">${status}</div>
     ${actions&&window.ASNative&&ASNative.on&&!GUARD.legacy()?`<div class="actions" style="flex-wrap:wrap">${GUARD.askHTML(adv()?"":paid()?"advanced":"program")}</div>`:actions?`<div class="actions" style="flex-wrap:wrap"><label class="gcheck"><input type="checkbox" id="guardianOk"><span>I'm the parent or guardian, and I'm the one paying.</span></label>${actions}<p class="small" id="buyMsg" style="margin:0;flex-basis:100%;color:var(--bad)" aria-live="polite"></p></div>`:""}
     ${giftFormHTML()}
