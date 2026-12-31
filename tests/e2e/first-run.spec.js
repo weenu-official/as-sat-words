@@ -12,10 +12,13 @@ async function signIn(page, email) {
   await page.fill("#otp", "123456");               // the 6th digit signs in by itself: no extra tap
   await expect(page.locator("#go")).toBeVisible();
 }
-// the parent tab opens on the sample and purchase before payment; family settings need the PIN
-async function openPin(page, pin) {
-  if (await page.locator("#pinAsk").count()) await page.click("#pinAsk");
-  await page.fill("#pin", pin); await page.click("#pinGo");
+// the parent tab: a paid account opens the parent view right away; before payment it shows the sample and Plan,
+// and "Family settings" opens the rest. There is no parent PIN anywhere (owner 2026-12-31).
+async function openFamily(page) {
+  await expect(page.locator("#pin")).toHaveCount(0);
+  if (await page.locator("#famOpen").count()) await page.click("#famOpen");
+  await expect(page.locator("#exitP")).toBeVisible();
+  await expect(page.locator("#pin")).toHaveCount(0);
 }
 // Parent lives inside the Me tab (tabs Today / Words / Team / Me, owner 2026-12-29)
 async function openParent(page) {
@@ -135,7 +138,7 @@ test("every main screen fits a 375px phone without sideways scrolling, and the f
 test("parent view: before purchase only a sample report and the purchase options; after purchase the real report", async ({ page }) => {
   await signIn(page, "preview@example.com");
   await openParent(page);
-  await openPin(page, "1357");
+  await openFamily(page);
   await expect(page.locator(".ppreview")).toContainText("The parent report");
   await expect(page.locator(".ppreview .psample")).toContainText("212 / 650");
   await expect(page.locator(".psum")).toHaveCount(0);
@@ -144,7 +147,7 @@ test("parent view: before purchase only a sample report and the purchase options
   await page.evaluate(() => { const db = __fake.load(), d = 864e5;
     db.entitlements = [{ user_id: USER.id, program_start: new Date().toISOString(), expires_at: new Date(Date.now() + 365 * d).toISOString() }]; __fake.save(db); });
   await page.reload(); await openParent(page);
-  await openPin(page, "1357");
+  await openFamily(page);
   await expect(page.locator(".psum")).toBeVisible(); await expect(page.locator(".ppreview")).toHaveCount(0);
 });
 
@@ -154,7 +157,7 @@ test("parent view: report email settings are saved; a blank address falls back t
     db.entitlements = [{ user_id: USER.id, program_start: new Date().toISOString(), expires_at: new Date(Date.now() + 365 * d).toISOString() }]; __fake.save(db); });
   await page.reload(); await expect(page.locator("#go")).toBeVisible();
   await openParent(page);
-  await openPin(page, "2468");
+  await openFamily(page);
   await expect(page.getByRole("heading", { name: "Report emails" })).toBeVisible();
   await expect(page.getByText("Leave blank to use family@example.com.")).toBeVisible();
   await page.fill("#rpE", "not-an-email"); await page.click("#rpSave");
@@ -239,7 +242,7 @@ test("650-word program: the trial shows 65 units with Challenge locked; a paid a
   await expect(page.locator(".proad .pmsg")).toHaveText("Next stop: Day 30.");
   await expect(page.locator('[aria-label="Unit 36, locked"]')).toHaveCount(0);
   await openParent(page);
-  await openPin(page, "1357");
+  await openFamily(page);
   await expect(page.getByText(/650 words: 35\d days left/)).toBeVisible();
   await expect(page.locator("[data-buy]")).toHaveCount(1);
   await expect(page.locator('[data-buy="advanced"]')).toContainText("Add Advanced 450 · +1 year");
@@ -255,7 +258,7 @@ test("Advanced 450: trial sees program + bundle; a program owner sees Advanced l
     db.entitlements = [{ user_id: USER.id, program_start: t(e.start), expires_at: t(e.end), advanced_start: e.adv == null ? null : t(e.adv) }];
     db.survey_responses = [{ user_id: USER.id, answer: "skip" }]; __fake.save(db); }, ent);
   const parent = async () => { await openParent(page);
-    if (await page.locator("#pin").count()) { await openPin(page, "2468"); } };
+    await openFamily(page); };
 
   // free trial: the parent can buy the program or the 2-year bundle, nothing else
   await parent();
@@ -378,7 +381,7 @@ test("renewal: a student invites a friend; the friend signs up as a 14+ student 
 test("renewal: buying needs the parent or guardian box", async ({ page }) => {
   await signIn(page, "guardian@example.com");
   await openParent(page);
-  await openPin(page, "1212");
+  await openFamily(page);
   await page.click('[data-buy="program"]');
   await expect(page.locator("#buyMsg")).toContainText("parent or guardian");
 });
@@ -422,7 +425,7 @@ test("free access code: a gift link opens the program after sign-in, no payment;
   expect(await page.evaluate(() => __fake.load().promo_codes.find(c => c.code === "TYPED-CODE").used)).toBe(1);
 });
 
-test("easy to find: Today shows unlock and free code; tabs are Today, Words, Team, Me; Parent is inside Me; buying needs no PIN", async ({ page }) => {
+test("easy to find: Today shows unlock and free code; tabs are Today, Words, Team, Me; Parent is inside Me; no PIN anywhere", async ({ page }) => {
   await page.goto("/app/");
   await page.evaluate(() => { const db = __fake.load(); db.promo_codes = [{ code: "TODAY-CODE", kind: "program", days: 365, max_uses: 1, used: 0 }]; __fake.save(db); });
   await signIn(page, "easy@example.com");
@@ -433,7 +436,11 @@ test("easy to find: Today shows unlock and free code; tabs are Today, Words, Tea
   await expect(page.locator(".ppreview .psample")).toBeVisible();
   await expect(page.locator('[data-buy="program"]')).toBeVisible();
   await expect(page.locator("#pin")).toHaveCount(0);
-  await page.click("#pinAsk"); await expect(page.locator("#pin")).toBeVisible();
+  await expect(page.locator("#famOpen")).toHaveText(/^Family settings/);
+  await page.click("#famOpen"); await expect(page.locator("#pin")).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Student" })).toBeVisible();      // family settings open with one tap
+  await expect(page.locator(".psum")).toHaveCount(0);                                // still no report numbers before purchase
+  await page.click("#exitP"); await expect(page.locator(".setrows")).toBeVisible();  // Exit goes back to Settings
   // friends tab
   await page.click('.tabbar button[data-tab="friends"]');
   await expect(page.getByRole("heading", { name: "Team", exact: true })).toBeVisible();
@@ -584,7 +591,8 @@ test("iPhone app: store prices, no web checkout or code box, in-app purchase ope
   await page.reload(); await openParent(page);
   await page.check("#guardianOk");
   await page.click('[data-buy="program"]');
-  await expect(page.locator("#app")).toContainText("Parent area", { timeout: 15000 });   // paid: the parent area asks for a PIN next, same as on the web
+  await expect(page.locator(".psum")).toBeVisible({ timeout: 15000 });   // paid: the parent view opens right away, no PIN
+  await expect(page.locator("#pin")).toHaveCount(0);
   expect(await page.evaluate(() => paid())).toBe(true);
   expect(await page.evaluate(() => __nat.purchased)).toEqual(["asat_program_1y"]);
   expect(await page.evaluate(() => typeof Paddle)).toBe("undefined");      // the web checkout never loaded
@@ -656,7 +664,7 @@ test("parent cheers: the parent view sends one of three stickers, signed once; t
   await page.evaluate(() => { const db = __fake.load(); const d = 864e5;
     db.entitlements = [{ user_id: USER.id, program_start: new Date(Date.now() - 9 * d).toISOString(), expires_at: new Date(Date.now() + 356 * d).toISOString() }]; __fake.save(db); });
   await page.reload(); await expect(page.locator("#go")).toBeVisible();
-  await openParent(page); await openPin(page, "1357");
+  await openParent(page); await openFamily(page);
   await expect(page.locator(".pch")).toHaveText([/Proud of you/, /Great week/, /High five/]);
   await page.click('[data-pcheer="proud"]');
   await expect(page.locator(".cpsheet h2")).toHaveText("Sign your cheer");
@@ -771,6 +779,7 @@ test("guardian account: parent signs up with their own email, child allows, pare
   await expect(page.locator("#app")).toContainText("your own email");
   await page.fill("#em", "grandma@example.com"); await page.click("#emGo"); await page.fill("#otp", "123456");
   await expect(page.getByRole("heading", { name: "Connect your child" })).toBeVisible();
+  await expect(page.locator("#pin")).toHaveCount(0);                                 // guardian accounts never had a PIN
   await expect(page.locator('.tabbar button[data-tab="words"]')).toBeHidden();      // no studying in a guardian account
   await expect(page.locator("#go")).toHaveCount(0);
   await page.fill("#gEm", "mia@example.com");
@@ -842,4 +851,44 @@ test("before the terms' effective date (CFG.guardianFrom) nothing changes: 'I'm 
   await expect(page.locator('.unlockbar [data-tab-go="parent"]')).toBeVisible();
   await page.click('.tabbar button[data-tab="progress"]');
   await expect(page.locator('.setrows [data-tab-go="family"]')).toHaveCount(0);
+});
+
+test("no parent PIN: accounts with and without an old PIN open the parent view the same way; records, access and settings stay as they were", async ({ page }) => {
+  await signIn(page, "pinless@example.com");
+  await page.click("#go"); for (let k = 0; k < 6; k++) { const r = await step(page); if (r === "none" || r === "end") break; } await page.click("#quit").catch(() => {});
+  const snap = () => page.evaluate(() => { const db = __fake.load(), id = USER.id, p = db.profiles.find(x => x.user_id === id) || {};
+    return { events: (db.learning_events || []).filter(e => e.user_id === id).length, ent: JSON.stringify((db.entitlements || []).filter(e => e.user_id === id)),
+      pin: p.parent_pin, name: p.student_name, minutes: p.minutes, weekly: p.weekly_report, email: p.report_email, lang: p.report_lang }; });
+  for (const pin of ["4321", ""]) {
+    await page.evaluate(pin => { const db = __fake.load(), d = 864e5, id = USER.id, p = db.profiles.find(x => x.user_id === id);
+      Object.assign(p, { parent_pin: pin, student_name: "Rio", weekly_report: true, report_email: "home@example.com", report_lang: "ko" });
+      db.entitlements = [{ user_id: id, program_start: new Date(Date.now() - 5 * d).toISOString(), expires_at: new Date(Date.now() + 360 * d).toISOString() }]; __fake.save(db); }, pin);
+    await page.reload(); await expect(page.locator("#go")).toBeVisible();
+    await page.waitForTimeout(1600);                    // let any pending events reach the fake server first
+    const before = await snap();
+    expect(await page.evaluate(() => "parent_pin" in (PROFILE || {}))).toBe(false);   // the app never holds the old PIN
+    await openParent(page);
+    await expect(page.locator(".psum")).toBeVisible(); await expect(page.locator("#pin")).toHaveCount(0);
+    await expect(page.locator("#pinReset")).toHaveCount(0);
+    await expect(page.locator("#rpE")).toHaveValue("home@example.com");
+    await page.click("#nmGo");                           // saving the name must not write the PIN column
+    await page.click("#exitP"); await expect(page.locator(".setrows")).toBeVisible();
+    await page.waitForTimeout(300);
+    expect(await snap()).toEqual(before);
+  }
+});
+
+test("no parent PIN: a free account sees the sample and Plan, opens Family settings in one tap, and sees no report numbers", async ({ page }) => {
+  await signIn(page, "freefam@example.com");
+  await page.evaluate(() => { const db = __fake.load(); db.profiles.find(x => x.user_id === USER.id).parent_pin = "9999"; __fake.save(db); });
+  await page.reload(); await expect(page.locator("#go")).toBeVisible();
+  await openParent(page);
+  await expect(page.locator("#pin")).toHaveCount(0);
+  await expect(page.locator(".ppreview .psample")).toBeVisible();
+  await expect(page.locator("#guardianOk")).toBeVisible();          // the parent-or-guardian box before paying stays
+  await page.click("#famOpen");
+  await expect(page.locator(".psum")).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Report emails" })).toHaveCount(0);
+  await expect(page.locator(".ppreview")).toBeVisible();
+  expect(await page.evaluate(() => __fake.load().profiles.find(x => x.user_id === USER.id).parent_pin)).toBe("9999");   // old value kept in the DB
 });
