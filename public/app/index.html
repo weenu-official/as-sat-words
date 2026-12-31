@@ -809,17 +809,19 @@ const TRACK_OF=i=>"basic";
 const OPTS=[5,10,15,20,30,45];
 function perDay(m){return Math.max(3,Math.round(m*2/3))}   // 15 min -> 10 new words: one unit a day, 35 days
 const CFG=window.AS_CONFIG||{};
+// the parent PIN goes away on the terms' effective date (CFG.pinFreeFrom); before it, the PIN works as before
+const NOPIN=()=>!CFG.pinFreeFrom||Date.now()>=Date.parse(CFG.pinFreeFrom);
 const DEMO=!CFG.supabaseUrl;          // no backend configured: local demo with simulated purchases
 const FREE_WORDS=30, PROGRAM_DAYS=365, PLAN_DAYS=90, ESSENTIAL_UNITS=35;   // program = 1 year of access with a 90-day study plan
 const DEVICE_TZ=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone||"UTC"}catch(e){return "UTC"}})();
 let USER=null, ENG=null, PROFILE=null, LOADED=false;
 let sb=null,DB=null,ENT=null,pushing=false,pushTimer=null;
 // settings shown by the UI; they live in public.profiles, not in progress
-let state={settings:{minutes:15,daily:perDay(15),track:"basic",name:""}};
+let state={settings:{minutes:15,daily:perDay(15),track:"basic",name:"",pin:""}};
 function applyProfile(p){PROFILE=p||PROFILE||{};const m=OPTS.includes(PROFILE.minutes)?PROFILE.minutes:15;
-  state.settings={minutes:m,daily:perDay(m),track:"basic",name:PROFILE.student_name||"",target:PROFILE.target_date||""}}
+  state.settings={minutes:m,daily:perDay(m),track:"basic",name:PROFILE.student_name||"",pin:NOPIN()?"":(PROFILE.parent_pin||""),target:PROFILE.target_date||""}}
 async function saveSettings(patch){
-  const map={minutes:"minutes",name:"student_name",target:"target_date"},row={};
+  const map={minutes:"minutes",name:"student_name",pin:"parent_pin",target:"target_date"},row={};
   Object.keys(patch).forEach(k=>{row[map[k]]=k==="target"&&!patch[k]?null:patch[k]});applyProfile(Object.assign({},PROFILE,row));
   if(DEMO){try{localStorage.setItem("as-sat-demo-profile",JSON.stringify(PROFILE))}catch(e){}return}
   try{await sb.from("profiles").update(Object.assign(row,{updated_at:new Date().toISOString()})).eq("user_id",USER.id)}catch(e){}
@@ -847,17 +849,17 @@ async function pushEvents(){
 // computed copy in the old progress row, so the previous app version still works if we roll back.
 // Only written after the server log has been loaded, so it can never be built from an empty device.
 async function writeLegacyCopy(){if(!LOADED||!ENG||DEMO)return;
-  try{await sb.from("progress").upsert({user_id:USER.id,state:Object.assign(ENG.snapshot(),{settings:{minutes:state.settings.minutes,name:state.settings.name}}),updated_at:new Date().toISOString()})}catch(e){}}
+  try{await sb.from("progress").upsert({user_id:USER.id,state:Object.assign(ENG.snapshot(),{settings:Object.assign({minutes:state.settings.minutes,name:state.settings.name},NOPIN()?{}:{pin:state.settings.pin})}),updated_at:new Date().toISOString()})}catch(e){}}
 async function fetchEvents(){const out=[];for(let from=0;;from+=1000){
   const {data,error}=await sb.from("learning_events").select("*").eq("user_id",USER.id).order("at").range(from,from+999);if(error)throw error;
   out.push(...data.map(fromRow));if(data.length<1000)return out}}
 async function loadProfile(){
   const {data,error}=await sb.from("profiles").select("*").eq("user_id",USER.id).maybeSingle();if(error)throw error;
-  if(data){delete data.parent_pin;   // PIN screen removed 2026-12-31; the column and old values stay in the DB, the app never uses them
+  if(data){if(NOPIN())delete data.parent_pin;   // no PIN from CFG.pinFreeFrom; the column and old values stay in the DB, the app never uses them
     if(!data.timezone){data.timezone=DEVICE_TZ;await sb.from("profiles").update({timezone:DEVICE_TZ}).eq("user_id",USER.id)}return data}
   // first visit after the update: carry settings over from the old progress row
   let old={};try{const r=await sb.from("progress").select("state").eq("user_id",USER.id).maybeSingle();old=(r.data&&r.data.state&&r.data.state.settings)||{}}catch(e){}
-  const row={user_id:USER.id,timezone:DEVICE_TZ,minutes:OPTS.includes(old.minutes)?old.minutes:15,student_name:old.name||""};
+  const row={user_id:USER.id,timezone:DEVICE_TZ,minutes:OPTS.includes(old.minutes)?old.minutes:15,student_name:old.name||"",...(NOPIN()?{}:{parent_pin:old.pin||""})};
   const ins=await sb.from("profiles").insert(row).select().maybeSingle();return ins.data||row}
 // old snapshot progress -> events (same deterministic ids as scripts/migrate-progress-to-events.mjs, so it never doubles)
 async function migrateLegacy(have){
@@ -977,7 +979,7 @@ function tapKey(el){el=el&&el.closest&&el.closest("button,a,input,select,textare
   return el.tagName.toLowerCase()+(el.id?"#"+el.id:d?"["+d.name+(d.name==="data-say"?"":"="+String(d.value).slice(0,12))+"]":el.className?"."+String(el.className).split(" ")[0]:"")}
 document.addEventListener("pointerdown",e=>mt("tap",tapKey(e.target)),true);
 function screenName(){if(!READY)return "loading";if(!USER)return loginSent?"login_code":"login";
-  if(tab==="parent")return (PARENT||paid())?"parent":"parent_shop";
+  if(tab==="parent")return NOPIN()?((PARENT||paid())?"parent":"parent_shop"):(PARENT?"parent":"parent_gate");
   if(tab==="today"&&S){if(S.pos>=S.q.length)return "session_end";const it=S.q[S.pos];return (S.mode==="boss"?"unit_test":it.t==="learn"?"new_word":"question")}
   return tab}
 // one-question survey: once per account (returning after 3+ days, or no first correct answer by the second visit)
@@ -2171,8 +2173,23 @@ function renderParentShop(){
     <p class="muted" style="margin:0">Follow ${kidName()}'s study every week, without nagging.</p>
     ${parentPreviewHTML()}
     ${accountHTML()}
-    <button class="rowlink" id="famOpen"><span>Family settings</span><span aria-hidden="true">›</span></button>`;
-  document.getElementById("famOpen").onclick=()=>{PARENT=true;render()};
+    ${NOPIN()?`<button class="rowlink" id="famOpen"><span>Family settings</span><span aria-hidden="true">›</span></button>`
+      :`<button class="rowlink" id="pinAsk"><span>Family settings · parent PIN</span><span aria-hidden="true">›</span></button>`}`;
+  const fo=document.getElementById("famOpen");if(fo)fo.onclick=()=>{PARENT=true;render()};
+  const pa=document.getElementById("pinAsk");if(pa)pa.onclick=()=>{PINASK=true;render()};
+}
+// until CFG.pinFreeFrom only: the old 4-digit PIN gate (no recovery flow; from that date this screen is never shown)
+function renderParentGate(){
+  const hasPin=!!state.settings.pin;
+  app.innerHTML=`<h1>Parent area</h1>
+    <p class="muted" style="margin:0 0 18px">Progress report and family settings. ${hasPin?"Enter your 4-digit parent PIN.":"Create a 4-digit parent PIN so only you can open this area."}</p>
+    <div class="spell" style="max-width:320px"><input id="pin" inputmode="numeric" maxlength="4" autocomplete="off" aria-label="Parent PIN" placeholder="••••"><button class="btn" id="pinGo">${hasPin?"Open":"Set PIN"}</button></div>
+    <p class="small muted" id="pinMsg" style="margin-top:10px"></p>`;
+  const inp=document.getElementById("pin");inp.focus();
+  const go=()=>{const v=inp.value.trim();if(!/^\d{4}$/.test(v)){document.getElementById("pinMsg").textContent="Use exactly 4 digits.";return}
+    if(!hasPin){saveSettings({pin:v});PARENT=true;render();return}
+    if(v===state.settings.pin){PARENT=true;render()}else{document.getElementById("pinMsg").textContent="That PIN doesn't match.";inp.value=""}};
+  document.getElementById("pinGo").onclick=go;inp.addEventListener("keydown",e=>{if(e.key==="Enter")go()});
 }
 const kidName=()=>state.settings.name?esc(state.settings.name):"your child";
 function parentPreviewHTML(){ // before purchase: what the report looks like, drawn with the same parts as the real report (a made-up student, not this one)
@@ -2272,13 +2289,15 @@ function renderParent(){
 `:""}
     <h2>Student</h2>
     <div class="spell" style="max-width:420px"><input id="nmIn" value="${esc(state.settings.name)}" placeholder="Student's first name" aria-label="Student's first name"><button class="btn ghost" id="nmGo">Save</button></div>
-    <h2>Start over</h2>
+${NOPIN()?"":`    <div class="actions" style="flex-wrap:wrap"><button class="btn ghost" id="pinReset">Change PIN</button></div>
+`}    <h2>Start over</h2>
     <p class="small muted" style="margin:0">Round ${ENG.round()}. A new round sets every word back to "new". Nothing is deleted: earlier rounds stay in your history.</p>
     <div class="actions" style="flex-wrap:wrap"><button class="btn ghost" id="roundGo">Start a new round…</button></div>`;
   document.getElementById("exitP").onclick=()=>{PARENT=false;goTab("progress")};
   app.querySelectorAll("[data-pcheer]").forEach(b=>b.onclick=()=>{let s=null;try{s=localStorage.getItem(PSENDER_KEY)}catch(e){}
     if(s&&["Mom","Dad","Family"].includes(s))sendParentCheer(b.dataset.pcheer,s);else{PSENDER_ASK=b.dataset.pcheer;parentSenderSheet()}});
   wireReports();
+  const pr=document.getElementById("pinReset");if(pr)pr.onclick=()=>{saveSettings({pin:""});PARENT=false;render()};
   document.getElementById("nmGo").onclick=()=>{saveSettings({name:document.getElementById("nmIn").value.trim().slice(0,24)});render()};
   document.getElementById("roundGo").onclick=()=>{   // two separate confirmations; earlier rounds stay in the history
     if(!confirm("Start a new round? Every word goes back to 'new'. Your history is kept and you can export it."))return;
@@ -2380,6 +2399,7 @@ function renderLogin(){
   document.getElementById("other").onclick=()=>{loginSent=null;render()};
 }
 const TAB_GROUP={today:"today",words:"words",units:"words",friends:"friends",progress:"progress",stats:"progress",settings:"progress",parent:"progress",family:"progress"};   // Parent and Settings live inside Me
+let PINASK=false;   // until CFG.pinFreeFrom: before purchase the parent tab opens on the sample and the purchase; the PIN only guards family settings
 function render(){
   GOALC=null;
   try{mt("setScreen",screenName());if(READY&&!USER&&!loginSent)mt("milestone","login_view")}catch(e){}
@@ -2391,7 +2411,7 @@ function render(){
   if(GUARD.on()){GUARD.render();return}   // guardian account: the child's summary, Plan and Settings only
   if(tab==="family"){GUARD.renderFamily();backToMe();return}
   // parent tab: paid accounts open the parent view directly; before purchase it shows the sample and Plan, and "Family settings" opens the rest
-  if(tab==="parent"){if(S){S=null}if(paid())PARENT=true;if(PARENT)renderParent();else{renderParentShop();backToMe()}return}
+  if(tab==="parent"){if(S){S=null}if(NOPIN()&&paid())PARENT=true;if(PARENT)renderParent();else{(!NOPIN()&&(paid()||PINASK))?renderParentGate():renderParentShop();backToMe()}return}
   app.classList.remove("wide");
   if(tab==="today"&&S)renderSession();else if(tab==="today"){renderToday();wideToday()}else if(tab==="words")renderWords();else if(tab==="units")renderUnits();else if(tab==="stats")renderStats();else if(tab==="settings"){renderSettings();backToMe()}else if(tab==="friends")renderFriends();else renderProgress();
 }
@@ -2406,7 +2426,7 @@ function wideToday(){if(!WIDE.matches)return;const kids=[...app.children];if(kid
   kids.slice(1).forEach(e=>(side(e)?b:a).appendChild(e));c.append(a,b);app.appendChild(c);app.classList.add("wide")}
 WIDE.addEventListener("change",()=>{if(READY&&!S)render()});
 window.ASNativeBack=()=>{if(S){if(confirm("Stop this session?")){endSession();S=null;render()}return true}if(tab!=="today"){goTab("today");return true}return false};
-function goTab(t){if(t!=="parent")PARENT=false;if(t!==tab){mt("tabChange",t);try{history.pushState({tab:t},"")}catch(e){}}tab=t;render();window.scrollTo(0,0)}
+function goTab(t){if(t!=="parent"){PARENT=false;PINASK=false}if(t!==tab){mt("tabChange",t);try{history.pushState({tab:t},"")}catch(e){}}tab=t;render();window.scrollTo(0,0)}
 document.querySelectorAll(".tabbar button,.gearbtn").forEach(b=>b.onclick=()=>{if(S&&b.dataset.tab!=="today")S=null;goTab(b.dataset.tab)});
 try{history.replaceState({tab:"today"},"")}catch(e){}
 window.addEventListener("popstate",e=>{const t=e.state&&e.state.tab;if(!t||!USER)return;mt("track","back_nav",{from:tab,to:t});tab=t;render();window.scrollTo(0,0)});

@@ -178,7 +178,7 @@ Sign-in: this app signs users in with a 6-digit code sent by email (no passwords
 2. Type appreview@weenu.com and tap "Send code".
 3. A password field appears. Type the password above and tap "Sign in".
 
-The review account already has full access (all 1,100 words) so you can see every feature. To test in-app purchase in the sandbox, sign in with any new email (a 6-digit code is emailed), then Settings > Parent > choose a pass. "Restore purchases" is on the same screen. Passes are non-renewing (1 or 2 years of access) and nothing renews automatically. After a purchase, the parent area asks the parent to set a 4-digit PIN for the parent area.
+The review account already has full access (all 1,100 words) so you can see every feature. To test in-app purchase in the sandbox, sign in with any new email (a 6-digit code is emailed), then Settings > Parent > choose a pass. "Restore purchases" is on the same screen. Passes are non-renewing (1 or 2 years of access) and nothing renews automatically. After a purchase, Settings > Parent shows the report.
 
 Account deletion: Settings tab > Account > Delete my account > type DELETE > confirm.
 User-generated content: only nicknames and team names are shown, and cheers are fixed stickers (no chat). The "..." button next to any nickname in a team or the weekly league reports it and hides it on the device; reports are reviewed by us.

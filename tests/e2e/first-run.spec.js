@@ -892,3 +892,20 @@ test("no parent PIN: a free account sees the sample and Plan, opens Family setti
   await expect(page.locator(".ppreview")).toBeVisible();
   expect(await page.evaluate(() => __fake.load().profiles.find(x => x.user_id === USER.id).parent_pin)).toBe("9999");   // old value kept in the DB
 });
+
+test("before the PIN switch date (CFG.pinFreeFrom) the parent PIN works as before: set it, enter it, Change PIN", async ({ page }) => {
+  await page.addInitScript(() => { let v; Object.defineProperty(window, "AS_CONFIG", { configurable: true, get: () => v, set: x => { v = Object.assign(x, { pinFreeFrom: "2099-01-01T00:00:00Z" }); } }); });
+  await signIn(page, "oldpin@example.com");
+  await page.evaluate(() => { const db = __fake.load(), d = 864e5;
+    db.entitlements = [{ user_id: USER.id, program_start: new Date().toISOString(), expires_at: new Date(Date.now() + 365 * d).toISOString() }]; __fake.save(db); });
+  await page.reload(); await expect(page.locator("#go")).toBeVisible();
+  await openParent(page);
+  await expect(page.locator("#pin")).toBeVisible(); await expect(page.locator(".psum")).toHaveCount(0);
+  await page.fill("#pin", "2580"); await page.click("#pinGo");
+  await expect(page.locator(".psum")).toBeVisible(); await expect(page.locator("#pinReset")).toBeVisible();
+  expect(await page.evaluate(() => __fake.load().profiles.find(x => x.user_id === USER.id).parent_pin)).toBe("2580");
+  await page.click("#exitP"); await openParent(page);
+  await page.fill("#pin", "1111"); await page.click("#pinGo");
+  await expect(page.locator("#pinMsg")).toHaveText("That PIN doesn't match.");
+  await page.fill("#pin", "2580"); await page.click("#pinGo"); await expect(page.locator(".psum")).toBeVisible();
+});

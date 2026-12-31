@@ -93,9 +93,9 @@ test("R9 terms and privacy: students 14+ may sign up, guardians pay, invites are
   const t = read("public/legal/terms.html"), p = read("public/legal/privacy.html");
   assert.match(t, /만 14세 이상인 학생 본인/); assert.match(t, /유료 이용권은 부모 또는 법정대리인이 구매합니다/);
   assert.match(t, /금전이나 이용 기간을 주지 않습니다/); assert.match(t, /students? aged 14 or older/i);
-  assert.match(t, /시행일: 2026년 12월 29일 \(게시일: 2026년 12월 29일/);   // guardian accounts: owner chose same-day effect
+  assert.match(t, /시행일: 2027년 1월 7일 \(게시일: 2026년 12월 31일/);   // parent PIN removed: posted 12-31, effective 7 days later
   assert.match(t, /리포트 이메일\(주간·일일\)은 학생 계정의 유료 이용 기간 중에 제공/); assert.match(t, /report emails are available while the student's account has paid access/);
-  assert.match(p, /시행일: 2026년 12월 29일 \(게시일: 2026년 12월 29일/);
+  assert.match(p, /시행일: 2027년 1월 7일 \(게시일: 2026년 12월 31일/);
   assert.match(p, /초대한 계정과 초대받은 계정의 연결/); assert.match(p, /Sign-up and invites:/);
 });
 
@@ -209,7 +209,7 @@ test("R16 legal text for the store apps: in-app purchase, RevenueCat, report, de
   assert.match(p, /RevenueCat, Inc\. \(미국\)/); assert.match(p, /<b>RevenueCat, Inc\.<\/b>/);
   assert.match(p, /<td>신고<\/td>/); assert.match(p, /계정 삭제 기록/);
   assert.match(r, /reportaproblem\.apple\.com/); assert.match(r, /6\. 앱에서 산 이용권/);
-  for (const d of [t, p, r]) assert.match(d, /2026년 12월 28일/);
+  for (const d of [t, p, r]) assert.match(d, /2026년 12월 2[89]일/);   // 12-28 store-app version, later re-posted (12-29 guardian, 12-31 PIN)
 });
 
 test("R17 store prep: reviewer password sign-in only for the configured review email; support page explains deletion", () => {

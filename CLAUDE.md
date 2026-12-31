@@ -19,7 +19,7 @@ Recorded 2026-11-15 by the owner after the US parent pilot. Where the current co
 Working agreement for the stabilization work (Phases 0–4): finish one phase, report (changed files, test results, remaining risks, next plan) and stop until the owner says "계속". Any change to pilot users' data needs the owner's approval first. No native app (web/PWA only). Payments are out of scope.
 
 ## What this is
-A paid web app (PWA) for Digital SAT vocabulary: 350 "Basic" words, 15 minutes a day, parent report behind a PIN.
+A paid web app (PWA) for Digital SAT vocabulary: 350 "Basic" words, 15 minutes a day, parent report in Settings › Parent.
 Brand (owner 2026-12-23): **A's Saturday** · Vocabulary Booster. Rules for the name, slogan and the only allowed SAT® wording are in `docs/brand-and-content-policy.md` (checked by `tests/brand.test.mjs`). Vocabulary only: no SAT question practice. Seller of record in Korea: 주식회사 위누 (Weenu Co., Ltd.), contact **asat@weenu.com** (owner 2026-11-28: one address for everything A's SAT: contact, admin, report sender, sign-in emails).
 Story: built by two students, Aina and Evon, with their mom and AI (owner 2026-12-23: these first names may be used; never a surname, school, age or photo).
 

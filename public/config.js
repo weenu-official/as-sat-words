@@ -10,6 +10,7 @@ window.AS_CONFIG = {
   metricsEnabled: true,
   metricsFrom: "2026-12-05T00:00:00+09:00",   // privacy policy update takes effect; nothing is recorded before this
   guardianFrom: "2026-12-29T00:00:00+09:00",   // guardian accounts: owner chose to open them on the posting day (terms re-posted effective 2026-12-29)
+  pinFreeFrom: "2027-01-07T00:00:00+09:00",    // parent PIN removed: terms and privacy posted 2026-12-31, effective 2027-01-07 (7-day notice)
 
   paddleEnv: "production",    // live since the 2026-12 cutover ("sandbox" for testing)
   paddleClientToken: "live_96ed188e862dc60d5e2224c0c05", // Paddle > Developer tools > Authentication > client-side token

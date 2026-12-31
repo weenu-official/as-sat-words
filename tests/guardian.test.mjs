@@ -68,7 +68,9 @@ test("G7 app: students never see a buy button in the store app; guardian account
 });
 test("G8 legal pages: guardian accounts posted and effective 2026-12-29 (owner chose same day), students don't pay, in all three languages", () => {
   const t = read("public/legal/terms.html"), p = read("public/legal/privacy.html"), r = read("public/legal/refund.html");
-  for (const x of [t, p, r]) { assert.match(x, /Effective December 29, 2026 \(posted December 29, 2026/); assert.match(x, /2026년 12월 29일 \(게시일: 2026년 12월 29일/); assert.match(x, /自?2026年12月29日/); assert.doesNotMatch(x, /2027/); }
+  assert.match(r, /Effective December 29, 2026 \(posted December 29, 2026/); assert.match(r, /2026년 12월 29일 \(게시일: 2026년 12월 29일/); assert.match(r, /自?2026年12月29日/);
+  // terms and privacy were re-posted 2026-12-31 for the PIN removal; the guardian change stays listed as the earlier change
+  for (const x of [t, p]) { assert.match(x, /Earlier change \(December 29, 2026\):<\/b>/); assert.match(x, /이전 变更|이전 변경 안내\(2026년 12월 29일 게시·시행\)/); assert.match(x, /此前的变更（2026年12月29日）/); }
   assert.match(t, /Students don't pay\./); assert.match(t, /학생은 결제하지 않습니다\./); assert.match(t, /学生无需付款。/);
   assert.match(p, /Guardian connection \(optional\)/); assert.match(p, /보호자 연결\(선택\)/); assert.match(p, /监护人关联（可选）/);
   assert.match(p, /pending requests are deleted after 90 days/); assert.match(p, /잠금 해제 요청과 앱 결제 시작 기록: 30일/);
